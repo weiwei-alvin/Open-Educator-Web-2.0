@@ -1,0 +1,90 @@
+.reply { padding: var(--space-2); background: var(--color-bg-quiet); }
+
+.figures {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  border-block: 3px double var(--color-line);
+}
+.figures > div { display: grid; align-content: start; gap: var(--space-1); padding: var(--space-3) var(--space-3) var(--space-3) 0; }
+.figures dt {
+  font-family: var(--font-latin);
+  font-size: var(--text-h1);
+  font-variant-numeric: lining-nums;
+  line-height: 1.1;
+}
+.figures dd { max-width: 22rem; }
+
+.choice {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+  max-width: var(--measure);
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.choice legend,
+.reflection label {
+  padding: 0;
+  font-family: var(--font-title);
+  font-size: var(--text-h3);
+  font-weight: var(--weight-title);
+  line-height: 1.5;
+}
+.choice legend { margin-bottom: var(--space-1); }
+.choice label {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: baseline;
+  gap: var(--space-2);
+  padding: 0.6rem var(--space-1);
+  border-top: 1px solid var(--color-line);
+  cursor: pointer;
+}
+.choice label:last-of-type { border-bottom: 1px solid var(--color-line); }
+.choice label:hover,
+.choice label:has(:checked) { background: var(--color-bg-quiet); }
+.choice label:has(:checked) { font-weight: 700; }
+.choice input { width: 1.15rem; height: 1.15rem; margin: 0; accent-color: var(--color-panel); translate: 0 0.15rem; }
+.feedback:not(:empty) { display: grid; gap: var(--space-1); padding: var(--space-3) 0 0 var(--space-1); }
+.feedbackTitle { font-family: var(--font-title); font-weight: var(--weight-title); }
+
+.compare { width: 100%; border-collapse: collapse; text-align: start; }
+.compare th { font-family: var(--font-title); font-weight: var(--weight-title); text-align: start; vertical-align: top; }
+.compare td { vertical-align: top; }
+.sample { display: block; margin-top: var(--space-1); font-family: var(--font-latin); }
+/* A red-pen correction under what does not line up */
+.mismatch {
+  text-decoration: underline wavy var(--color-mark) 1.5px;
+  text-underline-offset: 0.35em;
+}
+
+.reflection textarea {
+  --line: 2.25rem;
+  width: 100%;
+  min-height: calc(var(--line) * 5 + 1px);
+  padding: 0 var(--space-2);
+  border: 1px solid var(--color-line-strong);
+  border-radius: 2px;
+  background: repeating-linear-gradient(
+    transparent 0 calc(var(--line) - 1px),
+    var(--color-line) calc(var(--line) - 1px) var(--line)
+  ) local;
+  line-height: var(--line);
+  resize: vertical;
+}
+
+@media (min-width: 48rem) {
+  .cellColumn { display: none; }
+  .compare th, .compare td { padding: var(--space-2) var(--space-3) var(--space-2) 0; border-bottom: 1px solid var(--color-line); }
+  .compare { table-layout: fixed; }
+  .compare thead td { width: 9rem; } /* fixed layout sizes columns from the first row */
+}
+@media (max-width: 47.99rem) {
+  .compare thead { display: none; }
+  .compare tr, .compare tbody, .compare th, .compare td, .compare { display: block; }
+  .compare tr { padding-block: var(--space-2); border-top: 1px solid var(--color-line); }
+  .compare tbody th { font-size: var(--text-h3); }
+  .compare td { padding-top: var(--space-1); }
+  .cellColumn { display: block; color: var(--color-text-muted); font-size: var(--text-small); }
+}

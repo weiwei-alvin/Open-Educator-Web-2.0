@@ -1,0 +1,610 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OEW course",
+  "description": "Course content (SPEC §5.5). Chinese is required; a missing English text is shown in Chinese with a marker.",
+  "type": "object",
+  "required": [
+    "id",
+    "discipline",
+    "reviewStatus",
+    "title",
+    "intro",
+    "units"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "$ref": "#/$defs/id"
+    },
+    "discipline": {
+      "type": "string",
+      "pattern": "^(0[1-9]|1[0-9]|2[01])$"
+    },
+    "reviewStatus": {
+      "enum": [
+        "draft-pilot",
+        "community",
+        "peer-tested",
+        "verified"
+      ]
+    },
+    "title": {
+      "$ref": "#/$defs/localized"
+    },
+    "intro": {
+      "$ref": "#/$defs/localized"
+    },
+    "units": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "label",
+          "title",
+          "summary",
+          "status",
+          "steps"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "label": {
+            "$ref": "#/$defs/localized"
+          },
+          "title": {
+            "$ref": "#/$defs/localized"
+          },
+          "summary": {
+            "$ref": "#/$defs/localized"
+          },
+          "status": {
+            "enum": [
+              "open",
+              "coming-soon"
+            ]
+          },
+          "steps": {
+            "type": "array",
+            "minItems": 0,
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "title",
+                "blocks"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "$ref": "#/$defs/id"
+                },
+                "title": {
+                  "$ref": "#/$defs/localized"
+                },
+                "blocks": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "type"
+                    ],
+                    "discriminator": {
+                      "propertyName": "type"
+                    },
+                    "oneOf": [
+                      {
+                        "$ref": "#/$defs/text"
+                      },
+                      {
+                        "$ref": "#/$defs/case"
+                      },
+                      {
+                        "$ref": "#/$defs/choice"
+                      },
+                      {
+                        "$ref": "#/$defs/compare"
+                      },
+                      {
+                        "$ref": "#/$defs/reflection"
+                      },
+                      {
+                        "$ref": "#/$defs/worksheet"
+                      },
+                      {
+                        "$ref": "#/$defs/rubric"
+                      },
+                      {
+                        "$ref": "#/$defs/experiment"
+                      },
+                      {
+                        "$ref": "#/$defs/transfer"
+                      },
+                      {
+                        "$ref": "#/$defs/reference"
+                      },
+                      {
+                        "$ref": "#/$defs/knowledge-node"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "closing": {
+            "$ref": "#/$defs/localized"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "localized": {
+      "type": "object",
+      "required": [
+        "zh"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "zh": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "en": {
+          "type": "string"
+        }
+      }
+    },
+    "text": {
+      "type": "object",
+      "required": [
+        "id",
+        "type"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "text"
+        },
+        "body": {
+          "$ref": "#/$defs/localized"
+        },
+        "byChoice": {
+          "type": "object",
+          "required": [
+            "choice",
+            "options"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "choice": {
+              "$ref": "#/$defs/id"
+            },
+            "options": {
+              "type": "object",
+              "minProperties": 2,
+              "additionalProperties": {
+                "$ref": "#/$defs/localized"
+              }
+            }
+          }
+        }
+      },
+      "anyOf": [
+        {
+          "required": [
+            "body"
+          ]
+        },
+        {
+          "required": [
+            "byChoice"
+          ]
+        }
+      ]
+    },
+    "case": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "body",
+        "figures",
+        "dataNote"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "case"
+        },
+        "body": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/localized"
+          }
+        },
+        "figures": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "value",
+              "label"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "value": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "label": {
+                "$ref": "#/$defs/localized"
+              }
+            }
+          }
+        },
+        "dataNote": {
+          "$ref": "#/$defs/localized"
+        }
+      }
+    },
+    "choice": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "prompt",
+        "options"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "choice"
+        },
+        "prompt": {
+          "$ref": "#/$defs/localized"
+        },
+        "options": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "label",
+              "feedback"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "label": {
+                "$ref": "#/$defs/localized"
+              },
+              "feedback": {
+                "$ref": "#/$defs/localized"
+              }
+            }
+          }
+        }
+      }
+    },
+    "compare": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "title",
+        "columns",
+        "rows"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "compare"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "columns": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "#/$defs/localized"
+          },
+          "maxItems": 2
+        },
+        "rows": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "label",
+              "cells"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "label": {
+                "$ref": "#/$defs/localized"
+              },
+              "cells": {
+                "type": "array",
+                "minItems": 2,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "text"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "text": {
+                      "$ref": "#/$defs/localized"
+                    },
+                    "sample": {
+                      "type": "string",
+                      "pattern": "\\S"
+                    },
+                    "mismatch": {
+                      "type": "boolean"
+                    }
+                  }
+                },
+                "maxItems": 2
+              }
+            }
+          }
+        }
+      }
+    },
+    "reflection": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "prompt",
+        "hint"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "reflection"
+        },
+        "prompt": {
+          "$ref": "#/$defs/localized"
+        },
+        "hint": {
+          "$ref": "#/$defs/localized"
+        }
+      }
+    },
+    "worksheet": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "title",
+        "fields"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "worksheet"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "fields": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "label"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "label": {
+                "$ref": "#/$defs/localized"
+              },
+              "hint": {
+                "$ref": "#/$defs/localized"
+              }
+            }
+          }
+        }
+      }
+    },
+    "rubric": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "title",
+        "criteria"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "rubric"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "criteria": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "label",
+              "levels"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "label": {
+                "$ref": "#/$defs/localized"
+              },
+              "levels": {
+                "type": "array",
+                "minItems": 2,
+                "items": {
+                  "$ref": "#/$defs/localized"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "experiment": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "title",
+        "steps"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "experiment"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "steps": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/localized"
+          }
+        }
+      }
+    },
+    "transfer": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "prompt",
+        "context"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "transfer"
+        },
+        "prompt": {
+          "$ref": "#/$defs/localized"
+        },
+        "context": {
+          "$ref": "#/$defs/localized"
+        }
+      }
+    },
+    "reference": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "title",
+        "source",
+        "licence"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "reference"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "source": {
+          "$ref": "#/$defs/localized"
+        },
+        "licence": {
+          "$ref": "#/$defs/localized"
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https://"
+        }
+      }
+    },
+    "knowledge-node": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "nodeId",
+        "title"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "knowledge-node"
+        },
+        "nodeId": {
+          "$ref": "#/$defs/id"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        }
+      }
+    }
+  }
+}

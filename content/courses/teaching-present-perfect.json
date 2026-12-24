@@ -1,0 +1,502 @@
+{
+  "id": "teaching-present-perfect",
+  "discipline": "11",
+  "reviewStatus": "draft-pilot",
+  "title": {
+    "zh": "如何教現在完成式",
+    "en": "Teaching the Present Perfect with Backward Design"
+  },
+  "intro": {
+    "zh": "從一個常見的課堂難題開始：學生考得很好，寫作時卻用不出來。這門課用逆向設計，陪你把目標、證據和練習對準。",
+    "en": "Start with a familiar classroom problem: students do well on the test but can’t use the grammar when they write. This course uses backward design to help you line up your goal, evidence and practice."
+  },
+  "units": [
+    {
+      "id": "unit-1",
+      "label": {
+        "zh": "單元一",
+        "en": "Unit 1"
+      },
+      "title": {
+        "zh": "為什麼教了卻不會用？",
+        "en": "Why can’t they use what I taught?"
+      },
+      "summary": {
+        "zh": "看一個班級的成績，先做判斷，再找出問題出在哪裡。",
+        "en": "Look at one class’s results, make a judgement, then find out where things went wrong."
+      },
+      "status": "open",
+      "steps": [
+        {
+          "id": "class",
+          "title": {
+            "zh": "先看這個班",
+            "en": "Meet the class"
+          },
+          "blocks": [
+            {
+              "id": "class-case",
+              "type": "case",
+              "body": [
+                {
+                  "zh": "這是台灣一個國中英語班，有 28 位學生，13 到 15 歲。",
+                  "en": "This is a junior high school English class in Taiwan, with 28 students aged 13 to 15."
+                },
+                {
+                  "zh": "老師剛教完現在完成式。教案上的目標是：學生能在自己的寫作裡，正確使用現在完成式。",
+                  "en": "The teacher has just taught the present perfect. The goal in the lesson plan is for students to use the present perfect correctly in their own writing."
+                },
+                {
+                  "zh": "教完以後，老師先用選擇題檢查。結果如下。",
+                  "en": "After the lessons, the teacher checked with multiple-choice questions first. Here is the result."
+                }
+              ],
+              "figures": [
+                {
+                  "value": "24/28",
+                  "label": {
+                    "zh": "28 位學生中，有 24 位答對現在完成式選擇題。",
+                    "en": "24 of 28 students answered the present perfect multiple-choice questions correctly."
+                  }
+                }
+              ],
+              "dataNote": {
+                "zh": "這是示範用的彙總資料，不是真實班級的紀錄。",
+                "en": "These are illustrative summary figures, not records from a real class."
+              }
+            }
+          ]
+        },
+        {
+          "id": "judgement",
+          "title": {
+            "zh": "你的判斷",
+            "en": "Your judgement"
+          },
+          "blocks": [
+            {
+              "id": "learned",
+              "type": "choice",
+              "prompt": {
+                "zh": "只看這份成績，這個班學會了嗎？",
+                "en": "Going by this result alone, has the class learned it?"
+              },
+              "options": [
+                {
+                  "id": "yes",
+                  "label": {
+                    "zh": "學會了",
+                    "en": "Yes, they have"
+                  },
+                  "feedback": {
+                    "zh": "這份成績支持一部分的判斷：看到選項時，多數學生認得出正確的形式。不過，教案的目標是在寫作裡使用，選擇題並沒有請學生寫。先記住你的判斷，下一步會看到寫作的結果。",
+                    "en": "The result supports part of your judgement: given options, most students recognise the correct form. But the goal is to use it in writing, and multiple-choice questions never asked them to write. Keep your judgement in mind. The next step shows their writing."
+                  }
+                },
+                {
+                  "id": "no",
+                  "label": {
+                    "zh": "還沒學會",
+                    "en": "No, not yet"
+                  },
+                  "feedback": {
+                    "zh": "你的懷疑有道理，但目前的證據還撐不起這個結論。24 位學生答對，表示他們至少認得這個形式。要說「還沒學會」，得先看到他們在寫作裡用不出來。",
+                    "en": "Your doubt is reasonable, but the evidence so far can’t carry that conclusion. 24 students answered correctly, so they at least recognise the form. To say “not yet”, you would need to see that they can’t use it in writing."
+                  }
+                },
+                {
+                  "id": "unsure",
+                  "label": {
+                    "zh": "還不能確定",
+                    "en": "I can’t tell yet"
+                  },
+                  "feedback": {
+                    "zh": "你沒有急著下結論。目前只看得到選擇題，寫作那一塊還是空白。接下來要問的是：補上哪一種證據，才能判斷？",
+                    "en": "You held back from a conclusion. So far you can only see multiple-choice results, and the writing is still a blank. The next question is what evidence would let you decide."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "reason",
+              "type": "choice",
+              "prompt": {
+                "zh": "哪一個理由最接近你的想法？",
+                "en": "Which reason is closest to your thinking?"
+              },
+              "options": [
+                {
+                  "id": "high-score",
+                  "label": {
+                    "zh": "28 位裡有 24 位答對，比例很高",
+                    "en": "24 out of 28 is a high proportion"
+                  },
+                  "feedback": {
+                    "zh": "比例確實高。不過，分數只能回答測驗問到的事。這份測驗問的是「選出正確的形式」，不是「自己寫出來」。",
+                    "en": "It is high. But a score only answers what the test asked. This test asked students to pick the correct form, not to produce it themselves."
+                  }
+                },
+                {
+                  "id": "recognition",
+                  "label": {
+                    "zh": "選擇題只看得出認不認得，看不出會不會用",
+                    "en": "Multiple-choice questions show recognition, not use"
+                  },
+                  "feedback": {
+                    "zh": "這個理由直接對到教案的目標。選項已經把正確形式放在學生眼前；寫作時，學生得自己想到要用它，再把它寫對。",
+                    "en": "This reason goes straight to the goal. The options put the correct form in front of students. In writing, they have to think of using it themselves, then get it right."
+                  }
+                },
+                {
+                  "id": "four-students",
+                  "label": {
+                    "zh": "還有 4 位學生沒有答對",
+                    "en": "4 students still got it wrong"
+                  },
+                  "feedback": {
+                    "zh": "這 4 位學生值得關心。但還有一個更大的問題：答對的 24 位，寫作時用得出來嗎？如果只看答錯的人，就會漏掉它。",
+                    "en": "Those 4 students matter. But there is a bigger question: can the 24 who answered correctly use it when they write? Looking only at the wrong answers would miss that."
+                  }
+                },
+                {
+                  "id": "see-writing",
+                  "label": {
+                    "zh": "我想先看學生自己寫的句子",
+                    "en": "I want to see sentences they wrote themselves"
+                  },
+                  "feedback": {
+                    "zh": "這正是缺少的證據。看的時候可以分成兩件事：學生有沒有試著用，以及用了之後對不對。",
+                    "en": "That is exactly the missing evidence. You can look for two things: whether students try to use it, and whether they get it right when they do."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "writing",
+          "title": {
+            "zh": "翻開他們的寫作",
+            "en": "Open their writing"
+          },
+          "blocks": [
+            {
+              "id": "writing-case",
+              "type": "case",
+              "body": [
+                {
+                  "zh": "同一班學生做了 15 分鐘的自由寫作。把兩份證據放在一起看。",
+                  "en": "The same students did 15 minutes of free writing. Look at the two pieces of evidence together."
+                }
+              ],
+              "figures": [
+                {
+                  "value": "24/28",
+                  "label": {
+                    "zh": "28 位學生中，有 24 位答對選擇題。",
+                    "en": "24 of 28 students answered the multiple-choice questions correctly."
+                  }
+                },
+                {
+                  "value": "32%",
+                  "label": {
+                    "zh": "自由寫作裡，學生嘗試使用的現在完成式，只有 32% 用對。",
+                    "en": "In free writing, only 32% of the students’ attempts at the present perfect were correct."
+                  }
+                },
+                {
+                  "value": "9/28",
+                  "label": {
+                    "zh": "28 位學生中，只有 9 位嘗試使用超過一次。",
+                    "en": "Only 9 of 28 students tried to use it more than once."
+                  }
+                }
+              ],
+              "dataNote": {
+                "zh": "這是示範用的彙總資料，不是真實班級的紀錄。",
+                "en": "These are illustrative summary figures, not records from a real class."
+              }
+            },
+            {
+              "id": "look-back",
+              "type": "text",
+              "byChoice": {
+                "choice": "learned",
+                "options": {
+                  "yes": {
+                    "zh": "你剛才判斷「學會了」。選擇題的證據沒有錯，只是它回答的是另一個問題：學生認不認得。加上寫作以後，你會怎麼修改這個判斷？",
+                    "en": "You judged that they had learned it. The multiple-choice evidence wasn’t wrong. It answered a different question: whether students recognise the form. With the writing added, how would you change your judgement?"
+                  },
+                  "no": {
+                    "zh": "你剛才判斷「還沒學會」。現在有寫作的證據了，而且可以說得更準確：多數學生認得這個形式，但很少主動使用，用了也常常不對。",
+                    "en": "You judged that they hadn’t learned it yet. Now you have evidence from their writing, and you can be more precise: most students recognise the form, but few use it by themselves, and they often get it wrong."
+                  },
+                  "unsure": {
+                    "zh": "你剛才選擇「還不能確定」。現在補上了寫作的證據，可以往前一步：多數學生認得這個形式，但還不能在寫作裡穩定使用。",
+                    "en": "You said you couldn’t tell yet. With the evidence from their writing, you can go one step further: most students recognise the form but can’t yet use it reliably in writing."
+                  }
+                }
+              }
+            },
+            {
+              "id": "two-demands",
+              "type": "compare",
+              "title": {
+                "zh": "同一個文法，兩種要求",
+                "en": "One grammar point, two demands"
+              },
+              "columns": [
+                {
+                  "zh": "選擇題",
+                  "en": "Multiple-choice question"
+                },
+                {
+                  "zh": "自由寫作",
+                  "en": "Free writing"
+                }
+              ],
+              "rows": [
+                {
+                  "label": {
+                    "zh": "學生看到什麼",
+                    "en": "What students see"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "一個句子和三個選項，例如：",
+                        "en": "A sentence and three options, such as:"
+                      },
+                      "sample": "She ___ to Tainan twice. (went / has been / is going)"
+                    },
+                    {
+                      "text": {
+                        "zh": "一個題目和一張白紙，例如：",
+                        "en": "A topic and a blank page, such as:"
+                      },
+                      "sample": "Write about a place you know well."
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "學生要做什麼",
+                    "en": "What students do"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "從現成的答案裡挑出對的",
+                        "en": "Pick the right answer from the ones given"
+                      }
+                    },
+                    {
+                      "text": {
+                        "zh": "自己想到要用，再把句子寫對",
+                        "en": "Think of using it, then get the sentence right"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "能看出什麼",
+                    "en": "What it can show"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "認不認得",
+                        "en": "Whether they recognise it"
+                      }
+                    },
+                    {
+                      "text": {
+                        "zh": "會不會用",
+                        "en": "Whether they can use it"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "diagnosis",
+          "title": {
+            "zh": "哪裡沒有對準",
+            "en": "Where it doesn’t line up"
+          },
+          "blocks": [
+            {
+              "id": "diagnosis-intro",
+              "type": "text",
+              "body": {
+                "zh": "老師教了，學生也學了。問題在於，目標、證據和練習沒有指向同一個地方。",
+                "en": "The teacher taught, and the students studied. The trouble is that the goal, the evidence and the practice don’t point to the same place."
+              }
+            },
+            {
+              "id": "alignment",
+              "type": "compare",
+              "title": {
+                "zh": "把三件事排在一起看",
+                "en": "Put the three side by side"
+              },
+              "columns": [
+                {
+                  "zh": "這個班的情況",
+                  "en": "What this class had"
+                },
+                {
+                  "zh": "對準目標的樣子",
+                  "en": "What would match the goal"
+                }
+              ],
+              "rows": [
+                {
+                  "label": {
+                    "zh": "目標",
+                    "en": "Goal"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "在寫作裡正確使用現在完成式",
+                        "en": "Use the present perfect correctly in writing"
+                      }
+                    },
+                    {
+                      "text": {
+                        "zh": "一樣，不用改",
+                        "en": "The same. No change needed"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "證據",
+                    "en": "Evidence"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "選擇題答對了沒有",
+                        "en": "Whether multiple-choice answers were correct"
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "自由寫作裡，有沒有嘗試、用得對不對",
+                        "en": "In free writing, whether they try it and get it right"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "練習",
+                    "en": "Practice"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "一再練習認出正確的形式",
+                        "en": "Repeated practice in spotting the correct form"
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "從有句型提示的練習開始，再一步步拿掉提示，走到自己寫",
+                        "en": "Practice that starts with sentence frames, then removes them step by step until students write alone"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "diagnosis-summary",
+              "type": "text",
+              "body": {
+                "zh": "目標要的是「會用」，證據和練習卻都停在「認得」。這就是錯位：每一件事都認真做了，卻沒有對準同一個目標。",
+                "en": "The goal asks for use, but the evidence and the practice both stop at recognition. This is misalignment: every part was done with care, but not towards the same goal."
+              }
+            },
+            {
+              "id": "diagnosis-limit",
+              "type": "text",
+              "body": {
+                "zh": "這是一個合理的診斷，不是唯一的解釋。也可能是寫作時間不夠，或是題目用不到這個文法。換一個相似的題目再看一次，會更有把握。",
+                "en": "This is a reasonable diagnosis, not the only explanation. Students may have run out of time, or the topic may not have called for this grammar. Checking again with a similar topic would make you more certain."
+              }
+            }
+          ]
+        },
+        {
+          "id": "your-class",
+          "title": {
+            "zh": "回到你的課堂",
+            "en": "Back to your classroom"
+          },
+          "blocks": [
+            {
+              "id": "own-alignment",
+              "type": "reflection",
+              "prompt": {
+                "zh": "想一個你最近教過的重點。你的目標、證據和練習，有哪一個沒有對準？",
+                "en": "Think of something you taught recently. Among your goal, evidence and practice, which one doesn’t line up?"
+              },
+              "hint": {
+                "zh": "寫一兩句就可以。請不要寫學生姓名、班級或學校。",
+                "en": "One or two sentences are enough. Please leave out student names, classes and schools."
+              }
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "zh": "你先做了判斷，再用寫作的證據檢查它，也看到證據和練習怎麼和目標錯位。單元二開放後，會接著談怎麼把三件事對準。",
+        "en": "You made a judgement, checked it against evidence from students’ writing, and saw the misalignment between the goal and the evidence and practice. When Unit 2 opens, it will show how to line all three up."
+      }
+    },
+    {
+      "id": "unit-2",
+      "label": {
+        "zh": "單元二",
+        "en": "Unit 2"
+      },
+      "title": {
+        "zh": "逆向設計三階段",
+        "en": "The three stages of backward design"
+      },
+      "summary": {
+        "zh": "先想清楚要看到什麼成果，再決定用什麼證據判斷，最後才安排活動。",
+        "en": "Decide what result you want to see, then what evidence would show it, and only then plan the activities."
+      },
+      "status": "coming-soon",
+      "steps": []
+    },
+    {
+      "id": "unit-3",
+      "label": {
+        "zh": "單元三",
+        "en": "Unit 3"
+      },
+      "title": {
+        "zh": "設計你自己的",
+        "en": "Design your own"
+      },
+      "summary": {
+        "zh": "把方法用在你要教的主題，做出一份明天能用的教案。",
+        "en": "Apply the method to a topic you teach and make a lesson plan you can use tomorrow."
+      },
+      "status": "coming-soon",
+      "steps": []
+    }
+  ]
+}

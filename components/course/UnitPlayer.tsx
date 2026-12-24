@@ -1,0 +1,136 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+import { emptyProgress, pendingBlock, type Progress } from "@/lib/course/progress";
+import type { Unit } from "@/lib/course/types";
+import type { Messages } from "@/lib/i18n";
+import { BlockView } from "./BlockView";
+import { Restart } from "./Restart";
+import styles from "./UnitPlayer.module.css";
+import { useProgress } from "./useProgress";
+
+type Props = { courseId: string; unit: Unit<string>; messages: Messages["course"] };
+
+export function UnitPlayer({ courseId, unit, messages: m }: Props) {
+  const { progress, save, clear, cannotSave } = useProgress(courseId, unit);
+  const [problem, setProblem] = useState("");
+  const heading = useRef<HTMLHeadingElement>(null);
+  const moved = useRef(false);
+
+  const step = unit.steps[progress.step];
+  const isLast = progress.step === unit.steps.length - 1;
+  const view = progress.finished ? "finished" : progress.step;
+
+  // After the teacher moves, start reading at the new heading. Not on first load.
+  useEffect(() => {
+    if (!moved.current) return;
+    moved.current = false;
+    heading.current?.focus();
+  }, [view]);
+
+  function update(change: Partial<Progress>) {
+    setProblem("");
+    save({ ...progress, ...change });
+  }
+
+  function goTo(index: number) {
+    moved.current = true;
+    update({ step: index, reached: Math.max(progress.reached, index), finished: false });
+  }
+
+  function forward() {
+    const pending = pendingBlock(unit, progress.step, progress);
+    if (pending) {
+      setProblem(pending.type === "choice" ? m.needChoice : m.needReflection);
+      document.getElementById(`block-${pending.id}`)?.focus();
+    } else if (isLast) {
+      moved.current = true;
+      update({ finished: true });
+    } else {
+      goTo(progress.step + 1);
+    }
+  }
+
+  function restart() {
+    moved.current = progress.step !== emptyProgress.step || progress.finished;
+    setProblem("");
+    clear();
+  }
+
+  return (
+    <div className={styles.player}>
+      <nav aria-label={m.stepsLabel} className={styles.nav}>
+        <ol className={styles.steps}>
+          {unit.steps.map(({ id, title }, index) => (
+            <li key={id}>
+              <button
+                type="button"
+                aria-label={`${index + 1} ${title}`}
+                aria-current={!progress.finished && index === progress.step ? "step" : undefined}
+                disabled={index > progress.reached}
+                onClick={() => goTo(index)}
+              >
+                {index + 1}
+              </button>
+            </li>
+          ))}
+        </ol>
+        {!progress.finished && (
+          <p className="muted small">
+            {m.stepCount
+              .replace("{n}", String(progress.step + 1))
+              .replace("{m}", String(unit.steps.length))}
+          </p>
+        )}
+      </nav>
+
+      {progress.finished ? (
+        <section className="stack prose">
+          <h2 ref={heading} tabIndex={-1}>
+            {m.finished}
+          </h2>
+          <p>{unit.closing}</p>
+        </section>
+      ) : (
+        <section className={styles.step}>
+          <h2 ref={heading} tabIndex={-1}>
+            {step.title}
+          </h2>
+          {step.blocks.map((block) => (
+            <BlockView
+              key={block.id}
+              block={block}
+              progress={progress}
+              messages={m}
+              onChoose={(option) =>
+                update({ choices: { ...progress.choices, [block.id]: option } })
+              }
+              onWrite={(text) =>
+                update({ reflections: { ...progress.reflections, [block.id]: text } })
+              }
+            />
+          ))}
+          {step.blocks.some((block) => block.type === "choice") && (
+            <p className="muted small">{m.feedbackNote}</p>
+          )}
+          <div className={styles.actions}>
+            {progress.step > 0 && (
+              <button type="button" className={styles.quiet} onClick={() => goTo(progress.step - 1)}>
+                {m.back}
+              </button>
+            )}
+            <button type="button" className={styles.main} onClick={forward}>
+              {isLast ? m.finish : m.next}
+            </button>
+            <p role="status">{problem}</p>
+          </div>
+        </section>
+      )}
+
+      <footer className={styles.footer}>
+        <p className="muted small">{cannotSave ? m.cannotSave : m.privacy}</p>
+        <Restart messages={m} onRestart={restart} />
+      </footer>
+    </div>
+  );
+}

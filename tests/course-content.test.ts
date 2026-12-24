@@ -1,0 +1,118 @@
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { test } from "node:test";
+import { glossary } from "../content/glossary.ts";
+import { untranslatedMarker } from "../lib/fallback.ts";
+import { localizeCourse } from "../lib/course/localize.ts";
+import type { ChoiceBlock, Course, Localized } from "../lib/course/types.ts";
+import { validateCourse } from "../lib/course/validate.ts";
+
+const file = new URL("../content/courses/teaching-present-perfect.json", import.meta.url);
+const load = (): Course => JSON.parse(readFileSync(file, "utf8"));
+
+/** Applies one mistake to the real course and returns the reported errors. */
+// eslint-disable-next-line @typescript-eslint/no-explicit-any -- mistakes break the types on purpose
+function errorsAfter(mistake: (course: any) => void): string {
+  const course = load();
+  mistake(course);
+  return validateCourse(course).join("\n");
+}
+
+function texts(value: unknown, path = ""): [string, Localized][] {
+  if (value === null || typeof value !== "object") return [];
+  if ("zh" in value) return [[path, value as Localized]];
+  return Object.entries(value).flatMap(([key, item]) => texts(item, `${path}.${key}`));
+}
+
+test("the published course is valid", () => {
+  assert.deepEqual(validateCourse(load()), []);
+});
+
+test("mistakes are rejected with their location", () => {
+  const cases: [string, Parameters<typeof errorsAfter>[0]][] = [
+    ["title: must have required", (c) => delete c.title],
+    ["units[0].steps[1].blocks[0].options[2].feedback: must have required", (c) => delete c.units[0].steps[1].blocks[0].options[2].feedback],
+    ["units[0].steps[1].blocks[0].prompt.zh: must match", (c) => (c.units[0].steps[1].blocks[0].prompt.zh = " ")],
+    ["units[0].steps[0].blocks[0].figures[0].value: must be string", (c) => (c.units[0].steps[0].blocks[0].figures[0].value = 24)],
+    ["units[0].steps[0].blocks[0]: value of tag", (c) => (c.units[0].steps[0].blocks[0].type = "video")],
+    ["units[0].steps[0].blocks[0].colour: must NOT have additional", (c) => (c.units[0].steps[0].blocks[0].colour = "red")],
+    ["reviewStatus: must be equal to one of", (c) => (c.reviewStatus = "expert-approved")],
+    ["units[0].steps[2].blocks[1].byChoice.choice: no earlier choice", (c) => (c.units[0].steps[2].blocks[1].byChoice.choice = "missing")],
+    ["units[0].steps[2].blocks[1].byChoice.options.unsure: is missing", (c) => delete c.units[0].steps[2].blocks[1].byChoice.options.unsure],
+    ["units[0].steps[1].blocks[1].id: duplicate id", (c) => (c.units[0].steps[1].blocks[1].id = "learned")],
+    ["units[0].closing: an open unit needs", (c) => delete c.units[0].closing],
+    ["units[1].steps: an open unit needs", (c) => (c.units[1].status = "open")],
+    [
+      'units[0].steps[0].blocks[0].type: the player cannot show "transfer"',
+      (c) => (c.units[0].steps[0].blocks[0] = { id: "t", type: "transfer", prompt: { zh: "題目" }, context: { zh: "情境" } }),
+    ],
+  ];
+  for (const [expected, mistake] of cases) {
+    const errors = errorsAfter(mistake);
+    assert.ok(errors.includes(expected), `expected "${expected}", got:\n${errors}`);
+  }
+});
+
+test("block types for later tickets are accepted in units that are not open", () => {
+  const zh = { zh: "文字" };
+  const errors = errorsAfter((c) => {
+    c.units[2].steps = [{ id: "later", title: zh, blocks: [
+      { id: "a", type: "worksheet", title: zh, fields: [{ id: "f", label: zh }] },
+      { id: "b", type: "rubric", title: zh, criteria: [{ id: "k", label: zh, levels: [zh, zh] }] },
+      { id: "c", type: "experiment", title: zh, steps: [zh] },
+      { id: "d", type: "transfer", prompt: zh, context: zh },
+      { id: "e", type: "reference", title: zh, source: zh, licence: zh },
+      { id: "g", type: "knowledge-node", nodeId: "n", title: zh },
+    ] }];
+  });
+  assert.equal(errors, "");
+});
+
+test("a missing English text shows the marked Chinese original", () => {
+  const course = load();
+  delete course.title.en;
+  course.intro.en = " ";
+  const en = localizeCourse(course, "en");
+  assert.equal(en.title, course.title.zh + untranslatedMarker);
+  assert.equal(en.intro, course.intro.zh + untranslatedMarker);
+  assert.equal(localizeCourse(course, "zh").title, course.title.zh);
+});
+
+test("each language stands alone and nothing is untranslated", () => {
+  // `sample` holds English being taught and is not a localized text, so it is not checked here.
+  for (const [path, { zh, en }] of texts(load())) {
+    assert.ok(en?.trim(), `${path}: missing English`);
+    assert.doesNotMatch(zh, /[A-Za-z]{2,}/, `${path}: English in Chinese text`);
+    assert.doesNotMatch(en ?? "", /[\u3000-\u9fff\uff00-\uffef]/, `${path}: Chinese in English text`);
+  }
+});
+
+test("both languages use the same glossary terms", () => {
+  for (const [path, { zh, en }] of texts(load())) {
+    for (const term of glossary) {
+      if (zh.includes(term.zh)) {
+        assert.ok(en?.toLowerCase().includes(term.en), `${path}: "${term.zh}" needs "${term.en}"`);
+      }
+    }
+  }
+});
+
+test("case figures and review status stay as decided in SPEC §5.4", () => {
+  const course = load();
+  const figures = course.units[0].steps.flatMap(({ blocks }) =>
+    blocks.flatMap((block) => (block.type === "case" ? block.figures.map(({ value }) => value) : [])),
+  );
+  assert.deepEqual(figures, ["24/28", "24/28", "32%", "9/28"]);
+  assert.equal(course.reviewStatus, "draft-pilot");
+});
+
+test("every option has its own feedback", () => {
+  const choices = load().units[0].steps.flatMap(({ blocks }) =>
+    blocks.filter((block): block is ChoiceBlock<Localized> => block.type === "choice"),
+  );
+  assert.equal(choices.length, 2);
+  for (const language of ["zh", "en"] as const) {
+    const feedback = choices.flatMap(({ options }) => options.map((option) => option.feedback[language]));
+    assert.equal(new Set(feedback).size, feedback.length);
+  }
+});

@@ -1,0 +1,66 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { PageIntro } from "@/components/PageIntro";
+import { StatusTag } from "@/components/StatusTag";
+import { courses, getCourse } from "@/lib/course/catalog";
+import { getMessages } from "@/lib/i18n";
+import styles from "./course.module.css";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return courses.map(({ id }) => ({ courseId: id }));
+}
+
+type Props = PageProps<"/[locale]/courses/[courseId]">;
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale, courseId } = await params;
+  return { title: getCourse(courseId, locale)?.title };
+}
+
+export default async function CoursePage({ params }: Props) {
+  const { locale, courseId } = await params;
+  const course = getCourse(courseId, locale);
+  if (!course) notFound();
+  const { course: m, common } = getMessages(locale);
+
+  return (
+    <div className="page">
+      <div className="stack">
+        <p className="small">
+          <Link href={`/${locale}/academy`}>{m.backToAcademy}</Link>
+        </p>
+        <PageIntro title={course.title} intro={course.intro} />
+        <p>
+          <StatusTag>{m.reviewStatus[course.reviewStatus]}</StatusTag>
+        </p>
+      </div>
+      <section className="stack" aria-labelledby="units">
+        <h2 id="units">{m.unitsHeading}</h2>
+        <ol className={styles.units}>
+          {course.units.map((unit) => (
+            <li key={unit.id} className={styles.unit}>
+              <span className={styles.label}>{unit.label}</span>
+              <div className={styles.text}>
+                <h3>
+                  {unit.status === "open" ? (
+                    <Link href={`/${locale}/courses/${course.id}/${unit.id}`}>{unit.title}</Link>
+                  ) : (
+                    unit.title
+                  )}
+                </h3>
+                <p>{unit.summary}</p>
+              </div>
+              {unit.status === "coming-soon" && (
+                <StatusTag>{common.status.comingSoon}</StatusTag>
+              )}
+            </li>
+          ))}
+        </ol>
+        <p className="muted small">{m.privacy}</p>
+      </section>
+    </div>
+  );
+}

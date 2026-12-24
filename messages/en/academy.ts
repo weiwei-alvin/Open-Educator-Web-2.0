@@ -5,11 +5,8 @@ export const academy: Translation<typeof source> = {
   title: "Academy",
   intro:
     "Twenty-one disciplines in five domains. This is a knowledge skeleton that shows what the teaching profession is made of, not a fixed order of study.",
-  courseStatus: "The first course is being prepared, and the other disciplines will open over time. For now, this page shows the full structure.",
-  firstCourse: {
-    label: "First course",
-    title: "Teaching the Present Perfect with Backward Design",
-  },
+  courseStatus: "Unit 1 of the first course is ready to take. More units and disciplines will open over time.",
+  firstCourse: { label: "First course" },
   domains: {
     foundations: "Foundations of Education",
     language: "Language Education Specialization",

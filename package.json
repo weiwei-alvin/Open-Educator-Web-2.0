@@ -8,7 +8,8 @@
   },
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "check:content": "node scripts/check-content.ts",
+    "build": "npm run check:content && next build",
     "start": "next start",
     "lint": "eslint",
     "test": "node --test tests/*.test.ts"
@@ -22,6 +23,7 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "ajv": "^8.20.0",
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
     "typescript": "^5"
