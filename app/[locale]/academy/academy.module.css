@@ -1,0 +1,92 @@
+.opening {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-3);
+}
+
+.status {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-2);
+}
+
+.contents {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-5);
+}
+
+.domain {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-2);
+  border-top: 3px double var(--color-line);
+  padding-top: var(--space-3);
+}
+
+/* Numerals and numbers share one narrow column, so names align down the page. */
+.heading,
+.row {
+  display: grid;
+  grid-template-columns: 2.25rem minmax(0, 1fr);
+  column-gap: var(--space-1);
+  align-items: baseline;
+}
+
+.numeral {
+  color: var(--color-text-muted);
+  font-family: var(--font-title);
+  font-size: var(--text-h3);
+}
+
+.row {
+  padding-block: 0.7rem;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.row:last-child {
+  border-bottom: 0;
+}
+
+.number {
+  color: var(--color-text-muted);
+  font-size: var(--text-small);
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.name {
+  font-family: var(--font-title);
+  font-size: var(--text-h3);
+  line-height: 1.5;
+}
+
+.paired {
+  font-family: var(--font-body); /* re-resolved for lang="en" */
+  color: var(--color-text-muted);
+  font-size: var(--text-small);
+  line-height: 1.5;
+}
+
+.row .paired {
+  grid-column: 2;
+}
+
+@media (min-width: 56rem) {
+  .domain {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 9fr);
+    gap: var(--space-4);
+  }
+
+  .list {
+    margin-top: -0.7rem;
+  }
+
+  .row:has(.paired) {
+    grid-template-columns: 2.25rem minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .row .paired {
+    grid-column: 3;
+  }
+}

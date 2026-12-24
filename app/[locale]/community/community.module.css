@@ -1,0 +1,20 @@
+.status { max-width: var(--measure); color: var(--color-status); }
+
+.answers { display: grid; gap: var(--space-4); margin-top: var(--space-4); }
+.answers > div { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-1) var(--space-5); }
+.answers dt { font-family: var(--font-title); font-size: var(--text-h3); font-weight: var(--weight-title); line-height: 1.4; }
+.answers dd { max-width: var(--measure); }
+
+.topics { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); margin-top: var(--space-4); }
+.topics > div { padding-top: var(--space-3); }
+.topics h3 { margin-bottom: var(--space-1); }
+.topics p { max-width: var(--measure); }
+/* Solid rule: how it will begin. Dashed rule: not settled yet. */
+.first { border-top: 2px solid var(--color-status); }
+.later { border-top: 2px dashed var(--color-line); }
+
+@media (min-width: 48rem) {
+  .answers > div { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+  .topics { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 0; }
+  .first { padding-right: var(--space-4); }
+}

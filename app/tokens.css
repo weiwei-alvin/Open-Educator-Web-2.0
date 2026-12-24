@@ -1,0 +1,61 @@
+/* OEW 2.0 palette (2026-12-24 decision: does not continue the 1.0 yellow-green).
+   Three things on a teacher's desk: manuscript paper, blue-black ink, a red pen.
+   Components use the semantic tokens only; no raw hex outside this file. */
+:root {
+  --paper: #fbfcfa;
+  --paper-tint: #eef4ef;
+  --grid-green: #a9c7b3;
+  --grid-green-deep: #3f6b53;
+  --ink: #1b2a41;
+  --ink-deep: #131f31;
+  --ink-soft: #526075;
+  --ink-pale: #cdd6e2;
+  --red-pen: #c4312b;
+
+  --color-bg: var(--paper);
+  --color-bg-quiet: var(--paper-tint);
+  --color-text: var(--ink);
+  --color-text-muted: var(--ink-soft);
+  --color-heading: var(--ink);
+  --color-link: var(--ink);
+  --color-line: var(--grid-green);        /* decorative rules and paper grid */
+  --color-line-strong: var(--ink-soft);   /* control boundaries */
+  --color-status: var(--grid-green-deep);
+
+  --color-panel: var(--ink);              /* the one dark surface */
+  --color-panel-deep: var(--ink-deep);
+  --color-on-panel: var(--paper);
+  --color-on-panel-muted: var(--ink-pale);
+
+  --color-mark: var(--red-pen);           /* correction marks only, never decoration */
+
+  --font-latin: var(--font-latin-title), Georgia, serif;
+  --font-chinese-body: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --font-chinese-title: var(--font-kai), "BiauKai", "DFKai-SB", "Noto Sans TC", serif;
+  --font-body: var(--font-chinese-body);
+  --font-title: var(--font-chinese-title);
+  --weight-title: 400;                    /* the Kai face has one weight */
+
+  --text-small: 0.9375rem;
+  --text-body: 1.0625rem;
+  --text-h3: 1.25rem;
+  --text-h2: clamp(1.5rem, 1.2rem + 1.3vw, 2rem);
+  --text-h1: clamp(2rem, 1.5rem + 2.4vw, 3.25rem);
+
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2.5rem;
+  --space-5: 4rem;
+
+  --container: 72rem;
+  --measure: 40rem;
+  --gutter: clamp(1rem, 4vw, 2.5rem);
+  --target: 44px;
+}
+
+:lang(en) {
+  --font-body: var(--font-latin-body), var(--font-chinese-body);
+  --font-title: var(--font-latin-title), var(--font-chinese-title);
+  --weight-title: 600;
+}

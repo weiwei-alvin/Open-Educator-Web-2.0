@@ -1,0 +1,46 @@
+import type { Metadata, Viewport } from "next";
+import { SiteFooter } from "@/components/SiteFooter";
+import { SiteHeader } from "@/components/SiteHeader";
+import { fontVariables } from "@/lib/fonts";
+import { getMessages } from "@/lib/i18n";
+import { defaultLocale, htmlLang, isLocale, locales } from "@/lib/locale";
+import "../globals.css";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return locales.map((locale) => ({ locale }));
+}
+
+export const viewport: Viewport = { themeColor: "#fbfcfa" };
+
+export async function generateMetadata({ params }: LayoutProps<"/[locale]">): Promise<Metadata> {
+  const { siteName, siteDescription } = getMessages((await params).locale).common;
+  return {
+    title: { default: siteName, template: `%s | ${siteName}` },
+    description: siteDescription,
+  };
+}
+
+export default async function LocaleLayout({ children, params }: LayoutProps<"/[locale]">) {
+  const { locale: segment } = await params;
+  const locale = isLocale(segment) ? segment : defaultLocale;
+  const { common } = getMessages(locale);
+  return (
+    <html lang={htmlLang[locale]} className={fontVariables}>
+      <body>
+        <a className="skip-link" href="#main">
+          {common.skipToContent}
+        </a>
+        <SiteHeader
+          locale={locale}
+          messages={{ siteName: common.siteName, navLabel: common.navLabel, nav: common.nav }}
+        />
+        <main id="main" tabIndex={-1}>
+          {children}
+        </main>
+        <SiteFooter messages={common} />
+      </body>
+    </html>
+  );
+}
