@@ -1,0 +1,31 @@
+import type { Translation } from "@/lib/fallback";
+import type { common as source } from "../zh/common";
+
+export const common: Translation<typeof source> = {
+  siteName: "Open Educator Web",
+  siteDescription: "A professional growth and training space for every educator.",
+  skipToContent: "Skip to main content",
+  navLabel: "Main menu",
+  nav: {
+    home: "Home",
+    academy: "Academy",
+    studio: "Studio",
+    portfolio: "Portfolio",
+    library: "Library",
+    community: "Community",
+    about: "About",
+  },
+  status: {
+    comingSoon: "Coming soon",
+    planned: "Planned",
+  },
+  footer: {
+    mission: "Empowering every educator to become a better educator.",
+    preview: "This site is being built. Anything marked “Coming soon” does not work yet.",
+  },
+  notFound: {
+    title: "We can’t find that page",
+    body: "The address may be mistyped, or the page may have moved.",
+    backHome: "Go to the home page",
+  },
+};

@@ -1,0 +1,64 @@
+.grid,
+.ruled {
+  color: var(--color-heading);
+  font-family: var(--font-title);
+  font-weight: var(--weight-title);
+}
+/* Manuscript paper: five squares a row, with the narrow gutter between rows. */
+.grid {
+  container-type: inline-size;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  row-gap: 0.625rem;
+  max-width: 30rem;
+  border: 1px solid var(--color-line);
+  border-width: 1px 0 1px 1px;
+  padding-block: 0.625rem;
+}
+.grid > span {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border: 1px solid var(--color-line);
+  border-left: 0;
+  font-size: 13cqi;
+  line-height: 1;
+}
+.ruled {
+  --line: 1.5em;
+  max-width: 12em;
+  border-top: 1px solid var(--color-line);
+  background: repeating-linear-gradient(
+    transparent 0 calc(var(--line) - 1px),
+    var(--color-line) calc(var(--line) - 1px) var(--line)
+  );
+  font-size: clamp(2rem, 1.4rem + 2.6vw, 3.25rem);
+  line-height: var(--line);
+}
+.marked { position: relative; }
+.ruled .marked { display: inline-block; line-height: 1; }
+.marked svg {
+  position: absolute;
+  inset: 4%;
+  width: 92%;
+  height: 92%;
+  overflow: visible;
+  pointer-events: none;
+}
+.ruled .marked svg { inset: -12% -10%; width: 120%; height: 130%; }
+.marked path {
+  fill: none;
+  stroke: var(--color-mark);
+  stroke-width: 3.5;
+  stroke-linecap: round;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .marked path {
+    stroke-dasharray: 1;
+    animation: draw 700ms 400ms ease-out backwards;
+  }
+}
+@keyframes draw {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}

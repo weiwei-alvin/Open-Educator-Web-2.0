@@ -1,11 +1,11 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
-最後更新：2026-12-24（小卡）
+最後更新：2026-12-24（Claude，票 01）
 
 ## 目前狀態
 - Repo 建立：2026-12-24，公開，預設分支 main。1.0 repo（Open-Educator-Web）未更動，維持上線備援。
 - `SPEC.md` v0.1 已推上 main（commit d8aa4c5）：Next.js＋Vercel＋Supabase、雙門首頁、21 科五大領域、原生 LMS、逆向設計三單元切片、共同實驗兩週三層、成長檔案私人預設、9 個代理人、Open Agentic Web 互通重驗、雙語中文為主、資料模型與 RLS、分期與驗收標準。
-- 程式碼：尚未開始。Next.js 骨架未建，Supabase 專案未開，Vercel 未綁定。
+- 程式碼：票 01 Next.js 骨架已在分支 `feat/nextjs-skeleton` 完成，2026-12-24 經戴良維核准推上同名遠端分支；待小卡驗收，未合併 main、未開 PR、未部署。Supabase 專案未開，Vercel 未綁定。
 
 ## 已定案（2026-12-24 戴良維裁示）
 - 使命：讓老師得到受教育與培訓的機會；首頁感覺「我可以一起試」；雙門並列（本輪實驗＋我的卡點）。
@@ -15,6 +15,9 @@
 - LMS：原生自建，Moodle 只作參考；第一堂課逆向設計三單元垂直切片，整條路走完；雙語同步、中文為主。
 - 技術：Next.js＋Vercel＋Supabase；未登入 local-first 免註冊。
 - 新 repo 名 Open-Educator-Web-2.0；賽後接管時再評估改名互換。
+
+- 視覺（戴良維，票 01 執行中裁示）：2.0 配色不必延續 1.0 黃綠色票，以有質感為準。Claude 採用「稿紙、藍黑墨水、紅筆」：冷白紙面、淡綠格線、藍黑文字與深色面，紅色只用於批改記號。SPEC §10「沿用 1.0 黃綠色票」尚未改寫，待戴良維或小卡更新。
+- 語言（戴良維，2026-12-24 票 01 期間裁示）：兩種語言各自獨立。中文頁只用中文、英文頁只用英文，頁面上不並列對照；中文頁只保留專有名稱 Open Educator Web、Open Stack、AI。AGENTS.md「術語中英對照」與 SPEC §5.4「術語保留英文對照」、§8.2 的 planned 標示字樣尚未配合改寫，票 02 課程內容動工前需先更新。
 
 ## 未定事項（SPEC §13）
 能力架構版本（78 項五級 vs 15 領域）、網域與 1.0 下線時機、提醒管道、投票轉換判準、商業模式與成本上限、語音反思隱私、授課代理人模型來源。
@@ -32,3 +35,23 @@
 
 ## 紀錄
 - 2026-12-24：repo 建立；SPEC.md v0.1 推上 main（d8aa4c5）；AGENTS.md 與本檔建立。
+- 2026-12-24（Claude）：票 01 Next.js 骨架，分支 `feat/nextjs-skeleton`。
+  - 做了什麼：`/zh`、`/en` 雙語路由，根路徑導向 `/zh`，切換語言停留同頁；雙門首頁；七區頁面殼；21 科五大領域；18 個代理人名冊（全部標 planned）；i18n 字典與缺譯 fallback；CSS variables 色票；`.env.example`；README 啟動說明。
+  - 驗證層級：只到本機（Windows、Node 24.19、Chrome）。`npm run build`、`npm run lint`、`npm test` 通過；正式建置版逐頁自動檢查通過（14 頁、1280／390／320px）。未做：CI、部署、實機手機、Safari／Firefox、真人試用、獨立驗收。
+  - 未完成：診斷、課程、登入、書庫連線與代理人皆未實作，頁面已標示。
+  - 待裁示：
+    1. 派工單 WORK-ORDER-01 不在 repo，本次依使用者訊息內的規格執行。
+    2. SPEC §3 的 Pathway 與 Assessment 不在票 01 的七區內，未建頁。
+    3. SPEC §8.1 與 §8.2 的舊編號 5、6 重複，名冊採 A／B／I 編號。
+    4. SPEC §8.2 規定只有成長夥伴直接面對老師，但教學導師「住在課程裡實際教學」，兩者關係需釐清（影響票 03）。
+    5. SPEC §3 把成長檔案標為需登入，§2、§14-4 則承諾未登入可用本機資料。頁面未提登入。
+  - 下一步：小卡驗收票 01；通過後由戴良維決定合併，再開始票 02。
+- 2026-12-24（Claude）：票 01 小卡驗收為有條件通過，修正兩項，同一分支。
+  - Academy 第 11 科「課程設計」底下標示第一堂課「如何教現在完成式」（Teaching the Present Perfect with Backward Design）即將開放；頁首改為「第一堂課準備中，其餘學科陸續開放」，中英同步。
+  - `package.json` 加上 `engines.node` `>=22.18`，與 README 一致（`package-lock.json` 同步）。
+  - 驗證（本機）：`npm run lint`、`npm test`（2 項）、`npm run build` 通過；`/zh/academy`、`/en/academy` 皆看得到第一堂課標示；全站自動檢查 358 項通過。
+  - 下一步：小卡複驗；戴良維核准後才合併 main。
+- 2026-12-24（Claude）：依裁示分開兩種語言，同一分支。
+  - 中文頁移除學科、領域、第一堂課的英文對照，以及代理人英文代號；「規劃中（planned）」改為「規劃中」。英文頁內容不變。
+  - 新增 `tests/languages.test.ts`：中文字典混入英文、英文字典混入中文、英文缺譯，任一項都會讓 `npm test` 失敗。
+  - 驗證（本機）：`npm run lint`、`npm test`（5 項）、`npm run build` 通過；全站自動檢查 360 項通過；14 頁逐頁掃描，除語言切換連結外沒有另一種語言。

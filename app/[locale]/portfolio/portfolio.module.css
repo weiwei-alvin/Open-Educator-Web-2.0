@@ -1,0 +1,49 @@
+.status { max-width: var(--measure); color: var(--color-status); }
+
+.privacy, .split { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3) var(--space-5); }
+.split { align-items: start; }
+.privacy { padding-block: var(--space-4); border-block: 1px solid var(--color-line); }
+
+/* One vertical rule, with a small manuscript square at each layer. */
+.timeline { margin-left: 0.4375rem; border-left: 1px solid var(--color-line); }
+.timeline li { position: relative; padding: 0 0 var(--space-4) var(--space-3); max-width: var(--measure); }
+.timeline li:last-child { padding-bottom: 0; }
+.timeline li::before {
+  content: "";
+  position: absolute;
+  top: 0.4rem;
+  left: -0.5rem;
+  width: 0.9375rem;
+  height: 0.9375rem;
+  border: 1px solid var(--color-status);
+  background: var(--color-bg);
+}
+.timeline h3 { margin-bottom: var(--space-1); }
+
+/* Each question sits above blank ruled lines, like an unused page. */
+.prompts {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+.prompts li {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  font-family: var(--font-title);
+  font-size: var(--text-h3);
+  font-weight: var(--weight-title);
+  line-height: 1.4;
+}
+.prompts li::after {
+  content: "";
+  height: 2.5rem;
+  margin-top: auto;
+  border-block: 1px solid var(--color-line);
+}
+
+@media (min-width: 48rem) {
+  .privacy, .split { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+  .prompts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
