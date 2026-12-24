@@ -6,3 +6,6 @@ export const domains = [
   { key: "practice", numeral: "Ⅳ", disciplines: ["16", "17", "18"] },
   { key: "profession", numeral: "Ⅴ", disciplines: ["19", "20", "21"] },
 ] as const;
+
+/** SPEC §5.4: the first course belongs to discipline 11. */
+export const firstCourseDiscipline = "11";

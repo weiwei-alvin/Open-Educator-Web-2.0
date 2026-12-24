@@ -45,3 +45,8 @@
     4. SPEC §8.2 規定只有成長夥伴直接面對老師，但教學導師「住在課程裡實際教學」，兩者關係需釐清（影響票 03）。
     5. SPEC §3 把成長檔案標為需登入，§2、§14-4 則承諾未登入可用本機資料。頁面未提登入。
   - 下一步：小卡驗收票 01；通過後由戴良維決定合併，再開始票 02。
+- 2026-12-24（Claude）：票 01 小卡驗收為有條件通過，修正兩項，同一分支。
+  - Academy 第 11 科「課程設計」底下標示第一堂課「如何教現在完成式」（Teaching the Present Perfect with Backward Design）即將開放；頁首改為「第一堂課準備中，其餘學科陸續開放」，中英同步。
+  - `package.json` 加上 `engines.node` `>=22.18`，與 README 一致（`package-lock.json` 同步）。
+  - 驗證（本機）：`npm run lint`、`npm test`（2 項）、`npm run build` 通過；`/zh/academy`、`/en/academy` 皆看得到第一堂課標示；全站自動檢查 358 項通過。
+  - 下一步：小卡複驗；戴良維核准後才合併 main。

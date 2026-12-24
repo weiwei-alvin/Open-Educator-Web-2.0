@@ -68,8 +68,24 @@
   line-height: 1.5;
 }
 
-.row .paired {
+.row > .paired {
   grid-column: 2;
+}
+
+.course {
+  grid-column: 2 / -1;
+  display: grid;
+  justify-items: start;
+  gap: var(--space-1);
+  margin-top: var(--space-1);
+  padding: var(--space-2);
+  background: var(--color-bg-quiet);
+}
+
+.courseLabel {
+  display: block;
+  color: var(--color-text-muted);
+  font-size: var(--text-small);
 }
 
 @media (min-width: 56rem) {
@@ -86,7 +102,7 @@
     grid-template-columns: 2.25rem minmax(0, 1fr) minmax(0, 1fr);
   }
 
-  .row .paired {
+  .row > .paired {
     grid-column: 3;
   }
 }

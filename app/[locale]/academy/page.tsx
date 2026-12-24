@@ -3,7 +3,7 @@ import { PageIntro } from "@/components/PageIntro";
 import { StatusTag } from "@/components/StatusTag";
 import { getMessages } from "@/lib/i18n";
 import styles from "./academy.module.css";
-import { domains } from "./structure";
+import { domains, firstCourseDiscipline } from "./structure";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/academy">): Promise<Metadata> {
   return { title: getMessages((await params).locale).academy.title };
@@ -50,6 +50,20 @@ export default async function AcademyPage({ params }: PageProps<"/[locale]/acade
                     <span className={styles.paired} lang="en">
                       {paired.disciplines[number]}
                     </span>
+                  )}
+                  {number === firstCourseDiscipline && (
+                    <div className={styles.course}>
+                      <p>
+                        <span className={styles.courseLabel}>{m.firstCourse.label}</span>
+                        <span className={styles.name}>{m.firstCourse.title}</span>
+                      </p>
+                      {paired && (
+                        <p className={styles.paired} lang="en">
+                          {paired.firstCourse.title}
+                        </p>
+                      )}
+                      <StatusTag>{common.status.comingSoon}</StatusTag>
+                    </div>
                   )}
                 </li>
               ))}
