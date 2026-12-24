@@ -1,6 +1,6 @@
 # Open Educator Web 2.0 — 產品與技術規格
 
-版本：0.4（2026-12-24，§13-3 提醒管道裁示；§13 剩 4–7 未定）
+版本：0.5（2026-12-24，修三處不一致：視覺方向、成長檔案登入、導師與成長夥伴分工）
 狀態：草案，待戴良維審定
 技術組合（已裁示）：Next.js（App Router）＋ Vercel ＋ Supabase（Auth／Postgres／Storage／RLS）
 
@@ -66,7 +66,7 @@ LMS 是上述區域共用的底層服務，不另設獨立 LMS 頁面。
 /[locale]/courses/[courseId]  課程播放器
 /[locale]/studio              共同實驗列表與本輪頁
 /[locale]/studio/[roundId]
-/[locale]/portfolio           成長檔案（登入）
+/[locale]/portfolio           成長檔案（未登入本機可用；登入後同步，見 §2、§7）
 /[locale]/library             Open Stack 入口與同意流程
 /[locale]/community           同儕回報與提案
 /[locale]/about               願景、代理人、互通證明（評審向內容放這裡，不上首頁）
@@ -164,7 +164,7 @@ My Learning 首頁呈現：上次停留位置（一鍵續學）、進行中課�
 
 OEW 主站：
 
-1. 成長夥伴 growth_companion——唯一直接面對老師的入口，負責對話與調度。
+1. 成長夥伴 growth_companion——站內總入口，負責對話與調度（課程內由教學導師、Studio 由教學設計顧問直接陪伴，見 §8.2）。
 2. 卡點診斷員 challenge_diagnoser——卡點整理成 2–3 個可驗證假設（附支持／反證／缺的資料）。
 3. 學習路徑設計師 learning_path_designer——三卡學習地圖與課堂小實驗設計。
 4. 反思夥伴 reflection_partner——比較實踐前後證據，陪老師決定保留／調整／停止。
@@ -176,7 +176,7 @@ Open Stack 開放書庫（peer，獨立站）：
 
 ### 8.2 新增代理人（分階段，共 18 個邏輯角色）
 
-採納外部建議並依參賽時程分期。18 個是邏輯角色、不是 18 個獨立 LLM 實例：共用模型與執行環境，按任務載入角色指令、工具與必要資料；部分角色以規則與程式運作即可。成長夥伴維持唯一直接面對老師的對話入口，其餘在背景協作。
+採納外部建議並依參賽時程分期。18 個是邏輯角色、不是 18 個獨立 LLM 實例：共用模型與執行環境，按任務載入角色指令、工具與必要資料；部分角色以規則與程式運作即可。成長夥伴是站內總入口（首頁對話、卡點診斷調度、跨區導引）；教學導師在課程內直接陪老師學習，教學設計顧問在 Studio 直接陪改作品——兩者是「在工作現場陪伴」的例外，其餘代理人在背景協作，不另開對話入口。老師在任一時刻只面對一位代理人，交接由成長夥伴說明。
 
 P0（線上學院核心，Phase 0–1 建置）：
 
@@ -228,7 +228,7 @@ Phase 0 實作範圍（黑客松）：教學導師完整進課程；進度管理
 
 ## 10. 技術架構
 
-- 前端：Next.js App Router＋TypeScript＋React Server Components；課程播放器、互動元件、工作表為 Client Components。樣式沿用 1.0 已定案的黃綠色票與白話原則（首頁只放給老師看的，工程證明放 About），設計系統另立文件。
+- 前端：Next.js App Router＋TypeScript＋React Server Components；課程播放器、互動元件、工作表為 Client Components。視覺方向（2026-12-24 票 01 執行中裁示，不延續 1.0 黃綠色票）：「稿紙、藍黑墨水、紅筆」——冷白紙面、淡綠格線、藍黑文字與深色面，紅色只用於批改記號；以有質感為準。白話原則不變（首頁只放給老師看的，工程證明放 About）。設計 token 以 repo `app/tokens.css` 為準，元件只用語意 token。
 - 部署：Vercel（Production／Preview 分離；Preview 給驗收，Production 發布須經核准）。
 - 後端：Supabase Auth（Email／Google 登入）、Postgres、Storage（教案匯出、附件）、RLS 全表啟用。
 - API：Next.js Route Handlers 為 BFF；瀏覽器不直連 service role；所有寫入經伺服器驗證身分與權限。
