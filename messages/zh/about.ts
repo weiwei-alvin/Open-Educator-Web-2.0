@@ -39,7 +39,7 @@ export const about = {
     status: "在 2.0 新網站，十八個角色都還沒有上線。以下寫的是每個角色預定負責的工作。",
     groups: {
       oew: {
-        heading: "OEW 主站",
+        heading: "本站",
         note: "A01 到 A04 在 1.0 網站已經有了，在新網站仍在規劃中。",
       },
       openStack: {

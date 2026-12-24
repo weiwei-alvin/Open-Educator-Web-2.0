@@ -4,7 +4,7 @@ Open Educator Web 2.0 — Next.js + Vercel + Supabase. A professional growth and
 
 ## 目前狀態
 
-票 01：雙語網站骨架。課程、診斷、登入、書庫連線與代理人都還沒有實作，頁面上標示「即將開放」或「規劃中（planned）」。產品規格見 `SPEC.md`，進度見 `PROGRESS.md`。
+票 01：雙語網站骨架。課程、診斷、登入、書庫連線與代理人都還沒有實作，頁面上標示「即將開放」或「規劃中」。產品規格見 `SPEC.md`，進度見 `PROGRESS.md`。
 
 ## 啟動
 
@@ -37,3 +37,4 @@ npm run dev      # http://localhost:3000 ，會導向 /zh
 1. 先改 `messages/zh/<區域>.ts`。
 2. 同步改 `messages/en/<區域>.ts`。
 3. 元件從 `getMessages(locale)` 取字，不在 TSX 寫死文字。
+4. 中文頁只用中文、英文頁只用英文，不並列對照。中文頁只有專有名稱可用英文（`Open Educator Web`、`Open Stack`、`AI`），由 `npm test` 檢查。

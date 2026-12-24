@@ -10,10 +10,7 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/academy"
 }
 
 export default async function AcademyPage({ params }: PageProps<"/[locale]/academy">) {
-  const { locale } = await params;
-  const { academy: m, common } = getMessages(locale);
-  // Chinese pages pair each term with its English name; English pages stand alone.
-  const paired = locale === "en" ? null : getMessages("en").academy;
+  const { academy: m, common } = getMessages((await params).locale);
 
   return (
     <div className="page">
@@ -34,11 +31,6 @@ export default async function AcademyPage({ params }: PageProps<"/[locale]/acade
               </span>
               <div>
                 <h2 id={`domain-${key}`}>{m.domains[key]}</h2>
-                {paired && (
-                  <p className={styles.paired} lang="en">
-                    {paired.domains[key]}
-                  </p>
-                )}
               </div>
             </div>
             <ol className={styles.list}>
@@ -46,22 +38,12 @@ export default async function AcademyPage({ params }: PageProps<"/[locale]/acade
                 <li key={number} className={styles.row}>
                   <span className={styles.number}>{number}</span>
                   <span className={styles.name}>{m.disciplines[number]}</span>
-                  {paired && (
-                    <span className={styles.paired} lang="en">
-                      {paired.disciplines[number]}
-                    </span>
-                  )}
                   {number === firstCourseDiscipline && (
                     <div className={styles.course}>
                       <p>
                         <span className={styles.courseLabel}>{m.firstCourse.label}</span>
                         <span className={styles.name}>{m.firstCourse.title}</span>
                       </p>
-                      {paired && (
-                        <p className={styles.paired} lang="en">
-                          {paired.firstCourse.title}
-                        </p>
-                      )}
                       <StatusTag>{common.status.comingSoon}</StatusTag>
                     </div>
                   )}

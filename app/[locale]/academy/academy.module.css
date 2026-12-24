@@ -61,19 +61,8 @@
   line-height: 1.5;
 }
 
-.paired {
-  font-family: var(--font-body); /* re-resolved for lang="en" */
-  color: var(--color-text-muted);
-  font-size: var(--text-small);
-  line-height: 1.5;
-}
-
-.row > .paired {
+.row > .course {
   grid-column: 2;
-}
-
-.course {
-  grid-column: 2 / -1;
   display: grid;
   justify-items: start;
   gap: var(--space-1);
@@ -96,13 +85,5 @@
 
   .list {
     margin-top: -0.7rem;
-  }
-
-  .row:has(.paired) {
-    grid-template-columns: 2.25rem minmax(0, 1fr) minmax(0, 1fr);
-  }
-
-  .row > .paired {
-    grid-column: 3;
   }
 }

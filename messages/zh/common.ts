@@ -14,7 +14,7 @@ export const common = {
   },
   status: {
     comingSoon: "即將開放",
-    planned: "規劃中（planned）",
+    planned: "規劃中",
   },
   footer: {
     mission: "讓每一位老師，都有機會成為更好的老師。",

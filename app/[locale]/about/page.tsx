@@ -10,7 +10,8 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/about">)
 }
 
 export default async function AboutPage({ params }: PageProps<"/[locale]/about">) {
-  const { about: m, common } = getMessages((await params).locale);
+  const { locale } = await params;
+  const { about: m, common } = getMessages(locale);
 
   return (
     <div className="page">
@@ -76,9 +77,12 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
                   <dt className={styles.identity}>
                     <span className={styles.code}>{code}</span>{" "}
                     <span className={styles.term}>{m.roster.roles[code].name}</span>{" "}
-                    <span className={styles.id} lang="en" translate="no">
-                      {id}
-                    </span>
+                    {/* The agent identifiers are English, so only the English page shows them. */}
+                    {locale === "en" && (
+                      <span className={styles.id} translate="no">
+                        {id}
+                      </span>
+                    )}
                   </dt>
                   <dd>{m.roster.roles[code].does}</dd>
                   <dd className={styles.status}>
