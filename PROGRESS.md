@@ -1,7 +1,16 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
-最後更新：2026-12-24（Claude，票 01）
+最後更新：2026-12-26（小卡，SPEC v0.6 審定與票務調整）
 
+## 目前狀態（2026-12-26）
+- SPEC v0.6 已由戴良維審定，取代 v0.5：微課程 agent 可被其他人的 AI 經同意邀請合作、培訓走到老師卡住處、網站是回來受培訓的家；Open Stack 更正為小卡提案、降可選展示（peer 非比賽門檻）；站內門二與外部邀請統一流程、三卡降摘要；公開 network 只發布成長夥伴、卡點診斷員、教學導師三個 agent；模型 DeepSeek V4.1 Flash :1017 經 Cloudflare Worker 預設模式，每月 US$20 硬上限。
+- 預設模式 spike（Claude，2026-12-26）五項完成：跨網域載入／委派／site action、Worker 限流熔斷、模型比較（DeepSeek 多層欄位 30/30）、參考 runtime 行為、官方 check_site 本機 PASS。證據與未驗證清單見 SPEC 附錄 A；公開 HTTPS 重跑前不得宣稱官方檢查通過。
+- 票務依 v0.6 調整：新增票 19（微課程 network 與 runtime）、票 20（示範呼叫端與交回）；票 07 拆為 Open Stack 可選展示；票 05 拆兩步；票 06 改站內微課程入口；票 11 前置移除 07。關鍵路徑：02→19；02→04→05 第一步→08；到齊後→20→11→12。
+- 票 01 已合併 main（PR #1，642205b）。票 02 分支 feat/course-tracer-unit1 完成（f930087），待小卡獨立驗收，未合併、未部署。Vercel 未綁定、Supabase 未建立（2026-12-25 查證）。
+- 下一步：小卡獨立驗收票 02；票 19 正式開工（部署與使用 Ollama key 前須戴良維核准）。
+
+---
+## 歷史紀錄（2026-12-24）
 ## 目前狀態
 - Repo 建立：2026-12-24，公開，預設分支 main。1.0 repo（Open-Educator-Web）未更動，維持上線備援。
 - `SPEC.md` v0.1 已推上 main（commit d8aa4c5）：Next.js＋Vercel＋Supabase、雙門首頁、21 科五大領域、原生 LMS、逆向設計三單元切片、共同實驗兩週三層、成長檔案私人預設、9 個代理人、Open Agentic Web 互通重驗、雙語中文為主、資料模型與 RLS、分期與驗收標準。
