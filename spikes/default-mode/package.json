@@ -1,0 +1,13 @@
+{
+  "name": "oew-default-mode-spike",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "test": "node --test tests/ledger.test.mjs",
+    "test:worker": "node tests/worker.e2e.mjs",
+    "test:browser": "node tests/browser.e2e.mjs",
+    "bench": "node bench/bench.mjs"
+  },
+  "devDependencies": { "playwright-core": "*", "wrangler": "^4.177.0" }
+}
