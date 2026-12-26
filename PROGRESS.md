@@ -55,3 +55,8 @@
   - 中文頁移除學科、領域、第一堂課的英文對照，以及代理人英文代號；「規劃中（planned）」改為「規劃中」。英文頁內容不變。
   - 新增 `tests/languages.test.ts`：中文字典混入英文、英文字典混入中文、英文缺譯，任一項都會讓 `npm test` 失敗。
   - 驗證（本機）：`npm run lint`、`npm test`（5 項）、`npm run build` 通過；全站自動檢查 360 項通過；14 頁逐頁掃描，除語言切換連結外沒有另一種語言。
+- 2026-12-26（Claude）：預設模式 spike，分支 `spike/default-mode`，2026-12-26 經戴良維核准 push 並開草稿 PR；未合併、未部署。
+  - 做了什麼：`spikes/default-mode/` 收錄 Worker、兩個測試網站、測試、模型實測的原始結果與 `REPORT.md`，給票 19 參考，不是票 19 的實作。
+  - 依戴良維裁示：模型鎖 `deepseek-v4.1-flash:1017`；每 session US$0.05；每 IP 每天 10 個 session。創辦人故事由 OEW 頁面呈現，不用跨站 `get_story`。
+  - 驗證層級：只到本機。帳本 10、Worker 18、瀏覽器 9、runtime 19 項通過（假模型）；真模型實測與官方 `check_site.mjs` PASS 是在改上限之前跑的。
+  - 未完成：schema 檢查與重試、三個 agent、公開 HTTPS、獨立驗收，都屬票 19。

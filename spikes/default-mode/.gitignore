@@ -1,0 +1,7 @@
+node_modules/
+build/
+results/
+shots/
+.wrangler/
+.env*
+.dev.vars*
