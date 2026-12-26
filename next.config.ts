@@ -3,6 +3,29 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   // AGENTS.md is the team's own rulebook; `next dev` must not write into it.
   agentRules: false,
+  // Public agent files, readable by other sites (Open Agentic Web profile §3.2).
+  async headers() {
+    const open = [{ key: "Access-Control-Allow-Origin", value: "*" }];
+    return [
+      ...[
+        "/agent-manifest.json",
+        "/links.json",
+        "/agent-mcp.json",
+        "/oew_micro_course.network.json",
+        "/invite/:file*",
+        "/.well-known/:file(nsdeploy.*)",
+      ].map((source) => ({ source, headers: open })),
+      {
+        source: "/runtime/sandbox-worker.js",
+        headers: [
+          {
+            key: "Content-Security-Policy",
+            value: "default-src 'none'; script-src blob:; connect-src 'none'; worker-src 'none'",
+          },
+        ],
+      },
+    ];
+  },
   async redirects() {
     return [{ source: "/", destination: "/zh", permanent: false }];
   },

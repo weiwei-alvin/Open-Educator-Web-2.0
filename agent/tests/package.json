@@ -1,0 +1,8 @@
+{
+  "name": "oew-agent-e2e",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": { "test:worker": "node worker.e2e.mjs", "test:flow": "node flow.e2e.mjs" },
+  "devDependencies": { "playwright-core": "^1.60.0", "wrangler": "^4.177.0" }
+}

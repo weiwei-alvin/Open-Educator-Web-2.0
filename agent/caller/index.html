@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>示範：老師自己的 AI</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="agent/chat.css">
+<style>
+:root { --chat-bg: #fff; --chat-quiet: #f1f2f4; --chat-text: #22252b; --chat-muted: #5b616c; --chat-border: #5b616c; --chat-line: #d4d7dc; }
+body { margin: 0; background: var(--chat-bg); color: var(--chat-text); font: 1.0625rem/1.7 "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif; }
+main { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem; max-width: 44rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+h1 { margin: 0; font-size: 1.75rem; line-height: 1.3; }
+p { margin: 0; }
+nav { justify-self: end; }
+a { color: inherit; text-underline-offset: 0.2em; }
+:focus-visible { outline: 3px solid #1b5fc1; outline-offset: 2px; }
+</style>
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<main>
+<nav><a id="language" href="?lang=en" lang="en">English</a></nav>
+<h1 id="title">示範：老師自己的 AI</h1>
+<p id="intro">這一頁代表老師平常用的 AI 助理，是 OEW 自己做的示範，不是合作夥伴的產品。它和 OEW 放在不同的網域，經你同意後才邀請 OEW 的 agent 進來。</p>
+<noscript><p>這個示範需要 JavaScript。This demo needs JavaScript.</p></noscript>
+<div id="chat"></div>
+</main>
+</body>
+</html>

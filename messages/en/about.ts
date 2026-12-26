@@ -42,11 +42,12 @@ export const about: Translation<typeof source> = {
     contact:
       "Only the growth companion talks with teachers directly. The others help in the background. Teaching judgments, and whether to share anything, are always the teacher’s to decide.",
     status:
-      "None of the eighteen is running on the new 2.0 site yet. The list below describes the job planned for each one.",
+      "Only the growth companion, the challenge diagnoser and the learning tutor can be tried so far. Roles marked “Planned” are not running yet, and the list describes the job intended for them.",
+    tryIt: "Try it in “I’m stuck in class”",
     groups: {
       oew: {
         heading: "OEW main site",
-        note: "A01 to A04 exist on the 1.0 site. On the new site they are still planned.",
+        note: "A01 to A04 exist on the 1.0 site. The new site opens three roles first, and the rest are still planned.",
       },
       openStack: {
         heading: "Open Stack library",

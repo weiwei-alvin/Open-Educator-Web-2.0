@@ -1,0 +1,31 @@
+/* 顏色與字體用 --chat-*，由放它的頁面決定。 */
+.oew-chat { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; max-width: 44rem; }
+.oew-log { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+.oew-log:empty, .oew-status:empty { display: none; }
+.oew-chat p, .oew-chat h3, .oew-chat h4, .oew-chat dl, .oew-chat dd, .oew-chat blockquote, .oew-dialog p, .oew-dialog h3 { margin: 0; }
+.oew-who { color: var(--chat-muted); font-size: 0.9375rem; }
+.oew-text, .oew-request { white-space: pre-wrap; overflow-wrap: anywhere; }
+.oew-teacher { padding: 0.75rem 1rem; background: var(--chat-quiet); }
+.oew-card { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.75rem; padding: 1.25rem; border: 1px solid var(--chat-border); background: var(--chat-bg); }
+.oew-card h3 { font-size: 1.25rem; }
+.oew-card h4 { font-size: 1rem; }
+.oew-request { padding: 0.75rem 1rem; background: var(--chat-quiet); }
+.oew-notice, .oew-answer { font-weight: 700; }
+.oew-mode, .oew-note { color: var(--chat-muted); font-size: 0.9375rem; }
+.oew-hypothesis { display: grid; gap: 0.5rem; padding-block: 0.75rem; border-top: 1px solid var(--chat-line); }
+.oew-hypothesis label { display: flex; gap: 0.75rem; align-items: baseline; min-height: 44px; font-weight: 700; cursor: pointer; }
+.oew-hypothesis input { flex: none; width: 1.125rem; height: 1.125rem; accent-color: var(--chat-text); }
+.oew-hypothesis dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 0.25rem 1rem; padding-left: 1.875rem; }
+.oew-hypothesis dt { color: var(--chat-muted); }
+@media (max-width: 30rem) { .oew-hypothesis dl { grid-template-columns: minmax(0, 1fr); padding-left: 0; } }
+.oew-form { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.75rem; }
+.oew-form[hidden] { display: none; }
+.oew-form > label { font-weight: 700; }
+.oew-chat textarea { box-sizing: border-box; width: 100%; padding: 0.75rem 1rem; border: 1px solid var(--chat-border); border-radius: 2px; background: var(--chat-bg); color: inherit; font: inherit; resize: vertical; }
+.oew-chat button, .oew-dialog button { justify-self: start; min-height: 44px; padding: 0.5rem 1.5rem; border: 1px solid var(--chat-text); border-radius: 2px; background: var(--chat-text); color: var(--chat-bg); font: inherit; font-weight: 700; cursor: pointer; }
+.oew-chat button.oew-quiet, .oew-dialog button.oew-quiet { background: var(--chat-bg); color: var(--chat-text); }
+.oew-chat button:disabled { opacity: 0.55; cursor: default; }
+.oew-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.oew-dialog { width: min(32rem, calc(100vw - 2rem)); padding: 1.5rem; border: 1px solid var(--chat-border); background: var(--chat-bg); color: var(--chat-text); }
+.oew-dialog[open] { display: grid; gap: 1rem; }
+.oew-dialog::backdrop { background: rgb(19 31 49 / 0.45); }

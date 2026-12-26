@@ -66,3 +66,10 @@
     4. 中文頁保留兩句英文例句，因為那是老師要教的語言；例句由 Claude 撰寫，待審查。
   - 未完成：單元二、三（票 03、04）、狀態機與成長檔案（票 05）。
   - 下一步：小卡驗收票 02。
+- 2026-12-26（Claude）：票 19 微課程 agent network，本機分支 `feat/micro-course-network`，建立在 `feat/course-tracer-unit1`（票 02）之上，因為流程要打開單元一。未推送、未部署。
+  - 做了什麼：三個 agent（成長夥伴、卡點診斷員、教學導師）的 network、manifest 與 CORS；`/zh/micro-course`、`/en/micro-course`；預設模式 Worker（`workers/default-mode/`）；示範呼叫端（`agent/caller/`）。官方 runtime 原樣放在 `agent/vendor/agentic-web/`，沒有改動。
+  - 假設的格式檢查放在 Worker：失敗重試一次，再失敗改用固定規則模式，並在畫面上明說。
+  - 創辦人故事選「OEW 頁面顯示」，不分享 `get_story`；故事頁面屬於票 20，這裡沒有做。
+  - `/invite/agent-manifest.json` 給其他網站的 AI 邀請用，和根目錄那份用同一份 network，但不列 actions。原因：manifest 只要列了 actions，呼叫端就會載入 bridge；bridge 壞掉時整個邀請會卡住。
+  - 同意卡顯示完整送出內容，一段對話只邀請一次。示範呼叫端自己的 AI 也用 OEW 的 Worker，所以邀請之前的對話就會經過 Worker，頁面上有寫。
+  - 驗證層級：只到本機、假模型、Chrome。`npm run build`、`npm run lint`（0 錯誤、2 警告）、`npm test` 31 項、Worker 23 項、流程 22 項通過；官方 `check_site.mjs`（2775370）以 `--local-site` 執行結果 PASS。未做：真的模型跑這份三 agent network、公開 HTTPS、公開網址的官方檢查、部署後的紀錄檢查、Safari／Firefox、實機手機、獨立驗收。

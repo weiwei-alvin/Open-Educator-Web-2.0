@@ -1,3 +1,6 @@
+/** The three agents in the public network (agent/oew/oew_micro_course.hocon). The rest are planned. */
+export const available: readonly string[] = ["A01", "A02", "A05"];
+
 /** SPEC §8.2 complete roster. Names and descriptions live in each language's messages/about.ts. */
 export const roster = [
   {
