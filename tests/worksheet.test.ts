@@ -2,11 +2,11 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { localizeCourse } from "../lib/course/localize.ts";
-import { emptyProgress } from "../lib/course/progress.ts";
 import { worksheetOf } from "../lib/course/types.ts";
 import { checkSheet } from "../lib/portfolio/checks.ts";
 import { planMarkdown, portfolioJson, portfolioMarkdown } from "../lib/portfolio/export.ts";
 import { currentRecord, emptyPortfolio, fromDifficulty, savePlan, sheetFields, startRecord, type Sheet, type SheetField } from "../lib/portfolio/record.ts";
+import { startPractice } from "../lib/portfolio/practice.ts";
 import { findResume } from "../lib/portfolio/resume.ts";
 import { examplesOf, planNow } from "../lib/portfolio/worksheet.ts";
 import { worksheet as zhText } from "../messages/zh/worksheet.ts";
@@ -92,14 +92,25 @@ test("the portfolio files hold every record and the course progress", () => {
 });
 
 test("a returning teacher is asked about the right thing", () => {
-  const finished = { ...emptyProgress, finished: true };
-  const ask = (...args: Parameters<typeof findResume>) => findResume(...args)?.ask ?? null;
-  assert.equal(ask(emptyPortfolio, emptyProgress, zh), null);
-  assert.equal(ask(emptyPortfolio, { ...emptyProgress, reached: 2 }, zh), "unit");
-  assert.equal(ask(emptyPortfolio, finished, zh), "sheet");
+  const today = "2027-01-05";
+  const mark = (id: string, started: boolean, finished: boolean) => ({ id, started, finished });
+  const fresh1 = [mark("unit-1", false, false)];
+  const done1 = [mark("unit-1", true, true)];
+  const ask = (portfolio: typeof saved, units = done1, at = today) => findResume(portfolio, units, zh, at)?.ask ?? null;
+  assert.equal(ask(emptyPortfolio, fresh1), null);
+  assert.equal(ask(emptyPortfolio, [mark("unit-1", true, false)]), "unit");
+  assert.equal(ask(emptyPortfolio), "sheet");
   const fresh = startRecord(emptyPortfolio, { language: "zh", difficulty: "卡住" });
-  assert.equal(ask(fresh, emptyProgress, zh), "unit");
-  assert.deepEqual({ ...findResume(fresh, finished, zh), record: 0 }, { ask: "sheet", record: 0, missing: "next_step" });
-  assert.equal(ask(saved, emptyProgress, zh), "compare");
-  assert.equal(ask({ ...saved, current: null }, emptyProgress, zh), "compare");
+  assert.equal(ask(fresh, fresh1), "unit");
+  assert.deepEqual({ ...findResume(fresh, done1, zh, today), record: 0 }, { ask: "sheet", record: 0, missing: "next_step" });
+  assert.equal(ask(saved, fresh1), "unit");
+  assert.equal(ask(saved), "schedule");
+  assert.equal(ask({ ...saved, current: null }), "schedule");
+  const waiting = startPractice(saved, saved.current!, done1, "2027-01-05");
+  assert.equal(ask(waiting, done1, "2027-01-04"), "wait");
+  assert.equal(ask(waiting), "compare");
+  // Opening unit 2 later sends the next new record there, not this one.
+  const more = [...done1, mark("unit-2", false, false)];
+  assert.equal(ask(waiting, more), "compare");
+  assert.deepEqual({ ...findResume(emptyPortfolio, more, zh, today) }, { ask: "unit", record: undefined, unitId: "unit-2" });
 });

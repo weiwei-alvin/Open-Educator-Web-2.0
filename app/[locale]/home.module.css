@@ -56,3 +56,7 @@
   .experiment { padding: var(--space-4) var(--space-5) var(--space-5) max(var(--gutter), (100vw - var(--container)) / 2 + var(--gutter)); }
   .bottleneck { padding: var(--space-4) max(var(--gutter), (100vw - var(--container)) / 2 + var(--gutter)) var(--space-5) var(--space-5); }
 }
+
+/* Only takes space when there is something to come back to. */
+.reminder:empty { display: none; }
+.reminder { max-width: var(--container); margin-inline: auto; padding: 0 var(--gutter) var(--space-4); }

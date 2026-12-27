@@ -18,6 +18,9 @@ const done: Progress = {
 
 test("saved progress comes back unchanged", () => {
   assert.deepEqual(parse(done), done);
+  const dated = { ...done, finishedAt: "2027-01-04T12:00:00.000Z" };
+  assert.deepEqual(parse(dated), dated);
+  assert.deepEqual(parse({ ...done, finishedAt: "soon" }), done);
   assert.deepEqual(parse({ ...done, step: 2, finished: false }), { ...done, step: 2, finished: false });
 });
 

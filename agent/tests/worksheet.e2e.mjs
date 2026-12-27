@@ -126,17 +126,17 @@ try {
     await page.pdf({ path: `${OUT}/列印.pdf`, format: "A4" });
     await page.emulateMedia({ media: "screen" });
   });
-  await check("關掉後回來，用當時的一小步和預測接著問；回報標明即將開放", async () => {
+  await check("關掉後回來，用當時的一小步和預測接著問，並請老師選日期", async () => {
     await page.close();
     page = await open("/zh/portfolio");
-    await page.getByText("這一小步試過了嗎？").waitFor();
+    await page.getByText("哪一天要帶進教室試？").waitFor();
     assert.ok((await page.getByText(WORDS.prediction).count()) > 0);
-    await page.getByText("填寫課堂回報的功能即將開放").waitFor();
+    await page.getByRole("link", { name: "選一個日期" }).waitFor();
     await page.getByText("證據沒有對準").waitFor();
     await shot(page, "4-成長檔案");
   });
   await check("存檔後再改，成長檔案保留完成當時的預測，並說明有改過", async () => {
-    await page.getByRole("link", { name: "看當時的教案" }).click();
+    await page.getByRole("link", { name: "打開教案" }).click();
     await page.waitForURL(/unit-3$/);
     await field(page, "prediction").fill("後來改的預測");
     await page.getByText("你存檔之後又改過").waitFor();

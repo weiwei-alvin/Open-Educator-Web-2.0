@@ -53,7 +53,7 @@ export function UnitPlayer({ courseId, unit, messages: m, next, afterFinish }: P
       document.getElementById(`block-${pending.id}`)?.focus();
     } else if (isLast) {
       moved.current = true;
-      update({ finished: true });
+      update({ finished: true, finishedAt: new Date().toISOString() });
     } else {
       goTo(progress.step + 1);
     }

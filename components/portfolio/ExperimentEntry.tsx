@@ -36,11 +36,14 @@ export function ExperimentEntry({ locale, record, part: { names, messages }, rem
         {!watching && <StatusTag>{record.report ? m.done : m.draft}</StatusTag>} <StatusTag>{m.private}</StatusTag>
       </p>
       {watching && <p>{m.observing}</p>}
-      <dl className={styles.facts}>
-        {reportFacts(record, names, messages).map(({ name, text }) => (
-          <Fact key={name} name={name} text={text} />
-        ))}
-      </dl>
+      {/* A finished report is written out in the timeline below, so it is not repeated here. */}
+      {!record.report && (
+        <dl className={styles.facts}>
+          {reportFacts(record, names, messages).map(({ name, text }) => (
+            <Fact key={name} name={name} text={text} />
+          ))}
+        </dl>
+      )}
       {changedSinceReport(record) && <p className="small">{m.changed}</p>}
       <div className={buttons.actions}>
         <Link href={watching ? topicHref : `${topicHref}/report`}>

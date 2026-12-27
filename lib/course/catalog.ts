@@ -11,14 +11,17 @@ export function getCourse(id: string, locale: string): Course<string> | undefine
   return course && localizeCourse(course, isLocale(locale) ? locale : defaultLocale);
 }
 
-/** The first course's opening unit and its worksheet, which the portfolio reads together. */
-export function firstCoursePart(segment: string) {
+/** A course's open units and its worksheet, which the portfolio and the classroom try read together. */
+export function coursePart(courseId: string, segment: string) {
   const locale = isLocale(segment) ? segment : defaultLocale;
-  const course = getCourse(courses[0].id, locale);
-  const unit = course?.units[0];
-  const sheetUnit = course?.units.find((item) => item.status === "open" && worksheetOf(item));
+  const course = getCourse(courseId, locale);
+  const open = course?.units.filter(({ status }) => status === "open") ?? [];
+  const units = open.filter((unit) => !worksheetOf(unit));
+  const sheetUnit = open.find(worksheetOf);
   const block = sheetUnit && worksheetOf(sheetUnit);
-  return course && unit && sheetUnit && block
-    ? { locale, courseId: course.id, unit, sheetUnitId: sheetUnit.id, block }
+  return units.length > 0 && sheetUnit && block
+    ? { locale, courseId, unit: units[0], units, sheetUnitId: sheetUnit.id, block }
     : undefined;
 }
+
+export const firstCoursePart = (segment: string) => coursePart(courses[0].id, segment);

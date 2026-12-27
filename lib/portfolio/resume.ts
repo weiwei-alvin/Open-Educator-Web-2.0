@@ -1,4 +1,4 @@
-import type { Progress } from "../course/progress.ts";
+import { courseState, type UnitMark } from "./practice.ts";
 import {
   missingFields,
   resolveSheet,
@@ -10,20 +10,30 @@ import {
 
 /** Where a returning teacher left off, and what to ask them next. */
 export type Resume =
-  | { ask: "unit"; record?: MicroCourseRecord }
+  | { ask: "unit"; record?: MicroCourseRecord; unitId: string }
   | { ask: "sheet"; record?: MicroCourseRecord; missing?: SheetField }
-  | { ask: "compare"; record: MicroCourseRecord };
+  /** Plan done, no day chosen; the day is still ahead; the day has come; reported; all done. */
+  | { ask: "schedule" | "wait" | "compare" | "reflect" | "again"; record: MicroCourseRecord };
 
-export function findResume(portfolio: Portfolio, unit: Progress, examples: ExampleTexts): Resume | null {
-  const record =
-    portfolio.records.find(({ id }) => id === portfolio.current) ?? portfolio.records.at(-1);
-  if (record?.plan) return { ask: "compare", record };
-  const unitStarted = unit.reached > 0 || Object.keys(unit.choices).length > 0;
-  if (!record) {
-    if (unit.finished) return { ask: "sheet" };
-    return unitStarted ? { ask: "unit" } : null;
+/** The record the teacher is working on, or the newest one. */
+export const activeRecord = (portfolio: Portfolio): MicroCourseRecord | undefined =>
+  portfolio.records.find(({ id }) => id === portfolio.current) ?? portfolio.records.at(-1);
+
+/** `today` is YYYY-MM-DD where the teacher is. */
+export function findResume(portfolio: Portfolio, units: UnitMark[], examples: ExampleTexts, today: string): Resume | null {
+  const record = activeRecord(portfolio);
+  const state = courseState(record, units);
+  if (record) {
+    if (state === "plan-done") return { ask: "schedule", record };
+    if (state === "waiting") return { ask: (record.practice?.lesson_on ?? "") > today ? "wait" : "compare", record };
+    if (state === "reported") return { ask: "reflect", record };
+    if (state === "reflected") return { ask: "again", record };
   }
-  if (!unit.finished && Object.keys(record.sheet.answers).length === 0) return { ask: "unit", record };
+  if (state === "not-started") return null;
+  const unit = units.find(({ finished }) => !finished);
+  const writing = record && !record.plan && Object.keys(record.sheet.answers).length > 0;
+  if (state === "learning" && unit && !writing) return { ask: "unit", record, unitId: unit.id };
+  if (!record) return { ask: "sheet" };
   const [missing] = missingFields(resolveSheet(record.sheet, examples));
   return { ask: "sheet", record, missing };
 }

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import type { WorksheetBlock } from "@/lib/course/types";
+import type { Unit, WorksheetBlock } from "@/lib/course/types";
 import { download, fileDate, formatDate } from "@/lib/download";
 import type { Messages } from "@/lib/i18n";
 import type { Locale } from "@/lib/locale";
@@ -14,6 +14,7 @@ import {
   currentRecord,
   defaultSheet,
   fromDifficulty,
+  isLocked,
   missingFields,
   savePlan,
   setCurrent,
@@ -24,6 +25,7 @@ import {
 } from "@/lib/portfolio/record";
 import { examplesOf, planNow } from "@/lib/portfolio/worksheet";
 import buttons from "../course/UnitPlayer.module.css";
+import { useUnitMarks } from "../course/useUnitMarks";
 import { updatePortfolio, usePortfolio } from "../portfolio/usePortfolio";
 import { PlanPrint } from "./PlanPrint";
 import styles from "./Worksheet.module.css";
@@ -37,10 +39,19 @@ const groups = [
 
 const rows: Partial<Record<SheetField, number>> = { topic: 1, attempt: 2, accuracy: 2, activities: 6, compare_later: 2 };
 
-type Props = { locale: Locale; block: WorksheetBlock<string>; closing?: string; messages: Messages["worksheet"] };
+type Props = {
+  locale: Locale;
+  courseId: string;
+  /** The open units before the worksheet. */
+  units: Unit<string>[];
+  block: WorksheetBlock<string>;
+  closing?: string;
+  messages: Messages["worksheet"];
+};
 
-export function Worksheet({ locale, block, closing, messages: m }: Props) {
+export function Worksheet({ locale, courseId, units, block, closing, messages: m }: Props) {
   const { portfolio, ready, cannotSave } = usePortfolio();
+  const marks = useUnitMarks(courseId, units);
   const [checking, setChecking] = useState(false);
   const [problem, setProblem] = useState("");
   const examples = useMemo(() => examplesOf(block), [block]);
@@ -51,6 +62,7 @@ export function Worksheet({ locale, block, closing, messages: m }: Props) {
   const label = (field: SheetField) => block.fields.find(({ id }) => id === field)?.label ?? field;
   const checks = checking ? checkSheet(sheet, examples) : [];
   const saved = record?.plan;
+  const locked = record !== undefined && isLocked(record);
   const changed = record !== undefined && changedSincePlan(record);
   const status = saved && !changed ? m.finish.savedAt.replace("{date}", formatDate(saved.saved_at, locale)) : m.labels.draft;
 
@@ -72,7 +84,7 @@ export function Worksheet({ locale, block, closing, messages: m }: Props) {
       return;
     }
     setProblem("");
-    updatePortfolio((stored) => savePlan(stored, record.id, examples));
+    updatePortfolio((stored) => savePlan(stored, record.id, examples, new Date(), marks));
   }
 
   function another() {
@@ -95,6 +107,7 @@ export function Worksheet({ locale, block, closing, messages: m }: Props) {
         <p className={`${styles.notice} small`} role={cannotSave ? "alert" : undefined}>
           {cannotSave ? m.cannotSave : m.privacy}
         </p>
+        {locked && <p className="prose">{m.finish.locked}</p>}
 
         {/* Disabled until the browser's own copy is loaded, so nothing typed early is lost. */}
         <fieldset className={styles.form} disabled={!ready}>
@@ -105,6 +118,7 @@ export function Worksheet({ locale, block, closing, messages: m }: Props) {
             </p>
             <textarea
               id="difficulty"
+              readOnly={locked}
               rows={2}
               autoComplete="off"
               aria-describedby="difficulty-hint"
@@ -140,6 +154,7 @@ export function Worksheet({ locale, block, closing, messages: m }: Props) {
                   <input
                     type="radio"
                     name="start"
+                    disabled={locked}
                     checked={sheet.example === id}
                     onChange={() => change({ sheet: { ...sheet, example: id } })}
                   />
@@ -173,6 +188,7 @@ export function Worksheet({ locale, block, closing, messages: m }: Props) {
                     </p>
                     <textarea
                       id={`field-${field}`}
+                      readOnly={locked}
                       rows={rows[field] ?? 3}
                       autoComplete="off"
                       aria-describedby={`hint-${field}`}
@@ -218,11 +234,13 @@ export function Worksheet({ locale, block, closing, messages: m }: Props) {
 
           <section className={styles.block} aria-labelledby="finish-title">
             <h2 id="finish-title">{m.finish.title}</h2>
-            <p className="prose">{m.finish.body}</p>
+            {!locked && <p className="prose">{m.finish.body}</p>}
             <div className={buttons.actions}>
-              <button type="button" className={buttons.main} onClick={finish}>
-                {saved ? m.finish.again : m.finish.button}
-              </button>
+              {!locked && (
+                <button type="button" className={buttons.main} onClick={finish}>
+                  {saved ? m.finish.again : m.finish.button}
+                </button>
+              )}
               <button
                 type="button"
                 className={buttons.quiet}
@@ -258,6 +276,9 @@ export function Worksheet({ locale, block, closing, messages: m }: Props) {
               <h2 id="afterwards-title">{m.afterwards.title}</h2>
               {closing && <p>{closing}</p>}
               <ul className={styles.links}>
+                <li>
+                  <Link href={`/${locale}/courses/${courseId}/practice`}>{m.afterwards.practice}</Link>
+                </li>
                 <li>
                   <Link href={`/${locale}/portfolio`}>{m.afterwards.portfolio}</Link>
                 </li>

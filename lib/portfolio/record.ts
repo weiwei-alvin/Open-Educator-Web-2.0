@@ -3,6 +3,7 @@
  * Plain functions over plain data: nothing here touches storage or the network.
  */
 
+import { noteContentDone, readContentDone, readPractice, type ContentDone, type Practice, type UnitMark } from "./practice.ts";
 import { readExperiments, type ExperimentRecord } from "./experiment.ts";
 import { isDate, isObject, text } from "./read.ts";
 
@@ -91,6 +92,10 @@ export type MicroCourseRecord = {
   sheet: Sheet;
   /** Set when the teacher confirms the plan. Until then this is a draft. */
   plan: SavedPlan | null;
+  /** Set once the open units are finished. */
+  content_done: ContentDone | null;
+  /** The classroom try, set when the teacher picks a day for it. Never sent to another AI. */
+  practice: Practice | null;
 };
 
 export type Portfolio = {
@@ -135,6 +140,8 @@ export function startRecord(portfolio: Portfolio, start: RecordStart, now = new 
     mode: start.mode ?? null,
     sheet: start.sheet ?? defaultSheet,
     plan: null,
+    content_done: null,
+    practice: null,
   };
   return {
     ...portfolio,
@@ -146,6 +153,18 @@ export function startRecord(portfolio: Portfolio, start: RecordStart, now = new 
 
 export function changeRecord(portfolio: Portfolio, id: string, change: RecordChange, now = new Date()): Portfolio {
   return replace(portfolio, id, (record) => ({ ...record, ...change, updated_at: now.toISOString() }));
+}
+
+/** The same lesson again: what the teacher wanted to change, their plan, and a new step and prediction. */
+export function nextTry(record: MicroCourseRecord, language: "zh" | "en"): RecordStart {
+  const answers = Object.fromEntries(
+    Object.entries(record.sheet.answers).filter(([field]) => !ownFields.some((own) => own === field)),
+  );
+  return {
+    language,
+    difficulty: record.practice?.reflection.saved?.fields.change ?? "",
+    sheet: { ...record.sheet, answers },
+  };
 }
 
 /** Leaves the worksheet empty for a new plan; the record itself stays. */
@@ -194,14 +213,17 @@ export function missingFields(fields: Record<SheetField, string>): SheetField[] 
   return requiredFields.filter((field) => !fields[field].trim());
 }
 
-/** Marks the plan as done. Returns the portfolio unchanged while a required field is empty. */
-export function savePlan(portfolio: Portfolio, id: string, examples: ExampleTexts, now = new Date()): Portfolio {
+/**
+ * Marks the plan as done. Returns the portfolio unchanged while a required field is empty,
+ * and after the classroom report: the prediction it was compared with has to stay.
+ */
+export function savePlan(portfolio: Portfolio, id: string, examples: ExampleTexts, now = new Date(), units: UnitMark[] = []): Portfolio {
   return replace(portfolio, id, (record) => {
     const fields = resolveSheet(record.sheet, examples);
-    if (missingFields(fields).length > 0) return record;
+    if (missingFields(fields).length > 0 || isLocked(record)) return record;
     const at = now.toISOString();
     return {
-      ...record,
+      ...noteContentDone(record, units, now),
       updated_at: at,
       plan: {
         saved_at: at,
@@ -212,6 +234,8 @@ export function savePlan(portfolio: Portfolio, id: string, examples: ExampleText
     };
   });
 }
+
+export const isLocked = (record: MicroCourseRecord): boolean => Boolean(record.practice?.report.saved);
 
 export function changedSincePlan({ sheet, plan }: MicroCourseRecord): boolean {
   return (
@@ -255,6 +279,8 @@ export function parsePortfolio(raw: string | null): Portfolio {
 
 function readRecord(data: unknown): MicroCourseRecord | undefined {
   if (!isObject(data) || !text(data.id) || !isDate(data.created_at)) return undefined;
+  const plan = readPlan(data.plan);
+  const content_done = readContentDone(data.content_done);
   return {
     id: text(data.id),
     created_at: data.created_at,
@@ -277,7 +303,9 @@ function readRecord(data: unknown): MicroCourseRecord | undefined {
     ),
     mode: data.mode === "agent" || data.mode === "scripted" ? data.mode : null,
     sheet: readSheet(data.sheet),
-    plan: readPlan(data.plan),
+    plan,
+    content_done,
+    practice: readPractice(data.practice, plan !== null && content_done !== null),
   };
 }
 

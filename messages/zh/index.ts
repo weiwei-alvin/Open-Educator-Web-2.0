@@ -8,6 +8,7 @@ import { home } from "./home";
 import { library } from "./library";
 import { microCourse } from "./micro-course";
 import { portfolio } from "./portfolio";
+import { practice } from "./practice";
 import { studio } from "./studio";
 import { worksheet } from "./worksheet";
 
@@ -18,6 +19,7 @@ export const zh = {
   course,
   academy,
   studio,
+  practice,
   worksheet,
   portfolio,
   library,

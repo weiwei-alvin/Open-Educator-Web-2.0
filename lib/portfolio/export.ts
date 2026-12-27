@@ -1,5 +1,5 @@
 import type { WorksheetBlock } from "../course/types.ts";
-import { reportFacts, type ReportNames } from "../experiment/facts.ts";
+import { reportFacts, type ReportFact, type ReportNames } from "../experiment/facts.ts";
 import type { Messages } from "../i18n.ts";
 import { shownReport, type ExperimentRecord } from "./experiment.ts";
 import { sheetFields, type MicroCourseRecord, type Portfolio, type SheetField } from "./record.ts";
@@ -88,6 +88,7 @@ export function portfolioMarkdown(
   draftOf: (record: MicroCourseRecord) => PlanText,
   formatDate: (iso: string) => string,
   experiments?: { records: ExperimentRecord[]; names: ReportNames; messages: Messages["experiment"] },
+  afterPlan?: (record: MicroCourseRecord) => { title: string; at: string; facts: ReportFact[] }[],
   now = new Date(),
 ): string {
   return join([
@@ -108,6 +109,11 @@ export function portfolioMarkdown(
         ].join("  \n"),
         ...background(record, labels, "###"),
         ...planSections(plan, block, labels, "###"),
+        ...(afterPlan?.(record) ?? []).flatMap(({ title, at, facts }) => [
+          `### ${title}`,
+          formatDate(at),
+          ...facts.map(({ name, text }) => `**${name}**  \n${body(text)}`),
+        ]),
       ];
     }),
     ...(experiments

@@ -56,7 +56,14 @@ export default async function UnitPage({ params }: Props) {
       </header>
       {block ? (
         <>
-          <Worksheet locale={isLocale(locale) ? locale : "zh"} block={block} closing={unit.closing} messages={worksheet} />
+          <Worksheet
+          locale={isLocale(locale) ? locale : "zh"}
+          courseId={course.id}
+          units={course.units.filter((item) => item.status === "open" && !worksheetOf(item))}
+          block={block}
+          closing={unit.closing}
+          messages={worksheet}
+        />
           {back}
         </>
       ) : (

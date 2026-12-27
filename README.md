@@ -65,3 +65,4 @@ npm run dev      # http://localhost:3000 ，會導向 /zh
 - 首頁「我的課堂卡住了」→ `/[locale]/micro-course` → 單元一 → 工作表 → 三卡摘要。
 - 固定選項的題目、假設與草稿都在 `content/option-tree.ts`，規則在 `lib/micro-course/tree.ts`；不經過模型。
 - 瀏覽器測試：`cd agent/tests && npm ci && npm run test:door`（需要 Chrome；AI 部分用假模型）。
+- 帶進教室、課堂回報與三句話反思在 `/[locale]/courses/<課程>/practice`，狀態規則在 `lib/portfolio/practice.ts`：狀態由已存的紀錄算出來，不另外儲存，缺前一步就不能往下走。瀏覽器測試是 `npm run test:practice`。

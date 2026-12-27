@@ -11,6 +11,8 @@ export type Progress = {
   /** reflection block id -> text */
   reflections: Record<string, string>;
   finished: boolean;
+  /** When it was finished. Missing in progress saved before this was recorded. */
+  finishedAt?: string;
 };
 
 export const emptyProgress: Progress = {
@@ -66,6 +68,9 @@ export function parseProgress(raw: string | null, unit: Unit<string>): Progress 
   progress.reached = clamp(saved.reached, limit);
   progress.step = clamp(saved.step, progress.reached);
   progress.finished = saved.finished === true && firstPending === -1;
+  if (progress.finished && typeof saved.finishedAt === "string" && !Number.isNaN(Date.parse(saved.finishedAt))) {
+    progress.finishedAt = saved.finishedAt;
+  }
   return progress;
 }
 
