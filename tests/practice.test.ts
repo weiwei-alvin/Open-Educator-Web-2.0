@@ -154,3 +154,21 @@ test("a plan saved before the units were done is noted once they are, so a later
   // Opening unit 2 does not touch what a finished record says.
   for (const portfolio of [planned, waiting, reported, reflected]) assert.equal(noteFinishedPlans(portfolio, [...done, unit("unit-2")]), portfolio);
 });
+
+test("a teacher from the micro-course needs its one unit; from the course page, every open unit", () => {
+  const open = [...done, unit("unit-2", false)];
+  const hypotheses = [{ text: "證據沒有對準", support: "", counter_evidence: "", missing: "", edited: false }];
+  const micro = changeRecord(started, id(started), { hypotheses }, at(1));
+  const saved = savePlan(micro, id(micro), {}, at(2), open);
+  assert.equal(state(saved, open), "plan-done");
+  assert.deepEqual(now(saved).content_done?.units, ["unit-1"]);
+  assert.equal(state(startPractice(saved, id(saved), open, "2027-01-05"), open), "waiting");
+  // Its own unit is still needed.
+  assert.equal(state(micro, [unit("unit-1", false), unit("unit-2")]), "learning");
+  const course = savePlan(started, id(started), {}, at(2), open);
+  assert.equal(state(course, open), "learning");
+  assert.equal(now(startPractice(course, id(course), open, "2027-01-05")).practice, null);
+  // Trying the same lesson again does not ask for more units either.
+  const again = startRecord(saved, nextTry(now(saved), "zh"));
+  assert.equal(state(again, open), "content-done");
+});

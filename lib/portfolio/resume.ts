@@ -1,4 +1,4 @@
-import { courseState, type UnitMark } from "./practice.ts";
+import { courseState, neededUnits, type UnitMark } from "./practice.ts";
 import {
   missingFields,
   resolveSheet,
@@ -30,7 +30,7 @@ export function findResume(portfolio: Portfolio, units: UnitMark[], examples: Ex
     if (state === "reflected") return { ask: "again", record };
   }
   if (state === "not-started") return null;
-  const unit = units.find(({ finished }) => !finished);
+  const unit = neededUnits(record, units).find(({ finished }) => !finished);
   const writing = record && !record.plan && Object.keys(record.sheet.answers).length > 0;
   if (state === "learning" && unit && !writing) return { ask: "unit", record, unitId: unit.id };
   if (!record) return { ask: "sheet" };

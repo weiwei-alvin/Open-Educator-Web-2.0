@@ -168,3 +168,21 @@ test("the page has no total score or ranking", () => {
   assert.doesNotMatch(JSON.stringify(zh), /總分|排名|名次|分數|等級|百分/);
   assert.doesNotMatch(JSON.stringify(en), /score|rank|grade|percent|%/i);
 });
+
+test("a teacher from the micro-course is asked for a day, not held back by unit 2", () => {
+  const hypotheses = [{ text: "證據沒有對準", support: "", counter_evidence: "", missing: "", edited: false }];
+  const micro: Portfolio = { ...draft, records: draft.records.map((record) => ({ ...record, hypotheses })) };
+  const open = [...marks, { id: "unit-2", started: false, finished: false }];
+  const plan = savePlan(micro, id, {}, at(2), open);
+  const learning = (portfolio: Portfolio) => make({ course: opened, portfolio, progress: finished });
+  assert.equal(courseOverview(learning(plan)).state, "plan-done");
+  assert.deepEqual(names(learning(plan)).slice(0, 2), ["schedule", "unit-2:next"]);
+  assert.deepEqual(names(learning(micro)).slice(0, 2), ["sheet", "unit-2:next"]);
+  const place = lastPlace(learning(plan));
+  assert.equal(place?.at === "record" && place.resume.ask, "schedule");
+  // The unit it does need still comes first.
+  assert.equal(names(make({ course: opened, portfolio: { ...micro, records: micro.records.map((r) => ({ ...r, sheet: { ...r.sheet, answers: {} } })) } }))[0], "unit-1:first");
+  // Starting from the course page: unit 2 first, and no day yet.
+  const course = savePlan(draft, id, {}, at(2), open);
+  assert.deepEqual(names(learning(course)).filter((name) => name !== "join"), ["unit-2:next"]);
+});

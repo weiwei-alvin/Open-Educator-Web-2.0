@@ -11,6 +11,7 @@ import {
   countNames,
   courseState,
   followedOptions,
+  neededUnits,
   partProblem,
   reflectionNames,
   reportNames,
@@ -49,7 +50,7 @@ export function Practice({ part, messages: m, planned, resume, cannotSaveText }:
   const practice = record?.practice;
   const course = `/${locale}/courses/${courseId}`;
   const today = fileDate();
-  const unfinished = record?.content_done ? undefined : units.find(({ id }) => !marks.find((mark) => mark.id === id)?.finished);
+  const unfinished = record?.content_done ? undefined : neededUnits(record, units).find(({ id }) => !marks.find((mark) => mark.id === id)?.finished);
 
   function schedule(id: string) {
     // The picker starts on the chosen day, so an untouched picker means that day.

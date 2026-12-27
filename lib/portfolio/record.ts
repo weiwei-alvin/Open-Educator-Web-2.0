@@ -116,7 +116,7 @@ export const defaultMicroCourse = "teaching-present-perfect/unit-1";
 
 /** What ticket 06 and the worksheet pass in; everything else is filled here. */
 export type RecordStart = Partial<
-  Pick<MicroCourseRecord, "micro_course" | "difficulty" | "evidence" | "situation" | "hypotheses" | "mode" | "sheet">
+  Pick<MicroCourseRecord, "micro_course" | "difficulty" | "evidence" | "situation" | "hypotheses" | "mode" | "sheet" | "content_done">
 > & { language: "zh" | "en" };
 export type RecordChange = Partial<Pick<MicroCourseRecord, "difficulty" | "evidence" | "hypotheses" | "mode" | "sheet">>;
 
@@ -140,7 +140,7 @@ export function startRecord(portfolio: Portfolio, start: RecordStart, now = new 
     mode: start.mode ?? null,
     sheet: start.sheet ?? defaultSheet,
     plan: null,
-    content_done: null,
+    content_done: start.content_done ?? null,
     practice: null,
   };
   return {
@@ -164,6 +164,8 @@ export function nextTry(record: MicroCourseRecord, language: "zh" | "en"): Recor
     language,
     difficulty: record.practice?.reflection.saved?.fields.change ?? "",
     sheet: { ...record.sheet, answers },
+    // The same lesson: its units do not have to be taken again.
+    content_done: record.content_done,
   };
 }
 

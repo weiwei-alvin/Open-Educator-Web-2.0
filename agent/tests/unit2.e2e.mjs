@@ -147,15 +147,32 @@ try {
     assert.equal(await question(page, q1).locator("input:checked").count(), 0);
     assert.equal(await saved(page), null);
   });
-  await check("從微課程來的老師上完單元一，先看到回微課程的連結，再看到單元二", async () => {
+  await check("從微課程來的老師上完單元一，先看到回微課程的連結；不用上單元二就能選日期", async () => {
     const ctx = await browser.newContext();
     const record = { id: "r", created_at: "2026-12-27T00:00:00.000Z", language: "zh", hypotheses: [{ text: "假設" }] };
-    await ctx.addInitScript((value) => localStorage.setItem("oew:portfolio:v1", value), JSON.stringify({ schema: "oew.portfolio/0.1", local_id: "x", current: "r", records: [record] }));
+    await ctx.addInitScript((value) => localStorage.getItem("oew:portfolio:v1") ?? localStorage.setItem("oew:portfolio:v1", value), JSON.stringify({ schema: "oew.portfolio/0.1", local_id: "x", current: "r", records: [record] }));
     const p = await open(UNIT, ctx);
     await finishUnit(p);
     await p.getByRole("link", { name: "接著做：逆向設計三階段" }).waitFor();
     const links = await p.locator("main section a").evaluateAll((all) => all.map((a) => a.getAttribute("href")));
     assert.deepEqual(links, ["/zh/micro-course", "/zh/courses/teaching-present-perfect/unit-2"]);
+    // 只上完單元一、寫好教案，就能選日期（戴良維 2026-12-27 裁示）。
+    await p.goto(`${OEW}/zh/courses/teaching-present-perfect/unit-3`);
+    await p.locator("#field-next_step").fill("一小步");
+    await p.locator("#field-prediction").fill("預測");
+    await button(p, "完成，存進成長檔案").click();
+    await p.getByRole("link", { name: "選一天帶進教室試，之後回來回報" }).waitFor();
+    // 「我的學習」先請老師選日期，單元二排在後面。
+    await p.goto(`${OEW}/zh/pathway`);
+    const tasks = p.locator('section[aria-labelledby="today-title"] ol > li h3');
+    await tasks.first().waitFor();
+    const names = await tasks.allTextContents();
+    assert.match(names[0], /選一天帶進教室/);
+    assert.equal(names[1], "上「逆向設計三階段」");
+    await p.goto(`${OEW}/zh/courses/teaching-present-perfect/practice`);
+    await p.locator("#field-lesson_on").fill("2027-01-06");
+    await button(p, "就這一天").click();
+    await p.locator('li[aria-current="step"]').getByText("等你帶進教室").waitFor();
     await ctx.close();
   });
   await check("英文版沒有中文；390 與 320px 走完一遍，沒有左右溢出", async () => {

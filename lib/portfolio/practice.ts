@@ -44,19 +44,30 @@ export const courseStates = [
 ] as const;
 export type CourseState = (typeof courseStates)[number];
 
+/**
+ * The units this record needs. A micro-course is one unit (SPEC §5.6), so a teacher who came
+ * through it needs that one only (ruled 2026-12-27); everyone else needs every open unit.
+ */
+export function neededUnits<U extends { id: string }>(record: MicroCourseRecord | undefined, units: U[]): U[] {
+  if (!record?.hypotheses.length) return units;
+  const own = units.filter(({ id }) => record.micro_course.endsWith(`/${id}`));
+  return own.length > 0 ? own : units;
+}
+
 /** Worked out from what is saved, never stored, so a state cannot be set by hand. */
 export function courseState(record: MicroCourseRecord | undefined, units: UnitMark[]): CourseState {
   if (record?.practice?.reflection.saved) return "reflected";
   if (record?.practice?.report.saved) return "reported";
   if (record?.practice) return "waiting";
-  if (record?.content_done || allFinished(units)) return record?.plan ? "plan-done" : "content-done";
+  if (record?.content_done || allFinished(neededUnits(record, units))) return record?.plan ? "plan-done" : "content-done";
   return record || units.some(({ started, finished }) => started || finished) ? "learning" : "not-started";
 }
 
 const allFinished = (units: UnitMark[]) => units.length > 0 && units.every(({ finished }) => finished);
 
 /** Notes that the content is done, once. Later units or a restarted unit do not undo it. */
-export function noteContentDone(record: MicroCourseRecord, units: UnitMark[], now: Date): MicroCourseRecord {
+export function noteContentDone(record: MicroCourseRecord, open: UnitMark[], now: Date): MicroCourseRecord {
+  const units = neededUnits(record, open);
   if (record.content_done || !allFinished(units)) return record;
   const times = units.map(({ finishedAt }) => finishedAt ?? now.toISOString());
   return { ...record, content_done: { at: times.reduce((a, b) => (Date.parse(a) > Date.parse(b) ? a : b)), units: units.map(({ id }) => id) } };

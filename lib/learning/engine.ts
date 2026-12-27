@@ -7,7 +7,7 @@ import { worksheetOf, type Course, type Unit } from "../course/types.ts";
 import { fileDate } from "../download.ts";
 import { roundState, type RoundState } from "../experiment/round.ts";
 import { findExperiment, type ExperimentRecord } from "../portfolio/experiment.ts";
-import { courseState, type CourseState, type UnitMark } from "../portfolio/practice.ts";
+import { courseState, neededUnits, type CourseState, type UnitMark } from "../portfolio/practice.ts";
 import {
   missingFields,
   resolveSheet,
@@ -59,6 +59,10 @@ const isTaken = (learning: Learning, unit: Unit<string>) =>
     : learning.progress[unit.id].finished || recordsOf(learning).some(({ content_done }) => content_done?.units.includes(unit.id));
 
 const nextUnit = (learning: Learning) => playedUnits(learning.course).find((unit) => !isTaken(learning, unit));
+
+/** Its content is done: every open unit, or only its own one for a teacher from the micro-course. */
+const isReady = (learning: Learning, record: MicroCourseRecord) =>
+  Boolean(record.content_done) || neededUnits(record, playedUnits(learning.course)).every((unit) => isTaken(learning, unit));
 
 // ---- Reports waiting ----
 
@@ -224,15 +228,19 @@ export function suggestions(learning: Learning, limit = 3): Suggestion[] {
 
   const unfinished: Suggestion[] = [];
   const unit = nextUnit(learning);
+  // Units beyond the micro-course are an offer, so they come after the teacher's own plan.
+  const micro = records.filter(({ hypotheses }) => hypotheses.length > 0);
+  const optional = micro.length > 0 && records.every((record) => isReady(learning, record));
+  const offer: Suggestion[] = [];
   if (unit) {
     const saved = progress[unit.id];
     const started = hasStarted(saved);
     const done = playedUnits(learning.course).some((other) => isTaken(learning, other));
-    unfinished.push({
+    (optional ? offer : unfinished).push({
       task: "unit",
       unit,
       left: unit.steps.length - saved.reached,
-      is: started ? "started" : records.some(({ content_done }) => content_done) ? "new" : done ? "next" : "first",
+      is: started ? "started" : records.some((record) => record.content_done && !micro.includes(record)) ? "new" : done ? "next" : "first",
       ...(started ? idle(saved.savedAt) : {}),
     });
   }
@@ -240,12 +248,13 @@ export function suggestions(learning: Learning, limit = 3): Suggestion[] {
     if (record.practice) continue;
     if (!record.plan) {
       // A blank draft waits for the units; one with writing in it can go on now.
-      if (unit && !hasWriting(record)) continue;
+      if (!isReady(learning, record) && !hasWriting(record)) continue;
       unfinished.push({ task: "sheet", record, missing: missingFields(resolveSheet(record.sheet, examples)), ...idle(record.updated_at) });
-    } else if (record.content_done || !unit) {
+    } else if (isReady(learning, record)) {
       unfinished.push({ task: "schedule", record, ...idle(record.updated_at) });
     }
   }
+  unfinished.push(...offer);
   if (!unit && records.length === 0) unfinished.push({ task: "sheet", missing: [] });
 
   const list = [...first, ...unfinished.filter((item) => item.idle), ...unfinished.filter((item) => !item.idle)];
