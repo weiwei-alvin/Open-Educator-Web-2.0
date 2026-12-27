@@ -13,13 +13,14 @@ import buttons from "../course/UnitPlayer.module.css";
 import { Restart } from "../course/Restart";
 import { useProgress } from "../course/useProgress";
 import { StatusTag } from "../StatusTag";
+import { ExperimentEntry, type ExperimentPart } from "./ExperimentEntry";
 import styles from "./Portfolio.module.css";
 import { Fact, ResumeCard, type CoursePart } from "./ResumeCard";
 import { updatePortfolio, usePortfolio } from "./usePortfolio";
 
-type Props = { part: CoursePart; messages: Messages["portfolio"]["records"]; worksheet: Messages["worksheet"] };
+type Props = { part: CoursePart; messages: Messages["portfolio"]["records"]; worksheet: Messages["worksheet"]; experiment: ExperimentPart };
 
-export function Portfolio({ part, messages: m, worksheet: w }: Props) {
+export function Portfolio({ part, messages: m, worksheet: w, experiment }: Props) {
   const { locale, courseId, unit, sheetUnitId, block } = part;
   const { portfolio, ready, cannotSave } = usePortfolio();
   const { progress } = useProgress(courseId, unit);
@@ -40,8 +41,18 @@ export function Portfolio({ part, messages: m, worksheet: w }: Props) {
       return item.type === "reflection" && text ? [{ prompt: item.prompt, text }] : [];
     });
   const lines: ProgressLine[] = unitStored ? [{ title: unit.title, status: unitStatus, notes: reflections }] : [];
-  const nothing = portfolio.records.length === 0 && !unitStored;
+  const nothing = portfolio.records.length === 0 && portfolio.experiments.length === 0 && !unitStored;
   const now = (record: MicroCourseRecord) => planNow(record.sheet, examples);
+
+  // Newest first, whatever kind of record it is.
+  const entries = [
+    ...portfolio.records.map((record) => ({ id: record.id, at: record.created_at, item: entry(record) })),
+    ...portfolio.experiments.map((record) => ({
+      id: record.id,
+      at: record.created_at,
+      item: <ExperimentEntry locale={locale} record={record} part={experiment} remove={m.remove} />,
+    })),
+  ].sort((a, b) => Date.parse(b.at) - Date.parse(a.at));
 
   if (nothing) {
     return (
@@ -63,8 +74,8 @@ export function Portfolio({ part, messages: m, worksheet: w }: Props) {
         <h2 id="records-title">{m.title}</h2>
         {cannotSave && <p role="alert">{w.cannotSave}</p>}
         <ol className={styles.list}>
-          {[...portfolio.records].reverse().map((record) => (
-            <Fragment key={record.id}>{entry(record)}</Fragment>
+          {entries.map(({ id, item }) => (
+            <Fragment key={id}>{item}</Fragment>
           ))}
           {unitStored && (
             <li>
@@ -96,7 +107,10 @@ export function Portfolio({ part, messages: m, worksheet: w }: Props) {
               download(
                 `oew-portfolio-${fileDate()}.md`,
                 "text/markdown",
-                portfolioMarkdown(portfolio, lines, block, w.labels, now, (iso) => formatDate(iso, locale)),
+                portfolioMarkdown(portfolio, lines, block, w.labels, now, (iso) => formatDate(iso, locale), {
+                  records: portfolio.experiments,
+                  ...experiment,
+                }),
               )
             }
           >

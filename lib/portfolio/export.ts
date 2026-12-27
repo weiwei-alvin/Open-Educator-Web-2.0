@@ -1,4 +1,7 @@
 import type { WorksheetBlock } from "../course/types.ts";
+import { reportFacts, type ReportNames } from "../experiment/facts.ts";
+import type { Messages } from "../i18n.ts";
+import { shownReport, type ExperimentRecord } from "./experiment.ts";
 import { sheetFields, type MicroCourseRecord, type Portfolio, type SheetField } from "./record.ts";
 
 export type ExportLabels = {
@@ -84,6 +87,7 @@ export function portfolioMarkdown(
   labels: ExportLabels,
   draftOf: (record: MicroCourseRecord) => PlanText,
   formatDate: (iso: string) => string,
+  experiments?: { records: ExperimentRecord[]; names: ReportNames; messages: Messages["experiment"] },
   now = new Date(),
 ): string {
   return join([
@@ -106,6 +110,25 @@ export function portfolioMarkdown(
         ...planSections(plan, block, labels, "###"),
       ];
     }),
+    ...(experiments
+      ? [...experiments.records].reverse().flatMap((record) => {
+          const { names, messages: m } = experiments;
+          const { level } = shownReport(record);
+          const state = record.report
+            ? `${labels.saved} ${formatDate(record.report.saved_at)}`
+            : level === "observe" ? m.record.observing : m.record.draft;
+          return [
+            `## ${names.topic}`,
+            [
+              m.record.kind.replace("{level}", m.ways[level].name),
+              `${labels.started} ${formatDate(record.created_at)}`,
+              state,
+              m.record.private,
+            ].join("  \n"),
+            ...reportFacts(record, names, m).flatMap(({ name, text }) => [`### ${name}`, body(text)]),
+          ];
+        })
+      : []),
   ]);
 }
 

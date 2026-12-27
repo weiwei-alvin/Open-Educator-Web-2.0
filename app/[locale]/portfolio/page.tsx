@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import { PageIntro } from "@/components/PageIntro";
 import { Portfolio } from "@/components/portfolio/Portfolio";
 import { firstCoursePart } from "@/lib/course/catalog";
+import { currentRound, getRound } from "@/lib/experiment/round";
 import { getMessages } from "@/lib/i18n";
+import { toLocale } from "@/lib/locale";
 import styles from "./portfolio.module.css";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/portfolio">): Promise<Metadata> {
@@ -11,8 +13,12 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/portfoli
 
 export default async function PortfolioPage({ params }: PageProps<"/[locale]/portfolio">) {
   const { locale } = await params;
-  const { portfolio: m, worksheet } = getMessages(locale);
+  const { portfolio: m, worksheet, experiment, home } = getMessages(locale);
   const part = firstCoursePart(locale);
+  const names = {
+    topic: home.experiment.topic,
+    samples: Object.fromEntries((getRound(currentRound.id, toLocale(locale))?.samples ?? []).map(({ id, subject }) => [id, subject])),
+  };
   return (
     <div className="page">
       <div className="stack">
@@ -22,7 +28,7 @@ export default async function PortfolioPage({ params }: PageProps<"/[locale]/por
         </p>
       </div>
 
-      {part && <Portfolio part={part} messages={m.records} worksheet={worksheet} />}
+      {part && <Portfolio part={part} messages={m.records} worksheet={worksheet} experiment={{ messages: experiment, names }} />}
 
       <section className={styles.privacy} aria-labelledby="privacy-title">
         <h2 id="privacy-title">{m.privacy.title}</h2>

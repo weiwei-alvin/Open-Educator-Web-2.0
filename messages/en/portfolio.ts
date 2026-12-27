@@ -5,7 +5,7 @@ export const portfolio: Translation<typeof source> = {
   title: "Portfolio",
   intro:
     "How have I grown as a teacher? This is where what you tried, what you saw and what you thought at the time will come together, so you can look back on the path you have taken.",
-  statusNote: "For now this keeps your difficulty, lesson plan, small step and prediction, in this browser only. Classroom reports, reflections and sharing are not available yet.",
+  statusNote: "For now this keeps your difficulty, lesson plan, small step and prediction, and your reports from shared experiments, in this browser only. Classroom reports for courses, reflections and sharing are not available yet.",
   privacy: {
     title: "Written for you to read",
     body: "By default, only you can see your records. When you want to share, you choose one item at a time. Anything you don’t choose stays private.",
@@ -13,7 +13,7 @@ export const portfolio: Translation<typeof source> = {
   },
   layers: {
     title: "This will grow into a timeline",
-    intro: "Four ways to look back on the same experience. Part of “What I did” is here now. The rest is coming soon.",
+    intro: "Four ways to look back on the same experience. Part of “What I did” is here now. “What happened” and “What I thought” hold only your shared experiment reports so far. The rest is coming soon.",
     items: [
       {
         name: "What I did",
@@ -35,14 +35,14 @@ export const portfolio: Translation<typeof source> = {
   },
   prompts: {
     title: "Not sure where to start? Answer three questions",
-    intro: "They are only prompts, and you can skip any of them. You can’t write here yet.",
+    intro: "Reports for shared experiments use these three questions. You can’t write other reflections here yet.",
     questions: ["What happened?", "What surprised you?", "What will you change next time?"],
   },
   records: {
     title: "Your records",
     loading: "Reading the records in this browser…",
     empty:
-      "There are no records of yours in this browser yet. They will appear here once you take a unit and write a prediction. Records don’t follow you to another device or browser, or survive clearing your browsing data.",
+      "There are no records of yours in this browser yet. They will appear here once you take a unit and write a prediction, or join a shared experiment. Records don’t follow you to another device or browser, or survive clearing your browsing data.",
     emptyLink: "Start with “{unit}”",
     course: "Units you took",
     unitDone: "Finished",

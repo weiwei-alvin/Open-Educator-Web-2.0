@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BottleneckForm } from "@/components/BottleneckForm";
+import { RoundStatus } from "@/components/experiment/RoundStatus";
 import { MarkedTopic } from "@/components/MarkedTopic";
 import { StatusTag } from "@/components/StatusTag";
+import { currentRound } from "@/lib/experiment/round";
 import { getMessages } from "@/lib/i18n";
+import { toLocale } from "@/lib/locale";
 import styles from "./home.module.css";
 
 const levels = ["observe", "try", "full"] as const;
@@ -15,7 +18,7 @@ export async function generateMetadata({ params }: PageProps<"/[locale]">): Prom
 
 export default async function HomePage({ params }: PageProps<"/[locale]">) {
   const { locale } = await params;
-  const { common, home } = getMessages(locale);
+  const { common, home, experiment: round } = getMessages(locale);
   const { experiment, bottleneck } = home;
   return (
     <>
@@ -24,7 +27,6 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
         <section className={styles.experiment} aria-labelledby="experiment-heading">
           <div className={styles.heading}>
             <h2 id="experiment-heading">{experiment.heading}</h2>
-            <StatusTag>{common.status.comingSoon}</StatusTag>
           </div>
           <MarkedTopic
             text={experiment.topic}
@@ -32,17 +34,24 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
             grid={locale === "zh"}
           />
           <p>{experiment.body}</p>
+          <RoundStatus
+            locale={toLocale(locale)}
+            round={{ id: currentRound.id, startsOn: currentRound.startsOn }}
+            messages={round.status}
+          />
           <ul className={styles.levels} aria-label={experiment.levelsLabel}>
             {levels.map((level) => (
               <li key={level}>
-                <Link href={`/${locale}/studio#${level}`}>
+                <Link href={`/${locale}/studio/${currentRound.id}#${level}`}>
                   <strong>{experiment.levels[level].name}</strong>
                   <span>{experiment.levels[level].action}</span>
                 </Link>
               </li>
             ))}
           </ul>
-          <p className="muted small">{experiment.notOpen}</p>
+          <p>
+            <Link href={`/${locale}/studio/${currentRound.id}`}>{experiment.more}</Link>
+          </p>
         </section>
         <section className={styles.bottleneck} aria-labelledby="bottleneck-heading">
           <div className={styles.heading}>

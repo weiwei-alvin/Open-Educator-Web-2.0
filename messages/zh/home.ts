@@ -6,10 +6,10 @@ export const home = {
     /** The part of the topic circled in red pen. Must appear in `topic`. */
     topicMark: "錯",
     body: "給學生一份 AI 寫的答案。它讀起來很順、很可信，只藏了一個似是而非的關鍵錯誤。請學生把它找出來，並說明理由。",
-    notOpen: "第一輪還沒開始，所以現在沒有參與人數，也沒有上一輪總結。你可以先看看三種參與方式，選哪一種都很好。",
+    more: "看這一輪的說明和四科範例",
     levelsLabel: "三種參與方式",
     levels: {
-      observe: { name: "旁觀", action: "讀主題、文章與總結" },
+      observe: { name: "旁觀", action: "讀主題說明和四科範例" },
       try: { name: "試一次", action: "在課堂做一小步，用三句話回報" },
       full: { name: "完整", action: "試兩次，留下證據與反思" },
     },

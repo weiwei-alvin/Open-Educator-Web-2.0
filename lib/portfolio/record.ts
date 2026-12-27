@@ -3,6 +3,9 @@
  * Plain functions over plain data: nothing here touches storage or the network.
  */
 
+import { readExperiments, type ExperimentRecord } from "./experiment.ts";
+import { isDate, isObject, text } from "./read.ts";
+
 export const PORTFOLIO_KEY = "oew:portfolio:v1";
 export const SCHEMA = "oew.portfolio/0.1";
 
@@ -98,9 +101,11 @@ export type Portfolio = {
   current: string | null;
   /** Oldest first. */
   records: MicroCourseRecord[];
+  /** Shared experiments the teacher joined, oldest first. Data saved before ticket 08 has none. */
+  experiments: ExperimentRecord[];
 };
 
-export const emptyPortfolio: Portfolio = { schema: SCHEMA, local_id: "", current: null, records: [] };
+export const emptyPortfolio: Portfolio = { schema: SCHEMA, local_id: "", current: null, records: [], experiments: [] };
 export const defaultSheet: Sheet = { example: "present-perfect", prefill: {}, answers: {} };
 export const defaultMicroCourse = "teaching-present-perfect/unit-1";
 
@@ -244,6 +249,7 @@ export function parsePortfolio(raw: string | null): Portfolio {
     local_id: text(data.local_id),
     current: records.some(({ id }) => id === data.current) ? (data.current as string) : null,
     records,
+    experiments: readExperiments(data.experiments),
   };
 }
 
@@ -313,8 +319,3 @@ function json(raw: string): unknown {
     return undefined;
   }
 }
-const isObject = (value: unknown): value is Record<string, unknown> =>
-  typeof value === "object" && value !== null && !Array.isArray(value);
-const text = (value: unknown): string => (typeof value === "string" ? value : "");
-const isDate = (value: unknown): value is string =>
-  typeof value === "string" && !Number.isNaN(Date.parse(value));

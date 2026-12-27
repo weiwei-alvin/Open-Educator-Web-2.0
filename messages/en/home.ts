@@ -8,10 +8,10 @@ export const home: Translation<typeof source> = {
     topic: "Where does the AI answer go wrong?",
     topicMark: "wrong",
     body: "Give students an answer written by AI. It reads smoothly and sounds credible, but hides one plausible key error. Ask them to find it and explain why it is wrong.",
-    notOpen: "Round one hasn’t started, so there are no participants or past summaries to show. Have a look at the three ways to take part. Any of them is a good choice.",
+    more: "Read about this round and see examples in four subjects",
     levelsLabel: "Three ways to take part",
     levels: {
-      observe: { name: "Watch", action: "Read the topic, articles and summary" },
+      observe: { name: "Watch", action: "Read about the topic and see four examples" },
       try: { name: "Try once", action: "Take one small step in class and report in three sentences" },
       full: { name: "Full experiment", action: "Try twice, with evidence and reflection" },
     },
