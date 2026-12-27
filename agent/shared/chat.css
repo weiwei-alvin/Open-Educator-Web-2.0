@@ -29,3 +29,8 @@
 .oew-dialog { width: min(32rem, calc(100vw - 2rem)); padding: 1.5rem; border: 1px solid var(--chat-border); background: var(--chat-bg); color: var(--chat-text); }
 .oew-dialog[open] { display: grid; gap: 1rem; }
 .oew-dialog::backdrop { background: rgb(19 31 49 / 0.45); }
+.oew-dialog dl, .oew-dialog dd { margin: 0; }
+.oew-facts { display: grid; gap: 0.25rem; }
+.oew-facts dt { color: var(--chat-muted); font-size: 0.9375rem; }
+.oew-facts dd { margin-bottom: 0.5rem; overflow-wrap: anywhere; }
+.oew-chat .oew-card ul { margin: 0; padding-left: 1.25rem; }

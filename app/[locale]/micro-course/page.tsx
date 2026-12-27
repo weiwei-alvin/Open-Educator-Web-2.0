@@ -3,10 +3,12 @@ import { notFound } from "next/navigation";
 import { MicroCourseFlow } from "@/components/micro-course/MicroCourseFlow";
 import { PageIntro } from "@/components/PageIntro";
 import { optionTree, type OptionTree } from "@/content/option-tree";
+import { callerOrigin } from "@/lib/caller-origin";
 import { getCourse } from "@/lib/course/catalog";
 import { localize } from "@/lib/course/localize";
 import { getMessages } from "@/lib/i18n";
 import { isLocale } from "@/lib/locale";
+import { getStory } from "@/lib/story/catalog";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/micro-course">): Promise<Metadata> {
   return { title: getMessages((await params).locale).microCourse.title };
@@ -32,6 +34,8 @@ export default async function MicroCoursePage({ params }: PageProps<"/[locale]/m
         tree={localize<OptionTree<string>>(optionTree, language)}
         courseId={course.id}
         unit={unit}
+        callerOrigin={callerOrigin}
+        hasStory={getStory(language) !== undefined}
       />
     </div>
   );

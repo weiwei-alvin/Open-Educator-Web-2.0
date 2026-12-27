@@ -22,7 +22,7 @@ function script(body, everything) {
     if (everything.includes("BADTWICE") || (everything.includes("BADONCE") && !retry)) return { text: '{"hypotheses":[{"text":"只有一個"}]}' };
     return { text: JSON.stringify(GOOD) };
   }
-  if (system.includes("教學導師。")) return { text: "這堂課用現在完成式示範怎麼比對目標、證據和練習。試行草稿，沒有附研究出處。" };
+  if (system.includes("教學導師。")) return { text: "這堂課用現在完成式示範怎麼比對目標、證據和練習。試行草稿，方法附有出處。" };
   if (system.includes("成長夥伴，陪老師")) {
     if (last.startsWith("我選定的假設") && tools.includes("website_open_unit")) {
       return done.has("website_open_unit") ? { text: "單元一已經放在畫面上。" } : { call: ["website_open_unit", { unit_id: "unit-1" }] };
@@ -33,6 +33,7 @@ function script(body, everything) {
     return { text: "（劇本）兩個假設和一堂課都整理好了，請選一個。" };
   }
   // 示範呼叫端
+  if (last.startsWith("OEW 交回了一份摘要")) return { text: `（劇本）收到交回的摘要：${JSON.parse(last.slice(last.indexOf("{"))).next_step}` };
   if (last.startsWith("我選定的假設")) {
     return done.has("website_open_oew_page") ? { text: `（劇本）結果：${results.at(-1).content}` } : { call: ["website_open_oew_page", { unit_id: "unit-1" }] };
   }

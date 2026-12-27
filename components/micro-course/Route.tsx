@@ -7,6 +7,7 @@ import { useProgress } from "@/components/course/useProgress";
 import type { Unit } from "@/lib/course/types";
 import type { Messages } from "@/lib/i18n";
 import type { MicroCourseRecord } from "@/lib/portfolio/record";
+import { Handback } from "./Handback";
 import styles from "./micro-course.module.css";
 import { Summary } from "./Summary";
 
@@ -23,6 +24,8 @@ type Props = {
   /** Set right after the teacher confirms, so reading continues here. */
   focus: boolean;
   onStartNew(): void;
+  callerOrigin: string;
+  hasStory: boolean;
 };
 
 /** After a hypothesis is confirmed: what comes next, and the summary at the end. */
@@ -37,6 +40,8 @@ export function Route({
   cannotSave,
   focus,
   onStartNew,
+  callerOrigin,
+  hasStory,
 }: Props) {
   const m = messages.route;
   const { progress } = useProgress(courseId, unit);
@@ -50,6 +55,10 @@ export function Route({
   const started = progress.reached > 0 || Object.keys(progress.choices).length > 0;
   const unitStatus = progress.finished ? m.done : started ? m.inProgress : m.notStarted;
   const planStatus = <span className="muted">{record.plan ? m.done : m.notStarted}</span>;
+
+  const handback = {
+    language, messages, callerOrigin, record, unit, finished: progress.finished, courseUrl,
+  };
 
   return (
     <section className={styles.route} aria-labelledby="route-title">
@@ -76,6 +85,12 @@ export function Route({
             <span>{m.confirmed}</span>
             <span className="muted">{m.done}</span>
           </li>
+          {hasStory && (
+            <li>
+              <span>{messages.story.title}</span>
+              <Link href={`/${language}/micro-course/story`}>{messages.story.open}</Link>
+            </li>
+          )}
           <li>
             <span>{unit.title}</span>
             <span className="muted">{unitStatus}</span>
@@ -106,6 +121,15 @@ export function Route({
         />
       ) : (
         <p>{m.later}</p>
+      )}
+
+      {progress.finished && record.plan ? (
+        <Handback key={record.id} {...handback} />
+      ) : (
+        <details className={styles.early}>
+          <summary>{messages.handback.early}</summary>
+          <Handback key={record.id} {...handback} />
+        </details>
       )}
 
       <footer className={player.footer}>

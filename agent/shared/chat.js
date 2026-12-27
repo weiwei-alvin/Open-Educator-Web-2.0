@@ -48,11 +48,14 @@ function watchDefaultMode(router, onScripted) {
  *   strings    畫面文字
  *   unitUrl    固定規則模式下，老師自己按的單元一連結
  *   initialText 先填進輸入框的文字；老師按送出前不會送出
- *   onChosen   老師確認假設時呼叫：{ messages, picked, text }
+ *   openUnit   { action, run }：打開單元要先經老師確認的頁面用這個，取代 unitUrl
+ *   actionDetails 確認視窗裡要多顯示的內容，回傳一個節點
+ *   onChosen   老師確認假設時呼叫：{ messages, picked, text, mode }
  *   onScripted 沒有 AI 假設可用時呼叫：{ messages, unsent }，由頁面接手，不放通用的假設卡
- * 回傳 { engine, dispose }。
+ * 回傳 { engine, add, receive, dispose }。add 把一張卡放進對話；
+ * receive 把別頁交回的資料交給 AI，等手上的這一輪做完才送，額度用完就不送。
  */
-export async function mountChat(root, { base, language, strings: t, unitUrl, initialText = "", onChosen, onScripted }) {
+export async function mountChat(root, { base, language, strings: t, unitUrl, openUnit, actionDetails, initialText = "", onChosen, onScripted }) {
   const log = element("div", { className: "oew-log", role: "log" });
   const status = element("p", { className: "oew-status" });
   status.setAttribute("role", "status");
@@ -70,6 +73,7 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ini
 
   const manifest = await (await fetch(`${base}/agent-manifest.json`)).json();
   let busy = false;
+  let turn = Promise.resolve(); // 最近一輪
   let started = false;
   let invited = false; // 這段對話已經成功邀請過 OEW
   let scriptedReason = null; // 這一輪 Worker 回報的原因
@@ -124,6 +128,7 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ini
     const no = element("button", { type: "button", className: "oew-quiet", textContent: t.actionNo });
     const dialog = element("dialog", { className: "oew-dialog" }, title,
       ...items.map((item) => element("p", { textContent: t.actions?.[item.action] || `${item.action} (${item.origin}) ${JSON.stringify(item.arguments)}` })),
+      actionDetails?.(items) ?? "",
       element("div", { className: "oew-actions" }, yes, no));
     yes.addEventListener("click", () => dialog.close("yes"));
     no.addEventListener("click", () => dialog.close("no"));
@@ -140,8 +145,19 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ini
   engine.trace.addEventListener("event", onTrace);
 
   // --- 單元連結 ---
-  const onOpenUnit = ({ detail }) => add(element("p", { className: "oew-unit" },
-    element("a", { href: detail.url || detail.path, target: "_blank", rel: "noopener", textContent: t.openUnit })));
+  const onOpenUnit = ({ detail }) => {
+    if (!openUnit) {
+      add(element("p", { className: "oew-unit" },
+        element("a", { href: detail.url || detail.path, target: "_blank", rel: "noopener", textContent: t.openUnit })));
+      return;
+    }
+    // 分頁被擋下或關掉時，老師可以自己再打開；內容一樣先看過。
+    const button = element("button", { type: "button", textContent: t.openUnit });
+    button.addEventListener("click", async () => {
+      if (await engine.onActionConfirm([{ action: openUnit.action }])) openUnit.run();
+    });
+    add(element("p", { className: "oew-unit" }, button));
+  };
   window.addEventListener("oew:open-unit", onOpenUnit);
 
   // --- 假設卡：老師選一個，或自己改寫 ---
@@ -173,7 +189,7 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ini
       if (!picked) { problem.textContent = t.chooseFirst; edit.focus(); return; }
       for (const control of card.elements) control.disabled = true;
       problem.textContent = t.chosen;
-      onChosen?.({ messages: [...messages], picked: chosen, text: picked });
+      onChosen?.({ messages: [...messages], picked: chosen, text: picked, mode: result.mode });
       if (ended) onOpenUnit({ detail: { url: unitUrl } }); // 沒有 AI 可用，由老師自己打開
       else run(t.pickMessage.replace("{text}", picked), { typed: false });
     });
@@ -200,13 +216,15 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ini
     return { asked, value: answer ? checkHypotheses(answer.text).value : null };
   }
 
-  async function run(text, { typed = true } = {}) {
+  const run = (...args) => (turn = runTurn(...args));
+
+  async function runTurn(text, { typed = true, shown = true } = {}) {
     busy = true;
     started = true;
     send.disabled = true;
     send.textContent = t.send;
     if (typed) messages.push(text);
-    say("teacher", text);
+    if (shown) say("teacher", text);
     status.textContent = t.working;
     scriptedReason = null;
     const from = engine.trace.events.length;
@@ -264,6 +282,11 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ini
   root.dataset.ready = "true";
   return {
     engine,
+    add,
+    async receive(text) {
+      while (busy) await turn;
+      if (!ended) await run(text, { typed: false, shown: false });
+    },
     dispose() {
       unwatch();
       engine.trace.removeEventListener("event", onTrace);

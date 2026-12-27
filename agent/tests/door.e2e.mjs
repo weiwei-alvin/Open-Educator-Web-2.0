@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { FAKE_KEY, seen, startFakeOllama } from "./fake-ollama.mjs";
 import { OEW, buildAll, launch, open, startSites, worker } from "./harness.mjs";
+import { SHEET, UNIT, finishUnit, portfolio } from "./steps.mjs";
 
 const OUT = process.env.OUT || new URL("./results/", import.meta.url).pathname;
 mkdirSync(OUT, { recursive: true });
@@ -17,15 +18,12 @@ let passed = 0;
 const check = async (name, fn) => { await fn(); passed++; lines.push(`PASS ${name}`); console.log(`PASS ${name}`); };
 const shot = (page, name) => page.screenshot({ path: `${OUT}/${name}.png`, fullPage: true });
 const FLOW = `${OEW}/zh/micro-course`;
-const UNIT = "/zh/courses/teaching-present-perfect/unit-1";
 /** 首頁：等到 React 接手表單再操作。 */
-const SHEET = "/zh/courses/teaching-present-perfect/unit-3";
 const plain = async (url, extra) => {
   const page = await open(browser, url, { ready: false, ...extra });
   await page.waitForLoadState("networkidle");
   return page;
 };
-const portfolio = (page) => page.evaluate(() => JSON.parse(localStorage.getItem("oew:portfolio:v1")));
 const texts = (page, selector) => page.locator(selector).allInnerTexts();
 const answer = async (page, { situation, independent, practice, topic }) => {
   for (const [name, value] of Object.entries({ situation, independent, practice })) await page.check(`input[name="tree-${name}"][value="${value}"]`);
@@ -33,17 +31,6 @@ const answer = async (page, { situation, independent, practice, topic }) => {
 };
 const toOptions = (page) => page.click("text=不送給 AI，改用固定選項");
 const confirm = (page) => page.click('form[aria-labelledby="tree-title"] button[type="submit"]');
-
-/** 照老師的操作把單元一做完。 */
-async function finishUnit(page) {
-  for (;;) {
-    for (const set of await page.locator("main fieldset").all()) await set.locator("input").first().check();
-    for (const box of await page.locator("main textarea").all()) await box.fill("練習沒有對準目標。");
-    const last = await page.locator("text=完成這個單元").count();
-    await page.click(last ? "text=完成這個單元" : 'main button:text-is("下一步")');
-    if (last) return;
-  }
-}
 
 /** 寫一小步與預測，存進成長檔案，再回微課程頁。 */
 async function finishSheet(page, { step, guess }) {
@@ -269,7 +256,7 @@ try {
     await confirm(p);
     await p.waitForSelector("#route-title");
     await p.evaluate(() => {
-      const steps = { choices: { learned: "yes", reason: "recognition" }, reflections: { "own-alignment": "x" }, step: 4, reached: 4, finished: true };
+      const steps = { choices: { learned: "yes", reason: "recognition" }, reflections: { "own-alignment": "x" }, step: 5, reached: 5, finished: true };
       const saved = JSON.parse(localStorage.getItem("oew:portfolio:v1"));
       const [record] = saved.records;
       const fields = { ...record.sheet.prefill, next_step: "Sort six examples by subject.", prediction: "Half will get it right." };

@@ -109,17 +109,18 @@ export function agentStart(
   picked: Omit<Hypothesis, "edited"> | undefined,
   text: string,
   language: "zh" | "en",
+  mode: "agent" | "scripted" = "agent",
 ): RecordStart {
   return {
     language,
-    mode: "agent",
+    mode,
     difficulty: messages[0] ?? "",
     evidence: messages.slice(1).join("\n"),
     hypotheses: [confirmed(picked, text)],
     // The agents write no worksheet drafts. Only the evidence they found missing carries over.
     sheet: {
       example: fromDifficulty,
-      prefill: picked ? { evidence_task: picked.missing } : {},
+      prefill: picked?.missing ? { evidence_task: picked.missing } : {},
       answers: {},
     },
   };

@@ -1,5 +1,6 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { validateCourse } from "../lib/course/validate.ts";
+import { validateStories } from "../lib/story/validate.ts";
 
 /** Runs before every build: invalid course content stops the build and names the location. */
 const folder = new URL("../content/courses/", import.meta.url);
@@ -22,5 +23,15 @@ for (const file of files) {
   if (errors.length > 0) failed = true;
   else console.log(`content/courses/${file} is valid`);
 }
+
+let storyErrors: string[];
+try {
+  storyErrors = validateStories(JSON.parse(readFileSync(new URL("../content/stories.json", import.meta.url), "utf8")));
+} catch (error) {
+  storyErrors = [String(error)];
+}
+for (const error of storyErrors) console.error(`content/stories.json ${error}`);
+if (storyErrors.length > 0) failed = true;
+else console.log("content/stories.json is valid");
 
 process.exit(failed ? 1 : 0);

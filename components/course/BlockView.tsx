@@ -1,5 +1,5 @@
 import type { Progress } from "@/lib/course/progress";
-import type { Block, CaseBlock, ChoiceBlock, CompareBlock } from "@/lib/course/types";
+import type { Block, CaseBlock, ChoiceBlock, CompareBlock, MethodCardBlock } from "@/lib/course/types";
 import type { Messages } from "@/lib/i18n";
 import styles from "./BlockView.module.css";
 
@@ -53,6 +53,8 @@ export function BlockView({ block, progress, messages, onChoose, onWrite }: Prop
           </p>
         </div>
       );
+    case "method-card":
+      return <MethodCard block={block} messages={messages.method} />;
     default:
       return null;
   }
@@ -157,5 +159,42 @@ function Compare({ block, sampleNote }: { block: CompareBlock<string>; sampleNot
       </table>
       {hasSample && <p className="muted small">{sampleNote}</p>}
     </div>
+  );
+}
+
+function MethodCard({ block, messages: m }: { block: MethodCardBlock<string>; messages: Messages["course"]["method"] }) {
+  const list = (items: string[]) => (
+    <ul className={styles.list}>
+      {items.map((item) => (
+        <li key={item}>{item}</li>
+      ))}
+    </ul>
+  );
+  return (
+    <section className={`stack prose ${styles.method}`} aria-labelledby={`title-${block.id}`}>
+      <h3 id={`title-${block.id}`}>{block.name}</h3>
+      <ol className={styles.list}>
+        {block.how.map((item) => (
+          <li key={item}>{item}</li>
+        ))}
+      </ol>
+      <h4>{m.why}</h4>
+      <p>{block.why}</p>
+      <h4>{m.when}</h4>
+      {list(block.when)}
+      <h4>{m.notWhen}</h4>
+      {list(block.notWhen)}
+      <h4>{m.sources}</h4>
+      <ul className={styles.list}>
+        {block.sources.map(({ citation, supports, url }) => (
+          <li key={citation}>
+            <span lang="en">{url ? <a href={url}>{citation}</a> : citation}</span>
+            <br />
+            {supports}
+          </li>
+        ))}
+      </ul>
+      <p className="muted small">{m.note}</p>
+    </section>
   );
 }

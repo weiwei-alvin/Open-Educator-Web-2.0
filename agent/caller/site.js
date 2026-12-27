@@ -1,5 +1,6 @@
 import { mountChat } from "./agent/chat.js";
-import { config } from "./config.js";
+import { handbackCard, startPreview } from "./cards.js";
+import { openOew, prepare, preparedStart, receiveHandback } from "./handoff.js";
 import { strings } from "./strings.js";
 
 const language = new URLSearchParams(location.search).get("lang") === "en" ? "en" : "zh";
@@ -13,11 +14,34 @@ if (language === "en") Object.assign(other, { href: "?lang=zh", lang: "zh-Hant",
 
 const root = document.querySelector("#chat");
 try {
-  window.oewChat = await mountChat(root, {
+  const chat = await mountChat(root, {
     base: new URL("./", import.meta.url).href.replace(/\/$/, ""),
     language,
     strings: t.chat,
-    unitUrl: `${config.oewOrigin}/${language}/courses/teaching-present-perfect/unit-1`,
+    openUnit: { action: "open_oew_page", run: () => openOew(language) },
+    actionDetails: () => startPreview(preparedStart(), t.handoff),
+    onChosen({ messages, picked, text, mode }) {
+      const [difficulty, ...evidence] = messages;
+      prepare({
+        language,
+        mode,
+        unit_id: "unit-1",
+        difficulty: difficulty ?? "",
+        evidence: evidence.join("\n"),
+        hypotheses: [{
+          text,
+          support: picked?.support ?? "",
+          counter_evidence: picked?.counter_evidence ?? "",
+          missing: picked?.missing ?? "",
+          edited: text !== picked?.text,
+        }],
+      });
+    },
+  });
+  window.oewChat = chat;
+  receiveHandback((handback) => {
+    chat.add(handbackCard(handback, t.handoff));
+    chat.receive(t.handoff.message.replace("{json}", () => JSON.stringify(handback)));
   });
 } catch (error) {
   console.error(error);

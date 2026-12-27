@@ -61,7 +61,7 @@ function buildNetwork(out, source, replacements, options) {
 
 function copyChat(out) {
   mkdirSync(path.join(out, "agent"), { recursive: true });
-  for (const file of ["chat.js", "chat.css", "hypotheses.js"]) cpSync(path.join(HERE, "shared", file), path.join(out, "agent", file));
+  for (const file of ["chat.js", "chat.css", "hypotheses.js", "handoff.js"]) cpSync(path.join(HERE, "shared", file), path.join(out, "agent", file));
 }
 
 /** 給教學導師與成長夥伴讀的單元重點，直接取自課程檔，不另外寫一份。 */
@@ -78,7 +78,7 @@ function unitSummary() {
     dataNote: blocks.find((b) => b.type === "case").dataNote[lang],
     keyPoints: blocks.filter((b) => b.id === "diagnosis-summary" || b.id === "diagnosis-limit").map((b) => b.body[lang]),
     reviewStatus: course.reviewStatus,
-    sources: blocks.filter((b) => b.type === "reference").map((b) => b.source[lang]),
+    sources: blocks.filter((b) => b.type === "method-card").flatMap((b) => b.sources.map((s) => s.citation)),
     path: `/${lang}/courses/${course.id}/${unit.id}`,
   });
   return { zh: summary("zh"), en: summary("en") };
@@ -112,7 +112,7 @@ export function build({ publicDir = path.join(ROOT, "public"), callerDir = path.
   rmSync(callerDir, { recursive: true, force: true });
   mkdirSync(callerDir, { recursive: true });
   copyChat(callerDir);
-  for (const file of ["index.html", "site.js", "site-actions.js", "strings.js", "_headers"]) cpSync(path.join(HERE, "caller", file), path.join(callerDir, file));
+  for (const file of ["index.html", "site.js", "site-actions.js", "handoff.js", "cards.js", "strings.js", "_headers"]) cpSync(path.join(HERE, "caller", file), path.join(callerDir, file));
   writeFileSync(path.join(callerDir, "config.js"), `export const config = ${JSON.stringify({ oewOrigin: oew })};\n`);
   logs.push(buildNetwork(callerDir, path.join(HERE, "caller/teacher_ai.hocon"), { OEW_INVITE: `${oew}/invite/oew_micro_course` }, {
     name: "teacher_ai", frontMan: "teacher_ai", brand: "示範：老師自己的 AI", router, peers: [oew],

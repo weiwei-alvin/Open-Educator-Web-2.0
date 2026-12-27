@@ -32,6 +32,16 @@ export type CompareBlock<L> = Of<"compare", {
 }>;
 export type CompareCell<L> = { text: L; sample?: string; mismatch?: boolean };
 export type ReflectionBlock<L> = Of<"reflection", { prompt: L; hint: L }>;
+/** SPEC §5.5: a method without a source does not go into a course. */
+export type MethodCardBlock<L> = Of<"method-card", {
+  name: L;
+  how: L[];
+  why: L;
+  /** `citation` is the original reference, shown as is in both languages. */
+  sources: { citation: string; supports: L; url?: string }[];
+  when: L[];
+  notWhen: L[];
+}>;
 
 /** Shown by its own page, not by the player, so it must be the only block in an open unit. */
 export type WorksheetBlock<L> = Of<"worksheet", {
@@ -54,7 +64,8 @@ export type RenderedBlock<L> =
   | CaseBlock<L>
   | ChoiceBlock<L>
   | CompareBlock<L>
-  | ReflectionBlock<L>;
+  | ReflectionBlock<L>
+  | MethodCardBlock<L>;
 
 export type Block<L> = RenderedBlock<L> | WorksheetBlock<L> | FutureBlock<L>;
 
@@ -64,6 +75,7 @@ export const renderedTypes: readonly string[] = [
   "choice",
   "compare",
   "reflection",
+  "method-card",
 ] satisfies RenderedBlock<unknown>["type"][];
 
 export type Step<L> = { id: string; title: L; blocks: Block<L>[] };

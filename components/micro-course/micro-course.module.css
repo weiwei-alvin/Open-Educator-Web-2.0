@@ -61,3 +61,17 @@
   .hypothesis dl { padding-left: 0; }
   .hypothesis dd, .facts dd { margin-bottom: var(--space-1); }
 }
+
+/* Groups rows without breaking the two columns of .facts. */
+.rows { display: contents; }
+.handback {
+  max-width: 48rem;
+  margin: 0;
+  padding: var(--space-3);
+  background: var(--color-bg-quiet);
+  font: inherit;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.early summary { display: list-item; min-height: var(--target); padding-block: var(--space-1); cursor: pointer; }
+.early[open] summary { margin-bottom: var(--space-2); }

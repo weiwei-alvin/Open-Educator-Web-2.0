@@ -1,14 +1,16 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useRef, useState, useSyncExternalStore } from "react";
 import player from "@/components/course/UnitPlayer.module.css";
 import { updatePortfolio, usePortfolio } from "@/components/portfolio/usePortfolio";
 import type { OptionTree } from "@/content/option-tree";
 import type { Unit } from "@/lib/course/types";
 import type { Messages } from "@/lib/i18n";
 import { readDraft, setDraft } from "@/lib/micro-course/draft";
+import { cameFromCaller, rememberReturn, type Start } from "@/lib/micro-course/handoff";
 import { agentStart } from "@/lib/micro-course/tree";
 import { currentRecord, setCurrent, startRecord, type RecordStart } from "@/lib/portfolio/record";
+import { Arrival } from "./Arrival";
 import styles from "./micro-course.module.css";
 import { MicroCourseChat } from "./MicroCourseChat";
 import { OptionTreeForm } from "./OptionTreeForm";
@@ -21,7 +23,13 @@ type Props = {
   tree: OptionTree<string>;
   courseId: string;
   unit: Unit<string>;
+  /** Only pages from this origin may pass a difficulty in or get the summary back. */
+  callerOrigin: string;
+  /** False when no story is approved in this language; the flow goes on without one. */
+  hasStory: boolean;
 };
+
+const never = () => () => {};
 
 /**
  * Door two, the same route an outside invitation leads to: difficulty and evidence, confirmed
@@ -29,7 +37,7 @@ type Props = {
  * `chat` runs the AI agents; `options` is the no-model version; `fallback` is `options` shown
  * under a conversation that could not go on.
  */
-export function MicroCourseFlow({ language, messages: m, comingSoon, tree, courseId, unit }: Props) {
+export function MicroCourseFlow({ language, messages: m, comingSoon, tree, courseId, unit, callerOrigin, hasStory }: Props) {
   const { portfolio, ready, cannotSave } = usePortfolio();
   const [mode, setMode] = useState<"chat" | "options" | "fallback">("chat");
   const [text, setText] = useState(readDraft);
@@ -38,12 +46,15 @@ export function MicroCourseFlow({ language, messages: m, comingSoon, tree, cours
   const [confirmedHere, setConfirmedHere] = useState(false);
   /** Each new difficulty gets a conversation of its own. */
   const [round, setRound] = useState(0);
+  const fromCaller = useSyncExternalStore(never, cameFromCaller, () => false);
+  const [arrival, setArrival] = useState<"open" | "missing" | "declined" | "accepted" | "over">("open");
+  const arriving = fromCaller && arrival === "open";
   const chat = useRef<HTMLDivElement>(null);
 
   const current = currentRecord(portfolio);
   // The worksheet can also start a record of its own, without a hypothesis.
   const saved = current && current.hypotheses.length > 0 ? current : undefined;
-  const record = startingNew ? undefined : saved;
+  const record = startingNew || arriving ? undefined : saved;
 
   function confirm(start: RecordStart) {
     updatePortfolio((now) => startRecord(now, { ...start, micro_course: `${courseId}/${unit.id}` }));
@@ -58,6 +69,33 @@ export function MicroCourseFlow({ language, messages: m, comingSoon, tree, cours
     setMode("chat");
     setRound(round + 1);
     setConfirmedHere(false);
+    setArrival("over");
+  }
+
+  function endArrival(result: "missing" | "declined" | "accepted") {
+    setArrival(result);
+    // A reload should not ask for the same content again.
+    history.replaceState(history.state, "", location.pathname);
+  }
+
+  function accept(id: string, start: Start) {
+    const [picked] = start.hypotheses;
+    const said = [start.difficulty, ...(start.evidence ? [start.evidence] : [])];
+    let saved = "";
+    updatePortfolio((now) => {
+      const next = startRecord(now, {
+        ...agentStart(said, picked, picked.text, start.language, start.mode),
+        // The caller knows whether the teacher rewrote it; the texts alone do not show it.
+        hypotheses: start.hypotheses,
+        micro_course: `${courseId}/${start.unit_id}`,
+      });
+      saved = next.current ?? "";
+      return next;
+    });
+    rememberReturn(id, saved);
+    setStartingNew(false);
+    setConfirmedHere(true);
+    endArrival("accepted");
   }
 
   function switchToOptions() {
@@ -66,9 +104,14 @@ export function MicroCourseFlow({ language, messages: m, comingSoon, tree, cours
   }
 
   // The agents still have something to say after the choice, so the conversation stays.
-  const showChat = ready && mode !== "options" && (!record || confirmedHere);
+  const talkedHere = confirmedHere && arrival !== "accepted";
+  const showChat = ready && !arriving && mode !== "options" && (!record || talkedHere);
+  if (arriving) {
+    return <Arrival messages={m} callerOrigin={callerOrigin} onAccept={accept} onNone={endArrival} />;
+  }
   return (
     <>
+      {(arrival === "missing" || arrival === "declined") && <p role="status">{m.arrival[arrival]}</p>}
       {startingNew && saved && (
         <p>
           {m.resume}{" "}
@@ -140,6 +183,8 @@ export function MicroCourseFlow({ language, messages: m, comingSoon, tree, cours
           cannotSave={cannotSave}
           focus={confirmedHere}
           onStartNew={startNew}
+          callerOrigin={callerOrigin}
+          hasStory={hasStory}
         />
       )}
     </>

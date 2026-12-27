@@ -15,6 +15,13 @@ export const course = {
   feedback: "回饋",
   feedbackNote: "回饋是事先寫好的，會依你的選擇改變，不是 AI 產生的。",
   sampleNote: "英文例句是為了說明而寫的。",
+  method: {
+    why: "為什麼可能有用",
+    when: "什麼時候適合",
+    notWhen: "什麼時候不適合",
+    sources: "出處",
+    note: "出處的書目已經核對，說明是 AI 依摘要與二手介紹整理的，還沒有對照全文，也還沒有經過審查。",
+  },
   back: "上一步",
   next: "下一步",
   finish: "完成這個單元",

@@ -54,7 +54,7 @@ npm run dev      # http://localhost:3000 ，會導向 /zh
 
 - 修改課程只改 JSON，不用動播放器。每段文字都有 `zh` 與 `en`；缺 `en` 時，英文頁顯示中文原文並加註。
 - 缺欄位、型別錯誤、重複 id 或連到不存在的選項時，`npm run build` 與 `npm test` 會失敗並指出位置，例如 `units[0].steps[1].blocks[0].options[2].feedback.zh`。
-- 可顯示的區塊：`text`、`case`、`choice`、`compare`、`reflection`。`worksheet` 由工作表頁顯示，必須是單元裡唯一的區塊，欄位代號要和 `lib/portfolio/record.ts` 一致。`rubric`、`experiment`、`transfer`、`reference`、`knowledge-node` 只定義格式，放進已開放的單元會被擋下。
+- 可顯示的區塊：`text`、`case`、`choice`、`compare`、`reflection`、`method-card`。`worksheet` 由工作表頁顯示，必須是單元裡唯一的區塊，欄位代號要和 `lib/portfolio/record.ts` 一致。`rubric`、`experiment`、`transfer`、`reference`、`knowledge-node` 只定義格式，放進已開放的單元會被擋下。
 - 進度存在瀏覽器的 `localStorage`，key 是 `oew:progress:v1:<課程>:<單元>`，不會送出。
 - 困難、教案、一小步與預測存在 `localStorage` 的 `oew:portfolio:v1`，格式在 `lib/portfolio/record.ts`，不會送出。
 - 工作表的檢查是 `lib/portfolio/checks.ts` 的固定規則，只看用字，不是 AI。
@@ -66,3 +66,12 @@ npm run dev      # http://localhost:3000 ，會導向 /zh
 - 固定選項的題目、假設與草稿都在 `content/option-tree.ts`，規則在 `lib/micro-course/tree.ts`；不經過模型。
 - 瀏覽器測試：`cd agent/tests && npm ci && npm run test:door`（需要 Chrome；AI 部分用假模型）。
 - 帶進教室、課堂回報與三句話反思在 `/[locale]/courses/<課程>/practice`，狀態規則在 `lib/portfolio/practice.ts`：狀態由已存的紀錄算出來，不另外儲存，缺前一步就不能往下走。瀏覽器測試是 `npm run test:practice`。
+
+## 示範呼叫端與交回
+
+- 流程：示範呼叫端（`agent/caller/`）邀請一次 → 老師選定假設 → 確認視窗列出全文 → 打開 `/[locale]/micro-course?from=demo-caller` → 老師在 OEW 頁面決定要不要保存 → 單元一、工作表、預測 → 摘要交回呼叫端，或複製文字。
+- 兩頁用 `postMessage` 交接，只收指定網域、指定視窗的訊息。格式與檢查在 `agent/shared/handoff.js`。內容不進網址。
+- 網站建置時也要設 `CALLER_ORIGIN`，要和示範呼叫端的網址一致。
+- 故事放在 `content/stories.json`，格式在 `content/story.schema.json`。這個 repo 是公開的，沒核准的文字不能放進來；缺同意或核准紀錄時建置會失敗。中英文分開核准，沒有核准的語言會跳過故事。
+- 單元一的方法卡（`method-card`）至少要有一筆出處，沒有就擋下建置。
+- 瀏覽器測試：`npm run test:handback`、`npm run test:story`（在 `agent/tests`）。

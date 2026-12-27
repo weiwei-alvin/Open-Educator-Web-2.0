@@ -88,3 +88,10 @@
   .compare td { padding-top: var(--space-1); }
   .cellColumn { display: block; color: var(--color-text-muted); font-size: var(--text-small); }
 }
+
+.method { padding: var(--space-3); border: 1px solid var(--color-line); }
+.method h4 { font-family: var(--font-title); font-weight: var(--weight-title); }
+.method a { overflow-wrap: anywhere; }
+.list { display: grid; gap: var(--space-1); padding-left: 1.25rem; }
+ol.list { list-style: decimal; }
+ul.list { list-style: disc; }

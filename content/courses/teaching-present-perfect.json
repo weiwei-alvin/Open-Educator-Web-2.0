@@ -438,6 +438,89 @@
           ]
         },
         {
+          "id": "method",
+          "title": {
+            "zh": "帶走一個方法",
+            "en": "One method to take with you"
+          },
+          "blocks": [
+            {
+              "id": "line-up",
+              "type": "method-card",
+              "name": {
+                "zh": "把目標、證據和練習對準",
+                "en": "Line up the goal, the evidence and the practice"
+              },
+              "how": [
+                {
+                  "zh": "先寫下目標：學生最後要能自己做到什麼。",
+                  "en": "Write the goal first: what students should be able to do on their own."
+                },
+                {
+                  "zh": "找一份要求相同的證據。目標是寫作，就看沒有提示的寫作。",
+                  "en": "Find evidence that asks for the same thing. If the goal is writing, look at writing done without prompts."
+                },
+                {
+                  "zh": "再回頭安排練習，讓最後一步和那份證據要求一樣的事。",
+                  "en": "Then plan the practice, so its last step asks for the same thing as that evidence."
+                }
+              ],
+              "why": {
+                "zh": "學習時做的事和使用時要做的事越像，學過的東西可能越容易想起來。只練過認出答案的學生，要自己寫的時候不一定想得到。",
+                "en": "What was learned may be easier to recall when learning and use ask for similar things. Students who have only practised spotting the answer may not think of it when they have to write."
+              },
+              "sources": [
+                {
+                  "citation": "Biggs, J. (1996). Enhancing teaching through constructive alignment. Higher Education, 32(3), 347–364.",
+                  "url": "https://doi.org/10.1007/BF00138871",
+                  "supports": {
+                    "zh": "提出讓教學目標、學習活動和評量互相對準的設計方式。原本談的是大學課程。",
+                    "en": "Proposes designing teaching so that goals, learning activities and assessment match. It was written about university courses."
+                  }
+                },
+                {
+                  "citation": "Lightbown, P. M., & Spada, N. (2013). How Languages Are Learned (4th ed.). Oxford University Press.",
+                  "supports": {
+                    "zh": "說明主要靠規則和操練學到的語言知識，在類似的測驗裡可能比較容易想起來，在溝通時比較難。書中也提醒，這方面的研究大多在實驗室裡進行。",
+                    "en": "Explains that language knowledge gained mainly through rules and drills may be easier to recall on similar tests than in communication. It also notes that most of this research was done in laboratories."
+                  }
+                },
+                {
+                  "citation": "Norris, J. M., & Ortega, L. (2000). Effectiveness of L2 instruction: A research synthesis and quantitative meta-analysis. Language Learning, 50(3), 417–528.",
+                  "supports": {
+                    "zh": "整理 49 組研究樣本後指出，用哪一種方式測量，可能影響看到的教學效果有多大。",
+                    "en": "After reviewing 49 study samples, it concludes that the type of measure used likely affects how large the effect of teaching appears."
+                  }
+                }
+              ],
+              "when": [
+                {
+                  "zh": "學生選擇題會，自己寫或說時卻用不出來。",
+                  "en": "Students do well on multiple-choice questions but can’t use it when they write or speak."
+                },
+                {
+                  "zh": "你說得出希望學生最後能自己做到什麼。",
+                  "en": "You can say what you want students to be able to do on their own."
+                }
+              ],
+              "notWhen": [
+                {
+                  "zh": "學生連正確的形式都認不出來。這時要先回到理解。",
+                  "en": "Students can’t recognise the correct form yet. Go back to understanding first."
+                },
+                {
+                  "zh": "學生只是時間不夠，或題目用不到這個文法。先換一個題目再看。",
+                  "en": "Students simply ran out of time, or the topic didn’t call for this grammar. Try another topic first."
+                },
+                {
+                  "zh": "你需要保證有效的做法。這些出處支持的是方法背後的想法，沒有研究過這堂課。",
+                  "en": "You need something guaranteed to work. These sources support the thinking behind the method. They did not study this lesson."
+                }
+              ]
+            }
+          ]
+        },
+        {
           "id": "your-class",
           "title": {
             "zh": "回到你的課堂",

@@ -44,7 +44,7 @@ try {
     await page.goto(`${OEW}/zh${COURSE}/unit-1`);
     await button(page, "下一步").click();
     for (const set of await page.locator("fieldset").all()) await set.locator("input").first().check();
-    for (let i = 0; i < 3; i++) {
+    for (let i = 0; i < 4; i++) {
       await button(page, "下一步").click();
       for (const set of await page.locator("fieldset").all()) await set.locator("input").first().check();
     }

@@ -1,7 +1,7 @@
 // 起一整套本機環境：正式建置的 OEW 網站、示範呼叫端、真正的 Worker 程式碼、真的 Chrome。
 // 兩個網站的主機名稱不同（localhost 與 127.0.0.1），對瀏覽器來說是不同網站。
 import { execFileSync, spawn } from "node:child_process";
-import { createReadStream, existsSync } from "node:fs";
+import { createReadStream, existsSync, readFileSync, writeFileSync } from "node:fs";
 import http from "node:http";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -14,10 +14,21 @@ export const CALLER = "http://127.0.0.1:3001";
 const NEXT = 3100;
 const TYPES = { ".mjs": "text/javascript; charset=utf-8", ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".json": "application/json; charset=utf-8" };
 
-/** 用指定的 Worker 位址建置網站與示範呼叫端。 */
-export function buildAll(worker) {
+/**
+ * 用指定的 Worker 位址建置網站與示範呼叫端。
+ * PREBUILT=1：已經用同一組位址建置過，直接用。stories：只在建置期間換上的測試故事，建完就還原。
+ */
+export function buildAll(worker, { stories } = {}) {
+  if (process.env.PREBUILT) return "PREBUILT\n";
   const env = { ...process.env, OEW_ORIGIN: OEW, CALLER_ORIGIN: CALLER, DEFAULT_MODE_URL: worker };
-  return execFileSync("npm", ["run", process.env.SKIP_NEXT_BUILD ? "build:agent" : "build"], { cwd: ROOT, env, encoding: "utf8" });
+  const file = path.join(ROOT, "content/stories.json");
+  const original = readFileSync(file);
+  if (stories) writeFileSync(file, JSON.stringify(stories));
+  try {
+    return execFileSync("npm", ["run", process.env.SKIP_NEXT_BUILD ? "build:agent" : "build"], { cwd: ROOT, env, encoding: "utf8" });
+  } finally {
+    writeFileSync(file, original);
+  }
 }
 
 /** 轉送並記錄每個請求。rules 可以讓某個路徑壞掉。 */

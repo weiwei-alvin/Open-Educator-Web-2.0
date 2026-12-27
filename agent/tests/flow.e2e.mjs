@@ -62,20 +62,19 @@ try {
   await check("被邀請時，OEW 的 agent 沒有任何 site action", () => {
     for (const s of seen.slice(from, -1)) assert.equal((s.body.tools || []).some((t) => t.function.name.startsWith("website_")), false);
   });
-  await check("老師改寫假設後，呼叫端的 open_oew_page 先問過才執行，不帶對話內容", async () => {
+  await check("老師改寫假設後，呼叫端的 open_oew_page 先問過才執行；網址不帶內容", async () => {
     assert.match(await page.textContent(".oew-mode"), /由 AI 依你送出的內容整理/);
     await page.click(".oew-hypothesis input >> nth=1");
     await page.fill('.oew-card textarea', "主詞分不清楚（老師改寫）");
     await shot(page, "2-選假設");
     await page.click('.oew-card button[type="submit"]');
     await page.waitForSelector("dialog[open]");
-    assert.equal(sites.log.some((r) => r.path.includes("/courses/")), false);
+    assert.equal(sites.log.some((r) => r.path.includes("/micro-course")), false);
     await shot(page, "3-打開前確認");
     const [popup] = await Promise.all([page.waitForEvent("popup"), page.click("dialog[open] button >> nth=0")]);
     await popup.waitForLoadState();
-    assert.equal(popup.url(), `${OEW}/zh/courses/teaching-present-perfect/unit-1`);
-    assert.match(await popup.textContent("h1"), /為什麼教了卻不會用/);
-    assert.equal(await popup.evaluate(() => window.opener), null);
+    assert.equal(popup.url(), `${OEW}/zh/micro-course?from=demo-caller`);
+    await popup.waitForSelector("#arrival-title");
     await idle(page);
     const [action] = await actions(page);
     assert.equal(action.tool, "website_open_oew_page");
@@ -167,7 +166,7 @@ try {
       await p.click('.oew-card button[type="submit"]');
       const [popup] = await Promise.all([p.waitForEvent("popup"), p.click("dialog[open] button >> nth=0")]);
       await popup.waitForLoadState();
-      assert.match(popup.url(), /unit-1$/);
+      assert.match(popup.url(), /micro-course\?from=demo-caller$/);
       if (flag === "BADTWICE") await shot(p, "4-固定規則模式");
       await p.context().close();
     });
@@ -186,7 +185,7 @@ try {
     await idle(p);
     const [action] = await actions2(p, start);
     assert.match(action, new RegExp(`"servedBy":"${OEW}"`));
-    assert.match(action, /"sources":\[\]/);
+    assert.match(action, /"sources":\["Biggs/);
     lines.push(`  紀錄：呼叫者 growth_companion（OEW 自己的 runtime）→ website_open_unit，執行於 ${OEW}`);
     assert.equal(await p.getAttribute(".oew-unit a", "href"), "/zh/courses/teaching-present-perfect/unit-1");
     assert.deepEqual(p.errors, []);
@@ -226,7 +225,7 @@ try {
 
   await w.stop();
   w = await worker({ ...options, vars: { LIMIT_MONTH_USD: "0" } });
-  await check("額度用完：一進頁面就明說，改用固定規則模式，不呼叫模型，仍可打開單元一", async () => {
+  await check("額度用完：一進頁面就明說，改用固定規則模式，不呼叫模型，仍可打開 OEW", async () => {
     const before = seen.length;
     // OEW 頁面這時改用票 06 的固定選項，由 door.e2e.mjs 檢查。
     for (const url of [CALLER]) {
@@ -236,7 +235,9 @@ try {
       assert.match(await p.textContent(".oew-mode"), /固定規則模式，不是 AI/);
       await p.click(".oew-hypothesis input >> nth=0");
       await p.click('.oew-card button[type="submit"]');
-      assert.match(await p.getAttribute(".oew-unit a", "href"), /unit-1$/);
+      await p.click(".oew-unit button");
+      const [popup] = await Promise.all([p.waitForEvent("popup"), p.click("dialog[open] button >> nth=0")]);
+      await popup.waitForSelector("#arrival-title");
       await p.context().close();
     }
     assert.equal(seen.length, before);
