@@ -1,0 +1,42 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { MicroCourseFlow } from "@/components/micro-course/MicroCourseFlow";
+import { PageIntro } from "@/components/PageIntro";
+import { optionTree, type OptionTree } from "@/content/option-tree";
+import { callerOrigin } from "@/lib/caller-origin";
+import { getCourse } from "@/lib/course/catalog";
+import { localize } from "@/lib/course/localize";
+import { getMessages } from "@/lib/i18n";
+import { isLocale } from "@/lib/locale";
+import { getStory } from "@/lib/story/catalog";
+
+export async function generateMetadata({ params }: PageProps<"/[locale]/micro-course">): Promise<Metadata> {
+  return { title: getMessages((await params).locale).microCourse.title };
+}
+
+export default async function MicroCoursePage({ params }: PageProps<"/[locale]/micro-course">) {
+  const { locale } = await params;
+  const { common, microCourse: m } = getMessages(locale);
+  const language = isLocale(locale) ? locale : "zh";
+  const course = getCourse("teaching-present-perfect", locale);
+  const unit = course?.units.find(({ id }) => id === "unit-1");
+  if (!course || !unit) notFound();
+  return (
+    <div className="page">
+      {/* Lets other sites and the official check find the public agent network from this page. */}
+      <link rel="agent-manifest" href="/agent-manifest.json" />
+      <link rel="stylesheet" href="/agent/chat.css" precedence="default" />
+      <PageIntro title={m.title} intro={m.intro} />
+      <MicroCourseFlow
+        language={language}
+        messages={m}
+        comingSoon={common.status.comingSoon}
+        tree={localize<OptionTree<string>>(optionTree, language)}
+        courseId={course.id}
+        unit={unit}
+        callerOrigin={callerOrigin}
+        hasStory={getStory(language) !== undefined}
+      />
+    </div>
+  );
+}

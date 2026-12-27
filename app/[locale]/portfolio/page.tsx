@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import { PageIntro } from "@/components/PageIntro";
-import { StatusTag } from "@/components/StatusTag";
+import { Portfolio } from "@/components/portfolio/Portfolio";
+import { firstCoursePart } from "@/lib/course/catalog";
+import { currentRound, getRound } from "@/lib/experiment/round";
 import { getMessages } from "@/lib/i18n";
+import { toLocale } from "@/lib/locale";
 import styles from "./portfolio.module.css";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/portfolio">): Promise<Metadata> {
@@ -9,15 +12,23 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/portfoli
 }
 
 export default async function PortfolioPage({ params }: PageProps<"/[locale]/portfolio">) {
-  const { common, portfolio: m } = getMessages((await params).locale);
+  const { locale } = await params;
+  const { portfolio: m, worksheet, experiment, home, practice, course } = getMessages(locale);
+  const part = firstCoursePart(locale);
+  const names = {
+    topic: home.experiment.topic,
+    samples: Object.fromEntries((getRound(currentRound.id, toLocale(locale))?.samples ?? []).map(({ id, subject }) => [id, subject])),
+  };
   return (
     <div className="page">
       <div className="stack">
         <PageIntro title={m.title} intro={m.intro} />
         <p className={styles.status}>
-          <StatusTag>{common.status.comingSoon}</StatusTag> {m.statusNote}
+          {m.statusNote}
         </p>
       </div>
+
+      {part && <Portfolio part={part} messages={m.records} worksheet={worksheet} experiment={{ messages: experiment, names }} practice={practice} concepts={course.concepts.count} />}
 
       <section className={styles.privacy} aria-labelledby="privacy-title">
         <h2 id="privacy-title">{m.privacy.title}</h2>
@@ -25,41 +36,6 @@ export default async function PortfolioPage({ params }: PageProps<"/[locale]/por
           <p>{m.privacy.body}</p>
           <p>{m.privacy.noScores}</p>
         </div>
-      </section>
-
-      <section className={styles.split} aria-labelledby="layers-title">
-        <div className="stack">
-          <h2 id="layers-title">{m.layers.title}</h2>
-          <p>{m.layers.intro}</p>
-        </div>
-        <ul className={styles.timeline}>
-          {m.layers.items.map((layer) => (
-            <li key={layer.name}>
-              <h3>{layer.name}</h3>
-              <p>{layer.body}</p>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <section aria-labelledby="prompts-title">
-        <div className="stack prose">
-          <h2 id="prompts-title">{m.prompts.title}</h2>
-          <p>{m.prompts.intro}</p>
-        </div>
-        <ul className={styles.prompts}>
-          {m.prompts.questions.map((question) => (
-            <li key={question}>{question}</li>
-          ))}
-        </ul>
-      </section>
-
-      <section className="stack prose" aria-labelledby="export-title">
-        <h2 id="export-title">{m.export.title}</h2>
-        <p>{m.export.body}</p>
-        <p>
-          <StatusTag>{common.status.planned}</StatusTag>
-        </p>
       </section>
     </div>
   );

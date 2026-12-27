@@ -1,0 +1,44 @@
+.player { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); }
+.player h2:focus { outline: none; box-shadow: none; }
+
+/* Steps as a row of manuscript squares */
+.nav { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1) var(--space-2); }
+.steps { display: flex; border: 1px solid var(--color-line); border-right: 0; }
+.steps button {
+  width: var(--target);
+  height: var(--target);
+  padding: 0;
+  border: 0;
+  border-right: 1px solid var(--color-line);
+  background: none;
+  font-family: var(--font-title);
+  font-size: var(--text-h3);
+  cursor: pointer;
+}
+.steps button:hover { background: var(--color-bg-quiet); }
+.steps button:disabled { background: none; color: var(--color-text-muted); cursor: default; }
+.steps button[aria-current] { background: var(--color-panel); color: var(--color-on-panel); }
+
+.step { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); }
+
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); }
+.main,
+.quiet {
+  min-height: var(--target);
+  padding: 0.5rem 1.5rem;
+  border: 1px solid var(--color-panel);
+  border-radius: 2px;
+  cursor: pointer;
+}
+.main { background: var(--color-panel); color: var(--color-on-panel); font-weight: 700; }
+.main:hover { background: var(--color-panel-deep); }
+.quiet { background: none; }
+.quiet:hover { background: var(--color-bg-quiet); }
+
+.footer {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-2);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-line);
+}

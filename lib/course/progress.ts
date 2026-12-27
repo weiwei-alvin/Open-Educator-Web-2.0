@@ -1,0 +1,155 @@
+import { isCheck, type CheckBlock, type Unit } from "./types.ts";
+
+/** One teacher's place in one unit. Kept in this browser only. */
+export type Progress = {
+  /** Step being shown. */
+  step: number;
+  /** Furthest step reached; earlier steps can be revisited. */
+  reached: number;
+  /** choice block id -> option id. For a check question, the latest answer handed in. */
+  choices: Record<string, string>;
+  /** reflection block id -> text */
+  reflections: Record<string, string>;
+  /** check question id -> every answer handed in, in order */
+  tries?: Record<string, string[]>;
+  /** Check questions whose explanation was opened before the right answer. */
+  revealed?: string[];
+  finished: boolean;
+  /** When it was finished. Missing in progress saved before this was recorded. */
+  finishedAt?: string;
+  /** When the teacher last did something in the unit. Missing in progress saved before this was recorded. */
+  savedAt?: string;
+};
+
+export const emptyProgress: Progress = {
+  step: 0,
+  reached: 0,
+  choices: {},
+  reflections: {},
+  finished: false,
+};
+
+export function progressKey(courseId: string, unitId: string): string {
+  return `oew:progress:v1:${courseId}:${unitId}`;
+}
+
+/** After this many wrong answers the tutor offers the explanation. */
+export const TRIES_BEFORE_REVEAL = 2;
+
+export type CheckState = { tries: string[]; solved: boolean; revealed: boolean; canReveal: boolean };
+
+export function checkState(block: CheckBlock<string>, progress: Progress): CheckState {
+  const tries = progress.tries?.[block.id] ?? [];
+  const solved = tries.at(-1) === block.answer;
+  const revealed = !solved && (progress.revealed ?? []).includes(block.id);
+  return { tries, solved, revealed, canReveal: !solved && !revealed && tries.length >= TRIES_BEFORE_REVEAL };
+}
+
+/** Hands in an answer. Unchanged once the question is over, or for an answer already tried. */
+export function tryAnswer(progress: Progress, block: CheckBlock<string>, option: string): Progress {
+  const { tries, solved, revealed } = checkState(block, progress);
+  if (solved || revealed || tries.includes(option)) return progress;
+  return {
+    ...progress,
+    choices: { ...progress.choices, [block.id]: option },
+    tries: { ...progress.tries, [block.id]: [...tries, option] },
+  };
+}
+
+/** Opens the explanation. Does not count as answering, so the concept is not counted as understood. */
+export function revealAnswer(progress: Progress, block: CheckBlock<string>): Progress {
+  if (!checkState(block, progress).canReveal) return progress;
+  return { ...progress, revealed: [...(progress.revealed ?? []), block.id] };
+}
+
+/** `first`: right at once. `hinted`: right after hints. `shown`: opened the explanation. null: not done yet. */
+export type ConceptMark = { id: string; concept: string; result: "first" | "hinted" | "shown" | null };
+
+/** SPEC §5.3 knowledge progress: one mark for each check question in a unit. */
+export function conceptMarks(unit: Unit<string>, progress: Progress): ConceptMark[] {
+  return unit.steps.flatMap(({ blocks }) => blocks.filter(isCheck)).map((block) => {
+    const { tries, solved, revealed } = checkState(block, progress);
+    return { id: block.id, concept: block.concept, result: solved ? (tries.length === 1 ? "first" : "hinted") : revealed ? "shown" : null };
+  });
+}
+
+/** Concepts the teacher answered correctly, with or without hints. */
+export const understood = (marks: ConceptMark[]): number =>
+  marks.filter(({ result }) => result === "first" || result === "hinted").length;
+
+/** What still has to be done before a step can be left. */
+export function pendingBlock(unit: Unit<string>, step: number, progress: Progress) {
+  return unit.steps[step].blocks.find(
+    (block) => {
+      if (isCheck(block)) {
+        const { solved, revealed } = checkState(block, progress);
+        return !solved && !revealed;
+      }
+      return (
+        (block.type === "choice" && !progress.choices[block.id]) ||
+        (block.type === "reflection" && !progress.reflections[block.id]?.trim())
+      );
+    },
+  );
+}
+
+/**
+ * Reads saved progress, dropping anything that no longer fits the course:
+ * unknown options, and steps beyond the first unanswered one.
+ */
+export function parseProgress(raw: string | null, unit: Unit<string>): Progress {
+  let saved: Partial<Progress>;
+  try {
+    saved = JSON.parse(raw ?? "null") ?? {};
+  } catch {
+    return emptyProgress;
+  }
+  if (typeof saved !== "object") return emptyProgress;
+
+  const progress: Progress = { ...emptyProgress, choices: {}, reflections: {} };
+  for (const block of unit.steps.flatMap((step) => step.blocks)) {
+    if (isCheck(block)) {
+      const tries = readTries(saved.tries?.[block.id], block);
+      if (tries.length === 0) continue;
+      progress.tries = { ...progress.tries, [block.id]: tries };
+      progress.choices[block.id] = tries[tries.length - 1];
+      const opened = Array.isArray(saved.revealed) && saved.revealed.includes(block.id);
+      if (opened && checkState(block, progress).canReveal) {
+        progress.revealed = [...(progress.revealed ?? []), block.id];
+      }
+    } else if (block.type === "choice") {
+      const picked = saved.choices?.[block.id];
+      if (block.options.some((option) => option.id === picked)) {
+        progress.choices[block.id] = picked as string;
+      }
+    } else if (block.type === "reflection") {
+      const text = saved.reflections?.[block.id];
+      if (typeof text === "string") progress.reflections[block.id] = text;
+    }
+  }
+
+  const firstPending = unit.steps.findIndex((_, step) => pendingBlock(unit, step, progress));
+  const last = unit.steps.length - 1;
+  const limit = firstPending === -1 ? last : firstPending;
+  progress.reached = clamp(saved.reached, limit);
+  progress.step = clamp(saved.step, progress.reached);
+  progress.finished = saved.finished === true && firstPending === -1;
+  if (progress.finished && typeof saved.finishedAt === "string" && !Number.isNaN(Date.parse(saved.finishedAt))) {
+    progress.finishedAt = saved.finishedAt;
+  }
+  if (typeof saved.savedAt === "string" && !Number.isNaN(Date.parse(saved.savedAt))) progress.savedAt = saved.savedAt;
+  return progress;
+}
+
+/** Known options, once each, and nothing after the right one. */
+function readTries(data: unknown, block: CheckBlock<string>): string[] {
+  if (!Array.isArray(data)) return [];
+  const known = block.options.map(({ id }) => id);
+  const tries = [...new Set(data)].filter((id): id is string => known.includes(id));
+  const right = tries.indexOf(block.answer);
+  return right === -1 ? tries : tries.slice(0, right + 1);
+}
+
+function clamp(value: unknown, max: number): number {
+  return Number.isInteger(value) ? Math.min(Math.max(value as number, 0), max) : 0;
+}

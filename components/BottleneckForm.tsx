@@ -1,21 +1,28 @@
 "use client";
 
+import { useRouter } from "next/navigation";
 import { useRef, useState, type SubmitEvent } from "react";
 import type { Messages } from "@/lib/i18n";
+import { setDraft } from "@/lib/micro-course/draft";
 import styles from "./BottleneckForm.module.css";
 
+type Props = { messages: Messages["home"]["bottleneck"]; href: string };
+
 /**
- * Shell only: diagnosis arrives in ticket 06. Nothing typed here leaves the page.
+ * Door two. Takes the text to the micro-course page in memory; nothing is sent or stored here.
  * The textarea has no `name`, so even a submit before hydration sends no content.
  */
-export function BottleneckForm({ messages }: { messages: Messages["home"]["bottleneck"] }) {
+export function BottleneckForm({ messages, href }: Props) {
+  const router = useRouter();
   const field = useRef<HTMLTextAreaElement>(null);
   const [notice, setNotice] = useState("");
 
   function handleSubmit(event: SubmitEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (field.current?.value.trim()) {
-      setNotice(messages.result);
+    const text = field.current?.value.trim();
+    if (text) {
+      setDraft(text);
+      router.push(href);
     } else {
       setNotice(messages.empty);
       field.current?.focus();
@@ -23,7 +30,7 @@ export function BottleneckForm({ messages }: { messages: Messages["home"]["bottl
   }
 
   return (
-    <form className={styles.form} onSubmit={handleSubmit}>
+    <form className={styles.form} action={href} onSubmit={handleSubmit}>
       <label htmlFor="bottleneck">{messages.label}</label>
       <textarea
         ref={field}

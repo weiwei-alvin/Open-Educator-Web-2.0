@@ -1,3 +1,6 @@
+/** Follows Chinese text shown on an English page because its translation is missing. */
+export const untranslatedMarker = " (Chinese original, translation pending)";
+
 /** Translations may be partial; Chinese is the complete source. */
 export type Translation<T> = T extends string
   ? string

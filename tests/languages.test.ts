@@ -3,7 +3,7 @@ import { readdirSync } from "node:fs";
 import { test } from "node:test";
 
 /** Proper names that stay in English on Chinese pages. */
-const properNames = /Open Educator Web|Open Stack|\bAI\b/g;
+const properNames = /Open Educator Web|Open Stack|Cloudflare Worker|Ollama Cloud|\bAI\b/g;
 
 function strings(value: unknown, path: string): [string, string][] {
   if (typeof value === "string") return [[path, value]];
@@ -22,8 +22,8 @@ const en = await load("en");
 
 test("Chinese text contains no English beyond proper names", () => {
   assert.ok(zh.length > 0);
-  // Single letters are allowed: role codes such as A01.
-  assert.deepEqual(zh.filter(([, text]) => /[A-Za-z]{2,}/.test(text.replace(properNames, ""))), []);
+  // Single letters are allowed: role codes such as A01. {name} slots are filled in before anyone reads them.
+  assert.deepEqual(zh.filter(([, text]) => /[A-Za-z]{2,}/.test(text.replace(properNames, "").replace(/\{\w+\}/g, ""))), []);
 });
 
 test("English text contains no Chinese", () => {

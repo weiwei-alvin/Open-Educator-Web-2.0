@@ -8,6 +8,7 @@ export const common: Translation<typeof source> = {
   navLabel: "Main menu",
   nav: {
     home: "Home",
+    pathway: "My Learning",
     academy: "Academy",
     studio: "Studio",
     portfolio: "Portfolio",
@@ -15,6 +16,7 @@ export const common: Translation<typeof source> = {
     community: "Community",
     about: "About",
   },
+  pending: ", {n} to report",
   status: {
     comingSoon: "Coming soon",
     planned: "Planned",

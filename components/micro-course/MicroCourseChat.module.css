@@ -1,0 +1,8 @@
+.chat {
+  --chat-bg: var(--color-bg);
+  --chat-quiet: var(--color-bg-quiet);
+  --chat-text: var(--color-text);
+  --chat-muted: var(--color-text-muted);
+  --chat-border: var(--color-line-strong);
+  --chat-line: var(--color-line);
+}

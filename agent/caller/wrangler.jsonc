@@ -1,0 +1,7 @@
+{
+  // 示範呼叫端：純靜態檔案，由 `npm run build:agent` 產生。要和 OEW 網站放在不同網域。
+  // 尚未部署。部署前要戴良維針對該次動作核准。
+  "name": "oew-demo-caller",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "../../dist/demo-caller" }
+}

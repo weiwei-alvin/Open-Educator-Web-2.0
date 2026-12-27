@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageIntro } from "@/components/PageIntro";
 import { StatusTag } from "@/components/StatusTag";
 import { getMessages } from "@/lib/i18n";
 import styles from "./about.module.css";
-import { roster } from "./roster";
+import { available, roster } from "./roster";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/about">): Promise<Metadata> {
   return { title: getMessages((await params).locale).about.title };
@@ -86,7 +87,11 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
                   </dt>
                   <dd>{m.roster.roles[code].does}</dd>
                   <dd className={styles.status}>
-                    <StatusTag>{common.status.planned}</StatusTag>
+                    {available.includes(code) ? (
+                      <Link href={`/${locale}/micro-course`}>{m.roster.tryIt}</Link>
+                    ) : (
+                      <StatusTag>{common.status.planned}</StatusTag>
+                    )}
                   </dd>
                 </div>
               ))}

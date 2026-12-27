@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
+import { rounds } from "@/lib/experiment/round";
 import { fontVariables } from "@/lib/fonts";
 import { getMessages } from "@/lib/i18n";
 import { defaultLocale, htmlLang, isLocale, locales } from "@/lib/locale";
@@ -34,7 +35,8 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
         </a>
         <SiteHeader
           locale={locale}
-          messages={{ siteName: common.siteName, navLabel: common.navLabel, nav: common.nav }}
+          messages={{ siteName: common.siteName, navLabel: common.navLabel, nav: common.nav, pending: common.pending }}
+          rounds={rounds.map(({ id, startsOn }) => ({ id, startsOn }))}
         />
         <main id="main" tabIndex={-1}>
           {children}

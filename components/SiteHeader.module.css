@@ -28,6 +28,17 @@
   box-shadow: inset 0 -3px 0 var(--color-text);
 }
 .nav a[aria-current="page"]:focus-visible { box-shadow: 0 0 0 2px var(--color-bg); }
+/* Reports waiting. The number is text, so it does not rely on colour. */
+.due {
+  min-width: 1.5em;
+  margin-left: 0.4em;
+  padding-inline: 0.4em;
+  background: var(--color-panel);
+  color: var(--color-on-panel);
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+}
 
 @media (min-width: 62rem) {
   .inner { grid-template-columns: 1fr auto auto; }

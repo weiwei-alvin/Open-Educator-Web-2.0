@@ -1,0 +1,77 @@
+.tree, .route, .summary { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); }
+.route h2:focus { outline: none; box-shadow: none; }
+.tree button, .switch button { justify-self: start; }
+.switch { display: grid; gap: var(--space-1); max-width: var(--measure); padding-top: var(--space-3); border-top: 1px solid var(--color-line); }
+.mode { padding: var(--space-2); background: var(--color-bg-quiet); }
+
+.field { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-1); max-width: var(--measure); }
+.field label, .hypotheses legend {
+  padding: 0;
+  font-family: var(--font-title);
+  font-size: var(--text-h3);
+  font-weight: var(--weight-title);
+  line-height: 1.5;
+}
+.field textarea, .field input {
+  width: 100%;
+  min-height: var(--target);
+  padding: 0.6rem var(--space-2);
+  border: 1px solid var(--color-line-strong);
+  border-radius: 2px;
+  background: var(--color-bg);
+  color: inherit;
+  font: inherit;
+}
+.field textarea { resize: vertical; }
+
+.hypotheses { min-width: 0; max-width: 48rem; margin: 0; padding: 0; border: 0; }
+.hypotheses legend { margin-bottom: var(--space-2); }
+.hypothesis { display: grid; gap: var(--space-1); padding-block: var(--space-2); border-top: 1px solid var(--color-line); }
+.hypothesis:last-child { border-bottom: 1px solid var(--color-line); }
+.hypothesis label { display: flex; align-items: baseline; gap: var(--space-2); min-height: var(--target); font-weight: 700; cursor: pointer; }
+.hypothesis input { flex: none; width: 1.15rem; height: 1.15rem; margin: 0; accent-color: var(--color-panel); translate: 0 0.15rem; }
+.hypothesis dl, .facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: var(--space-1) var(--space-3); }
+.hypothesis dl { padding-left: 2.15rem; }
+.hypothesis dt, .facts dt, .card dt { color: var(--color-text-muted); }
+
+.facts { max-width: 48rem; }
+.own { white-space: pre-line; overflow-wrap: anywhere; }
+.steps { counter-reset: step; max-width: 48rem; border-bottom: 1px solid var(--color-line); }
+.steps li {
+  counter-increment: step;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 var(--space-2);
+  min-height: var(--target);
+  padding-block: var(--space-1);
+  border-top: 1px solid var(--color-line);
+}
+.steps li::before { content: counter(step); font-family: var(--font-title); font-size: var(--text-h3); }
+.steps a { display: inline-flex; align-items: center; min-height: var(--target); }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); border: 1px solid var(--color-line); border-width: 1px 0 0 1px; }
+.card { display: grid; align-content: start; gap: var(--space-2); padding: var(--space-3); border: 1px solid var(--color-line); border-width: 0 1px 1px 0; }
+.card dd { margin-bottom: var(--space-2); }
+
+.link { min-height: var(--target); padding: 0; border: 0; background: none; text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
+
+@media (max-width: 30rem) {
+  .hypothesis dl, .facts { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .hypothesis dl { padding-left: 0; }
+  .hypothesis dd, .facts dd { margin-bottom: var(--space-1); }
+}
+
+/* Groups rows without breaking the two columns of .facts. */
+.rows { display: contents; }
+.handback {
+  max-width: 48rem;
+  margin: 0;
+  padding: var(--space-3);
+  background: var(--color-bg-quiet);
+  font: inherit;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.early summary { display: list-item; min-height: var(--target); padding-block: var(--space-1); cursor: pointer; }
+.early[open] summary { margin-bottom: var(--space-2); }

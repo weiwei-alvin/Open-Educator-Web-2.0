@@ -1,0 +1,93 @@
+"use client";
+
+import { useState } from "react";
+import { checkState, type Progress } from "@/lib/course/progress";
+import type { CheckBlock } from "@/lib/course/types";
+import type { Messages } from "@/lib/i18n";
+import styles from "./BlockView.module.css";
+import buttons from "./UnitPlayer.module.css";
+
+type Props = {
+  block: CheckBlock<string>;
+  progress: Progress;
+  messages: Messages["course"]["tutor"];
+  onTry: (option: string) => void;
+  onReveal: () => void;
+};
+
+/** A check question with the tutor beside it: hints first, the explanation after that. */
+export function Check({ block, progress, messages: m, onTry, onReveal }: Props) {
+  const { tries, solved, revealed, canReveal } = checkState(block, progress);
+  // Picking is not answering: arrow keys move through radios, and each move would count as a try.
+  const [picked, setPicked] = useState<string>();
+  const [asked, setAsked] = useState(false);
+  const over = solved || revealed;
+  const last = block.options.find(({ id }) => id === tries.at(-1));
+  const answer = block.options.find(({ id }) => id === block.answer);
+  const shown = solved ? block.answer : (picked ?? tries.at(-1));
+
+  function submit() {
+    if (!picked || tries.includes(picked)) {
+      setAsked(true);
+      return;
+    }
+    setAsked(false);
+    onTry(picked);
+  }
+
+  return (
+    <fieldset id={`block-${block.id}`} tabIndex={-1} className={styles.choice}>
+      <legend>{block.prompt}</legend>
+      {block.options.map(({ id, label }) => (
+        <label key={id}>
+          <input
+            type="radio"
+            name={block.id}
+            value={id}
+            checked={id === shown}
+            disabled={over}
+            onChange={() => {
+              setAsked(false);
+              setPicked(id);
+            }}
+          />
+          <span>
+            {label}
+            {tries.includes(id) && id !== block.answer && <span className={styles.tried}>{m.tried}</span>}
+            {over && id === block.answer && <span className={styles.tried}>{m.isAnswer}</span>}
+          </span>
+        </label>
+      ))}
+      {!over && (
+        <div className={`${buttons.actions} ${styles.submit}`}>
+          <button type="button" className={buttons.main} onClick={submit}>
+            {m.submit}
+          </button>
+          {canReveal && (
+            <button type="button" className={buttons.quiet} onClick={onReveal}>
+              {m.reveal}
+            </button>
+          )}
+        </div>
+      )}
+      <div role="status" className={styles.feedback}>
+        {asked && <p>{tries.includes(picked ?? "") ? m.pickAnother : m.pickFirst}</p>}
+        {!asked && last && !over && (
+          <>
+            <p className={styles.feedbackTitle}>{m.hintTitle}</p>
+            <p>{last.feedback}</p>
+            {tries.length > 1 && <p>{block.hint}</p>}
+            <p className="muted small">{canReveal ? m.againOrReveal : m.again}</p>
+          </>
+        )}
+        {over && (
+          <>
+            <p className={styles.feedbackTitle}>{m.explanationTitle}</p>
+            <p>{solved ? answer?.feedback : m.revealed.replace("{answer}", answer?.label ?? "")}</p>
+            <p>{block.explanation}</p>
+          </>
+        )}
+      </div>
+    </fieldset>
+  );
+}

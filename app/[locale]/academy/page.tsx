@@ -1,25 +1,26 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageIntro } from "@/components/PageIntro";
 import { StatusTag } from "@/components/StatusTag";
+import { getCourse } from "@/lib/course/catalog";
 import { getMessages } from "@/lib/i18n";
 import styles from "./academy.module.css";
-import { domains, firstCourseDiscipline } from "./structure";
+import { domains, firstCourseId } from "./structure";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/academy">): Promise<Metadata> {
   return { title: getMessages((await params).locale).academy.title };
 }
 
 export default async function AcademyPage({ params }: PageProps<"/[locale]/academy">) {
-  const { academy: m, common } = getMessages((await params).locale);
+  const { locale } = await params;
+  const { academy: m, course: courseMessages } = getMessages(locale);
+  const firstCourse = getCourse(firstCourseId, locale);
 
   return (
     <div className="page">
       <div className={styles.opening}>
         <PageIntro title={m.title} intro={m.intro} />
-        <p className={styles.status}>
-          <StatusTag>{common.status.comingSoon}</StatusTag>
-          <span>{m.courseStatus}</span>
-        </p>
+        <p>{m.courseStatus}</p>
       </div>
 
       <div className={styles.contents}>
@@ -38,13 +39,15 @@ export default async function AcademyPage({ params }: PageProps<"/[locale]/acade
                 <li key={number} className={styles.row}>
                   <span className={styles.number}>{number}</span>
                   <span className={styles.name}>{m.disciplines[number]}</span>
-                  {number === firstCourseDiscipline && (
+                  {firstCourse && number === firstCourse.discipline && (
                     <div className={styles.course}>
                       <p>
                         <span className={styles.courseLabel}>{m.firstCourse.label}</span>
-                        <span className={styles.name}>{m.firstCourse.title}</span>
+                        <Link className={styles.name} href={`/${locale}/courses/${firstCourse.id}`}>
+                          {firstCourse.title}
+                        </Link>
                       </p>
-                      <StatusTag>{common.status.comingSoon}</StatusTag>
+                      <StatusTag>{courseMessages.reviewStatus[firstCourse.reviewStatus]}</StatusTag>
                     </div>
                   )}
                 </li>
