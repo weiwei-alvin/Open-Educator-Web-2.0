@@ -17,6 +17,8 @@ export type Progress = {
   finished: boolean;
   /** When it was finished. Missing in progress saved before this was recorded. */
   finishedAt?: string;
+  /** When the teacher last did something in the unit. Missing in progress saved before this was recorded. */
+  savedAt?: string;
 };
 
 export const emptyProgress: Progress = {
@@ -135,6 +137,7 @@ export function parseProgress(raw: string | null, unit: Unit<string>): Progress 
   if (progress.finished && typeof saved.finishedAt === "string" && !Number.isNaN(Date.parse(saved.finishedAt))) {
     progress.finishedAt = saved.finishedAt;
   }
+  if (typeof saved.savedAt === "string" && !Number.isNaN(Date.parse(saved.savedAt))) progress.savedAt = saved.savedAt;
   return progress;
 }
 

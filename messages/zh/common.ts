@@ -5,6 +5,7 @@ export const common = {
   navLabel: "主要選單",
   nav: {
     home: "首頁",
+    pathway: "我的學習",
     academy: "線上學院",
     studio: "教學實驗室",
     portfolio: "成長檔案",
@@ -12,6 +13,8 @@ export const common = {
     community: "同儕",
     about: "關於",
   },
+  /** Read out after the menu item; sighted readers see the number. */
+  pending: "，{n} 件待回報",
   status: {
     comingSoon: "即將開放",
     planned: "規劃中",

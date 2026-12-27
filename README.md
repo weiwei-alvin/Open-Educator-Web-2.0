@@ -51,6 +51,7 @@ npm run dev      # http://localhost:3000 ，會導向 /zh
 | `/[locale]/courses/teaching-present-perfect/unit-1` | 單元一 |
 | `/[locale]/courses/teaching-present-perfect/unit-2` | 單元二：逆向設計三階段，六題檢核與教學導師的提示 |
 | `/[locale]/courses/teaching-present-perfect/unit-3` | 單元三工作表 |
+| `/[locale]/pathway` | 我的學習：續學、今天可以做的事、待回報、課程狀態、五種進度 |
 | `/[locale]/portfolio` | 成長檔案（只讀這個瀏覽器的紀錄） |
 
 - 修改課程只改 JSON，不用動播放器。每段文字都有 `zh` 與 `en`；缺 `en` 時，英文頁顯示中文原文並加註。
@@ -78,3 +79,10 @@ npm run dev      # http://localhost:3000 ，會導向 /zh
 - 故事放在 `content/stories.json`，格式在 `content/story.schema.json`。這個 repo 是公開的，沒核准的文字不能放進來；缺同意或核准紀錄時建置會失敗。中英文分開核准，沒有核准的語言會跳過故事。
 - 單元一的方法卡（`method-card`）至少要有一筆出處，沒有就擋下建置。
 - 瀏覽器測試：`npm run test:handback`、`npm run test:story`（在 `agent/tests`）。
+
+## 我的學習
+
+- 頁面在 `/[locale]/pathway`，規則全部在 `lib/learning/engine.ts`：純函式，讀瀏覽器裡的紀錄現算，不另外儲存，也不經過模型。
+- 單元開放與否只看課程 JSON 的 `status`。有 `answer` 的選擇題才算檢核題。
+- 選單上的數字是已經可以寫的回報件數，交出後就消失。
+- 瀏覽器測試：`cd agent/tests && npm ci && npm run test:learning`。

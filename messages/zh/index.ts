@@ -5,6 +5,7 @@ import { community } from "./community";
 import { course } from "./course";
 import { experiment } from "./experiment";
 import { home } from "./home";
+import { learning } from "./learning";
 import { library } from "./library";
 import { microCourse } from "./micro-course";
 import { portfolio } from "./portfolio";
@@ -22,6 +23,7 @@ export const zh = {
   practice,
   worksheet,
   portfolio,
+  learning,
   library,
   microCourse,
   community,

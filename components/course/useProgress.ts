@@ -10,7 +10,7 @@ export function useProgress(courseId: string, unit: Unit<string>) {
   const raw = useSyncExternalStore(subscribe, () => read(key), () => null);
   const cannotSave = useSyncExternalStore(subscribe, () => isUnsaved(key), () => false);
   const progress = useMemo(() => parseProgress(raw, unit), [raw, unit]);
-  const save = useCallback((next: Progress) => write(key, JSON.stringify(next)), [key]);
+  const save = useCallback((next: Progress) => write(key, JSON.stringify({ ...next, savedAt: new Date().toISOString() })), [key]);
   const clear = useCallback(() => write(key, null), [key]);
   return { progress, save, clear, cannotSave };
 }
