@@ -5,7 +5,6 @@ import http from "node:http";
 export const FAKE_KEY = "server-side-test-key";
 export const seen = [];
 
-export const REQUEST = "老師的困難：學生 take 和 cost 分不清楚。教過什麼：用講義比較過兩個字。怎麼教：講解後寫選擇題。學生錯在哪裡：該用 take 的地方用 cost。自己造句的證據：請學生造過一次句子，約一半用錯。學生程度：國中二年級。還不知道的：學生有沒有在沒有提示時主動使用，以及錯誤是不是也出現在其他動詞上。這段文字故意寫得比一百四十個字長，用來確認同意卡顯示的是全文，不是開頭的一小段，結尾標記在這裡：全文結束。";
 const GOOD = { hypotheses: [
   { text: "學生會選不會用", support: "選擇題對，造句錯", counter_evidence: "選擇題也錯", missing: "沒有提示的句子" },
   { text: "兩個字的主詞沒有分清楚", support: "該用 take 卻用 cost", counter_evidence: "主詞都對", missing: "錯句的主詞" },
@@ -37,11 +36,8 @@ function script(body, everything) {
   if (last.startsWith("我選定的假設")) {
     return done.has("website_open_oew_page") ? { text: `（劇本）結果：${results.at(-1).content}` } : { call: ["website_open_oew_page", { unit_id: "unit-1" }] };
   }
-  const flags = ["BADONCE", "BADTWICE", "NODIAGNOSIS"].filter((f) => last.includes(f)).join(" ");
-  if (last.includes("證據") || last.includes("AGAIN")) {
-    return done.has("invite_oew_micro_course") ? { text: "（劇本）OEW 回覆了，請選一個最接近的。" } : { call: ["invite_oew_micro_course", { request: `${REQUEST}${flags}` }] };
-  }
-  return { text: "（劇本）學生自己造句時錯在哪裡？" };
+  // 票 19 之後，同意前的追問由頁面的固定問題負責，呼叫端的 AI 只處理選定假設與交回。
+  return { text: "（劇本）呼叫端的 AI 收到了。" };
 }
 
 export function startFakeOllama(port) {
