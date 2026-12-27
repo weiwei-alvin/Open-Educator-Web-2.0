@@ -436,13 +436,43 @@
             "additionalProperties": false,
             "properties": {
               "id": {
-                "$ref": "#/$defs/id"
+                "type": "string",
+                "pattern": "^[a-z0-9]+([-_][a-z0-9]+)*$"
               },
               "label": {
                 "$ref": "#/$defs/localized"
               },
               "hint": {
                 "$ref": "#/$defs/localized"
+              }
+            }
+          }
+        },
+        "examples": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "label",
+              "values"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "label": {
+                "$ref": "#/$defs/localized"
+              },
+              "values": {
+                "description": "Field id to example text. Fields only the teacher can fill show it as a suggestion.",
+                "type": "object",
+                "minProperties": 1,
+                "additionalProperties": {
+                  "$ref": "#/$defs/localized"
+                }
               }
             }
           }

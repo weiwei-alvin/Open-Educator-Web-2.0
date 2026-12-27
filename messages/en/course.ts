@@ -23,6 +23,7 @@ export const course: Translation<typeof source> = {
   needChoice: "Answer every question in this step before moving on.",
   needReflection: "Write down your thoughts first. One sentence is enough.",
   finished: "You finished this unit",
+  nextUnit: "Next: {unit}",
   cannotSave: "This browser doesn’t let the site save data. You can carry on, but your progress won’t be kept after you leave.",
   restart: "Start over",
   restartQuestion: "Starting over erases your judgement and what you wrote. This can’t be undone. Erase it?",

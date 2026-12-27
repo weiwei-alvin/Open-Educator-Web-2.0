@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { PageIntro } from "@/components/PageIntro";
-import { StatusTag } from "@/components/StatusTag";
+import { Portfolio } from "@/components/portfolio/Portfolio";
+import { firstCoursePart } from "@/lib/course/catalog";
 import { getMessages } from "@/lib/i18n";
 import styles from "./portfolio.module.css";
 
@@ -9,15 +10,19 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/portfoli
 }
 
 export default async function PortfolioPage({ params }: PageProps<"/[locale]/portfolio">) {
-  const { common, portfolio: m } = getMessages((await params).locale);
+  const { locale } = await params;
+  const { portfolio: m, worksheet } = getMessages(locale);
+  const part = firstCoursePart(locale);
   return (
     <div className="page">
       <div className="stack">
         <PageIntro title={m.title} intro={m.intro} />
         <p className={styles.status}>
-          <StatusTag>{common.status.comingSoon}</StatusTag> {m.statusNote}
+          {m.statusNote}
         </p>
       </div>
+
+      {part && <Portfolio part={part} messages={m.records} worksheet={worksheet} />}
 
       <section className={styles.privacy} aria-labelledby="privacy-title">
         <h2 id="privacy-title">{m.privacy.title}</h2>
@@ -54,13 +59,6 @@ export default async function PortfolioPage({ params }: PageProps<"/[locale]/por
         </ul>
       </section>
 
-      <section className="stack prose" aria-labelledby="export-title">
-        <h2 id="export-title">{m.export.title}</h2>
-        <p>{m.export.body}</p>
-        <p>
-          <StatusTag>{common.status.planned}</StatusTag>
-        </p>
-      </section>
     </div>
   );
 }

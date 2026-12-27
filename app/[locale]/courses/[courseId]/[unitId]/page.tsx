@@ -2,9 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { UnitPlayer } from "@/components/course/UnitPlayer";
+import { Worksheet } from "@/components/worksheet/Worksheet";
 import { StatusTag } from "@/components/StatusTag";
 import { courses, getCourse } from "@/lib/course/catalog";
+import { worksheetOf } from "@/lib/course/types";
 import { getMessages } from "@/lib/i18n";
+import { isLocale } from "@/lib/locale";
 
 export const dynamicParams = false;
 
@@ -33,7 +36,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function UnitPage({ params }: Props) {
   const { locale, course, unit } = await load(params);
   if (!course || !unit) notFound();
-  const { course: m } = getMessages(locale);
+  const { course: m, worksheet } = getMessages(locale);
+  const block = worksheetOf(unit);
+  const next = course.units.slice(course.units.indexOf(unit) + 1).find(({ status }) => status === "open");
 
   return (
     <div className="page">
@@ -42,11 +47,21 @@ export default async function UnitPage({ params }: Props) {
           <Link href={`/${locale}/courses/${course.id}`}>{m.backToCourse}</Link>
         </p>
         <h1>{unit.title}</h1>
+        {block && <p className="prose">{unit.summary}</p>}
         <p>
           <StatusTag>{m.reviewStatus[course.reviewStatus]}</StatusTag>
         </p>
       </header>
-      <UnitPlayer courseId={course.id} unit={unit} messages={m} />
+      {block ? (
+        <Worksheet locale={isLocale(locale) ? locale : "zh"} block={block} closing={unit.closing} messages={worksheet} />
+      ) : (
+        <UnitPlayer
+          courseId={course.id}
+          unit={unit}
+          messages={m}
+          next={next && { href: `/${locale}/courses/${course.id}/${next.id}`, title: next.title }}
+        />
+      )}
     </div>
   );
 }

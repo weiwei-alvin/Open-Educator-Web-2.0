@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageIntro } from "@/components/PageIntro";
 import { StatusTag } from "@/components/StatusTag";
 import { getMessages } from "@/lib/i18n";
@@ -20,7 +21,8 @@ const phaseDays = [
 const ways = ["observe", "try", "full"] as const;
 
 export default async function StudioPage({ params }: PageProps<"/[locale]/studio">) {
-  const { common, studio: m } = getMessages((await params).locale);
+  const { locale } = await params;
+  const { common, studio: m } = getMessages(locale);
   return (
     <div className="page">
       <div className="stack">
@@ -83,7 +85,7 @@ export default async function StudioPage({ params }: PageProps<"/[locale]/studio
         <h2 id="later-title">{m.later.title}</h2>
         <p>{m.later.body}</p>
         <p>
-          <StatusTag>{common.status.comingSoon}</StatusTag>
+          <Link href={`/${locale}/courses/teaching-present-perfect/unit-3`}>{m.later.link}</Link>
         </p>
       </section>
     </div>

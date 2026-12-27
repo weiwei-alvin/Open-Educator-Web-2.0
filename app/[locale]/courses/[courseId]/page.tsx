@@ -3,7 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageIntro } from "@/components/PageIntro";
 import { StatusTag } from "@/components/StatusTag";
-import { courses, getCourse } from "@/lib/course/catalog";
+import { ResumeCard } from "@/components/portfolio/ResumeCard";
+import { courses, firstCoursePart, getCourse } from "@/lib/course/catalog";
 import { getMessages } from "@/lib/i18n";
 import styles from "./course.module.css";
 
@@ -24,7 +25,8 @@ export default async function CoursePage({ params }: Props) {
   const { locale, courseId } = await params;
   const course = getCourse(courseId, locale);
   if (!course) notFound();
-  const { course: m, common } = getMessages(locale);
+  const { course: m, common, worksheet } = getMessages(locale);
+  const part = firstCoursePart(locale);
 
   return (
     <div className="page">
@@ -37,6 +39,7 @@ export default async function CoursePage({ params }: Props) {
           <StatusTag>{m.reviewStatus[course.reviewStatus]}</StatusTag>
         </p>
       </div>
+      {part?.courseId === course.id && <ResumeCard part={part} messages={worksheet.resume} />}
       <section className="stack" aria-labelledby="units">
         <h2 id="units">{m.unitsHeading}</h2>
         <ol className={styles.units}>

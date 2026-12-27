@@ -5,7 +5,7 @@ export const academy: Translation<typeof source> = {
   title: "Academy",
   intro:
     "Twenty-one disciplines in five domains. This is a knowledge skeleton that shows what the teaching profession is made of, not a fixed order of study.",
-  courseStatus: "Unit 1 of the first course is ready to take. More units and disciplines will open over time.",
+  courseStatus: "Units 1 and 3 of the first course are ready to take. More units and disciplines will open over time.",
   firstCourse: { label: "First course" },
   domains: {
     foundations: "Foundations of Education",

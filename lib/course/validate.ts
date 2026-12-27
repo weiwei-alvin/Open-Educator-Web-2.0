@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs";
 import { Ajv, type ErrorObject } from "ajv";
-import { renderedTypes, type Block, type Course, type Localized } from "./types.ts";
+import { defaultSheet, ownFields, sheetFields } from "../portfolio/record.ts";
+import { renderedTypes, worksheetOf, type Block, type Course, type Localized, type WorksheetBlock } from "./types.ts";
 
 const schema = JSON.parse(
   readFileSync(new URL("../../content/course.schema.json", import.meta.url), "utf8"),
@@ -52,7 +53,12 @@ function referenceErrors(course: Course): string[] {
       step.blocks.forEach((block, b) => {
         const here = `${at}.steps[${s}].blocks[${b}]`;
         if (seen.has(block.id)) errors.push(`${here}.id: duplicate id "${block.id}"`);
-        if (unit.status === "open" && !renderedTypes.includes(block.type)) {
+        if (unit.status === "open" && block.type === "worksheet" && worksheetOf(unit)) {
+          if (s > 0 || b > 0 || step.blocks.length > 1 || unit.steps.length > 1) {
+            errors.push(`${here}: a worksheet must be the only block in its unit`);
+          }
+          errors.push(...worksheetErrors(block, here));
+        } else if (unit.status === "open" && !renderedTypes.includes(block.type)) {
           errors.push(`${here}.type: the player cannot show "${block.type}" yet`);
         }
         if (block.type === "choice") {
@@ -79,6 +85,33 @@ function referenceErrors(course: Course): string[] {
         seen.set(block.id, block);
       });
     });
+  });
+  return errors;
+}
+
+/** The worksheet page saves these exact fields, so content and code must agree. */
+function worksheetErrors(block: WorksheetBlock<Localized>, at: string): string[] {
+  const errors: string[] = [];
+  const ids = block.fields.map(({ id }) => id);
+  if (ids.join() !== sheetFields.join()) {
+    errors.push(`${at}.fields: must be ${sheetFields.join(", ")}, in this order`);
+  }
+  const examples = block.examples ?? [];
+  if (!examples.some(({ id }) => id === defaultSheet.example)) {
+    errors.push(`${at}.examples: needs "${defaultSheet.example}", which a new worksheet starts with`);
+  }
+  examples.forEach(({ id, values }, e) => {
+    if (examples.findIndex((other) => other.id === id) !== e) {
+      errors.push(`${at}.examples[${e}].id: duplicate id "${id}"`);
+    }
+    for (const field of sheetFields) {
+      if (!values[field] && !ownFields.includes(field)) {
+        errors.push(`${at}.examples[${e}].values.${field}: is missing`);
+      }
+    }
+    for (const field of Object.keys(values)) {
+      if (!ids.includes(field)) errors.push(`${at}.examples[${e}].values.${field}: no such field`);
+    }
   });
   return errors;
 }

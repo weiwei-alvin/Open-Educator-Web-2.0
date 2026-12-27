@@ -42,6 +42,10 @@ test("mistakes are rejected with their location", () => {
     ["units[0].steps[1].blocks[1].id: duplicate id", (c) => (c.units[0].steps[1].blocks[1].id = "learned")],
     ["units[0].closing: an open unit needs", (c) => delete c.units[0].closing],
     ["units[1].steps: an open unit needs", (c) => (c.units[1].status = "open")],
+    ["units[2].steps[0].blocks[0].fields: must be topic", (c) => c.units[2].steps[0].blocks[0].fields.pop()],
+    ["blocks[0].examples[1].values.outcome: is missing", (c) => delete c.units[2].steps[0].blocks[0].examples[1].values.outcome],
+    ["a worksheet must be the only block", (c) => c.units[2].steps.push({ ...c.units[2].steps[0], id: "again" })],
+    ['the player cannot show "worksheet"', (c) => c.units[0].steps[4].blocks.push({ ...c.units[2].steps[0].blocks[0], id: "sheet" })],
     [
       'units[0].steps[0].blocks[0].type: the player cannot show "transfer"',
       (c) => (c.units[0].steps[0].blocks[0] = { id: "t", type: "transfer", prompt: { zh: "題目" }, context: { zh: "情境" } }),
@@ -56,7 +60,7 @@ test("mistakes are rejected with their location", () => {
 test("block types for later tickets are accepted in units that are not open", () => {
   const zh = { zh: "文字" };
   const errors = errorsAfter((c) => {
-    c.units[2].steps = [{ id: "later", title: zh, blocks: [
+    c.units[1].steps = [{ id: "later", title: zh, blocks: [
       { id: "a", type: "worksheet", title: zh, fields: [{ id: "f", label: zh }] },
       { id: "b", type: "rubric", title: zh, criteria: [{ id: "k", label: zh, levels: [zh, zh] }] },
       { id: "c", type: "experiment", title: zh, steps: [zh] },
@@ -82,7 +86,9 @@ test("each language stands alone and nothing is untranslated", () => {
   // `sample` holds English being taught and is not a localized text, so it is not checked here.
   for (const [path, { zh, en }] of texts(load())) {
     assert.ok(en?.trim(), `${path}: missing English`);
-    assert.doesNotMatch(zh, /[A-Za-z]{2,}/, `${path}: English in Chinese text`);
+    // Worksheet examples name the English words being taught, as in class (SPEC §5.4).
+    const chinese = path.includes(".examples.") ? zh.replace(/\b(?:take|cost|spend|pay|have|has|it)\b/g, "") : zh;
+    assert.doesNotMatch(chinese, /[A-Za-z]{2,}/, `${path}: English in Chinese text`);
     assert.doesNotMatch(en ?? "", /[\u3000-\u9fff\uff00-\uffef]/, `${path}: Chinese in English text`);
   }
 });

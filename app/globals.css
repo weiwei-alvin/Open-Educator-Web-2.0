@@ -61,3 +61,13 @@ a, button { touch-action: manipulation; }
 }
 .skip-link:not(:focus) { clip-path: inset(50%); }
 main:focus { outline: none; box-shadow: none; }
+
+/* A page with a paper version prints that version only. */
+.print-only { display: none; }
+@media print {
+  @page { margin: 18mm; }
+  body { font-size: 11pt; line-height: 1.55; }
+  body:has(.print-only) :is(.screen-only, .skip-link, body > header, body > footer, .page > header) { display: none; }
+  .print-only { display: block; }
+  .page { display: block; max-width: none; padding: 0; }
+}
