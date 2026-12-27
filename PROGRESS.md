@@ -1,7 +1,16 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
-最後更新：2026-12-24（Claude，票 02）
+最後更新：2026-12-27（Claude，SPEC 0.6.1 補正）
 
+## 目前狀態（2026-12-26）
+- SPEC v0.6 已由戴良維審定，取代 v0.5：微課程 agent 可被其他人的 AI 經同意邀請合作、培訓走到老師卡住處、網站是回來受培訓的家；Open Stack 更正為小卡提案、降可選展示（peer 非比賽門檻）；站內門二與外部邀請統一流程、三卡降摘要；公開 network 只發布成長夥伴、卡點診斷員、教學導師三個 agent；模型 DeepSeek V4.1 Flash :1017 經 Cloudflare Worker 預設模式，每月 US$20 硬上限。
+- 預設模式 spike（Claude，2026-12-26）五項完成：跨網域載入／委派／site action、Worker 限流熔斷、模型比較（DeepSeek 多層欄位 30/30）、參考 runtime 行為、官方 check_site 本機 PASS。證據與未驗證清單見 SPEC 附錄 A；公開 HTTPS 重跑前不得宣稱官方檢查通過。
+- 票務依 v0.6 調整：新增票 19（微課程 network 與 runtime）、票 20（示範呼叫端與交回）；票 07 拆為 Open Stack 可選展示；票 05 拆兩步（第二步不等票 03，2026-12-27 裁示）；票 06 改站內微課程入口；票 11 前置移除 07。關鍵路徑：02→19；02→04→05 第一步→08；到齊後→20→11→12。
+- 票 01 已合併 main（PR #1，642205b）。票 02 分支 feat/course-tracer-unit1 完成（f930087），待小卡獨立驗收，未合併、未部署。Vercel 未綁定、Supabase 未建立（2026-12-25 查證）。
+- 下一步：小卡獨立驗收票 02；票 19 正式開工（部署與使用 Ollama key 前須戴良維核准）。
+
+---
+## 歷史紀錄（2026-12-24）
 ## 目前狀態
 - Repo 建立：2026-12-24，公開，預設分支 main。1.0 repo（Open-Educator-Web）未更動，維持上線備援。
 - `SPEC.md` v0.1 已推上 main（commit d8aa4c5）：Next.js＋Vercel＋Supabase、雙門首頁、21 科五大領域、原生 LMS、逆向設計三單元切片、共同實驗兩週三層、成長檔案私人預設、9 個代理人、Open Agentic Web 互通重驗、雙語中文為主、資料模型與 RLS、分期與驗收標準。
@@ -55,6 +64,10 @@
   - 中文頁移除學科、領域、第一堂課的英文對照，以及代理人英文代號；「規劃中（planned）」改為「規劃中」。英文頁內容不變。
   - 新增 `tests/languages.test.ts`：中文字典混入英文、英文字典混入中文、英文缺譯，任一項都會讓 `npm test` 失敗。
   - 驗證（本機）：`npm run lint`、`npm test`（5 項）、`npm run build` 通過；全站自動檢查 360 項通過；14 頁逐頁掃描，除語言切換連結外沒有另一種語言。
+- 2026-12-27（Claude）：SPEC 0.6.1 補正，分支 `docs/spec-0.6-rulings`（從 main 8c6216c 開出），草稿 PR，只改文件。
+  - 做了什麼：票 05 第二步不等單元二（戴良維裁示）；故事改由 OEW 頁面呈現、不分享 `get_story`；示範呼叫端的同意卡須顯示全文；AGENTS.md 兩句同意原則；票 09、13 改稱程式規則；票 09、10、14 前置寫明是 05 第二步。
+  - 驗證層級：只核對文件之間的前置與用語，沒有執行測試。
+  - 下一步：戴良維審閱，決定是否合併。
 - 2026-12-24（Claude）：票 02 課程 tracer，分支 `feat/course-tracer-unit1`（從 main 32cbabf 開出）。
   - 做了什麼：課程內容格式（JSON 內容、JSON Schema、跨區塊檢查）；第一堂課單元一中英雙語五步（看班級、判斷、翻開寫作、錯位診斷、反思）；課程目錄頁與單元播放器；Academy 第 11 科可進入課程；進度存 `localStorage`，可續學、可重新開始；術語表 `content/glossary.ts`。新增開發依賴 `ajv`（執行 JSON Schema 驗證，不進瀏覽器）。
   - 標示：試行草稿，未經專家審查（Draft pilot）；案例標為示範用彙總資料；回饋標明事先寫好、不是 AI 產生。
