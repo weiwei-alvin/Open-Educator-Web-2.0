@@ -1,7 +1,7 @@
 # 10: Supabase＋登入同步
 
 **Phase:** Phase 0／1
-**Blocked by:** 05 狀態機與成長檔案
+**Blocked by:** 05 第二步（狀態機與成長檔案）
 **Status:** ready-for-agent（可延 Phase 1）
 **依據:** SPEC.md（對應章節見內文）；執行前先讀 SPEC.md、AGENTS.md、PROGRESS.md。
 

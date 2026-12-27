@@ -1,7 +1,7 @@
 # 14: 課程擴充：八單元＋第二門課
 
 **Phase:** Phase 1
-**Blocked by:** 05 狀態機、13 能力對照表
+**Blocked by:** 05 第二步（狀態機）、13 能力對照表
 **Status:** backlog
 **依據:** SPEC.md（對應章節見內文）；執行前先讀 SPEC.md、AGENTS.md、PROGRESS.md。
 
