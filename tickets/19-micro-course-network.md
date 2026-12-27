@@ -1,13 +1,13 @@
 # 19: 微課程 agent network 與瀏覽器 runtime
 
 **Phase:** Phase 0
-**Blocked by:** 02 課程 tracer
+**Blocked by:** 02 課程 tracer（程式已完成；驗收可與本票平行）
 **Status:** ready-for-agent
 **依據:** SPEC.md v0.6（對應章節見內文）；執行前先讀 SPEC.md、AGENTS.md、PROGRESS.md。
 
 ## What to build
 
-發布可攜微課程 agent network：公開 agent-manifest.json、oew_micro_course.network.json（data-only resolved JSON）、links.json，附 CORS；瀏覽器 runtime 真執行三個 agent（成長夥伴 front、卡點診斷員、教學導師）與委派。Worker 預設模式：Ollama Cloud DeepSeek V4.1 Flash :1017 關閉思考、allowlist 鎖定、每月 US$20 硬上限與子上限（SPEC §10.1）、scripted fallback 誠實標示。Site actions 分段誠實（SPEC §8.3）：分享讀取 get_story 不擋流程、寫入只在 OEW 頁面經老師確認。Spike 證據見 SPEC 附錄 A；spike 程式碼與原始結果整理進 repo。部署與使用 Ollama key 前停下來等戴良維核准。
+發布可攜微課程 agent network：公開 agent-manifest.json、oew_micro_course.network.json（data-only resolved JSON）、links.json，附 CORS；瀏覽器 runtime 真執行三個 agent（成長夥伴 front、卡點診斷員、教學導師）與委派。Worker 預設模式：Ollama Cloud DeepSeek V4.1 Flash :1017 關閉思考、allowlist 鎖定、每月 US$20 硬上限與子上限（SPEC §10.1）、scripted fallback 誠實標示。Site actions 分段誠實（SPEC §8.3）：不分享 get_story（故事由 OEW 頁面呈現，見票 20）、寫入只在 OEW 頁面經老師確認。Spike 證據見 SPEC 附錄 A；spike 程式碼與原始結果整理進 repo。部署與使用 Ollama key 前停下來等戴良維核准。
 
 ## Acceptance criteria
 
