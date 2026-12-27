@@ -63,6 +63,7 @@ export const studio: Translation<typeof source> = {
   },
   later: {
     title: "Worksheets and lesson plans",
-    body: "Later, you will also be able to turn ideas into worksheets and lesson plans here, and adapt them for tomorrow’s class.",
+    body: "Unit 3 of the first course has a worksheet for turning an idea into a lesson plan you can use tomorrow.",
+    link: "Open the worksheet",
   },
 };

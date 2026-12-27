@@ -1,0 +1,23 @@
+.resume {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-2);
+  max-width: 52rem;
+  padding: var(--space-3);
+  background: var(--color-bg-quiet);
+}
+.resume a { display: inline-block; padding-block: 0.6rem; font-weight: 700; }
+.question { font-family: var(--font-title); font-size: var(--text-h3); font-weight: var(--weight-title); line-height: 1.5; }
+.words { white-space: pre-wrap; }
+.facts { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-2); max-width: var(--measure); }
+
+.records { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3); }
+.list { border-top: 3px double var(--color-line); }
+.list > li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-2);
+  padding-block: var(--space-3);
+  border-bottom: 1px solid var(--color-line);
+}
+.list a { padding-block: 0.6rem; }

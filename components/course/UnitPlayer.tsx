@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { emptyProgress, pendingBlock, type Progress } from "@/lib/course/progress";
 import type { Unit } from "@/lib/course/types";
@@ -9,9 +10,15 @@ import { Restart } from "./Restart";
 import styles from "./UnitPlayer.module.css";
 import { useProgress } from "./useProgress";
 
-type Props = { courseId: string; unit: Unit<string>; messages: Messages["course"] };
+type Props = {
+  courseId: string;
+  unit: Unit<string>;
+  messages: Messages["course"];
+  /** Offered when the unit is finished. */
+  next?: { href: string; title: string };
+};
 
-export function UnitPlayer({ courseId, unit, messages: m }: Props) {
+export function UnitPlayer({ courseId, unit, messages: m, next }: Props) {
   const { progress, save, clear, cannotSave } = useProgress(courseId, unit);
   const [problem, setProblem] = useState("");
   const heading = useRef<HTMLHeadingElement>(null);
@@ -90,6 +97,11 @@ export function UnitPlayer({ courseId, unit, messages: m }: Props) {
             {m.finished}
           </h2>
           <p>{unit.closing}</p>
+          {next && (
+            <p>
+              <Link href={next.href}>{m.nextUnit.replace("{unit}", next.title)}</Link>
+            </p>
+          )}
         </section>
       ) : (
         <section className={styles.step}>

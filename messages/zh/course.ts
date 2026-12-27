@@ -21,6 +21,8 @@ export const course = {
   needChoice: "請先回答這一步的每個問題，再往下走。",
   needReflection: "請先寫下你的想法，一句話就可以。",
   finished: "你完成了這個單元",
+  /** {unit} is the title of the next open unit. */
+  nextUnit: "接著做：{unit}",
   cannotSave: "這個瀏覽器不讓網站保存資料。你可以繼續上課，但離開後進度不會留下。",
   restart: "重新開始",
   restartQuestion: "重新開始會清除你的判斷和寫下的想法，無法復原。確定要清除嗎？",

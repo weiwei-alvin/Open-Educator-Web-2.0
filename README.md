@@ -4,7 +4,7 @@ Open Educator Web 2.0 — Next.js + Vercel + Supabase. A professional growth and
 
 ## 目前狀態
 
-票 02：第一堂課「如何教現在完成式」的單元一可以上完，屬於試行草稿，未經專家審查。單元二、三、診斷、登入、書庫連線與代理人都還沒有實作，頁面上標示「即將開放」或「規劃中」。產品規格見 `SPEC.md`，進度見 `PROGRESS.md`。
+票 02：第一堂課「如何教現在完成式」的單元一與單元三（工作表）可以使用，屬於試行草稿，未經專家審查。票 04、票 05 第一步：教案、一小步與預測存在瀏覽器裡的成長檔案。單元二、課堂回報與反思、登入與書庫連線都還沒有實作，頁面上標示「即將開放」或「規劃中」。產品規格見 `SPEC.md`，進度見 `PROGRESS.md`。
 
 ## 啟動
 
@@ -49,8 +49,13 @@ npm run dev      # http://localhost:3000 ，會導向 /zh
 |---|---|
 | `/[locale]/courses/teaching-present-perfect` | 課程目錄（從線上學院第 11 科進入） |
 | `/[locale]/courses/teaching-present-perfect/unit-1` | 單元一 |
+| `/[locale]/courses/teaching-present-perfect/unit-3` | 單元三工作表 |
+| `/[locale]/portfolio` | 成長檔案（只讀這個瀏覽器的紀錄） |
 
 - 修改課程只改 JSON，不用動播放器。每段文字都有 `zh` 與 `en`；缺 `en` 時，英文頁顯示中文原文並加註。
 - 缺欄位、型別錯誤、重複 id 或連到不存在的選項時，`npm run build` 與 `npm test` 會失敗並指出位置，例如 `units[0].steps[1].blocks[0].options[2].feedback.zh`。
-- 可顯示的區塊：`text`、`case`、`choice`、`compare`、`reflection`。`worksheet`、`rubric`、`experiment`、`transfer`、`reference`、`knowledge-node` 只定義格式，放進已開放的單元會被擋下。
+- 可顯示的區塊：`text`、`case`、`choice`、`compare`、`reflection`。`worksheet` 由工作表頁顯示，必須是單元裡唯一的區塊，欄位代號要和 `lib/portfolio/record.ts` 一致。`rubric`、`experiment`、`transfer`、`reference`、`knowledge-node` 只定義格式，放進已開放的單元會被擋下。
 - 進度存在瀏覽器的 `localStorage`，key 是 `oew:progress:v1:<課程>:<單元>`，不會送出。
+- 困難、教案、一小步與預測存在 `localStorage` 的 `oew:portfolio:v1`，格式在 `lib/portfolio/record.ts`，不會送出。
+- 工作表的檢查是 `lib/portfolio/checks.ts` 的固定規則，只看用字，不是 AI。
+- 瀏覽器測試：先 `npm run build`，再到 `agent/tests` 執行 `npm ci` 與 `npm run test:worksheet`。

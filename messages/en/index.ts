@@ -8,6 +8,7 @@ import { library } from "./library";
 import { microCourse } from "./micro-course";
 import { portfolio } from "./portfolio";
 import { studio } from "./studio";
+import { worksheet } from "./worksheet";
 
 export const en = {
   common,
@@ -15,6 +16,7 @@ export const en = {
   course,
   academy,
   studio,
+  worksheet,
   portfolio,
   library,
   microCourse,

@@ -33,9 +33,16 @@ export type CompareBlock<L> = Of<"compare", {
 export type CompareCell<L> = { text: L; sample?: string; mismatch?: boolean };
 export type ReflectionBlock<L> = Of<"reflection", { prompt: L; hint: L }>;
 
+/** Shown by its own page, not by the player, so it must be the only block in an open unit. */
+export type WorksheetBlock<L> = Of<"worksheet", {
+  title: L;
+  fields: { id: string; label: L; hint?: L }[];
+  /** Field id -> text. The first example is the one a new worksheet starts with. */
+  examples?: { id: string; label: L; values: Record<string, L> }[];
+}>;
+
 /** Defined for later tickets; the player cannot show these yet. */
 type FutureBlock<L> =
-  | Of<"worksheet", { title: L; fields: { id: string; label: L; hint?: L }[] }>
   | Of<"rubric", { title: L; criteria: { id: string; label: L; levels: L[] }[] }>
   | Of<"experiment", { title: L; steps: L[] }>
   | Of<"transfer", { prompt: L; context: L }>
@@ -49,7 +56,7 @@ export type RenderedBlock<L> =
   | CompareBlock<L>
   | ReflectionBlock<L>;
 
-export type Block<L> = RenderedBlock<L> | FutureBlock<L>;
+export type Block<L> = RenderedBlock<L> | WorksheetBlock<L> | FutureBlock<L>;
 
 export const renderedTypes: readonly string[] = [
   "text",
@@ -71,6 +78,12 @@ export type Unit<L> = {
   /** Shown when the unit is finished. Required for open units. */
   closing?: L;
 };
+
+/** The worksheet of a unit that is one, such as unit 3. */
+export function worksheetOf<L>(unit: Unit<L>): WorksheetBlock<L> | undefined {
+  const block = unit.steps[0]?.blocks[0];
+  return block?.type === "worksheet" ? block : undefined;
+}
 
 export type Course<L = Localized> = {
   id: string;
