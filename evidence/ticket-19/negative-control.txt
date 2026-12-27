@@ -1,0 +1,2 @@
+對照組：把 agent/shared、agent/caller、agent/build.mjs 換回修正前（f940de1）重新 build:agent，再跑 consent.node.mjs allow。
+結果：第一項就失敗，載入時頁面向 Worker 發出 GET http://127.0.0.1:8787/default/status（見 negative-control-old-code-network.json）。換回修正後的程式再跑，四項通過。

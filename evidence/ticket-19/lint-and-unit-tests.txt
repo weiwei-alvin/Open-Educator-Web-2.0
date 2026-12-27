@@ -1,0 +1,10 @@
+
+/home/claude/open-educator-web-2.0/workers/default-mode/src/index.js
+  246:1  warning  Assign object to a variable before exporting as module default  import/no-anonymous-default-export
+
+✖ 2 problems (0 errors, 2 warnings)
+
+
+# tests 99
+# pass 99
+# fail 0

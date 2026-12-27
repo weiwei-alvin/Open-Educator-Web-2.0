@@ -1,0 +1,293 @@
+{
+  "note": "票 19 同意邊界網路紀錄（Node 假 DOM，不是 Chrome；情境：decline）。示範呼叫端 http://127.0.0.1:3001，OEW http://localhost:3000，Worker http://127.0.0.1:8787。上游是假模型，不是 AI。",
+  "entries": [
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/site.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/agent/chat.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/cards.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/handoff.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/config.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/strings.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/runtime/engine.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/runtime/kernel.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/runtime/remote.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/runtime/runner.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/agent/hypotheses.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/agent/handoff.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/runtime/hocon.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/runtime/llm.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/runtime/sandbox.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/runtime/cruse.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/runtime/trace.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/runtime/mcp.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/runtime/model.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/runtime/execution-stream.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/runtime/turn-control.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/runtime/actions.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/runtime/action-transport.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/runtime/web-crypto.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/runtime/generated/graph.gen.mjs",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/runtime/generated/validation.gen.mjs",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/runtime/provider-error.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/runtime/provider-http-error.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/runtime/trusted-types.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/runtime/form-actions.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/runtime/discovered-actions.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "fetch",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/agent-manifest.json",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "fetch",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/agent-manifest.json",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "fetch",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/teacher_ai.network.json",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "fetch",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/links.json",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    },
+    {
+      "phase": "載入",
+      "kind": "module",
+      "method": "GET",
+      "url": "http://127.0.0.1:3001/site-actions.js",
+      "origin": "http://127.0.0.1:3001",
+      "body": null
+    }
+  ]
+}

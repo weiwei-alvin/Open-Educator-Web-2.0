@@ -78,7 +78,7 @@ npm run dev      # http://localhost:3000 ，會導向 /zh
 - 網站建置時也要設 `CALLER_ORIGIN`，要和示範呼叫端的網址一致。
 - 故事放在 `content/stories.json`，格式在 `content/story.schema.json`。這個 repo 是公開的，沒核准的文字不能放進來；缺同意或核准紀錄時建置會失敗。中英文分開核准，沒有核准的語言會跳過故事。
 - 單元一的方法卡（`method-card`）至少要有一筆出處，沒有就擋下建置。
-- 同意邊界（票 19）：同意前瀏覽器只向示範頁自己的網域要檔案，回答固定問題時不發出任何請求；`npm run test:consent` 記下每一個請求，存成 `agent/tests/results/consent-network.json`。
+- 同意邊界（票 19）：同意前瀏覽器只向示範頁自己的網域要檔案，回答固定問題時不發出任何請求；`npm run test:consent` 記下每一個請求，存成 `agent/tests/results/consent-network.json`。沒有瀏覽器的機器可以先 `npm run build`，再到 `agent/tests` 執行 `PREBUILT=1 node consent.node.mjs allow`（或 `decline`）：用假 DOM 跑同一份頁面程式，記下頁面發出的每一個 fetch 與模組載入；不是 Chrome。
 - 瀏覽器測試：`npm run test:handback`、`npm run test:story`（在 `agent/tests`）。
 
 ## 我的學習

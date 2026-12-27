@@ -1,6 +1,6 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
-最後更新：2026-12-27（Claude，合併分支 `feat/phase-0`）
+最後更新：2026-12-28（Claude，票 19 同意邊界，分支 `feat/ticket-19-consent-boundary`）
 
 ## 目前狀態（2026-12-26）
 - SPEC v0.6 已由戴良維審定，取代 v0.5：微課程 agent 可被其他人的 AI 經同意邀請合作、培訓走到老師卡住處、網站是回來受培訓的家；Open Stack 更正為小卡提案、降可選展示（peer 非比賽門檻）；站內門二與外部邀請統一流程、三卡降摘要；公開 network 只發布成長夥伴、卡點診斷員、教學導師三個 agent；模型 DeepSeek V4.1 Flash :1017 經 Cloudflare Worker 預設模式，每月 US$20 硬上限。
@@ -171,3 +171,11 @@
   - 驗證層級：只到本機、Chrome、假模型。`npm run lint`（0 錯誤、2 個既有警告）、`npm test` 99 項、`npm run build`；瀏覽器測試：單元二 12、我的學習 15、課堂回報 16、工作表 17、共同實驗 13、門二 14、交回 12、故事 2、票 19 流程 22；Worker 23 項；官方 `check_site.mjs`（2775370）以 `--local-site` 執行結果 PASS。未做：真的模型跑這份 network、部署、公開 HTTPS、Safari／Firefox、實機手機、真人試用、獨立驗收。
   - 待戴良維審：單元二文字、方法卡出處、固定選項與工作表範例、四份實驗範例、第一輪開始日期、第一則故事（草稿沒有放進 repo）。
   - 下一步：小卡驗收；戴良維決定是否合併。
+- 2026-12-28（Claude）：票 19 示範呼叫端的同意邊界（小卡工單，2026-12-27），分支 `feat/ticket-19-consent-boundary`，從 `feat/phase-0`（f940de1）開出，因為呼叫端程式還不在 main。
+  - 問題：示範呼叫端自己的 AI（teacher_ai）跑在 OEW 的 Worker 上，老師同意前打的字就送到 Worker；頁面載入時也會向 Worker 問額度。舊測試只記 OEW 網站（localhost:3000）收到的請求，沒記 Worker，所以沒抓到。
+  - 做了什麼：同意前由頁面問四個固定問題（困難、教了什麼怎麼教、學生錯在哪裡、沒有提示時會不會自己用；可以「不知道，跳過」），不是 AI、不連網；照固定格式排出全文放在同意卡，註明沒有經過 AI；老師同意後才第一次聯絡 OEW，直接把同一段全文交給 OEW 的成長夥伴（runtime 的 resolveRemote＋Session.invoke），不經呼叫端自己的 AI，所以送出內容和同意卡一字不差；同意後輸入框收起。呼叫端不在載入時問額度，額度用完要到邀請時才知道並明說。文案同步（同意前的字只留在這一頁；同意卡寫明之後選定的假設與交回摘要也會經 OEW 的 Worker 給這一頁的 AI）。teacher_ai 指示改為只處理選定假設與交回。
+  - 檔案：`agent/shared/chat.js`、`agent/caller/{site.js,strings.js,teacher_ai.hocon}`、`agent/build.mjs`（config 加 inviteUrl）、測試 `agent/tests/consent.e2e.mjs`（新）、`consent.node.mjs` 與 `node-dom/`（新）、`flow.e2e.mjs`、`handback.e2e.mjs`、`steps.mjs`、`fake-ollama.mjs`、README；證據在 `evidence/ticket-19/`。
+  - 驗證層級：只到本機雲端機器（Linux、Node 22.24），上游是假模型，不是 AI。`npm run lint`（0 錯誤，2 個既有警告）、`npm test`（99 項）、`npm run build`（含 build:agent 與官方 build_network --check）通過；`worker.e2e.mjs` 23 項通過；`consent.node.mjs` allow／decline 各 4 項通過（Node 假 DOM 跑真正的頁面程式、真正的 Worker 程式碼，記下每一個 fetch 與模組載入）；對照組：換回修正前的程式，第一項就因載入時向 Worker 發出 `/default/status` 而失敗。
+  - 待驗：這台機器不能下載 Chromium，所以 Chrome 版的 `consent.e2e.mjs`、`flow.e2e.mjs`、`handback.e2e.mjs` 與其他瀏覽器測試（door、story 等，OEW 頁面共用 chat.js）沒有跑；官方 `check_site.mjs` 也需要 Chrome，沒有重跑。未做：CI、部署、真模型、真人試用、獨立驗收。
+  - 與規格不符／待裁示：SPEC §5 第 2 步與票 20 仍寫「先由呼叫端 AI 問清並整理」，本票改成頁面固定問題，SPEC 與票 20 文字未改，待戴良維或小卡更新。
+  - 下一步：小卡在有 Chrome 的機器跑 `cd agent/tests && npm ci && npm run test:consent`（以及 flow、handback）與 check_site，獨立驗收；不部署、不合併。
