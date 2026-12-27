@@ -39,6 +39,7 @@ export default async function UnitPage({ params }: Props) {
   if (!course || !unit) notFound();
   const { course: m, worksheet, microCourse } = getMessages(locale);
   const block = worksheetOf(unit);
+  const units = course.units.filter((item) => item.status === "open" && !worksheetOf(item));
   const back = <BackToFlow href={`/${locale}/micro-course`} label={microCourse.backToFlow} />;
   const next = course.units.slice(course.units.indexOf(unit) + 1).find(({ status }) => status === "open");
 
@@ -59,7 +60,7 @@ export default async function UnitPage({ params }: Props) {
           <Worksheet
           locale={isLocale(locale) ? locale : "zh"}
           courseId={course.id}
-          units={course.units.filter((item) => item.status === "open" && !worksheetOf(item))}
+          units={units}
           block={block}
           closing={unit.closing}
           messages={worksheet}
@@ -70,6 +71,7 @@ export default async function UnitPage({ params }: Props) {
         <UnitPlayer
           courseId={course.id}
           unit={unit}
+          units={units}
           messages={m}
           next={next && { href: `/${locale}/courses/${course.id}/${next.id}`, title: next.title }}
           afterFinish={back}

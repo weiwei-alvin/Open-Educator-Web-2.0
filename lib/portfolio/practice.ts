@@ -62,6 +62,15 @@ export function noteContentDone(record: MicroCourseRecord, units: UnitMark[], no
   return { ...record, content_done: { at: times.reduce((a, b) => (Date.parse(a) > Date.parse(b) ? a : b)), units: units.map(({ id }) => id) } };
 }
 
+/**
+ * For when a unit has just been finished: a plan saved earlier is complete from now on,
+ * so a unit opened later does not send it back.
+ */
+export function noteFinishedPlans(portfolio: Portfolio, units: UnitMark[], now = new Date()): Portfolio {
+  const records = portfolio.records.map((record) => (record.plan ? noteContentDone(record, units, now) : record));
+  return records.some((record, i) => record !== portfolio.records[i]) ? { ...portfolio, records } : portfolio;
+}
+
 /** Plan done -> waiting for the lesson. Unchanged unless the content and the plan are done and the date is real. */
 export function startPractice(portfolio: Portfolio, id: string, units: UnitMark[], lessonOn: string, now = new Date()): Portfolio {
   return update(portfolio, id, (before) => {

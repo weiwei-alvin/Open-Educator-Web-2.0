@@ -543,8 +543,8 @@
         }
       ],
       "closing": {
-        "zh": "你先做了判斷，再用寫作的證據檢查它，也看到證據和練習怎麼和目標錯位。單元二開放後，會接著談怎麼把三件事對準。",
-        "en": "You made a judgement, checked it against evidence from students’ writing, and saw the misalignment between the goal and the evidence and practice. When Unit 2 opens, it will show how to line all three up."
+        "zh": "你先做了判斷，再用寫作的證據檢查它，也看到證據和練習怎麼和目標錯位。單元二會接著談怎麼把三件事對準。",
+        "en": "You made a judgement, checked it against evidence from students’ writing, and saw the misalignment between the goal and the evidence and practice. Unit 2 shows how to line all three up."
       }
     },
     {
@@ -558,11 +558,1035 @@
         "en": "The three stages of backward design"
       },
       "summary": {
-        "zh": "先想清楚要看到什麼成果，再決定用什麼證據判斷，最後才安排活動。",
-        "en": "Decide what result you want to see, then what evidence would show it, and only then plan the activities."
+        "zh": "先想清楚要看到什麼成果，再決定用什麼證據判斷，最後才安排活動。有六題檢核，答錯時會先給你提示。",
+        "en": "Decide what result you want to see, then what evidence would show it, and only then plan the activities. It has six check questions, with a hint first when an answer is wrong."
       },
-      "status": "coming-soon",
-      "steps": []
+      "status": "open",
+      "steps": [
+        {
+          "id": "order",
+          "title": {
+            "zh": "從哪一端開始想",
+            "en": "Which end to start from"
+          },
+          "blocks": [
+            {
+              "id": "order-intro",
+              "type": "text",
+              "body": {
+                "zh": "單元一那個班，目標是在寫作裡使用現在完成式，證據和練習卻都停在認得。這個單元把同一堂課從頭設計一次，用的方法叫逆向設計：先決定成果，再決定證據，最後才排活動。「逆向」的意思，是從終點往回想。",
+                "en": "In Unit 1, the goal was to use the present perfect in writing, but the evidence and the practice both stopped at recognition. This unit designs the same lesson again from the start, using backward design: decide the results first, then the evidence, and plan the activities last. “Backward” means thinking back from the end point."
+              }
+            },
+            {
+              "id": "two-orders",
+              "type": "compare",
+              "title": {
+                "zh": "兩種備課的順序",
+                "en": "Two orders for planning a lesson"
+              },
+              "columns": [
+                {
+                  "zh": "從活動開始",
+                  "en": "Starting from activities"
+                },
+                {
+                  "zh": "從成果開始",
+                  "en": "Starting from results"
+                }
+              ],
+              "rows": [
+                {
+                  "label": {
+                    "zh": "先問",
+                    "en": "Ask first"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "這堂課要做什麼活動？",
+                        "en": "What will we do in this lesson?"
+                      }
+                    },
+                    {
+                      "text": {
+                        "zh": "學生最後要能自己做到什麼？",
+                        "en": "What should students be able to do on their own?"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "再問",
+                    "en": "Then ask"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "教完要考什麼？",
+                        "en": "What will I test afterwards?"
+                      }
+                    },
+                    {
+                      "text": {
+                        "zh": "看到什麼，我才相信他們做到了？",
+                        "en": "What would I need to see to believe they can do it?"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "最後問",
+                    "en": "Ask last"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "學生學會了嗎？",
+                        "en": "Did they learn it?"
+                      }
+                    },
+                    {
+                      "text": {
+                        "zh": "哪些活動能帶他們走到那裡？",
+                        "en": "Which activities will get them there?"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "order-check",
+              "type": "choice",
+              "prompt": {
+                "zh": "你下星期要教現在完成式，手上有一份學生很喜歡的遊戲學習單。照逆向設計的順序，你會先做哪一件事？",
+                "en": "You will teach the present perfect next week, and you have a game worksheet that students love. Following backward design, what would you do first?"
+              },
+              "options": [
+                {
+                  "id": "game-time",
+                  "label": {
+                    "zh": "先排好遊戲要用幾分鐘",
+                    "en": "Decide how many minutes the game needs"
+                  },
+                  "feedback": {
+                    "zh": "時間要配合活動，那活動又要配合什麼？想一想，遊戲結束時，你希望學生多會了什麼。",
+                    "en": "The time depends on the activity. What does the activity depend on? Think about what you want students to be able to do when the game ends."
+                  }
+                },
+                {
+                  "id": "quiz",
+                  "label": {
+                    "zh": "先出一份小考，看學生玩完會不會",
+                    "en": "Write a quiz to see whether the game worked"
+                  },
+                  "feedback": {
+                    "zh": "你已經想到證據了。不過，小考要問什麼，得先知道另一件事。那是什麼？",
+                    "en": "You are already thinking about evidence. But something else decides what the quiz should ask. What is it?"
+                  }
+                },
+                {
+                  "id": "result",
+                  "label": {
+                    "zh": "先寫下學生最後要能自己做到什麼",
+                    "en": "Write down what students should be able to do on their own"
+                  },
+                  "feedback": {
+                    "zh": "對，你從終點開始。",
+                    "en": "Yes, you started from the end point."
+                  }
+                },
+                {
+                  "id": "more-sheets",
+                  "label": {
+                    "zh": "先多找幾份同一個文法的學習單",
+                    "en": "Find more worksheets on the same grammar"
+                  },
+                  "feedback": {
+                    "zh": "材料變多了，還是得挑。你會用什麼標準來挑？",
+                    "en": "With more materials you still have to choose. What would you use to choose between them?"
+                  }
+                }
+              ],
+              "answer": "result",
+              "concept": {
+                "zh": "規劃的順序",
+                "en": "The order of planning"
+              },
+              "hint": {
+                "zh": "三個階段是從終點往回走。哪一個選項說的是終點？",
+                "en": "The three stages walk back from the end point. Which option describes the end point?"
+              },
+              "explanation": {
+                "zh": "先寫下成果，才知道要找什麼證據，也才知道這份遊戲學習單要不要用、怎麼改。遊戲可以留下來，只是課的方向不由它決定。",
+                "en": "Once the results are written down, you know what evidence to look for, and whether to use or change the game worksheet. The game can stay. It just doesn’t set the direction of the lesson."
+              }
+            }
+          ]
+        },
+        {
+          "id": "results",
+          "title": {
+            "zh": "第一階段：預期成果",
+            "en": "Stage 1: Desired results"
+          },
+          "blocks": [
+            {
+              "id": "results-intro",
+              "type": "text",
+              "body": {
+                "zh": "第一階段寫的是預期成果：上完課以後，學生自己能做到什麼。這句話寫得夠清楚，後面兩個階段才有依據。",
+                "en": "Stage 1 is about desired results: what students can do on their own after the lesson. The next two stages depend on how clear this sentence is."
+              }
+            },
+            {
+              "id": "results-grammar",
+              "type": "text",
+              "body": {
+                "zh": "現在完成式常用來說到目前為止的經驗，或過去的事對現在的影響。所以成果不只是把形式寫對，還包括在該用的時候想到它，在不該用的時候換成別的說法。",
+                "en": "The present perfect is often used for experiences up to now, or for how a past event affects the present. So the result is more than getting the form right. Students also need to think of it when it fits, and use something else when it doesn’t."
+              }
+            },
+            {
+              "id": "two-wordings",
+              "type": "compare",
+              "title": {
+                "zh": "同一個文法，兩種寫法",
+                "en": "One grammar point, two ways to word it"
+              },
+              "columns": [
+                {
+                  "zh": "看不見的寫法",
+                  "en": "Wording you can’t see"
+                },
+                {
+                  "zh": "看得見的寫法",
+                  "en": "Wording you can see"
+                }
+              ],
+              "rows": [
+                {
+                  "label": {
+                    "zh": "說經驗",
+                    "en": "Talking about experience"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "學生了解現在完成式。",
+                        "en": "Students understand the present perfect."
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "學生寫近況時，會主動說出到目前為止做過的事。",
+                        "en": "When writing about their lives, students bring up things they have done up to now by themselves."
+                      },
+                      "sample": "I have been to Tainan twice."
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "說影響",
+                    "en": "Talking about effects"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "學生認識現在完成式的另一種用法。",
+                        "en": "Students are aware of another use of the present perfect."
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "學生會用它說明一件事怎麼影響現在。",
+                        "en": "Students use it to explain how something affects the present."
+                      },
+                      "sample": "I have lost my key, so I can’t get in."
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "知道什麼時候不用",
+                    "en": "Knowing when not to use it"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "學生知道它和過去式不一樣。",
+                        "en": "Students know it differs from the simple past."
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "學生提到昨天或上星期這類已經結束的時間，會改用過去式。",
+                        "en": "When students mention a finished time, such as yesterday or last week, they switch to the simple past."
+                      },
+                      "sample": "I went to Tainan last week."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "results-check",
+              "type": "choice",
+              "prompt": {
+                "zh": "哪一個寫法最能讓你判斷，學生會不會用現在完成式說經驗？",
+                "en": "Which wording best lets you judge whether students can use the present perfect to talk about experience?"
+              },
+              "options": [
+                {
+                  "id": "understand",
+                  "label": {
+                    "zh": "學生了解現在完成式的用法",
+                    "en": "Students understand how the present perfect is used"
+                  },
+                  "feedback": {
+                    "zh": "「了解」發生在學生心裡。你會讀到或聽到什麼，才知道他們了解了？",
+                    "en": "Understanding happens inside students’ heads. What would you read or hear that tells you they understand?"
+                  }
+                },
+                {
+                  "id": "use-it",
+                  "label": {
+                    "zh": "學生寫自己的經驗時，沒有提示也會用上現在完成式，而且用對",
+                    "en": "When writing about their own experience, students use the present perfect correctly without prompts"
+                  },
+                  "feedback": {
+                    "zh": "對，這句話說得出你會看到什麼。",
+                    "en": "Yes, this tells you what you would see."
+                  }
+                },
+                {
+                  "id": "finish-sheet",
+                  "label": {
+                    "zh": "學生寫完現在完成式的學習單，而且準時交",
+                    "en": "Students finish the present perfect worksheet and hand it in on time"
+                  },
+                  "feedback": {
+                    "zh": "你看得到學生寫完了。可是看著提示填空，和自己寫出句子，都叫「寫完」。哪一種才是你要的？",
+                    "en": "You can see that they finished. But filling gaps with prompts and writing their own sentences both count as finishing. Which one do you want?"
+                  }
+                },
+                {
+                  "id": "teacher-explains",
+                  "label": {
+                    "zh": "老師講解現在完成式，並且帶學生練習兩次",
+                    "en": "The teacher explains the present perfect and leads two rounds of practice"
+                  },
+                  "feedback": {
+                    "zh": "這句話的主角是老師。換成學生，句子會怎麼寫？",
+                    "en": "The subject of this sentence is the teacher. How would you write it about the students?"
+                  }
+                }
+              ],
+              "answer": "use-it",
+              "concept": {
+                "zh": "看得見的成果",
+                "en": "Results you can see"
+              },
+              "hint": {
+                "zh": "好的寫法會說清楚誰來做、做出什麼，以及在什麼情況下做。用這三點，把每個選項檢查一次。",
+                "en": "Good wording says who does it, what they produce, and under what conditions. Check each option against these three points."
+              },
+              "explanation": {
+                "zh": "這個寫法說了學生要做什麼（寫自己的經驗）、在什麼情況下做（沒有提示），也說了怎樣算做到（用上，而且用對）。下一階段要找的證據，已經藏在這句話裡。",
+                "en": "It says what students do (write about their own experience), under what conditions (no prompts), and what counts as success (they use it, and use it correctly). The evidence you need in the next stage is already in this sentence."
+              }
+            }
+          ]
+        },
+        {
+          "id": "evidence",
+          "title": {
+            "zh": "第二階段：可接受的證據",
+            "en": "Stage 2: Acceptable evidence"
+          },
+          "blocks": [
+            {
+              "id": "evidence-intro",
+              "type": "text",
+              "body": {
+                "zh": "第二階段問的是：看到什麼，你才相信學生做到了？這就是可接受的證據。證據要學生做的事，要和成果裡寫的一樣。",
+                "en": "Stage 2 asks: what would you need to see to believe students can do it? That is acceptable evidence. It should ask students to do the same thing as the results you wrote."
+              }
+            },
+            {
+              "id": "two-evidence",
+              "type": "compare",
+              "title": {
+                "zh": "成果是「沒有提示也會用」，證據怎麼選",
+                "en": "Choosing evidence when the result is “use it without prompts”"
+              },
+              "columns": [
+                {
+                  "zh": "沒有對準",
+                  "en": "Doesn’t line up"
+                },
+                {
+                  "zh": "對準了",
+                  "en": "Lines up"
+                }
+              ],
+              "rows": [
+                {
+                  "label": {
+                    "zh": "任務",
+                    "en": "Task"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "從三個選項裡挑出正確的動詞。",
+                        "en": "Pick the correct verb from three options."
+                      },
+                      "sample": "She ___ to Tainan twice. (went / has been / is going)",
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "寫一封信，告訴很久沒見的朋友你的近況。",
+                        "en": "Write a letter telling an old friend your news."
+                      },
+                      "sample": "Write to a friend you haven’t seen for a long time. Tell them about your life lately."
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "給了什麼幫助",
+                    "en": "Help given"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "正確的形式就在選項裡。",
+                        "en": "The correct form is among the options."
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "只給情境，不說要用哪個文法。",
+                        "en": "Only the situation. It doesn’t say which grammar to use."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "怎麼看結果",
+                    "en": "How to read the result"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "數答對了幾題。",
+                        "en": "Count the correct answers."
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "分開數兩件事：有沒有試著用，用得對不對。",
+                        "en": "Count two things separately: whether they try it, and whether they get it right."
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "evidence-check",
+              "type": "choice",
+              "prompt": {
+                "zh": "成果是「學生沒有提示，也能在寫作裡用現在完成式說經驗」。除了寫信，下面哪一份證據也適合？",
+                "en": "The result is “without prompts, students can use the present perfect to write about experience”. Besides the letter, which of these would also be suitable evidence?"
+              },
+              "options": [
+                {
+                  "id": "twenty-items",
+                  "label": {
+                    "zh": "二十題選擇題，題目都是學生的生活經驗",
+                    "en": "Twenty multiple-choice questions about students’ own lives"
+                  },
+                  "feedback": {
+                    "zh": "題目貼近生活，這點很好。不過，成果說的是寫作，而且沒有提示。選項算不算提示？",
+                    "en": "Using their own lives is a good idea. But the result is about writing, without prompts. Do the options count as prompts?"
+                  }
+                },
+                {
+                  "id": "gap-fill",
+                  "label": {
+                    "zh": "一篇短文填空，括號裡附上動詞原形",
+                    "en": "A short text with gaps, with the base verb in brackets"
+                  },
+                  "feedback": {
+                    "zh": "學生得自己寫出形式，比選擇題多走一步。可是，是誰決定那個空格要用現在完成式？",
+                    "en": "Students have to produce the form, one step further than a multiple-choice question. But who decided that the gap needs the present perfect?"
+                  }
+                },
+                {
+                  "id": "hands-up",
+                  "label": {
+                    "zh": "請覺得自己會用的學生舉手，再數人數",
+                    "en": "Ask students who feel they can use it to raise their hands, then count"
+                  },
+                  "feedback": {
+                    "zh": "學生的感覺值得聽。但是覺得會用，和寫得出來，是同一件事嗎？",
+                    "en": "How students feel is worth hearing. But is feeling able to use it the same as being able to write it?"
+                  }
+                },
+                {
+                  "id": "self-intro",
+                  "label": {
+                    "zh": "請學生寫一段自我介紹給外國筆友，談談做過的事",
+                    "en": "Students write an introduction for a pen pal abroad, including things they have done"
+                  },
+                  "feedback": {
+                    "zh": "對，這個任務要學生做的事，和成果一樣。",
+                    "en": "Yes, this task asks students to do the same thing as the result."
+                  }
+                }
+              ],
+              "answer": "self-intro",
+              "concept": {
+                "zh": "和成果一致的證據",
+                "en": "Evidence that matches the results"
+              },
+              "hint": {
+                "zh": "把成果裡的條件一個一個拿去對：要自己寫嗎？有沒有提示？需不需要自己想到用這個文法？",
+                "en": "Take the conditions in the result one at a time. Do students write it themselves? Are there prompts? Do they have to think of this grammar themselves?"
+              },
+              "explanation": {
+                "zh": "向筆友介紹自己做過的事，很可能用得到現在完成式，但題目沒有提醒，學生得自己想到。選擇題和填空還是可以用，只是它們回答的是比較前面的問題：學生認不認得、寫不寫得出形式。",
+                "en": "Telling a pen pal about things they have done is likely to call for the present perfect, but the task doesn’t say so, and students have to think of it. Multiple-choice questions and gap-fills are still useful. They answer earlier questions: whether students recognise the form and can produce it."
+              }
+            },
+            {
+              "id": "two-rates",
+              "type": "text",
+              "body": {
+                "zh": "看寫作的時候，要數兩個數字。嘗試率：有多少學生會自己試著用。正確使用率：在試著用的句子裡，有多少用對。",
+                "en": "When you read the writing, count two numbers. The attempt rate is how many students try it unprompted. The accuracy rate is how many of those attempts are right."
+              }
+            },
+            {
+              "id": "rates-check",
+              "type": "choice",
+              "prompt": {
+                "zh": "假設一班有 28 位學生寫完信。只有 3 位試著用現在完成式，寫出來的句子全部用對。你會怎麼判讀？",
+                "en": "Suppose 28 students have written their letters. Only 3 of them tried the present perfect, and all their sentences were right. How would you read this?"
+              },
+              "options": [
+                {
+                  "id": "tried-right",
+                  "label": {
+                    "zh": "試過的學生用對了，但大多數學生沒有主動用",
+                    "en": "Those who tried got it right, but most students didn’t try it by themselves"
+                  },
+                  "feedback": {
+                    "zh": "對，你把兩個數字分開看了。",
+                    "en": "Yes, you read the two numbers separately."
+                  }
+                },
+                {
+                  "id": "all-learned",
+                  "label": {
+                    "zh": "句子全部用對，表示這個班學會了",
+                    "en": "Every sentence was right, so the class has learned it"
+                  },
+                  "feedback": {
+                    "zh": "「全部」指的是哪些句子？看看有幾位學生沒有算在裡面。",
+                    "en": "Which sentences does “every” cover? Look at how many students are not counted in it."
+                  }
+                },
+                {
+                  "id": "others-cannot",
+                  "label": {
+                    "zh": "只有 3 位學生會用，其他 25 位都不會",
+                    "en": "Only 3 students can use it, and the other 25 can’t"
+                  },
+                  "feedback": {
+                    "zh": "那 25 位沒有試。他們是不會、沒想到，還是覺得用不到？現在的資料分得出來嗎？",
+                    "en": "Those 25 didn’t try. Can they not do it, did they not think of it, or did they see no need? Can the information you have tell these apart?"
+                  }
+                },
+                {
+                  "id": "discard",
+                  "label": {
+                    "zh": "一定是題目出得不好，這次的結果不能用",
+                    "en": "The task must be bad, so this result is useless"
+                  },
+                  "feedback": {
+                    "zh": "題目確實可能有影響，值得再檢查。不過在放棄以前，這次的結果已經告訴你哪些事？",
+                    "en": "The task may well have played a part and is worth checking. But before you give up on it, what has this result already told you?"
+                  }
+                }
+              ],
+              "answer": "tried-right",
+              "concept": {
+                "zh": "嘗試率和正確使用率",
+                "en": "Attempt rate and accuracy rate"
+              },
+              "hint": {
+                "zh": "分開回答兩個問題：有多少學生試著用？試著用的句子裡，有多少是對的？",
+                "en": "Answer two questions separately. How many students tried it? Of the sentences they tried, how many were right?"
+              },
+              "explanation": {
+                "zh": "正確使用率是百分之百，嘗試率卻只有 28 位裡的 3 位。只看前一個數字，會以為教完了。學生有時會避開沒把握的說法，所以兩個數字要一起看。至於他們為什麼沒有用，還要問學生，或換一個題目再看一次。",
+                "en": "The accuracy rate is 100 per cent, but the attempt rate is only 3 out of 28. Looking at the first number alone, you might think the job is done. Students sometimes avoid what they are unsure of, so read both numbers together. To find out why they didn’t use it, ask them, or try another topic."
+              }
+            }
+          ]
+        },
+        {
+          "id": "activities",
+          "title": {
+            "zh": "第三階段：學習活動",
+            "en": "Stage 3: Learning activities"
+          },
+          "blocks": [
+            {
+              "id": "activities-intro",
+              "type": "text",
+              "body": {
+                "zh": "到第三階段才排學習活動。從證據往回推：學生要能獨自寫出那封信，前一步需要會什麼？再前一步呢？",
+                "en": "Learning activities come only in Stage 3. Work back from the evidence: to write that letter alone, what do students need to be able to do just before it? And before that?"
+              }
+            },
+            {
+              "id": "activities-support",
+              "type": "text",
+              "body": {
+                "zh": "一開始可以多給一點幫助，例如句型卡，之後再慢慢拿掉。這種暫時的幫助叫做鷹架。如果一直沒有拿掉，你就看不出學生自己會不會。",
+                "en": "Give more help at first, such as sentence cards, then take it away bit by bit. This temporary help is called scaffolding. If it is never removed, you can’t tell what students can do on their own."
+              }
+            },
+            {
+              "id": "two-sequences",
+              "type": "compare",
+              "title": {
+                "zh": "兩種排法，走到不同的地方",
+                "en": "Two sequences that lead to different places"
+              },
+              "columns": [
+                {
+                  "zh": "停在認得",
+                  "en": "Stops at recognition"
+                },
+                {
+                  "zh": "走向自己用",
+                  "en": "Moves towards use"
+                }
+              ],
+              "rows": [
+                {
+                  "label": {
+                    "zh": "開始",
+                    "en": "At the start"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "讀規則，背過去分詞。",
+                        "en": "Read the rules and memorise past participles."
+                      }
+                    },
+                    {
+                      "text": {
+                        "zh": "讀一封近況信，圈出說經驗的句子。",
+                        "en": "Read a letter with news and circle the sentences about experience."
+                      },
+                      "sample": "I have joined the school band."
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "有幫助的時候",
+                    "en": "With help"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "看著規則表填空。",
+                        "en": "Fill in gaps while looking at the rules."
+                      }
+                    },
+                    {
+                      "text": {
+                        "zh": "看著句型卡，兩人一組問答。",
+                        "en": "Ask and answer in pairs with sentence cards."
+                      },
+                      "sample": "Have you ever been to Tainan? Yes, I have."
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "最後",
+                    "en": "At the end"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "再寫一份填空題。",
+                        "en": "Do another gap-fill."
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "沒有卡片，自己寫近況信。",
+                        "en": "Write the letter alone, without cards."
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "support-check",
+              "type": "choice",
+              "prompt": {
+                "zh": "在「走向自己用」的排法裡，學生已經能看著句型卡問答，最後要自己寫信。兩個活動中間，最適合加哪一個？",
+                "en": "In the sequence that moves towards use, students can already ask and answer with sentence cards, and in the end they will write the letter alone. Which activity fits best between the two?"
+              },
+              "options": [
+                {
+                  "id": "same-again",
+                  "label": {
+                    "zh": "看著句型卡再問答幾次，直到每個人都很流利",
+                    "en": "Repeat the same pair work with the cards until everyone is fluent"
+                  },
+                  "feedback": {
+                    "zh": "多練會更順。可是卡片一直都在，你分得出學生是記得了，還是照著唸嗎？",
+                    "en": "More practice makes it smoother. But with the cards always there, can you tell whether students remember it or are reading it out?"
+                  }
+                },
+                {
+                  "id": "rules-quiz",
+                  "label": {
+                    "zh": "做一份選擇題，確認規則都記得",
+                    "en": "Give a multiple-choice quiz to confirm they remember the rules"
+                  },
+                  "feedback": {
+                    "zh": "這能確認學生認不認得。它會讓學生更接近自己寫信嗎？",
+                    "en": "This confirms whether they recognise it. Does it bring them closer to writing the letter alone?"
+                  }
+                },
+                {
+                  "id": "put-away",
+                  "label": {
+                    "zh": "收起句型卡，換一位同學再問答一次",
+                    "en": "Put the cards away, then ask and answer with a new partner"
+                  },
+                  "feedback": {
+                    "zh": "對，只少了一樣幫助。",
+                    "en": "Yes, only one kind of help is gone."
+                  }
+                },
+                {
+                  "id": "model-letter",
+                  "label": {
+                    "zh": "發一封寫好的信，請學生抄一遍再背起來",
+                    "en": "Hand out a finished letter for students to copy and memorise"
+                  },
+                  "feedback": {
+                    "zh": "學生會看到完整的信長什麼樣子。不過寫自己的信時，內容和句子要從哪裡來？",
+                    "en": "Students see what a complete letter looks like. But when they write their own, where will the content and the sentences come from?"
+                  }
+                }
+              ],
+              "answer": "put-away",
+              "concept": {
+                "zh": "一步步拿掉幫助",
+                "en": "Removing help step by step"
+              },
+              "hint": {
+                "zh": "一次只拿走一樣幫助，其他的先不變。照這個原則，逐一看每個選項拿走了什麼。",
+                "en": "Take away one kind of help at a time and keep the rest the same. With that in mind, look at what each option takes away."
+              },
+              "explanation": {
+                "zh": "任務還是問答，學生不用同時面對新的要求；少了卡片，他們得自己想起句子。下一步再從說換成寫。每個班需要的步數不同，看學生的表現決定要不要放慢。",
+                "en": "The task is still asking and answering, so students don’t face a new demand at the same time. Without the cards, they have to recall the sentences themselves. The next step moves from speaking to writing. Classes need different numbers of steps, so let students’ work tell you when to slow down."
+              }
+            }
+          ]
+        },
+        {
+          "id": "together",
+          "title": {
+            "zh": "把三個階段排在一起",
+            "en": "Put the three stages together"
+          },
+          "blocks": [
+            {
+              "id": "redesign",
+              "type": "compare",
+              "title": {
+                "zh": "單元一那個班，重新設計一次",
+                "en": "The class from Unit 1, designed again"
+              },
+              "columns": [
+                {
+                  "zh": "原來的做法",
+                  "en": "What the class had"
+                },
+                {
+                  "zh": "重新設計",
+                  "en": "The new design"
+                }
+              ],
+              "rows": [
+                {
+                  "label": {
+                    "zh": "成果",
+                    "en": "Results"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "在寫作裡正確使用現在完成式。",
+                        "en": "Use the present perfect correctly in writing."
+                      }
+                    },
+                    {
+                      "text": {
+                        "zh": "寫近況時，沒有提示也會用上現在完成式，而且用對。",
+                        "en": "When writing their news, students use the present perfect correctly without prompts."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "證據",
+                    "en": "Evidence"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "選擇題答對了沒有。",
+                        "en": "Whether multiple-choice answers were correct."
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "自由寫作，分開數嘗試率和正確使用率。",
+                        "en": "Free writing, counting the attempt rate and the accuracy rate separately."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "活動",
+                    "en": "Activities"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "一再練習認出正確的形式。",
+                        "en": "Repeated practice in spotting the correct form."
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "圈出句子、看卡片問答、收起卡片問答、自己寫信。",
+                        "en": "Circle sentences, ask and answer with cards, do it again without cards, then write the letter alone."
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "redesign-limit",
+              "type": "text",
+              "body": {
+                "zh": "這是為了說明而寫的示範設計，還沒有在真實班級試過。你的班級需要的活動和步數可能不同。",
+                "en": "This design was written for illustration and has not been tried with a real class. Your class may need different activities or a different number of steps."
+              }
+            },
+            {
+              "id": "together-check",
+              "type": "choice",
+              "prompt": {
+                "zh": "換一份設計來看。成果：學生能在對話裡，用現在完成式問彼此的經驗。證據：兩人一組，不看筆記聊三分鐘，老師聽他們有沒有用、用得對不對。活動：背過去分詞表、改錯句、填空。哪裡最需要改？",
+                "en": "Here is another design. Results: students can use the present perfect in conversation to ask about each other’s experience. Evidence: pairs chat for three minutes without notes while the teacher listens for whether they use it and get it right. Activities: memorise a past participle list, correct wrong sentences, fill in gaps. What most needs to change?"
+              },
+              "options": [
+                {
+                  "id": "change-evidence",
+                  "label": {
+                    "zh": "證據，因為聊天沒有分數，看不出結果",
+                    "en": "The evidence, because a chat has no score and shows no result"
+                  },
+                  "feedback": {
+                    "zh": "沒有分數，也可以有清楚的判斷。看看老師打算聽哪兩件事，再拿去和成果比。",
+                    "en": "You can judge clearly without a score. Look at the two things the teacher listens for, and compare them with the results."
+                  }
+                },
+                {
+                  "id": "change-activities",
+                  "label": {
+                    "zh": "活動，因為學生一直沒有機會開口問答",
+                    "en": "The activities, because students never get to ask and answer aloud"
+                  },
+                  "feedback": {
+                    "zh": "對，你找到斷掉的地方了。",
+                    "en": "Yes, you found the break."
+                  }
+                },
+                {
+                  "id": "change-results",
+                  "label": {
+                    "zh": "成果，因為裡面沒有提到寫作",
+                    "en": "The results, because they don’t mention writing"
+                  },
+                  "feedback": {
+                    "zh": "成果不一定要是寫作。先看這句話有沒有說清楚學生要做什麼。",
+                    "en": "Results don’t have to be about writing. First check whether the sentence makes clear what students will do."
+                  }
+                },
+                {
+                  "id": "change-nothing",
+                  "label": {
+                    "zh": "不用改，因為三個階段都寫齊了",
+                    "en": "Nothing, because all three stages are filled in"
+                  },
+                  "feedback": {
+                    "zh": "三個階段都寫了。不過，寫齊和對準是兩回事。前後接得起來嗎？",
+                    "en": "All three stages are there. But being filled in and lining up are different things. Does each one lead to the next?"
+                  }
+                }
+              ],
+              "answer": "change-activities",
+              "concept": {
+                "zh": "三個階段互相對準",
+                "en": "Lining up all three stages"
+              },
+              "hint": {
+                "zh": "把每個階段裡學生要做的動作圈出來，再比一比，它們是不是同一類的事。",
+                "en": "Circle what students do in each stage, then compare. Are they the same kind of thing?"
+              },
+              "explanation": {
+                "zh": "成果和證據都要學生開口問答，活動卻只有背、改和填。這些活動可以留在前面當準備，後面要加上開口的活動，例如先看卡片問答，再收起卡片。",
+                "en": "The results and the evidence both ask students to speak, but the activities only have them memorise, correct and fill in. Those can stay early on as preparation. Add speaking after them, such as asking and answering with cards, then without."
+              }
+            }
+          ]
+        },
+        {
+          "id": "method",
+          "title": {
+            "zh": "帶走一個方法",
+            "en": "One method to take with you"
+          },
+          "blocks": [
+            {
+              "id": "backward",
+              "type": "method-card",
+              "name": {
+                "zh": "從終點往回設計一堂課",
+                "en": "Design a lesson back from its end point"
+              },
+              "how": [
+                {
+                  "zh": "寫下預期成果：學生在什麼情況下，要能自己做到什麼。",
+                  "en": "Write the desired results: what students should be able to do on their own, and under what conditions."
+                },
+                {
+                  "zh": "選定可接受的證據：任務要學生做的事，和成果一樣。",
+                  "en": "Choose acceptable evidence: a task that asks students to do the same thing as the results."
+                },
+                {
+                  "zh": "從證據往回排學習活動，並且一步步拿掉幫助。",
+                  "en": "Plan learning activities back from the evidence, and remove help step by step."
+                }
+              ],
+              "why": {
+                "zh": "先說清楚終點，再選證據和活動，會比較容易看出哪一步沒有對準。這是設計課程的思考方式，不保證成績會進步。",
+                "en": "When the end point is clear before you choose the evidence and activities, it is easier to see which step doesn’t line up. This is a way of thinking about design. It doesn’t guarantee better results on tests."
+              },
+              "sources": [
+                {
+                  "citation": "Wiggins, G., & McTighe, J. (2005). Understanding by Design (Expanded 2nd ed.). Association for Supervision and Curriculum Development.",
+                  "supports": {
+                    "zh": "提出逆向設計的三個階段，也提醒兩種常見的問題：活動熱鬧，卻不一定帶來理解；或是趕著把內容教完。",
+                    "en": "Sets out the three stages of backward design. It also warns of two common problems: lively activities that may not lead to understanding, and rushing to cover the content."
+                  }
+                },
+                {
+                  "citation": "Bardovi-Harlig, K. (1992). The relationship of form and meaning: A cross-sectional study of tense and aspect in the interlanguage of learners of English as a second language. Applied Psycholinguistics, 13(3), 253–278.",
+                  "url": "https://www.cambridge.org/core/product/40CB1ABD1F5A0660AB389DF7ADAD0832",
+                  "supports": {
+                    "zh": "研究 135 位學英語的成人，發現他們的時態形式大多正確，用得恰不恰當卻落後。這支持把「寫對」和「用在對的地方」分開看。",
+                    "en": "A study of 135 adults learning English. Their tense forms were mostly accurate, but appropriate use lagged behind. This supports looking at correct form and appropriate use separately."
+                  }
+                },
+                {
+                  "citation": "Schachter, J. (1974). An error in error analysis. Language Learning, 24(2), 205–214.",
+                  "url": "https://doi.org/10.1111/j.1467-1770.1974.tb00502.x",
+                  "supports": {
+                    "zh": "發現母語是中文或日文的學習者會避開困難的關係子句，所以只數錯誤會看漏問題。研究的是關係子句，不是現在完成式。",
+                    "en": "Found that learners whose first language was Chinese or Japanese avoided relative clauses they found hard, so counting errors alone misses the problem. It studied relative clauses, not the present perfect."
+                  }
+                },
+                {
+                  "citation": "van de Pol, J., Volman, M., & Beishuizen, J. (2010). Scaffolding in teacher–student interaction: A decade of research. Educational Psychology Review, 22(3), 271–297.",
+                  "url": "https://doi.org/10.1007/s10648-010-9127-6",
+                  "supports": {
+                    "zh": "回顧十年的鷹架研究，把依學生的狀況調整、逐步撤除和交回責任列為三個特徵，也指出檢驗成效的研究還不多。",
+                    "en": "Reviews ten years of research on scaffolding. It names three features: adjusting to the student, fading the help, and handing over responsibility. It also notes that few studies have tested how well it works."
+                  }
+                }
+              ],
+              "when": [
+                {
+                  "zh": "你要設計一堂新課，或改一堂教完卻看不到效果的課。",
+                  "en": "You are planning a new lesson, or changing one that didn’t show the effect you wanted."
+                },
+                {
+                  "zh": "你希望學生沒有提示時，也能自己說或寫出來。",
+                  "en": "You want students to say or write it on their own, without prompts."
+                }
+              ],
+              "notWhen": [
+                {
+                  "zh": "你還不知道學生現在會什麼。先看一次他們的作品，再決定成果。",
+                  "en": "You don’t know yet what students can do. Look at their work once before deciding on the results."
+                },
+                {
+                  "zh": "這堂課的重點是自由探索，事先寫死成果反而會限制學生。",
+                  "en": "The point of the lesson is open exploration, and fixing the results in advance would limit students."
+                },
+                {
+                  "zh": "你需要保證成績會進步的做法。我們初步查找時，沒有找到能確認這一點的統合分析。",
+                  "en": "You need something guaranteed to raise scores. In a first search, we did not find a meta-analysis that confirms this."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "zh": "你把同一堂課從成果、證據到活動重新設計了一次。單元三換成你自己的主題：用同樣的順序，寫一份明天能用的教案。",
+        "en": "You designed the same lesson again, from results to evidence to activities. In Unit 3, you do it with your own topic: follow the same order and write a plan you can use tomorrow."
+      }
     },
     {
       "id": "unit-3",

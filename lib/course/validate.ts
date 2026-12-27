@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs";
 import { Ajv, type ErrorObject } from "ajv";
 import { defaultSheet, ownFields, sheetFields } from "../portfolio/record.ts";
+import { TRIES_BEFORE_REVEAL } from "./progress.ts";
 import { renderedTypes, worksheetOf, type Block, type Course, type Localized, type WorksheetBlock } from "./types.ts";
 
 const schema = JSON.parse(
@@ -66,6 +67,12 @@ function referenceErrors(course: Course): string[] {
           ids.forEach((id, o) => {
             if (ids.indexOf(id) !== o) errors.push(`${here}.options[${o}].id: duplicate id "${id}"`);
           });
+          if (block.answer !== undefined && !ids.includes(block.answer)) {
+            errors.push(`${here}.answer: no such option "${block.answer}"`);
+          }
+          if (block.answer !== undefined && ids.length <= TRIES_BEFORE_REVEAL + 1) {
+            errors.push(`${here}.options: a check question needs at least ${TRIES_BEFORE_REVEAL + 2} options, so the hints do not leave only the answer`);
+          }
         }
         if (block.type === "text" && block.byChoice) {
           const { choice, options } = block.byChoice;

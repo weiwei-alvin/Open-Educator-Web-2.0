@@ -7,9 +7,12 @@ import { isUnreadable, parsePortfolio, PORTFOLIO_KEY, type Portfolio } from "@/l
 /** Applies a change to what is stored now, so two open tabs do not undo each other. */
 export function updatePortfolio(change: (portfolio: Portfolio) => Portfolio) {
   const raw = read(PORTFOLIO_KEY);
+  const before = parsePortfolio(raw);
+  const after = change(before);
+  if (after === before) return;
   // Never write over data this version cannot read; keep it aside instead.
   if (raw !== null && isUnreadable(raw)) write(`${PORTFOLIO_KEY}:unreadable`, raw);
-  write(PORTFOLIO_KEY, JSON.stringify(change(parsePortfolio(raw))));
+  write(PORTFOLIO_KEY, JSON.stringify(after));
 }
 
 export function usePortfolio() {

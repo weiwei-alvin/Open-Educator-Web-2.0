@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { changeExperiment, fieldsOf, saveReport } from "../lib/portfolio/experiment.ts";
-import { changedSincePart, changePart, courseState, isDay, partProblem, savePart, startPractice, type PracticeFields, type UnitMark } from "../lib/portfolio/practice.ts";
+import { changedSincePart, changePart, courseState, isDay, noteFinishedPlans, partProblem, savePart, startPractice, type PracticeFields, type UnitMark } from "../lib/portfolio/practice.ts";
 import { changeRecord, currentRecord, emptyPortfolio, isLocked, nextTry, parsePortfolio, savePlan, startRecord, type MicroCourseRecord, type Portfolio } from "../lib/portfolio/record.ts";
 import { timeline } from "../lib/portfolio/timeline.ts";
 import { experiment } from "../messages/zh/experiment.ts";
@@ -140,4 +140,17 @@ test("the timeline shows each step at its own time, with experiments in between"
 
 test("only real days count", () => {
   assert.deepEqual(["2027-01-05", "2028-02-29", "2027-02-29", "2027-1-5", ""].map(isDay), [true, true, false, false, false]);
+});
+
+test("a plan saved before the units were done is noted once they are, so a later unit does not reopen it", () => {
+  const early = savePlan(started, id(started), {}, at(2), [unit("unit-1", false)]);
+  assert.equal(noteFinishedPlans(early, [unit("unit-1", false)]), early);
+  const noted = noteFinishedPlans(early, done, at(3));
+  assert.deepEqual(now(noted).content_done, { at: at(3).toISOString(), units: ["unit-1"] });
+  assert.equal(state(noted, [...done, unit("unit-2", false)]), "plan-done");
+  // Nothing to note: no plan yet, or noted before.
+  assert.equal(noteFinishedPlans(started, done), started);
+  assert.equal(noteFinishedPlans(noted, [...done, unit("unit-2")]), noted);
+  // Opening unit 2 does not touch what a finished record says.
+  for (const portfolio of [planned, waiting, reported, reflected]) assert.equal(noteFinishedPlans(portfolio, [...done, unit("unit-2")]), portfolio);
 });

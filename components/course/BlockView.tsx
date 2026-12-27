@@ -1,6 +1,7 @@
 import type { Progress } from "@/lib/course/progress";
-import type { Block, CaseBlock, ChoiceBlock, CompareBlock, MethodCardBlock } from "@/lib/course/types";
+import { isCheck, type Block, type CaseBlock, type ChoiceBlock, type CompareBlock, type MethodCardBlock } from "@/lib/course/types";
 import type { Messages } from "@/lib/i18n";
+import { Check } from "./Check";
 import styles from "./BlockView.module.css";
 
 type Props = {
@@ -9,10 +10,12 @@ type Props = {
   messages: Messages["course"];
   onChoose: (option: string) => void;
   onWrite: (text: string) => void;
+  onTry: (option: string) => void;
+  onReveal: () => void;
 };
 
 /** Types without a case here are rejected in open units by lib/course/validate.ts. */
-export function BlockView({ block, progress, messages, onChoose, onWrite }: Props) {
+export function BlockView({ block, progress, messages, onChoose, onWrite, onTry, onReveal }: Props) {
   switch (block.type) {
     case "text": {
       const reply = block.byChoice?.options[progress.choices[block.byChoice.choice]];
@@ -26,6 +29,9 @@ export function BlockView({ block, progress, messages, onChoose, onWrite }: Prop
     case "case":
       return <Case block={block} />;
     case "choice":
+      if (isCheck(block)) {
+        return <Check block={block} progress={progress} messages={messages.tutor} onTry={onTry} onReveal={onReveal} />;
+      }
       return (
         <Choice
           block={block}

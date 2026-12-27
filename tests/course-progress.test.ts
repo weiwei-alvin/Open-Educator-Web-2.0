@@ -2,10 +2,11 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { localizeCourse } from "../lib/course/localize.ts";
-import { emptyProgress, parseProgress, type Progress } from "../lib/course/progress.ts";
+import { isCheck } from "../lib/course/types.ts";
+import { checkState, conceptMarks, emptyProgress, parseProgress, pendingBlock, revealAnswer, tryAnswer, understood, type Progress } from "../lib/course/progress.ts";
 
 const file = new URL("../content/courses/teaching-present-perfect.json", import.meta.url);
-const unit = localizeCourse(JSON.parse(readFileSync(file, "utf8")), "zh").units[0];
+const [unit, unit2] = localizeCourse(JSON.parse(readFileSync(file, "utf8")), "zh").units;
 const parse = (saved: unknown) => parseProgress(JSON.stringify(saved), unit);
 
 const done: Progress = {
@@ -39,4 +40,55 @@ test("unanswered questions cannot be skipped by editing saved data", () => {
 
 test("options that no longer exist are dropped", () => {
   assert.deepEqual(parse({ ...done, choices: { learned: "maybe", other: "x" } }).choices, {});
+});
+
+const checks = unit2.steps.flatMap(({ blocks }) => blocks.filter(isCheck));
+const [first] = checks;
+const wrong = first.options.filter(({ id }) => id !== first.answer).map(({ id }) => id);
+const answer = (progress: Progress, ...options: string[]) => options.reduce((p, option) => tryAnswer(p, first, option), progress);
+const parse2 = (saved: unknown) => parseProgress(JSON.stringify(saved), unit2);
+
+test("a check question gives hints before the answer, and cannot be left unanswered", () => {
+  const open = (p: Progress) => pendingBlock(unit2, 0, p)?.id;
+  assert.equal(open(emptyProgress), first.id);
+  const once = answer(emptyProgress, wrong[0]);
+  assert.deepEqual(checkState(first, once), { tries: [wrong[0]], solved: false, revealed: false, canReveal: false });
+  assert.equal(revealAnswer(once, first), once);
+  assert.equal(answer(once, wrong[0]), once);
+  const twice = answer(once, wrong[1]);
+  assert.equal(checkState(first, twice).canReveal, true);
+  assert.equal(open(twice), first.id);
+  const shown = revealAnswer(twice, first);
+  assert.equal(open(shown), undefined);
+  // Once the answer is on screen, choosing it does not count.
+  assert.equal(answer(shown, first.answer), shown);
+  assert.equal(open(answer(twice, first.answer)), undefined);
+});
+
+test("concepts are counted when answered, not when the explanation was opened", () => {
+  const result = (p: Progress) => [conceptMarks(unit2, p)[0].result, understood(conceptMarks(unit2, p))];
+  assert.deepEqual(result(emptyProgress), [null, 0]);
+  assert.deepEqual(result(answer(emptyProgress, first.answer)), ["first", 1]);
+  assert.deepEqual(result(answer(emptyProgress, wrong[0], first.answer)), ["hinted", 1]);
+  assert.deepEqual(result(revealAnswer(answer(emptyProgress, wrong[0], wrong[1]), first)), ["shown", 0]);
+  const all = checks.reduce((p, check) => tryAnswer(p, check, check.answer), emptyProgress);
+  assert.equal(understood(conceptMarks(unit2, all)), checks.length);
+  // Unit 1 asks for judgements, so there is nothing to count.
+  assert.deepEqual(conceptMarks(unit, done), []);
+});
+
+test("answers survive a reload, and edited data cannot pass a question", () => {
+  const shown = revealAnswer(answer(emptyProgress, wrong[0], wrong[1]), first);
+  for (const p of [answer(emptyProgress, wrong[0]), answer(emptyProgress, wrong[0], first.answer), shown]) assert.deepEqual(parse2(p), p);
+  assert.deepEqual(parse2({ tries: { [first.id]: [wrong[0], wrong[0], "x", 3, first.answer, wrong[1]] } }).tries, { [first.id]: [wrong[0], first.answer] });
+  for (const forged of [
+    { choices: { [first.id]: first.answer } },
+    { revealed: [first.id] },
+    { tries: { [first.id]: [wrong[0]] }, revealed: [first.id] },
+    { tries: "x", revealed: 3 },
+    { tries: { [first.id]: first.answer } },
+  ]) {
+    const p = parse2({ step: 5, reached: 5, finished: true, ...forged });
+    assert.deepEqual([p.reached, p.finished], [0, false], JSON.stringify(forged));
+  }
 });

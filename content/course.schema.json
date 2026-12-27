@@ -310,7 +310,42 @@
               }
             }
           }
+        },
+        "answer": {
+          "$ref": "#/$defs/id"
+        },
+        "concept": {
+          "$ref": "#/$defs/localized"
+        },
+        "hint": {
+          "$ref": "#/$defs/localized"
+        },
+        "explanation": {
+          "$ref": "#/$defs/localized"
         }
+      },
+      "description": "With an answer it is a check question, which also needs a concept, a second hint and an explanation.",
+      "dependencies": {
+        "answer": [
+          "concept",
+          "hint",
+          "explanation"
+        ],
+        "concept": [
+          "answer",
+          "hint",
+          "explanation"
+        ],
+        "hint": [
+          "answer",
+          "concept",
+          "explanation"
+        ],
+        "explanation": [
+          "answer",
+          "concept",
+          "hint"
+        ]
       }
     },
     "compare": {

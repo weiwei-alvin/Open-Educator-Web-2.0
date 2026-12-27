@@ -1,6 +1,7 @@
 // 票 04 與票 05 第一步：正式建置的網站、真的 Chrome。不需要模型，也不經過 Worker。
 import assert from "node:assert/strict";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { finishUnit } from "./steps.mjs";
 import { OEW, launch, startSites } from "./harness.mjs";
 
 const OUT = process.env.OUT || new URL("./results/", import.meta.url).pathname;
@@ -40,16 +41,12 @@ try {
     await page.waitForSelector("fieldset:not([disabled]) #field-topic");
     assert.equal(await stored(page), null);
   });
-  await check("單元一走完後，可以接到工作表", async () => {
+  await check("單元一、單元二走完後，可以接到工作表", async () => {
     await page.goto(`${OEW}/zh${COURSE}/unit-1`);
-    await button(page, "下一步").click();
-    for (const set of await page.locator("fieldset").all()) await set.locator("input").first().check();
-    for (let i = 0; i < 4; i++) {
-      await button(page, "下一步").click();
-      for (const set of await page.locator("fieldset").all()) await set.locator("input").first().check();
-    }
-    await page.locator("textarea").fill("證據沒有對準");
-    await button(page, "完成這個單元").click();
+    await finishUnit(page, "證據沒有對準");
+    await page.getByRole("link", { name: "接著做：逆向設計三階段" }).click();
+    await page.waitForURL(/unit-2$/);
+    await finishUnit(page);
     await page.getByRole("link", { name: /接著做/ }).click();
     await page.waitForURL(/unit-3$/);
   });

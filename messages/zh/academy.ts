@@ -2,7 +2,7 @@ export const academy = {
   title: "線上學院",
   intro:
     "二十一科，分成五大領域。這是一份知識骨架，幫你看清教學這門專業包含哪些部分，不是固定的修課順序。",
-  courseStatus: "第一堂課的單元一和單元三可以上了，其餘單元與學科陸續開放。",
+  courseStatus: "第一堂課的三個單元都可以上了，其他課程與學科陸續開放。",
   firstCourse: { label: "第一堂課" },
   domains: {
     foundations: "教育基礎",

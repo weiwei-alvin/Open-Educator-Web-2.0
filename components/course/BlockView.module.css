@@ -49,6 +49,10 @@
 .feedback:not(:empty) { display: grid; gap: var(--space-1); padding: var(--space-3) 0 0 var(--space-1); }
 .feedbackTitle { font-family: var(--font-title); font-weight: var(--weight-title); }
 
+.submit { padding-top: var(--space-2); }
+.tried { display: block; color: var(--color-text-muted); font-size: var(--text-small); font-weight: 400; }
+.choice label:has(:disabled) { cursor: default; }
+
 .compare { width: 100%; border-collapse: collapse; text-align: start; }
 .compare th { font-family: var(--font-title); font-weight: var(--weight-title); text-align: start; vertical-align: top; }
 .compare td { vertical-align: top; }

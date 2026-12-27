@@ -11,5 +11,11 @@ export const glossary = [
   { zh: "目標", en: "goal" },
   { zh: "證據", en: "evidence" },
   { zh: "練習", en: "practice" },
+  { zh: "預期成果", en: "desired results" },
+  { zh: "可接受的證據", en: "acceptable evidence" },
+  { zh: "學習活動", en: "learning activities" },
+  { zh: "鷹架", en: "scaffolding" },
+  { zh: "嘗試率", en: "attempt rate" },
+  { zh: "正確使用率", en: "accuracy rate" },
   { zh: "錯位", en: "misalignment" },
 ] as const;

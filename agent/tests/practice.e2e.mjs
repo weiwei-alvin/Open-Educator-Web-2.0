@@ -1,6 +1,7 @@
 // 票 05 第二步：從單元一走到完成反思，每一步在不同的一天。正式建置的網站、真的 Chrome，不需要模型。
 import assert from "node:assert/strict";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { answerStep } from "./steps.mjs";
 import { OEW, launch, startSites } from "./harness.mjs";
 
 const OUT = process.env.OUT || new URL("./results/", import.meta.url).pathname;
@@ -29,12 +30,11 @@ const button = (page, name) => page.getByRole("button", { name, exact: true });
 const field = (page, id) => page.locator(`#field-${id}`);
 const now = (page) => page.locator('li[aria-current="step"] span').first().textContent();
 const stored = (page) => page.evaluate(() => JSON.parse(localStorage.getItem("oew:portfolio:v1")));
-/** Walks unit 1 to the end, however many steps it has. */
+/** Walks the open unit to the end, however many steps it has. */
 const takeUnit = async (page) => {
   const steps = await page.locator("nav ol button").count();
   for (let i = 0; i < steps; i++) {
-    for (const set of await page.locator("fieldset").all()) await set.locator("input").first().check();
-    for (const area of await page.locator("main textarea").all()) await area.fill("機密反思甲");
+    await answerStep(page, "機密反思甲");
     await button(page, i === steps - 1 ? "完成這個單元" : "下一步").click();
   }
 };
@@ -65,11 +65,19 @@ try {
     assert.equal(await now(page), "學習中");
     assert.equal(await field(page, "lesson_on").count(), 0);
   });
-  await check("上完單元一（單元二還沒開放），就能選日期", async () => {
+  await check("只上完單元一還不能選日期；單元二也上完，就可以", async () => {
     await page.getByRole("link", { name: /先上完/ }).click();
     await page.waitForURL(/unit-1$/);
     await page.clock.setFixedTime(new Date("2027-01-04T20:40:00+08:00"));
     await takeUnit(page);
+    await page.goto(`${OEW}/zh${COURSE}/practice`);
+    assert.equal(await now(page), "學習中");
+    assert.equal(await field(page, "lesson_on").count(), 0);
+    await page.getByRole("link", { name: "先上完「逆向設計三階段」。" }).click();
+    await page.waitForURL(/unit-2$/);
+    await takeUnit(page);
+    // 教案早就存好了，所以上完最後一個單元就記下來。
+    assert.deepEqual((await stored(page)).records[0].content_done.units, ["unit-1", "unit-2"]);
     await page.clock.setFixedTime(new Date("2027-01-04T21:30:00+08:00"));
     await page.goto(`${OEW}/zh${COURSE}/practice`);
     assert.equal(await now(page), "完成教案");
@@ -79,7 +87,6 @@ try {
     await button(page, "就這一天").click();
     await page.getByText("日期記下了：2027年1月6日").waitFor();
     assert.equal(await now(page), "等你帶進教室");
-    assert.deepEqual((await stored(page)).records[0].content_done.units, ["unit-1"]);
   });
   await check("日期還沒到：首頁不提醒，成長檔案說明哪一天要試", async () => {
     await page.close();

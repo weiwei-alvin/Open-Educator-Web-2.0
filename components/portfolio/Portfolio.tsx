@@ -1,9 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { Fragment, useSyncExternalStore } from "react";
+import { Fragment, useMemo, useSyncExternalStore } from "react";
 import { read, subscribe } from "@/lib/browser-store";
-import { progressKey } from "@/lib/course/progress";
+import { conceptMarks, parseProgress, progressKey, understood } from "@/lib/course/progress";
+import type { Unit } from "@/lib/course/types";
 import { download, fileDate, formatDate, formatDay } from "@/lib/download";
 import type { Messages } from "@/lib/i18n";
 import { portfolioJson, portfolioMarkdown, type ProgressLine } from "@/lib/portfolio/export";
@@ -13,7 +14,6 @@ import { practiceFacts, reflectionFacts, timeline } from "@/lib/portfolio/timeli
 import { examplesOf, planNow } from "@/lib/portfolio/worksheet";
 import buttons from "../course/UnitPlayer.module.css";
 import { Restart } from "../course/Restart";
-import { useProgress } from "../course/useProgress";
 import { StatusTag } from "../StatusTag";
 import { ExperimentEntry, type ExperimentPart } from "./ExperimentEntry";
 import styles from "./Portfolio.module.css";
@@ -21,31 +21,36 @@ import { Timeline } from "./Timeline";
 import { Fact, ResumeCard, type CoursePart } from "./ResumeCard";
 import { updatePortfolio, usePortfolio } from "./usePortfolio";
 
-type Props = { part: CoursePart; messages: Messages["portfolio"]["records"]; worksheet: Messages["worksheet"]; experiment: ExperimentPart; practice: Messages["practice"] };
+type Props = { part: CoursePart; messages: Messages["portfolio"]["records"]; worksheet: Messages["worksheet"]; experiment: ExperimentPart; practice: Messages["practice"]; concepts: string };
 
-export function Portfolio({ part, messages: m, worksheet: w, experiment, practice: p }: Props) {
-  const { locale, courseId, unit, sheetUnitId, block } = part;
+export function Portfolio({ part, messages: m, worksheet: w, experiment, practice: p, concepts }: Props) {
+  const { locale, courseId, unit, units, sheetUnitId, block } = part;
   const { portfolio, ready, cannotSave } = usePortfolio();
-  const { progress } = useProgress(courseId, unit);
-  const unitKey = progressKey(courseId, unit.id);
-  const unitStored = useSyncExternalStore(subscribe, () => read(unitKey) !== null, () => false);
+  const taken = useTakenUnits(courseId, units);
   if (!ready) return <p role="status">{m.loading}</p>;
 
   const examples = examplesOf(block);
   const day = (value: string) => formatDay(value, locale);
   const unitHref = `/${locale}/courses/${courseId}/${unit.id}`;
   const sheetHref = `/${locale}/courses/${courseId}/${sheetUnitId}`;
-  const unitStatus = progress.finished
-    ? m.unitDone
-    : m.unitStep.replace("{n}", String(progress.step + 1)).replace("{m}", String(unit.steps.length));
-  const reflections = unit.steps
-    .flatMap(({ blocks }) => blocks)
-    .flatMap((item) => {
-      const text = item.type === "reflection" ? progress.reflections[item.id]?.trim() : "";
-      return item.type === "reflection" && text ? [{ prompt: item.prompt, text }] : [];
-    });
-  const lines: ProgressLine[] = unitStored ? [{ title: unit.title, status: unitStatus, notes: reflections }] : [];
-  const nothing = portfolio.records.length === 0 && portfolio.experiments.length === 0 && !unitStored;
+  const lines = taken.map(({ unit: item, progress }): ProgressLine & { id: string } => {
+    const marks = conceptMarks(item, progress);
+    return {
+      id: item.id,
+      title: item.title,
+      status: [
+        progress.finished
+          ? m.unitDone
+          : m.unitStep.replace("{n}", String(progress.step + 1)).replace("{m}", String(item.steps.length)),
+        ...(marks.length > 0 ? [concepts.replace("{n}", String(understood(marks))).replace("{m}", String(marks.length))] : []),
+      ].join(locale === "zh" ? "，" : ", "),
+      notes: item.steps.flatMap(({ blocks }) => blocks).flatMap((block) => {
+        const text = block.type === "reflection" ? progress.reflections[block.id]?.trim() : "";
+        return block.type === "reflection" && text ? [{ prompt: block.prompt, text }] : [];
+      }),
+    };
+  });
+  const nothing = portfolio.records.length === 0 && portfolio.experiments.length === 0 && lines.length === 0;
   const now = (record: MicroCourseRecord) => planNow(record.sheet, examples);
 
   // Newest first, whatever kind of record it is.
@@ -81,22 +86,22 @@ export function Portfolio({ part, messages: m, worksheet: w, experiment, practic
           {entries.map(({ id, item }) => (
             <Fragment key={id}>{item}</Fragment>
           ))}
-          {unitStored && (
-            <li>
+          {lines.map(({ id, title, status, notes }) => (
+            <li key={id}>
               <p className="muted small">{m.course}</p>
               <h3>
-                <Link href={unitHref}>{unit.title}</Link>
+                <Link href={`/${locale}/courses/${courseId}/${id}`}>{title}</Link>
               </h3>
-              <p>{unitStatus}</p>
-              {reflections.length > 0 && (
+              <p>{status}</p>
+              {notes.length > 0 && (
                 <dl className={styles.facts}>
-                  {reflections.map(({ prompt, text }) => (
+                  {notes.map(({ prompt, text }) => (
                     <Fact key={prompt} name={prompt} text={text} />
                   ))}
                 </dl>
               )}
             </li>
-          )}
+          ))}
         </ol>
       </section>
 
@@ -129,7 +134,7 @@ export function Portfolio({ part, messages: m, worksheet: w, experiment, practic
               download(
                 `oew-portfolio-${fileDate()}.json`,
                 "application/json",
-                portfolioJson(portfolio, unitStored ? { [`${courseId}/${unit.id}`]: progress } : {}, now),
+                portfolioJson(portfolio, Object.fromEntries(taken.map(({ unit: item, progress }) => [`${courseId}/${item.id}`, progress])), now),
               )
             }
           >
@@ -199,4 +204,18 @@ export function Portfolio({ part, messages: m, worksheet: w, experiment, practic
       </li>
     );
   }
+}
+
+/** The units this browser has anything saved for, with their progress. */
+function useTakenUnits(courseId: string, units: Unit<string>[]) {
+  // A string, because the snapshot has to stay equal while nothing changes.
+  const snapshot = useSyncExternalStore(
+    subscribe,
+    () => JSON.stringify(units.map(({ id }) => read(progressKey(courseId, id)))),
+    () => "[]",
+  );
+  return useMemo(() => {
+    const saved: (string | null)[] = JSON.parse(snapshot);
+    return units.flatMap((unit, i) => (saved[i] ? [{ unit, progress: parseProgress(saved[i], unit) }] : []));
+  }, [snapshot, units]);
 }

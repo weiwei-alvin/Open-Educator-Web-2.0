@@ -11,11 +11,15 @@ export function useUnitMarks(courseId: string, units: Unit<string>[]): UnitMark[
   // A string, because the snapshot has to stay equal while nothing changes.
   const snapshot = useSyncExternalStore(
     subscribe,
-    () => JSON.stringify(units.map((unit) => mark(unit, read(progressKey(courseId, unit.id))))),
+    () => JSON.stringify(readUnitMarks(courseId, units)),
     () => JSON.stringify(units.map((unit) => mark(unit, null))),
   );
   return useMemo(() => JSON.parse(snapshot), [snapshot]);
 }
+
+/** The same, read once. For event handlers. */
+export const readUnitMarks = (courseId: string, units: Unit<string>[]): UnitMark[] =>
+  units.map((unit) => mark(unit, read(progressKey(courseId, unit.id))));
 
 function mark(unit: Unit<string>, raw: string | null): UnitMark {
   const { reached, choices, finished, finishedAt } = parseProgress(raw, unit);

@@ -2,24 +2,30 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { emptyProgress, pendingBlock, type Progress } from "@/lib/course/progress";
-import type { Unit } from "@/lib/course/types";
+import { conceptMarks, emptyProgress, pendingBlock, revealAnswer, tryAnswer, type Progress } from "@/lib/course/progress";
+import { isCheck, type Unit } from "@/lib/course/types";
 import type { Messages } from "@/lib/i18n";
+import { noteFinishedPlans } from "@/lib/portfolio/practice";
+import { updatePortfolio } from "../portfolio/usePortfolio";
 import { BlockView } from "./BlockView";
+import { Concepts } from "./Concepts";
 import { Restart } from "./Restart";
 import styles from "./UnitPlayer.module.css";
 import { useProgress } from "./useProgress";
+import { readUnitMarks } from "./useUnitMarks";
 
 type Props = {
   courseId: string;
   unit: Unit<string>;
+  /** Every open unit except the worksheet, to tell when the content is done. */
+  units: Unit<string>[];
   messages: Messages["course"];
   /** Offered when the unit is finished. */
   next?: { href: string; title: string };
   afterFinish?: ReactNode;
 };
 
-export function UnitPlayer({ courseId, unit, messages: m, next, afterFinish }: Props) {
+export function UnitPlayer({ courseId, unit, units, messages: m, next, afterFinish }: Props) {
   const { progress, save, clear, cannotSave } = useProgress(courseId, unit);
   const [problem, setProblem] = useState("");
   const heading = useRef<HTMLHeadingElement>(null);
@@ -49,11 +55,12 @@ export function UnitPlayer({ courseId, unit, messages: m, next, afterFinish }: P
   function forward() {
     const pending = pendingBlock(unit, progress.step, progress);
     if (pending) {
-      setProblem(pending.type === "choice" ? m.needChoice : m.needReflection);
+      setProblem(isCheck(pending) ? m.needCheck : pending.type === "choice" ? m.needChoice : m.needReflection);
       document.getElementById(`block-${pending.id}`)?.focus();
     } else if (isLast) {
       moved.current = true;
       update({ finished: true, finishedAt: new Date().toISOString() });
+      updatePortfolio((stored) => noteFinishedPlans(stored, readUnitMarks(courseId, units)));
     } else {
       goTo(progress.step + 1);
     }
@@ -98,12 +105,14 @@ export function UnitPlayer({ courseId, unit, messages: m, next, afterFinish }: P
             {m.finished}
           </h2>
           <p>{unit.closing}</p>
+          <Concepts marks={conceptMarks(unit, progress)} messages={m.concepts} />
+          {/* First for teachers in the micro-course: their next step is the worksheet, not the next unit. */}
+          {afterFinish}
           {next && (
             <p>
               <Link href={next.href}>{m.nextUnit.replace("{unit}", next.title)}</Link>
             </p>
           )}
-          {afterFinish}
         </section>
       ) : (
         <section className={styles.step}>
@@ -122,11 +131,19 @@ export function UnitPlayer({ courseId, unit, messages: m, next, afterFinish }: P
               onWrite={(text) =>
                 update({ reflections: { ...progress.reflections, [block.id]: text } })
               }
+              onTry={(option) => isCheck(block) && update(tryAnswer(progress, block, option))}
+              onReveal={() => {
+                if (!isCheck(block)) return;
+                update(revealAnswer(progress, block));
+                // The button that was pressed goes away.
+                document.getElementById(`block-${block.id}`)?.focus();
+              }}
             />
           ))}
-          {step.blocks.some((block) => block.type === "choice") && (
+          {step.blocks.some((block) => block.type === "choice" && !isCheck(block)) && (
             <p className="muted small">{m.feedbackNote}</p>
           )}
+          {step.blocks.some(isCheck) && <p className="muted small">{m.tutor.note}</p>}
           <div className={styles.actions}>
             {progress.step > 0 && (
               <button type="button" className={styles.quiet} onClick={() => goTo(progress.step - 1)}>

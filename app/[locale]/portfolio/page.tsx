@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/portfoli
 
 export default async function PortfolioPage({ params }: PageProps<"/[locale]/portfolio">) {
   const { locale } = await params;
-  const { portfolio: m, worksheet, experiment, home, practice } = getMessages(locale);
+  const { portfolio: m, worksheet, experiment, home, practice, course } = getMessages(locale);
   const part = firstCoursePart(locale);
   const names = {
     topic: home.experiment.topic,
@@ -28,7 +28,7 @@ export default async function PortfolioPage({ params }: PageProps<"/[locale]/por
         </p>
       </div>
 
-      {part && <Portfolio part={part} messages={m.records} worksheet={worksheet} experiment={{ messages: experiment, names }} practice={practice} />}
+      {part && <Portfolio part={part} messages={m.records} worksheet={worksheet} experiment={{ messages: experiment, names }} practice={practice} concepts={course.concepts.count} />}
 
       <section className={styles.privacy} aria-labelledby="privacy-title">
         <h2 id="privacy-title">{m.privacy.title}</h2>

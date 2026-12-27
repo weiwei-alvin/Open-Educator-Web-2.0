@@ -20,7 +20,20 @@ export type CaseBlock<L> = Of<"case", {
 export type ChoiceBlock<L> = Of<"choice", {
   prompt: L;
   options: { id: string; label: L; feedback: L }[];
-}>;
+} & Partial<CheckFields<L>>>;
+/** A choice with these has a right answer. For a wrong option, `feedback` is the tutor's first hint. */
+type CheckFields<L> = {
+  /** Option id. */
+  answer: string;
+  /** What the question checks, counted as understood once it is answered correctly. */
+  concept: L;
+  /** Added from the second wrong answer on. Must not give the answer away. */
+  hint: L;
+  /** Shown after the right answer, or when the teacher asks to see it. */
+  explanation: L;
+};
+export type CheckBlock<L> = Of<"choice", { prompt: L; options: ChoiceBlock<L>["options"] } & CheckFields<L>>;
+export const isCheck = <L>(block: Block<L>): block is CheckBlock<L> => block.type === "choice" && block.answer !== undefined;
 export type CompareBlock<L> = Of<"compare", {
   title: L;
   columns: [L, L];
