@@ -20,7 +20,7 @@ const unit2: Unit<string> = {
   steps: ["a", "b"].map((id) => ({
     id,
     title: id,
-    blocks: [{ id: `check-${id}`, type: "choice", prompt: "", options: ["x", "y"].map((option) => ({ id: option, label: "", feedback: "" })), answer: "x" } as Unit<string>["steps"][number]["blocks"][number]],
+    blocks: [{ id: `check-${id}`, type: "choice", concept: id, hint: "", explanation: "", prompt: "", options: ["x", "y"].map((option) => ({ id: option, label: "", feedback: "" })), answer: "x" } as Unit<string>["steps"][number]["blocks"][number]],
   })),
 };
 /** Fixed here, so these tests hold whether or not the real unit 2 is open. */
@@ -150,7 +150,7 @@ test("the five kinds of progress match the records", () => {
   const { mastery, making, practice } = dimensions(make({ progress: finished, portfolio: startRecord(planned, { language: "zh" }, at(3)) }));
   // Unit 1 has judgement questions only, and a draft with nothing written is not a draft yet.
   assert.deepEqual([mastery, making, practice], [{ passed: 0, total: 0 }, { plans: 1, drafts: 0 }, { waiting: 0, reported: 0, experiments: 0 }]);
-  const checked = make({ course: opened, progress: { "unit-2": { ...stopped(1, 5), choices: { "check-a": "x", "check-b": "y" } } } });
+  const checked = make({ course: opened, progress: { "unit-2": { ...stopped(1, 5), choices: { "check-a": "x", "check-b": "y" }, tries: { "check-a": ["y", "x"], "check-b": ["y"] }, revealed: ["check-b"] } } });
   assert.deepEqual(dimensions(checked).mastery, { passed: 1, total: 2 });
   assert.deepEqual(dimensions(make({ portfolio: waiting })).practice, { waiting: 1, reported: 0, experiments: 0 });
   const both = saveReport(join(reported, "try", short), "round-1", at(5));

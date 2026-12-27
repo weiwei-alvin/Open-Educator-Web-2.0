@@ -1,11 +1,13 @@
 // 票 09：我的學習。續學、待回報、今日建議與五種進度，和瀏覽器裡的紀錄逐項對照。正式建置的網站、真的 Chrome，不需要模型。
 import assert from "node:assert/strict";
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { OEW, launch, startSites } from "./harness.mjs";
+import { answerStep, finishUnit } from "./steps.mjs";
 
 const OUT = process.env.OUT || new URL("./results/", import.meta.url).pathname;
 mkdirSync(OUT, { recursive: true });
 const COURSE = "/courses/teaching-present-perfect";
+const course = JSON.parse(readFileSync(new URL("../../content/courses/teaching-present-perfect.json", import.meta.url), "utf8"));
 const sites = await startSites({ worker: "http://127.0.0.1:9" });
 const browser = await launch();
 const lines = [];
@@ -36,10 +38,8 @@ const pending = () => section("pending").locator("li h3").allTextContents();
 const badge = async () => (await page.locator('header a[href="/zh/pathway"] span[aria-hidden]').allTextContents())[0] ?? null;
 const five = async () => Object.fromEntries(await section("dimensions").locator("dl > div").evaluateAll((rows) => rows.map((row) => [row.querySelector("dt").firstChild.textContent, row.querySelector("dd p").textContent.trim()])));
 const stored = () => page.evaluate(() => JSON.parse(localStorage.getItem("oew:portfolio:v1")));
-/** One step of unit 1: answers what it asks, then moves on. */
 const step = async (name) => {
-  for (const set of await page.locator("fieldset").all()) await set.locator("input").first().check();
-  for (const area of await page.locator("main textarea").all()) await area.fill(SECRET[0]);
+  await answerStep(page, SECRET[0]);
   await button(name).click();
 };
 const SECRET = ["機密反思甲", "機密一小步乙", "機密預測丙", "機密證據丁", "機密改變己"];
@@ -50,7 +50,7 @@ try {
     await page.getByText("這個瀏覽器裡還沒有你的紀錄").waitFor();
     assert.deepEqual(await tasks(), ["上「為什麼教了卻不會用？」", "看看這一輪共同實驗"]);
     assert.equal(await badge(), null);
-    assert.deepEqual(await five(), { 學習進度: "0／2 單元", 知識掌握: "還沒有檢核題", 實作進度: "完成 0 份教案", 教學實踐: "待實施 0，已回報 0", 能力發展: "待建置 規劃中" });
+    assert.deepEqual(await five(), { 學習進度: "0／3 單元", 知識掌握: "答對 0／6 題檢核題", 實作進度: "完成 0 份教案", 教學實踐: "待實施 0，已回報 0", 能力發展: "待建置 規劃中" });
   });
   await check("單元一上到一半離開：一鍵回到同一單元、同一步", async () => {
     await section("today").getByRole("link", { name: /為什麼教了/ }).click();
@@ -59,8 +59,8 @@ try {
     await step("下一步");
     const heading = await page.locator("main h2").first().textContent();
     await mine("2027-01-05T08:00:00+08:00");
-    await page.getByText("你停在「為什麼教了卻不會用？」第 3 步，共 5 步。").waitFor();
-    await page.getByText("還剩 3 步。").waitFor();
+    await page.getByText("你停在「為什麼教了卻不會用？」第 3 步，共 6 步。").waitFor();
+    await page.getByText("還剩 4 步。").waitFor();
     await shot("09-1-續學");
     await page.getByRole("link", { name: "回到這一步" }).click();
     await page.waitForURL(/unit-1$/);
@@ -74,12 +74,30 @@ try {
     await mine("2027-01-11T08:00:00+08:00");
     await page.getByText("上次動它是 7 天前。").waitFor();
   });
-  await check("上完單元一、寫好教案、選好日期：續學與狀態跟著變", async () => {
-    await open(`/zh${COURSE}/unit-1`, "2027-01-05T20:00:00+08:00");
-    await step("下一步");
-    await step("下一步");
-    await step("完成這個單元");
+  await check("上完單元一，續學和建議都接到單元二；看解析的題目不算答對", async () => {
+    await open(`/zh${COURSE}/unit-1`, "2027-01-05T19:00:00+08:00");
+    await finishUnit(page, SECRET[0]);
     await mine();
+    assert.equal((await tasks())[0], "上「逆向設計三階段」");
+    await page.getByText("這是下一個單元，共 6 步。").waitFor();
+    assert.equal((await five()).學習進度, "1／3 單元");
+    await page.getByText("你停在「逆向設計三階段」第 1 步，共 6 步。").waitFor();
+    await page.getByRole("link", { name: "回到這一步" }).click();
+    await page.waitForURL(/unit-2$/);
+    // 第一題一直答錯，然後看解析；其餘照常作答。
+    const question = course.units[1].steps.flatMap(({ blocks }) => blocks).find((block) => block.answer);
+    const first = page.locator(`#block-${question.id}`);
+    const wrong = question.options.map((option, i) => (option.id === question.answer ? -1 : i)).filter((i) => i >= 0);
+    for (const i of wrong.slice(0, 2)) {
+      await first.locator("input").nth(i).check();
+      await first.getByRole("button", { name: "確認答案" }).click();
+    }
+    await first.getByRole("button", { name: "看答案和解析" }).click();
+    await button("下一步").click();
+    await finishUnit(page, SECRET[0]);
+  });
+  await check("寫好教案、選好日期：續學與狀態跟著變", async () => {
+    await mine("2027-01-05T21:00:00+08:00");
     await page.getByText("課上完了，還沒有開始寫自己的教案。").waitFor();
     await page.getByRole("link", { name: "開始寫教案" }).click();
     await page.waitForURL(/unit-3$/);
@@ -110,8 +128,14 @@ try {
     const { records } = await stored();
     assert.equal(records.filter(({ plan }) => plan).length, 1);
     assert.equal(records.filter(({ practice }) => practice && !practice.report.saved).length, 1);
-    assert.deepEqual(await five(), { 學習進度: "2／2 單元", 知識掌握: "還沒有檢核題", 實作進度: "完成 1 份教案", 教學實踐: "待實施 1，已回報 0", 能力發展: "待建置 規劃中" });
-    await page.getByText("「逆向設計三階段」還沒開放，沒有算進來。").waitFor();
+    assert.deepEqual(await five(), { 學習進度: "3／3 單元", 知識掌握: "答對 5／6 題檢核題", 實作進度: "完成 1 份教案", 教學實踐: "待實施 1，已回報 0", 能力發展: "待建置 規劃中" });
+    // 直接從瀏覽器存的作答算一次，和頁面對照。
+    const right = await page.evaluate(() => {
+      const { choices, revealed } = JSON.parse(localStorage.getItem("oew:progress:v1:teaching-present-perfect:unit-2"));
+      return [Object.keys(choices).length, revealed.length];
+    });
+    assert.deepEqual(right, [6, 1]);
+    assert.equal(await page.getByText("還沒開放").count(), 0);
   });
   await check("日期到了，也參加了共同實驗：兩件待回報，每一頁的選單都看得到", async () => {
     await open("/zh/studio/round-1/report", "2027-01-08T17:00:00+08:00");
@@ -170,8 +194,8 @@ try {
     await open(`/zh${COURSE}/unit-1`, "2027-01-09T09:00:00+08:00");
     await page.locator("nav ol button").nth(1).click();
     await mine();
-    assert.equal((await five()).學習進度, "2／2 單元");
-    await page.getByText("第 2 步，共 5 步。").waitFor();
+    assert.equal((await five()).學習進度, "3／3 單元");
+    await page.getByText("第 2 步，共 6 步。").waitFor();
   });
   await check("兩份教案時，從清單點哪一份就打開哪一份", async () => {
     await page.evaluate(() => {

@@ -2,7 +2,7 @@
  * Progress Engine for My Learning (SPEC §5.3, §8): counts and picks by fixed rules from what this
  * browser saved. No model, no total score, and nothing here is stored.
  */
-import type { Progress } from "../course/progress.ts";
+import { conceptMarks, understood, type Progress } from "../course/progress.ts";
 import { worksheetOf, type Course, type Unit } from "../course/types.ts";
 import { fileDate } from "../download.ts";
 import { roundState, type RoundState } from "../experiment/round.ts";
@@ -159,7 +159,7 @@ const hasWriting = ({ sheet }: MicroCourseRecord) => Object.values(sheet.answers
 
 export type Dimensions = {
   learning: { done: number; open: number; coming: Unit<string>[] };
-  /** Questions with a right answer. `total` is 0 while no open unit has any. */
+  /** Check questions the teacher got right; opening the explanation does not count. `total` is 0 while no open unit has any. */
   mastery: { passed: number; total: number };
   making: { plans: number; drafts: number };
   practice: { waiting: number; reported: number; experiments: number };
@@ -169,14 +169,7 @@ export type Dimensions = {
 export function dimensions(learning: Learning): Dimensions {
   const { course, progress, portfolio } = learning;
   const open = openUnits(course);
-  const checks = playedUnits(course).flatMap(({ id, steps }) =>
-    steps
-      .flatMap(({ blocks }) => blocks)
-      .flatMap((block) => {
-        const answer = block.type === "choice" ? (block as { answer?: string }).answer : undefined;
-        return answer ? [progress[id].choices[block.id] === answer] : [];
-      }),
-  );
+  const checks = playedUnits(course).flatMap((unit) => conceptMarks(unit, progress[unit.id]));
   const { records, experiments } = portfolio;
   return {
     learning: {
@@ -184,7 +177,7 @@ export function dimensions(learning: Learning): Dimensions {
       open: open.length,
       coming: course.units.filter(({ status }) => status !== "open"),
     },
-    mastery: { passed: checks.filter(Boolean).length, total: checks.length },
+    mastery: { passed: understood(checks), total: checks.length },
     making: {
       plans: records.filter(({ plan }) => plan).length,
       drafts: records.filter((record) => !record.plan && hasWriting(record)).length,
