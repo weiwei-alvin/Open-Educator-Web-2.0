@@ -1,13 +1,13 @@
 # 09: My Learning＋進度建議
 
 **Phase:** Phase 0
-**Blocked by:** 05 狀態機、08 共同實驗
+**Blocked by:** 05 第二步（狀態機）、08 共同實驗
 **Status:** ready-for-agent
 **依據:** SPEC.md（對應章節見內文）；執行前先讀 SPEC.md、AGENTS.md、PROGRESS.md。
 
 ## What to build
 
-My Learning 頁：一鍵續學上次位置、進行中課程與狀態、待回報實驗、今日建議任務。進度管理員 progress_tracker 以 Progress Engine 計算＋規則建議呈現（完成度、停滯、待回報），代理人不推測數字；站內提醒待回報。五種進度（學習／掌握／實作／實踐／能力）分開顯示，能力維度在對照表完成前顯示「待建置」。
+My Learning 頁：一鍵續學上次位置、進行中課程與狀態、待回報實驗、今日建議任務。進度由 Progress Engine 計算，建議由程式規則產生（完成度、停滯、待回報），不稱為 agent；站內提醒待回報。五種進度（學習／掌握／實作／實踐／能力）分開顯示，能力維度在對照表完成前顯示「待建置」。
 
 ## Acceptance criteria
 
