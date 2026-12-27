@@ -47,10 +47,9 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
         <section className={styles.bottleneck} aria-labelledby="bottleneck-heading">
           <div className={styles.heading}>
             <h2 id="bottleneck-heading">{bottleneck.heading}</h2>
-            <StatusTag>{common.status.comingSoon}</StatusTag>
           </div>
           <p>{bottleneck.body}</p>
-          <BottleneckForm messages={bottleneck} />
+          <BottleneckForm messages={bottleneck} href={`/${locale}/micro-course`} />
         </section>
       </div>
     </>

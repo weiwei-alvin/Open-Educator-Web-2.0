@@ -59,3 +59,9 @@ npm run dev      # http://localhost:3000 ，會導向 /zh
 - 困難、教案、一小步與預測存在 `localStorage` 的 `oew:portfolio:v1`，格式在 `lib/portfolio/record.ts`，不會送出。
 - 工作表的檢查是 `lib/portfolio/checks.ts` 的固定規則，只看用字，不是 AI。
 - 瀏覽器測試：先 `npm run build`，再到 `agent/tests` 執行 `npm ci` 與 `npm run test:worksheet`。
+
+## 微課程（門二）
+
+- 首頁「我的課堂卡住了」→ `/[locale]/micro-course` → 單元一 → 工作表 → 三卡摘要。
+- 固定選項的題目、假設與草稿都在 `content/option-tree.ts`，規則在 `lib/micro-course/tree.ts`；不經過模型。
+- 瀏覽器測試：`cd agent/tests && npm ci && npm run test:door`（需要 Chrome；AI 部分用假模型）。

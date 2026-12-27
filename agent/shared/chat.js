@@ -47,14 +47,18 @@ function watchDefaultMode(router, onScripted) {
  *   language   "zh" 或 "en"
  *   strings    畫面文字
  *   unitUrl    固定規則模式下，老師自己按的單元一連結
+ *   initialText 先填進輸入框的文字；老師按送出前不會送出
+ *   onChosen   老師確認假設時呼叫：{ messages, picked, text }
+ *   onScripted 沒有 AI 假設可用時呼叫：{ messages, unsent }，由頁面接手，不放通用的假設卡
  * 回傳 { engine, dispose }。
  */
-export async function mountChat(root, { base, language, strings: t, unitUrl }) {
+export async function mountChat(root, { base, language, strings: t, unitUrl, initialText = "", onChosen, onScripted }) {
   const log = element("div", { className: "oew-log", role: "log" });
   const status = element("p", { className: "oew-status" });
   status.setAttribute("role", "status");
   const input = element("textarea", { id: "oew-input", rows: 4, autocomplete: "off", placeholder: t.placeholder });
   input.dataset.agentCheck = "input";
+  input.value = initialText;
   const send = element("button", { type: "submit", textContent: t.sendFirst });
   send.dataset.agentCheck = "send";
   const form = element("form", { className: "oew-form" },
@@ -69,6 +73,7 @@ export async function mountChat(root, { base, language, strings: t, unitUrl }) {
   let started = false;
   let invited = false; // 這段對話已經成功邀請過 OEW
   let scriptedReason = null; // 這一輪 Worker 回報的原因
+  const messages = []; // 老師自己打的話，不含選假設時程式代寫的那一句
   let ended = false; // 額度或模型的問題：之後不再送給 AI
 
   const add = (node) => { log.append(node); node.scrollIntoView({ block: "nearest" }); return node; };
@@ -144,9 +149,10 @@ export async function mountChat(root, { base, language, strings: t, unitUrl }) {
     const scripted = result.mode === "scripted";
     const name = `hypothesis-${log.childElementCount}`;
     const edit = element("textarea", { id: `${name}-edit`, rows: 3, autocomplete: "off" });
+    let chosen;
     const options = result.hypotheses.map((item) => {
       const radio = element("input", { type: "radio", name });
-      radio.addEventListener("change", () => { edit.value = item.text; });
+      radio.addEventListener("change", () => { chosen = item; edit.value = item.text; });
       return element("div", { className: "oew-hypothesis" },
         element("label", {}, radio, element("span", { textContent: item.text })),
         element("dl", {}, ...[["support", item.support], ["counter", item.counter_evidence], ["missing", item.missing]]
@@ -167,10 +173,17 @@ export async function mountChat(root, { base, language, strings: t, unitUrl }) {
       if (!picked) { problem.textContent = t.chooseFirst; edit.focus(); return; }
       for (const control of card.elements) control.disabled = true;
       problem.textContent = t.chosen;
+      onChosen?.({ messages: [...messages], picked: chosen, text: picked });
       if (ended) onOpenUnit({ detail: { url: unitUrl } }); // 沒有 AI 可用，由老師自己打開
-      else run(t.pickMessage.replace("{text}", picked));
+      else run(t.pickMessage.replace("{text}", picked), { typed: false });
     });
     return card;
+  }
+
+  /** 固定規則版本：頁面有自己的選項就交給頁面，沒有就放通用的假設卡。 */
+  function showScripted(result = scriptedHypotheses(language)) {
+    if (onScripted) onScripted({ messages: [...messages], unsent: input.value.trim() });
+    else add(hypothesisCard(result));
   }
 
   function endWithScripted(reason) {
@@ -187,11 +200,12 @@ export async function mountChat(root, { base, language, strings: t, unitUrl }) {
     return { asked, value: answer ? checkHypotheses(answer.text).value : null };
   }
 
-  async function run(text) {
+  async function run(text, { typed = true } = {}) {
     busy = true;
     started = true;
     send.disabled = true;
     send.textContent = t.send;
+    if (typed) messages.push(text);
     say("teacher", text);
     status.textContent = t.working;
     scriptedReason = null;
@@ -208,12 +222,18 @@ export async function mountChat(root, { base, language, strings: t, unitUrl }) {
     status.textContent = "";
     if (stopped) {
       endWithScripted(scriptedReason);
-      add(hypothesisCard(value || scriptedHypotheses(language)));
+      if (value?.mode === "agent") add(hypothesisCard(value));
+      else showScripted(value || undefined);
     } else if (asked) {
-      // 沒交出可用的假設，或 Worker 已經換成固定規則版本，都要明說。
-      if (!value || value.mode === "scripted") notice(t.reasons.schema_invalid);
-      add(hypothesisCard(value || scriptedHypotheses(language)));
+      if (value?.mode === "agent") {
+        add(hypothesisCard(value));
+      } else {
+        // 沒交出可用的假設，或 Worker 已經換成固定規則版本，都要明說。
+        notice(t.reasons.schema_invalid);
+        showScripted(value || undefined);
+      }
     } else if (!reply) {
+      if (typed) messages.pop(); // 老師會再送一次，不要記成兩句
       notice(t.failed);
     }
     busy = false;
@@ -239,7 +259,7 @@ export async function mountChat(root, { base, language, strings: t, unitUrl }) {
   const state = await fetch(`${new URL(manifest.llm_router.base_url).origin}/default/status`).then((r) => r.json()).catch(() => null);
   if (!started && state?.mode === "scripted") {
     endWithScripted(state.reason);
-    add(hypothesisCard(scriptedHypotheses(language)));
+    showScripted();
   }
   root.dataset.ready = "true";
   return {

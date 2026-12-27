@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { UnitPlayer } from "@/components/course/UnitPlayer";
+import { BackToFlow } from "@/components/micro-course/BackToFlow";
 import { Worksheet } from "@/components/worksheet/Worksheet";
 import { StatusTag } from "@/components/StatusTag";
 import { courses, getCourse } from "@/lib/course/catalog";
@@ -36,8 +37,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function UnitPage({ params }: Props) {
   const { locale, course, unit } = await load(params);
   if (!course || !unit) notFound();
-  const { course: m, worksheet } = getMessages(locale);
+  const { course: m, worksheet, microCourse } = getMessages(locale);
   const block = worksheetOf(unit);
+  const back = <BackToFlow href={`/${locale}/micro-course`} label={microCourse.backToFlow} />;
   const next = course.units.slice(course.units.indexOf(unit) + 1).find(({ status }) => status === "open");
 
   return (
@@ -53,13 +55,17 @@ export default async function UnitPage({ params }: Props) {
         </p>
       </header>
       {block ? (
-        <Worksheet locale={isLocale(locale) ? locale : "zh"} block={block} closing={unit.closing} messages={worksheet} />
+        <>
+          <Worksheet locale={isLocale(locale) ? locale : "zh"} block={block} closing={unit.closing} messages={worksheet} />
+          {back}
+        </>
       ) : (
         <UnitPlayer
           courseId={course.id}
           unit={unit}
           messages={m}
           next={next && { href: `/${locale}/courses/${course.id}/${next.id}`, title: next.title }}
+          afterFinish={back}
         />
       )}
     </div>

@@ -18,12 +18,11 @@ export const home: Translation<typeof source> = {
   },
   bottleneck: {
     heading: "I’m stuck in my class",
-    body: "Write down one recent moment when you got stuck. In time, this will help you find possible causes and choose one small step to try tomorrow.",
+    body: "Write down one recent moment when you got stuck. Then look for possible causes, take a short lesson, and choose one small step to bring back to class.",
     label: "My students…",
     placeholder: "For example: get the grammar quiz right, but can’t use it in their writing…",
-    hint: "Please leave out student names, classes and schools.",
-    submit: "Send my problem",
+    hint: "Please leave out student names, classes and schools. The button takes your words to the next page. Nothing is sent yet; you decide there whether to use AI.",
+    submit: "Look for possible causes",
     empty: "Nothing written yet. Start with one moment from class. One sentence is enough.",
-    result: "Diagnosis is coming soon and can’t look at your problem yet. What you wrote was not sent or saved, and it disappears when you leave this page.",
   },
 };

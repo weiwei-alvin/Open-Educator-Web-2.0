@@ -1,12 +1,16 @@
 import { untranslatedMarker } from "../fallback.ts";
 import type { Course } from "./types.ts";
 
+export function localizeCourse(course: Course, locale: "zh" | "en"): Course<string> {
+  return localize<Course<string>>(course, locale);
+}
+
 /**
- * Picks one language throughout a course, so a page never receives the other one.
+ * Picks one language throughout bilingual content, so a page never receives the other one.
  * A missing English text becomes the Chinese original plus a visible marker.
  */
-export function localizeCourse(course: Course, locale: "zh" | "en"): Course<string> {
-  return pick(course) as Course<string>;
+export function localize<T>(content: unknown, locale: "zh" | "en"): T {
+  return pick(content) as T;
 
   function pick(value: unknown): unknown {
     if (Array.isArray(value)) return value.map(pick);

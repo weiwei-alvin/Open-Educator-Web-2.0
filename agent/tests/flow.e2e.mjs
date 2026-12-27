@@ -228,7 +228,8 @@ try {
   w = await worker({ ...options, vars: { LIMIT_MONTH_USD: "0" } });
   await check("額度用完：一進頁面就明說，改用固定規則模式，不呼叫模型，仍可打開單元一", async () => {
     const before = seen.length;
-    for (const url of [CALLER, `${OEW}/zh/micro-course`]) {
+    // OEW 頁面這時改用票 06 的固定選項，由 door.e2e.mjs 檢查。
+    for (const url of [CALLER]) {
       const p = await open(browser, url);
       await p.waitForSelector(".oew-hypothesis");
       assert.match(await p.textContent(".oew-notice"), /這個月的 AI 額度已經用完/);
@@ -243,7 +244,7 @@ try {
   await w.stop();
   w = await worker(options);
   await check("對話途中模型不可用：明說並改用固定規則模式", async () => {
-    const p = await open(browser, `${OEW}/zh/micro-course`);
+    const p = await open(browser, CALLER);
     await send(p, "FAIL500");
     await p.waitForSelector(".oew-hypothesis");
     assert.match(await p.textContent(".oew-notice"), /AI 模型暫時無法使用/);
