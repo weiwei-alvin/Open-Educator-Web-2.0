@@ -84,7 +84,7 @@ export const optionTree: OptionTree = {
         },
         {
           id: "check-mismatch",
-          text: { zh: "檢查的方式沒有對準目標：想看學生會不會用，考的卻是認不認得。", en: "The check doesn’t match the goal: you want to see use, but the test shows recognition." },
+          text: { zh: "考試看得出學生認不認得，卻還沒看到他們自己會不會用。", en: "The test shows whether students recognise it, but you haven’t yet seen whether they can use it themselves." },
           supports: ["unseen", "guided"],
           against: ["free"],
           refute: { zh: "如果平常就會看學生自己寫的句子，就不是這個原因。", en: "If you regularly look at sentences students write themselves, this isn’t the cause." },
@@ -103,19 +103,19 @@ export const optionTree: OptionTree = {
       label: { zh: "幾個相近的用法分不清楚", en: "They mix up forms that are close to each other" },
       topicFallback: { zh: "這幾個用法", en: "these forms" },
       fit: {
-        zh: "案例教的是現在完成式，主題可能和你的不同。可以借用的是比對的方法：目標、證據和練習有沒有對準。它不會教你怎麼解釋這幾個用法的差別。",
-        en: "The case is about the present perfect, so the topic may differ from yours. What you can borrow is the way of checking whether goal, evidence and practice line up. It won’t show you how to explain the difference between these forms.",
+        zh: "案例教的是現在完成式，主題可能和你的不同。可以借用的是這個看法：你想讓學生做到什麼、你拿什麼來看、平常怎麼練——這三件事有沒有對上。它不會教你怎麼解釋這幾個用法的差別。",
+        en: "The case is about the present perfect, so the topic may differ from yours. What you can borrow is this way of looking at it: what you want students to be able to do, what you look at to tell, and how they usually practise. Do those three match? It won’t show you how to explain the difference between these forms.",
       },
       hypotheses: [
         {
           id: "learned-apart",
-          text: { zh: "這幾個用法是分開背的，學生沒有比較過它們在句子裡差在哪裡。", en: "Students learned the forms separately and have never compared how they work in a sentence." },
+          text: { zh: "這幾個用法是分開教、分開練的，學生沒有放在一起比較過。", en: "The forms were taught and practised separately, so students have never compared them side by side." },
           supports: ["explain", "guided"],
           against: ["ok"],
           refute: { zh: "如果學生說得出差別，句子卻還是錯，就不是這個原因。", en: "If students can explain the difference but still get the sentences wrong, this isn’t the cause." },
           missing: { zh: "請學生用自己的話說說看：這幾個用法差在哪裡。", en: "Students’ own words on how these forms differ." },
           prefill: {
-            outcome: { zh: "學生說得出{topic}怎麼區分，並各寫一個正確的句子。", en: "Students can say how to tell {topic} apart and write one correct sentence for each." },
+            outcome: { zh: "學生說得出{topic}差在哪裡，並各寫一個正確的句子。", en: "Students can say what is different about {topic} and write one correct sentence for each." },
             evidence: { zh: "請學生各寫一句，並說明為什麼這樣選。句子和理由分開看。", en: "Students write one sentence each and say why they chose that form. Look at sentences and reasons separately." },
             activities: { zh: "把例句並排，找出主詞和後面接的東西有什麼不同，再自己造句。", en: "Put examples side by side, find how the subjects and what follows differ, then write new sentences." },
             nextStep: { zh: "把{topic}的例句並排寫在黑板上，先請學生找出不同，再講規則。", en: "Write examples of {topic} side by side on the board. Let students find the differences before you give the rule." },
@@ -123,7 +123,7 @@ export const optionTree: OptionTree = {
         },
         {
           id: "first-language",
-          text: { zh: "學生先用母語想好句子，再逐字換過去，主詞和句型就跟著母語走。", en: "Students plan the sentence in their first language and swap words in, so the subject and pattern follow that language." },
+          text: { zh: "學生先想中文，再一個字一個字翻成英文，句子就跟著中文的說法走。", en: "Students think of the sentence in their first language, then translate it word by word, so it comes out the way that language would say it." },
           supports: ["wrong"],
           against: ["ok"],
           refute: { zh: "如果錯的地方和母語的說法無關，就不是這個原因。", en: "If the errors have nothing to do with how the first language says it, this isn’t the cause." },
@@ -156,8 +156,8 @@ export const optionTree: OptionTree = {
       label: { zh: "學生不開口，或只回答單字", en: "They stay quiet or answer in single words" },
       topicFallback: { zh: "這個主題", en: "this topic" },
       fit: {
-        zh: "案例談的是寫作，不是開口說。可以借用的是比對的方法：你想看到的表現，和課堂上給的練習有沒有對準。學生害怕開口的部分，這堂課幫不上忙。",
-        en: "The case is about writing, not speaking. What you can borrow is the way of checking whether the practice you give matches the performance you want to see. It won’t help with students’ fear of speaking.",
+        zh: "案例談的是寫作，不是開口說。可以借用的是這個看法：你想讓學生做到什麼、你拿什麼來看、平常怎麼練——這三件事有沒有對上。學生害怕開口的部分，這堂課幫不上忙。",
+        en: "The case is about writing, not speaking. What you can borrow is this way of looking at it: what you want students to be able to do, what you look at to tell, and how they usually practise. Do those three match? It won’t help with students’ fear of speaking.",
       },
       hypotheses: [
         {
@@ -190,7 +190,7 @@ export const optionTree: OptionTree = {
         },
         {
           id: "afraid",
-          text: { zh: "學生怕在全班面前說錯。", en: "Students are afraid of making mistakes in front of the class." },
+          text: { zh: "學生在全班面前怕說錯，寧可不說。", en: "In front of the class, students are afraid of getting it wrong, so they would rather say nothing." },
           supports: [],
           against: [],
           refute: { zh: "如果兩人一組時也不開口，就不是這個原因。", en: "If students also stay quiet in pairs, this isn’t the cause." },
@@ -215,7 +215,7 @@ export const optionTree: OptionTree = {
       hypotheses: [
         {
           id: "not-revisited",
-          text: { zh: "教完以後，沒有再請學生從記憶裡拿出來用。", en: "After the lesson, students were never asked to recall it and use it again." },
+          text: { zh: "教完以後，沒有再讓學生不看筆記、自己用一次。", en: "After the lesson, students never got another chance to use it on their own without their notes." },
           supports: ["explain", "unseen"],
           against: [],
           refute: { zh: "如果之後幾堂課都請學生用過，還是忘記，就不是這個原因。", en: "If students used it in later lessons and still forgot, this isn’t the cause." },

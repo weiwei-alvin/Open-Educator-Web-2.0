@@ -4,7 +4,7 @@ import type { microCourse as source } from "../zh/micro-course";
 export const microCourse: Translation<typeof source> = {
   title: "I’m stuck in class",
   intro:
-    "Write down something that has been hard to teach lately. You’ll see two or three possible causes, decide which one fits, then go on to a short lesson.",
+    "Write down where a recent lesson got stuck. You’ll see two or three possible causes, decide which one fits, then go on to a short lesson.",
   loadFailed: "The AI chat could not load. You can still use the fixed options below.",
   useOptions: "Don’t send it to AI. Use fixed options",
   useOptionsNote: "The options and causes were written in advance. What you write stays in this browser on this device.",
@@ -66,7 +66,7 @@ export const microCourse: Translation<typeof source> = {
     learn: "Learn",
     explore: "Explore",
     practise: "Practise",
-    fitAgent: "The case is about the present perfect, so the topic may differ from yours. What you can borrow is the way of checking whether goal, evidence and practice line up.",
+    fitAgent: "The case is about the present perfect, so the topic may differ from yours. What you can borrow is this way of looking at it: what you want students to be able to do, what you look at to tell, and how they usually practise. Do those three match?",
     reviewUnit: "Go over Unit 1 again",
     exploreLead: "Back in class, check whether this hypothesis holds.",
     missing: "Still missing",
