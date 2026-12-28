@@ -1,6 +1,10 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
-最後更新：2026-12-28（小卡，逆向設計 M2＋M4＋M5 模組，分支 `bd-m2-m4-m5`）
+最後更新：2026-12-28（小卡，華語軌五領域分組＋logo 破圖修復，分支 `academy-domains-logo`）
+
+## 2026-12-28 小卡：華語軌五領域分組＋logo 破圖修復（分支 `academy-domains-logo`，未推送）
+
+戴良維指出英文軌科目分五大領域，華語軌也應如此。華語軌改比照英文軌五領域呈現（共同核心 11＋華語專精 C01–C12＝23 科，每科標共同核心／華語專精）：Ⅰ教育基礎 01–04；Ⅱ語言教育專精 06＋C01–C08；Ⅲ課程與教學 11、12＋C09–C11（延伸 13 教材／14 評量／15 數位）；Ⅳ課室與教育實踐 18＋C12（延伸 16 班級經營／17 差異化）；Ⅴ教師專業與教育治理 19–21。英文軌維持 21 科五領域。logo 破圖根源：`agent/build.mjs` 每次 build 整包刪除重建 `public/`，手放的 `public/logo/oew.svg` 與 `public/manifest.webmanifest` 被刪，部署後 404。修復：來源移到 `assets/brand/`（logo SVG＋manifest），build 時複製進 public；導覽列與 favicon 引用維持 `/logo/oew.svg`。中英同步、您稱呼、無 emoji。驗證：lint 0 錯誤（5 既有警告）、npm test 119/119（新增華語五領域分組測試）、tsc 通過、本機 `npm run build:agent` 後 `public/logo/oew.svg` 與 `public/manifest.webmanifest` 確實存在。未驗證：真瀏覽器畫面、完整 build（VM 連不到 Google Fonts 既有限制）、部署後 logo 載入。未推送、未部署，待戴良維核准。
 
 ## 2026-12-28 小卡：逆向設計 M2＋M4＋M5 模組（分支 `bd-m2-m4-m5`，未推送）
 

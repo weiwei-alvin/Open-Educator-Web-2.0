@@ -1,0 +1,11 @@
+{
+  "name": "Open Educator Web",
+  "short_name": "OEW",
+  "start_url": "/zh",
+  "display": "standalone",
+  "background_color": "#fbfcfa",
+  "theme_color": "#fbfcfa",
+  "icons": [
+    { "src": "/logo/oew.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

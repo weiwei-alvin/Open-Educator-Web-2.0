@@ -4,6 +4,7 @@ import {
   commonCore,
   domains,
   englishSpecialization,
+  mandarinDomains,
   mandarinSpecialization,
 } from "../app/[locale]/academy/structure.ts";
 import { academy as en } from "../messages/en/academy.ts";
@@ -35,4 +36,19 @@ test("mandarin specialization is C01 to C12 with names in both languages", () =>
 test("chinese track copy addresses teachers as 您", () => {
   const copy = Object.values(zh.tracks).join("");
   assert.ok(!copy.includes("你"), copy);
+});
+
+test("mandarin track groups core 11 plus C01-C12 into the same five domains", () => {
+  assert.deepEqual(mandarinDomains.map(({ key }) => key), domains.map(({ key }) => key));
+  const all = mandarinDomains.flatMap(({ disciplines }) => [...disciplines]);
+  assert.equal(all.length, 23);
+  assert.equal(new Set(all).size, 23);
+  assert.deepEqual(
+    all.filter((code) => !code.startsWith("C")).sort(),
+    [...commonCore].sort(),
+  );
+  assert.deepEqual(
+    all.filter((code) => code.startsWith("C")).sort(),
+    [...mandarinSpecialization].sort(),
+  );
 });

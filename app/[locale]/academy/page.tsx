@@ -6,7 +6,7 @@ import { StatusTag } from "@/components/StatusTag";
 import { getCourse } from "@/lib/course/catalog";
 import { getMessages } from "@/lib/i18n";
 import styles from "./academy.module.css";
-import { commonCore, domains, firstCourseId, mandarinSpecialization, tracks, type Track } from "./structure";
+import { commonCore, domains, firstCourseId, mandarinDomains, tracks, type Track } from "./structure";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/academy">): Promise<Metadata> {
   return { title: getMessages((await params).locale).academy.title };
@@ -22,10 +22,21 @@ export default async function AcademyPage({
   const { academy: m, common, course: courseMessages } = getMessages(locale);
   const firstCourse = getCourse(firstCourseId, locale);
 
-  const disciplineRow = (number: string, name: string) => (
+  const disciplineName = (number: string) =>
+    number.startsWith("C")
+      ? m.mandarinDisciplines[number as keyof typeof m.mandarinDisciplines]
+      : m.disciplines[number as keyof typeof m.disciplines];
+  const disciplineRow = (number: string) => (
     <li key={number} className={firstCourse && number === firstCourse.discipline ? styles.row : `${styles.row} ${styles.rowQuiet}`}>
       <span className={styles.number}>{number}</span>
-      <span className={styles.name}>{name}</span>
+      <span className={styles.name}>
+        {disciplineName(number)}
+        {track === "mandarin" && (
+          <span className={styles.kind}>
+            {(commonCore as readonly string[]).includes(number) ? m.tracks.commonCore : m.tracks.mandarinSpecialization}
+          </span>
+        )}
+      </span>
       {!(firstCourse && number === firstCourse.discipline) && (
         <span className={styles.status}>
           <StatusTag>{common.status.comingSoon}</StatusTag>
@@ -75,48 +86,23 @@ export default async function AcademyPage({
         <p>{track === "mandarin" ? m.tracks.mandarinIntro : m.tracks.englishIntro}</p>
       </div>
 
-      {track === "english" ? (
-        <div className={styles.contents}>
-          {domains.map(({ key, numeral, disciplines }) => (
-            <section key={key} className={`${styles.domain}`} aria-labelledby={`domain-${key}`}>
-              <div className={styles.heading}>
-                <span className={styles.numeral} aria-hidden="true">
-                  {numeral}
-                </span>
-                <div>
-                  <h2 id={`domain-${key}`}>{m.domains[key]}</h2>
-                </div>
-              </div>
-              <ol className={styles.list}>
-                {disciplines.map((number) => disciplineRow(number, m.disciplines[number]))}
-              </ol>
-            </section>
-          ))}
-        </div>
-      ) : (
-        <div className={styles.contents}>
-          <section className={`${styles.domain}`} aria-labelledby="common-core">
+      <div className={styles.contents}>
+        {(track === "english" ? domains : mandarinDomains).map(({ key, numeral, disciplines }) => (
+          <section key={key} className={`${styles.domain}`} aria-labelledby={`domain-${key}`}>
             <div className={styles.heading}>
+              <span className={styles.numeral} aria-hidden="true">
+                {numeral}
+              </span>
               <div>
-                <h2 id="common-core">{m.tracks.commonCore}</h2>
+                <h2 id={`domain-${key}`}>{m.domains[key]}</h2>
               </div>
             </div>
             <ol className={styles.list}>
-              {commonCore.map((number) => disciplineRow(number, m.disciplines[number]))}
+              {disciplines.map((number) => disciplineRow(number))}
             </ol>
           </section>
-          <section className={`${styles.domain}`} aria-labelledby="mandarin-specialization">
-            <div className={styles.heading}>
-              <div>
-                <h2 id="mandarin-specialization">{m.tracks.mandarinSpecialization}</h2>
-              </div>
-            </div>
-            <ol className={styles.list}>
-              {mandarinSpecialization.map((number) => disciplineRow(number, m.mandarinDisciplines[number]))}
-            </ol>
-          </section>
-        </div>
-      )}
+        ))}
+      </div>
     </div>
   );
 }

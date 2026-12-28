@@ -23,5 +23,19 @@ export const mandarinSpecialization = [
   "C07", "C08", "C09", "C10", "C11", "C12",
 ] as const;
 
+/**
+ * Mandarin track in the same five domains as the English track:
+ * common core 11 + Mandarin specialization C01–C12 = 23.
+ * C09–C11 extend disciplines 13–15 (materials, assessment, digital),
+ * C12 extends 16–17 (classroom management, differentiation).
+ */
+export const mandarinDomains = [
+  { key: "foundations", numeral: "Ⅰ", disciplines: ["01", "02", "03", "04"] },
+  { key: "language", numeral: "Ⅱ", disciplines: ["06", "C01", "C02", "C03", "C04", "C05", "C06", "C07", "C08"] },
+  { key: "curriculum", numeral: "Ⅲ", disciplines: ["11", "12", "C09", "C10", "C11"] },
+  { key: "practice", numeral: "Ⅳ", disciplines: ["18", "C12"] },
+  { key: "profession", numeral: "Ⅴ", disciplines: ["19", "20", "21"] },
+] as const;
+
 /** SPEC §5.4. The course file says which discipline it belongs to. */
 export const firstCourseId = "teaching-present-perfect";
