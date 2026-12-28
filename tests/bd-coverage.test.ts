@@ -69,10 +69,11 @@ test("old progress survives the restructure; new sections are not pre-completed"
     finished: true,
     reflections: { "m2-output": "舊版寫下的學習成果表", "m2-reflect": "舊反思" },
   };
-  const restored = parseProgress(JSON.stringify(old), unit);
+  // Gating closed: with open access on, finished would be kept as recorded.
+  const restored = parseProgress(JSON.stringify(old), unit, false);
   assert.equal(restored.reflections["m2-output"], "舊版寫下的學習成果表");
   assert.equal(restored.finished, false); // new section tasks are still pending
-  const again = parseProgress(JSON.stringify(restored), unit);
+  const again = parseProgress(JSON.stringify(restored), unit, false);
   assert.deepEqual(again.reflections, restored.reflections); // idempotent
 });
 

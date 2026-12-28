@@ -1,3 +1,4 @@
+import { openAccess } from "./access.ts";
 import { isCheck, type CheckBlock, type Unit } from "./types.ts";
 
 /** One teacher's place in one unit. Kept in this browser only. */
@@ -100,10 +101,25 @@ export function pendingBlock(unit: Unit<string>, step: number, progress: Progres
 }
 
 /**
+ * The block that stops the teacher leaving a step, if any. This is the
+ * single gating decision for "next", "finish" and so the next-module link:
+ * with open access on (development period, see access.ts) nothing blocks,
+ * answered or not; answers are still recorded as usual. With the flag off
+ * the original gating returns unchanged.
+ */
+export function blockingBlock(unit: Unit<string>, step: number, progress: Progress, open: boolean = openAccess) {
+  return open ? undefined : pendingBlock(unit, step, progress);
+}
+
+/**
  * Reads saved progress, dropping anything that no longer fits the course:
  * unknown options, and steps beyond the first unanswered one.
+ *
+ * With open access on (development period, see access.ts) the step limit
+ * and the finished check are lifted: saved position and finished state are
+ * kept as recorded, answered or not. Answers are still validated as usual.
  */
-export function parseProgress(raw: string | null, unit: Unit<string>): Progress {
+export function parseProgress(raw: string | null, unit: Unit<string>, open: boolean = openAccess): Progress {
   let saved: Partial<Progress>;
   try {
     saved = JSON.parse(raw ?? "null") ?? {};
@@ -157,10 +173,10 @@ export function parseProgress(raw: string | null, unit: Unit<string>): Progress 
 
   const firstPending = unit.steps.findIndex((_, step) => pendingBlock(unit, step, progress));
   const last = unit.steps.length - 1;
-  const limit = firstPending === -1 ? last : firstPending;
+  const limit = open || firstPending === -1 ? last : firstPending;
   progress.reached = clamp(saved.reached, limit);
   progress.step = clamp(saved.step, progress.reached);
-  progress.finished = saved.finished === true && firstPending === -1;
+  progress.finished = saved.finished === true && (open || firstPending === -1);
   if (progress.finished && typeof saved.finishedAt === "string" && !Number.isNaN(Date.parse(saved.finishedAt))) {
     progress.finishedAt = saved.finishedAt;
   }

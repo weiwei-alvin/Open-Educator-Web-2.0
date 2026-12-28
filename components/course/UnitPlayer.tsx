@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { conceptMarks, emptyProgress, pendingBlock, revealAnswer, tryAnswer, type Progress } from "@/lib/course/progress";
+import { blockingBlock, conceptMarks, emptyProgress, revealAnswer, tryAnswer, type Progress } from "@/lib/course/progress";
 import { isCheck, type Unit } from "@/lib/course/types";
 import type { Messages } from "@/lib/i18n";
 import { noteFinishedPlans } from "@/lib/portfolio/practice";
@@ -69,7 +69,10 @@ export function UnitPlayer({ courseId, unit, units, messages: m, next, afterFini
   }, []);
 
   function forward() {
-    const pending = pendingBlock(unit, progress.step, progress);
+    // Open access (development period): unanswered blocks do not hold the
+    // teacher back, here or on the last step's finish. Gating returns when
+    // the flag is switched off. See blockingBlock in lib/course/progress.ts.
+    const pending = blockingBlock(unit, progress.step, progress);
     if (pending) {
       setProblem(isCheck(pending) ? m.needCheck : pending.type === "choice" ? m.needChoice : m.needReflection);
       document.getElementById(`block-${pending.id}`)?.focus();

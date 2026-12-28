@@ -7,7 +7,8 @@ import { checkState, conceptMarks, emptyProgress, parseProgress, pendingBlock, r
 
 const file = new URL("../content/courses/teaching-present-perfect.json", import.meta.url);
 const [unit, unit2] = localizeCourse(JSON.parse(readFileSync(file, "utf8")), "zh").units;
-const parse = (saved: unknown) => parseProgress(JSON.stringify(saved), unit);
+// Gating closed: see parse2 below.
+const parse = (saved: unknown) => parseProgress(JSON.stringify(saved), unit, false);
 
 const done: Progress = {
   step: 4,
@@ -46,7 +47,9 @@ const checks = unit2.steps.flatMap(({ blocks }) => blocks.filter(isCheck));
 const [first] = checks;
 const wrong = first.options.filter(({ id }) => id !== first.answer).map(({ id }) => id);
 const answer = (progress: Progress, ...options: string[]) => options.reduce((p, option) => tryAnswer(p, first, option), progress);
-const parse2 = (saved: unknown) => parseProgress(JSON.stringify(saved), unit2);
+// Gating closed here: these tests check the gating logic itself. Open
+// access (development period) is covered in course-open-access.test.ts.
+const parse2 = (saved: unknown) => parseProgress(JSON.stringify(saved), unit2, false);
 
 test("a check question gives hints before the answer, and cannot be left unanswered", () => {
   const open = (p: Progress) => pendingBlock(unit2, 0, p)?.id;
