@@ -42,7 +42,7 @@ export const syllabus: Translation<typeof source> = {
   backToSyllabus: "Back to the syllabus",
   hoursUnit: "h",
   modules: [
-    { id: "M0", name: "Is your teaching actually working?", hours: 1, question: "How do you know students have really learned?", output: "Original lesson plan, problem list and baseline" },
+    { id: "M0", name: "Is your teaching actually working?", hours: 1, question: "How do you know students have really learned?", output: "Personal diagnostic file and original lesson plan" },
     { id: "M1", name: "Rethinking where design begins", hours: 2, question: "Where should lesson preparation begin?", output: "Problem analysis of your original lesson plan" },
     { id: "M2", name: "What should students finally learn?", hours: 3, question: "How do you turn “what I will teach” into “what students can do”?", output: "Learning outcomes table for your unit" },
     { id: "M3", name: "From remembering to understanding and transfer", hours: 3, question: "Can students still use this after leaving the classroom?", output: "Complete UbD Stage 1 design" },

@@ -85,8 +85,14 @@ export function pendingBlock(unit: Unit<string>, step: number, progress: Progres
         const { solved, revealed } = checkState(block, progress);
         return !solved && !revealed;
       }
+      if (block.type === "scale") {
+        return block.groups.some((group) => group.items.some((item) => !progress.choices[`${block.id}:${item.id}`]));
+      }
+      if (block.type === "sort") {
+        return block.items.some((item) => !progress.choices[`${block.id}:${item.id}`]);
+      }
       return (
-        (block.type === "choice" && !progress.choices[block.id]) ||
+        ((block.type === "choice" || block.type === "multi") && !progress.choices[block.id]) ||
         (block.type === "reflection" && !progress.reflections[block.id]?.trim())
       );
     },
@@ -121,6 +127,27 @@ export function parseProgress(raw: string | null, unit: Unit<string>): Progress 
       const picked = saved.choices?.[block.id];
       if (block.options.some((option) => option.id === picked)) {
         progress.choices[block.id] = picked as string;
+      }
+    } else if (block.type === "multi") {
+      const picked = String(saved.choices?.[block.id] ?? "").split(",").filter((id) =>
+        block.options.some((option) => option.id === id),
+      );
+      if (picked.length > 0) progress.choices[block.id] = [...new Set(picked)].join(",");
+    } else if (block.type === "scale") {
+      for (const group of block.groups) {
+        for (const item of group.items) {
+          const value = saved.choices?.[`${block.id}:${item.id}`];
+          if (typeof value === "string" && /^[1-9]$/.test(value) && Number(value) <= block.levels.length) {
+            progress.choices[`${block.id}:${item.id}`] = value;
+          }
+        }
+      }
+    } else if (block.type === "sort") {
+      for (const item of block.items) {
+        const value = saved.choices?.[`${block.id}:${item.id}`];
+        if (block.categories.some((category) => category.id === value)) {
+          progress.choices[`${block.id}:${item.id}`] = value as string;
+        }
       }
     } else if (block.type === "reflection") {
       const text = saved.reflections?.[block.id];

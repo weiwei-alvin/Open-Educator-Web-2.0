@@ -74,6 +74,24 @@ function referenceErrors(course: Course): string[] {
             errors.push(`${here}.options: a check question needs at least ${TRIES_BEFORE_REVEAL + 2} options, so the hints do not leave only the answer`);
           }
         }
+        if (block.type === "scale" || block.type === "multi" || block.type === "sort") {
+          const ids =
+            block.type === "scale"
+              ? block.groups.flatMap((group) => [group.id, ...group.items.map((item) => item.id)])
+              : block.type === "multi"
+                ? block.options.map((option) => option.id)
+                : [...block.categories.map((category) => category.id), ...block.items.map((item) => item.id)];
+          ids.forEach((id, o) => {
+            if (ids.indexOf(id) !== o) errors.push(`${here}: duplicate id "${id}"`);
+          });
+          if (block.type === "sort") {
+            for (const item of block.items) {
+              if (!block.categories.some((category) => category.id === item.answer)) {
+                errors.push(`${here}.items.${item.id}.answer: no such category "${item.answer}"`);
+              }
+            }
+          }
+        }
         if (block.type === "text" && block.byChoice) {
           const { choice, options } = block.byChoice;
           const target = seen.get(choice);

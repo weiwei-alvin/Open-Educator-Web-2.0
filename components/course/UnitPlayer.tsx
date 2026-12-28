@@ -145,8 +145,8 @@ export function UnitPlayer({ courseId, unit, units, messages: m, next, afterFini
               block={block}
               progress={progress}
               messages={m}
-              onChoose={(option) =>
-                update({ choices: { ...progress.choices, [block.id]: option } })
+              onChoose={(key, option) =>
+                update({ choices: { ...progress.choices, [key]: option } })
               }
               onWrite={(text) =>
                 update({ reflections: { ...progress.reflections, [block.id]: text } })

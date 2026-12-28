@@ -113,6 +113,15 @@
                         "$ref": "#/$defs/reflection"
                       },
                       {
+                        "$ref": "#/$defs/sort"
+                      },
+                      {
+                        "$ref": "#/$defs/multi"
+                      },
+                      {
+                        "$ref": "#/$defs/scale"
+                      },
+                      {
                         "$ref": "#/$defs/method-card"
                       },
                       {
@@ -749,6 +758,191 @@
         },
         "title": {
           "$ref": "#/$defs/localized"
+        }
+      }
+    },
+    "scale": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "prompt",
+        "levels",
+        "groups"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "scale"
+        },
+        "prompt": {
+          "$ref": "#/$defs/localized"
+        },
+        "note": {
+          "$ref": "#/$defs/localized"
+        },
+        "levels": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "#/$defs/localized"
+          },
+          "maxItems": 9
+        },
+        "groups": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "label",
+              "items"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "label": {
+                "$ref": "#/$defs/localized"
+              },
+              "items": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "label"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "id": {
+                      "$ref": "#/$defs/id"
+                    },
+                    "label": {
+                      "$ref": "#/$defs/localized"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "multi": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "prompt",
+        "options"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "multi"
+        },
+        "prompt": {
+          "$ref": "#/$defs/localized"
+        },
+        "options": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "label"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "label": {
+                "$ref": "#/$defs/localized"
+              }
+            }
+          }
+        }
+      }
+    },
+    "sort": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "prompt",
+        "categories",
+        "items"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "sort"
+        },
+        "prompt": {
+          "$ref": "#/$defs/localized"
+        },
+        "categories": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "label"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "label": {
+                "$ref": "#/$defs/localized"
+              }
+            }
+          }
+        },
+        "items": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "label",
+              "answer",
+              "feedback"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "label": {
+                "$ref": "#/$defs/localized"
+              },
+              "answer": {
+                "$ref": "#/$defs/id"
+              },
+              "feedback": {
+                "$ref": "#/$defs/localized"
+              }
+            }
+          }
         }
       }
     }

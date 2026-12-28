@@ -45,6 +45,24 @@ export type CompareBlock<L> = Of<"compare", {
 }>;
 export type CompareCell<L> = { text: L; sample?: string; mismatch?: boolean };
 export type ReflectionBlock<L> = Of<"reflection", { prompt: L; hint: L }>;
+/** Self-rating items in groups; each item is answered on the same levels. Answers are kept per item, never as a level. */
+export type ScaleBlock<L> = Of<"scale", {
+  prompt: L;
+  note?: L;
+  levels: L[];
+  groups: { id: string; label: L; items: { id: string; label: L }[] }[];
+}>;
+/** Pick any number; the picks are kept together. */
+export type MultiBlock<L> = Of<"multi", {
+  prompt: L;
+  options: { id: string; label: L }[];
+}>;
+/** Put each item in a category by picking, not dragging, so it works with a keyboard and on a phone. */
+export type SortBlock<L> = Of<"sort", {
+  prompt: L;
+  categories: { id: string; label: L }[];
+  items: { id: string; label: L; answer: string; feedback: L }[];
+}>;
 /** SPEC §5.5: a method without a source does not go into a course. */
 export type MethodCardBlock<L> = Of<"method-card", {
   name: L;
@@ -78,6 +96,9 @@ export type RenderedBlock<L> =
   | ChoiceBlock<L>
   | CompareBlock<L>
   | ReflectionBlock<L>
+  | ScaleBlock<L>
+  | MultiBlock<L>
+  | SortBlock<L>
   | MethodCardBlock<L>;
 
 export type Block<L> = RenderedBlock<L> | WorksheetBlock<L> | FutureBlock<L>;
@@ -88,6 +109,9 @@ export const renderedTypes: readonly string[] = [
   "choice",
   "compare",
   "reflection",
+  "scale",
+  "multi",
+  "sort",
   "method-card",
 ] satisfies RenderedBlock<unknown>["type"][];
 

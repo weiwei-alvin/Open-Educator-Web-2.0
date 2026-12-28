@@ -99,3 +99,11 @@
 .list { display: grid; gap: var(--space-1); padding-left: 1.25rem; }
 ol.list { list-style: decimal; }
 ul.list { list-style: disc; }
+
+.prompt { font-family: var(--font-title); font-size: var(--text-h3); font-weight: var(--weight-title); line-height: 1.5; }
+.levels { display: grid; gap: var(--space-1); padding-left: 1.25rem; color: var(--color-text-muted); font-size: var(--text-small); }
+.scaleItem { display: grid; gap: var(--space-1); padding: 0.6rem var(--space-1); border-top: 1px solid var(--color-line); }
+.scaleItem p { margin: 0; }
+.scaleRow { display: flex; gap: var(--space-2); flex-wrap: wrap; }
+.choice .scaleOption { display: inline-grid; grid-template-columns: auto auto; align-items: center; gap: var(--space-1); padding: 0.3rem 0.5rem; border: 1px solid var(--color-line); border-radius: 2px; }
+.choice .scaleOption:has(:checked) { background: var(--color-bg-quiet); font-weight: 700; }

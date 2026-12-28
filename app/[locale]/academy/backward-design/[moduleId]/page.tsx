@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { DiagnosticReport } from "@/components/course/DiagnosticReport";
 import { UnitPlayer } from "@/components/course/UnitPlayer";
 import { StatusTag } from "@/components/StatusTag";
 import { backwardDesignCourse, getModule } from "@/lib/course/modules";
@@ -46,6 +47,16 @@ export default async function ModulePage({ params }: Props) {
         unit={unit}
         units={units}
         messages={m}
+        afterFinish={
+          unit.id === "m0" || unit.id === "m8" ? (
+            <DiagnosticReport
+              courseId={course.id}
+              unit={units[0]}
+              messages={m.diagnostic}
+              mode={unit.id === "m0" ? "full" : "echo"}
+            />
+          ) : undefined
+        }
         next={
           next
             ? { href: `/${locale}/academy/backward-design/${next.id}`, title: `${next.label}：${next.title}` }

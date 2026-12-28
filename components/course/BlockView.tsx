@@ -1,5 +1,5 @@
 import type { Progress } from "@/lib/course/progress";
-import { isCheck, type Block, type CaseBlock, type ChoiceBlock, type CompareBlock, type MethodCardBlock } from "@/lib/course/types";
+import { isCheck, type Block, type CaseBlock, type ChoiceBlock, type CompareBlock, type MethodCardBlock, type MultiBlock, type ScaleBlock, type SortBlock } from "@/lib/course/types";
 import type { Messages } from "@/lib/i18n";
 import { Check } from "./Check";
 import styles from "./BlockView.module.css";
@@ -8,7 +8,8 @@ type Props = {
   block: Block<string>;
   progress: Progress;
   messages: Messages["course"];
-  onChoose: (option: string) => void;
+  /** key is the block id, or block:item for scale and sort answers. */
+  onChoose: (key: string, option: string) => void;
   onWrite: (text: string) => void;
   onTry: (option: string) => void;
   onReveal: () => void;
@@ -37,7 +38,7 @@ export function BlockView({ block, progress, messages, onChoose, onWrite, onTry,
           block={block}
           picked={progress.choices[block.id]}
           messages={messages}
-          onChoose={onChoose}
+          onChoose={(option) => onChoose(block.id, option)}
         />
       );
     case "compare":
@@ -59,6 +60,12 @@ export function BlockView({ block, progress, messages, onChoose, onWrite, onTry,
           </p>
         </div>
       );
+    case "scale":
+      return <Scale block={block} progress={progress} onChoose={onChoose} />;
+    case "multi":
+      return <Multi block={block} picked={progress.choices[block.id]} onChoose={(value) => onChoose(block.id, value)} />;
+    case "sort":
+      return <Sort block={block} progress={progress} messages={messages} onChoose={onChoose} />;
     case "method-card":
       return <MethodCard block={block} messages={messages.method} />;
     default:
@@ -91,6 +98,7 @@ type ChoiceProps = {
   block: ChoiceBlock<string>;
   picked: string | undefined;
   messages: Messages["course"];
+  /** key is the block id, or block:item for scale and sort answers. */
   onChoose: (option: string) => void;
 };
 
@@ -202,5 +210,104 @@ function MethodCard({ block, messages: m }: { block: MethodCardBlock<string>; me
       </ul>
       <p className="muted small">{m.note}</p>
     </section>
+  );
+}
+
+function Scale({ block, progress, onChoose }: { block: ScaleBlock<string>; progress: Progress; onChoose: Props["onChoose"] }) {
+  const total = block.groups.reduce((sum, group) => sum + group.items.length, 0);
+  const done = block.groups.flatMap((group) => group.items).filter((item) => progress.choices[`${block.id}:${item.id}`]).length;
+  return (
+    <div id={`block-${block.id}`} tabIndex={-1} className="stack">
+      <h3 className={styles.prompt}>{block.prompt}</h3>
+      {block.note && <p className="muted small">{block.note}</p>}
+      <ol className={styles.levels}>
+        {block.levels.map((level, index) => (
+          <li key={level}>{index + 1}：{level}</li>
+        ))}
+      </ol>
+      <p role="status" className="muted small">{done} / {total}</p>
+      {block.groups.map((group) => (
+        <fieldset key={group.id} className={styles.choice}>
+          <legend>{group.label}</legend>
+          {group.items.map((item) => (
+            <div key={item.id} className={styles.scaleItem}>
+              <p>{item.label}</p>
+              <div className={styles.scaleRow} role="radiogroup" aria-label={item.label}>
+                {block.levels.map((level, index) => (
+                  <label key={level} className={styles.scaleOption}>
+                    <input
+                      type="radio"
+                      name={`${block.id}-${item.id}`}
+                      value={index + 1}
+                      checked={progress.choices[`${block.id}:${item.id}`] === String(index + 1)}
+                      onChange={() => onChoose(`${block.id}:${item.id}`, String(index + 1))}
+                    />
+                    <span>{index + 1}</span>
+                  </label>
+                ))}
+              </div>
+            </div>
+          ))}
+        </fieldset>
+      ))}
+    </div>
+  );
+}
+
+function Multi({ block, picked, onChoose }: { block: MultiBlock<string>; picked: string | undefined; onChoose: (value: string) => void }) {
+  const chosen = new Set((picked ?? "").split(",").filter(Boolean));
+  return (
+    <fieldset id={`block-${block.id}`} tabIndex={-1} className={styles.choice}>
+      <legend>{block.prompt}</legend>
+      {block.options.map(({ id, label }) => (
+        <label key={id}>
+          <input
+            type="checkbox"
+            checked={chosen.has(id)}
+            onChange={(event) => {
+              const next = new Set(chosen);
+              if (event.target.checked) next.add(id); else next.delete(id);
+              onChoose(block.options.map((option) => option.id).filter((optionId) => next.has(optionId)).join(","));
+            }}
+          />
+          <span>{label}</span>
+        </label>
+      ))}
+    </fieldset>
+  );
+}
+
+function Sort({ block, progress, messages, onChoose }: { block: SortBlock<string>; progress: Progress; messages: Messages["course"]; onChoose: Props["onChoose"] }) {
+  const allAnswered = block.items.every((item) => progress.choices[`${block.id}:${item.id}`]);
+  return (
+    <div id={`block-${block.id}`} tabIndex={-1} className="stack">
+      <h3 className={styles.prompt}>{block.prompt}</h3>
+      {block.items.map((item) => {
+        const picked = progress.choices[`${block.id}:${item.id}`];
+        return (
+          <fieldset key={item.id} className={styles.choice}>
+            <legend>{item.label}</legend>
+            {block.categories.map((category) => (
+              <label key={category.id}>
+                <input
+                  type="radio"
+                  name={`${block.id}-${item.id}`}
+                  value={category.id}
+                  checked={picked === category.id}
+                  onChange={() => onChoose(`${block.id}:${item.id}`, category.id)}
+                />
+                <span>{category.label}</span>
+              </label>
+            ))}
+            {allAnswered && (
+              <div role="status" className={styles.feedback}>
+                <p className={styles.feedbackTitle}>{messages.feedback}</p>
+                <p>{item.feedback}</p>
+              </div>
+            )}
+          </fieldset>
+        );
+      })}
+    </div>
   );
 }

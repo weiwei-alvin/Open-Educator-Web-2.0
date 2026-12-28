@@ -39,7 +39,7 @@ export const syllabus = {
   backToSyllabus: "回到課程大綱",
   hoursUnit: "小時",
   modules: [
-    { id: "M0", name: "您的教學真的有效嗎？", hours: 1, question: "您如何知道學生真正學會了？", output: "原始教案、問題清單與能力基準" },
+    { id: "M0", name: "您的教學真的有效嗎？", hours: 1, question: "您如何知道學生真正學會了？", output: "個人診斷檔案與原始教案" },
     { id: "M1", name: "重新思考教學設計的起點", hours: 2, question: "備課應該從哪裡開始？", output: "原始教案問題分析報告" },
     { id: "M2", name: "學生最終應該學會什麼？", hours: 3, question: "如何把「我要教什麼」轉化為「學生能做到什麼」？", output: "個人教學單元學習成果表" },
     { id: "M3", name: "從記得走向理解與遷移", hours: 3, question: "學生離開教室後，還能運用所學嗎？", output: "完整第一階段設計表" },
