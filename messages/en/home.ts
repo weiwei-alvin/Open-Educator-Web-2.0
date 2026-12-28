@@ -21,6 +21,24 @@ export const home: Translation<typeof source> = {
     body: "A common core plus a specialization in teaching English or teaching Mandarin. See the whole profession first, then decide which part you want to build.",
     link: "See the Academy map",
   },
+  agentic: {
+    heading: "Open Agentic: training that comes to you",
+    body: "You do not have to come to this website first. Describe a classroom difficulty in the AI you already use, and with your consent an OEW agent is invited in to walk through a short lesson with you, adjust one activity, and hand back a summary.",
+    steps: [
+      { name: "1. Say what is hard", detail: "In your own AI, describe the stuck moment in your own words." },
+      { name: "2. Invited only with consent", detail: "You see exactly what would be sent first. Without your consent, nothing connects and nothing is sent." },
+      { name: "3. One small step together", detail: "The agent guides a micro-course, helps you choose one small step for class, and returns a summary." },
+    ],
+    agentsLabel: "Three agents you can try now",
+    agents: [
+      { name: "Growth Companion", detail: "Listens first, then brings in the right role to help." },
+      { name: "Challenge Diagnoser", detail: "Turns a stuck point into possible causes you can check." },
+      { name: "Learning Tutor", detail: "Teaches with examples and practice inside the course; it does not write your lesson plan." },
+    ],
+    control: "You stay in control: no connection before consent, teaching judgments are yours, and sharing is your choice.",
+    status: "The cross-site demo caller is not publicly deployed yet; you can try the same micro-course flow on this site first.",
+    link: "Try it on this site",
+  },
   experiment: {
     heading: "Try this round with us",
     topic: "Where does the AI answer go wrong?",

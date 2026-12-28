@@ -11,8 +11,6 @@ export const academy = {
     englishIntro: "英文教學軌道：共同核心加上英文專精，共二十一科、五大領域。",
     mandarinIntro:
       "華語教學軌道：共同核心十一科，加上華語專精十二科，共二十三科、五大領域。教材、評量、數位與班級經營的方法論，在華語專精裡有對應的延伸科目。",
-    commonCore: "共同核心",
-    mandarinSpecialization: "華語專精",
     mandarinStatus: "華語專精的課程即將開放，第一堂華語案例正在準備中。",
   },
   mandarinDisciplines: {

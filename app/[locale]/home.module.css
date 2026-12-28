@@ -102,3 +102,32 @@
 
 .card h2 { font-size: clamp(1.375rem, 1.2rem + 0.8vw, 1.75rem); }
 .card p { max-width: 38rem; }
+
+.agentic {
+  max-width: var(--container);
+  margin-inline: auto;
+  padding: var(--space-4) var(--gutter) var(--space-5);
+  display: grid;
+  gap: var(--space-3);
+  border-top: 1px solid var(--color-line);
+}
+.agenticBody { max-width: 44rem; font-size: 1.125rem; }
+.agenticSteps, .agenticAgents {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-3);
+  list-style: none;
+  padding: 0;
+}
+.agenticSteps li, .agenticAgents li {
+  display: grid;
+  gap: var(--space-1);
+  border: 1px solid var(--color-line);
+  border-radius: 0.75rem;
+  padding: var(--space-3);
+  background: var(--color-bg);
+}
+.agenticStatus { color: var(--color-text-muted); font-size: var(--text-small); }
+@media (min-width: 62rem) {
+  .agenticSteps, .agenticAgents { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

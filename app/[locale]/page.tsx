@@ -109,6 +109,35 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
           </p>
         </section>
       </div>
+      <section className={styles.agentic} aria-labelledby="agentic-heading">
+        <h2 id="agentic-heading">{home.agentic.heading}</h2>
+        <p className={styles.agenticBody}>{home.agentic.body}</p>
+        <ol className={styles.agenticSteps}>
+          {home.agentic.steps.map((step) => (
+            <li key={step.name}>
+              <strong>{step.name}</strong>
+              <span>{step.detail}</span>
+            </li>
+          ))}
+        </ol>
+        <h3>{home.agentic.agentsLabel}</h3>
+        <ul className={styles.agenticAgents}>
+          {home.agentic.agents.map((agent) => (
+            <li key={agent.name}>
+              <strong>{agent.name}</strong>
+              <span>{agent.detail}</span>
+            </li>
+          ))}
+        </ul>
+        <p>{home.agentic.control}</p>
+        <p className={styles.agenticStatus}>{home.agentic.status}</p>
+        <p className="action-row">
+          <Link className="btn-secondary" href={`/${locale}/micro-course`}>
+            {home.agentic.link}
+            <Icon name="arrow" size={18} />
+          </Link>
+        </p>
+      </section>
     </>
   );
 }

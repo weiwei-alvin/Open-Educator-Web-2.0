@@ -6,7 +6,7 @@ import { StatusTag } from "@/components/StatusTag";
 import { getCourse } from "@/lib/course/catalog";
 import { getMessages } from "@/lib/i18n";
 import styles from "./academy.module.css";
-import { commonCore, domains, firstCourseId, mandarinDomains, tracks, type Track } from "./structure";
+import { domains, firstCourseId, mandarinDomains, tracks, type Track } from "./structure";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/academy">): Promise<Metadata> {
   return { title: getMessages((await params).locale).academy.title };
@@ -29,14 +29,7 @@ export default async function AcademyPage({
   const disciplineRow = (number: string) => (
     <li key={number} className={firstCourse && number === firstCourse.discipline ? styles.row : `${styles.row} ${styles.rowQuiet}`}>
       <span className={styles.number}>{number}</span>
-      <span className={styles.name}>
-        {disciplineName(number)}
-        {track === "mandarin" && (
-          <span className={styles.kind}>
-            {(commonCore as readonly string[]).includes(number) ? m.tracks.commonCore : m.tracks.mandarinSpecialization}
-          </span>
-        )}
-      </span>
+      <span className={styles.name}>{disciplineName(number)}</span>
       {!(firstCourse && number === firstCourse.discipline) && (
         <span className={styles.status}>
           <StatusTag>{common.status.comingSoon}</StatusTag>

@@ -49,6 +49,19 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
         </section>
 
         <section className={styles.topic}>
+          <h2>{m.agentic.heading}</h2>
+          <div className="stack prose">
+            <p>{m.agentic.body}</p>
+            <ul className={styles.lines}>
+              {m.agentic.items.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+            <p className="muted">{m.agentic.status}</p>
+          </div>
+        </section>
+
+        <section className={styles.topic}>
           <h2>{m.not.heading}</h2>
           <ul className={styles.lines}>
             {m.not.items.map((item) => (

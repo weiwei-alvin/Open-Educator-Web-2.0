@@ -108,4 +108,3 @@
 .trackCurrent { background: var(--color-panel); color: var(--color-on-panel); border-color: var(--color-panel); }
 .track, .trackCurrent { transition: transform var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out); }
 .track:hover { transform: translateY(-2px); background: var(--color-bg-quiet); }
-.kind { margin-left: 0.6rem; color: var(--color-text-muted); font-family: var(--font-body, inherit); font-size: var(--text-small); white-space: nowrap; }

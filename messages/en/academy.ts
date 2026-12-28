@@ -14,8 +14,6 @@ export const academy: Translation<typeof source> = {
     englishIntro: "The English track: the common core plus the English specialization, twenty-one disciplines in five domains.",
     mandarinIntro:
       "The Mandarin track: eleven common-core disciplines plus twelve Mandarin specialization disciplines, twenty-three in five domains. Materials, assessment, digital teaching and classroom management have Mandarin extensions within the specialization.",
-    commonCore: "Common Core",
-    mandarinSpecialization: "Mandarin Specialization",
     mandarinStatus: "Mandarin specialization courses will open over time. The first Mandarin case is in preparation.",
   },
   mandarinDisciplines: {

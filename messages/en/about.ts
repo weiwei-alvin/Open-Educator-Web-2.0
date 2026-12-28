@@ -36,6 +36,16 @@ export const about: Translation<typeof source> = {
       "Not a system for ranking or evaluating teachers: no overall scores, no rankings, no certification.",
     ],
   },
+  agentic: {
+    heading: "The Open Agentic Web idea",
+    body: "OEW follows the Open Agentic Web idea: a website is not only for people to read, it also publicly describes what its agents can do, so another AI can invite them with the teacher’s consent. Training is then not locked inside one website; it goes to where the teacher is struggling.",
+    items: [
+      "Open: each agent’s capabilities are described publicly, so anyone can check what it does.",
+      "Interoperable: a teacher’s own AI can invite an OEW agent, with no new tool and no new sign-up.",
+      "Teacher in control: no connection before consent, the teacher sees what would be sent first, and nothing is sent without agreement.",
+    ],
+    status: "Three agents can be tried on this site now. The cross-site demo caller is not publicly deployed yet; this status will be updated when it is.",
+  },
   roster: {
     heading: "Eighteen AI agents",
     body: "An agent is an AI role with its own job. These are eighteen logical roles, not eighteen separate AI models. They can share one model, and fixed rules are enough for some of the work.",

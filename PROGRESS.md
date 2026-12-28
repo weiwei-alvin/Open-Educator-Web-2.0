@@ -2,6 +2,14 @@
 
 最後更新：2026-12-28（小卡，favicon 未更新修復，分支 `favicon-cache-fix`）
 
+## 2026-12-28 小卡：學院科目卡移除核心／專精標籤（分支 `open-agentic-section`，未推送）
+
+戴良維裁示科目卡「共同核心」字樣不需要留。移除華語軌科目列的共同核心／華語專精標籤與對應 CSS、中英訊息鍵（英文軌本無此標籤）；學院介紹文案的共同核心＋專精說明保留。驗證：lint 0 錯誤（5 既有警告）、npm test 119/119。未驗證：真瀏覽器畫面。未推送、未部署，待戴良維核准（與 Open Agentic 專區同分支一併推送）。
+
+## 2026-12-28 小卡：首頁 Open Agentic 專區（分支 `open-agentic-section`，未推送）
+
+戴良維指出網站沒提到 Open Agentic，而這是重要特性。首頁主行動之後新增專區「Open Agentic Web：把培訓帶到您身邊」：三步驟（在自己的 AI 說困難→經同意邀請代理人→微課程陪改一小步交回摘要）、三 agent 介紹（成長夥伴／卡點診斷員／教學導師）、明說同意前不連線、老師掌控；誠實標示跨站示範呼叫端尚未公開部署、站內可先試同一流程。關於頁新增「Open Agentic Web 的精神」：開放、互通、老師掌控與目前狀態。中英同步、您稱呼、無 emoji，專區在主行動之後不破壞一次一件事。驗證：lint 0 錯誤（5 既有警告）、npm test 119/119（語言測試專有名詞清單加入 Open Agentic Web）。未驗證：真瀏覽器畫面、build（VM 連不到 Google Fonts 既有限制）。未推送、未部署，待戴良維核准。
+
 ## 2026-12-28 小卡：favicon 未更新修復（分支 `favicon-cache-fix`，未推送）
 
 戴良維截圖分頁圖示還是舊的。根源：`app/icon.svg` 舊佔位圖仍在版控，Next.js 檔案慣例優先於 metadata icon 設定，分頁一直用舊圖。修復：刪除 `app/icon.svg`；metadata icon 與 manifest icons 改 `/logo/oew.svg?v=2` 破快取。驗證：`npm run build:agent` 成功且 `public/logo/oew.svg`、`public/manifest.webmanifest` 確實複製存在；lint 0 錯誤（5 既有警告）、npm test 119/119。未驗證：真瀏覽器分頁圖示、完整 build（VM 連不到 Google Fonts 既有限制）。未推送、未部署，待戴良維核准；推送時注意 `app/icon.svg` 是刪除檔。
