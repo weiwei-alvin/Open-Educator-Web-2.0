@@ -28,12 +28,16 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
     <>
       <h1 className={styles.title}>{home.title}</h1>
       <p className={styles.intro}>{home.intro}</p>
+      <h2>{home.todayOne}</h2>
+      <p className="muted">{home.todayNote}</p>
       <WelcomeGuide locale={toLocale(locale)} messages={navigation} />
       {part && (
         <div className={styles.reminder}>
-          <ResumeCard part={part} messages={worksheet.resume} only={["compare", "reflect"]} />
+          <ResumeCard part={part} messages={worksheet.resume} />
         </div>
       )}
+      <details>
+        <summary>{home.moreEntries}</summary>
       <div className={styles.doors} data-tour="doors">
         <section className={`${styles.experiment} reveal`} aria-labelledby="experiment-heading">
           <div className={styles.heading}>
@@ -61,7 +65,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
             ))}
           </ul>
           <p className="action-row">
-            <Link className="btn-primary" href={`/${locale}/studio/${currentRound.id}`}>
+            <Link className="btn-secondary" href={`/${locale}/studio/${currentRound.id}`}>
               {experiment.more}
               <Icon name="arrow" size={18} />
             </Link>
@@ -75,6 +79,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
           <BottleneckForm messages={bottleneck} href={`/${locale}/micro-course`} />
         </section>
       </div>
+      </details>
       <div className={styles.cards}>
         <section className={`${styles.card} reveal`} aria-labelledby="first-course-heading" data-tour="first-course">
           <p className={styles.cardHeading} id="first-course-heading">{home.firstCourse.heading}</p>
@@ -95,7 +100,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
           <h2>{home.academy.title}</h2>
           <p>{home.academy.body}</p>
           <p className="action-row">
-            <Link className="btn-primary" href={`/${locale}/academy`}>
+            <Link className="btn-secondary" href={`/${locale}/academy`}>
               <Icon name="map" size={18} />
               {home.academy.link}
             </Link>

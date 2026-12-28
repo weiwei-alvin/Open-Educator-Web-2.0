@@ -34,8 +34,7 @@ export default async function HelpPage({ params }: PageProps<"/[locale]/help">) 
             style={{ "--reveal-delay": `${index * 60}ms` } as React.CSSProperties}
             aria-labelledby={`help-${index}`}
           >
-            <h2 id={`help-${index}`}>{section.title}</h2>
-            <p>{section.body}</p>
+            <details><summary>{section.title}</summary><p>{section.body}</p></details>
             <p>
               <Link className="btn-secondary" href={`/${locale}${sectionPaths[index] === "/" ? "" : sectionPaths[index]}`}>
                 {section.link}

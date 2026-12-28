@@ -2,6 +2,9 @@ export const home = {
   title: "帶著一個問題來，和其他老師一起試。",
   intro:
     "Open Educator Web 是給老師的培訓與共同實驗空間：在這裡學教學方法，帶回課堂試，再和同行一起試。",
+  todayOne: "今天先做一件就好",
+  todayNote: "約 10 分鐘。做完就可以停，其他入口在下面，不用一次看完。",
+  moreEntries: "其他入口（想看再打開）",
   firstCourse: {
     heading: "第一堂課",
     title: "逆向設計——以現在完成式為例",

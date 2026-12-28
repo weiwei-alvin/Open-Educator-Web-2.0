@@ -12,7 +12,7 @@ export function Breadcrumbs({ locale, messages }: { locale: Locale; messages: Me
   const crumbs = breadcrumbs(pathname, locale, messages.crumbs);
   if (crumbs.length === 0) return null;
   return (
-    <nav aria-label={messages.breadcrumbLabel} className={styles.crumbs}>
+    <nav aria-label={messages.breadcrumbLabel} className={`${styles.crumbs} site-breadcrumb`}>
       <ol>
         {crumbs.map((crumb) => (
           <li key={crumb.href}>

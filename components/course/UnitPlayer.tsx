@@ -7,7 +7,10 @@ import { isCheck, type Unit } from "@/lib/course/types";
 import type { Messages } from "@/lib/i18n";
 import { noteFinishedPlans } from "@/lib/portfolio/practice";
 import { updatePortfolio } from "../portfolio/usePortfolio";
+import { FocusToggle } from "../CalmControls";
+import { minutesLeft } from "@/lib/preferences";
 import { BlockView } from "./BlockView";
+import { StepTimer } from "./StepTimer";
 import { Concepts } from "./Concepts";
 import { Restart } from "./Restart";
 import styles from "./UnitPlayer.module.css";
@@ -80,12 +83,12 @@ export function UnitPlayer({ courseId, unit, units, messages: m, next, afterFini
             <li key={id}>
               <button
                 type="button"
-                aria-label={`${index + 1} ${title}`}
+                aria-label={`${index + 1} ${title}${index < progress.reached || progress.finished ? `（${m.doneStep}）` : ""}`}
                 aria-current={!progress.finished && index === progress.step ? "step" : undefined}
                 disabled={index > progress.reached}
                 onClick={() => goTo(index)}
               >
-                {index + 1}
+                {index < progress.reached || progress.finished ? "✓" : index + 1}
               </button>
             </li>
           ))}
@@ -101,7 +104,16 @@ export function UnitPlayer({ courseId, unit, units, messages: m, next, afterFini
             {m.stepCount
               .replace("{n}", String(progress.step + 1))
               .replace("{m}", String(unit.steps.length))}
+            {" · "}
+            {m.minutesLeft.replace("{n}", String(minutesLeft(unit.steps.length, progress.step, false)))}
           </p>
+        )}
+        <p className="action-row">
+          <FocusToggle label={m.focusMode} />
+          <StepTimer messages={m.timer} />
+        </p>
+        {!progress.finished && progress.step > 0 && (
+          <p role="status">{m.resumeHere.replace("{n}", String(progress.step + 1))}</p>
         )}
       </nav>
 

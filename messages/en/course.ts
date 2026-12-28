@@ -62,4 +62,9 @@ export const course: Translation<typeof source> = {
   restartQuestion: "Starting over erases your judgement and what you wrote. This can’t be undone. Erase it?",
   restartConfirm: "Erase and start over",
   restartCancel: "Keep my progress",
+  minutesLeft: "About {n} minutes from this step; stop when done",
+  resumeHere: "Picking up where you left off: step {n} is open for you.",
+  doneStep: "Done",
+  focusMode: "Focus mode (hide the menu)",
+  timer: { start: "Use a 5-minute timer (optional)", stop: "Turn the timer off", left: "{m}:{s} left, no rush", done: "Time is up. Stop or keep going, either is fine." },
 };

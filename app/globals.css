@@ -168,3 +168,13 @@ body {
   .js-motion .reveal { opacity: 1; transform: none; }
   .lift:hover, .btn-primary:hover, .btn-secondary:hover { transform: none; }
 }
+
+/* Calm display: one switch stops motion; focus mode hides side paths. */
+html[data-motion="off"] *, html[data-motion="off"] *::before, html[data-motion="off"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+html[data-motion="off"] .js-motion .reveal { opacity: 1; transform: none; }
+body.focus-mode > header, body.focus-mode > footer, body.focus-mode .site-breadcrumb { display: none; }

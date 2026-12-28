@@ -88,15 +88,15 @@ export default async function SyllabusPage({
         </ol>
       </section>
 
-      <section className={`${styles.section} reveal`} aria-labelledby="capstone-heading">
-        <h2 id="capstone-heading">{m.capstoneHeading}</h2>
+      <details className={`${styles.section} ${styles.details}`}>
+        <summary id="capstone-heading">{m.capstoneHeading}</summary>
         <p>{m.capstoneIntro}</p>
         <ol className={styles.list}>
           {m.capstone.map((item) => (
             <li key={item}>{item}</li>
           ))}
         </ol>
-      </section>
+      </details>
 
       <section className={`${styles.section} reveal`} aria-labelledby="entries-heading">
         <h2 id="entries-heading">{m.entriesHeading}</h2>
