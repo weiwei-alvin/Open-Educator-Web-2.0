@@ -7,8 +7,8 @@
     "en": "Backward Design: Planning for Understanding and Transfer"
   },
   "intro": {
-    "zh": "24 小時完整課程的前兩個模組：先診斷您的教學證據，再重新思考備課的起點。試行草稿，未經專家審查。",
-    "en": "The first two modules of the 24-hour course: diagnose your evidence of learning, then rethink where preparation begins. Draft pilot, not reviewed by experts."
+    "zh": "24 小時完整課程已開放的模組：診斷、起點、成果、證據與表現任務。試行草稿，未經專家審查。",
+    "en": "Open modules of the 24-hour course: diagnosis, starting point, results, evidence and performance tasks. Draft pilot, not reviewed by experts."
   },
   "units": [
     {
@@ -1045,6 +1045,1602 @@
       "closing": {
         "zh": "問題分析已經存在這台裝置。下一模組開放後，我們把「我要教什麼」轉成「學生能做到什麼」。",
         "en": "Your problem analysis is saved on this device. When the next module opens, we turn “what I will teach” into “what students can do”."
+      }
+    },
+    {
+      "id": "m2",
+      "label": {
+        "zh": "模組 M2",
+        "en": "Module M2"
+      },
+      "title": {
+        "zh": "學生最終應該學會什麼？",
+        "en": "What should students finally learn?"
+      },
+      "summary": {
+        "zh": "約 3 小時。完成後您能：分辨內容、目的與成果，把教材內容改寫成看得見的學習成果，並排定優先順序。產出是期末任務「預期學習成果」的正式版本。",
+        "en": "About 3 hours. Afterwards you can tell content, purpose and results apart, rewrite material as observable learning results, and set priorities. The output is the formal version of the final task piece “desired results”."
+      },
+      "status": "open",
+      "steps": [
+        {
+          "id": "scene",
+          "title": {
+            "zh": "情境：目標欄裡寫的是什麼？",
+            "en": "Scenario: what is written in the goal box?"
+          },
+          "minutes": 15,
+          "blocks": [
+            {
+              "id": "scene-text",
+              "type": "text",
+              "body": {
+                "zh": "教案的目標欄常寫：「教完現在完成式句型」「讓學生欣賞英文之美」「學生能依表達目的選擇時態」。三句都出現在真實教案裡，但只有一句能直接拿來設計證據。差別不在文筆，在它寫的是誰的動作。",
+                "en": "Goal boxes in lesson plans often read: “Finish teaching the present perfect structure”, “Help students appreciate the beauty of English”, “Students choose tense according to purpose”. All three appear in real plans, but only one can directly guide evidence design. The difference is not style; it is whose action is described."
+              }
+            },
+            {
+              "id": "scene-goal",
+              "type": "choice",
+              "prompt": {
+                "zh": "您教案的目標欄，最常寫哪一種？",
+                "en": "Which kind do you most often write in the goal box?"
+              },
+              "options": [
+                {
+                  "id": "content",
+                  "label": {
+                    "zh": "要教完的內容與進度",
+                    "en": "Content and pacing to finish"
+                  },
+                  "feedback": {
+                    "zh": "這是內容。寫的是老師的動作，學生學到什麼還看不出來。",
+                    "en": "That is content. It describes the teacher's action; what students learn is not yet visible."
+                  }
+                },
+                {
+                  "id": "purpose",
+                  "label": {
+                    "zh": "希望學生體會的價值",
+                    "en": "Values you hope students feel"
+                  },
+                  "feedback": {
+                    "zh": "這是目的。方向很好，但無法觀察，也無法設計證據。",
+                    "en": "That is purpose. A good direction, but not observable and not usable for evidence."
+                  }
+                },
+                {
+                  "id": "result",
+                  "label": {
+                    "zh": "學生能做到的事",
+                    "en": "What students will be able to do"
+                  },
+                  "feedback": {
+                    "zh": "這是成果。接下來把成果寫到看得見、驗得到。",
+                    "en": "That is a result. Next, write results so they can be seen and checked."
+                  }
+                },
+                {
+                  "id": "exam",
+                  "label": {
+                    "zh": "段考範圍與題型",
+                    "en": "Exam scope and item types"
+                  },
+                  "feedback": {
+                    "zh": "考試是約束，不是成果本身。先分清楚，才不會被題型牽著走。",
+                    "en": "The exam is a constraint, not the result itself. Separating them keeps item types from leading the design."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "diagnose",
+          "title": {
+            "zh": "診斷：內容、目的、成果",
+            "en": "Diagnosis: content, purpose, results"
+          },
+          "minutes": 20,
+          "blocks": [
+            {
+              "id": "diagnose-text",
+              "type": "text",
+              "body": {
+                "zh": "內容是「教什麼」，目的是「為什麼教」，成果是「學生最後能做到什麼」。三者都需要，但只有成果能往下推證據與活動。把內容或目的誤當成果，後面的評量就會對不準。",
+                "en": "Content is what is taught, purpose is why, and a result is what students can finally do. All three matter, but only a result can drive evidence and activities. Mistaking content or purpose for a result misaligns everything after it."
+              }
+            },
+            {
+              "id": "diagnose-check",
+              "type": "choice",
+              "prompt": {
+                "zh": "哪一句是學習成果？",
+                "en": "Which sentence is a learning result?"
+              },
+              "options": [
+                {
+                  "id": "cover",
+                  "label": {
+                    "zh": "上完課本第四課",
+                    "en": "Finish textbook unit four"
+                  },
+                  "feedback": {
+                    "zh": "這是內容與進度，寫的是老師的動作。",
+                    "en": "That is content and pacing, the teacher's action."
+                  }
+                },
+                {
+                  "id": "love",
+                  "label": {
+                    "zh": "培養學生對英文的興趣",
+                    "en": "Cultivate interest in English"
+                  },
+                  "feedback": {
+                    "zh": "這是目的，無法直接觀察。",
+                    "en": "That is a purpose, not directly observable."
+                  }
+                },
+                {
+                  "id": "share",
+                  "label": {
+                    "zh": "學生能訪問同學並介紹對方的經驗",
+                    "en": "Students interview a classmate and introduce their experiences"
+                  },
+                  "feedback": {
+                    "zh": "對。主詞是學生，動作看得見，情境也清楚。",
+                    "en": "Yes. The subject is the student, the action is visible, and the situation is clear."
+                  }
+                },
+                {
+                  "id": "know",
+                  "label": {
+                    "zh": "學生理解現在完成式",
+                    "en": "Students understand the present perfect"
+                  },
+                  "feedback": {
+                    "zh": "「理解」看不見。要再往下寫：理解之後能做什麼？",
+                    "en": "“Understand” is invisible. Go one step further: what can they do once they understand?"
+                  }
+                }
+              ],
+              "answer": "share",
+              "concept": {
+                "zh": "內容、目的與成果之分",
+                "en": "Content, purpose and results"
+              },
+              "hint": {
+                "zh": "看主詞是誰，動作看不看得見。",
+                "en": "Look at who the subject is and whether the action is visible."
+              },
+              "explanation": {
+                "zh": "成果句的主詞是學生，動詞是看得見的動作，最好還帶情境。內容與目的不是沒用，而是不能直接拿來設計證據。",
+                "en": "A result sentence has students as the subject and a visible action, ideally with a situation. Content and purpose are useful, but they cannot directly guide evidence."
+              }
+            }
+          ]
+        },
+        {
+          "id": "concept",
+          "title": {
+            "zh": "概念：把成果寫到看得見",
+            "en": "Concept: writing results you can see"
+          },
+          "minutes": 25,
+          "blocks": [
+            {
+              "id": "concept-text",
+              "type": "text",
+              "body": {
+                "zh": "成果分四層：知識（知道什麼）、技能（會做什麼）、理解（能解釋為什麼）、遷移（換情境還能用）。寫成果時先問：這一單元最重要的是哪一層？再用四要素寫完整：誰、在什麼情境、做什麼、做到什麼程度。課綱是原料，不是成品：從課綱提取，再改寫成學生的動作。",
+                "en": "Results come in four layers: knowledge (what they know), skills (what they can do), understanding (what they can explain), and transfer (what they can use in new situations). Ask which layer matters most in this unit, then write with four elements: who, in what situation, doing what, to what standard. Curriculum guidelines are raw material, not the finished product: extract from them, then rewrite as student action."
+              }
+            },
+            {
+              "id": "concept-method",
+              "type": "method-card",
+              "name": {
+                "zh": "可驗證成果四要素",
+                "en": "Four elements of a checkable result"
+              },
+              "how": [
+                {
+                  "zh": "主詞寫學生，不寫老師",
+                  "en": "Students as the subject, not the teacher"
+                },
+                {
+                  "zh": "動詞選看得見的動作：說明、比較、選擇、寫出",
+                  "en": "Choose visible verbs: explain, compare, choose, write"
+                },
+                {
+                  "zh": "加上情境：給新例子、面對真實對象、沒有提示時",
+                  "en": "Add the situation: with a new example, a real audience, without prompts"
+                },
+                {
+                  "zh": "寫出程度：正確、完整、能說出理由",
+                  "en": "State the standard: accurate, complete, able to give reasons"
+                }
+              ],
+              "why": {
+                "zh": "成果看得見，下一模組才設計得出證據；成果含糊，評量只能猜。",
+                "en": "Visible results let the next module design evidence; vague results force assessment to guess."
+              },
+              "sources": [
+                {
+                  "citation": "Wiggins, G., & McTighe, J. (2005). Understanding by Design (Expanded 2nd ed.). ASCD.",
+                  "supports": {
+                    "zh": "第一階段預期成果與理解、遷移的區分出自此書；本課程未讀全文核對，屬書目層級引用。",
+                    "en": "Stage-one desired results and the understanding-transfer distinction come from this book; cited at bibliography level, full text not yet checked."
+                  }
+                }
+              ],
+              "when": [
+                {
+                  "zh": "您能決定單元目標時",
+                  "en": "When you can decide unit goals"
+                },
+                {
+                  "zh": "目標欄常寫成內容或目的時",
+                  "en": "When your goal box often holds content or purpose"
+                }
+              ],
+              "notWhen": [
+                {
+                  "zh": "目標被外部完全定死時，先在能改的範圍內改寫",
+                  "en": "When goals are fully fixed externally, rewrite within the room you have"
+                },
+                {
+                  "zh": "只是短期補救一堂課時，先用微學習入口",
+                  "en": "For a one-lesson fix, use the micro-learning entry first"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "model",
+          "title": {
+            "zh": "示範：同一單元，三種目標",
+            "en": "Model: one unit, three goals"
+          },
+          "minutes": 30,
+          "blocks": [
+            {
+              "id": "model-compare",
+              "type": "compare",
+              "title": {
+                "zh": "現在完成式：三種目標寫法",
+                "en": "Present perfect: three ways to write the goal"
+              },
+              "columns": [
+                {
+                  "zh": "內容寫法",
+                  "en": "Content version"
+                },
+                {
+                  "zh": "成果寫法",
+                  "en": "Result version"
+                }
+              ],
+              "rows": [
+                {
+                  "label": {
+                    "zh": "目標句",
+                    "en": "Goal sentence"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "教完現在完成式句型與規則",
+                        "en": "Finish teaching the structure and rules"
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "學生能依表達目的，在過去式與現在完成式之間做選擇",
+                        "en": "Students choose between past simple and present perfect according to purpose"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "主詞",
+                    "en": "Subject"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "老師",
+                        "en": "The teacher"
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "學生",
+                        "en": "The students"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "下一步",
+                    "en": "Next step"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "排進度、講規則",
+                        "en": "Schedule pacing and explain rules"
+                      }
+                    },
+                    {
+                      "text": {
+                        "zh": "設計證據：什麼表現證明會選",
+                        "en": "Design evidence: what performance proves they can choose"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "model-note",
+              "type": "text",
+              "body": {
+                "zh": "注意最後一列：成果寫法自然把您推向證據設計。案例裡選擇題 24/28 正確，自由寫作正確使用只有 32%，僅 9/28 嘗試——目標若只寫內容，這個落差永遠不會被看見。",
+                "en": "Notice the last row: the result version naturally pushes you towards evidence design. In the case, 24/28 answered multiple choice correctly, but only 32% used the form correctly in free writing and only 9/28 even tried. With a content-only goal, that gap stays invisible."
+              }
+            }
+          ]
+        },
+        {
+          "id": "guided",
+          "title": {
+            "zh": "引導：半成品改寫",
+            "en": "Guided: rewriting a half-finished goal"
+          },
+          "minutes": 25,
+          "blocks": [
+            {
+              "id": "guided-text",
+              "type": "text",
+              "body": {
+                "zh": "給您半成品：原目標是「讓學生熟悉現在完成式」。下面哪一個改寫最接近可驗證成果？",
+                "en": "Here is a half-finished goal: “Help students become familiar with the present perfect.” Which rewrite comes closest to a checkable result?"
+              }
+            },
+            {
+              "id": "guided-choice",
+              "type": "choice",
+              "prompt": {
+                "zh": "選一個改寫",
+                "en": "Choose a rewrite"
+              },
+              "options": [
+                {
+                  "id": "familiar",
+                  "label": {
+                    "zh": "學生熟悉現在完成式的規則",
+                    "en": "Students are familiar with the rules"
+                  },
+                  "feedback": {
+                    "zh": "「熟悉」還是看不見，和原句差別不大。",
+                    "en": "“Familiar” is still invisible, barely different from the original."
+                  }
+                },
+                {
+                  "id": "choose",
+                  "label": {
+                    "zh": "學生能依表達目的選擇時態，並說出理由",
+                    "en": "Students choose tense according to purpose and explain why"
+                  },
+                  "feedback": {
+                    "zh": "對。主詞、動作、情境、程度都有了。",
+                    "en": "Yes. Subject, action, situation and standard are all present."
+                  }
+                },
+                {
+                  "id": "finish",
+                  "label": {
+                    "zh": "老師講完規則並帶完練習",
+                    "en": "The teacher finishes the rules and exercises"
+                  },
+                  "feedback": {
+                    "zh": "主詞又回到老師了。",
+                    "en": "The subject slipped back to the teacher."
+                  }
+                },
+                {
+                  "id": "interest",
+                  "label": {
+                    "zh": "學生對分享經驗產生興趣",
+                    "en": "Students become interested in sharing experiences"
+                  },
+                  "feedback": {
+                    "zh": "這是目的，值得寫，但不是成果。",
+                    "en": "That is a purpose: worth writing, but not a result."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "independent",
+          "title": {
+            "zh": "獨立實作：學習成果表",
+            "en": "Independent work: your results table"
+          },
+          "minutes": 30,
+          "blocks": [
+            {
+              "id": "m2-output",
+              "type": "reflection",
+              "prompt": {
+                "zh": "用您選定的改造單元，寫學習成果表：知識、技能、理解、遷移各寫一到兩項，每項用四要素寫完整（誰、情境、動作、程度），並標出哪一項最優先、哪一項可以先放下。這是期末任務「預期學習成果」的正式版本，存在這台裝置。",
+                "en": "For your chosen unit, write the results table: one or two items each for knowledge, skills, understanding and transfer, each with the four elements (who, situation, action, standard). Mark which item comes first and which can wait. This is the formal version of the final task piece “desired results”, kept on this device."
+              },
+              "hint": {
+                "zh": "寫不出來的層次先留空並註明原因，不要硬湊。優先順序比數量重要。",
+                "en": "Leave a layer blank with a note rather than forcing it. Priority matters more than quantity."
+              }
+            }
+          ]
+        },
+        {
+          "id": "feedback",
+          "title": {
+            "zh": "回饋修正：常見誤解",
+            "en": "Feedback: common misconceptions"
+          },
+          "minutes": 15,
+          "blocks": [
+            {
+              "id": "feedback-text",
+              "type": "text",
+              "body": {
+                "zh": "三個誤解：一，動詞表不是萬靈丹，選了高階動詞不等於成果清楚，情境與程度才是關鍵。二，目標不是越多越好，一個單元三到五項核心成果就夠，多了無法對準證據。三，課綱條文不能直接抄進目標欄，要改寫成您學生的動作。段考約束寫在成果表旁邊當註記，不要讓它取代成果。",
+                "en": "Three misconceptions. One: verb lists are not magic; a higher-order verb does not make a result clear — situation and standard do. Two: more goals are not better; three to five core results per unit is enough, or evidence cannot align. Three: curriculum statements cannot be copied into the goal box; rewrite them as your students' actions. Note exam constraints beside the table; do not let them replace the results."
+              }
+            },
+            {
+              "id": "m2-revise",
+              "type": "reflection",
+              "prompt": {
+                "zh": "回頭改您的成果表：哪一項要修正、刪除或補上情境與程度？把修正寫在這裡。",
+                "en": "Revise your results table: which item needs correcting, deleting, or a situation and standard added? Write the revision here."
+              },
+              "hint": {
+                "zh": "例如：「我把『理解句型』改成『給新例句時能判斷該用哪個時態並說明』。」",
+                "en": "For example: “I changed ‘understand the structure’ to ‘given a new sentence, judge which tense fits and explain’.”"
+              }
+            }
+          ]
+        },
+        {
+          "id": "transfer",
+          "title": {
+            "zh": "遷移：換學科也成立",
+            "en": "Transfer: it holds in other subjects"
+          },
+          "minutes": 10,
+          "blocks": [
+            {
+              "id": "transfer-text",
+              "type": "text",
+              "body": {
+                "zh": "國文的成果可以是「學生能用文本證據支持自己的解讀」；社會的成果可以是「學生能判斷一份史料可不可信並說明依據」；華語的成果可以是「學生能在真實情境中正確使用『了』並分辨兩種用法」。科目不同，四要素相同。",
+                "en": "A Chinese result might be “students support an interpretation with textual evidence”; a social-studies result, “students judge whether a source is trustworthy and explain why”; a Mandarin result, “students use the particle correctly in real situations and tell its two uses apart”. Subjects differ; the four elements stay."
+              }
+            },
+            {
+              "id": "m2-transfer",
+              "type": "reflection",
+              "prompt": {
+                "zh": "用一句話寫：您的科目裡，最優先的那一項成果是什麼？",
+                "en": "In one sentence: in your subject, what is the highest-priority result?"
+              },
+              "hint": {
+                "zh": "格式：「學生能＿＿，在＿＿情境下，做到＿＿程度。」",
+                "en": "Format: “Students can ___, in ___ situations, to ___ standard.”"
+              }
+            }
+          ]
+        },
+        {
+          "id": "reflect",
+          "title": {
+            "zh": "反思統整",
+            "en": "Reflection"
+          },
+          "minutes": 10,
+          "blocks": [
+            {
+              "id": "m2-reflect",
+              "type": "reflection",
+              "prompt": {
+                "zh": "這一模組結束時，您下一次寫目標欄會先做哪一件事？",
+                "en": "At the end of this module, what will you do first next time you write the goal box?"
+              },
+              "hint": {
+                "zh": "寫成具體動作，例如「先問學生最後能做什麼，再翻課本」。",
+                "en": "Write a concrete action, for example “ask what students will finally do before opening the textbook”."
+              }
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "zh": "學習成果表已經存在這台裝置。下一模組我們問：什麼樣的表現，才足以證明學生真的做到？",
+        "en": "Your results table is saved on this device. Next we ask: what performance would prove students can really do it?"
+      }
+    },
+    {
+      "id": "m4",
+      "label": {
+        "zh": "模組 M4",
+        "en": "Module M4"
+      },
+      "title": {
+        "zh": "如何證明學生真的學會了？",
+        "en": "How do you prove students really learned?"
+      },
+      "summary": {
+        "zh": "約 3 小時。完成後您能：分辨直接與間接證據、為每項成果配對合適的評量、用多種證據互相印證。產出是期末任務「形成性評量」的對照基礎。",
+        "en": "About 3 hours. Afterwards you can tell direct from indirect evidence, match each result with suitable assessment, and cross-check with several kinds of evidence. The output is the matching base for the final task piece “formative assessment”."
+      },
+      "status": "open",
+      "steps": [
+        {
+          "id": "scene",
+          "title": {
+            "zh": "情境：考得好，學會了嗎？",
+            "en": "Scenario: good scores, real learning?"
+          },
+          "minutes": 15,
+          "blocks": [
+            {
+              "id": "scene-text",
+              "type": "text",
+              "body": {
+                "zh": "現在完成式案例：選擇題 24/28 答對，看起來教得很好。但自由寫作正確使用只有 32%，僅 9/28 願意嘗試。同一批學生，兩種證據，兩個結論。問題不在學生，在證據選錯了動作。",
+                "en": "The present-perfect case: 24/28 answered multiple choice correctly, so teaching looked successful. But only 32% used the form correctly in free writing, and only 9/28 even tried. Same students, two kinds of evidence, two conclusions. The problem is not the students; the evidence sampled the wrong action."
+              }
+            },
+            {
+              "id": "scene-evidence",
+              "type": "choice",
+              "prompt": {
+                "zh": "您平常最依賴哪一種證據判斷學會了？",
+                "en": "Which evidence do you rely on most to judge learning?"
+              },
+              "options": [
+                {
+                  "id": "quiz",
+                  "label": {
+                    "zh": "小考與選擇題分數",
+                    "en": "Quiz and multiple-choice scores"
+                  },
+                  "feedback": {
+                    "zh": "分數證明認得，不一定證明會用。先分清它證明的是哪個動作。",
+                    "en": "Scores prove recognition, not necessarily use. First ask which action they prove."
+                  }
+                },
+                {
+                  "id": "homework",
+                  "label": {
+                    "zh": "作業完成率",
+                    "en": "Homework completion"
+                  },
+                  "feedback": {
+                    "zh": "完成是間接證據：交了，不代表會了。",
+                    "en": "Completion is indirect evidence: handed in is not learned."
+                  }
+                },
+                {
+                  "id": "performance",
+                  "label": {
+                    "zh": "學生自己用出來的表現",
+                    "en": "Students using it themselves"
+                  },
+                  "feedback": {
+                    "zh": "這是直接證據。接下來學怎麼系統地蒐集它。",
+                    "en": "That is direct evidence. Next, learn to collect it systematically."
+                  }
+                },
+                {
+                  "id": "feeling",
+                  "label": {
+                    "zh": "上課氣氛與反應",
+                    "en": "Class atmosphere and responses"
+                  },
+                  "feedback": {
+                    "zh": "氣氛是線索，不是證據。要再找學生自己的產出。",
+                    "en": "Atmosphere is a clue, not evidence. Look for students' own output."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "diagnose",
+          "title": {
+            "zh": "診斷：直接證據與間接證據",
+            "en": "Diagnosis: direct and indirect evidence"
+          },
+          "minutes": 20,
+          "blocks": [
+            {
+              "id": "diagnose-text",
+              "type": "text",
+              "body": {
+                "zh": "直接證據是學生自己做出目標動作：寫、說、解、判斷。間接證據是旁邊的線索：出席、完成率、自我感覺、老師的印象。間接證據可以參考，但不能單獨證明學會。證據的效度，就是它證明的是不是您要的那個動作。",
+                "en": "Direct evidence is students performing the target action themselves: writing, speaking, solving, judging. Indirect evidence is surrounding clues: attendance, completion, self-reports, teacher impressions. Indirect evidence can inform, but cannot alone prove learning. Validity means the evidence proves the action you actually want."
+              }
+            },
+            {
+              "id": "diagnose-check",
+              "type": "choice",
+              "prompt": {
+                "zh": "目標是「依目的選擇時態」，哪一個是直接證據？",
+                "en": "The goal is “choose tense according to purpose”. Which is direct evidence?"
+              },
+              "options": [
+                {
+                  "id": "attend",
+                  "label": {
+                    "zh": "學生準時交作業",
+                    "en": "Students hand in homework on time"
+                  },
+                  "feedback": {
+                    "zh": "這是間接證據，證明的是習慣，不是選擇能力。",
+                    "en": "Indirect evidence: it proves habit, not choosing ability."
+                  }
+                },
+                {
+                  "id": "write",
+                  "label": {
+                    "zh": "學生寫自己的經驗並說明時態選擇",
+                    "en": "Students write their own experience and explain the tense choice"
+                  },
+                  "feedback": {
+                    "zh": "對。學生自己做選擇，還說得出理由。",
+                    "en": "Yes. Students choose themselves and explain why."
+                  }
+                },
+                {
+                  "id": "nod",
+                  "label": {
+                    "zh": "學生上課點頭表示懂了",
+                    "en": "Students nod to show they understand"
+                  },
+                  "feedback": {
+                    "zh": "點頭是印象，不是產出。",
+                    "en": "Nodding is an impression, not output."
+                  }
+                },
+                {
+                  "id": "score",
+                  "label": {
+                    "zh": "選擇題平均 85 分",
+                    "en": "Multiple-choice average of 85"
+                  },
+                  "feedback": {
+                    "zh": "分數證明認得規則，離依目的選擇還差一步。",
+                    "en": "Scores prove rule recognition, one step short of choosing by purpose."
+                  }
+                }
+              ],
+              "answer": "write",
+              "concept": {
+                "zh": "直接證據與效度",
+                "en": "Direct evidence and validity"
+              },
+              "hint": {
+                "zh": "看學生有沒有自己做出目標動作。",
+                "en": "Check whether students perform the target action themselves."
+              },
+              "explanation": {
+                "zh": "直接證據要求學生自己做。選擇題不是不能用，但它證明的是認得；目標若是會用，證據就要換成產出。",
+                "en": "Direct evidence requires students to do it themselves. Multiple choice is not forbidden, but it proves recognition; if the goal is use, evidence must become production."
+              }
+            }
+          ]
+        },
+        {
+          "id": "concept",
+          "title": {
+            "zh": "概念：三種評量各就其位",
+            "en": "Concept: three assessments, three jobs"
+          },
+          "minutes": 25,
+          "blocks": [
+            {
+              "id": "concept-text",
+              "type": "text",
+              "body": {
+                "zh": "診斷性評量在開始前，找出起點與迷思。形成性評量在過程中，蒐集證據調整教學，不打分數也有效。總結性評量在結束後，確認成果達成。三者都要和成果配對：知識層可用選擇題，技能與遷移層要用產出。多元證據不是份數多，而是不同角度互相印證。",
+                "en": "Diagnostic assessment comes first, finding starting points and misconceptions. Formative assessment runs during learning, collecting evidence to adjust teaching, with or without scores. Summative assessment confirms results at the end. All three must match the result layer: knowledge can use multiple choice; skills and transfer need production. Multiple evidence means cross-checking from different angles, not piling up worksheets."
+              }
+            },
+            {
+              "id": "concept-method",
+              "type": "method-card",
+              "name": {
+                "zh": "成果與證據配對",
+                "en": "Matching results with evidence"
+              },
+              "how": [
+                {
+                  "zh": "逐項成果問：學生要做什麼動作才算證明",
+                  "en": "For each result ask: what action would prove it"
+                },
+                {
+                  "zh": "知識層用選擇或填空，技能與遷移層用產出",
+                  "en": "Knowledge layer: choice or fill-in. Skills and transfer: production"
+                },
+                {
+                  "zh": "至少兩種證據互相印證，一種直接一種輔助",
+                  "en": "At least two kinds cross-checking: one direct, one supporting"
+                },
+                {
+                  "zh": "形成性證據先行，總結性證據在後",
+                  "en": "Formative evidence first, summative later"
+                }
+              ],
+              "why": {
+                "zh": "證據和成果同一個動作，落差才看得見；證據選錯，教得再認真也誤判。",
+                "en": "When evidence is the same action as the result, gaps become visible; wrong evidence misleads however hard you teach."
+              },
+              "sources": [
+                {
+                  "citation": "Wiggins, G., & McTighe, J. (2005). Understanding by Design (Expanded 2nd ed.). ASCD.",
+                  "supports": {
+                    "zh": "第二階段可接受證據與評量配對出自此書；本課程未讀全文核對，屬書目層級引用。",
+                    "en": "Stage-two acceptable evidence and assessment matching come from this book; cited at bibliography level, full text not yet checked."
+                  }
+                }
+              ],
+              "when": [
+                {
+                  "zh": "學生認得卻不會用時",
+                  "en": "When students recognise but cannot use"
+                },
+                {
+                  "zh": "您能調整評量方式時",
+                  "en": "When you can adjust assessment"
+                }
+              ],
+              "notWhen": [
+                {
+                  "zh": "考試形式完全被定死時，先在課堂內補形成性證據",
+                  "en": "When exam formats are fixed, add formative evidence inside class first"
+                },
+                {
+                  "zh": "只需要即時判斷一堂課時，先用微學習入口",
+                  "en": "For a quick one-lesson check, use the micro-learning entry first"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "model",
+          "title": {
+            "zh": "示範：證據對照表長什麼樣",
+            "en": "Model: what an evidence table looks like"
+          },
+          "minutes": 30,
+          "blocks": [
+            {
+              "id": "model-compare",
+              "type": "compare",
+              "title": {
+                "zh": "現在完成式：成果與證據配對",
+                "en": "Present perfect: matching results and evidence"
+              },
+              "columns": [
+                {
+                  "zh": "弱配對",
+                  "en": "Weak match"
+                },
+                {
+                  "zh": "強配對",
+                  "en": "Strong match"
+                }
+              ],
+              "rows": [
+                {
+                  "label": {
+                    "zh": "知識層",
+                    "en": "Knowledge layer"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "背誦規則",
+                        "en": "Recite the rule"
+                      }
+                    },
+                    {
+                      "text": {
+                        "zh": "選擇題辨認句型",
+                        "en": "Multiple choice recognising the structure"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "技能層",
+                    "en": "Skills layer"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "填空選時態",
+                        "en": "Fill in the tense"
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "寫三句自己的經驗",
+                        "en": "Write three sentences about own experience"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "遷移層",
+                    "en": "Transfer layer"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "再做一份選擇題",
+                        "en": "Another multiple-choice set"
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "訪問同學並寫人物介紹",
+                        "en": "Interview a classmate and write a profile"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "model-note",
+              "type": "text",
+              "body": {
+                "zh": "注意遷移層：再多選擇題也證明不了遷移。案例中 9/28 才嘗試寫作，說明學生缺的不是規則，是在真實表達中使用。證據換了，教學才知道要補什麼。",
+                "en": "Notice the transfer layer: more multiple choice can never prove transfer. Only 9/28 tried writing, showing students lacked not rules but use in real expression. Change the evidence, and teaching knows what to repair."
+              }
+            }
+          ]
+        },
+        {
+          "id": "guided",
+          "title": {
+            "zh": "引導：半成品配對",
+            "en": "Guided: half-finished matching"
+          },
+          "minutes": 25,
+          "blocks": [
+            {
+              "id": "guided-text",
+              "type": "text",
+              "body": {
+                "zh": "給您半成品：成果是「學生能判斷一份史料可不可信」。下面哪一個證據配得最準？",
+                "en": "Here is a half-finished match. The result: “Students judge whether a historical source is trustworthy.” Which evidence fits best?"
+              }
+            },
+            {
+              "id": "guided-choice",
+              "type": "choice",
+              "prompt": {
+                "zh": "選一個證據",
+                "en": "Choose the evidence"
+              },
+              "options": [
+                {
+                  "id": "date",
+                  "label": {
+                    "zh": "背誦史料的年代",
+                    "en": "Recite the source's date"
+                  },
+                  "feedback": {
+                    "zh": "背年代證明記憶，不證明判斷。",
+                    "en": "Reciting dates proves memory, not judgement."
+                  }
+                },
+                {
+                  "id": "judge",
+                  "label": {
+                    "zh": "給兩份新史料，寫下可信程度與依據",
+                    "en": "Given two new sources, write credibility and grounds"
+                  },
+                  "feedback": {
+                    "zh": "對。判斷的動作和目標同一個，還換了新材料。",
+                    "en": "Yes. The judging action matches the goal, with new material."
+                  }
+                },
+                {
+                  "id": "attend",
+                  "label": {
+                    "zh": "出席率與筆記完整度",
+                    "en": "Attendance and notebook completeness"
+                  },
+                  "feedback": {
+                    "zh": "這是間接證據。",
+                    "en": "That is indirect evidence."
+                  }
+                },
+                {
+                  "id": "like",
+                  "label": {
+                    "zh": "問卷：喜不喜歡歷史課",
+                    "en": "Survey: do you like history class"
+                  },
+                  "feedback": {
+                    "zh": "喜好不是能力。",
+                    "en": "Liking is not ability."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "independent",
+          "title": {
+            "zh": "獨立實作：成果與證據對照表",
+            "en": "Independent work: results-evidence table"
+          },
+          "minutes": 30,
+          "blocks": [
+            {
+              "id": "m4-output",
+              "type": "reflection",
+              "prompt": {
+                "zh": "拿上一模組的成果表，逐項配對證據：每項成果寫下診斷、形成、總結各一種證據，標明哪一種是直接證據、哪一種只是輔助，並註明段考形式帶來的限制。這是期末任務「形成性評量」的對照基礎，存在這台裝置。",
+                "en": "Take your results table and match evidence item by item: for each result, write one diagnostic, one formative and one summative evidence, mark which is direct and which only supports, and note limits from exam formats. This is the matching base for the final task piece “formative assessment”, kept on this device."
+              },
+              "hint": {
+                "zh": "配不出直接證據的成果，先檢查成果是不是寫得太含糊。",
+                "en": "If a result has no direct evidence, first check whether the result itself is too vague."
+              }
+            }
+          ]
+        },
+        {
+          "id": "feedback",
+          "title": {
+            "zh": "回饋修正：常見誤解",
+            "en": "Feedback: common misconceptions"
+          },
+          "minutes": 15,
+          "blocks": [
+            {
+              "id": "feedback-text",
+              "type": "text",
+              "body": {
+                "zh": "三個誤解：一，證據不等於考試，學生自己用出來的表現就是證據。二，多元證據不是作業變多，而是角度不同、互相印證。三，形成性評量不打分數也算數，它的用途是調整教學，不是排名。段考是總結性證據的一種，課堂內的形成性證據由您決定，這正是能動的範圍。",
+                "en": "Three misconceptions. One: evidence is not the same as exams; students using the learning is evidence. Two: multiple evidence is not more homework, but different angles cross-checking. Three: formative assessment counts without scores; its job is adjusting teaching, not ranking. The school exam is one summative source; formative evidence in class is yours to decide — that is your room to move."
+              }
+            },
+            {
+              "id": "m4-revise",
+              "type": "reflection",
+              "prompt": {
+                "zh": "回頭改您的對照表：哪一項證據要換成直接證據，或補上形成性證據？把修正寫在這裡。",
+                "en": "Revise your table: which evidence should become direct, or gain a formative counterpart? Write the revision here."
+              },
+              "hint": {
+                "zh": "例如：「我把作業完成率換成課堂三句寫作，當形成性證據。」",
+                "en": "For example: “I replaced homework completion with three in-class sentences as formative evidence.”"
+              }
+            }
+          ]
+        },
+        {
+          "id": "transfer",
+          "title": {
+            "zh": "遷移：換學科也成立",
+            "en": "Transfer: it holds in other subjects"
+          },
+          "minutes": 10,
+          "blocks": [
+            {
+              "id": "transfer-text",
+              "type": "text",
+              "body": {
+                "zh": "國文的直接證據是學生用文本證據寫解讀，不是默寫注釋。華語的直接證據是學生在對話中正確使用目標句型，不是填空。數學的直接證據是學生解新題並說明策略，不是重做例題。動作對準，科目不限。",
+                "en": "Direct evidence in Chinese is students writing an interpretation with textual evidence, not dictating glosses. In Mandarin, it is using the target pattern correctly in conversation, not fill-ins. In mathematics, solving a new problem and explaining the strategy, not redoing examples. Match the action; the subject does not matter."
+              }
+            },
+            {
+              "id": "m4-transfer",
+              "type": "reflection",
+              "prompt": {
+                "zh": "用一句話寫：您的科目裡，最能證明學會的直接證據是什麼？",
+                "en": "In one sentence: in your subject, what direct evidence best proves learning?"
+              },
+              "hint": {
+                "zh": "格式：「學生能＿＿，我看見＿＿，就知道他學會了。」",
+                "en": "Format: “Students can ___; when I see ___, I know they learned.”"
+              }
+            }
+          ]
+        },
+        {
+          "id": "reflect",
+          "title": {
+            "zh": "反思統整",
+            "en": "Reflection"
+          },
+          "minutes": 10,
+          "blocks": [
+            {
+              "id": "m4-reflect",
+              "type": "reflection",
+              "prompt": {
+                "zh": "這一模組結束時，您下一次判斷學會了沒有，會先看哪一種證據？",
+                "en": "At the end of this module, which evidence will you look at first next time you judge learning?"
+              },
+              "hint": {
+                "zh": "寫成具體動作，例如「先看學生自己寫的三句，再看小考分數」。",
+                "en": "Write a concrete action, for example “read students' own three sentences before quiz scores”."
+              }
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "zh": "對照表已經存在這台裝置。下一模組我們把證據做成有意義的表現任務，並寫出規準描述。",
+        "en": "Your table is saved on this device. Next we turn evidence into a meaningful performance task with rubric descriptions."
+      }
+    },
+    {
+      "id": "m5",
+      "label": {
+        "zh": "模組 M5",
+        "en": "Module M5"
+      },
+      "title": {
+        "zh": "設計有意義的表現任務",
+        "en": "Designing meaningful performance tasks"
+      },
+      "summary": {
+        "zh": "約 3 小時。完成後您能：用六要素設計接近真實的表現任務、寫出看得懂的規準描述、讓學生事先知道做到什麼樣子算好。產出是期末任務「表現任務」與「評量規準」的正式版本。",
+        "en": "About 3 hours. Afterwards you can design near-authentic performance tasks with six elements, write rubric descriptions students understand, and show students beforehand what good looks like. The output is the formal version of the final task pieces “performance task” and “rubric”."
+      },
+      "status": "open",
+      "steps": [
+        {
+          "id": "scene",
+          "title": {
+            "zh": "情境：任務有對象嗎？",
+            "en": "Scenario: does the task have an audience?"
+          },
+          "minutes": 15,
+          "blocks": [
+            {
+              "id": "scene-text",
+              "type": "text",
+              "body": {
+                "zh": "兩種作業：一，寫十句現在完成式交給老師改。二，訪問同學的人生經驗，寫成人物介紹，貼在班級牆上給全班看。句型一樣，第二種多了對象、目的與限制，學生寫的時候會自己檢查時態選得對不對。",
+                "en": "Two assignments. One: write ten present-perfect sentences for the teacher to mark. Two: interview a classmate about life experiences, write a profile, and post it on the classroom wall. Same structure, but the second adds audience, purpose and constraints, so students check their own tense choices while writing."
+              }
+            },
+            {
+              "id": "scene-task",
+              "type": "choice",
+              "prompt": {
+                "zh": "您的作業通常有真實對象嗎？",
+                "en": "Do your assignments usually have a real audience?"
+              },
+              "options": [
+                {
+                  "id": "teacher",
+                  "label": {
+                    "zh": "只有老師看和改",
+                    "en": "Only the teacher reads and marks"
+                  },
+                  "feedback": {
+                    "zh": "最常見。對象一換，學生自我檢查的動機就不同。",
+                    "en": "Most common. Change the audience and self-checking motivation changes."
+                  }
+                },
+                {
+                  "id": "class",
+                  "label": {
+                    "zh": "同學會看到或用到",
+                    "en": "Classmates see or use it"
+                  },
+                  "feedback": {
+                    "zh": "已經有對象了。接下來把目的與限制也寫清楚。",
+                    "en": "An audience exists. Next, make purpose and constraints explicit too."
+                  }
+                },
+                {
+                  "id": "real",
+                  "label": {
+                    "zh": "校外真實情境使用",
+                    "en": "Used in real situations outside school"
+                  },
+                  "feedback": {
+                    "zh": "很接近真實評量。注意限制要合理，不要壓垮學生。",
+                    "en": "Close to authentic assessment. Keep constraints reasonable so students are not crushed."
+                  }
+                },
+                {
+                  "id": "none",
+                  "label": {
+                    "zh": "寫完就收起來",
+                    "en": "Written and put away"
+                  },
+                  "feedback": {
+                    "zh": "沒有對象的產出最難自我檢查。先加一個對象試試。",
+                    "en": "Output with no audience is hardest to self-check. Try adding one audience first."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "diagnose",
+          "title": {
+            "zh": "診斷：活動與表現任務",
+            "en": "Diagnosis: activities versus performance tasks"
+          },
+          "minutes": 20,
+          "blocks": [
+            {
+              "id": "diagnose-text",
+              "type": "text",
+              "body": {
+                "zh": "活動是過程，表現任務是證據。活動可以好玩、可以練習，但不一定要證明什麼。表現任務必須讓學生自己做出目標動作，有情境、有對象、有產出，還有事先公開的規準。把活動誤當任務，就會熱鬧但證明不了學會。",
+                "en": "Activities are process; performance tasks are evidence. Activities can be fun and useful practice without proving anything. A performance task makes students perform the target action themselves, with situation, audience, product and a rubric shared in advance. Mistaking activities for tasks gives liveliness that proves no learning."
+              }
+            },
+            {
+              "id": "diagnose-check",
+              "type": "choice",
+              "prompt": {
+                "zh": "哪一個是表現任務？",
+                "en": "Which one is a performance task?"
+              },
+              "options": [
+                {
+                  "id": "game",
+                  "label": {
+                    "zh": "分組玩時態接龍遊戲",
+                    "en": "Play a tense relay game in groups"
+                  },
+                  "feedback": {
+                    "zh": "這是活動，好玩但產出不留證據。",
+                    "en": "An activity: fun, but the output leaves no evidence."
+                  }
+                },
+                {
+                  "id": "profile",
+                  "label": {
+                    "zh": "訪問同學並寫人物介紹，依規準互評",
+                    "en": "Interview a classmate, write a profile, peer-review with a rubric"
+                  },
+                  "feedback": {
+                    "zh": "對。有情境、對象、產出與規準。",
+                    "en": "Yes. Situation, audience, product and rubric are all present."
+                  }
+                },
+                {
+                  "id": "drill",
+                  "label": {
+                    "zh": "跟讀句型十遍",
+                    "en": "Repeat the structure aloud ten times"
+                  },
+                  "feedback": {
+                    "zh": "這是練習，不是證據。",
+                    "en": "Practice, not evidence."
+                  }
+                },
+                {
+                  "id": "watch",
+                  "label": {
+                    "zh": "看一段訪談影片",
+                    "en": "Watch an interview video"
+                  },
+                  "feedback": {
+                    "zh": "看是輸入，學生還沒自己做。",
+                    "en": "Watching is input; students have not done it themselves yet."
+                  }
+                }
+              ],
+              "answer": "profile",
+              "concept": {
+                "zh": "活動與表現任務之分",
+                "en": "Activities versus performance tasks"
+              },
+              "hint": {
+                "zh": "看有沒有情境、對象、產出與規準。",
+                "en": "Look for situation, audience, product and rubric."
+              },
+              "explanation": {
+                "zh": "表現任務的產出就是證據本身。活動服務學習過程，任務證明學習成果，兩者都要，但不能互相冒充。",
+                "en": "A performance task's product is the evidence itself. Activities serve the process, tasks prove results; both are needed, neither can impersonate the other."
+              }
+            }
+          ]
+        },
+        {
+          "id": "concept",
+          "title": {
+            "zh": "概念：任務六要素與規準描述",
+            "en": "Concept: six task elements and rubric descriptions"
+          },
+          "minutes": 25,
+          "blocks": [
+            {
+              "id": "concept-text",
+              "type": "text",
+              "body": {
+                "zh": "表現任務六要素：目標（要證明什麼）、角色（學生扮演誰）、對象（做給誰看）、情境（在什麼限制下）、產出（交出什麼）、標準（做到什麼樣子算好）。規準是標準的展開：把「好」寫成看得見的描述，分面向寫，例如內容、組織、語言使用。站上不顯示分數與等級，規準只寫描述，學生事先看得懂，才會自我檢查。",
+                "en": "Six elements of a performance task: goal (what it proves), role (who students act as), audience (who it is for), situation (under what constraints), product (what is handed in), and standards (what good looks like). A rubric unfolds the standards into visible descriptions by aspect, such as content, organisation and language use. This site shows no scores or levels; rubrics are descriptions students understand in advance, so they can self-check."
+              }
+            },
+            {
+              "id": "concept-method",
+              "type": "method-card",
+              "name": {
+                "zh": "寫規準描述",
+                "en": "Writing rubric descriptions"
+              },
+              "how": [
+                {
+                  "zh": "分面向寫：內容、組織、語言使用各一列",
+                  "en": "Write by aspect: content, organisation, language use"
+                },
+                {
+                  "zh": "每面向寫「做到」與「還沒做到」的樣子",
+                  "en": "For each aspect, describe “there” and “not yet”"
+                },
+                {
+                  "zh": "用學生看得懂的話，不用術語",
+                  "en": "Use words students understand, not jargon"
+                },
+                {
+                  "zh": "任務開始前就公開，讓學生自我檢查",
+                  "en": "Share before the task starts, for self-checking"
+                }
+              ],
+              "why": {
+                "zh": "規準事先公開，學生寫的時候就知道往哪裡修；事後才公布的標準只是扣分表。",
+                "en": "A rubric shared in advance tells students how to revise while writing; standards revealed afterwards are just a deduction list."
+              },
+              "sources": [
+                {
+                  "citation": "Brookhart, S. M. (2013). How to Create and Use Rubrics for Formative Assessment and Grading. ASCD.",
+                  "supports": {
+                    "zh": "規準用於形成性回饋的寫法出自此書；本課程未讀全文核對，屬書目層級引用。",
+                    "en": "Rubrics for formative feedback come from this book; cited at bibliography level, full text not yet checked."
+                  }
+                }
+              ],
+              "when": [
+                {
+                  "zh": "產出型任務（寫作、報告、作品）時",
+                  "en": "For product tasks: writing, reports, artefacts"
+                },
+                {
+                  "zh": "希望學生自我檢查與互評時",
+                  "en": "When you want self-checking and peer review"
+                }
+              ],
+              "notWhen": [
+                {
+                  "zh": "只需要快速確認知識時，用選擇題即可",
+                  "en": "For a quick knowledge check, multiple choice is enough"
+                },
+                {
+                  "zh": "規準寫成扣分表時，先改回描述",
+                  "en": "If the rubric became a deduction list, rewrite it as descriptions first"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "model",
+          "title": {
+            "zh": "示範：任務與規準長什麼樣",
+            "en": "Model: a task and rubric in full"
+          },
+          "minutes": 30,
+          "blocks": [
+            {
+              "id": "model-compare",
+              "type": "compare",
+              "title": {
+                "zh": "現在完成式：選擇題與表現任務",
+                "en": "Present perfect: multiple choice versus performance task"
+              },
+              "columns": [
+                {
+                  "zh": "選擇題",
+                  "en": "Multiple choice"
+                },
+                {
+                  "zh": "表現任務",
+                  "en": "Performance task"
+                }
+              ],
+              "rows": [
+                {
+                  "label": {
+                    "zh": "情境",
+                    "en": "Situation"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "考試卷",
+                        "en": "Exam paper"
+                      }
+                    },
+                    {
+                      "text": {
+                        "zh": "班級人物牆",
+                        "en": "Classroom profile wall"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "產出",
+                    "en": "Product"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "圈選答案",
+                        "en": "Circled answers"
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "人物介紹短文",
+                        "en": "A short profile text"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "證明什麼",
+                    "en": "What it proves"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "認得規則",
+                        "en": "Rule recognition"
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "依目的選擇時態並表達",
+                        "en": "Choosing tense by purpose and expressing"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "model-note",
+              "type": "text",
+              "body": {
+                "zh": "規準範例（描述，不打分數）：內容面向——做到：介紹包含對方三段經驗，讀者看得出先後；還沒做到：只有句子堆疊，看不出經驗全貌。語言面向——做到：經驗用現在完成式、特定時間用過去式，選擇說得出理由；還沒做到：時態混用且無理由。案例裡僅 9/28 嘗試寫作，規準事先公開正是降低不敢寫的方法之一。",
+                "en": "Rubric example (descriptions, no scores). Content aspect — there: the profile includes three experiences in clear order; not yet: sentences piled up with no overall picture. Language aspect — there: present perfect for experience, past simple for specific times, choices explainable; not yet: tenses mixed without reasons. Only 9/28 tried writing in the case; sharing the rubric in advance is one way to lower that fear."
+              }
+            }
+          ]
+        },
+        {
+          "id": "guided",
+          "title": {
+            "zh": "引導：半成品補規準",
+            "en": "Guided: completing a half-finished rubric"
+          },
+          "minutes": 25,
+          "blocks": [
+            {
+              "id": "guided-text",
+              "type": "text",
+              "body": {
+                "zh": "給您半成品：任務是訪問同學寫人物介紹，規準只寫了「內容豐富、文法正確」。下面哪一個改法最好？",
+                "en": "Here is a half-finished rubric for the interview profile task: “rich content, correct grammar”. Which revision is best?"
+              }
+            },
+            {
+              "id": "guided-choice",
+              "type": "choice",
+              "prompt": {
+                "zh": "選一個改法",
+                "en": "Choose a revision"
+              },
+              "options": [
+                {
+                  "id": "score",
+                  "label": {
+                    "zh": "改成內容四十分、文法六十分",
+                    "en": "Change to forty points for content, sixty for grammar"
+                  },
+                  "feedback": {
+                    "zh": "分數不是描述，學生還是不知道做到什麼樣子。",
+                    "en": "Points are not descriptions; students still do not know what good looks like."
+                  }
+                },
+                {
+                  "id": "describe",
+                  "label": {
+                    "zh": "分面向寫做到與還沒做到的樣子",
+                    "en": "Write “there” and “not yet” descriptions by aspect"
+                  },
+                  "feedback": {
+                    "zh": "對。學生看得懂，也能自我檢查。",
+                    "en": "Yes. Students understand it and can self-check."
+                  }
+                },
+                {
+                  "id": "longer",
+                  "label": {
+                    "zh": "把形容詞寫多一點：非常豐富、完全正確",
+                    "en": "Add stronger adjectives: very rich, completely correct"
+                  },
+                  "feedback": {
+                    "zh": "形容詞再強，也不是看得見的標準。",
+                    "en": "Stronger adjectives are still not visible standards."
+                  }
+                },
+                {
+                  "id": "secret",
+                  "label": {
+                    "zh": "先不公布，改完再說",
+                    "en": "Keep it secret until marking is done"
+                  },
+                  "feedback": {
+                    "zh": "事後公布的標準只是扣分表。",
+                    "en": "Standards revealed afterwards are just a deduction list."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "independent",
+          "title": {
+            "zh": "獨立實作：完整第二階段設計表",
+            "en": "Independent work: your stage-two design table"
+          },
+          "minutes": 30,
+          "blocks": [
+            {
+              "id": "m5-output",
+              "type": "reflection",
+              "prompt": {
+                "zh": "為您選定的單元寫完整第二階段設計表：表現任務六要素（目標、角色、對象、情境、產出、標準）逐項寫清，規準分面向寫做到與還沒做到的描述，並註明形成性證據如何銜接。這是期末任務「表現任務」與「評量規準」的正式版本，存在這台裝置。",
+                "en": "Write the full stage-two design table for your unit: the six task elements (goal, role, audience, situation, product, standards) item by item, rubric descriptions of “there” and “not yet” by aspect, and how formative evidence connects. This is the formal version of the final task pieces “performance task” and “rubric”, kept on this device."
+              },
+              "hint": {
+                "zh": "限制要寫合理：時間、字數、可用資源。限制太嚴，任務會壓垮學生。",
+                "en": "Keep constraints reasonable: time, length, resources. Overly strict constraints crush students."
+              }
+            }
+          ]
+        },
+        {
+          "id": "feedback",
+          "title": {
+            "zh": "回饋修正：常見誤解",
+            "en": "Feedback: common misconceptions"
+          },
+          "minutes": 15,
+          "blocks": [
+            {
+              "id": "feedback-text",
+              "type": "text",
+              "body": {
+                "zh": "三個誤解：一，真實不等於出校門，班級牆、同學讀者就是真實對象。二，規準不是扣分表，是事先公開的描述，目的是自我檢查。三，任務不是越難越好，限制要讓學生做得到又需要努力。同儕審查在社群建立前，先以自評與規準對照替代，並誠實標示。",
+                "en": "Three misconceptions. One: authentic does not mean leaving school; a classroom wall and classmate readers are a real audience. Two: a rubric is not a deduction list but descriptions shared in advance for self-checking. Three: harder is not better; constraints should make the task doable yet effortful. Before a peer community exists, self-review against the rubric stands in, honestly labelled."
+              }
+            },
+            {
+              "id": "m5-revise",
+              "type": "reflection",
+              "prompt": {
+                "zh": "回頭改您的設計表：哪一個要素或規準描述要修正？把修正寫在這裡。",
+                "en": "Revise your design table: which element or rubric description needs correcting? Write the revision here."
+              },
+              "hint": {
+                "zh": "例如：「我把對象從老師改成全班，產出貼班級牆。」",
+                "en": "For example: “I changed the audience from the teacher to the whole class, posted on the classroom wall.”"
+              }
+            }
+          ]
+        },
+        {
+          "id": "transfer",
+          "title": {
+            "zh": "遷移：換學科也成立",
+            "en": "Transfer: it holds in other subjects"
+          },
+          "minutes": 10,
+          "blocks": [
+            {
+              "id": "transfer-text",
+              "type": "text",
+              "body": {
+                "zh": "國文的表現任務可以是為校刊寫一篇文本導讀，規準看證據引用。社會的表現任務可以是為社區寫一份史料可信度報告。華語的表現任務可以是錄一段給新同學的校園介紹。六要素與規準描述，科目通用。",
+                "en": "A Chinese performance task might be a reading guide for the school magazine, rubric focused on textual evidence. A social-studies task might be a source-credibility report for the community. A Mandarin task might be a recorded campus introduction for new students. Six elements and rubric descriptions work across subjects."
+              }
+            },
+            {
+              "id": "m5-transfer",
+              "type": "reflection",
+              "prompt": {
+                "zh": "用一句話寫：您的科目裡，一個有真實對象的表現任務會是什麼？",
+                "en": "In one sentence: in your subject, what performance task with a real audience could you set?"
+              },
+              "hint": {
+                "zh": "格式：「學生扮演＿＿，做＿＿給＿＿看。」",
+                "en": "Format: “Students act as ___, make ___ for ___.”"
+              }
+            }
+          ]
+        },
+        {
+          "id": "reflect",
+          "title": {
+            "zh": "反思統整",
+            "en": "Reflection"
+          },
+          "minutes": 10,
+          "blocks": [
+            {
+              "id": "m5-reflect",
+              "type": "reflection",
+              "prompt": {
+                "zh": "這一模組結束時，您下一次出作業會先加哪一個要素？",
+                "en": "At the end of this module, which element will you add first next time you set homework?"
+              },
+              "hint": {
+                "zh": "寫成具體動作，例如「先寫對象是誰，再寫題目」。",
+                "en": "Write a concrete action, for example “write who the audience is before writing the task”."
+              }
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "zh": "第二階段設計表已經存在這台裝置。成果、證據與任務都齊了，接下來規劃學生如何一步步走到任務那裡。",
+        "en": "Your stage-two design table is saved on this device. Results, evidence and task are ready; next, plan how students walk step by step towards the task."
       }
     }
   ]

@@ -11,15 +11,15 @@ const load = (): Course =>
 
 const nineStages = ["scene", "diagnose", "concept", "model", "guided", "independent", "feedback", "transfer", "reflect"];
 
-test("M0 and M1 are valid, nine stages each, timed 60 and 120 minutes", () => {
+test("open modules are valid, nine stages each, timed per blueprint", () => {
   const course = load();
   assert.deepEqual(validateCourse(course), []);
   assert.equal(course.reviewStatus, "draft-pilot");
-  assert.deepEqual(course.units.map((unit) => unit.id), ["m0", "m1"]);
+  assert.deepEqual(course.units.map((unit) => unit.id), ["m0", "m1", "m2", "m4", "m5"]);
   for (const [index, unit] of course.units.entries()) {
     assert.equal(unit.status, "open");
     assert.deepEqual(unit.steps.map((step) => step.id), nineStages);
-    assert.equal(unit.steps.reduce((sum, step) => sum + (step.minutes ?? 0), 0), index === 0 ? 60 : 120);
+    assert.equal(unit.steps.reduce((sum, step) => sum + (step.minutes ?? 0), 0), [60, 120, 180, 180, 180][index]);
     // The independent step is where the final-task piece is written and kept locally.
     const independent = unit.steps.find((step) => step.id === "independent");
     assert.ok(independent?.blocks.some((block) => block.type === "reflection"));
