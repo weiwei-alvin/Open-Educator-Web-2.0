@@ -54,6 +54,11 @@ export const course = {
   needChoice: "請先回答這一步的每個問題，再往下走。",
   needCheck: "還有檢核題沒完成。答對，或看過解析，就可以往下走。",
   needReflection: "請先寫下您的想法，一句話就可以。",
+  referenceAnswer: {
+    show: "展開參考解析",
+    hide: "收合參考解析",
+    locked: "先完成上方判斷，寫下您的想法後，就可以展開參考解析。",
+  },
   finished: "您完成了這個單元",
   /** {unit} is the title of the next open unit. */
   nextUnit: "接著做：{unit}",

@@ -1,6 +1,10 @@
+"use client";
+
+import { useState } from "react";
+import { openAccess } from "@/lib/course/access";
 import type { Progress } from "@/lib/course/progress";
 import { paragraphs } from "@/lib/course/paragraphs";
-import { isCheck, type Block, type CaseBlock, type ChoiceBlock, type CompareBlock, type MethodCardBlock, type GlossaryBlock, type MultiBlock, type ScaleBlock, type SortBlock } from "@/lib/course/types";
+import { isCheck, type Block, type CaseBlock, type ChoiceBlock, type CompareBlock, type MethodCardBlock, type GlossaryBlock, type MultiBlock, type ScaleBlock, type SortBlock, type TextBlock } from "@/lib/course/types";
 import type { Messages } from "@/lib/i18n";
 import { Check } from "./Check";
 import styles from "./BlockView.module.css";
@@ -20,19 +24,10 @@ type Props = {
 export function BlockView({ block, progress, messages, onChoose, onWrite, onTry, onReveal }: Props) {
   switch (block.type) {
     case "text": {
-      const reply = block.byChoice?.options[progress.choices[block.byChoice.choice]];
-      return (
-        <div className="stack prose">
-          {paragraphs(block.body).map((paragraph, index) => (
-            <p key={index}>{paragraph}</p>
-          ))}
-          {paragraphs(reply).map((paragraph, index) => (
-            <p key={`reply-${index}`} className={styles.reply}>
-              {paragraph}
-            </p>
-          ))}
-        </div>
-      );
+      if (isReferenceAnswer(block.id)) {
+        return <ReferenceAnswer block={block} progress={progress} messages={messages.referenceAnswer} />;
+      }
+      return <TextBody block={block} progress={progress} />;
     }
     case "case":
       return <Case block={block} />;
@@ -80,6 +75,81 @@ export function BlockView({ block, progress, messages, onChoose, onWrite, onTry,
     default:
       return null;
   }
+}
+
+function TextBody({ block, progress }: { block: TextBlock<string>; progress: Progress }) {
+  const reply = block.byChoice?.options[progress.choices[block.byChoice.choice]];
+  return (
+    <div className="stack prose">
+      {paragraphs(block.body).map((paragraph, index) => (
+        <p key={index}>{paragraph}</p>
+      ))}
+      {paragraphs(reply).map((paragraph, index) => (
+        <p key={`reply-${index}`} className={styles.reply}>
+          {paragraph}
+        </p>
+      ))}
+    </div>
+  );
+}
+
+/**
+ * Package reference analyses (`…-pkg-…-answer`) stay collapsed until the
+ * teacher has written the matching `…-judge` reflection in the same
+ * section. While locked or collapsed the body is not rendered at all, so
+ * it is neither visible nor readable by a screen reader. Under open
+ * access (development period, see lib/course/access.ts) the teacher may
+ * open it by hand without answering, but it still starts collapsed.
+ */
+export function isReferenceAnswer(id: string): boolean {
+  return id.includes("-pkg-") && id.endsWith("-answer");
+}
+
+export function canOpenReferenceAnswer(id: string, progress: Progress, open: boolean = openAccess): boolean {
+  if (open) return true;
+  const judgeId = id.replace(/-answer$/, "-judge");
+  return Boolean(progress.reflections[judgeId]?.trim());
+}
+
+function ReferenceAnswer({
+  block,
+  progress,
+  messages: m,
+}: {
+  block: TextBlock<string>;
+  progress: Progress;
+  messages: Messages["course"]["referenceAnswer"];
+}) {
+  const [expanded, setExpanded] = useState(false);
+  const canOpen = canOpenReferenceAnswer(block.id, progress);
+  // Clearing the judgement locks it again, even if it was opened before.
+  const shown = expanded && canOpen;
+  const panelId = `panel-${block.id}`;
+  if (!canOpen) {
+    return (
+      <div className={styles.answer}>
+        <p className="muted small">{m.locked}</p>
+      </div>
+    );
+  }
+  return (
+    <div className={styles.answer}>
+      <button
+        type="button"
+        className="btn-secondary"
+        aria-expanded={shown}
+        aria-controls={panelId}
+        onClick={() => setExpanded(!shown)}
+      >
+        {shown ? m.hide : m.show}
+      </button>
+      {shown && (
+        <div id={panelId} className={styles.answerBody}>
+          <TextBody block={block} progress={progress} />
+        </div>
+      )}
+    </div>
+  );
 }
 
 function Case({ block }: { block: CaseBlock<string> }) {

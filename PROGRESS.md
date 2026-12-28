@@ -1,6 +1,10 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
 最後更新：2026-12-29（小卡，工單第一線 FIX-01/03/04/05/06，分支 `fix-line-a`）
+## 2026-12-29 小卡：工單 FIX-13/14/15（分支 `fix-line-c`，未推送）
+
+FIX-13 M3–M7 去重：36 節每節 10–16 區塊降至恰 7（節目標＋教材包 task/demo/judge/answer＋檢核題＋實作），刪舊 concept/example/scene/diagnose 等冗餘層與背靠背重複題，實作與末節 output 作答 id 保留。FIX-14 解析收合：36 處參考解析預設收合，未作答不渲染（報讀器不可讀），作答後按鈕展開（aria-expanded、鍵盤可操作），完全開放模式可手動展開。FIX-15 刪 51 組三格自評，規準對照做到／還沒做到併入每節實作 hint 可保存；示範資料聲明每模組一處。驗證：lint 0 錯誤（5 既有警告）、npm test 148/148。未驗證：真瀏覽器走查、截圖、真人試學。未推送，待核准。
+
 ## 2026-12-29 小卡：工單第一線 FIX-01/03/04/05/06（分支 `fix-line-a`，未推送）
 
 FIX-01 gitleaks CI（增量掃描、自訂金鑰檔規則，本機 binary 實測乾淨 exit0／金鑰檔 exit1，Actions 未實跑）；FIX-03 72 處挖空還原＋9 處疊字修復，grep 見英文版=0、疊字=0，語言測試教學例句白名單、內容 lint 禁佔位字；FIX-04 同意文案改 Cloudflare Workers AI Llama 3.3，model 欄位固定實際模型；FIX-05 麵包屑 courses 層改指 academy，路由爬測 missing=[]；FIX-06 text 區塊依空行切段。驗證：npm test 140/140、lint 0 錯誤（5 既有警告）。未驗證：Actions 實跑、M5/課程頁截圖、真機走查。未推送，待戴良維核准。
