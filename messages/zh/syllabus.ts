@@ -8,9 +8,9 @@ export const syllabus = {
     { label: "學習時數", value: "24 小時，建議 8 週完成" },
     { label: "形式", value: "非同步線上學習＋設計工作坊＋教學實踐" },
     { label: "程度", value: "初階至中階，具備基本教學經驗即可" },
-    { label: "結業成果", value: "一份經過試教與修正的完整教學單元" },
+    { label: "完成成果", value: "一份經過試教與修正的完整教學單元" },
   ],
-  transferHeading: "結業後，您將能夠",
+  transferHeading: "完成這門課後，您將能夠",
   transfer: [
     "從學生應具備的能力出發，獨立規劃教學單元",
     "根據學習目標，設計能夠證明學生理解的評量",
