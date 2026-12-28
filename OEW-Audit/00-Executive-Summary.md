@@ -18,7 +18,7 @@
 
 ## 必須立刻處理（P0）
 
-1. **SEC-01 密鑰外洩**：`.feedback-export-token`、`.ip-hash-secret` 在 commit `6cf2e20` 提交進**公開** repo。請先在 Cloudflare 重新產生這兩個值並更新部署，再從 repo 移除。這兩個值本報告沒有重現。
+1. **SEC-01 密鑰外洩**：`.feedback-export-token`、`.ip-hash-secret` 在 commit `6cf2e20` 提交進**公開** repo。審查期間 `main` 已移除兩檔並加入 `.gitignore`（`3fb05d6`、`bd65917`、`aa46b11`），但值仍在公開歷史中可讀，**仍必須在 Cloudflare 重新產生這兩個值並更新部署**。這兩個值本報告沒有重現。
 2. **CNT-01 殘字**：M3–M7 中文版 72 處「（英文例句見英文版）」，M5 的 GRASPS 與作品校準樣本無法閱讀。
 
 ---

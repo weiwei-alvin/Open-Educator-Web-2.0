@@ -19,6 +19,7 @@
 | Impact | 任何人可能用 token 匯出全部回饋（`workers/feedback` 的 GET /export）；IP 雜湊密鑰外洩使「只存每天更換的加密雜湊」的隱私承諾失效。 |
 | Root Cause | 【推論】在本機產生密鑰後與圖示檔一起 `git add`；沒有密鑰掃描。 |
 | Recommendation | ① 立刻在 Cloudflare 重新產生兩個值（`wrangler secret put EXPORT_TOKEN`、`IP_HASH_SECRET`）並更新 Vercel；② 從 repo 移除兩檔、`.gitignore` 加 `.*-token`、`.*-secret`；③ 評估是否清除歷史（公開 repo 已可能被抓取，輪替比清史更重要）；④ CI 加 gitleaks。 |
+| 審查後狀態（2026-12-29 補記） | 【已驗證】審查基準 `9000da3` 之後，`main` 新增 `3fb05d6`（兩檔加入 `.gitignore`）與 `bd65917`／`aa46b11`（移除兩檔）。建議②已完成。但兩個值仍在公開歷史 `6cf2e20` 中可讀，**①輪替仍必須做**；③④未見處理。是否已輪替【待驗證】（本審查無法查 Cloudflare）。 |
 | Priority | P0 |
 | Effort | S |
 | Acceptance Criteria | 舊 token 呼叫 /export 回 401；兩檔不在 `main`；`git ls-files | grep -E 'token|secret'` 無結果；CI 有密鑰掃描步驟且通過。 |
