@@ -3,6 +3,21 @@ import type { home as source } from "../zh/home";
 
 export const home: Translation<typeof source> = {
   title: "Bring a question and try it with other teachers.",
+  intro:
+    "Open Educator Web is a training and shared-experiment space for teachers: learn a teaching method here, try it in your classroom, and experiment alongside fellow teachers.",
+  firstCourse: {
+    heading: "First course",
+    title: "Backward design, through the present perfect",
+    body: "Decide what students should be able to do, choose the evidence that would show it, then plan the activities. Three units, free, no sign-up. This is the Academy's first course; more courses will open over time.",
+    link: "Start the first course",
+    syllabusLink: "See the full 24-hour syllabus",
+  },
+  academy: {
+    heading: "Academy",
+    title: "A map of teacher training, not just one course",
+    body: "A common core plus a specialization in teaching English or teaching Mandarin. See the whole profession first, then decide which part you want to build.",
+    link: "See the Academy map",
+  },
   experiment: {
     heading: "Try this round with us",
     topic: "Where does the AI answer go wrong?",

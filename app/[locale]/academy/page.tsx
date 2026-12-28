@@ -44,6 +44,9 @@ export default async function AcademyPage({
       <div className={styles.opening}>
         <PageIntro title={m.title} intro={m.intro} />
         <p>{track === "mandarin" ? m.tracks.mandarinStatus : m.courseStatus}</p>
+        <p>
+          <Link href={`/${locale}/academy/backward-design`}>{m.firstCourse.syllabusLink}</Link>
+        </p>
         <nav className={styles.tracks} aria-label={m.tracks.label}>
           <span>{m.tracks.label}</span>
           {tracks.map((value) => (

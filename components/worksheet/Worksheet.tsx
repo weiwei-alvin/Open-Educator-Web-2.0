@@ -27,7 +27,10 @@ import { examplesOf, planNow } from "@/lib/portfolio/worksheet";
 import buttons from "../course/UnitPlayer.module.css";
 import { useUnitMarks } from "../course/useUnitMarks";
 import { updatePortfolio, usePortfolio } from "../portfolio/usePortfolio";
+import dynamic from "next/dynamic";
 import { PlanPrint } from "./PlanPrint";
+
+const RichField = dynamic(() => import("./RichField").then((m) => m.RichField), { ssr: false });
 import styles from "./Worksheet.module.css";
 
 const groups = [
@@ -186,17 +189,30 @@ export function Worksheet({ locale, courseId, units, block, closing, messages: m
                       {hint}
                       {suggestion && <span className={styles.suggestion}>{m.suggestion.replace("{text}", () => suggestion)}</span>}
                     </p>
-                    <textarea
-                      id={`field-${field}`}
-                      readOnly={locked}
-                      rows={rows[field] ?? 3}
-                      autoComplete="off"
-                      aria-describedby={`hint-${field}`}
-                      value={plan.fields[field]}
-                      onChange={(event) =>
-                        change({ sheet: { ...sheet, answers: { ...sheet.answers, [field]: event.target.value } } })
-                      }
-                    />
+                    {field === "activities" ? (
+                      <RichField
+                        id={`field-${field}`}
+                        readOnly={locked}
+                        describedBy={`hint-${field}`}
+                        labels={m.editor}
+                        value={plan.fields[field]}
+                        onChange={(value) =>
+                          change({ sheet: { ...sheet, answers: { ...sheet.answers, [field]: value } } })
+                        }
+                      />
+                    ) : (
+                      <textarea
+                        id={`field-${field}`}
+                        readOnly={locked}
+                        rows={rows[field] ?? 3}
+                        autoComplete="off"
+                        aria-describedby={`hint-${field}`}
+                        value={plan.fields[field]}
+                        onChange={(event) =>
+                          change({ sheet: { ...sheet, answers: { ...sheet.answers, [field]: event.target.value } } })
+                        }
+                      />
+                    )}
                   </div>
                 );
               })}

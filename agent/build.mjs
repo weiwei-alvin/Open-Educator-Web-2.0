@@ -108,6 +108,11 @@ export function build({ publicDir = path.join(ROOT, "public"), callerDir = path.
   mkdirSync(path.join(publicDir, "invite"));
   writeJson(path.join(publicDir, "invite/agent-manifest.json"), invite);
   writeJson(path.join(publicDir, "invite/links.json"), { version: 1, networks: {} });
+  // H5P 示範教材（自製內容在 assets/h5p，播放器 frame 取自 h5p-standalone 套件，MIT）。
+  cpSync(path.join(ROOT, "assets/h5p"), path.join(publicDir, "h5p"), { recursive: true });
+  mkdirSync(path.join(publicDir, "h5p-player/styles"), { recursive: true });
+  cpSync(path.join(ROOT, "node_modules/h5p-standalone/dist/frame.bundle.js"), path.join(publicDir, "h5p-player/frame.bundle.js"));
+  cpSync(path.join(ROOT, "node_modules/h5p-standalone/dist/styles/h5p.css"), path.join(publicDir, "h5p-player/styles/h5p.css"));
 
   rmSync(callerDir, { recursive: true, force: true });
   mkdirSync(callerDir, { recursive: true });

@@ -4,7 +4,10 @@ import { useState } from "react";
 import { checkState, type Progress } from "@/lib/course/progress";
 import type { CheckBlock } from "@/lib/course/types";
 import type { Messages } from "@/lib/i18n";
+import dynamic from "next/dynamic";
 import styles from "./BlockView.module.css";
+
+const SurveyChoice = dynamic(() => import("./SurveyChoice").then((m) => m.SurveyChoice), { ssr: false });
 import buttons from "./UnitPlayer.module.css";
 
 type Props = {
@@ -37,27 +40,22 @@ export function Check({ block, progress, messages: m, onTry, onReveal }: Props) 
 
   return (
     <fieldset id={`block-${block.id}`} tabIndex={-1} className={styles.choice}>
-      <legend>{block.prompt}</legend>
-      {block.options.map(({ id, label }) => (
-        <label key={id}>
-          <input
-            type="radio"
-            name={block.id}
-            value={id}
-            checked={id === shown}
-            disabled={over}
-            onChange={() => {
-              setAsked(false);
-              setPicked(id);
-            }}
-          />
-          <span>
-            {label}
-            {tries.includes(id) && id !== block.answer && <span className={styles.tried}>{m.tried}</span>}
-            {over && id === block.answer && <span className={styles.tried}>{m.isAnswer}</span>}
-          </span>
-        </label>
-      ))}
+      <legend className="sr-only">{block.prompt}</legend>
+      <SurveyChoice
+        id={block.id}
+        prompt={block.prompt}
+        options={block.options.map(({ id, label }) => ({
+          id,
+          label,
+          note: over && id === block.answer ? m.isAnswer : tries.includes(id) ? m.tried : undefined,
+        }))}
+        value={shown}
+        disabled={over}
+        onPick={(id) => {
+          setAsked(false);
+          setPicked(id);
+        }}
+      />
       {!over && (
         <div className={`${buttons.actions} ${styles.submit}`}>
           <button type="button" className={buttons.main} onClick={submit}>

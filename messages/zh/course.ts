@@ -1,4 +1,8 @@
 export const course = {
+  h5p: {
+    title: "互動教材示範",
+    note: "這是示範用的互動題，內容是事先寫好的。正式課程的互動教材會陸續換上。",
+  },
   reviewStatus: {
     "draft-pilot": "試行草稿，未經專家審查",
     community: "社群版，未經專家審查",

@@ -12,6 +12,7 @@ import { microCourse } from "./micro-course";
 import { portfolio } from "./portfolio";
 import { practice } from "./practice";
 import { studio } from "./studio";
+import { syllabus } from "./syllabus";
 import { worksheet } from "./worksheet";
 
 export const en = {
@@ -30,4 +31,5 @@ export const en = {
   community,
   about,
   feedback,
+  syllabus,
 };

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageIntro } from "@/components/PageIntro";
 import { StatusTag } from "@/components/StatusTag";
+import { H5pDemo } from "@/components/course/H5pDemo";
 import { ResumeCard } from "@/components/portfolio/ResumeCard";
 import { courses, firstCoursePart, getCourse } from "@/lib/course/catalog";
 import { getMessages } from "@/lib/i18n";
@@ -63,6 +64,11 @@ export default async function CoursePage({ params }: Props) {
           ))}
         </ol>
         <p className="muted small">{m.privacy}</p>
+      </section>
+      <section className="stack" aria-labelledby="h5p-demo">
+        <h2 id="h5p-demo">{m.h5p.title}</h2>
+        <p className="muted small">{m.h5p.note}</p>
+        <H5pDemo />
       </section>
     </div>
   );

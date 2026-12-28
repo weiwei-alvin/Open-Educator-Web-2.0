@@ -2,6 +2,7 @@ import type { Translation } from "@/lib/fallback";
 import type { worksheet as source } from "../zh/worksheet";
 
 export const worksheet: Translation<typeof source> = {
+  editor: { bold: "Bold", list: "List" },
   privacy:
     "No sign-in needed. What you write is saved automatically in this browser on this device and is never sent. Anyone else using this browser can see it too, so please leave out the names of students, classes and schools.",
   cannotSave:

@@ -3,7 +3,7 @@ export const academy = {
   intro:
     "共同核心，加上您教的語言的專精科目。這是一份知識骨架，幫您看清教學這門專業包含哪些部分，不是固定的修課順序。",
   courseStatus: "第一堂課的三個單元都可以上了，其他課程與學科陸續開放。",
-  firstCourse: { label: "第一堂課" },
+  firstCourse: { label: "第一堂課", syllabusLink: "逆向設計 24 小時課程大綱" },
   tracks: {
     label: "您教的是哪一種語言？",
     english: "英文教學",

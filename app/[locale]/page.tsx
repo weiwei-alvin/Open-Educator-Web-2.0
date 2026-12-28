@@ -25,6 +25,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
   return (
     <>
       <h1 className={styles.title}>{home.title}</h1>
+      <p className={styles.intro}>{home.intro}</p>
       {part && (
         <div className={styles.reminder}>
           <ResumeCard part={part} messages={worksheet.resume} only={["compare", "reflect"]} />
@@ -66,6 +67,27 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
           </div>
           <p>{bottleneck.body}</p>
           <BottleneckForm messages={bottleneck} href={`/${locale}/micro-course`} />
+        </section>
+      </div>
+      <div className={styles.cards}>
+        <section className={styles.card} aria-labelledby="first-course-heading">
+          <p className={styles.cardHeading} id="first-course-heading">{home.firstCourse.heading}</p>
+          <h2>{home.firstCourse.title}</h2>
+          <p>{home.firstCourse.body}</p>
+          <p>
+            <Link href={`/${locale}/courses/teaching-present-perfect`}>{home.firstCourse.link}</Link>
+          </p>
+          <p>
+            <Link href={`/${locale}/academy/backward-design`}>{home.firstCourse.syllabusLink}</Link>
+          </p>
+        </section>
+        <section className={styles.card} aria-labelledby="academy-heading">
+          <p className={styles.cardHeading} id="academy-heading">{home.academy.heading}</p>
+          <h2>{home.academy.title}</h2>
+          <p>{home.academy.body}</p>
+          <p>
+            <Link href={`/${locale}/academy`}>{home.academy.link}</Link>
+          </p>
         </section>
       </div>
     </>

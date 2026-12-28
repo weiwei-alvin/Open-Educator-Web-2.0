@@ -1,0 +1,7 @@
+[
+  { "name": "question", "type": "text", "label": "Question" },
+  { "name": "options", "type": "list", "label": "Options", "field": { "name": "option", "type": "text", "label": "Option" } },
+  { "name": "answerIndex", "type": "number", "label": "Answer index" },
+  { "name": "feedbackRight", "type": "text", "label": "Feedback when right" },
+  { "name": "feedbackWrong", "type": "text", "label": "Feedback when wrong" }
+]

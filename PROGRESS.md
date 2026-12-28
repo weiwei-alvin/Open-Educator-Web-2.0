@@ -1,6 +1,12 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
-最後更新：2026-12-28（小卡，回饋 Worker 與公開 check_site，分支 `feedback-worker`）
+最後更新：2026-12-28（小卡，首頁三層說明，分支 `homepage-three-layers`）
+
+## 2026-12-28 小卡：首頁三層說明（分支 `homepage-three-layers`，未推送）
+- 戴良維裁示：老師第一眼要看懂 OEW 是培訓與共同實驗空間、學院是共同核心＋英文/華語專精的師培地圖、第一堂課是逆向設計（現在完成式為例），不講成只教逆向設計或提供教案。
+- 首頁標題下加定義句；雙門下方加「第一堂課」卡（連課程頁）與「線上學院」入口卡（連學院頁）；中英同步，中文稱呼老師用「您」。
+- lint 0 錯誤（5 既有警告）、npm test 106 項全過。未推送、未部署，待核准。
+
 
 ## 2026-12-28 小卡：公開部署後檢查與回饋 Worker
 - 網站已公開部署 Vercel（main 73cab07，部署保護已關閉）：https://open-educator-web-2-0-git-main-alvinthisis-8540s-projects.vercel.app
@@ -195,3 +201,5 @@
   - 下一步：小卡在有 Chrome 的機器跑 `cd agent/tests && npm ci && npm run test:consent`（以及 flow、handback）與 check_site，獨立驗收；不部署、不合併。
 - 2026-12-28（小卡）：票 19 同意邊界修正合併進 main 最新版（分支 `consent-merge`，從 `1024210` 切，合併 `feat/ticket-19-consent-boundary` `6016f46`）。唯一衝突 PROGRESS.md，兩邊紀錄都保留；文案以 main 新句子為準：示範呼叫端「最近哪裡教不動？」改「最近哪一堂課卡住了？」（含測試斷言），呼叫端中文稱呼老師的「你」改「您」。未推送、未部署。驗證：見下方測試結果（lint／npm test）；build 因 VM 連不到 Google Fonts 未親驗，屬環境限制。
 - 2026-12-28（小卡）：預設模式 Worker 模型來源改 Cloudflare Workers AI 免費額度（戴良維裁示，Ollama Cloud 沒錢），分支 `workers-ai-mode`。env.AI binding 呼叫 `@cf/meta/llama-3.3-70b-instruct-fp8-fast`（官方文件確認 function calling＋JSON mode；Qwen2.5-Coder 程式專用未列工具呼叫），移除 OLLAMA_API_KEY 依賴，IP_HASH_SECRET 保留；network 模型名同步更新，舊名保留相容映射。預算帳本改免費額度保護：每日 200／每小時 60／session 30 次請求、IP 每天 10 session，超限降 scripted 明說，50%/80% 警示。OpenAI 相容 SSE 格式不變，同意、限流、誠實降級文案保留。驗證：ledger 測試 8 項全過、語法檢查通過；真模型中文品質與 tool_calls 未驗，worker.e2e 待 mock AI binding 重跑。未推送、未部署。
+- 2026-12-28（小卡）：LMS 開源元件四件實作（戴良維裁示一次引入，分支 `lms-oss-components`，基於首頁三層 `39c420e`；安裝觸發風險檢查，戴良維明確同意後繼續）。授權查證（npm registry）：Dexie.js Apache-2.0、SurveyJS（survey-core／survey-react-ui）MIT、Tiptap（@tiptap/react／starter-kit）MIT、h5p-standalone MIT，皆零付費授權。做了什麼：Dexie 取代手寫 localStorage——`lib/browser-store.ts` 改 IndexedDB（資料庫 `oew`、表 `records`）＋記憶體快取維持同步讀寫介面，舊 `oew:` localStorage 紀錄首次載入自動遷移後移除，跨分頁 BroadcastChannel 同步，新增 `exportRecords()` 供老師匯出自己的紀錄，IndexedDB 被拒時降級本機工作階段並標示未保存；SurveyJS 渲染課程檢核題選項（`components/course/SurveyChoice.tsx`，選取不等於作答，提交／提示／解析仍由教學導師邏輯處理，答完鎖定）；Tiptap 編輯教案工作表「活動」欄（`components/worksheet/RichField.tsx`，粗體／條列，儲存值仍為純文字，保存、檢查、Markdown 匯出不變）；h5p-standalone 播放自製 H5P 示範教材（`assets/h5p/oew-demo`（建置時複製到 public/h5p），自製函式庫 H5P.OewDemo 1.0，題目標示示範；播放器 frame 建置時自 h5p-standalone 套件複製到 public/h5p-player），課程頁新增「互動教材示範」區，中英同步、中文稱呼老師用「您」。驗證：lint 0 錯誤（5 個既有警告）、`npm test` 全過（含新增 browser-store 降級測試）、`tsc --noEmit` 通過；build 因 VM 連不到 Google Fonts 未親驗，屬環境限制。未驗證：真瀏覽器 IndexedDB 遷移與跨分頁、SurveyJS／Tiptap／H5P 實際畫面與互動（VM 無 Chrome）、H5P 字型檔未複製（CSS 引用的 Inter／Open Sans 字型缺檔時退回系統字型）、手機版面。未推送、未部署，等戴良維核准。
+- 2026-12-28（小卡）：逆向設計 24 小時課程藍圖存檔＋Syllabus 頁（戴良維核准，分支 `lms-oss-components`）。藍圖文件 `逆向設計24小時課程藍圖.md`（COURSE-11-BD、9 模組 M0–M8 共 24 小時 8 週、遷移目標、U1–U6、核心問題、CLO-01–08、期末任務十項提交與規準權重、三種入口、八份設計文件檢查表、製作順序 M0＋M1 先行）。網站新增 `/[locale]/academy/backward-design` Syllabus 頁（中英同步、中文稱呼老師用「您」、稿紙視覺、無 emoji）：簡介、遷移目標、CLO、9 模組表（時數／核心問題／產出／陸續開放）、期末任務、三種入口（現有三單元為微學習入口）、試行草稿未經專家審查標示，站上不顯示分數等級排名；首頁第一堂課卡與學院頁連到 Syllabus。驗證：lint 0 錯誤（5 個既有警告）、`npm test` 107 項全過、`tsc --noEmit` 通過；build 因 VM 連不到 Google Fonts 未親驗，屬環境限制。未驗證：真瀏覽器畫面與手機版面。未推送、未部署，等戴良維核准。

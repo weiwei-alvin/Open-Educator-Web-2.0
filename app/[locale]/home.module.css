@@ -60,3 +60,32 @@
 /* Only takes space when there is something to come back to. */
 .reminder:empty { display: none; }
 .reminder { max-width: var(--container); margin-inline: auto; padding: 0 var(--gutter) var(--space-4); }
+
+.intro {
+  max-width: var(--container);
+  margin-inline: auto;
+  padding: 0 var(--gutter) var(--space-4);
+  color: var(--color-text-muted);
+}
+.cards {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  max-width: var(--container);
+  margin-inline: auto;
+  padding: var(--space-4) var(--gutter) var(--space-5);
+  gap: var(--space-4);
+}
+.card {
+  display: grid;
+  align-content: start;
+  gap: var(--space-2);
+  border-top: 2px solid var(--color-mark);
+  padding-top: var(--space-3);
+}
+.cardHeading {
+  color: var(--color-mark);
+  font-weight: var(--weight-title);
+}
+@media (min-width: 62rem) {
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

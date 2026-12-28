@@ -1,0 +1,122 @@
+.opening {
+  display: grid;
+  gap: var(--space-3);
+  border-top: 3px double var(--color-line);
+  padding-top: var(--space-3);
+}
+
+.eyebrow {
+  color: var(--color-text-muted);
+  font-size: var(--text-small);
+  letter-spacing: 0.08em;
+  margin: 0;
+}
+
+.opening h1 {
+  margin: 0;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: var(--space-2);
+  margin: 0;
+}
+
+.fact {
+  border-top: 2px solid var(--color-mark);
+  padding-top: var(--space-1);
+}
+
+.fact dt {
+  color: var(--color-text-muted);
+  font-size: var(--text-small);
+}
+
+.fact dd {
+  margin: 0;
+}
+
+.section {
+  display: grid;
+  gap: var(--space-2);
+  border-top: 3px double var(--color-line);
+  padding-top: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.section h2,
+.section p {
+  margin: 0;
+}
+
+.list {
+  display: grid;
+  gap: 0.4rem;
+  margin: 0;
+  padding-left: 1.4rem;
+}
+
+.code {
+  color: var(--color-text-muted);
+  font-variant-numeric: tabular-nums lining-nums;
+  margin-right: 0.6rem;
+}
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+.table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 44rem;
+}
+
+.table th,
+.table td {
+  border-bottom: 1px solid var(--color-line);
+  padding: 0.7rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.table thead th {
+  color: var(--color-text-muted);
+  font-size: var(--text-small);
+  font-weight: 400;
+}
+
+.hours {
+  font-variant-numeric: tabular-nums lining-nums;
+  white-space: nowrap;
+}
+
+.entries {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: var(--space-2);
+}
+
+.entry {
+  border-top: 2px solid var(--color-mark);
+  padding-top: var(--space-1);
+  display: grid;
+  gap: 0.4rem;
+  align-content: start;
+}
+
+.entry h3,
+.entry p {
+  margin: 0;
+}
+
+.entryHours {
+  color: var(--color-text-muted);
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.note {
+  color: var(--color-text-muted);
+  font-size: var(--text-small);
+}
