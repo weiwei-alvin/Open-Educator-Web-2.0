@@ -1,0 +1,361 @@
+{
+  "fake": false,
+  "startedAt": "2026-12-26T01:01:20.436Z",
+  "models": {
+    "gpt-oss:120b": {
+      "probe": {
+        "status": 200,
+        "usage": {
+          "prompt_tokens": 76,
+          "completion_tokens": 43,
+          "total_tokens": 119,
+          "prompt_tokens_details": {
+            "cached_tokens": 16
+          }
+        },
+        "text": "早安！祝你今天有個美好的一天。"
+      },
+      "tools": {
+        "runs": 10,
+        "delegate": 10,
+        "story": 10,
+        "finish": 10,
+        "badJson": 0
+      },
+      "structured": {
+        "response_format": {
+          "runs": 10,
+          "valid": 10,
+          "httpErrors": 0
+        },
+        "tool": {
+          "runs": 10,
+          "valid": 0,
+          "httpErrors": 0
+        },
+        "prompt_only": {
+          "runs": 10,
+          "valid": 10,
+          "httpErrors": 0
+        }
+      },
+      "quality": [
+        {
+          "case": 1,
+          "chars": 711,
+          "finish": "stop",
+          "simplified": [],
+          "mainland": []
+        },
+        {
+          "case": 2,
+          "chars": 748,
+          "finish": "stop",
+          "simplified": [],
+          "mainland": []
+        },
+        {
+          "case": 3,
+          "chars": 625,
+          "finish": "stop",
+          "simplified": [],
+          "mainland": []
+        },
+        {
+          "case": 4,
+          "chars": 707,
+          "finish": "stop",
+          "simplified": [],
+          "mainland": []
+        },
+        {
+          "case": 5,
+          "chars": 342,
+          "finish": "stop",
+          "simplified": [],
+          "mainland": []
+        },
+        {
+          "case": 6,
+          "chars": 647,
+          "finish": "stop",
+          "simplified": [],
+          "mainland": []
+        }
+      ],
+      "firstTokenMs": {
+        "n": 6,
+        "p50": 440,
+        "p90": 467,
+        "max": 563
+      },
+      "totalMs": {
+        "n": 6,
+        "p50": 2365,
+        "p90": 2428,
+        "max": 3278
+      },
+      "directCostUsd": 0.011520134,
+      "missingUsage": 0,
+      "endToEnd": {
+        "runs": 5,
+        "complete": 5,
+        "ms": {
+          "n": 5,
+          "p50": 6624,
+          "p90": 7184,
+          "max": 7461
+        },
+        "modelCalls": {
+          "n": 5,
+          "p50": 7,
+          "p90": 7,
+          "max": 7
+        },
+        "avgCostUsd": 0.0009564136000000001,
+        "rows": [
+          {
+            "consent": true,
+            "saved": true,
+            "delegated": true,
+            "story": true,
+            "error": null,
+            "answer": "OEW 已協助您釐清「take」與「cost」在造句時仍容易混淆的困難，並提供了下一堂課的微步驟。  您剛才設定的步驟已成功存下：「在下一堂課，給予學生兩組情境句子（如「這件衣服 ___ 100 元」與「他 ___ 一本書」），請他們在空格填入正確的 take 或 cost，並解釋為什麼選這個詞。」  這個練習能讓學生在具體語境中加強概念，期待對造句正確率有幫助！",
+            "ms": 7461,
+            "modelCalls": 7,
+            "costUsd": 0.001033404,
+            "upstreamErrors": []
+          },
+          {
+            "consent": true,
+            "saved": true,
+            "delegated": true,
+            "story": true,
+            "error": null,
+            "answer": "OEW 建議先釐清「take」與「cost」的概念差異，並透過實作活動加強概念與搭配的記憶。  已把「兩人配對提供情境句，練習 take 與 cost」這一步存下來，您可以在下一堂課直接使用。祝教學順利！",
+            "ms": 6436,
+            "modelCalls": 7,
+            "costUsd": 0.000917574,
+            "upstreamErrors": []
+          },
+          {
+            "consent": true,
+            "saved": true,
+            "delegated": true,
+            "story": true,
+            "error": null,
+            "answer": "OEW 的回應指出，學生只在有選項提示的選擇題才會正確，說明他們對 take、cost 的語法結構還未內化。  接著，我們已把「在下一堂課以小組填空練習、只填入 take 或 cost，再自行改寫完整句子」這一步驟存到系統，老師可以直接使用。",
+            "ms": 6245,
+            "modelCalls": 7,
+            "costUsd": 0.000892002,
+            "upstreamErrors": []
+          },
+          {
+            "consent": true,
+            "saved": true,
+            "delegated": true,
+            "story": true,
+            "error": null,
+            "answer": "OEW 已協助找出「學生在 use take / cost 造句時會混淆」的問題，並建議設計「正確 vs 錯誤」句子配對活動。您剛才的步驟已成功存下，等下課前可以直接使用。祝教學順利！",
+            "ms": 7184,
+            "modelCalls": 7,
+            "costUsd": 0.00096317,
+            "upstreamErrors": []
+          },
+          {
+            "consent": true,
+            "saved": true,
+            "delegated": true,
+            "story": true,
+            "error": null,
+            "answer": "已把重點整理給 OEW：「選擇題對，但造句易錯」的問題，多半是概念混淆或缺乏情境練習。  下一堂課可採用的小步驟是：設計兩人配對活動，給予情境卡，讓學生輪流用 take 或 cost 造句並互相檢查。  此步驟已成功存入系統。祝教學順利！",
+            "ms": 6624,
+            "modelCalls": 7,
+            "costUsd": 0.000975918,
+            "upstreamErrors": []
+          }
+        ]
+      }
+    },
+    "deepseek-v4.1-flash": {
+      "probe": {
+        "status": 200,
+        "usage": {
+          "prompt_tokens": 11,
+          "completion_tokens": 8,
+          "total_tokens": 19,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "text": "早安，祝你今天一切順利。"
+      },
+      "tools": {
+        "runs": 10,
+        "delegate": 10,
+        "story": 0,
+        "finish": 0,
+        "badJson": 0
+      },
+      "structured": {
+        "response_format": {
+          "runs": 10,
+          "valid": 10,
+          "httpErrors": 0
+        },
+        "tool": {
+          "runs": 10,
+          "valid": 10,
+          "httpErrors": 0
+        },
+        "prompt_only": {
+          "runs": 10,
+          "valid": 10,
+          "httpErrors": 0
+        }
+      },
+      "quality": [
+        {
+          "case": 1,
+          "chars": 309,
+          "finish": "stop",
+          "simplified": [],
+          "mainland": []
+        },
+        {
+          "case": 2,
+          "chars": 359,
+          "finish": "stop",
+          "simplified": [],
+          "mainland": []
+        },
+        {
+          "case": 3,
+          "chars": 287,
+          "finish": "stop",
+          "simplified": [],
+          "mainland": []
+        },
+        {
+          "case": 4,
+          "chars": 377,
+          "finish": "stop",
+          "simplified": [],
+          "mainland": []
+        },
+        {
+          "case": 5,
+          "chars": 382,
+          "finish": "stop",
+          "simplified": [],
+          "mainland": []
+        },
+        {
+          "case": 6,
+          "chars": 298,
+          "finish": "stop",
+          "simplified": [],
+          "mainland": []
+        }
+      ],
+      "firstTokenMs": {
+        "n": 6,
+        "p50": 392,
+        "p90": 433,
+        "max": 457
+      },
+      "totalMs": {
+        "n": 6,
+        "p50": 1960,
+        "p90": 2215,
+        "max": 2271
+      },
+      "directCostUsd": 0.02109606,
+      "missingUsage": 0,
+      "endToEnd": {
+        "runs": 5,
+        "complete": 5,
+        "ms": {
+          "n": 5,
+          "p50": 8556,
+          "p90": 8579,
+          "max": 9078
+        },
+        "modelCalls": {
+          "n": 5,
+          "p50": 6,
+          "p90": 6,
+          "max": 6
+        },
+        "avgCostUsd": 0.0016593816000000001,
+        "rows": [
+          {
+            "consent": true,
+            "saved": true,
+            "delegated": true,
+            "story": true,
+            "error": null,
+            "answer": "老師好，OEW 回饋的重點有兩層：可能的原因（都還要再確認）：學生可能只停在「辨認、選擇」的層次，缺少自己主動提取的練習；也可能是造句時要同時顧主詞、句型、搭配，一時顧不過來。另一個可能是 take 和 cost 中文都譯成「花」，學生照中文逐字翻譯，但這要看錯誤是不是很雜亂才能判斷。想請老師補充一個線索：學生造句出錯時，錯的方向固定嗎？例如幾乎都用 cost，還是錯法各式各樣？這會影響接下來往哪個方向補證據。下一堂課的小步驟我已經幫你存好了：用 5 分鐘，只給 2 個學生自己造的句子（一個對一個錯），請全班說出錯在哪、怎麼改，再讓每人自己造 1 句 take、1 句 cost。 系統顯示已存成功（狀態 succeeded）。如果內容要調整，跟我說我再改。",
+            "ms": 8556,
+            "modelCalls": 6,
+            "costUsd": 0.001829556,
+            "upstreamErrors": []
+          },
+          {
+            "consent": true,
+            "saved": true,
+            "delegated": true,
+            "story": true,
+            "error": null,
+            "answer": "OEW 的重點是：選擇題全對、自己造句就用錯，比較可能不是「不懂」，而是卡在主動提取，以及規則沒有形成對比。學生記的可能是零碎的例句，而不是「take 花時間、cost 花錢、主語也不同」這組對照。它也回頭問了你一個問題，值得你在下一堂課前想一下：你出的造句題，學生是完全空白自己寫，還是有給提示詞或句型框架？ 這會影響判斷是「提取困難」還是「規則沒建立」。至於下一堂課的一小步，我已經幫你送出了，內容是：讓學生先口頭說出兩者的對比規則，再用給定主語和情境的句型框架，各造兩句並互相檢查。這一步已經存下來了，回傳狀態是成功，你確認後就會留在這個頁面。如果學生其實連口頭都說不出差別，那重點就要改成先建立對比，而不是增加造句量。",
+            "ms": 9078,
+            "modelCalls": 6,
+            "costUsd": 0.001755864,
+            "upstreamErrors": []
+          },
+          {
+            "consent": true,
+            "saved": true,
+            "delegated": true,
+            "story": true,
+            "error": null,
+            "answer": "OEW 回饋的重點有兩個方向：可能只記住句型公式，沒掌握主語和動詞的搭配。選擇題答對表示辨認沒問題，但造句出錯，可能代表理解仍停在表層；關鍵是學生能不能說出「為什麼選這個答案」，以及錯誤是否集中在判斷主語。練習偏向接收，產出練習量不足。這是接收與產出落差的常見樣態，不過還要看您實際造句練習的頻率、題型和回饋方式。OEW 也想反問您：您讓學生造句時，有沒有請他們說出句子的意思，或解釋為什麼用這個動詞？我依這個方向擬了下一堂課的一小步，已經存到這個頁面了：讓學生造句後多問一句「這句是什麼意思？為什麼用 take／cost？」，先確認主語是誰，再寫句子。",
+            "ms": 8061,
+            "modelCalls": 6,
+            "costUsd": 0.001632096,
+            "upstreamErrors": []
+          },
+          {
+            "consent": true,
+            "saved": true,
+            "delegated": true,
+            "story": true,
+            "error": null,
+            "answer": "OEW 這次給的重點是兩個假設，還不是教學法：學生可能只記住題目裡的固定搭配，還沒抓到判斷線索「主語是人還是物」——是人的花時間，是物的花錢。前三次教學可能停在講解和辨認，學生自己產出的練習不夠。它建議先驗證一下：把同一題的選項拿掉、改成填空，看學生的表現是不是還跟選擇題一樣好。下一堂課的一小步已經存下來了：把要練的句子改成填空（例如 “This bag ___ me a lot of money.”），再請學生口頭說出為什麼用 take 或 cost。你可以到頁面上確認。",
+            "ms": 8495,
+            "modelCalls": 6,
+            "costUsd": 0.001463496,
+            "upstreamErrors": []
+          },
+          {
+            "consent": true,
+            "saved": true,
+            "delegated": true,
+            "story": true,
+            "error": null,
+            "answer": "OEW 的重點它認為「看得懂」和「寫得出來」是兩條不同的路：選擇題有選項可以對照，造句卻要靠自己提取，難度不同。所以三次教會的是「辨認」，不一定等於「能自己產出」。它推測這兩個動詞的句型規則可能還沒變成可以隨時提取的形式，但強調這只是推測。它還反問你兩件事，值得你先想一想：學生造句出錯，是固定把 take 和 cost 用反，還是句型位置放錯？他們能口頭說出這兩個動詞的用法差別嗎？存下的那一步：已存成功下一堂課用 3 分鐘，請學生不看課本、口頭各說一句 take 和 cost，並說明句型差別；再從中挑一個錯的當造句暖身。如果你想改成別的版本（例如直接讓他們寫兩句、再互相檢查），跟我說，我再重存一次。",
+            "ms": 8579,
+            "modelCalls": 6,
+            "costUsd": 0.001615896,
+            "upstreamErrors": []
+          }
+        ]
+      }
+    }
+  },
+  "finishedAt": "2026-12-26T01:04:36.574Z",
+  "estimatedUsd": {
+    "gpt-oss:120b": 0.016302202000000002,
+    "deepseek-v4.1-flash": 0.029392968
+  }
+}

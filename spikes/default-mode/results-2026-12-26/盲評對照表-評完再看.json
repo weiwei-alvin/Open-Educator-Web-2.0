@@ -1,0 +1,32 @@
+[
+  {
+    "case": 1,
+    "甲": "deepseek-v4.1-flash",
+    "乙": "gpt-oss:120b"
+  },
+  {
+    "case": 2,
+    "甲": "deepseek-v4.1-flash",
+    "乙": "gpt-oss:120b"
+  },
+  {
+    "case": 3,
+    "甲": "gpt-oss:120b",
+    "乙": "deepseek-v4.1-flash"
+  },
+  {
+    "case": 4,
+    "甲": "gpt-oss:120b",
+    "乙": "deepseek-v4.1-flash"
+  },
+  {
+    "case": 5,
+    "甲": "deepseek-v4.1-flash",
+    "乙": "gpt-oss:120b"
+  },
+  {
+    "case": 6,
+    "甲": "deepseek-v4.1-flash",
+    "乙": "gpt-oss:120b"
+  }
+]
