@@ -1,0 +1,19 @@
+
+/home/claude/open-educator-web-2.0/app/[locale]/micro-course/page.tsx
+  29:7  warning  Do not include stylesheets manually. See: https://nextjs.org/docs/messages/no-css-tags  @next/next/no-css-tags
+
+/home/claude/open-educator-web-2.0/spikes/default-mode/tools/make-manifest.mjs
+  3:53  warning  'caller' is defined but never used  @typescript-eslint/no-unused-vars
+
+/home/claude/open-educator-web-2.0/spikes/default-mode/worker/src/index.js
+  179:1  warning  Assign object to a variable before exporting as module default  import/no-anonymous-default-export
+
+/home/claude/open-educator-web-2.0/workers/default-mode/src/index.js
+  205:1  warning  Assign object to a variable before exporting as module default  import/no-anonymous-default-export
+
+/home/claude/open-educator-web-2.0/workers/feedback/src/index.js
+  27:1  warning  Assign object to a variable before exporting as module default  import/no-anonymous-default-export
+
+✖ 5 problems (0 errors, 5 warnings)
+
+EXIT 0

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OEW 審查原型總覽</title>
+<link rel="stylesheet" href="proto.css">
+<style>
+  .wrap { max-width: 90rem; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+  .row { display: grid; grid-template-columns: minmax(0, 1fr) 392px; gap: 2rem; margin: 1rem 0 3rem; align-items: start; }
+  .frame { border: 1px solid var(--grid-green); border-radius: 6px; overflow: hidden; background: #fff; }
+  .frame p { margin: 0; padding: .4rem .75rem; font-size: var(--text-label); color: var(--ink-soft); border-bottom: 1px solid var(--grid-green); }
+  .desk iframe { width: 1440px; height: 900px; border: 0; transform: scale(.62); transform-origin: 0 0; }
+  .desk { height: calc(900px * .62 + 2rem); width: calc(1440px * .62); max-width: 100%; }
+  .phone iframe { width: 390px; height: 844px; border: 0; display: block; }
+  @media (max-width: 1400px) { .row { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1 style="font-size:2rem;margin-bottom:.5rem">OEW 審查原型</h1>
+  <p class="meta">三個關鍵畫面，各以桌機 1440×900（縮放 62%）與手機 390×844 並排。使用 OEW 真實課程內容（逆向設計 M4 4.3）。說明見 <code>../09-Lesson-Before-After.md</code>。直接開啟單頁：<a href="course-overview.html">課程總覽</a>・<a href="lesson.html">Lesson 學習頁</a>・<a href="practice.html">實作與回饋頁</a>。</p>
+
+  <h2 style="font-size:1.375rem">1 課程總覽頁</h2>
+  <div class="row">
+    <div class="frame desk"><p>桌機 1440×900</p><iframe src="course-overview.html" title="課程總覽 桌機"></iframe></div>
+    <div class="frame phone"><p>手機 390×844</p><iframe src="course-overview.html" title="課程總覽 手機"></iframe></div>
+  </div>
+
+  <h2 style="font-size:1.375rem">2 Lesson 學習頁</h2>
+  <div class="row">
+    <div class="frame desk"><p>桌機 1440×900</p><iframe src="lesson.html" title="Lesson 桌機"></iframe></div>
+    <div class="frame phone"><p>手機 390×844</p><iframe src="lesson.html" title="Lesson 手機"></iframe></div>
+  </div>
+
+  <h2 style="font-size:1.375rem">3 實作與回饋頁</h2>
+  <div class="row">
+    <div class="frame desk"><p>桌機 1440×900</p><iframe src="practice.html" title="實作與回饋 桌機"></iframe></div>
+    <div class="frame phone"><p>手機 390×844</p><iframe src="practice.html" title="實作與回饋 手機"></iframe></div>
+  </div>
+</div>
+</body>
+</html>

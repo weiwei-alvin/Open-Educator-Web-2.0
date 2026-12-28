@@ -1,0 +1,4 @@
+prototypes/index.html unclosed [] mismatch []
+prototypes/lesson.html unclosed [] mismatch []
+prototypes/practice.html unclosed [] mismatch []
+prototypes/course-overview.html unclosed [] mismatch []

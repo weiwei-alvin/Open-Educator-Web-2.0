@@ -1,0 +1,20 @@
+title 逆向設計：從學習成果出發的教學設計 | units 9
+m0 open | 您的教學真的有效嗎？ | steps 5 | min 60 | blocks 40 {'case': 2, 'choice': 12, 'reflection': 11, 'compare': 2, 'text': 9, 'multi': 2, 'scale': 1, 'sort': 1} | jsonchars 38050
+   keys ['id', 'label', 'title', 'summary', 'status', 'closing', 'steps']
+m1 open | 重新思考教學設計的起點 | steps 6 | min 120 | blocks 64 {'text': 16, 'sort': 3, 'compare': 11, 'reflection': 9, 'choice': 17, 'multi': 3, 'method-card': 1, 'glossary': 4} | jsonchars 71812
+   keys ['id', 'label', 'title', 'summary', 'status', 'closing', 'steps']
+m2 open | 學生最終應該學會什麼？ | steps 7 | min 180 | blocks 58 {'text': 28, 'choice': 10, 'reflection': 11, 'multi': 7, 'method-card': 1, 'compare': 1} | jsonchars 37558
+   keys ['id', 'label', 'title', 'summary', 'status', 'steps', 'closing']
+m3 open | 從記得走向理解與遷移 | steps 7 | min 180 | blocks 86 {'text': 49, 'reflection': 18, 'choice': 10, 'multi': 7, 'method-card': 1, 'compare': 1} | jsonchars 59851
+   keys ['id', 'label', 'title', 'summary', 'status', 'steps', 'closing']
+m4 open | 如何證明學生真的學會了？ | steps 7 | min 180 | blocks 86 {'text': 49, 'reflection': 18, 'choice': 10, 'multi': 7, 'method-card': 1, 'compare': 1} | jsonchars 58520
+   keys ['id', 'label', 'title', 'summary', 'status', 'steps', 'closing']
+m5 open | 設計有意義的表現任務 | steps 7 | min 180 | blocks 86 {'text': 49, 'reflection': 18, 'choice': 10, 'multi': 7, 'method-card': 1, 'compare': 1} | jsonchars 60537
+   keys ['id', 'label', 'title', 'summary', 'status', 'steps', 'closing']
+m6 open | 規劃學生如何走向成功 | steps 8 | min 180 | blocks 96 {'text': 55, 'reflection': 20, 'choice': 11, 'multi': 8, 'method-card': 1, 'compare': 1} | jsonchars 66243
+   keys ['id', 'label', 'title', 'summary', 'status', 'steps', 'closing']
+m7 open | 讓整份教案真正對齊 | steps 7 | min 120 | blocks 86 {'text': 49, 'reflection': 18, 'choice': 10, 'multi': 7, 'method-card': 1, 'compare': 1} | jsonchars 56098
+   keys ['id', 'label', 'title', 'summary', 'status', 'steps', 'closing']
+m8 open | 從設計走向真實課堂 | steps 8 | min 240 | blocks 64 {'text': 31, 'choice': 11, 'reflection': 12, 'multi': 8, 'method-card': 1, 'compare': 1} | jsonchars 37118
+   keys ['id', 'label', 'title', 'summary', 'status', 'steps', 'closing']
+TOTAL {'case': 2, 'choice': 101, 'reflection': 135, 'compare': 20, 'text': 335, 'multi': 56, 'scale': 1, 'sort': 4, 'method-card': 8, 'glossary': 4}

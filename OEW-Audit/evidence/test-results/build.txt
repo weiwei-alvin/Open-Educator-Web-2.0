@@ -1,0 +1,178 @@
+
+> open-educator-web@0.1.0 build
+> npm run check:content && npm run build:agent && next build
+
+
+> open-educator-web@0.1.0 check:content
+> node scripts/check-content.ts
+
+content/courses/backward-design.json is valid
+content/courses/teaching-present-perfect.json is valid
+content/stories.json is valid
+
+> open-educator-web@0.1.0 build:agent
+> node agent/build.mjs
+
+Network: oew_micro_course
+Front agent: growth_companion
+Agents: 3
+Toolbox agents for website actions: 1, 1 of them added by this build for names agents list
+  - growth_companion: 795 instruction chars (+0 CRUSE context added by the runtime); tools: [challenge_diagnoser, learning_tutor, website_open_unit]
+  - challenge_diagnoser: 556 instruction chars (+0 CRUSE context added by the runtime); tools: []
+  - learning_tutor: 713 instruction chars (+0 CRUSE context added by the runtime); tools: []
+  - website_open_unit: toolbox agent for the website action open_unit (added)
+Website tools: each agent gets only the toolbox agents in its tools. On this site's page, it gets those the page registers as local-only. Called from another site, it gets none, because no bridge shares actions.
+Bridge: bridge/action-bridge.html (shares no actions)
+OK: wrote these files:
+  - /home/claude/open-educator-web-2.0/public/oew_micro_course.network.json
+  - /home/claude/open-educator-web-2.0/public/agent-mcp.json
+  - /home/claude/open-educator-web-2.0/public/.well-known/nsdeploy.json
+  - /home/claude/open-educator-web-2.0/public/.well-known/nsdeploy-agent.json
+  - /home/claude/open-educator-web-2.0/public/bridge/action-bridge.html
+  - /home/claude/open-educator-web-2.0/public/bridge/agent-manifest.json
+Network: oew_micro_course
+Front agent: growth_companion
+Agents: 3
+Toolbox agents for website actions: 1, 1 of them added by this build for names agents list
+  - growth_companion: 795 instruction chars (+0 CRUSE context added by the runtime); tools: [challenge_diagnoser, learning_tutor, website_open_unit]
+  - challenge_diagnoser: 556 instruction chars (+0 CRUSE context added by the runtime); tools: []
+  - learning_tutor: 713 instruction chars (+0 CRUSE context added by the runtime); tools: []
+  - website_open_unit: toolbox agent for the website action open_unit (added)
+Website tools: each agent gets only the toolbox agents in its tools. On this site's page, it gets those the page registers as local-only. Called from another site, it gets none, because no bridge shares actions.
+Bridge: bridge/action-bridge.html (shares no actions)
+OK: these files are up to date:
+  - /home/claude/open-educator-web-2.0/public/oew_micro_course.network.json
+  - /home/claude/open-educator-web-2.0/public/agent-mcp.json
+  - /home/claude/open-educator-web-2.0/public/.well-known/nsdeploy.json
+  - /home/claude/open-educator-web-2.0/public/.well-known/nsdeploy-agent.json
+  - /home/claude/open-educator-web-2.0/public/bridge/action-bridge.html
+  - /home/claude/open-educator-web-2.0/public/bridge/agent-manifest.json
+
+Network: teacher_ai
+Front agent: teacher_ai
+Agents: 1
+Toolbox agents for website actions: 1, 1 of them added by this build for names agents list
+  - teacher_ai: 989 instruction chars (+0 CRUSE context added by the runtime); tools: [http://localhost:3000/invite/oew_micro_course, website_open_oew_page]
+  - website_open_oew_page: toolbox agent for the website action open_oew_page (added)
+Website tools: each agent gets only the toolbox agents in its tools. On this site's page, it gets those the page registers as local-only. Called from another site, it gets none, because no bridge shares actions.
+Bridge: bridge/action-bridge.html (shares no actions)
+Partner tools: invite_oew_micro_course -> http://localhost:3000/invite/oew_micro_course ("Open Educator Web")
+  Before hosting: http://localhost:3000/invite/oew_micro_course works only on this machine. Put the partner's https network URL in tools and link_labels, and its origin in allowed_peers, then build again. The tool name comes from the URL's path, so change the "How to work" line if the build then warns about it.
+OK: wrote these files:
+  - /home/claude/open-educator-web-2.0/dist/demo-caller/teacher_ai.network.json
+  - /home/claude/open-educator-web-2.0/dist/demo-caller/agent-mcp.json
+  - /home/claude/open-educator-web-2.0/dist/demo-caller/.well-known/nsdeploy.json
+  - /home/claude/open-educator-web-2.0/dist/demo-caller/.well-known/nsdeploy-agent.json
+  - /home/claude/open-educator-web-2.0/dist/demo-caller/bridge/action-bridge.html
+  - /home/claude/open-educator-web-2.0/dist/demo-caller/bridge/agent-manifest.json
+Network: teacher_ai
+Front agent: teacher_ai
+Agents: 1
+Toolbox agents for website actions: 1, 1 of them added by this build for names agents list
+  - teacher_ai: 989 instruction chars (+0 CRUSE context added by the runtime); tools: [http://localhost:3000/invite/oew_micro_course, website_open_oew_page]
+  - website_open_oew_page: toolbox agent for the website action open_oew_page (added)
+Website tools: each agent gets only the toolbox agents in its tools. On this site's page, it gets those the page registers as local-only. Called from another site, it gets none, because no bridge shares actions.
+Bridge: bridge/action-bridge.html (shares no actions)
+Partner tools: invite_oew_micro_course -> http://localhost:3000/invite/oew_micro_course ("Open Educator Web")
+  Before hosting: http://localhost:3000/invite/oew_micro_course works only on this machine. Put the partner's https network URL in tools and link_labels, and its origin in allowed_peers, then build again. The tool name comes from the URL's path, so change the "How to work" line if the build then warns about it.
+OK: these files are up to date:
+  - /home/claude/open-educator-web-2.0/dist/demo-caller/teacher_ai.network.json
+  - /home/claude/open-educator-web-2.0/dist/demo-caller/agent-mcp.json
+  - /home/claude/open-educator-web-2.0/dist/demo-caller/.well-known/nsdeploy.json
+  - /home/claude/open-educator-web-2.0/dist/demo-caller/.well-known/nsdeploy-agent.json
+  - /home/claude/open-educator-web-2.0/dist/demo-caller/bridge/action-bridge.html
+  - /home/claude/open-educator-web-2.0/dist/demo-caller/bridge/agent-manifest.json
+
+▲ Next.js 16.5.3 (Turbopack)
+✓ Running next.config.ts took 72ms
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+- Experiments (use with caution):
+  ⨯ agentUpgrade
+  ✓ globalNotFound
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 4.9s
+  Running TypeScript ...
+  Finished TypeScript in 6.0s ...
+  Collecting page data using 3 workers ...
+  Generating static pages using 3 workers (0/62) ...
+  Generating static pages using 3 workers (15/62) 
+  Generating static pages using 3 workers (30/62) 
+  Generating static pages using 3 workers (46/62) 
+✓ Generating static pages using 3 workers (62/62) in 1584ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /_not-found
+├   /[locale]
+│ ├ ● /zh
+│ └ ● /en
+├   /[locale]/about
+│ ├ ● /zh/about
+│ └ ● /en/about
+├ ƒ /[locale]/academy
+├   /[locale]/academy/backward-design
+│ ├ ● /zh/academy/backward-design
+│ └ ● /en/academy/backward-design
+├   /[locale]/academy/backward-design/[moduleId]
+│ ├ ● /zh/academy/backward-design/m0
+│ ├ ● /zh/academy/backward-design/m1
+│ ├ ● /zh/academy/backward-design/m2
+│ └ ● [+15 more paths]
+├   /[locale]/community
+│ ├ ● /zh/community
+│ └ ● /en/community
+├   /[locale]/courses/[courseId]
+│ ├ ● /zh/courses/teaching-present-perfect
+│ └ ● /en/courses/teaching-present-perfect
+├   /[locale]/courses/[courseId]/[unitId]
+│ ├ ● /zh/courses/teaching-present-perfect/unit-1
+│ ├ ● /zh/courses/teaching-present-perfect/unit-2
+│ ├ ● /zh/courses/teaching-present-perfect/unit-3
+│ └ ● [+3 more paths]
+├   /[locale]/courses/[courseId]/practice
+│ ├ ● /zh/courses/teaching-present-perfect/practice
+│ └ ● /en/courses/teaching-present-perfect/practice
+├   /[locale]/feedback
+│ ├ ● /zh/feedback
+│ └ ● /en/feedback
+├   /[locale]/help
+│ ├ ● /zh/help
+│ └ ● /en/help
+├   /[locale]/library
+│ ├ ● /zh/library
+│ └ ● /en/library
+├   /[locale]/micro-course
+│ ├ ● /zh/micro-course
+│ └ ● /en/micro-course
+├   /[locale]/micro-course/story
+│ ├ ● /zh/micro-course/story
+│ └ ● /en/micro-course/story
+├   /[locale]/pathway
+│ ├ ● /zh/pathway
+│ └ ● /en/pathway
+├   /[locale]/portfolio
+│ ├ ● /zh/portfolio
+│ └ ● /en/portfolio
+├   /[locale]/studio
+│ ├ ● /zh/studio
+│ └ ● /en/studio
+├   /[locale]/studio/[roundId]
+│ ├ ● /zh/studio/round-1
+│ └ ● /en/studio/round-1
+├   /[locale]/studio/[roundId]/report
+│ ├ ● /zh/studio/round-1/report
+│ └ ● /en/studio/round-1/report
+├ ƒ /api/feedback
+└ ○ /icon.svg
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+
+EXIT 0

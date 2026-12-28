@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>對照規準：我的證據配對卡｜原型｜Open Educator Web</title>
+<link rel="stylesheet" href="proto.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<div class="proto-banner">審查原型（不是正式產品）：實作與回饋頁。範例作品為審查者示範撰寫，不是真實教師作品。</div>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="course-overview.html"><span class="brand-mark" aria-hidden="true"></span>Open Educator Web</a>
+    <nav class="nav" aria-label="主要選單">
+      <a href="#">我的學習</a><a href="course-overview.html" aria-current="page">線上學院</a><a href="#">成長檔案</a><a href="#">教學實驗室</a><a href="#">English</a>
+    </nav>
+    <button class="btn menu-btn" type="button" aria-label="打開選單">選單</button>
+  </div>
+</header>
+
+<div class="lesson-layout" style="grid-template-columns:minmax(0,40rem) 17rem">
+  <main id="main" class="content">
+    <p class="crumb"><a href="course-overview.html">逆向設計</a> › M4 › <a href="lesson.html">4.3</a> › 對照規準</p>
+    <h1 style="font-size:var(--lesson-h1)">對照規準：我的證據配對卡</h1>
+    <p class="meta">約 3 分鐘 · 不計分、不排名。每一項貼一句您自己作品裡的話，當作證據。</p>
+
+    <section aria-labelledby="mine">
+      <p class="label" id="mine">您的作品</p>
+      <table class="rubric">
+        <tr><th scope="row">目標</th><td>學生能在週記裡<span class="redline">了解</span>關係代名詞的用法</td></tr>
+        <tr><th scope="row">直接證據</th><td>關係代名詞選擇題 20 題</td></tr>
+        <tr><th scope="row">間接證據</th><td>學生自評</td></tr>
+        <tr><th scope="row">矛盾時補查</th><td>再觀察</td></tr>
+      </table>
+    </section>
+
+    <section aria-labelledby="rub">
+      <p class="label" id="rub">逐項對照</p>
+      <table class="rubric">
+        <thead><tr><th scope="col">規準</th><th scope="col">您的判斷</th><th scope="col">您作品中的證據句</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>① 目標寫成學生可觀察的動作（動詞＋對象＋條件）</td>
+            <td><span class="circle">部分做到</span></td>
+            <td><span class="evidence">「了解關係代名詞的用法」</span><br><span class="meta">「了解」看不到。試試「寫週記時沒有提示也用 who／which 補充說明」。</span></td>
+          </tr>
+          <tr>
+            <td>② 直接證據要求的動作與目標相同</td>
+            <td><span class="circle">還沒做到</span></td>
+            <td><span class="evidence">「選擇題 20 題」</span><br><span class="meta">目標在週記裡寫，證據卻是選。這正是單元一那個班的落差。</span></td>
+          </tr>
+          <tr>
+            <td>③ 寫出矛盾時要補查什麼</td>
+            <td><span class="circle">還沒做到</span></td>
+            <td><span class="evidence">「再觀察」</span><br><span class="meta">寫出要補哪一種直接證據、什麼時候收。</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="meta">這三句提示是依您勾選的判斷事先寫好的，不是 AI 評分。</p>
+    </section>
+
+    <section aria-labelledby="ex">
+      <p class="label" id="ex">對照範例</p>
+      <div class="pair">
+        <article>
+          <h3>合格範例</h3>
+          <p><strong>目標</strong>：學生沒有提示，也能在寫給筆友的信中用現在完成式說經驗。</p>
+          <p><strong>直接</strong>：筆友信原稿。</p>
+          <p><strong>間接</strong>：自評「我會用」。</p>
+          <p><strong>補查</strong>：自評高但信裡沒用時，下週給一題不同主題的短信，不給句型卡，看是否主動使用。</p>
+        </article>
+        <article>
+          <h3>尚未合格範例</h3>
+          <p><strong>目標</strong>：學生<span class="redline">了解</span>現在完成式。<span class="circle">①</span></p>
+          <p><strong>直接</strong>：<span class="redline">選擇題 20 題</span>。<span class="circle">②</span></p>
+          <p><strong>間接</strong>：上課反應。</p>
+          <p><strong>補查</strong>：（沒寫）<span class="circle">③</span></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="studio" aria-labelledby="rev">
+      <p class="label">改一次</p>
+      <h2 id="rev">修改您的配對卡</h2>
+      <div class="field"><label for="g1">目標</label><textarea id="g1">學生能在週記裡了解關係代名詞的用法</textarea></div>
+      <div class="field"><label for="g2">直接證據</label><textarea id="g2">關係代名詞選擇題 20 題</textarea></div>
+      <div class="field"><label for="g3">矛盾時補查</label><textarea id="g3">再觀察</textarea></div>
+      <p style="display:flex;gap:.75rem;flex-wrap:wrap;margin:0">
+        <button class="btn btn-primary" type="button">存成第 2 版</button>
+        <button class="btn" type="button">先存，晚點再改</button>
+      </p>
+      <p class="hint" style="color:var(--ink-pale);font-size:var(--text-label);margin:.75rem 0 0">第 1 版會保留在作品匣，您可以對照兩版的差別。</p>
+    </section>
+
+    <nav class="pager" aria-label="下一步">
+      <a class="btn" href="lesson.html">← 回到 4.3</a>
+      <a class="btn" href="#">4.4 效度與充分性 →</a>
+    </nav>
+  </main>
+
+  <aside class="aside" aria-label="本節產出">
+    <div class="artifact">
+      <h2>本節產出</h2>
+      <ul>
+        <li class="check-ok">四格都寫了</li>
+        <li class="check-ok">三項規準都貼出自己的句子</li>
+        <li class="check-no">修訂一次（選做）</li>
+      </ul>
+      <p class="meta" style="margin-top:.75rem">前兩項完成就算完成本節；規準判斷不影響完成。</p>
+    </div>
+  </aside>
+</div>
+</body>
+</html>

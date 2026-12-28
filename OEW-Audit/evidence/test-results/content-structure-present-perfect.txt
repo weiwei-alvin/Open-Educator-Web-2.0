@@ -1,0 +1,8 @@
+title 如何教現在完成式 | units 3
+unit-1 open | 為什麼教了卻不會用？ | steps 6 | min 0 | blocks 12 {'case': 2, 'choice': 2, 'text': 4, 'compare': 2, 'method-card': 1, 'reflection': 1} | jsonchars 11242
+   keys ['id', 'label', 'title', 'summary', 'status', 'steps', 'closing']
+unit-2 open | 逆向設計三階段 | steps 6 | min 0 | blocks 20 {'text': 8, 'compare': 5, 'choice': 6, 'method-card': 1} | jsonchars 24363
+   keys ['id', 'label', 'title', 'summary', 'status', 'steps', 'closing']
+unit-3 open | 設計您自己的 | steps 1 | min 0 | blocks 1 {'worksheet': 1} | jsonchars 7135
+   keys ['id', 'label', 'title', 'summary', 'status', 'steps', 'closing']
+TOTAL {'case': 2, 'choice': 8, 'text': 12, 'compare': 7, 'method-card': 2, 'reflection': 1, 'worksheet': 1}

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4.3 直接證據與間接證據｜原型｜Open Educator Web</title>
+<link rel="stylesheet" href="proto.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<div class="proto-banner">審查原型（不是正式產品）：使用 OEW 真實課程內容重新編排，對應 OEW-Audit/09-Lesson-Before-After.md</div>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="course-overview.html"><span class="brand-mark" aria-hidden="true"></span>Open Educator Web</a>
+    <nav class="nav" aria-label="主要選單">
+      <a href="#">我的學習</a><a href="course-overview.html" aria-current="page">線上學院</a><a href="#">成長檔案</a><a href="#">教學實驗室</a><a href="#">English</a>
+    </nav>
+    <button class="btn menu-btn" type="button" aria-label="打開選單">選單</button>
+  </div>
+</header>
+
+<div class="lesson-layout">
+  <nav class="toc" aria-label="M4 的課節">
+    <p class="meta">M4 如何證明學生真的學會了？</p>
+    <div class="progress" aria-label="本模組進度 2／7 節"><span style="width:28%"></span></div>
+    <ol>
+      <li><a href="#" class="done">4.1 學習證據的概念</a></li>
+      <li><a href="#" class="done">4.2 診斷、形成與總結</a></li>
+      <li><a href="#" aria-current="step" class="todo">4.3 直接證據與間接證據</a></li>
+      <li><a href="#" class="todo">4.4 效度與充分性</a></li>
+      <li><a href="#" class="todo">4.5 傳統測驗與表現評量</a></li>
+      <li><a href="#" class="todo">4.6 目標與評量配對</a></li>
+      <li><a href="#" class="todo">4.7 多元證據與評量藍圖</a></li>
+    </ol>
+  </nav>
+
+  <main id="main" class="content">
+    <div class="toc-mobile">
+      <label class="meta" for="sec">M4・第 3 節／共 7 節</label>
+      <select id="sec"><option>4.1 學習證據的概念 ✓</option><option>4.2 診斷、形成與總結 ✓</option><option selected>4.3 直接證據與間接證據</option><option>4.4 效度與充分性</option><option>4.5 傳統測驗與表現評量</option><option>4.6 目標與評量配對</option><option>4.7 多元證據與評量藍圖</option></select>
+    </div>
+    <p class="crumb"><a href="course-overview.html">逆向設計</a> › M4 › 4.3</p>
+    <h1 style="font-size:var(--lesson-h1)">4.3 直接證據與間接證據</h1>
+    <p class="meta">約 15 分鐘 · 完成後您能：針對一個目標，判斷一份資料是直接還是間接證據，並為自己的單元配好兩種證據。 <span class="tag">試行草稿，未經專家審查</span></p>
+
+    <section aria-labelledby="s-learn">
+      <p class="label" id="s-learn">學｜先看這個班</p>
+      <div class="case">
+        <p>您在單元一看過這個班：28 位學生，選擇題 24 位答對；15 分鐘自由寫作中，只有 9 位使用現在完成式超過一次，學生嘗試使用的句子只有 32% 用對。</p>
+        <p class="note">示範用彙總資料，不是真實班級紀錄。</p>
+      </div>
+      <p>學期末，您手上有四份資料：</p>
+      <ul class="data">
+        <li><b>A</b><span>自由寫作的原稿</span></li>
+        <li><b>B</b><span>學生自評「我會用現在完成式」的分數</span></li>
+        <li><b>C</b><span>選擇題成績</span></li>
+        <li><b>D</b><span>家長回報「孩子在家有複習」</span></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="s-try">
+      <p class="label" id="s-try">試｜先自己判斷，再打開解析</p>
+
+      <fieldset class="judge" id="jx" data-key="x">
+        <legend>目標 X：學生<strong>認得</strong>現在完成式的正確形式。四份資料各是哪一種證據？</legend>
+        <div class="judge-row"><span>A 寫作原稿</span><span class="seg"><label><input type="radio" name="x-a" value="d"><span>直接</span></label><label><input type="radio" name="x-a" value="i"><span>間接</span></label></span><span class="mark" data-for="x-a" data-answer="d"></span></div>
+        <div class="judge-row"><span>B 自評分數</span><span class="seg"><label><input type="radio" name="x-b" value="d"><span>直接</span></label><label><input type="radio" name="x-b" value="i"><span>間接</span></label></span><span class="mark" data-for="x-b" data-answer="i"></span></div>
+        <div class="judge-row"><span>C 選擇題成績</span><span class="seg"><label><input type="radio" name="x-c" value="d"><span>直接</span></label><label><input type="radio" name="x-c" value="i"><span>間接</span></label></span><span class="mark" data-for="x-c" data-answer="d"></span></div>
+        <div class="judge-row"><span>D 家長回報</span><span class="seg"><label><input type="radio" name="x-d" value="d"><span>直接</span></label><label><input type="radio" name="x-d" value="i"><span>間接</span></label></span><span class="mark" data-for="x-d" data-answer="i"></span></div>
+      </fieldset>
+      <details class="reveal" id="rx" data-locked="true">
+        <summary><span class="btn">參考解析（四項都判斷後打開）</span></summary>
+        <div class="body">
+          <p><strong>C 選擇題是直接證據。</strong>目標就是認得形式，選擇題正好要學生認。</p>
+          <p>A 也是直接證據，但要從原稿找出形式是否正確才看得到「認得」。B 自評、D 家長回報都是間接：學生覺得會、家長看到在複習，都不等於選得對。</p>
+        </div>
+      </details>
+
+      <fieldset class="judge" id="jy" data-key="y">
+        <legend>目標 Y：學生在寫作中<strong>沒有提示也主動並正確使用</strong>現在完成式。同樣四份資料，再判斷一次。</legend>
+        <div class="judge-row"><span>A 寫作原稿</span><span class="seg"><label><input type="radio" name="y-a" value="d"><span>直接</span></label><label><input type="radio" name="y-a" value="i"><span>間接</span></label></span><span class="mark" data-for="y-a" data-answer="d"></span></div>
+        <div class="judge-row"><span>B 自評分數</span><span class="seg"><label><input type="radio" name="y-b" value="d"><span>直接</span></label><label><input type="radio" name="y-b" value="i"><span>間接</span></label></span><span class="mark" data-for="y-b" data-answer="i"></span></div>
+        <div class="judge-row"><span>C 選擇題成績</span><span class="seg"><label><input type="radio" name="y-c" value="d"><span>直接</span></label><label><input type="radio" name="y-c" value="i"><span>間接</span></label></span><span class="mark" data-for="y-c" data-answer="i"></span></div>
+        <div class="judge-row"><span>D 家長回報</span><span class="seg"><label><input type="radio" name="y-d" value="d"><span>直接</span></label><label><input type="radio" name="y-d" value="i"><span>間接</span></label></span><span class="mark" data-for="y-d" data-answer="i"></span></div>
+      </fieldset>
+      <details class="reveal" id="ry" data-locked="true">
+        <summary><span class="btn">參考解析（四項都判斷後打開）</span></summary>
+        <div class="body">
+          <p><strong>C 選擇題這次是間接證據。</strong>選項把正確形式放在學生眼前，寫作時沒有。這就是單元一的落差：24 位答對選擇題，寫作時只有 9 位用超過一次。</p>
+          <p>A 寫作原稿是直接證據，正是目標要的動作。B、D 仍是間接。</p>
+        </div>
+      </details>
+      <p class="compare-note" id="cmp" hidden>您對 C 的兩次判斷：<strong id="c1">—</strong>／<strong id="c2">—</strong>。同一份資料，目標換了，證據的性質就換了。</p>
+    </section>
+
+    <section aria-labelledby="s-read">
+      <p class="label" id="s-read">讀｜三句話</p>
+      <p><strong>直接證據</strong>讓您親眼看到目標要求的那個動作。<strong>間接證據</strong>只讓您推測學習，例如自評、出席、滿意度、他人轉述。判斷永遠相對於目標。</p>
+      <p class="meta">常見錯誤：把自評當達成證明；把「學生做過的作業」都當直接證據——看著句型卡填空，對「無提示使用」是間接的。</p>
+    </section>
+
+    <section class="studio" aria-labelledby="s-do">
+      <p class="label">做｜換成您的單元</p>
+      <h2 id="s-do">我的證據配對卡</h2>
+      <div class="field"><label for="f1">一個學習目標</label><p class="hint">寫學生看得到的動作，加上條件，例如「沒有提示」。</p><textarea id="f1"></textarea></div>
+      <div class="field"><label for="f2">一項直接證據</label><p class="hint">學生要做的動作與提示量，要和目標一樣。</p><textarea id="f2"></textarea></div>
+      <div class="field"><label for="f3">一項間接證據</label><textarea id="f3"></textarea></div>
+      <div class="field"><label for="f4">兩者矛盾時，您補查什麼？</label><textarea id="f4"></textarea></div>
+      <p><a class="btn btn-primary" href="practice.html">寫好了，對照規準</a></p>
+    </section>
+
+    <nav class="pager" aria-label="課節切換">
+      <a class="btn" href="#">← 4.2</a>
+      <a class="btn" href="#">4.4 效度與充分性 →</a>
+    </nav>
+  </main>
+
+  <aside class="aside" aria-label="本節產出">
+    <div class="artifact">
+      <h2>本節產出</h2>
+      <p class="meta">證據配對卡 → 會自動帶進 4.7 評量藍圖</p>
+      <ul>
+        <li class="check-no">四格都寫了</li>
+        <li class="check-no">三項規準都貼出自己的句子</li>
+      </ul>
+      <p class="meta" style="margin-top:.75rem">作答只存在這台裝置，不會送出。</p>
+    </div>
+  </aside>
+</div>
+
+<script>
+// 原型互動：判斷完四項才打開解析；顯示對錯記號；比對兩次對 C 的判斷。
+const label = { d: "直接", i: "間接" };
+function update(key) {
+  const set = document.getElementById("j" + key);
+  const radios = set.querySelectorAll("input:checked");
+  if (radios.length < 4) return;
+  set.querySelectorAll(".mark").forEach((m) => {
+    const picked = set.querySelector(`input[name="${m.dataset.for}"]:checked`);
+    const ok = picked && picked.value === m.dataset.answer;
+    m.textContent = ok ? "✓ 與解析一致" : "○ 再看解析";
+    m.className = "mark " + (ok ? "ok" : "no");
+  });
+  const rev = document.getElementById("r" + key);
+  rev.dataset.locked = "false";
+  rev.querySelector(".btn").textContent = "參考解析";
+  const c1 = document.querySelector('input[name="x-c"]:checked');
+  const c2 = document.querySelector('input[name="y-c"]:checked');
+  if (c1 && c2) {
+    document.getElementById("c1").textContent = label[c1.value];
+    document.getElementById("c2").textContent = label[c2.value];
+    document.getElementById("cmp").hidden = false;
+  }
+}
+["x", "y"].forEach((k) => document.getElementById("j" + k).addEventListener("change", () => update(k)));
+</script>
+</body>
+</html>
