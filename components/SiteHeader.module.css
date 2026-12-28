@@ -12,6 +12,11 @@
   font-family: var(--font-latin);
   font-size: 1.25rem;
   font-weight: 600;
+  gap: var(--space-2);
+}
+.logo { width: 32px; height: 32px; flex: 0 0 auto; }
+@media (min-width: 62rem) {
+  .logo { width: 40px; height: 40px; }
 }
 .inner a {
   display: inline-flex;

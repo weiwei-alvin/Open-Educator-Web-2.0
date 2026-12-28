@@ -36,6 +36,8 @@ export function SiteHeader({ locale, messages, rounds }: Props) {
     <header className={styles.header}>
       <div className={styles.inner}>
         <Link href={`/${locale}`} className={styles.brand} translate="no">
+          {/* eslint-disable-next-line @next/next/no-img-element -- static brand mark from the icon pack */}
+          <img src="/logo/oew.svg" width={40} height={40} alt="" className={styles.logo} />
           {messages.siteName}
         </Link>
         <Link
