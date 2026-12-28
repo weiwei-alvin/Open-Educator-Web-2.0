@@ -1,4 +1,5 @@
-// 用 workerd 跑真正的 Worker，上游是假的 Ollama。
+// TODO（2026-12-28 改 Workers AI 後）：env.AI 無法用假上游替代，本檔待改用
+// wrangler dev --remote 或 mock AI binding 後重跑；目前未驗證。
 import assert from "node:assert/strict";
 import { SCHEMA_LINE, checkHypotheses } from "../shared/hypotheses.js";
 import { FAKE_KEY, seen, startFakeOllama } from "./fake-ollama.mjs";
@@ -26,10 +27,10 @@ const base = { key: FAKE_KEY, upstream: "http://127.0.0.1:8899/v1", origins: [OR
 
 const workers = await Promise.all([
   runWorker(base),
-  runWorker({ ...base, vars: { LIMIT_MONTH_USD: "0.1" } }),
+  runWorker({ ...base, vars: { LIMIT_REQUESTS_DAY: "2" } }),
   runWorker({ ...base, vars: { DEFAULT_MODE_ENABLED: "false" } }),
-  runWorker({ ...base, vars: { LIMIT_DAY_USD: "0" } }),
-  runWorker({ ...base, vars: { LIMIT_HOUR_USD: "0" } }),
+  runWorker({ ...base, vars: { LIMIT_REQUESTS_DAY: "0" } }),
+  runWorker({ ...base, vars: { LIMIT_REQUESTS_HOUR: "0" } }),
   runWorker(base),
 ]);
 const [main, month, off, day, hour, ipOnly] = workers;

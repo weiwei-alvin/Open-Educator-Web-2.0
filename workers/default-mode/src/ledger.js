@@ -1,5 +1,5 @@
-// 帳本：先用最壞情況預扣，拿到實際用量再改成實際金額。這樣並行請求也不會衝過上限。
-// 只存金額、雜湊後的 IP 與 session 代號，不存任何對話內容。
+// 免費額度保護帳本：每次上游呼叫先預扣 1 次請求，失敗明確未產生內容才退回。
+// 並行請求也衝不過每日／每小時／session 上限。只存次數、雜湊 IP 與 session 代號，不存對話。
 const TAIPEI_MS = 8 * 3600 * 1000;
 
 export function periods(now) {
@@ -10,7 +10,7 @@ export function periods(now) {
 function resetAt(reason, now) {
   const t = new Date(now + TAIPEI_MS);
   const [y, m, d, h] = [t.getUTCFullYear(), t.getUTCMonth(), t.getUTCDate(), t.getUTCHours()];
-  const at = { budget_month: Date.UTC(y, m + 1, 1), budget_day: Date.UTC(y, m, d + 1),
+  const at = { budget_day: Date.UTC(y, m, d + 1),
     budget_hour: Date.UTC(y, m, d, h + 1), ip_sessions: Date.UTC(y, m, d + 1) }[reason];
   return at === undefined ? null : new Date(at - TAIPEI_MS).toISOString();
 }
@@ -36,7 +36,7 @@ export class Ledger {
 
   budgetReason(limits, now, extra) {
     const p = periods(now);
-    for (const unit of ["month", "day", "hour"]) {
+    for (const unit of ["day", "hour"]) {
       const total = this.spent(p[unit]) + extra;
       if (extra ? total > limits[unit] : total >= limits[unit]) return `budget_${unit}`;
     }
@@ -64,28 +64,28 @@ export class Ledger {
         this.sweep(now);
         this.sql("INSERT INTO sessions (id, ip, day, nano) VALUES (?, ?, ?, ?)", session, ip, p.day, nano);
       }
-      for (const unit of ["month", "day", "hour"]) this.add(p[unit], nano);
+      for (const unit of ["day", "hour"]) this.add(p[unit], nano);
       this.sql("INSERT INTO holds (id, session, nano, month, day, hour) VALUES (?, ?, ?, ?, ?, ?)", id, session, nano, p.month, p.day, p.hour);
       return { ok: true };
     });
   }
 
-  // nano 為 null：不知道實際用量（例如中途斷線），保留預扣金額。回傳這次新跨過的警示門檻。
+  // nano 為 null：不知道有沒有產生內容（例如中途斷線），保留預扣次數。回傳新跨過的警示門檻。
   settle({ id, nano, limits, now }) {
     return this.transaction(() => {
       const hold = this.sql("SELECT * FROM holds WHERE id = ?", id)[0];
       if (!hold) return [];
       this.sql("DELETE FROM holds WHERE id = ?", id);
       if (nano !== null) {
-        for (const unit of ["month", "day", "hour"]) this.add(hold[unit], nano - hold.nano);
+        for (const unit of ["day", "hour"]) this.add(hold[unit], nano - hold.nano);
         this.sql("UPDATE sessions SET nano = nano + ? WHERE id = ?", nano - hold.nano, hold.session);
       }
       const crossed = [];
       for (const level of [50, 80]) {
-        if (this.spent(hold.month) * 100 < limits.month * level) continue;
-        if (this.sql("SELECT 1 AS x FROM alerts WHERE month = ? AND level = ?", hold.month, level).length) continue;
-        this.sql("INSERT INTO alerts (month, level, at) VALUES (?, ?, ?)", hold.month, level, new Date(now).toISOString());
-        crossed.push({ level, month: hold.month, spentUsd: this.spent(hold.month) / 1e9 });
+        if (this.spent(hold.day) * 100 < limits.day * level) continue;
+        if (this.sql("SELECT 1 AS x FROM alerts WHERE month = ? AND level = ?", hold.day, level).length) continue;
+        this.sql("INSERT INTO alerts (month, level, at) VALUES (?, ?, ?)", hold.day, level, new Date(now).toISOString());
+        crossed.push({ level, day: hold.day, requests: this.spent(hold.day) });
       }
       return crossed;
     });

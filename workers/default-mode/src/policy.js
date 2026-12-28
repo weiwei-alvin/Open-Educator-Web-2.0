@@ -1,53 +1,38 @@
-// 預設模式的硬規則。環境變數只能把上限調低，不能調高。
+// 預設模式的硬規則（2026-12-28 改 Cloudflare Workers AI 免費額度）。
+// 免費額度以每日 neurons 計，無法逐次精算，所以用「每日請求上限」保護：
+// 上限寫死、環境變數只能調低。超限就降固定規則模式並明說，不產生費用。
 export const HARD = {
-  monthUsd: 20,
-  dayUsd: 3,
-  hourUsd: 1,
-  sessionUsd: 0.05,
+  requestsPerDay: 200,
+  requestsPerHour: 60,
+  requestsPerSession: 30,
   sessionsPerIpPerDay: 10,
 };
 
-// 單次輸出上限（含思考 token），寫死。
+// 單次輸出上限，寫死。
 export const MAX_OUTPUT_TOKENS = 1500;
 export const MAX_BODY_BYTES = 64 * 1024;
 
-// 每 1 token 的價格，單位 nano-USD（US$1 = 1e9）。US$0.15／百萬 token = 150。
-// 來源：https://ollama.com/pricing（2026-12-25 的頁面快取）。一律用尖峰價，寧可高估。
-// 名稱要含版本：不鎖版本，模型可能自己換掉。reasoningEffort "none" 是關閉思考。
+// 實際呼叫的 Workers AI 模型。選 Llama 3.3 70B：官方文件確認支援 function calling
+// 與 JSON mode（agent 委派與假設 schema 都需要）；Qwen2.5-Coder 是程式專用、
+// 未列 function calling，中文雖好但工具呼叫不可靠。
+export const AI_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
+
+// 客戶端（network 定義）送來的模型名。舊名保留相容已部署的 network，
+// 一律映射到 AI_MODEL；回應的 model 欄位照客戶端送來的名字回。
 export const MODELS = {
-  "deepseek-v4.1-flash:1017": { input: 300, cached: 6, output: 1200, reasoningEffort: "none" },
+  [AI_MODEL]: {},
+  "deepseek-v4.1-flash:1017": {},
 };
-
-export const NANO = 1e9;
-
-// 2026-12-26 用實際帳單對照：帳單比 token 單價多，平均每次呼叫約 US$0.000005，像是逐次進位到 US$0.00001。
-// 每次呼叫多算 US$0.00001，寧可高估。
-export const PER_CALL = 10_000;
 
 export function limitsFrom(env = {}) {
   const lower = (value, hard) => {
     const n = Number(value);
-    return value !== undefined && value !== "" && Number.isFinite(n) && n >= 0 ? Math.min(n, hard) : hard;
+    return value !== undefined && value !== "" && Number.isFinite(n) && n >= 0 ? Math.min(Math.floor(n), hard) : hard;
   };
   return {
-    month: Math.floor(lower(env.LIMIT_MONTH_USD, HARD.monthUsd) * NANO),
-    day: Math.floor(lower(env.LIMIT_DAY_USD, HARD.dayUsd) * NANO),
-    hour: Math.floor(lower(env.LIMIT_HOUR_USD, HARD.hourUsd) * NANO),
-    session: Math.floor(lower(env.LIMIT_SESSION_USD, HARD.sessionUsd) * NANO),
+    day: lower(env.LIMIT_REQUESTS_DAY, HARD.requestsPerDay),
+    hour: lower(env.LIMIT_REQUESTS_HOUR, HARD.requestsPerHour),
+    session: lower(env.LIMIT_REQUESTS_SESSION, HARD.requestsPerSession),
     sessionsPerIpPerDay: lower(env.LIMIT_IP_SESSIONS, HARD.sessionsPerIpPerDay),
   };
-}
-
-// 最壞情況：每個 UTF-8 byte 都算一個 token，加上對話模板的固定開銷，輸出用滿上限。
-export function worstCaseCost(model, inputBytes) {
-  const p = MODELS[model];
-  return (inputBytes + 1000) * p.input + MAX_OUTPUT_TOKENS * p.output + PER_CALL;
-}
-
-export function actualCost(model, usage) {
-  const p = MODELS[model];
-  const count = (v) => (Number.isFinite(v) && v >= 0 ? v : 0);
-  const prompt = count(usage.prompt_tokens);
-  const cached = Math.min(prompt, count(usage.prompt_tokens_details?.cached_tokens));
-  return (prompt - cached) * p.input + cached * p.cached + count(usage.completion_tokens) * p.output + PER_CALL;
 }

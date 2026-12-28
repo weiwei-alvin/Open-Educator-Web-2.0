@@ -1,14 +1,14 @@
 // OEW 預設模式：老師與評審不用貼金鑰。與 BYOK proxy 是不同的 Worker，不收訪客金鑰。
-// 不記錄對話內容、金鑰與 IP。唯一的紀錄是月額度跨過 50%、80%。
+// 模型來源：Cloudflare Workers AI 免費額度（env.AI binding，不用金鑰）。
+// 不記錄對話內容與 IP。唯一的紀錄是每日請求跨過上限的 50%、80%。
 import { DurableObject } from "cloudflare:workers";
 import { Ledger, periods } from "./ledger.js";
 import { JSON_SCHEMA, SCHEMA_LINE, checkHypotheses, scriptedHypotheses } from "../../../agent/shared/hypotheses.js";
-import { MAX_BODY_BYTES, MAX_OUTPUT_TOKENS, MODELS, actualCost, limitsFrom, worstCaseCost } from "./policy.js";
+import { AI_MODEL, MAX_BODY_BYTES, MAX_OUTPUT_TOKENS, MODELS, limitsFrom } from "./policy.js";
 
 const MESSAGES = {
-  budget_month: "這個月的 AI 額度已經用完，下個月自動恢復。目前改用固定規則模式，不是 AI。 / This month's AI budget is used up. It resets next month. Now in scripted mode, not AI.",
-  budget_day: "今天的 AI 額度已經用完，明天自動恢復。目前改用固定規則模式，不是 AI。 / Today's AI budget is used up. It resets tomorrow. Now in scripted mode, not AI.",
-  budget_hour: "這個小時的 AI 額度已經用完，下個整點自動恢復。目前改用固定規則模式，不是 AI。 / This hour's AI budget is used up. It resets on the hour. Now in scripted mode, not AI.",
+  budget_day: "今天的免費 AI 額度已經用完，明天自動恢復。目前改用固定規則模式，不是 AI。 / Today's free AI quota is used up. It resets tomorrow. Now in scripted mode, not AI.",
+  budget_hour: "這個小時的免費 AI 額度已經用完，下個整點自動恢復。目前改用固定規則模式，不是 AI。 / This hour's AI budget is used up. It resets on the hour. Now in scripted mode, not AI.",
   session_cost: "這次對話已達 AI 使用上限。目前改用固定規則模式，不是 AI。 / This session reached its AI limit. Now in scripted mode, not AI.",
   ip_sessions: "這個網路今天的 AI 使用次數已滿，明天自動恢復。目前改用固定規則模式，不是 AI。 / This network reached today's AI limit. Now in scripted mode, not AI.",
   model_unavailable: "AI 模型暫時無法使用。目前改用固定規則模式，不是 AI。 / The AI model is unavailable. Now in scripted mode, not AI.",
@@ -97,40 +97,8 @@ function cleanBody(input) {
     messages,
     ...(Array.isArray(input.tools) && input.tools.length ? { tools: input.tools, tool_choice: "auto" } : {}),
     ...(input.response_format ? { response_format: input.response_format } : {}),
-    stream: true,
-    stream_options: { include_usage: true },
     max_tokens: MAX_OUTPUT_TOKENS,
-    max_completion_tokens: MAX_OUTPUT_TOKENS, // Ollama 文件：這個欄位把思考 token 也算進去，且優先於 max_tokens
-    reasoning_effort: MODELS[input.model].reasoningEffort,
   };
-}
-
-// 邊轉送邊找用量。老師中途關頁時 write 會失敗，就取消上游並保留預扣金額。
-async function relay(upstream, writable) {
-  const reader = upstream.getReader();
-  const writer = writable.getWriter();
-  const decoder = new TextDecoder();
-  let buffer = "";
-  let usage = null;
-  try {
-    for (;;) {
-      const { value, done } = await reader.read();
-      if (done) break;
-      buffer += decoder.decode(value, { stream: true });
-      const lines = buffer.split("\n");
-      buffer = lines.pop();
-      for (const line of lines) {
-        if (!line.startsWith("data:") || !line.includes('"usage"')) continue;
-        try { usage = JSON.parse(line.slice(5)).usage || usage; } catch { /* 不完整的行 */ }
-      }
-      await writer.write(value);
-    }
-    await writer.close();
-  } catch {
-    await reader.cancel().catch(() => {});
-    await writer.abort().catch(() => {});
-  }
-  return usage;
 }
 
 async function chat(request, env, ctx, cors) {
@@ -144,7 +112,7 @@ async function chat(request, env, ctx, cors) {
   let body = null;
   try { body = cleanBody(JSON.parse(new TextDecoder().decode(raw))); } catch { /* 下一行拒絕 */ }
   if (!body) return refuse(400, "invalid_request", cors);
-  if (env.DEFAULT_MODE_ENABLED !== "true" || !env.OLLAMA_API_KEY || !env.IP_HASH_SECRET) return refuse(503, "model_unavailable", cors);
+  if (env.DEFAULT_MODE_ENABLED !== "true" || !env.AI || !env.IP_HASH_SECRET) return refuse(503, "model_unavailable", cors);
 
   const call = {
     env,
@@ -156,63 +124,55 @@ async function chat(request, env, ctx, cors) {
 
   const first = await callModel(body, call);
   if (first.refused) return refuse(first.status, first.refused, cors, first.resetsAt);
-  const { readable, writable } = new TransformStream();
-  ctx.waitUntil(relay(first.upstream.body, writable).then(first.settle));
-  return new Response(readable, { headers: { ...stream, "X-OEW-Mode": "agent" } });
+  return new Response(sse(body.model, first), { headers: { ...stream, "X-OEW-Mode": "agent" } });
 }
 
-// 每一次上游呼叫都先預扣，包括格式不符時的重試。
+// 每一次上游呼叫都先預扣 1 次請求，包括格式不符時的重試。
+// Workers AI 非串流呼叫，回應再包成 OpenAI 相容 SSE，客戶端格式不變。
 async function callModel(body, { env, session, ip }) {
-  const payload = JSON.stringify(body);
   const id = crypto.randomUUID();
   const ledger = ledgerOf(env);
-  const held = await ledger.reserve({ id, session, ip, nano: worstCaseCost(body.model, new TextEncoder().encode(payload).byteLength) });
+  const held = await ledger.reserve({ id, session, ip, nano: 1 });
   if (!held.ok) return { refused: held.reason, status: 429, resetsAt: held.resetsAt };
-  const unavailable = { refused: "model_unavailable", status: 503 };
-  let upstream;
+  let result;
   try {
-    upstream = await fetch(`${env.OLLAMA_BASE_URL}/chat/completions`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", Authorization: `Bearer ${env.OLLAMA_API_KEY}` },
-      body: payload,
-      redirect: "manual",
+    result = await env.AI.run(AI_MODEL, {
+      messages: body.messages,
+      max_tokens: MAX_OUTPUT_TOKENS,
+      ...(body.tools ? { tools: body.tools } : {}),
+      ...(body.response_format ? { response_format: body.response_format } : {}),
     });
   } catch {
-    await ledger.settle(id, null); // 不知道有沒有開始計費，保留預扣
-    return unavailable;
+    await ledger.settle(id, null); // 不知道有沒有消耗額度，保留預扣
+    return { refused: "model_unavailable", status: 503 };
   }
-  if (!upstream.ok || !upstream.body) {
-    await upstream.body?.cancel();
-    await ledger.settle(id, 0); // 上游明確拒絕，沒有產生內容
-    return unavailable;
-  }
-  return { upstream, settle: (usage) => ledger.settle(id, usage ? actualCost(body.model, usage) : null) };
+  await ledger.settle(id, 1);
+  const text = typeof result?.response === "string" ? result.response
+    : result?.response ? JSON.stringify(result.response)
+    : result?.choices?.[0]?.message?.content || "";
+  const toolCalls = result?.tool_calls || result?.choices?.[0]?.message?.tool_calls || null;
+  if (!text && !toolCalls?.length) return { refused: "model_unavailable", status: 503 };
+  return { text, toolCalls };
+}
+
+// OpenAI 相容 SSE：文字或 tool_calls 一次送出，再送 finish 與 [DONE]。
+function sse(model, { text, toolCalls }) {
+  const event = (data) => `data: ${JSON.stringify({ id: "oew", object: "chat.completion.chunk", model, ...data })}\n\n`;
+  const delta = toolCalls?.length
+    ? { role: "assistant", content: text || null, tool_calls: toolCalls.map((t, i) => ({
+        index: i, id: t.id || `call_${i}`, type: "function",
+        function: { name: t.name || t.function?.name || "",
+          arguments: typeof (t.arguments ?? t.function?.arguments) === "string"
+            ? (t.arguments ?? t.function.arguments)
+            : JSON.stringify(t.arguments ?? t.function?.arguments ?? {}) },
+      })) }
+    : { role: "assistant", content: text };
+  return event({ choices: [{ index: 0, delta }] })
+    + event({ choices: [{ index: 0, delta: {}, finish_reason: toolCalls?.length ? "tool_calls" : "stop" }] })
+    + "data: [DONE]\n\n";
 }
 
 const needsSchema = (body) => !body.tools && body.messages.some((m) => m.role === "system" && m.content.split("\n").some((line) => line.trim() === SCHEMA_LINE));
-
-// 讀完整個上游串流，回傳文字與用量。中途斷線時 usage 是 null，保留預扣。
-async function readAll(upstream) {
-  let text = "";
-  let usage = null;
-  let buffer = "";
-  try {
-    for await (const chunk of upstream.body.pipeThrough(new TextDecoderStream())) {
-      buffer += chunk;
-      const lines = buffer.split("\n");
-      buffer = lines.pop();
-      for (const line of lines) {
-        if (!line.startsWith("data:") || line.includes("[DONE]")) continue;
-        try {
-          const event = JSON.parse(line.slice(5));
-          text += event.choices?.[0]?.delta?.content || "";
-          usage = event.usage || usage;
-        } catch { /* 不完整的行 */ }
-      }
-    }
-  } catch { return { text, usage: null }; }
-  return { text, usage };
-}
 
 // 診斷員的假設：檢查格式，不符就帶著錯誤重試一次，再不符就改用固定規則版本並明說。
 async function structured(body, call, cors, stream) {
@@ -224,8 +184,7 @@ async function structured(body, call, cors, stream) {
       if (attempt === 0) return refuse(result.status, result.refused, cors, result.resetsAt);
       break;
     }
-    const { text, usage } = await readAll(result.upstream);
-    await result.settle(usage);
+    const { text } = result;
     const checked = checkHypotheses(text);
     value = checked.value;
     request.messages = [...body.messages, { role: "assistant", content: text.slice(0, 4000) },

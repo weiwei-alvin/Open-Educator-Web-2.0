@@ -10,13 +10,13 @@ const ROOT = path.dirname(fileURLToPath(import.meta.url));
 
 const freePort = () => new Promise((r) => { const s = net.createServer().listen(0, "127.0.0.1", () => { const { port } = s.address(); s.close(() => r(port)); }); });
 
-export async function runWorker({ port, key, upstream, origins, vars = {} }) {
+export async function runWorker({ port, origins, vars = {} }) {
   port ||= await freePort();
   const inspector = await freePort();
   const dir = mkdtempSync(path.join(tmpdir(), "oew-worker-"));
   const envFile = path.join(dir, "secrets.env");
-  writeFileSync(envFile, `OLLAMA_API_KEY=${key}\nIP_HASH_SECRET=${crypto.randomUUID()}\n`, { mode: 0o600 });
-  const all = { OLLAMA_BASE_URL: upstream, ALLOWED_ORIGINS: origins.join(","), DEFAULT_MODE_ENABLED: "true", ...vars };
+  writeFileSync(envFile, `IP_HASH_SECRET=${crypto.randomUUID()}\n`, { mode: 0o600 });
+  const all = { ALLOWED_ORIGINS: origins.join(","), DEFAULT_MODE_ENABLED: "true", ...vars };
   const args = ["wrangler", "dev", "-c", path.join(ROOT, "../../workers/default-mode/wrangler.jsonc"), "--port", String(port), "--ip", "127.0.0.1", "--inspector-port", String(inspector),
     "--persist-to", path.join(dir, "state"), "--env-file", envFile, "--show-interactive-dev-session=false",
     ...Object.entries(all).flatMap(([k, v]) => ["--var", `${k}:${v}`])];

@@ -8,7 +8,7 @@
             "My students pass grammar quizzes but never use the present perfect when they write."
         ]
     },
-    "llm_config": { "model_name": "deepseek-v4.1-flash:1017" },
+    "llm_config": { "model_name": "@cf/meta/llama-3.3-70b-instruct-fp8-fast" },
     "max_steps": 6,
     "commondefs": {
         "replacement_strings": {

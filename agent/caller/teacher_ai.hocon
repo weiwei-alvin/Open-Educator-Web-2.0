@@ -5,7 +5,7 @@
         "description": "示範用的老師助理：頁面先用固定問題問清證據，經老師同意後邀請 OEW 一次。Demo teacher assistant.",
         "sample_queries": ["take 和 cost 我教了三次，學生還是用錯。"]
     },
-    "llm_config": { "model_name": "deepseek-v4.1-flash:1017" },
+    "llm_config": { "model_name": "@cf/meta/llama-3.3-70b-instruct-fp8-fast" },
     "max_steps": 6,
     "link_labels": { "OEW_INVITE": "Open Educator Web" },
     "tools": [

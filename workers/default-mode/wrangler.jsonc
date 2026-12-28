@@ -3,14 +3,15 @@
   "name": "oew-default-mode",
   "main": "src/index.js",
   "compatibility_date": "2026-12-01",
+  "ai": { "binding": "AI" },
   "durable_objects": { "bindings": [{ "name": "LEDGER", "class_name": "BudgetLedger" }] },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["BudgetLedger"] }],
   // 只留程式主動寫的紀錄（50%、80% 警示），關掉每次請求的紀錄。
   "observability": { "enabled": true, "logs": { "invocation_logs": false } },
   "vars": {
     "DEFAULT_MODE_ENABLED": "true",
-    "OLLAMA_BASE_URL": "https://ollama.com/v1",
     "ALLOWED_ORIGINS": ""
   }
-  // 金鑰用 `wrangler secret put` 設定：OLLAMA_API_KEY、IP_HASH_SECRET（隨機長字串）
+  // 模型用 Workers AI 免費額度（ai binding，不用金鑰）。
+  // 唯一 secret：IP_HASH_SECRET（隨機長字串，wrangler secret put 設定）
 }
