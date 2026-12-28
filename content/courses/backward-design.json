@@ -7,8 +7,8 @@
     "en": "Backward Design: Planning for Understanding and Transfer"
   },
   "intro": {
-    "zh": "24 小時完整課程已開放的模組：診斷、起點、成果、證據與表現任務。試行草稿，未經專家審查。",
-    "en": "Open modules of the 24-hour course: diagnosis, starting point, results, evidence and performance tasks. Draft pilot, not reviewed by experts."
+    "zh": "24 小時完整課程九個模組全數開放：診斷、起點、成果、理解遷移、證據、表現任務、學習經驗、對齊與實踐修正。試行草稿，未經專家審查。",
+    "en": "All nine modules of the 24-hour course are open: diagnosis, starting point, results, understanding and transfer, evidence, performance tasks, learning experiences, alignment and classroom revision. Draft pilot, not reviewed by experts."
   },
   "units": [
     {
@@ -1580,6 +1580,546 @@
       }
     },
     {
+      "id": "m3",
+      "label": {
+        "zh": "模組 M3",
+        "en": "Module M3"
+      },
+      "title": {
+        "zh": "從記得走向理解與遷移",
+        "en": "From remembering to understanding and transfer"
+      },
+      "summary": {
+        "zh": "約 3 小時。完成後您能：寫出核心理解與核心問題、訂出長期遷移目標、預判學生迷思。產出是期末任務「長期遷移目標」與「核心理解與核心問題」，合併 M2 成果表即完整第一階段設計表，存在這台裝置。",
+        "en": "About 3 hours. Afterwards you can write enduring understandings and essential questions, set long-term transfer goals, and anticipate student misconceptions. The output is the final-task pieces “long-term transfer goals” and “enduring understandings and essential questions”; with the M2 results table it forms the full stage-one design table, kept on this device."
+      },
+      "status": "open",
+      "steps": [
+        {
+          "id": "scene",
+          "title": {
+            "zh": "情境：記得，卻帶不走",
+            "en": "Scenario: remembered, but not carried away"
+          },
+          "minutes": 15,
+          "blocks": [
+            {
+              "id": "scene-text",
+              "type": "text",
+              "body": {
+                "zh": "現在完成式那一課，選擇題 24/28 答對，自由寫作卻只有 9/28 嘗試、正確使用率 32%。（示範彙總資料）學生記得規則，卻沒有帶走「依表達目的選擇時態」這個理解。離開教室後還能用的，才是這一模組要設計的東西。",
+                "en": "In the present-perfect lesson, 24/28 answered multiple choice correctly, yet only 9/28 tried it in free writing, with 32% accurate use. (Illustrative aggregate data.) Students remembered the rule but did not carry away the understanding “choose tense by communicative purpose”. What still works after leaving the classroom is what this module designs."
+              }
+            },
+            {
+              "id": "scene-judge",
+              "type": "choice",
+              "prompt": {
+                "zh": "學生離開教室三個月後，您最希望他還留下什麼？",
+                "en": "Three months after leaving your classroom, what do you most want students to keep?"
+              },
+              "options": [
+                {
+                  "id": "rule",
+                  "label": {
+                    "zh": "文法規則的定義",
+                    "en": "The definition of the grammar rule"
+                  },
+                  "feedback": {
+                    "zh": "定義最容易忘，也最難直接用。",
+                    "en": "Definitions are forgotten fastest and hardest to use directly."
+                  }
+                },
+                {
+                  "id": "judgement",
+                  "label": {
+                    "zh": "依目的做選擇的判斷",
+                    "en": "Judgement to choose by purpose"
+                  },
+                  "feedback": {
+                    "zh": "這就是遷移：新情境裡還能自己判斷。",
+                    "en": "That is transfer: judging for oneself in new situations."
+                  }
+                },
+                {
+                  "id": "vocab",
+                  "label": {
+                    "zh": "這一課的單字表",
+                    "en": "This lesson's word list"
+                  },
+                  "feedback": {
+                    "zh": "單字有用，但沒有理解串連，留不久。",
+                    "en": "Words help, but without understanding to connect them they fade."
+                  }
+                },
+                {
+                  "id": "score",
+                  "label": {
+                    "zh": "段考分數",
+                    "en": "The exam score"
+                  },
+                  "feedback": {
+                    "zh": "分數是結果，不是帶得走的能力。",
+                    "en": "A score is a result, not a portable ability."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "diagnose",
+          "title": {
+            "zh": "診斷：記得、理解、遷移",
+            "en": "Diagnosis: remembering, understanding, transfer"
+          },
+          "minutes": 20,
+          "blocks": [
+            {
+              "id": "diagnose-text",
+              "type": "text",
+              "body": {
+                "zh": "記得是能複述，理解是能說明為什麼並舉新例子，遷移是能在沒教過的情境自己運用。三者都要，但設計順序相反：先想遷移，再決定理解，最後才安排記憶。只設計到記得，學生就會出現案例裡的落差。",
+                "en": "Remembering is reciting; understanding is explaining why and giving new examples; transfer is using it independently in untaught situations. All three matter, but design runs in reverse: transfer first, then understanding, then memory. Designing only for memory produces the gap in the case."
+              }
+            },
+            {
+              "id": "diagnose-check",
+              "type": "choice",
+              "prompt": {
+                "zh": "哪一個是遷移的證據？",
+                "en": "Which is evidence of transfer?"
+              },
+              "options": [
+                {
+                  "id": "recite",
+                  "label": {
+                    "zh": "背出現在完成式的公式",
+                    "en": "Reciting the present-perfect formula"
+                  },
+                  "feedback": {
+                    "zh": "這是記得。",
+                    "en": "That is remembering."
+                  }
+                },
+                {
+                  "id": "explain",
+                  "label": {
+                    "zh": "說明為什麼經驗不用過去式",
+                    "en": "Explaining why experience does not take the past simple"
+                  },
+                  "feedback": {
+                    "zh": "這是理解，還沒到新情境運用。",
+                    "en": "That is understanding, not yet use in a new situation."
+                  }
+                },
+                {
+                  "id": "new",
+                  "label": {
+                    "zh": "寫信給外國筆友時自己選對時態",
+                    "en": "Choosing the right tense unprompted in a letter to a pen pal"
+                  },
+                  "feedback": {
+                    "zh": "對。沒教過的情境，自己判斷並運用。",
+                    "en": "Yes. An untaught situation, judged and used independently."
+                  }
+                },
+                {
+                  "id": "quiz",
+                  "label": {
+                    "zh": "選擇題再對一次",
+                    "en": "Getting the multiple choice right again"
+                  },
+                  "feedback": {
+                    "zh": "認得規則，不證明帶得走。",
+                    "en": "Recognising the rule does not prove portability."
+                  }
+                }
+              ],
+              "answer": "new",
+              "concept": {
+                "zh": "記得、理解、遷移之分",
+                "en": "Remembering, understanding and transfer"
+              },
+              "hint": {
+                "zh": "看情境是不是沒教過、判斷是不是學生自己做的。",
+                "en": "Ask whether the situation is untaught and the judgement is the student's own."
+              },
+              "explanation": {
+                "zh": "遷移的關鍵是新情境加獨立判斷。課堂上做對教過的題目，只能證明記得與理解。",
+                "en": "Transfer needs a new situation plus independent judgement. Correct answers to taught items only prove remembering and understanding."
+              }
+            }
+          ]
+        },
+        {
+          "id": "concept",
+          "title": {
+            "zh": "概念：核心理解、核心問題、遷移目標",
+            "en": "Concept: enduring understandings, essential questions, transfer goals"
+          },
+          "minutes": 25,
+          "blocks": [
+            {
+              "id": "concept-text",
+              "type": "text",
+              "body": {
+                "zh": "核心理解是一句完整的陳述，說清這個單元真正要懂的是什麼，例如「時態是表達目的的選擇，不是時間的標籤」。核心問題是開放的、值得反覆想的問題，例如「我怎麼知道學生真的學會了」。遷移目標寫學生離開課堂後能獨立做到什麼。理解可以從六個面向檢查：說明、詮釋、應用、觀點、同理、自我認識，不必全用，挑最貼近目標的。",
+                "en": "An enduring understanding is a complete statement of what the unit is really about, such as “tense is a choice of communicative purpose, not a time label”. An essential question is open and worth revisiting, such as “how do I know students have really learned”. A transfer goal states what students can do independently after the unit. Understanding can be checked through six facets — explain, interpret, apply, perspective, empathy, self-knowledge; use the ones closest to your goal, not all of them."
+              }
+            },
+            {
+              "id": "concept-method",
+              "type": "method-card",
+              "name": {
+                "zh": "寫核心理解與核心問題",
+                "en": "Writing enduring understandings and essential questions"
+              },
+              "how": [
+                {
+                  "zh": "核心理解寫成完整句子，包含「不是什麼」",
+                  "en": "Write the understanding as a full sentence, including what it is not"
+                },
+                {
+                  "zh": "核心問題保持開放，沒有單一標準答案",
+                  "en": "Keep the essential question open, with no single correct answer"
+                },
+                {
+                  "zh": "遷移目標寫課堂外的獨立表現",
+                  "en": "State transfer as independent performance beyond the classroom"
+                },
+                {
+                  "zh": "預判一至三個學生迷思，寫進設計表",
+                  "en": "Anticipate one to three student misconceptions in the table"
+                }
+              ],
+              "why": {
+                "zh": "先寫清理解與遷移，後面的證據與活動才有對齊的對象；只寫主題名稱，設計會散掉。",
+                "en": "Clear understandings and transfer give later evidence and activities something to align with; topic names alone let design drift."
+              },
+              "sources": [
+                {
+                  "citation": "Wiggins, G., & McTighe, J. (2005). Understanding by Design, Expanded 2nd Edition. ASCD.",
+                  "supports": {
+                    "zh": "核心理解、核心問題與遷移目標的架構出自此書；本課程未讀全文核對，屬書目層級引用。",
+                    "en": "The framework of enduring understandings, essential questions and transfer goals comes from this book; cited at bibliography level, full text not yet checked."
+                  }
+                },
+                {
+                  "citation": "McTighe, J., & Wiggins, G. (2013). Essential Questions: Opening Doors to Student Understanding. ASCD.",
+                  "supports": {
+                    "zh": "核心問題的寫法出自此書；本課程未讀全文核對，屬書目層級引用。",
+                    "en": "Writing essential questions comes from this book; cited at bibliography level, full text not yet checked."
+                  }
+                }
+              ],
+              "when": [
+                {
+                  "zh": "單元有長期價值、希望學生帶走時",
+                  "en": "When the unit has long-term value students should carry away"
+                },
+                {
+                  "zh": "學生常出現「會考試不會用」時",
+                  "en": "When students pass tests but cannot use the learning"
+                }
+              ],
+              "notWhen": [
+                {
+                  "zh": "純事實記憶的短單元，先寫成果即可",
+                  "en": "For short factual units, results alone may suffice"
+                },
+                {
+                  "zh": "把核心問題寫成有標準答案的考題時，先改回開放問句",
+                  "en": "If the question has one correct answer, rewrite it as an open question first"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "model",
+          "title": {
+            "zh": "示範：現在完成式的第一階段",
+            "en": "Model: stage one for the present perfect"
+          },
+          "minutes": 30,
+          "blocks": [
+            {
+              "id": "model-compare",
+              "type": "compare",
+              "title": {
+                "zh": "主題寫法與理解寫法",
+                "en": "Topic labels versus understanding statements"
+              },
+              "columns": [
+                {
+                  "zh": "主題寫法",
+                  "en": "Topic label"
+                },
+                {
+                  "zh": "理解寫法",
+                  "en": "Understanding statement"
+                }
+              ],
+              "rows": [
+                {
+                  "label": {
+                    "zh": "核心理解",
+                    "en": "Enduring understanding"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "現在完成式",
+                        "en": "The present perfect"
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "時態是依表達目的做的選擇，不是時間標籤",
+                        "en": "Tense is chosen by communicative purpose, not a time label"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "核心問題",
+                    "en": "Essential question"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "公式是什麼？",
+                        "en": "What is the formula?"
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "我想讓對方知道什麼，時態該怎麼選？",
+                        "en": "What do I want the listener to know, and which tense serves that?"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "遷移目標",
+                    "en": "Transfer goal"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "考試寫對",
+                        "en": "Answer correctly in exams"
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "介紹自己或他人經驗時，能自己選時態並說理由",
+                        "en": "When introducing experiences, choose tense independently and explain why"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "model-note",
+              "type": "text",
+              "body": {
+                "zh": "學生迷思預判：一，看到「已經」就用現在完成式；二，經驗一定要加明確時間；三，寫作不敢用，怕錯。案例裡僅 9/28 嘗試寫作，第三個迷思正是設計要先處理的。迷思寫進設計表，後面 M6 的活動才知道要拆哪一個。",
+                "en": "Anticipated misconceptions: one, using the present perfect whenever “already” appears; two, believing experience needs an explicit time; three, avoiding it in writing for fear of error. Only 9/28 tried writing in the case, so the third misconception is what design must address first. Writing misconceptions into the table tells M6 activities what to dismantle."
+              }
+            }
+          ]
+        },
+        {
+          "id": "guided",
+          "title": {
+            "zh": "引導：半成品改核心問題",
+            "en": "Guided: revising a half-finished essential question"
+          },
+          "minutes": 25,
+          "blocks": [
+            {
+              "id": "guided-text",
+              "type": "text",
+              "body": {
+                "zh": "給您半成品：核心問題寫成「現在完成式的公式是什麼」。下面哪一個改法最好？",
+                "en": "Here is a half-finished essential question: “What is the present-perfect formula?” Which revision is best?"
+              }
+            },
+            {
+              "id": "guided-choice",
+              "type": "choice",
+              "prompt": {
+                "zh": "選一個改法",
+                "en": "Choose a revision"
+              },
+              "options": [
+                {
+                  "id": "open",
+                  "label": {
+                    "zh": "改成「我想讓對方知道什麼，時態該怎麼選」",
+                    "en": "Change to “What do I want the listener to know, and which tense serves that?”"
+                  },
+                  "feedback": {
+                    "zh": "對。開放、值得反覆想、指向遷移。",
+                    "en": "Yes. Open, worth revisiting, pointing at transfer."
+                  }
+                },
+                {
+                  "id": "harder",
+                  "label": {
+                    "zh": "改成更難的文法題",
+                    "en": "Make it a harder grammar question"
+                  },
+                  "feedback": {
+                    "zh": "難不等於開放，還是有標準答案。",
+                    "en": "Harder is not more open; it still has one answer."
+                  }
+                },
+                {
+                  "id": "longer",
+                  "label": {
+                    "zh": "把公式寫完整一點",
+                    "en": "Write the formula out in full"
+                  },
+                  "feedback": {
+                    "zh": "那是答案，不是問題。",
+                    "en": "That is an answer, not a question."
+                  }
+                },
+                {
+                  "id": "many",
+                  "label": {
+                    "zh": "列十個文法問題",
+                    "en": "List ten grammar questions"
+                  },
+                  "feedback": {
+                    "zh": "數量多不代表核心，先抓一個大問題。",
+                    "en": "More questions are not more essential; start with one big question."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "independent",
+          "title": {
+            "zh": "獨立實作：完整第一階段設計表",
+            "en": "Independent work: your full stage-one design table"
+          },
+          "minutes": 30,
+          "blocks": [
+            {
+              "id": "m3-output",
+              "type": "reflection",
+              "prompt": {
+                "zh": "為您選定的單元寫：長期遷移目標、核心理解一至三句、核心問題一至三個、預判學生迷思一至三個。合併 M2 的學習成果表，就是期末任務「長期遷移目標」與「核心理解與核心問題」的正式版本，存在這台裝置。",
+                "en": "For your unit, write: long-term transfer goals, one to three enduring understandings, one to three essential questions, and one to three anticipated misconceptions. Together with the M2 results table, this is the formal version of the final-task pieces “long-term transfer goals” and “enduring understandings and essential questions”, kept on this device."
+              },
+              "hint": {
+                "zh": "核心理解寫完整句子；寫不出「不是什麼」，通常還停在主題名稱。",
+                "en": "Write understandings as full sentences; if you cannot say what it is not, it is probably still a topic label."
+              }
+            }
+          ]
+        },
+        {
+          "id": "feedback",
+          "title": {
+            "zh": "回饋修正：常見誤解",
+            "en": "Feedback: common misconceptions"
+          },
+          "minutes": 15,
+          "blocks": [
+            {
+              "id": "feedback-text",
+              "type": "text",
+              "body": {
+                "zh": "三個誤解：一，核心理解不是單元名稱，要寫成陳述。二，核心問題不是考題，沒有標準答案才值得反覆想。三，遷移不是把題目變難，是換到沒教過的情境。同儕審查在社群建立前，先以自評與規準對照替代，並誠實標示。",
+                "en": "Three misconceptions. One: an enduring understanding is a statement, not a unit title. Two: an essential question is not an exam item; no single answer is what makes it worth revisiting. Three: transfer is not harder items but untaught situations. Before a peer community exists, self-review against the rubric stands in, honestly labelled."
+              }
+            },
+            {
+              "id": "m3-revise",
+              "type": "reflection",
+              "prompt": {
+                "zh": "回頭改您的設計表：哪一句核心理解或核心問題要修正？把修正寫在這裡。",
+                "en": "Revise your table: which understanding or question needs correcting? Write the revision here."
+              },
+              "hint": {
+                "zh": "例如：「我把核心理解從句型名稱改成依目的選擇。」",
+                "en": "For example: “I changed the understanding from a structure name to choosing by purpose.”"
+              }
+            }
+          ]
+        },
+        {
+          "id": "transfer",
+          "title": {
+            "zh": "遷移：換學科也成立",
+            "en": "Transfer: it holds in other subjects"
+          },
+          "minutes": 10,
+          "blocks": [
+            {
+              "id": "transfer-text",
+              "type": "text",
+              "body": {
+                "zh": "國文的核心理解可以是「作者的選擇就是意義的一部分」。社會的核心理解可以是「史料的可信度要看來源與立場」。華語的核心理解可以是「了是觀點標記，不是過去式」。每一科都有帶得走的理解，先寫出來，設計才有方向。",
+                "en": "A Chinese enduring understanding might be “the author's choices are part of the meaning”. In social studies, “a source's credibility depends on origin and stance”. In Mandarin, “the particle marks viewpoint, not past tense”. Every subject has portable understanding; writing it first gives design direction."
+              }
+            },
+            {
+              "id": "m3-transfer",
+              "type": "reflection",
+              "prompt": {
+                "zh": "用一句話寫：您的科目裡，學生最該帶走的理解是什麼？",
+                "en": "In one sentence: in your subject, what understanding should students most carry away?"
+              },
+              "hint": {
+                "zh": "格式：「＿＿不是＿＿，而是＿＿。」",
+                "en": "Format: “___ is not ___, but ___.”"
+              }
+            }
+          ]
+        },
+        {
+          "id": "reflect",
+          "title": {
+            "zh": "反思統整",
+            "en": "Reflection"
+          },
+          "minutes": 10,
+          "blocks": [
+            {
+              "id": "m3-reflect",
+              "type": "reflection",
+              "prompt": {
+                "zh": "這一模組結束時，您下一個單元會先寫哪一句核心理解？",
+                "en": "At the end of this module, which enduring understanding will you write first for your next unit?"
+              },
+              "hint": {
+                "zh": "寫成完整句子，不要只寫主題名稱。",
+                "en": "Write a full sentence, not just a topic name."
+              }
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "zh": "完整第一階段設計表已經存在這台裝置。下一模組，我們決定用什麼證據證明學生真的學會。",
+        "en": "Your full stage-one design table is saved on this device. In the next module, we decide what evidence proves students really learned."
+      }
+    },
+    {
       "id": "m4",
       "label": {
         "zh": "模組 M4",
@@ -2641,6 +3181,1696 @@
       "closing": {
         "zh": "第二階段設計表已經存在這台裝置。成果、證據與任務都齊了，接下來規劃學生如何一步步走到任務那裡。",
         "en": "Your stage-two design table is saved on this device. Results, evidence and task are ready; next, plan how students walk step by step towards the task."
+      }
+    },
+    {
+      "id": "m6",
+      "label": {
+        "zh": "模組 M6",
+        "en": "Module M6"
+      },
+      "title": {
+        "zh": "規劃學生如何走向成功",
+        "en": "Planning how students reach success"
+      },
+      "summary": {
+        "zh": "約 3 小時。完成後您能：從表現任務反推先備能力、排鷹架由引導到獨立、把形成性回饋與差異化寫進流程。產出是期末任務「完整學習活動與教學流程」，即完整第三階段設計表，存在這台裝置。",
+        "en": "About 3 hours. Afterwards you can work backwards from the performance task to prerequisite abilities, sequence scaffolding from guided to independent, and build formative feedback and differentiation into the flow. The output is the final-task piece “full learning activities and teaching flow”, the complete stage-three design table, kept on this device."
+      },
+      "status": "open",
+      "steps": [
+        {
+          "id": "scene",
+          "title": {
+            "zh": "情境：任務訂好了，學生走不到",
+            "en": "Scenario: the task is set, students cannot reach it"
+          },
+          "minutes": 15,
+          "blocks": [
+            {
+              "id": "scene-text",
+              "type": "text",
+              "body": {
+                "zh": "表現任務是訪問同學寫人物介紹，可是案例裡自由寫作只有 9/28 嘗試、正確使用率 32%。（示範彙總資料）目標與證據都對，缺的是中間的路：學生需要哪些練習、示範與回饋，才走得到任務。這一模組排這條路。",
+                "en": "The performance task is interviewing a classmate and writing a profile, yet in the case only 9/28 tried free writing, with 32% accurate use. (Illustrative aggregate data.) Goal and evidence are right; what is missing is the path between: which practice, models and feedback get students to the task. This module builds that path."
+              }
+            },
+            {
+              "id": "scene-judge",
+              "type": "choice",
+              "prompt": {
+                "zh": "學生走不到任務，您通常先補什麼？",
+                "en": "When students cannot reach the task, what do you usually add first?"
+              },
+              "options": [
+                {
+                  "id": "more",
+                  "label": {
+                    "zh": "更多同型練習題",
+                    "en": "More practice items of the same type"
+                  },
+                  "feedback": {
+                    "zh": "量多不一定補到缺的能力。",
+                    "en": "More volume may not fill the missing ability."
+                  }
+                },
+                {
+                  "id": "model",
+                  "label": {
+                    "zh": "先示範一次完整過程",
+                    "en": "Model the whole process once first"
+                  },
+                  "feedback": {
+                    "zh": "示範讓學生看見終點長什麼樣。",
+                    "en": "A model shows students what the destination looks like."
+                  }
+                },
+                {
+                  "id": "lower",
+                  "label": {
+                    "zh": "把任務改簡單",
+                    "en": "Make the task easier"
+                  },
+                  "feedback": {
+                    "zh": "降難度是選項，但先確認缺的是哪一步。",
+                    "en": "Lowering difficulty is an option, but first find which step is missing."
+                  }
+                },
+                {
+                  "id": "wait",
+                  "label": {
+                    "zh": "多給一點時間",
+                    "en": "Give more time"
+                  },
+                  "feedback": {
+                    "zh": "時間有用，但沒有鷹架，卡住還是卡住。",
+                    "en": "Time helps, but without scaffolding students stay stuck."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "diagnose",
+          "title": {
+            "zh": "診斷：從任務反推",
+            "en": "Diagnosis: working backwards from the task"
+          },
+          "minutes": 20,
+          "blocks": [
+            {
+              "id": "diagnose-text",
+              "type": "text",
+              "body": {
+                "zh": "排活動前先拆任務：完成人物介紹需要提問、記錄、選時態、組織段落、檢查規準。每一項先備能力都要有對應的學習經驗，缺哪一項，學生就卡在哪裡。活動不是越多越好，是每一項都要回答「它補哪個先備能力」。",
+                "en": "Before sequencing activities, unpack the task: a profile needs questioning, note-taking, tense choice, paragraph organisation and rubric checking. Each prerequisite ability needs a matching learning experience; wherever one is missing, students stall there. Activities are not better in greater numbers; each must answer “which prerequisite does this build?”"
+              }
+            },
+            {
+              "id": "diagnose-check",
+              "type": "choice",
+              "prompt": {
+                "zh": "哪一個活動最直接補「選時態」這個先備能力？",
+                "en": "Which activity most directly builds the prerequisite “choosing tense”?"
+              },
+              "options": [
+                {
+                  "id": "copy",
+                  "label": {
+                    "zh": "抄寫句型十遍",
+                    "en": "Copying the structure ten times"
+                  },
+                  "feedback": {
+                    "zh": "抄寫不練習選擇。",
+                    "en": "Copying does not practise choosing."
+                  }
+                },
+                {
+                  "id": "sort",
+                  "label": {
+                    "zh": "把句子依表達目的分類並說明理由",
+                    "en": "Sorting sentences by communicative purpose and explaining why"
+                  },
+                  "feedback": {
+                    "zh": "對。分類加理由，就是選擇的練習。",
+                    "en": "Yes. Sorting plus reasons is exactly practising choice."
+                  }
+                },
+                {
+                  "id": "watch",
+                  "label": {
+                    "zh": "看訪談影片",
+                    "en": "Watching an interview video"
+                  },
+                  "feedback": {
+                    "zh": "輸入有用，但學生還沒自己選。",
+                    "en": "Input helps, but students have not chosen themselves yet."
+                  }
+                },
+                {
+                  "id": "game",
+                  "label": {
+                    "zh": "玩單字接龍",
+                    "en": "Playing a word relay game"
+                  },
+                  "feedback": {
+                    "zh": "好玩，但補的不是這個能力。",
+                    "en": "Fun, but it builds a different ability."
+                  }
+                }
+              ],
+              "answer": "sort",
+              "concept": {
+                "zh": "活動與先備能力的對應",
+                "en": "Matching activities to prerequisites"
+              },
+              "hint": {
+                "zh": "看活動裡學生做的動作，是不是任務裡需要的動作。",
+                "en": "Check whether the action students perform in the activity is the action the task requires."
+              },
+              "explanation": {
+                "zh": "有效的學習經驗讓學生練習任務裡的同一個動作，只是情境較小、支援較多。",
+                "en": "Effective learning experiences have students practise the same action as the task, in smaller situations with more support."
+              }
+            }
+          ]
+        },
+        {
+          "id": "concept",
+          "title": {
+            "zh": "概念：鷹架、回饋與差異化",
+            "en": "Concept: scaffolding, feedback and differentiation"
+          },
+          "minutes": 25,
+          "blocks": [
+            {
+              "id": "concept-text",
+              "type": "text",
+              "body": {
+                "zh": "學習歷程的排法：先讓學生知道目標與任務長什麼樣，再用小步練習與形成性回饋逐步放手，最後獨立完成並反思。鷹架是暫時的支援，句型框、範例、檢核表都可以，但要規劃何時撤掉。差異化不是給不同學生不同目標，是給不同路徑與支援，終點相同。",
+                "en": "Sequencing a learning journey: first show students the goal and what the task looks like, then release responsibility gradually through small practice and formative feedback, finally independent completion and reflection. Scaffolding is temporary support — sentence frames, examples, checklists — with a plan for when it comes away. Differentiation is not different goals for different students, but different paths and support to the same destination."
+              }
+            },
+            {
+              "id": "concept-method",
+              "type": "method-card",
+              "name": {
+                "zh": "排第三階段流程",
+                "en": "Sequencing the stage-three flow"
+              },
+              "how": [
+                {
+                  "zh": "從表現任務反推先備能力清單",
+                  "en": "Work backwards from the task to a prerequisite list"
+                },
+                {
+                  "zh": "每項先備能力配一個學習經驗",
+                  "en": "Match each prerequisite with one learning experience"
+                },
+                {
+                  "zh": "鷹架由多到少，寫明撤除時點",
+                  "en": "Fade scaffolding from much to none, noting when it is removed"
+                },
+                {
+                  "zh": "形成性回饋放在還能修正的位置",
+                  "en": "Place formative feedback where revision is still possible"
+                },
+                {
+                  "zh": "差異化寫路徑與支援，不改終點",
+                  "en": "Differentiate paths and support, not the destination"
+                }
+              ],
+              "why": {
+                "zh": "流程對齊任務，學生每一步都知道為什麼做；回饋放在能修正處，證據才會改變下一步教學。",
+                "en": "A flow aligned to the task shows students why each step exists; feedback placed where revision is possible lets evidence change the next teaching move."
+              },
+              "sources": [
+                {
+                  "citation": "Wiggins, G., & McTighe, J. (2005). Understanding by Design, Expanded 2nd Edition. ASCD.",
+                  "supports": {
+                    "zh": "核心理解、核心問題與遷移目標的架構出自此書；本課程未讀全文核對，屬書目層級引用。",
+                    "en": "The framework of enduring understandings, essential questions and transfer goals comes from this book; cited at bibliography level, full text not yet checked."
+                  }
+                },
+                {
+                  "citation": "Wiliam, D. (2011). Embedded Formative Assessment. Solution Tree.",
+                  "supports": {
+                    "zh": "形成性回饋嵌入學習歷程的作法出自此書；本課程未讀全文核對，屬書目層級引用。",
+                    "en": "Embedding formative feedback in the learning sequence comes from this book; cited at bibliography level, full text not yet checked."
+                  }
+                },
+                {
+                  "citation": "Tomlinson, C. A., & McTighe, J. (2006). Integrating Differentiated Instruction and Understanding by Design. ASCD.",
+                  "supports": {
+                    "zh": "差異化與逆向設計結合的作法出自此書；本課程未讀全文核對，屬書目層級引用。",
+                    "en": "Combining differentiation with backward design comes from this book; cited at bibliography level, full text not yet checked."
+                  }
+                }
+              ],
+              "when": [
+                {
+                  "zh": "任務需要多項先備能力整合時",
+                  "en": "When the task integrates several prerequisite abilities"
+                },
+                {
+                  "zh": "學生程度落差大、需要不同支援時",
+                  "en": "When student levels vary widely and support must differ"
+                }
+              ],
+              "notWhen": [
+                {
+                  "zh": "活動只為熱鬧、補不到先備能力時，先刪或改",
+                  "en": "If an activity is only lively and builds no prerequisite, cut or change it first"
+                },
+                {
+                  "zh": "鷹架不撤除、學生永遠靠範例時，規劃放手步驟",
+                  "en": "If scaffolding never fades, plan the release steps"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "model",
+          "title": {
+            "zh": "示範：現在完成式的學習歷程",
+            "en": "Model: the present-perfect learning journey"
+          },
+          "minutes": 30,
+          "blocks": [
+            {
+              "id": "model-compare",
+              "type": "compare",
+              "title": {
+                "zh": "活動堆疊與歷程設計",
+                "en": "Activity piles versus journey design"
+              },
+              "columns": [
+                {
+                  "zh": "活動堆疊",
+                  "en": "Activity pile"
+                },
+                {
+                  "zh": "歷程設計",
+                  "en": "Journey design"
+                }
+              ],
+              "rows": [
+                {
+                  "label": {
+                    "zh": "起點",
+                    "en": "Starting point"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "先講文法規則",
+                        "en": "Grammar rules first"
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "先看人物介紹成品與規準",
+                        "en": "Finished profile and rubric first"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "練習",
+                    "en": "Practice"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "同型選擇題反覆做",
+                        "en": "Repeated multiple choice"
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "分類、半成品改寫、互訪練習",
+                        "en": "Sorting, half-finished revision, interview practice"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "回饋",
+                    "en": "Feedback"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "交卷後才知道對錯",
+                        "en": "Right or wrong only after handing in"
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "草稿階段依規準互評再修",
+                        "en": "Peer review against the rubric at draft stage, then revise"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "終點",
+                    "en": "Destination"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "寫十句交給老師",
+                        "en": "Ten sentences for the teacher"
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "人物介紹貼班級牆",
+                        "en": "Profile posted on the classroom wall"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "model-note",
+              "type": "text",
+              "body": {
+                "zh": "鷹架範例：第一週給提問句框與範例介紹，第二週只給檢核表，任務週全部撤掉。案例裡僅 9/28 嘗試寫作，半成品改寫與草稿互評正是降低不敢寫的設計。差異化範例：需要支援的學生可用句框起頭，進階學生加寫一段對比，終點都是人物介紹。",
+                "en": "Scaffolding example: week one gives question frames and a model profile, week two only a checklist, task week removes both. Only 9/28 tried writing in the case; half-finished revision and draft peer review are designed to lower that fear. Differentiation example: students needing support may start with sentence frames, advanced students add a contrast paragraph; the destination is the same profile."
+              }
+            }
+          ]
+        },
+        {
+          "id": "guided",
+          "title": {
+            "zh": "引導：半成品補回饋點",
+            "en": "Guided: placing a feedback point"
+          },
+          "minutes": 25,
+          "blocks": [
+            {
+              "id": "guided-text",
+              "type": "text",
+              "body": {
+                "zh": "給您半成品流程：示範、練習、直接交人物介紹成品。回饋點加在哪裡最好？",
+                "en": "Here is a half-finished flow: model, practice, hand in the finished profile. Where is the best place to add feedback?"
+              }
+            },
+            {
+              "id": "guided-choice",
+              "type": "choice",
+              "prompt": {
+                "zh": "選一個位置",
+                "en": "Choose a position"
+              },
+              "options": [
+                {
+                  "id": "draft",
+                  "label": {
+                    "zh": "草稿完成後、成品前，依規準互評",
+                    "en": "After the draft, before the final, peer review with the rubric"
+                  },
+                  "feedback": {
+                    "zh": "對。還能修正，回饋才有用。",
+                    "en": "Yes. Revision is still possible, so feedback can work."
+                  }
+                },
+                {
+                  "id": "after",
+                  "label": {
+                    "zh": "成品交出後，老師批改",
+                    "en": "After handing in, teacher marking"
+                  },
+                  "feedback": {
+                    "zh": "太晚了，學生改不了這一件。",
+                    "en": "Too late; students cannot revise this piece."
+                  }
+                },
+                {
+                  "id": "before",
+                  "label": {
+                    "zh": "示範之前先考試",
+                    "en": "A test before the model"
+                  },
+                  "feedback": {
+                    "zh": "那是診斷，不是回饋修正。",
+                    "en": "That is diagnosis, not feedback for revision."
+                  }
+                },
+                {
+                  "id": "none",
+                  "label": {
+                    "zh": "不用回饋，多練習就好",
+                    "en": "No feedback, just more practice"
+                  },
+                  "feedback": {
+                    "zh": "沒有回饋，錯誤會被練熟。",
+                    "en": "Without feedback, errors get practised in."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "independent",
+          "title": {
+            "zh": "獨立實作：完整第三階段設計表",
+            "en": "Independent work: your full stage-three design table"
+          },
+          "minutes": 30,
+          "blocks": [
+            {
+              "id": "m6-output",
+              "type": "reflection",
+              "prompt": {
+                "zh": "為您選定的單元寫完整學習活動與教學流程：先備能力清單、每項對應的學習經驗、鷹架與撤除時點、形成性回饋點、差異化路徑。這是期末任務「完整學習活動與教學流程」的正式版本，存在這台裝置。",
+                "en": "Write the full learning activities and teaching flow for your unit: prerequisite list, matching learning experience for each, scaffolding and when it fades, formative feedback points, and differentiation paths. This is the formal version of the final-task piece “full learning activities and teaching flow”, kept on this device."
+              },
+              "hint": {
+                "zh": "每個活動旁邊寫它補哪個先備能力；寫不出來的活動先刪。",
+                "en": "Beside each activity, write which prerequisite it builds; cut activities you cannot justify."
+              }
+            }
+          ]
+        },
+        {
+          "id": "feedback",
+          "title": {
+            "zh": "回饋修正：常見誤解",
+            "en": "Feedback: common misconceptions"
+          },
+          "minutes": 15,
+          "blocks": [
+            {
+              "id": "feedback-text",
+              "type": "text",
+              "body": {
+                "zh": "三個誤解：一，活動多不等於學得多，每項都要對應先備能力。二，鷹架不是降低標準，是暫時支援加撤除計畫。三，差異化不是不同目標，是不同路徑同終點。同儕審查在社群建立前，先以自評與規準對照替代，並誠實標示。",
+                "en": "Three misconceptions. One: more activities is not more learning; each must match a prerequisite. Two: scaffolding is not lowering standards but temporary support with a fading plan. Three: differentiation is different paths to the same destination, not different goals. Before a peer community exists, self-review against the rubric stands in, honestly labelled."
+              }
+            },
+            {
+              "id": "m6-revise",
+              "type": "reflection",
+              "prompt": {
+                "zh": "回頭改您的流程：哪一個活動要刪、改或補回饋點？把修正寫在這裡。",
+                "en": "Revise your flow: which activity should be cut, changed, or given a feedback point? Write the revision here."
+              },
+              "hint": {
+                "zh": "例如：「我刪掉單字接龍，改成句子分類說明理由。」",
+                "en": "For example: “I cut the word relay and replaced it with sentence sorting with reasons.”"
+              }
+            }
+          ]
+        },
+        {
+          "id": "transfer",
+          "title": {
+            "zh": "遷移：換學科也成立",
+            "en": "Transfer: it holds in other subjects"
+          },
+          "minutes": 10,
+          "blocks": [
+            {
+              "id": "transfer-text",
+              "type": "text",
+              "body": {
+                "zh": "國文的歷程可以是範例導讀、半成品段落改寫、草稿互評、校刊投稿。社會的歷程可以是史料判讀練習、證據表、報告草稿回饋、社區發表。華語的歷程可以是句框練習、錄音自評、校園介紹發表。反推、鷹架、回饋，科目通用。",
+                "en": "A Chinese journey might run model guide, half-finished paragraph revision, draft peer review, magazine submission. Social studies: source-reading practice, evidence table, draft feedback, community presentation. Mandarin: sentence-frame practice, recorded self-review, campus introduction. Backwards planning, scaffolding and feedback work across subjects."
+              }
+            },
+            {
+              "id": "m6-transfer",
+              "type": "reflection",
+              "prompt": {
+                "zh": "用一句話寫：您的科目裡，學生走向任務最缺的鷹架是什麼？",
+                "en": "In one sentence: in your subject, what scaffold do students most lack on the way to the task?"
+              },
+              "hint": {
+                "zh": "格式：「先給＿＿，再撤掉，學生就能＿＿。」",
+                "en": "Format: “Give ___ first, then remove it, so students can ___.”"
+              }
+            }
+          ]
+        },
+        {
+          "id": "reflect",
+          "title": {
+            "zh": "反思統整",
+            "en": "Reflection"
+          },
+          "minutes": 10,
+          "blocks": [
+            {
+              "id": "m6-reflect",
+              "type": "reflection",
+              "prompt": {
+                "zh": "這一模組結束時，您下一次排流程會先刪哪一個活動？",
+                "en": "At the end of this module, which activity will you cut first next time you plan a flow?"
+              },
+              "hint": {
+                "zh": "寫活動名稱與它補不到的先備能力。",
+                "en": "Name the activity and the prerequisite it fails to build."
+              }
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "zh": "完整第三階段設計表已經存在這台裝置。下一模組，我們把整份教案攤開檢查對齊。",
+        "en": "Your full stage-three design table is saved on this device. In the next module, we lay the whole plan out and check alignment."
+      }
+    },
+    {
+      "id": "m7",
+      "label": {
+        "zh": "模組 M7",
+        "en": "Module M7"
+      },
+      "title": {
+        "zh": "讓整份教案真正對齊",
+        "en": "Making the whole plan truly align"
+      },
+      "summary": {
+        "zh": "約 2 小時。完成後您能：用對齊矩陣檢查目標、證據與活動、找出無效活動與學習缺口、判斷可行性。產出是期末任務「教學對齊檢核表」與教案修訂版，存在這台裝置。",
+        "en": "About 2 hours. Afterwards you can use an alignment matrix to check goals, evidence and activities, find ineffective activities and learning gaps, and judge feasibility. The output is the final-task piece “teaching alignment checklist” plus a revised plan, kept on this device."
+      },
+      "status": "open",
+      "steps": [
+        {
+          "id": "scene",
+          "title": {
+            "zh": "情境：每一塊都好，合起來不對",
+            "en": "Scenario: every piece is fine, together they do not fit"
+          },
+          "minutes": 10,
+          "blocks": [
+            {
+              "id": "scene-text",
+              "type": "text",
+              "body": {
+                "zh": "目標寫依目的選時態，評量是選擇題，活動是單字遊戲。每一塊單獨看都不差，合起來卻證明不了目標。案例裡選擇題 24/28、自由寫作僅 9/28 嘗試，正是對齊出問題的訊號。（示範彙總資料）這一模組把整份教案攤開檢查。",
+                "en": "The goal says choose tense by purpose, the assessment is multiple choice, the activity is a word game. Each piece looks fine alone; together they cannot prove the goal. In the case, 24/28 on multiple choice but only 9/28 trying free writing is exactly the signal of misalignment. (Illustrative aggregate data.) This module lays the whole plan out for inspection."
+              }
+            },
+            {
+              "id": "scene-judge",
+              "type": "choice",
+              "prompt": {
+                "zh": "您檢查教案時，通常先看什麼？",
+                "en": "When you review a plan, what do you usually check first?"
+              },
+              "options": [
+                {
+                  "id": "time",
+                  "label": {
+                    "zh": "時間夠不夠",
+                    "en": "Whether there is enough time"
+                  },
+                  "feedback": {
+                    "zh": "可行性重要，但先看對齊。",
+                    "en": "Feasibility matters, but alignment comes first."
+                  }
+                },
+                {
+                  "id": "align",
+                  "label": {
+                    "zh": "目標、證據、活動對不對得上",
+                    "en": "Whether goal, evidence and activities match"
+                  },
+                  "feedback": {
+                    "zh": "對。這正是對齊矩陣在查的事。",
+                    "en": "Yes. That is what the alignment matrix checks."
+                  }
+                },
+                {
+                  "id": "fun",
+                  "label": {
+                    "zh": "活動夠不夠有趣",
+                    "en": "Whether activities are fun enough"
+                  },
+                  "feedback": {
+                    "zh": "有趣是加分，不證明學會。",
+                    "en": "Fun is a bonus; it does not prove learning."
+                  }
+                },
+                {
+                  "id": "pages",
+                  "label": {
+                    "zh": "課本進度有沒有走完",
+                    "en": "Whether the textbook is covered"
+                  },
+                  "feedback": {
+                    "zh": "覆蓋不等於學會。",
+                    "en": "Coverage is not learning."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "diagnose",
+          "title": {
+            "zh": "診斷：無效活動與學習缺口",
+            "en": "Diagnosis: ineffective activities and learning gaps"
+          },
+          "minutes": 15,
+          "blocks": [
+            {
+              "id": "diagnose-text",
+              "type": "text",
+              "body": {
+                "zh": "對齊檢查查兩件事：無效活動——做了但不服務任何目標或先備能力；學習缺口——目標需要的能力，沒有任何活動在教、沒有任何證據在測。兩者都常見，而且都看得出來，只要把目標、證據、活動排成矩陣逐列對照。",
+                "en": "Alignment checking looks for two things: ineffective activities — done but serving no goal or prerequisite; and learning gaps — abilities the goal requires that no activity teaches and no evidence measures. Both are common and both become visible when goals, evidence and activities are laid out in a matrix, row by row."
+              }
+            },
+            {
+              "id": "diagnose-check",
+              "type": "choice",
+              "prompt": {
+                "zh": "哪一個是學習缺口？",
+                "en": "Which is a learning gap?"
+              },
+              "options": [
+                {
+                  "id": "extra",
+                  "label": {
+                    "zh": "多了一個單字遊戲",
+                    "en": "An extra word game"
+                  },
+                  "feedback": {
+                    "zh": "那是無效活動，不是缺口。",
+                    "en": "That is an ineffective activity, not a gap."
+                  }
+                },
+                {
+                  "id": "missing",
+                  "label": {
+                    "zh": "目標要學生提問，但沒有任何活動練習提問",
+                    "en": "The goal requires questioning, but no activity practises it"
+                  },
+                  "feedback": {
+                    "zh": "對。需要的能力沒人教。",
+                    "en": "Yes. A required ability that nothing teaches."
+                  }
+                },
+                {
+                  "id": "long",
+                  "label": {
+                    "zh": "活動時間太長",
+                    "en": "An activity runs too long"
+                  },
+                  "feedback": {
+                    "zh": "那是可行性問題。",
+                    "en": "That is a feasibility problem."
+                  }
+                },
+                {
+                  "id": "hard",
+                  "label": {
+                    "zh": "評量太難",
+                    "en": "The assessment is too hard"
+                  },
+                  "feedback": {
+                    "zh": "難度問題，先查對齊再調。",
+                    "en": "A difficulty problem; check alignment first, then adjust."
+                  }
+                }
+              ],
+              "answer": "missing",
+              "concept": {
+                "zh": "無效活動與學習缺口之分",
+                "en": "Ineffective activities versus learning gaps"
+              },
+              "hint": {
+                "zh": "缺口是「需要但沒有」，無效是「有但不需要」。",
+                "en": "A gap is “needed but absent”; ineffective is “present but not needed”."
+              },
+              "explanation": {
+                "zh": "矩陣逐列對照：每一列目標看證據與活動是否齊全，每一個活動看它服務哪一列。",
+                "en": "Compare row by row: each goal row needs evidence and activities; each activity must serve some row."
+              }
+            }
+          ]
+        },
+        {
+          "id": "concept",
+          "title": {
+            "zh": "概念：對齊矩陣與可行性",
+            "en": "Concept: the alignment matrix and feasibility"
+          },
+          "minutes": 15,
+          "blocks": [
+            {
+              "id": "concept-text",
+              "type": "text",
+              "body": {
+                "zh": "對齊矩陣三欄：目標、證據、活動。每一列是一個目標，橫著讀：這個目標用什麼證據證明、哪些活動在教。直著讀：證據欄全是選擇題，代表只測認得；活動欄有孤兒，代表無效活動。最後查可行性：時間、程度、資源、段考進度，設計再好，走不完也是假的。",
+                "en": "The alignment matrix has three columns: goal, evidence, activities. Each row is one goal; read across — what evidence proves it, which activities teach it. Read down: an evidence column of pure multiple choice measures only recognition; orphan activities are ineffective. Finally check feasibility: time, level, resources, exam schedule. A design that cannot be finished is not a design."
+              }
+            },
+            {
+              "id": "concept-method",
+              "type": "method-card",
+              "name": {
+                "zh": "做對齊檢查",
+                "en": "Running an alignment check"
+              },
+              "how": [
+                {
+                  "zh": "目標逐列排，證據與活動填入同列",
+                  "en": "List goals row by row; fill evidence and activities in the same row"
+                },
+                {
+                  "zh": "標出無效活動與學習缺口",
+                  "en": "Mark ineffective activities and learning gaps"
+                },
+                {
+                  "zh": "每個缺口補活動或證據，每個孤兒刪或改",
+                  "en": "Fill each gap; cut or change each orphan"
+                },
+                {
+                  "zh": "查可行性：時間、程度、資源、進度",
+                  "en": "Check feasibility: time, level, resources, schedule"
+                }
+              ],
+              "why": {
+                "zh": "矩陣讓對齊問題看得見；不攤開檢查，落差要等學生表現出來才知道，那時已經太晚。",
+                "en": "The matrix makes misalignment visible; without laying it out, the gap surfaces only in student performance, when it is too late."
+              },
+              "sources": [
+                {
+                  "citation": "Wiggins, G., & McTighe, J. (2005). Understanding by Design, Expanded 2nd Edition. ASCD.",
+                  "supports": {
+                    "zh": "核心理解、核心問題與遷移目標的架構出自此書；本課程未讀全文核對，屬書目層級引用。",
+                    "en": "The framework of enduring understandings, essential questions and transfer goals comes from this book; cited at bibliography level, full text not yet checked."
+                  }
+                }
+              ],
+              "when": [
+                {
+                  "zh": "教案完成、試教之前",
+                  "en": "When the plan is drafted, before teaching it"
+                },
+                {
+                  "zh": "學生表現與目標落差明顯時",
+                  "en": "When student performance clearly diverges from the goal"
+                }
+              ],
+              "notWhen": [
+                {
+                  "zh": "只查格式與頁數時，先回到目標欄",
+                  "en": "If you are only checking format and pages, return to the goal column first"
+                },
+                {
+                  "zh": "為了對齊把目標改小遷就活動時，應該改活動",
+                  "en": "If alignment tempts you to shrink the goal to fit activities, change the activities instead"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "model",
+          "title": {
+            "zh": "示範：現在完成式的對齊矩陣",
+            "en": "Model: the present-perfect alignment matrix"
+          },
+          "minutes": 20,
+          "blocks": [
+            {
+              "id": "model-compare",
+              "type": "compare",
+              "title": {
+                "zh": "修訂前與修訂後",
+                "en": "Before and after revision"
+              },
+              "columns": [
+                {
+                  "zh": "修訂前",
+                  "en": "Before"
+                },
+                {
+                  "zh": "修訂後",
+                  "en": "After"
+                }
+              ],
+              "rows": [
+                {
+                  "label": {
+                    "zh": "目標",
+                    "en": "Goal"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "學會現在完成式",
+                        "en": "Learn the present perfect"
+                      }
+                    },
+                    {
+                      "text": {
+                        "zh": "依目的選時態並表達經驗",
+                        "en": "Choose tense by purpose and express experience"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "證據",
+                    "en": "Evidence"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "選擇題 24/28",
+                        "en": "Multiple choice 24/28"
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "人物介紹加選擇題輔助",
+                        "en": "Profile task plus supporting multiple choice"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "活動",
+                    "en": "Activities"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "講解、單字遊戲、抄寫",
+                        "en": "Explanation, word game, copying"
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "分類說明、半成品改寫、互訪草稿互評",
+                        "en": "Sorting with reasons, half-finished revision, interview drafts with peer review"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "缺口",
+                    "en": "Gap"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "提問與寫作沒人教，僅 9/28 嘗試",
+                        "en": "Questioning and writing untaught; only 9/28 tried"
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "提問句框與草稿回饋補上",
+                        "en": "Question frames and draft feedback fill the gap"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "model-note",
+              "type": "text",
+              "body": {
+                "zh": "修訂原則：目標不動，改證據與活動去對齊目標。選擇題保留作輔助證據，證明認得；人物介紹證明會用。可行性檢查：訪問與寫作需要兩節課，段考前一週不排，改排段考後第一週。",
+                "en": "Revision principle: keep the goal, change evidence and activities to align with it. Multiple choice stays as supporting evidence of recognition; the profile proves use. Feasibility check: interviewing and writing need two lessons, so schedule them the week after exams, not before."
+              }
+            }
+          ]
+        },
+        {
+          "id": "guided",
+          "title": {
+            "zh": "引導：半成品矩陣找孤兒",
+            "en": "Guided: finding the orphan in a half-finished matrix"
+          },
+          "minutes": 15,
+          "blocks": [
+            {
+              "id": "guided-text",
+              "type": "text",
+              "body": {
+                "zh": "給您半成品矩陣：目標是依目的選時態，證據是人物介紹，活動有分類說明、互訪練習、單字接龍。哪一個是孤兒活動？",
+                "en": "Here is a half-finished matrix: goal is choosing tense by purpose, evidence is the profile, activities are sorting with reasons, interview practice, and a word relay. Which activity is the orphan?"
+              }
+            },
+            {
+              "id": "guided-choice",
+              "type": "choice",
+              "prompt": {
+                "zh": "選一個",
+                "en": "Choose one"
+              },
+              "options": [
+                {
+                  "id": "relay",
+                  "label": {
+                    "zh": "單字接龍",
+                    "en": "The word relay"
+                  },
+                  "feedback": {
+                    "zh": "對。它不服務目標的任何先備能力。",
+                    "en": "Yes. It serves no prerequisite of the goal."
+                  }
+                },
+                {
+                  "id": "sort",
+                  "label": {
+                    "zh": "分類說明",
+                    "en": "Sorting with reasons"
+                  },
+                  "feedback": {
+                    "zh": "它練的正是選擇，先保留。",
+                    "en": "It practises choosing itself; keep it."
+                  }
+                },
+                {
+                  "id": "interview",
+                  "label": {
+                    "zh": "互訪練習",
+                    "en": "Interview practice"
+                  },
+                  "feedback": {
+                    "zh": "它是任務的預演，先保留。",
+                    "en": "It rehearses the task; keep it."
+                  }
+                },
+                {
+                  "id": "none",
+                  "label": {
+                    "zh": "沒有孤兒",
+                    "en": "There is no orphan"
+                  },
+                  "feedback": {
+                    "zh": "再逐列對照一次，總有一個對不上。",
+                    "en": "Compare row by row again; one does not match."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "independent",
+          "title": {
+            "zh": "獨立實作：對齊檢核表與修訂版",
+            "en": "Independent work: alignment checklist and revised plan"
+          },
+          "minutes": 20,
+          "blocks": [
+            {
+              "id": "m7-output",
+              "type": "reflection",
+              "prompt": {
+                "zh": "為您的單元做教學對齊檢核表：目標逐列、證據與活動填入、標出無效活動與學習缺口、寫修訂決定與可行性檢查。這是期末任務「教學對齊檢核表」與教案修訂版，存在這台裝置。",
+                "en": "Build the alignment checklist for your unit: goals row by row, evidence and activities filled in, ineffective activities and gaps marked, revision decisions and feasibility check written. This is the final-task piece “teaching alignment checklist” plus the revised plan, kept on this device."
+              },
+              "hint": {
+                "zh": "目標不動，改證據與活動；每個修訂寫一句理由。",
+                "en": "Keep the goal; change evidence and activities. Give one reason per revision."
+              }
+            }
+          ]
+        },
+        {
+          "id": "feedback",
+          "title": {
+            "zh": "回饋修正：常見誤解",
+            "en": "Feedback: common misconceptions"
+          },
+          "minutes": 10,
+          "blocks": [
+            {
+              "id": "feedback-text",
+              "type": "text",
+              "body": {
+                "zh": "三個誤解：一，對齊不是格式整齊，是目標、證據、活動互相證明。二，刪活動不是偷懶，是把時間還給缺口。三，可行性不是妥協，是設計的一部分。同儕審查在社群建立前，先以自評與規準對照替代，並誠實標示。",
+                "en": "Three misconceptions. One: alignment is not tidy formatting but goal, evidence and activities proving each other. Two: cutting activities is not laziness; it returns time to the gaps. Three: feasibility is part of design, not compromise. Before a peer community exists, self-review against the rubric stands in, honestly labelled."
+              }
+            },
+            {
+              "id": "m7-revise",
+              "type": "reflection",
+              "prompt": {
+                "zh": "回頭改您的檢核表：哪一個修訂決定要調整？把修正寫在這裡。",
+                "en": "Revise your checklist: which revision decision needs adjusting? Write the correction here."
+              },
+              "hint": {
+                "zh": "例如：「我保留選擇題作輔助證據，不再當主要證據。」",
+                "en": "For example: “I keep multiple choice as supporting evidence, no longer the main evidence.”"
+              }
+            }
+          ]
+        },
+        {
+          "id": "transfer",
+          "title": {
+            "zh": "遷移：換學科也成立",
+            "en": "Transfer: it holds in other subjects"
+          },
+          "minutes": 10,
+          "blocks": [
+            {
+              "id": "transfer-text",
+              "type": "text",
+              "body": {
+                "zh": "國文查目標是引用證據、評量卻只考注釋，就是不對齊。社會查目標是判斷可信度、活動卻只有背誦，也是。華語查目標是能介紹校園、練習卻只有造句，同樣。矩陣三欄，科目通用。",
+                "en": "In Chinese, a goal of citing evidence assessed only by glosses is misalignment. In social studies, judging credibility with only memorisation activities is too. In Mandarin, introducing the campus practised only through sentence-making is the same. Three columns work across subjects."
+              }
+            },
+            {
+              "id": "m7-transfer",
+              "type": "reflection",
+              "prompt": {
+                "zh": "用一句話寫：您的教案裡最明顯的不對齊在哪裡？",
+                "en": "In one sentence: where is the clearest misalignment in your plan?"
+              },
+              "hint": {
+                "zh": "格式：「目標要＿＿，證據卻只測＿＿。」",
+                "en": "Format: “The goal asks ___, but the evidence only measures ___.”"
+              }
+            }
+          ]
+        },
+        {
+          "id": "reflect",
+          "title": {
+            "zh": "反思統整",
+            "en": "Reflection"
+          },
+          "minutes": 5,
+          "blocks": [
+            {
+              "id": "m7-reflect",
+              "type": "reflection",
+              "prompt": {
+                "zh": "這一模組結束時，您下一次備課會先攤開哪三欄？",
+                "en": "At the end of this module, which three columns will you lay out first next time you plan?"
+              },
+              "hint": {
+                "zh": "寫下三欄名稱與檢查順序。",
+                "en": "Write the three column names and your checking order."
+              }
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "zh": "對齊檢核表與修訂版已經存在這台裝置。下一模組，我們把設計帶進真實課堂。",
+        "en": "Your alignment checklist and revised plan are saved on this device. In the next module, we take the design into the real classroom."
+      }
+    },
+    {
+      "id": "m8",
+      "label": {
+        "zh": "模組 M8",
+        "en": "Module M8"
+      },
+      "title": {
+        "zh": "從設計走向真實課堂",
+        "en": "From design to the real classroom"
+      },
+      "summary": {
+        "zh": "約 4 小時。完成後您能：訂實踐計畫與觀察指標、分析學生作品證據、依證據修正設計，並組裝期末任務十項自評對照規準。產出是期末任務「試教紀錄與修正報告」與完整組裝，存在這台裝置。",
+        "en": "About 4 hours. Afterwards you can set a practice plan with observation indicators, analyse student work as evidence, revise the design from evidence, and assemble all ten final-task pieces with a rubric self-check. The output is the final-task piece “teaching record and revision report” plus the full assembly, kept on this device."
+      },
+      "status": "open",
+      "steps": [
+        {
+          "id": "scene",
+          "title": {
+            "zh": "情境：設計完成了，課堂說了算",
+            "en": "Scenario: the design is done, the classroom decides"
+          },
+          "minutes": 20,
+          "blocks": [
+            {
+              "id": "scene-text",
+              "type": "text",
+              "body": {
+                "zh": "教案對齊了，任務也排好了。真正上課時，學生可能提問卡住、寫作不敢下筆，或比預期更快完成。案例的起點正是真實落差：選擇題 24/28、自由寫作僅 9/28 嘗試、正確使用率 32%。（示範彙總資料）這一模組把設計帶進課堂，再把證據帶回來修正。",
+                "en": "The plan aligns and the task is sequenced. In the real lesson, students may stall on questioning, fear writing, or finish faster than expected. The case began with a real gap: 24/28 on multiple choice, only 9/28 trying free writing, 32% accurate use. (Illustrative aggregate data.) This module takes the design into the classroom and brings evidence back to revise it."
+              }
+            },
+            {
+              "id": "scene-judge",
+              "type": "choice",
+              "prompt": {
+                "zh": "試教前，您最想先知道什麼？",
+                "en": "Before teaching the unit, what do you most want to know?"
+              },
+              "options": [
+                {
+                  "id": "smooth",
+                  "label": {
+                    "zh": "流程會不會順",
+                    "en": "Whether the flow will run smoothly"
+                  },
+                  "feedback": {
+                    "zh": "順不順重要，但先訂觀察指標。",
+                    "en": "Smoothness matters, but set observation indicators first."
+                  }
+                },
+                {
+                  "id": "evidence",
+                  "label": {
+                    "zh": "用什麼證據判斷目標達成",
+                    "en": "What evidence will show the goal is met"
+                  },
+                  "feedback": {
+                    "zh": "對。先訂指標，課堂上才看得見。",
+                    "en": "Yes. Indicators first, so you can see it in class."
+                  }
+                },
+                {
+                  "id": "time",
+                  "label": {
+                    "zh": "時間夠不夠",
+                    "en": "Whether time is enough"
+                  },
+                  "feedback": {
+                    "zh": "可行性已在上一模組查過，試教驗證它。",
+                    "en": "Feasibility was checked last module; teaching verifies it."
+                  }
+                },
+                {
+                  "id": "like",
+                  "label": {
+                    "zh": "學生喜不喜歡",
+                    "en": "Whether students will like it"
+                  },
+                  "feedback": {
+                    "zh": "喜歡是訊號之一，不是目標證據。",
+                    "en": "Liking is one signal, not evidence of the goal."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "diagnose",
+          "title": {
+            "zh": "診斷：觀察指標先行",
+            "en": "Diagnosis: observation indicators first"
+          },
+          "minutes": 25,
+          "blocks": [
+            {
+              "id": "diagnose-text",
+              "type": "text",
+              "body": {
+                "zh": "實踐計畫先訂三件事：看什麼（觀察指標）、何時看（證據節點）、看到什麼就調整（修正觸發）。例如：互訪時記錄提問句框使用率，草稿收齊時看時態選擇理由，成品完成時對照規準。沒有先訂指標，課堂印象只剩「感覺還不錯」。",
+                "en": "A practice plan sets three things first: what to watch (observation indicators), when to look (evidence points), and what triggers adjustment. For example: note question-frame use during interviews, check tense-choice reasons when drafts arrive, compare finals against the rubric. Without indicators set in advance, classroom impressions shrink to “it felt fine”."
+              }
+            },
+            {
+              "id": "diagnose-check",
+              "type": "choice",
+              "prompt": {
+                "zh": "哪一個是好的觀察指標？",
+                "en": "Which is a good observation indicator?"
+              },
+              "options": [
+                {
+                  "id": "feel",
+                  "label": {
+                    "zh": "學生看起來很投入",
+                    "en": "Students look engaged"
+                  },
+                  "feedback": {
+                    "zh": "投入看得見，但不證明目標。",
+                    "en": "Engagement is visible but does not prove the goal."
+                  }
+                },
+                {
+                  "id": "count",
+                  "label": {
+                    "zh": "草稿中能寫出時態選擇理由的比例",
+                    "en": "The share of drafts that state a reason for tense choice"
+                  },
+                  "feedback": {
+                    "zh": "對。可觀察、可計算、對準目標。",
+                    "en": "Yes. Observable, countable, aimed at the goal."
+                  }
+                },
+                {
+                  "id": "quiet",
+                  "label": {
+                    "zh": "教室很安靜",
+                    "en": "The classroom is quiet"
+                  },
+                  "feedback": {
+                    "zh": "安靜與學會無關。",
+                    "en": "Quiet is unrelated to learning."
+                  }
+                },
+                {
+                  "id": "finish",
+                  "label": {
+                    "zh": "大家都寫完了",
+                    "en": "Everyone finished writing"
+                  },
+                  "feedback": {
+                    "zh": "完成不等於做到規準。",
+                    "en": "Finishing is not meeting the rubric."
+                  }
+                }
+              ],
+              "answer": "count",
+              "concept": {
+                "zh": "觀察指標的品質",
+                "en": "Quality of observation indicators"
+              },
+              "hint": {
+                "zh": "指標要可觀察、可計算，而且對準目標能力。",
+                "en": "Indicators must be observable, countable, and aimed at the target ability."
+              },
+              "explanation": {
+                "zh": "好的指標在課前就寫好，課堂上只是記錄；事後憑印象補的，通常只剩感覺。",
+                "en": "Good indicators are written before the lesson and merely recorded during it; reconstructed afterwards, only feelings remain."
+              }
+            }
+          ]
+        },
+        {
+          "id": "concept",
+          "title": {
+            "zh": "概念：依證據修正",
+            "en": "Concept: revising from evidence"
+          },
+          "minutes": 30,
+          "blocks": [
+            {
+              "id": "concept-text",
+              "type": "text",
+              "body": {
+                "zh": "修正分三層：活動層（換練習方式）、證據層（調整任務或規準描述）、目標層（目標本身不切實際才動）。順序由小到大，先改活動，不要一遇到落差就降目標。學生作品分析看三件事：做到什麼、卡在哪裡、卡點對應哪個先備能力。修正寫成報告，下一輪設計才有依據。",
+                "en": "Revision has three layers: activity layer (change practice), evidence layer (adjust task or rubric descriptions), goal layer (only if the goal itself is unrealistic). Work small to large: change activities first; do not lower the goal at the first gap. Analysing student work asks three things: what was achieved, where it stalled, and which prerequisite the stall maps to. Written as a report, revision becomes the basis for the next design round."
+              }
+            },
+            {
+              "id": "concept-method",
+              "type": "method-card",
+              "name": {
+                "zh": "試教與修正循環",
+                "en": "The teach-and-revise cycle"
+              },
+              "how": [
+                {
+                  "zh": "課前訂觀察指標與證據節點",
+                  "en": "Set observation indicators and evidence points before teaching"
+                },
+                {
+                  "zh": "課堂記錄指標，不憑印象",
+                  "en": "Record indicators in class, not impressions"
+                },
+                {
+                  "zh": "分析學生作品：做到、卡點、對應先備能力",
+                  "en": "Analyse student work: achieved, stalled, mapped prerequisite"
+                },
+                {
+                  "zh": "依證據修正，先活動層、後證據層、最後目標層",
+                  "en": "Revise from evidence: activities first, then evidence, goals last"
+                },
+                {
+                  "zh": "寫修正報告，標明下一輪驗證方式",
+                  "en": "Write the revision report with how the next round will verify it"
+                }
+              ],
+              "why": {
+                "zh": "證據先行，修正才不是感覺；分層修正，目標不會被一次落差輕易降掉。",
+                "en": "Evidence first keeps revision from being guesswork; layered revision stops one gap from quietly lowering the goal."
+              },
+              "sources": [
+                {
+                  "citation": "Wiggins, G., & McTighe, J. (2005). Understanding by Design, Expanded 2nd Edition. ASCD.",
+                  "supports": {
+                    "zh": "核心理解、核心問題與遷移目標的架構出自此書；本課程未讀全文核對，屬書目層級引用。",
+                    "en": "The framework of enduring understandings, essential questions and transfer goals comes from this book; cited at bibliography level, full text not yet checked."
+                  }
+                },
+                {
+                  "citation": "Wiliam, D. (2011). Embedded Formative Assessment. Solution Tree.",
+                  "supports": {
+                    "zh": "形成性回饋嵌入學習歷程的作法出自此書；本課程未讀全文核對，屬書目層級引用。",
+                    "en": "Embedding formative feedback in the learning sequence comes from this book; cited at bibliography level, full text not yet checked."
+                  }
+                }
+              ],
+              "when": [
+                {
+                  "zh": "新設計第一次進課堂時",
+                  "en": "When a new design enters the classroom for the first time"
+                },
+                {
+                  "zh": "學生表現與預期落差明顯時",
+                  "en": "When performance clearly diverges from expectation"
+                }
+              ],
+              "notWhen": [
+                {
+                  "zh": "只憑一堂課印象就改目標時，先蒐集作品證據",
+                  "en": "If one lesson's impression tempts a goal change, collect work evidence first"
+                },
+                {
+                  "zh": "把修正寫成自責時，改寫成設計決定與理由",
+                  "en": "If revision reads as self-blame, rewrite it as design decisions with reasons"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "model",
+          "title": {
+            "zh": "示範：案例的修正報告長什麼樣",
+            "en": "Model: what the case revision report looks like"
+          },
+          "minutes": 40,
+          "blocks": [
+            {
+              "id": "model-compare",
+              "type": "compare",
+              "title": {
+                "zh": "印象修正與證據修正",
+                "en": "Impression-based versus evidence-based revision"
+              },
+              "columns": [
+                {
+                  "zh": "印象修正",
+                  "en": "Impression-based"
+                },
+                {
+                  "zh": "證據修正",
+                  "en": "Evidence-based"
+                }
+              ],
+              "rows": [
+                {
+                  "label": {
+                    "zh": "依據",
+                    "en": "Basis"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "感覺學生沒學好",
+                        "en": "Feeling students did not learn"
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "選擇題 24/28、寫作僅 9/28 嘗試、正確率 32%",
+                        "en": "Multiple choice 24/28, only 9/28 tried writing, 32% accuracy"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "診斷",
+                    "en": "Diagnosis"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "文法要再講一次",
+                        "en": "Explain the grammar again"
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "缺提問與寫作鷹架，不敢下筆",
+                        "en": "Missing questioning and writing scaffolds; fear of starting"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "修正",
+                    "en": "Revision"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "加更多選擇題",
+                        "en": "More multiple choice"
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "句框、半成品改寫、草稿互評、人物介紹任務",
+                        "en": "Frames, half-finished revision, draft peer review, profile task"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "zh": "驗證",
+                    "en": "Verification"
+                  },
+                  "cells": [
+                    {
+                      "text": {
+                        "zh": "下次段考看分數",
+                        "en": "Wait for exam scores"
+                      },
+                      "mismatch": true
+                    },
+                    {
+                      "text": {
+                        "zh": "下一輪看寫作嘗試比例與選擇理由",
+                        "en": "Next round: writing attempt rate and stated reasons"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "model-note",
+              "type": "text",
+              "body": {
+                "zh": "注意：案例數字是示範彙總資料，修正報告的寫法可學，數字不可當成您的課堂證據。您的報告要用自己學生的作品與指標，誠實標示樣本與限制。",
+                "en": "Note: the case figures are illustrative aggregate data. Learn the report format, but do not treat the numbers as your classroom evidence. Your report uses your own students' work and indicators, with sample and limits honestly stated."
+              }
+            }
+          ]
+        },
+        {
+          "id": "guided",
+          "title": {
+            "zh": "引導：半成品報告補修正層級",
+            "en": "Guided: choosing the revision layer"
+          },
+          "minutes": 35,
+          "blocks": [
+            {
+              "id": "guided-text",
+              "type": "text",
+              "body": {
+                "zh": "給您半成品：試教後發現學生提問卡住，人物介紹寫不下去。下面哪一個修正最合適？",
+                "en": "Here is a half-finished report: after teaching, students stalled on questioning and could not continue the profile. Which revision fits best?"
+              }
+            },
+            {
+              "id": "guided-choice",
+              "type": "choice",
+              "prompt": {
+                "zh": "選一個修正",
+                "en": "Choose a revision"
+              },
+              "options": [
+                {
+                  "id": "scaffold",
+                  "label": {
+                    "zh": "活動層：加提問句框與互訪預演",
+                    "en": "Activity layer: add question frames and interview rehearsal"
+                  },
+                  "feedback": {
+                    "zh": "對。卡點在先備能力，先補鷹架。",
+                    "en": "Yes. The stall is a prerequisite; add scaffolding first."
+                  }
+                },
+                {
+                  "id": "goal",
+                  "label": {
+                    "zh": "目標層：取消人物介紹，改寫十句",
+                    "en": "Goal layer: cancel the profile, write ten sentences instead"
+                  },
+                  "feedback": {
+                    "zh": "一遇落差就降目標，遷移就沒了。",
+                    "en": "Lowering the goal at the first gap removes transfer."
+                  }
+                },
+                {
+                  "id": "score",
+                  "label": {
+                    "zh": "證據層：把規準改寬鬆",
+                    "en": "Evidence layer: loosen the rubric"
+                  },
+                  "feedback": {
+                    "zh": "規準寬鬆不解決提問卡住。",
+                    "en": "A looser rubric does not unblock questioning."
+                  }
+                },
+                {
+                  "id": "repeat",
+                  "label": {
+                    "zh": "把文法再講兩遍",
+                    "en": "Explain the grammar twice more"
+                  },
+                  "feedback": {
+                    "zh": "卡點不在文法理解，在提問能力。",
+                    "en": "The stall is questioning ability, not grammar understanding."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "independent",
+          "title": {
+            "zh": "獨立實作：期末任務組裝與自評",
+            "en": "Independent work: assembling the final task and self-check"
+          },
+          "minutes": 40,
+          "blocks": [
+            {
+              "id": "m8-output",
+              "type": "reflection",
+              "prompt": {
+                "zh": "組裝期末任務十項並自評對照規準：一原始教案與問題分析、二預期學習成果、三長期遷移目標、四核心理解與核心問題、五表現任務、六評量規準、七形成性評量、八完整學習活動與教學流程、九教學對齊檢核表、十試教紀錄與修正報告。逐項標示完成或待補，並用規準描述自評：成果、理解遷移、評量、對齊、可行、反思六面向，各寫做到與還沒做到，不打分數。存在這台裝置。",
+                "en": "Assemble the ten final-task pieces and self-check against the rubric: one, original plan and problem analysis; two, expected learning results; three, long-term transfer goals; four, enduring understandings and essential questions; five, performance task; six, rubric; seven, formative assessment; eight, full learning activities and teaching flow; nine, alignment checklist; ten, teaching record and revision report. Mark each done or pending, then self-check six aspects — results, understanding and transfer, assessment, alignment, feasibility, reflection — writing “there” and “not yet” for each, with no scores. Kept on this device."
+              },
+              "hint": {
+                "zh": "待補的項目寫明下一步與時間；自評寫描述，不寫分數。",
+                "en": "For pending pieces, write the next step and timing; self-check in descriptions, not scores."
+              }
+            }
+          ]
+        },
+        {
+          "id": "feedback",
+          "title": {
+            "zh": "回饋修正：常見誤解",
+            "en": "Feedback: common misconceptions"
+          },
+          "minutes": 20,
+          "blocks": [
+            {
+              "id": "feedback-text",
+              "type": "text",
+              "body": {
+                "zh": "三個誤解：一，試教不順不代表設計失敗，證據正是設計的一部分。二，修正不是降目標，先改活動與鷹架。三，自評不是打分數，是對照規準描述找下一步。同儕審查在社群建立前，先以自評與規準對照替代，並誠實標示；成果發表可先在班級或同儕小圈進行。",
+                "en": "Three misconceptions. One: a rough first teaching does not mean the design failed; evidence is part of design. Two: revision is not lowering the goal; change activities and scaffolding first. Three: self-checking is not scoring; it compares against rubric descriptions to find the next step. Before a peer community exists, self-review stands in, honestly labelled; sharing results can start with your class or a small peer circle."
+              }
+            },
+            {
+              "id": "m8-revise",
+              "type": "reflection",
+              "prompt": {
+                "zh": "回頭改您的組裝：哪一項待補最重要？寫下補齊計畫。",
+                "en": "Revise your assembly: which pending piece matters most? Write the plan to complete it."
+              },
+              "hint": {
+                "zh": "例如：「先補試教紀錄，下週兩節課記錄指標。」",
+                "en": "For example: “Teaching record first; record indicators across two lessons next week.”"
+              }
+            }
+          ]
+        },
+        {
+          "id": "transfer",
+          "title": {
+            "zh": "遷移：跨單元遷移",
+            "en": "Transfer: across units"
+          },
+          "minutes": 15,
+          "blocks": [
+            {
+              "id": "transfer-text",
+              "type": "text",
+              "body": {
+                "zh": "這一輪的修正報告，是下一單元設計的起點。把核心理解的寫法、對齊矩陣、觀察指標帶到新單元，設計速度會變快，判斷也會變準。課程結束後四週，挑一個新單元獨立設計一次，就是遷移的證據。",
+                "en": "This round's revision report is the starting point for the next unit. Carrying enduring-understanding writing, the alignment matrix and observation indicators into a new unit makes design faster and judgement sharper. Four weeks after the course, designing one new unit independently is the evidence of transfer."
+              }
+            },
+            {
+              "id": "m8-transfer",
+              "type": "reflection",
+              "prompt": {
+                "zh": "用一句話寫：下一個單元，您會先帶過去哪一個工具？",
+                "en": "In one sentence: which tool will you carry into your next unit first?"
+              },
+              "hint": {
+                "zh": "格式：「先寫＿＿，再排＿＿。」",
+                "en": "Format: “Write ___ first, then sequence ___.”"
+              }
+            }
+          ]
+        },
+        {
+          "id": "reflect",
+          "title": {
+            "zh": "反思統整",
+            "en": "Reflection"
+          },
+          "minutes": 15,
+          "blocks": [
+            {
+              "id": "m8-reflect",
+              "type": "reflection",
+              "prompt": {
+                "zh": "整門課結束時，您備課的起點改變了什麼？",
+                "en": "At the end of the whole course, how has your planning starting point changed?"
+              },
+              "hint": {
+                "zh": "寫成一句話，貼在備課桌前也成立的那種。",
+                "en": "One sentence, the kind that works pinned above your desk."
+              }
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "zh": "期末任務組裝與自評已經存在這台裝置。下一輪，從修正報告開始設計新單元。",
+        "en": "Your assembled final task and self-check are saved on this device. Next round, start designing the new unit from your revision report."
       }
     }
   ]

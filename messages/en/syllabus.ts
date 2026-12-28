@@ -4,7 +4,7 @@ import type { syllabus as source } from "../zh/syllabus";
 export const syllabus: Translation<typeof source> = {
   title: "Backward Design: Planning for Understanding and Transfer",
   eyebrow: "Course syllabus · COURSE-11-BD",
-  status: "Draft pilot, not reviewed by experts. Modules M0, M1, M2, M4 and M5 are open now; the rest will follow.",
+  status: "Draft pilot, not reviewed by experts. All nine modules are open now.",
   intro:
     "Why do students seem to understand in class, then cannot do the work at home? This course rethinks where lesson design begins: decide what students should finally be able to do, choose the evidence that would show it, and only then plan activities. You will work from your own real materials through design, teaching, assessment and revision. A course that teaches backward design should itself be a demonstration of it.",
   facts: [

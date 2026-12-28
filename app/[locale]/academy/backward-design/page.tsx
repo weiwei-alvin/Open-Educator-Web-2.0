@@ -82,7 +82,7 @@ export default async function SyllabusPage({
                 <span>{m.moduleColumns.output}</span>
                 {mod.output}
               </p>
-              {["M0", "M1", "M2", "M4", "M5"].includes(mod.id) ? (
+              {["M0", "M1", "M2", "M3", "M4", "M5", "M6", "M7", "M8"].includes(mod.id) ? (
                 <p className="action-row">
                   <Link className="btn-primary" href={`/${locale}/academy/backward-design/${mod.id.toLowerCase()}`}>
                     {m.startModule}
