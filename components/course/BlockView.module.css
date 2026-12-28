@@ -107,3 +107,9 @@ ul.list { list-style: disc; }
 .scaleRow { display: flex; gap: var(--space-2); flex-wrap: wrap; }
 .choice .scaleOption { display: inline-grid; grid-template-columns: auto auto; align-items: center; gap: var(--space-1); padding: 0.3rem 0.5rem; border: 1px solid var(--color-line); border-radius: 2px; }
 .choice .scaleOption:has(:checked) { background: var(--color-bg-quiet); font-weight: 700; }
+
+.glossary { display: grid; gap: var(--space-2); max-width: var(--measure); }
+.term { border: 1px solid var(--color-line); padding: var(--space-2) var(--space-3); background: var(--color-bg-quiet); }
+.term summary { display: flex; gap: var(--space-2); flex-wrap: wrap; cursor: pointer; font-family: var(--font-title); font-weight: var(--weight-title); }
+.term summary span[lang="en"] { font-family: var(--font-latin); }
+.term > div { padding-top: var(--space-2); }

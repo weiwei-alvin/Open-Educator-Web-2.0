@@ -116,6 +116,9 @@
                         "$ref": "#/$defs/sort"
                       },
                       {
+                        "$ref": "#/$defs/glossary"
+                      },
+                      {
                         "$ref": "#/$defs/multi"
                       },
                       {
@@ -939,6 +942,68 @@
                 "$ref": "#/$defs/id"
               },
               "feedback": {
+                "$ref": "#/$defs/localized"
+              }
+            }
+          }
+        }
+      }
+    },
+    "glossary": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "title",
+        "terms"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "glossary"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "note": {
+          "$ref": "#/$defs/localized"
+        },
+        "terms": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "term",
+              "name",
+              "plain"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "term": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "name": {
+                "$ref": "#/$defs/localized"
+              },
+              "plain": {
+                "$ref": "#/$defs/localized"
+              },
+              "example": {
+                "$ref": "#/$defs/localized"
+              },
+              "confusion": {
+                "$ref": "#/$defs/localized"
+              },
+              "later": {
                 "$ref": "#/$defs/localized"
               }
             }

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { AnalysisReport } from "@/components/course/AnalysisReport";
 import { DiagnosticReport } from "@/components/course/DiagnosticReport";
 import { UnitPlayer } from "@/components/course/UnitPlayer";
 import { StatusTag } from "@/components/StatusTag";
@@ -48,7 +49,9 @@ export default async function ModulePage({ params }: Props) {
         units={units}
         messages={m}
         afterFinish={
-          unit.id === "m0" || unit.id === "m8" ? (
+          unit.id === "m1" ? (
+            <AnalysisReport courseId={course.id} unit={unit} messages={m.analysisReport} />
+          ) : unit.id === "m0" || unit.id === "m8" ? (
             <DiagnosticReport
               courseId={course.id}
               unit={units[0]}

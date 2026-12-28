@@ -92,6 +92,12 @@ function referenceErrors(course: Course): string[] {
             }
           }
         }
+        if (block.type === "glossary") {
+          const ids = block.terms.map((term) => term.id);
+          ids.forEach((id, o) => {
+            if (ids.indexOf(id) !== o) errors.push(`${here}.terms[${o}].id: duplicate id "${id}"`);
+          });
+        }
         if (block.type === "text" && block.byChoice) {
           const { choice, options } = block.byChoice;
           const target = seen.get(choice);

@@ -63,6 +63,12 @@ export type SortBlock<L> = Of<"sort", {
   categories: { id: string; label: L }[];
   items: { id: string; label: L; answer: string; feedback: L }[];
 }>;
+/** Expandable term cards; `term` is the English term, shown as is in both languages. */
+export type GlossaryBlock<L> = Of<"glossary", {
+  title: L;
+  note?: L;
+  terms: { id: string; term: string; name: L; plain: L; example?: L; confusion?: L; later?: L }[];
+}>;
 /** SPEC §5.5: a method without a source does not go into a course. */
 export type MethodCardBlock<L> = Of<"method-card", {
   name: L;
@@ -99,6 +105,7 @@ export type RenderedBlock<L> =
   | ScaleBlock<L>
   | MultiBlock<L>
   | SortBlock<L>
+  | GlossaryBlock<L>
   | MethodCardBlock<L>;
 
 export type Block<L> = RenderedBlock<L> | WorksheetBlock<L> | FutureBlock<L>;
@@ -112,6 +119,7 @@ export const renderedTypes: readonly string[] = [
   "scale",
   "multi",
   "sort",
+  "glossary",
   "method-card",
 ] satisfies RenderedBlock<unknown>["type"][];
 

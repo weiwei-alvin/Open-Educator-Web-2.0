@@ -1,5 +1,5 @@
 import type { Progress } from "@/lib/course/progress";
-import { isCheck, type Block, type CaseBlock, type ChoiceBlock, type CompareBlock, type MethodCardBlock, type MultiBlock, type ScaleBlock, type SortBlock } from "@/lib/course/types";
+import { isCheck, type Block, type CaseBlock, type ChoiceBlock, type CompareBlock, type MethodCardBlock, type GlossaryBlock, type MultiBlock, type ScaleBlock, type SortBlock } from "@/lib/course/types";
 import type { Messages } from "@/lib/i18n";
 import { Check } from "./Check";
 import styles from "./BlockView.module.css";
@@ -66,6 +66,8 @@ export function BlockView({ block, progress, messages, onChoose, onWrite, onTry,
       return <Multi block={block} picked={progress.choices[block.id]} onChoose={(value) => onChoose(block.id, value)} />;
     case "sort":
       return <Sort block={block} progress={progress} messages={messages} onChoose={onChoose} />;
+    case "glossary":
+      return <Glossary block={block} messages={messages.glossary} />;
     case "method-card":
       return <MethodCard block={block} messages={messages.method} />;
     default:
@@ -309,5 +311,30 @@ function Sort({ block, progress, messages, onChoose }: { block: SortBlock<string
         );
       })}
     </div>
+  );
+}
+
+function Glossary({ block, messages: m }: { block: GlossaryBlock<string>; messages: Messages["course"]["glossary"] }) {
+  return (
+    <section className="stack" aria-labelledby={`title-${block.id}`}>
+      <h3 id={`title-${block.id}`} className={styles.prompt}>{block.title}</h3>
+      {block.note && <p className="muted small">{block.note}</p>}
+      <div className={styles.glossary}>
+        {block.terms.map((term) => (
+          <details key={term.id} className={styles.term}>
+            <summary>
+              <span lang="en">{term.term}</span>
+              <span>{term.name}</span>
+            </summary>
+            <div className="stack prose">
+              <p>{term.plain}</p>
+              {term.example && <p><strong>{m.example}</strong>{term.example}</p>}
+              {term.confusion && <p><strong>{m.confusion}</strong>{term.confusion}</p>}
+              {term.later && <p className="muted small"><strong>{m.later}</strong>{term.later}</p>}
+            </div>
+          </details>
+        ))}
+      </div>
+    </section>
   );
 }
