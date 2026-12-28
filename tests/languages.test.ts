@@ -3,7 +3,7 @@ import { readdirSync } from "node:fs";
 import { test } from "node:test";
 
 /** Proper names that stay in English on Chinese pages. */
-const properNames = /Open Educator Web|Open Stack|Cloudflare Worker|Ollama Cloud|\bAI\b/g;
+const properNames = /Open Educator Web|Open Stack|Cloudflare Worker|Ollama Cloud|TBCL|TOCFL|\bAI\b/g;
 
 function strings(value: unknown, path: string): [string, string][] {
   if (typeof value === "string") return [[path, value]];

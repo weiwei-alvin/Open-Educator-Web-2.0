@@ -24,6 +24,7 @@ export const common: Translation<typeof source> = {
   footer: {
     mission: "Empowering every educator to become a better educator.",
     preview: "This site is being built. Anything marked “Coming soon” does not work yet.",
+    feedback: "Give us feedback",
   },
   notFound: {
     title: "We can’t find that page",

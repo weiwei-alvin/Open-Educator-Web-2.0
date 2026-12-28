@@ -41,7 +41,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
         <main id="main" tabIndex={-1}>
           {children}
         </main>
-        <SiteFooter messages={common} />
+        <SiteFooter messages={common} locale={locale} />
       </body>
     </html>
   );

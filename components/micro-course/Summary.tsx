@@ -76,6 +76,9 @@ export function Summary({ language, messages, comingSoon, hypothesis, plan, cour
           <li>
             <Link href={`/${language}/studio`}>{m.experiment}</Link> <StatusTag>{comingSoon}</StatusTag>
           </li>
+          <li>
+            <Link href={`/${language}/feedback`}>{m.feedback}</Link>
+          </li>
         </ul>
       </div>
     </section>

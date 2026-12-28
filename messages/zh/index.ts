@@ -4,6 +4,7 @@ import { common } from "./common";
 import { community } from "./community";
 import { course } from "./course";
 import { experiment } from "./experiment";
+import { feedback } from "./feedback";
 import { home } from "./home";
 import { learning } from "./learning";
 import { library } from "./library";
@@ -28,4 +29,5 @@ export const zh = {
   microCourse,
   community,
   about,
+  feedback,
 };

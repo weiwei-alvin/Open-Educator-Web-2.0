@@ -72,10 +72,10 @@ test("later answers change the order, the support and what speaks against it", (
   const guided = run({ practice: "guided" });
   const free = run({ practice: "free", independent: "unseen" });
   assert.equal(guided[0].id, "not-thought-of");
-  assert.equal(guided[0].support, "你選的「看過，大多用錯」和「選擇、填空或照句型換字」支持這個可能。");
+  assert.equal(guided[0].support, "您選的「看過，大多用錯」和「選擇、填空或照句型換字」支持這個可能。");
   assert.notEqual(free[0].id, free.at(-1)?.id);
   assert.equal(free.at(-1)?.id, "prompts-stay");
-  assert.match(free.at(-1)!.counter_evidence, /^你選的「沒有提示，自己寫一段或說一段」不支持這個可能。/);
+  assert.match(free.at(-1)!.counter_evidence, /^您選的「沒有提示，自己寫一段或說一段」不支持這個可能。/);
   assert.match(free.at(-1)!.support, /^目前沒有/);
 });
 

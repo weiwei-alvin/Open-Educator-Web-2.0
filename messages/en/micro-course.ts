@@ -78,6 +78,7 @@ export const microCourse: Translation<typeof source> = {
     next: "Where to go next",
     course: "See the other units in this course",
     experiment: "Shared experiment: Where does the AI answer go wrong?",
+    feedback: "Finished trying it? Tell us three things",
   },
   arrival: {
     waiting: "Receiving what your own AI passed on…",

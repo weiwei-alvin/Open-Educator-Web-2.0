@@ -7,7 +7,7 @@
     "en": "Teaching the Present Perfect with Backward Design"
   },
   "intro": {
-    "zh": "從一個常見的課堂難題開始：學生考得很好，寫作時卻用不出來。這門課用逆向設計，陪你把目標、證據和練習對準。",
+    "zh": "從一個常見的課堂難題開始：學生考得很好，寫作時卻用不出來。這門課用逆向設計，陪您把目標、證據和練習對準。",
     "en": "Start with a familiar classroom problem: students do well on the test but can’t use the grammar when they write. This course uses backward design to help you line up your goal, evidence and practice."
   },
   "units": [
@@ -70,7 +70,7 @@
         {
           "id": "judgement",
           "title": {
-            "zh": "你的判斷",
+            "zh": "您的判斷",
             "en": "Your judgement"
           },
           "blocks": [
@@ -89,7 +89,7 @@
                     "en": "Yes, they have"
                   },
                   "feedback": {
-                    "zh": "這份成績支持一部分的判斷：看到選項時，多數學生認得出正確的形式。不過，教案的目標是在寫作裡使用，選擇題並沒有請學生寫。先記住你的判斷，下一步會看到寫作的結果。",
+                    "zh": "這份成績支持一部分的判斷：看到選項時，多數學生認得出正確的形式。不過，教案的目標是在寫作裡使用，選擇題並沒有請學生寫。先記住您的判斷，下一步會看到寫作的結果。",
                     "en": "The result supports part of your judgement: given options, most students recognise the correct form. But the goal is to use it in writing, and multiple-choice questions never asked them to write. Keep your judgement in mind. The next step shows their writing."
                   }
                 },
@@ -100,7 +100,7 @@
                     "en": "No, not yet"
                   },
                   "feedback": {
-                    "zh": "你的懷疑有道理，但目前的證據還撐不起這個結論。24 位學生答對，表示他們至少認得這個形式。要說「還沒學會」，得先看到他們在寫作裡用不出來。",
+                    "zh": "您的懷疑有道理，但目前的證據還撐不起這個結論。24 位學生答對，表示他們至少認得這個形式。要說「還沒學會」，得先看到他們在寫作裡用不出來。",
                     "en": "Your doubt is reasonable, but the evidence so far can’t carry that conclusion. 24 students answered correctly, so they at least recognise the form. To say “not yet”, you would need to see that they can’t use it in writing."
                   }
                 },
@@ -111,7 +111,7 @@
                     "en": "I can’t tell yet"
                   },
                   "feedback": {
-                    "zh": "你沒有急著下結論。目前只看得到選擇題，寫作那一塊還是空白。接下來要問的是：補上哪一種證據，才能判斷？",
+                    "zh": "您沒有急著下結論。目前只看得到選擇題，寫作那一塊還是空白。接下來要問的是：補上哪一種證據，才能判斷？",
                     "en": "You held back from a conclusion. So far you can only see multiple-choice results, and the writing is still a blank. The next question is what evidence would let you decide."
                   }
                 }
@@ -121,7 +121,7 @@
               "id": "reason",
               "type": "choice",
               "prompt": {
-                "zh": "哪一個理由最接近你的想法？",
+                "zh": "哪一個理由最接近您的想法？",
                 "en": "Which reason is closest to your thinking?"
               },
               "options": [
@@ -224,15 +224,15 @@
                 "choice": "learned",
                 "options": {
                   "yes": {
-                    "zh": "你剛才判斷「學會了」。選擇題的證據沒有錯，只是它回答的是另一個問題：學生認不認得。加上寫作以後，你會怎麼修改這個判斷？",
+                    "zh": "您剛才判斷「學會了」。選擇題的證據沒有錯，只是它回答的是另一個問題：學生認不認得。加上寫作以後，您會怎麼修改這個判斷？",
                     "en": "You judged that they had learned it. The multiple-choice evidence wasn’t wrong. It answered a different question: whether students recognise the form. With the writing added, how would you change your judgement?"
                   },
                   "no": {
-                    "zh": "你剛才判斷「還沒學會」。現在有寫作的證據了，而且可以說得更準確：多數學生認得這個形式，但很少主動使用，用了也常常不對。",
+                    "zh": "您剛才判斷「還沒學會」。現在有寫作的證據了，而且可以說得更準確：多數學生認得這個形式，但很少主動使用，用了也常常不對。",
                     "en": "You judged that they hadn’t learned it yet. Now you have evidence from their writing, and you can be more precise: most students recognise the form, but few use it by themselves, and they often get it wrong."
                   },
                   "unsure": {
-                    "zh": "你剛才選擇「還不能確定」。現在補上了寫作的證據，可以往前一步：多數學生認得這個形式，但還不能在寫作裡穩定使用。",
+                    "zh": "您剛才選擇「還不能確定」。現在補上了寫作的證據，可以往前一步：多數學生認得這個形式，但還不能在寫作裡穩定使用。",
                     "en": "You said you couldn’t tell yet. With the evidence from their writing, you can go one step further: most students recognise the form but can’t yet use it reliably in writing."
                   }
                 }
@@ -499,7 +499,7 @@
                   "en": "Students do well on multiple-choice questions but can’t use it when they write or speak."
                 },
                 {
-                  "zh": "你說得出希望學生最後能自己做到什麼。",
+                  "zh": "您說得出希望學生最後能自己做到什麼。",
                   "en": "You can say what you want students to be able to do on their own."
                 }
               ],
@@ -513,7 +513,7 @@
                   "en": "Students simply ran out of time, or the topic didn’t call for this grammar. Try another topic first."
                 },
                 {
-                  "zh": "你需要保證有效的做法。這些出處支持的是方法背後的想法，沒有研究過這堂課。",
+                  "zh": "您需要保證有效的做法。這些出處支持的是方法背後的想法，沒有研究過這堂課。",
                   "en": "You need something guaranteed to work. These sources support the thinking behind the method. They did not study this lesson."
                 }
               ]
@@ -523,7 +523,7 @@
         {
           "id": "your-class",
           "title": {
-            "zh": "回到你的課堂",
+            "zh": "回到您的課堂",
             "en": "Back to your classroom"
           },
           "blocks": [
@@ -531,7 +531,7 @@
               "id": "own-alignment",
               "type": "reflection",
               "prompt": {
-                "zh": "想一個你最近教過的重點。你的目標、證據和練習，有哪一個沒有對準？",
+                "zh": "想一個您最近教過的重點。您的目標、證據和練習，有哪一個沒有對準？",
                 "en": "Think of something you taught recently. Among your goal, evidence and practice, which one doesn’t line up?"
               },
               "hint": {
@@ -543,7 +543,7 @@
         }
       ],
       "closing": {
-        "zh": "你先做了判斷，再用寫作的證據檢查它，也看到證據和練習怎麼和目標錯位。單元二會接著談怎麼把三件事對準。",
+        "zh": "您先做了判斷，再用寫作的證據檢查它，也看到證據和練習怎麼和目標錯位。單元二會接著談怎麼把三件事對準。",
         "en": "You made a judgement, checked it against evidence from students’ writing, and saw the misalignment between the goal and the evidence and practice. Unit 2 shows how to line all three up."
       }
     },
@@ -558,7 +558,7 @@
         "en": "The three stages of backward design"
       },
       "summary": {
-        "zh": "先想清楚要看到什麼成果，再決定用什麼證據判斷，最後才安排活動。有六題檢核，答錯時會先給你提示。",
+        "zh": "先想清楚要看到什麼成果，再決定用什麼證據判斷，最後才安排活動。有六題檢核，答錯時會先給您提示。",
         "en": "Decide what result you want to see, then what evidence would show it, and only then plan the activities. It has six check questions, with a hint first when an answer is wrong."
       },
       "status": "open",
@@ -662,7 +662,7 @@
               "id": "order-check",
               "type": "choice",
               "prompt": {
-                "zh": "你下星期要教現在完成式，手上有一份學生很喜歡的遊戲學習單。照逆向設計的順序，你會先做哪一件事？",
+                "zh": "您下星期要教現在完成式，手上有一份學生很喜歡的遊戲學習單。照逆向設計的順序，您會先做哪一件事？",
                 "en": "You will teach the present perfect next week, and you have a game worksheet that students love. Following backward design, what would you do first?"
               },
               "options": [
@@ -673,7 +673,7 @@
                     "en": "Decide how many minutes the game needs"
                   },
                   "feedback": {
-                    "zh": "時間要配合活動，那活動又要配合什麼？想一想，遊戲結束時，你希望學生多會了什麼。",
+                    "zh": "時間要配合活動，那活動又要配合什麼？想一想，遊戲結束時，您希望學生多會了什麼。",
                     "en": "The time depends on the activity. What does the activity depend on? Think about what you want students to be able to do when the game ends."
                   }
                 },
@@ -684,7 +684,7 @@
                     "en": "Write a quiz to see whether the game worked"
                   },
                   "feedback": {
-                    "zh": "你已經想到證據了。不過，小考要問什麼，得先知道另一件事。那是什麼？",
+                    "zh": "您已經想到證據了。不過，小考要問什麼，得先知道另一件事。那是什麼？",
                     "en": "You are already thinking about evidence. But something else decides what the quiz should ask. What is it?"
                   }
                 },
@@ -695,7 +695,7 @@
                     "en": "Write down what students should be able to do on their own"
                   },
                   "feedback": {
-                    "zh": "對，你從終點開始。",
+                    "zh": "對，您從終點開始。",
                     "en": "Yes, you started from the end point."
                   }
                 },
@@ -706,7 +706,7 @@
                     "en": "Find more worksheets on the same grammar"
                   },
                   "feedback": {
-                    "zh": "材料變多了，還是得挑。你會用什麼標準來挑？",
+                    "zh": "材料變多了，還是得挑。您會用什麼標準來挑？",
                     "en": "With more materials you still have to choose. What would you use to choose between them?"
                   }
                 }
@@ -840,7 +840,7 @@
               "id": "results-check",
               "type": "choice",
               "prompt": {
-                "zh": "哪一個寫法最能讓你判斷，學生會不會用現在完成式說經驗？",
+                "zh": "哪一個寫法最能讓您判斷，學生會不會用現在完成式說經驗？",
                 "en": "Which wording best lets you judge whether students can use the present perfect to talk about experience?"
               },
               "options": [
@@ -851,7 +851,7 @@
                     "en": "Students understand how the present perfect is used"
                   },
                   "feedback": {
-                    "zh": "「了解」發生在學生心裡。你會讀到或聽到什麼，才知道他們了解了？",
+                    "zh": "「了解」發生在學生心裡。您會讀到或聽到什麼，才知道他們了解了？",
                     "en": "Understanding happens inside students’ heads. What would you read or hear that tells you they understand?"
                   }
                 },
@@ -862,7 +862,7 @@
                     "en": "When writing about their own experience, students use the present perfect correctly without prompts"
                   },
                   "feedback": {
-                    "zh": "對，這句話說得出你會看到什麼。",
+                    "zh": "對，這句話說得出您會看到什麼。",
                     "en": "Yes, this tells you what you would see."
                   }
                 },
@@ -873,7 +873,7 @@
                     "en": "Students finish the present perfect worksheet and hand it in on time"
                   },
                   "feedback": {
-                    "zh": "你看得到學生寫完了。可是看著提示填空，和自己寫出句子，都叫「寫完」。哪一種才是你要的？",
+                    "zh": "您看得到學生寫完了。可是看著提示填空，和自己寫出句子，都叫「寫完」。哪一種才是您要的？",
                     "en": "You can see that they finished. But filling gaps with prompts and writing their own sentences both count as finishing. Which one do you want?"
                   }
                 },
@@ -916,7 +916,7 @@
               "id": "evidence-intro",
               "type": "text",
               "body": {
-                "zh": "第二階段問的是：看到什麼，你才相信學生做到了？這就是可接受的證據。證據要學生做的事，要和成果裡寫的一樣。",
+                "zh": "第二階段問的是：看到什麼，您才相信學生做到了？這就是可接受的證據。證據要學生做的事，要和成果裡寫的一樣。",
                 "en": "Stage 2 asks: what would you need to see to believe students can do it? That is acceptable evidence. It should ask students to do the same thing as the results you wrote."
               }
             },
@@ -1084,7 +1084,7 @@
               "id": "rates-check",
               "type": "choice",
               "prompt": {
-                "zh": "假設一班有 28 位學生寫完信。只有 3 位試著用現在完成式，寫出來的句子全部用對。你會怎麼判讀？",
+                "zh": "假設一班有 28 位學生寫完信。只有 3 位試著用現在完成式，寫出來的句子全部用對。您會怎麼判讀？",
                 "en": "Suppose 28 students have written their letters. Only 3 of them tried the present perfect, and all their sentences were right. How would you read this?"
               },
               "options": [
@@ -1095,7 +1095,7 @@
                     "en": "Those who tried got it right, but most students didn’t try it by themselves"
                   },
                   "feedback": {
-                    "zh": "對，你把兩個數字分開看了。",
+                    "zh": "對，您把兩個數字分開看了。",
                     "en": "Yes, you read the two numbers separately."
                   }
                 },
@@ -1128,7 +1128,7 @@
                     "en": "The task must be bad, so this result is useless"
                   },
                   "feedback": {
-                    "zh": "題目確實可能有影響，值得再檢查。不過在放棄以前，這次的結果已經告訴你哪些事？",
+                    "zh": "題目確實可能有影響，值得再檢查。不過在放棄以前，這次的結果已經告訴您哪些事？",
                     "en": "The task may well have played a part and is worth checking. But before you give up on it, what has this result already told you?"
                   }
                 }
@@ -1168,7 +1168,7 @@
               "id": "activities-support",
               "type": "text",
               "body": {
-                "zh": "一開始可以多給一點幫助，例如句型卡，之後再慢慢拿掉。這種暫時的幫助叫做鷹架。如果一直沒有拿掉，你就看不出學生自己會不會。",
+                "zh": "一開始可以多給一點幫助，例如句型卡，之後再慢慢拿掉。這種暫時的幫助叫做鷹架。如果一直沒有拿掉，您就看不出學生自己會不會。",
                 "en": "Give more help at first, such as sentence cards, then take it away bit by bit. This temporary help is called scaffolding. If it is never removed, you can’t tell what students can do on their own."
               }
             },
@@ -1270,7 +1270,7 @@
                     "en": "Repeat the same pair work with the cards until everyone is fluent"
                   },
                   "feedback": {
-                    "zh": "多練會更順。可是卡片一直都在，你分得出學生是記得了，還是照著唸嗎？",
+                    "zh": "多練會更順。可是卡片一直都在，您分得出學生是記得了，還是照著唸嗎？",
                     "en": "More practice makes it smoother. But with the cards always there, can you tell whether students remember it or are reading it out?"
                   }
                 },
@@ -1417,7 +1417,7 @@
               "id": "redesign-limit",
               "type": "text",
               "body": {
-                "zh": "這是為了說明而寫的示範設計，還沒有在真實班級試過。你的班級需要的活動和步數可能不同。",
+                "zh": "這是為了說明而寫的示範設計，還沒有在真實班級試過。您的班級需要的活動和步數可能不同。",
                 "en": "This design was written for illustration and has not been tried with a real class. Your class may need different activities or a different number of steps."
               }
             },
@@ -1447,7 +1447,7 @@
                     "en": "The activities, because students never get to ask and answer aloud"
                   },
                   "feedback": {
-                    "zh": "對，你找到斷掉的地方了。",
+                    "zh": "對，您找到斷掉的地方了。",
                     "en": "Yes, you found the break."
                   }
                 },
@@ -1557,17 +1557,17 @@
               ],
               "when": [
                 {
-                  "zh": "你要設計一堂新課，或改一堂教完卻看不到效果的課。",
+                  "zh": "您要設計一堂新課，或改一堂教完卻看不到效果的課。",
                   "en": "You are planning a new lesson, or changing one that didn’t show the effect you wanted."
                 },
                 {
-                  "zh": "你希望學生沒有提示時，也能自己說或寫出來。",
+                  "zh": "您希望學生沒有提示時，也能自己說或寫出來。",
                   "en": "You want students to say or write it on their own, without prompts."
                 }
               ],
               "notWhen": [
                 {
-                  "zh": "你還不知道學生現在會什麼。先看一次他們的作品，再決定成果。",
+                  "zh": "您還不知道學生現在會什麼。先看一次他們的作品，再決定成果。",
                   "en": "You don’t know yet what students can do. Look at their work once before deciding on the results."
                 },
                 {
@@ -1575,7 +1575,7 @@
                   "en": "The point of the lesson is open exploration, and fixing the results in advance would limit students."
                 },
                 {
-                  "zh": "你需要保證成績會進步的做法。我們初步查找時，沒有找到能確認這一點的統合分析。",
+                  "zh": "您需要保證成績會進步的做法。我們初步查找時，沒有找到能確認這一點的統合分析。",
                   "en": "You need something guaranteed to raise scores. In a first search, we did not find a meta-analysis that confirms this."
                 }
               ]
@@ -1584,7 +1584,7 @@
         }
       ],
       "closing": {
-        "zh": "你把同一堂課從成果、證據到活動重新設計了一次。單元三換成你自己的主題：用同樣的順序，寫一份明天能用的教案。",
+        "zh": "您把同一堂課從成果、證據到活動重新設計了一次。單元三換成您自己的主題：用同樣的順序，寫一份明天能用的教案。",
         "en": "You designed the same lesson again, from results to evidence to activities. In Unit 3, you do it with your own topic: follow the same order and write a plan you can use tomorrow."
       }
     },
@@ -1595,11 +1595,11 @@
         "en": "Unit 3"
       },
       "title": {
-        "zh": "設計你自己的",
+        "zh": "設計您自己的",
         "en": "Design your own"
       },
       "summary": {
-        "zh": "把方法用在你要教的主題，做出一份明天能用的教案。",
+        "zh": "把方法用在您要教的主題，做出一份明天能用的教案。",
         "en": "Apply the method to a topic you teach and make a lesson plan you can use tomorrow."
       },
       "status": "open",
@@ -1607,7 +1607,7 @@
         {
           "id": "worksheet",
           "title": {
-            "zh": "設計你自己的課",
+            "zh": "設計您自己的課",
             "en": "Design your own lesson"
           },
           "blocks": [
@@ -1622,7 +1622,7 @@
                 {
                   "id": "topic",
                   "label": {
-                    "zh": "你要教什麼",
+                    "zh": "您要教什麼",
                     "en": "What you are teaching"
                   },
                   "hint": {
@@ -1637,7 +1637,7 @@
                     "en": "What students will be able to do"
                   },
                   "hint": {
-                    "zh": "寫你看得到或聽得到的事。「了解」和「知道」看不出來。",
+                    "zh": "寫您看得到或聽得到的事。「了解」和「知道」看不出來。",
                     "en": "Write something you can see or hear. You can’t see “understand” or “know”."
                   }
                 },
@@ -1659,7 +1659,7 @@
                     "en": "Attempt rate: how many try it unprompted"
                   },
                   "hint": {
-                    "zh": "寫下你怎麼數，還有你希望看到的數字。",
+                    "zh": "寫下您怎麼數，還有您希望看到的數字。",
                     "en": "Write how you will count, and the number you hope to see."
                   }
                 },
@@ -1721,11 +1721,11 @@
                 {
                   "id": "prediction",
                   "label": {
-                    "zh": "你的預測",
+                    "zh": "您的預測",
                     "en": "Your prediction"
                   },
                   "hint": {
-                    "zh": "你猜學生會怎麼做？猜錯也很有用，之後拿來和課堂對照。",
+                    "zh": "您猜學生會怎麼做？猜錯也很有用，之後拿來和課堂對照。",
                     "en": "What do you think students will do? A wrong guess is useful too. You will compare it with what happens."
                   }
                 },
@@ -1854,7 +1854,7 @@
         }
       ],
       "closing": {
-        "zh": "你把目標、證據和活動排在一起看，選了一小步，也寫下預測。接下來就是帶進教室試一次。",
+        "zh": "您把目標、證據和活動排在一起看，選了一小步，也寫下預測。接下來就是帶進教室試一次。",
         "en": "You lined up your goal, evidence and activities, chose one small step and wrote a prediction. Next, try it in your classroom."
       }
     }

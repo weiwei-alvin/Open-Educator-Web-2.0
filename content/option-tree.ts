@@ -50,7 +50,7 @@ export const optionTree: OptionTree = {
       label: { zh: "考試會，自己寫或說就用不出來", en: "They pass the test but can’t use it in their own writing or speaking" },
       topicFallback: { zh: "這個用法", en: "this form" },
       fit: {
-        zh: "和你的情況很接近：案例裡的學生答對了選擇題，自己寫的時候卻很少用，用了也常常不對。",
+        zh: "和您的情況很接近：案例裡的學生答對了選擇題，自己寫的時候卻很少用，用了也常常不對。",
         en: "This is close to your situation: the students in the case answered multiple-choice questions correctly, but rarely used the form in their own writing and often got it wrong.",
       },
       hypotheses: [
@@ -103,7 +103,7 @@ export const optionTree: OptionTree = {
       label: { zh: "幾個相近的用法分不清楚", en: "They mix up forms that are close to each other" },
       topicFallback: { zh: "這幾個用法", en: "these forms" },
       fit: {
-        zh: "案例教的是現在完成式，主題可能和你的不同。可以借用的是這個看法：你想讓學生做到什麼、你拿什麼來看、平常怎麼練——這三件事有沒有對上。它不會教你怎麼解釋這幾個用法的差別。",
+        zh: "案例教的是現在完成式，主題可能和您的不同。可以借用的是這個看法：您想讓學生做到什麼、您拿什麼來看、平常怎麼練——這三件事有沒有對上。它不會教您怎麼解釋這幾個用法的差別。",
         en: "The case is about the present perfect, so the topic may differ from yours. What you can borrow is this way of looking at it: what you want students to be able to do, what you look at to tell, and how they usually practise. Do those three match? It won’t show you how to explain the difference between these forms.",
       },
       hypotheses: [
@@ -156,7 +156,7 @@ export const optionTree: OptionTree = {
       label: { zh: "學生不開口，或只回答單字", en: "They stay quiet or answer in single words" },
       topicFallback: { zh: "這個主題", en: "this topic" },
       fit: {
-        zh: "案例談的是寫作，不是開口說。可以借用的是這個看法：你想讓學生做到什麼、你拿什麼來看、平常怎麼練——這三件事有沒有對上。學生害怕開口的部分，這堂課幫不上忙。",
+        zh: "案例談的是寫作，不是開口說。可以借用的是這個看法：您想讓學生做到什麼、您拿什麼來看、平常怎麼練——這三件事有沒有對上。學生害怕開口的部分，這堂課幫不上忙。",
         en: "The case is about writing, not speaking. What you can borrow is this way of looking at it: what you want students to be able to do, what you look at to tell, and how they usually practise. Do those three match? It won’t help with students’ fear of speaking.",
       },
       hypotheses: [

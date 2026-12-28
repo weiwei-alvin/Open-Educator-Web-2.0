@@ -117,6 +117,17 @@ LMS 是上述區域共用的底層服務，不另設獨立 LMS 頁面。
 能力架構（已裁示 2026-12-24）：以研究版 **78 項能力、五級模型**為正式標準，證據紀錄與能力評量（competency_assessor）依此判定；站上 **15 個能力領域**作為老師看到的分類，78 項逐項對照歸入 15 領域（對照表為一次性建置，之後所有課程共用）。老師介面先只顯示領域層的成長與證據，不顯示等級分數；等級判定附證據、規準與理由，不自動升級、不總分、不排名。對照表完成前，課程只標學科與知識節點，不宣稱能力升級；執行者找不到 78 項原始清單時須停下回報，不得自行編造。
 
 
+### 4.1 共同核心＋領域專精（2026-12-28 裁示）
+
+二十一科是英文老師的師培地圖；華語老師的科目不同。Academy 改為共同核心＋領域專精兩軌，老師依自己教的語言切換（教兩種的兩軌都可看）。既有 21 科編號與第一堂課標示不變。
+
+- **共同核心 11 科**（所有語言教師共用）：01 教育學基礎、02 教育心理學、03 學習科學、04 教育哲學與倫理、06 第二語言習得、11 課程設計、12 教學設計、18 教學實習與反思實踐、19 教育研究方法、20 教育政策、法規與學生權益、21 教師專業關係、職涯與福祉。
+- **英文專精 5 科**：05 英語語言學、07 語言教學法、08 英語學科教學專業、09 教師語言能力與課堂語言、10 語言測驗與評量。英文軌維持 21 科五大領域呈現（13 教材設計、14 教育評量、15 數位教育與人工智慧、16 班級經營、17 差異化與融合教育在英文軌照原領域顯示）。
+- **華語專精 12 科**：C01 漢語語言學與跨語言對比 Chinese Linguistics and Contrastive Analysis、C02 華語語音、聲調與正音教學 Mandarin Phonetics, Tones and Pronunciation Pedagogy、C03 漢字結構、認知與識寫教學 Chinese Character Structure, Cognition and Literacy、C04 華語教學語法與偏誤分析 Pedagogical Chinese Grammar and Error Analysis、C05 華語詞彙學與 TBCL 分級教學 Chinese Lexicology and TBCL Graded Vocabulary、C06 華語聽說讀寫分項技能教學 Teaching the Four Skills in TCSL、C07 華語課室語言與標準口語示範 TCSL Classroom Discourse and Oral Modeling、C08 華人社會文化、台灣語境與跨文化中介 Chinese Society, Taiwanese Context and Intercultural Mediation、C09 台灣華語教材評估、改編與課程設計 TCSL Materials Evaluation, Adaptation and Curriculum Design、C10 TBCL 基準、TOCFL 測驗與課室評量 TBCL Standards, TOCFL and Classroom Assessment、C11 數位華語、線上同步教學與 AI 工具應用 Digital TCSL, Online Teaching and AI Tools、C12 多國籍、混齡與華裔／非華裔差異化教學 Differentiated TCSL for Diverse and Heritage Classrooms。
+- 13–17 的方法論在華語軌由延伸科目承接：教材與課程設計→C09、評量→C10、數位與 AI→C11、班級經營與差異化→C12，不在華語軌重複列科。
+- 來源：agy 研究報告《華語科目研究-agy.md》（教育部對外華語教學能力認證、台灣華語師培課綱、ACTFL／CEFR／TBCL／TOCFL），2026-12-28 戴良維同意採用；報告來源待小卡抽查，未查證項目（116 年新制細目、民間師訓課表、78 項能力對齊）不寫入規格宣稱。
+- 華語案例（「了」）掛 C04 華語教學語法與偏誤分析；共同核心課程（如逆向設計）兩軌共用同一堂，不重複建置。
+
 ## 5. 原生 LMS 與微課程
 
 ### 5.1 一堂完整的課（五段）
