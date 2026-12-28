@@ -91,7 +91,7 @@ export const renderedTypes: readonly string[] = [
   "method-card",
 ] satisfies RenderedBlock<unknown>["type"][];
 
-export type Step<L> = { id: string; title: L; blocks: Block<L>[] };
+export type Step<L> = { id: string; title: L; /** Suggested minutes for this step, when the module is timed. */ minutes?: number; blocks: Block<L>[] };
 
 export type Unit<L> = {
   id: string;

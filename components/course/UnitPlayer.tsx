@@ -8,7 +8,7 @@ import type { Messages } from "@/lib/i18n";
 import { noteFinishedPlans } from "@/lib/portfolio/practice";
 import { updatePortfolio } from "../portfolio/usePortfolio";
 import { FocusToggle } from "../CalmControls";
-import { minutesLeft } from "@/lib/preferences";
+import { minutesLeft, stepMinutesLeft } from "@/lib/preferences";
 import { BlockView } from "./BlockView";
 import { StepTimer } from "./StepTimer";
 import { Concepts } from "./Concepts";
@@ -105,7 +105,7 @@ export function UnitPlayer({ courseId, unit, units, messages: m, next, afterFini
               .replace("{n}", String(progress.step + 1))
               .replace("{m}", String(unit.steps.length))}
             {" · "}
-            {m.minutesLeft.replace("{n}", String(minutesLeft(unit.steps.length, progress.step, false)))}
+            {m.minutesLeft.replace("{n}", String(stepMinutesLeft(unit.steps.map((item) => item.minutes), progress.step) ?? minutesLeft(unit.steps.length, progress.step, false)))}{step.minutes ? ` · ${m.stepMinutes.replace("{n}", String(step.minutes))}` : ""}
           </p>
         )}
         <p className="action-row">

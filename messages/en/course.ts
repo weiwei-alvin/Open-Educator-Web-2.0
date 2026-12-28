@@ -63,6 +63,7 @@ export const course: Translation<typeof source> = {
   restartConfirm: "Erase and start over",
   restartCancel: "Keep my progress",
   minutesLeft: "About {n} minutes from this step; stop when done",
+  stepMinutes: "this step about {n} minutes",
   resumeHere: "Picking up where you left off: step {n} is open for you.",
   doneStep: "Done",
   focusMode: "Focus mode (hide the menu)",

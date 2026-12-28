@@ -63,6 +63,7 @@ export const course = {
   restartConfirm: "清除並重新開始",
   restartCancel: "保留進度",
   minutesLeft: "這一步起約 {n} 分鐘，做完就可以停",
+  stepMinutes: "這一步約 {n} 分鐘",
   resumeHere: "接著上次：您停在第 {n} 步，已經幫您打開了。",
   doneStep: "已完成",
   focusMode: "專注模式（隱藏選單）",

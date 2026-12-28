@@ -82,7 +82,17 @@ export default async function SyllabusPage({
                 <span>{m.moduleColumns.output}</span>
                 {mod.output}
               </p>
-              <StatusTag>{m.opening}</StatusTag>
+              {(mod.id === "M0" || mod.id === "M1") ? (
+                <p className="action-row">
+                  <Link className="btn-primary" href={`/${locale}/academy/backward-design/${mod.id.toLowerCase()}`}>
+                    {m.startModule}
+                    <Icon name="arrow" size={18} />
+                  </Link>
+                  <StatusTag>{m.openNow}</StatusTag>
+                </p>
+              ) : (
+                <StatusTag>{m.opening}</StatusTag>
+              )}
             </li>
           ))}
         </ol>

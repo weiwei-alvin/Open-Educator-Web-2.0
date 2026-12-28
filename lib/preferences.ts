@@ -19,3 +19,9 @@ export function minutesLeft(totalSteps: number, currentStep: number, finished: b
   if (finished) return 0;
   return Math.max(1, (totalSteps - currentStep) * 2);
 }
+
+/** Minutes from the current step onward, using each step's own estimate when given. */
+export function stepMinutesLeft(minutes: (number | undefined)[], currentStep: number): number | null {
+  const rest = minutes.slice(currentStep);
+  return rest.every((value) => typeof value === "number") ? rest.reduce((sum, value) => sum + (value ?? 0), 0) : null;
+}
