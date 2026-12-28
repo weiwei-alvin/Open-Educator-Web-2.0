@@ -5,7 +5,7 @@ import { localizeCourse } from "../lib/course/localize.ts";
 import { worksheetOf } from "../lib/course/types.ts";
 import { checkSheet } from "../lib/portfolio/checks.ts";
 import { planMarkdown, portfolioJson, portfolioMarkdown } from "../lib/portfolio/export.ts";
-import { currentRecord, emptyPortfolio, fromDifficulty, savePlan, sheetFields, startRecord, type Sheet, type SheetField } from "../lib/portfolio/record.ts";
+import { currentRecord, emptyPortfolio, fromDifficulty, missingFields, requiredFields, resolveSheet, savePlan, sheetFields, startRecord, type Sheet, type SheetField } from "../lib/portfolio/record.ts";
 import { startPractice } from "../lib/portfolio/practice.ts";
 import { findResume } from "../lib/portfolio/resume.ts";
 import { examplesOf, planNow } from "../lib/portfolio/worksheet.ts";
@@ -113,4 +113,9 @@ test("a returning teacher is asked about the right thing", () => {
   const more = [...done1, mark("unit-2", false, false)];
   assert.equal(ask(waiting, more), "compare");
   assert.deepEqual({ ...findResume(emptyPortfolio, more, zh, today) }, { ask: "unit", record: undefined, unitId: "unit-2" });
+});
+
+test("required blanks are listed, never a false pass (FIX-16)", () => {
+  assert.deepEqual(missingFields(resolveSheet(sheet({}, null), zh)), [...requiredFields]);
+  assert.deepEqual(missingFields(resolveSheet(sheet({ next_step: "先試一次", prediction: "一半的人" }), zh)), []);
 });

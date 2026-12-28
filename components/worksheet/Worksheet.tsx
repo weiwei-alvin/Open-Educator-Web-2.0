@@ -64,6 +64,7 @@ export function Worksheet({ locale, courseId, units, block, closing, messages: m
   const plan = planNow(sheet, examples);
   const label = (field: SheetField) => block.fields.find(({ id }) => id === field)?.label ?? field;
   const checks = checking ? checkSheet(sheet, examples) : [];
+  const missingRequired = checking ? missingFields(plan.fields) : [];
   const saved = record?.plan;
   const locked = record !== undefined && isLocked(record);
   const changed = record !== undefined && changedSincePlan(record);
@@ -230,7 +231,17 @@ export function Worksheet({ locale, courseId, units, block, closing, messages: m
             <div role="status" className="stack">
               {checking && (
                 <p className="prose">
-                  {checks.length > 0 ? m.check.found.replace("{n}", String(checks.length)) : m.check.clear}
+                  {checks.length > 0 || missingRequired.length > 0
+                    ? m.check.found.replace("{n}", String(checks.length + missingRequired.length))
+                    : m.check.clear}
+                </p>
+              )}
+              {missingRequired.length > 0 && (
+                <p className="prose">
+                  {m.check.missingRequired.replace(
+                    "{fields}",
+                    missingRequired.map(label).join(locale === "zh" ? "、" : ", "),
+                  )}
                 </p>
               )}
               {checks.length > 0 && (

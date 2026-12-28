@@ -69,6 +69,7 @@ export default async function UnitPage({ params }: Props) {
         </>
       ) : (
         <UnitPlayer
+          locale={locale}
           courseId={course.id}
           unit={unit}
           units={units}

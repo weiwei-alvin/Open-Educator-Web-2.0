@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { punct } from "@/lib/punct";
 import { usePathname } from "next/navigation";
 import type { Messages } from "@/lib/i18n";
 import type { Locale } from "@/lib/locale";
@@ -20,7 +21,7 @@ export function Breadcrumbs({ locale, messages }: { locale: Locale; messages: Me
               <span aria-current="page">
                 <span className={styles.currentMark} aria-hidden="true">▸ </span>
                 {crumb.label}
-                <span className="visually-hidden">（{messages.currentHere}）</span>
+                <span className="visually-hidden">{punct(locale).open}{messages.currentHere}{punct(locale).close}</span>
               </span>
             ) : (
               <Link href={crumb.href}>{crumb.label}</Link>

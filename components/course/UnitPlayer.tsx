@@ -5,6 +5,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { blockingBlock, conceptMarks, emptyProgress, revealAnswer, tryAnswer, type Progress } from "@/lib/course/progress";
 import { isCheck, type Unit } from "@/lib/course/types";
 import type { Messages } from "@/lib/i18n";
+import { punct } from "@/lib/punct";
 import { noteFinishedPlans } from "@/lib/portfolio/practice";
 import { updatePortfolio } from "../portfolio/usePortfolio";
 import { FocusToggle } from "../CalmControls";
@@ -18,6 +19,7 @@ import { useProgress } from "./useProgress";
 import { readUnitMarks } from "./useUnitMarks";
 
 type Props = {
+  locale: string;
   courseId: string;
   unit: Unit<string>;
   /** Every open unit except the worksheet, to tell when the content is done. */
@@ -28,7 +30,7 @@ type Props = {
   afterFinish?: ReactNode;
 };
 
-export function UnitPlayer({ courseId, unit, units, messages: m, next, afterFinish }: Props) {
+export function UnitPlayer({ locale, courseId, unit, units, messages: m, next, afterFinish }: Props) {
   const { progress, save, clear, cannotSave } = useProgress(courseId, unit);
   const [problem, setProblem] = useState("");
   const heading = useRef<HTMLHeadingElement>(null);
@@ -99,7 +101,7 @@ export function UnitPlayer({ courseId, unit, units, messages: m, next, afterFini
             <li key={id}>
               <button
                 type="button"
-                aria-label={`${index + 1} ${title}${index < progress.reached || progress.finished ? `（${m.doneStep}）` : ""}`}
+                aria-label={`${index + 1} ${title}${index < progress.reached || progress.finished ? `${punct(locale).open}${m.doneStep}${punct(locale).close}` : ""}`}
                 aria-current={!progress.finished && index === progress.step ? "step" : undefined}
                 onClick={() => goTo(index)}
               >
@@ -156,6 +158,7 @@ export function UnitPlayer({ courseId, unit, units, messages: m, next, afterFini
           </h2>
           {step.blocks.map((block) => (
             <BlockView
+              locale={locale}
               key={block.id}
               block={block}
               progress={progress}

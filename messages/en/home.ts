@@ -7,7 +7,6 @@ export const home: Translation<typeof source> = {
     "Open Educator Web is a training and shared-experiment space for teachers: learn a teaching method here, try it in your classroom, and experiment alongside fellow teachers.",
   todayOne: "Just one thing today",
   todayNote: "About 10 minutes. Stop when it is done; the other entries are below, no need to read them all.",
-  moreEntries: "Other entries (open when you want)",
   firstCourse: {
     heading: "First course",
     title: "Backward design, through the present perfect",

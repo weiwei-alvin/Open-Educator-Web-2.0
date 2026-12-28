@@ -55,11 +55,6 @@ export const course: Translation<typeof source> = {
   needChoice: "Answer every question in this step before moving on.",
   needCheck: "There is still a check question to finish. Answer it correctly or see the explanation to move on.",
   needReflection: "Write down your thoughts first. One sentence is enough.",
-  referenceAnswer: {
-    show: "Show the reference analysis",
-    hide: "Hide the reference analysis",
-    locked: "Write your judgement above first; then you can open the reference analysis.",
-  },
   finished: "You finished this unit",
   nextUnit: "Next: {unit}",
   cannotSave: "This browser doesn’t let the site save data. You can carry on, but your progress won’t be kept after you leave.",

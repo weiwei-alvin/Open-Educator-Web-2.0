@@ -105,26 +105,6 @@ export function WelcomeGuide({ locale, messages: m }: { locale: Locale; messages
               </Link>
             </li>
           )}
-          <li>
-            <button
-              type="button"
-              onClick={() => {
-                setTourStarted(true);
-                setTourOpen(true);
-              }}
-            >
-              <span className={styles.taskIcon}><Icon name="intro" /></span>
-              <strong>{m.welcome.tasks.intro.name}</strong>
-              <span>{m.welcome.tasks.intro.body}</span>
-            </button>
-          </li>
-          <li>
-            <button type="button" onClick={dismiss}>
-              <span className={styles.taskIcon}><Icon name="explore" /></span>
-              <strong>{m.welcome.tasks.explore.name}</strong>
-              <span>{m.welcome.tasks.explore.body}</span>
-            </button>
-          </li>
         </ul>
       <p className="muted small">{m.welcome.localNote}</p>
     </section>
@@ -140,7 +120,7 @@ export function ReplayGuide({ locale, label }: { locale: Locale; label: string }
       type="button"
       className={styles.replay}
       onClick={() => {
-        save({ status: "not_started", step: 0, tour: "not_started" });
+        save({ status: "not_started", step: 0, tour: "in_progress" });
         router.push(`/${locale}#welcome-guide-title`);
       }}
     >

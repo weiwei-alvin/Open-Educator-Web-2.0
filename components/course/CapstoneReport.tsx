@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { punct } from "@/lib/punct";
 import { useState, useSyncExternalStore } from "react";
 import { read, subscribe, write } from "@/lib/browser-store";
 import {
@@ -64,7 +65,7 @@ export function CapstoneReport({ courseId, locale, units, messages: m }: Props) 
             {" · "}
             {piece.status === "missing" ? m.missing : m.draft}
             {" · "}
-            {m.from} {piece.from.map((id) => id.toUpperCase()).join("、")}{" "}
+            {m.from} {piece.from.map((id) => id.toUpperCase()).join(punct(locale).join)}{" "}
             <Link href={`/${locale}/academy/backward-design/${piece.from[0]}`}>{m.edit}</Link>
             {piece.text && <p style={{ whiteSpace: "pre-wrap" }}>{piece.text}</p>}
           </li>

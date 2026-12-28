@@ -6,11 +6,13 @@
  * stay in Check.tsx; this only reports which option is picked.
  */
 import { useEffect, useMemo } from "react";
+import { punct } from "@/lib/punct";
 import { Model } from "survey-core";
 import { Survey } from "survey-react-ui";
 import "survey-core/survey-core.min.css";
 
 type Props = {
+  locale: string;
   id: string;
   prompt: string;
   options: { id: string; label: string; note?: string }[];
@@ -19,7 +21,7 @@ type Props = {
   onPick: (option: string) => void;
 };
 
-export function SurveyChoice({ id, prompt, options, value, disabled, onPick }: Props) {
+export function SurveyChoice({ locale, id, prompt, options, value, disabled, onPick }: Props) {
   const model = useMemo(() => {
     const survey = new Model({
       showNavigationButtons: false,
@@ -31,7 +33,7 @@ export function SurveyChoice({ id, prompt, options, value, disabled, onPick }: P
           title: prompt,
           choices: options.map((option) => ({
             value: option.id,
-            text: option.note ? `${option.label}（${option.note}）` : option.label,
+            text: option.note ? `${option.label}${punct(locale).open}${option.note}${punct(locale).close}` : option.label,
           })),
         },
       ],
@@ -52,10 +54,10 @@ export function SurveyChoice({ id, prompt, options, value, disabled, onPick }: P
     if (question) {
       question.choices = options.map((option) => ({
         value: option.id,
-        text: option.note ? `${option.label}（${option.note}）` : option.label,
+        text: option.note ? `${option.label}${punct(locale).open}${option.note}${punct(locale).close}` : option.label,
       }));
     }
-  }, [model, id, options]);
+  }, [model, id, options, locale]);
 
   return <Survey model={model} />;
 }

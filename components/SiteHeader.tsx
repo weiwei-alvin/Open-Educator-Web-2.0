@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { punct } from "@/lib/punct";
 import { usePathname } from "next/navigation";
 import type { Messages } from "@/lib/i18n";
 import { pendingReports, type Round } from "@/lib/learning/engine";
@@ -58,7 +59,7 @@ export function SiteHeader({ locale, messages, rounds }: Props) {
                   <Link href={href} aria-current={isHere ? "page" : undefined} data-tour={area === "help" || area === "pathway" ? area : undefined}>
                     {isHere && <span aria-hidden="true">▸ </span>}
                     {messages.nav[area]}
-                    {isHere && <span className="visually-hidden">（{messages.currentHere}）</span>}
+                    {isHere && <span className="visually-hidden">{punct(locale).open}{messages.currentHere}{punct(locale).close}</span>}
                     {area === "pathway" && due > 0 && (
                       <>
                         <span className={styles.due} aria-hidden="true">

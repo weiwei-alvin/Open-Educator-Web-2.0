@@ -11,6 +11,7 @@ const SurveyChoice = dynamic(() => import("./SurveyChoice").then((m) => m.Survey
 import buttons from "./UnitPlayer.module.css";
 
 type Props = {
+  locale: string;
   block: CheckBlock<string>;
   progress: Progress;
   messages: Messages["course"]["tutor"];
@@ -19,7 +20,7 @@ type Props = {
 };
 
 /** A check question with the tutor beside it: hints first, the explanation after that. */
-export function Check({ block, progress, messages: m, onTry, onReveal }: Props) {
+export function Check({ locale, block, progress, messages: m, onTry, onReveal }: Props) {
   const { tries, solved, revealed, canReveal } = checkState(block, progress);
   // Picking is not answering: arrow keys move through radios, and each move would count as a try.
   const [picked, setPicked] = useState<string>();
@@ -42,6 +43,7 @@ export function Check({ block, progress, messages: m, onTry, onReveal }: Props) 
     <fieldset id={`block-${block.id}`} tabIndex={-1} className={styles.choice}>
       <legend className="sr-only">{block.prompt}</legend>
       <SurveyChoice
+        locale={locale}
         id={block.id}
         prompt={block.prompt}
         options={block.options.map(({ id, label }) => ({

@@ -88,10 +88,10 @@ test("guidance state is separate and survives bad data", () => {
   assert.deepEqual(parseGuidance('{"status":"bogus","step":-2}'), { status: "not_started", step: 0, tour: "not_started" });
 });
 
-test("spotlight tour auto-starts once and tracks separately from welcome", () => {
-  assert.equal(shouldAutoStartTour(parseGuidance(null)), true);
-  // Old saved state without a tour field still gets the tour once.
-  assert.equal(shouldAutoStartTour(parseGuidance('{"status":"dismissed","step":0}')), true);
+test("spotlight tour never auto-starts; only an explicit replay opens it (FIX-17)", () => {
+  assert.equal(shouldAutoStartTour(parseGuidance(null)), false);
+  assert.equal(shouldAutoStartTour(parseGuidance('{"status":"dismissed","step":0}')), false);
+  assert.equal(shouldAutoStartTour(parseGuidance('{"status":"not_started","step":0,"tour":"in_progress"}')), true);
   assert.equal(shouldAutoStartTour(parseGuidance('{"status":"not_started","step":0,"tour":"completed"}')), false);
   assert.equal(shouldAutoStartTour(parseGuidance('{"status":"not_started","step":0,"tour":"dismissed"}')), false);
   assert.deepEqual([...TOUR_ANCHORS], ["doors", "first-course", "academy", "help", "pathway"]);
@@ -109,4 +109,11 @@ test("welcome tasks only point at real destinations", () => {
   assert.equal(en.intro?.steps?.length, 4);
   assert.match(zh.welcome.title, /您/);
   assert.doesNotMatch(JSON.stringify(zh), /你/);
+});
+
+test("breadcrumbs name the module, not the raw id (FIX-18)", () => {
+  const zhCrumbs = breadcrumbs("/zh/academy/backward-design/m5", "zh", zh.crumbs);
+  assert.equal(zhCrumbs.at(-1)?.label, "M5 設計有意義的表現任務");
+  const enCrumbs = breadcrumbs("/en/academy/backward-design/m5", "en", en.crumbs as Record<string, string>);
+  assert.equal(enCrumbs.at(-1)?.label, "M5 Designing meaningful performance tasks");
 });

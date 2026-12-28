@@ -117,10 +117,11 @@ export function agentStart(
     difficulty: messages[0] ?? "",
     evidence: messages.slice(1).join("\n"),
     hypotheses: [confirmed(picked, text)],
-    // The agents write no worksheet drafts. Only the evidence they found missing carries over.
+    // The agents write no worksheet drafts. What they found missing stays on the
+    // hypothesis; it is not a task, so it never prefills the evidence-task field.
     sheet: {
       example: fromDifficulty,
-      prefill: picked?.missing ? { evidence_task: picked.missing } : {},
+      prefill: {},
       answers: {},
     },
   };

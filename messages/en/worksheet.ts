@@ -38,6 +38,7 @@ export const worksheet: Translation<typeof source> = {
     note: "These are fixed rules that only look at the words you used. This is not AI and it can be wrong. It won’t change anything for you; you decide.",
     clear: "Nothing seems out of line. That doesn’t prove the plan will work. What happens in class will tell you.",
     found: "Places worth another look: {n}",
+    missingRequired: "These boxes are still empty, and the plan cannot be finished without them: {fields}",
     items: {
       "topic-changed":
         "You changed the topic, but this box still has the example’s text. Rewrite it for your topic, or the plan will be about two different things.",

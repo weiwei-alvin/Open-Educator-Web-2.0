@@ -38,8 +38,6 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
           <ResumeCard part={part} messages={worksheet.resume} />
         </div>
       )}
-      <details className={styles.more}>
-        <summary className={styles.moreSummary}>{home.moreEntries}</summary>
       <div className={styles.doors} data-tour="doors">
         <section className={`${styles.experiment} reveal`} aria-labelledby="experiment-heading">
           <div className={styles.heading}>
@@ -81,7 +79,6 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
           <BottleneckForm messages={bottleneck} href={`/${locale}/micro-course`} />
         </section>
       </div>
-      </details>
       <div className={styles.cards}>
         <section className={`${styles.card} reveal`} aria-labelledby="first-course-heading" data-tour="first-course">
           <p className={styles.cardHeading} id="first-course-heading">{home.firstCourse.heading}</p>
