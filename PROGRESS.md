@@ -1,6 +1,10 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
-最後更新：2026-12-28（小卡，首頁視覺修復，分支 `homepage-visual-fix`）
+最後更新：2026-12-28（小卡，學院華語軌修復，分支 `academy-mandarin-visible`）
+
+## 2026-12-28 小卡：學院華語軌科目可見修復（分支 `academy-mandarin-visible`，未推送）
+
+戴良維回報華語教學科目是空的。根源：切換華語軌是同路徑換 searchParams，Motion 捲動浮現只依 pathname 重新觀察，新區塊永遠停在透明狀態；未開放學科降級（變灰變小）也讓科目像不存在。修復：Motion 依 pathname＋searchParams 重新觀察（layout 以 Suspense 包裹）；學院科目區塊移除 reveal 不藏內容；未開放科目名稱恢復正常字色字級，每科加「即將開放」狀態標籤（英文 Coming soon）；英文軌同步。驗證：lint 0 錯誤（5 既有警告）、npm test 115/115、tsc 通過。未驗證：真機畫面、build（VM 連不到 Google Fonts）。未推送、未部署，待核准。
 
 ## 2026-12-28 小卡：首頁視覺修復（分支 `homepage-visual-fix`，未推送）
 

@@ -19,13 +19,18 @@ export default async function AcademyPage({
   const { locale } = await params;
   const requested = (await searchParams).track;
   const track: Track = tracks.includes(requested as Track) ? (requested as Track) : "english";
-  const { academy: m, course: courseMessages } = getMessages(locale);
+  const { academy: m, common, course: courseMessages } = getMessages(locale);
   const firstCourse = getCourse(firstCourseId, locale);
 
   const disciplineRow = (number: string, name: string) => (
     <li key={number} className={firstCourse && number === firstCourse.discipline ? styles.row : `${styles.row} ${styles.rowQuiet}`}>
       <span className={styles.number}>{number}</span>
       <span className={styles.name}>{name}</span>
+      {!(firstCourse && number === firstCourse.discipline) && (
+        <span className={styles.status}>
+          <StatusTag>{common.status.comingSoon}</StatusTag>
+        </span>
+      )}
       {firstCourse && number === firstCourse.discipline && (
         <div className={styles.course}>
           <p>
@@ -73,7 +78,7 @@ export default async function AcademyPage({
       {track === "english" ? (
         <div className={styles.contents}>
           {domains.map(({ key, numeral, disciplines }) => (
-            <section key={key} className={`${styles.domain} reveal`} aria-labelledby={`domain-${key}`}>
+            <section key={key} className={`${styles.domain}`} aria-labelledby={`domain-${key}`}>
               <div className={styles.heading}>
                 <span className={styles.numeral} aria-hidden="true">
                   {numeral}
@@ -90,7 +95,7 @@ export default async function AcademyPage({
         </div>
       ) : (
         <div className={styles.contents}>
-          <section className={`${styles.domain} reveal`} aria-labelledby="common-core">
+          <section className={`${styles.domain}`} aria-labelledby="common-core">
             <div className={styles.heading}>
               <div>
                 <h2 id="common-core">{m.tracks.commonCore}</h2>
@@ -100,7 +105,7 @@ export default async function AcademyPage({
               {commonCore.map((number) => disciplineRow(number, m.disciplines[number]))}
             </ol>
           </section>
-          <section className={`${styles.domain} reveal`} aria-labelledby="mandarin-specialization">
+          <section className={`${styles.domain}`} aria-labelledby="mandarin-specialization">
             <div className={styles.heading}>
               <div>
                 <h2 id="mandarin-specialization">{m.tracks.mandarinSpecialization}</h2>

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import { usePathname } from "next/navigation";
+import { usePathname, useSearchParams } from "next/navigation";
 
 /**
  * Scroll reveal for elements marked .reveal. Content is visible without JS;
@@ -9,6 +9,7 @@ import { usePathname } from "next/navigation";
  */
 export function Motion() {
   const pathname = usePathname();
+  const searchParams = useSearchParams();
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     document.documentElement.classList.add("js-motion");
@@ -26,6 +27,6 @@ export function Motion() {
     );
     targets.forEach((target) => observer.observe(target));
     return () => observer.disconnect();
-  }, [pathname]);
+  }, [pathname, searchParams]);
   return null;
 }

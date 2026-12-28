@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { Suspense } from "react";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Motion } from "@/components/Motion";
@@ -40,7 +41,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
           messages={{ siteName: common.siteName, navLabel: common.navLabel, nav: common.nav, pending: common.pending, currentHere: navigation.currentHere }}
           rounds={rounds.map(({ id, startsOn }) => ({ id, startsOn }))}
         />
-        <Motion />
+        <Suspense fallback={null}><Motion /></Suspense>
         <main id="main" tabIndex={-1}>
           <Breadcrumbs locale={locale} messages={navigation} />
           {children}
