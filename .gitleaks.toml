@@ -1,0 +1,12 @@
+# FIX-01：預設規則之外，本專案的本機金鑰檔只要入庫就報紅，
+# 不論內容格式（裸 token 沒有關鍵字，預設規則抓不到）。
+title = "OEW gitleaks config"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "oew-local-secret-file"
+description = "Local secret file committed to the repo"
+path = '''(^|/)(\.feedback-export-token|\.ip-hash-secret)$'''
+regex = '''.+'''

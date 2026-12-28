@@ -105,7 +105,7 @@ export const microCourse: Translation<typeof source> = {
     leadPartial: "This is everything that can be handed back so far. Parts you haven’t done stay blank. Nothing is filled in for you.",
     notIncluded: "Not handed back: the evidence you added, your answers in the unit, the other worksheet fields and any other record. If the text contains someone’s name, change it in the worksheet first.",
     textLabel: "What would be handed back",
-    disclosure: "Once handed back, the AI on the demo page reads this summary, and it goes through this site’s Cloudflare Worker to Ollama Cloud again.",
+    disclosure: "Once handed back, the AI on the demo page reads this summary, and it goes through this site’s Cloudflare Worker to the Llama 3.3 model on Cloudflare Workers AI again.",
     send: "Hand back to my AI",
     copy: "Copy as text",
     sending: "Handing back…",
@@ -139,7 +139,7 @@ export const microCourse: Translation<typeof source> = {
   chat: {
     label: "Where did a recent lesson get stuck?",
     placeholder: "For example: they pass the grammar quiz but never use it when they write…",
-    disclosure: "Once you send it, what you write goes through this site’s Cloudflare Worker to an AI model on Ollama Cloud. This site does not log conversations. Please leave out the names of students, schools, classes or anyone else.",
+    disclosure: "Once you send it, what you write goes through this site’s Cloudflare Worker to the Llama 3.3 model on Cloudflare Workers AI. This site does not log conversations. Please leave out the names of students, schools, classes or anyone else.",
     sendFirst: "Agree and send",
     send: "Send",
     empty: "Nothing written yet. One sentence is enough.",

@@ -45,7 +45,9 @@ test("case figures stay as decided and both languages stand alone", () => {
   walk(load());
   for (const { zh, en } of texts) {
     assert.ok(en?.trim(), `missing English for ${zh}`);
-    assert.doesNotMatch(zh, /[A-Za-z]{2,}/, `English in Chinese text: ${zh}`);
+    // Course Chinese may carry English terms and teaching examples (whitelist);
+    // a hole left as "see the English version" is never acceptable.
+    assert.doesNotMatch(zh, /見英文版|英文例句見|英文詞見/, `placeholder in Chinese text: ${zh}`);
     assert.doesNotMatch(en ?? "", /[　-鿿＀-￯]/, `Chinese in English text: ${en}`);
     assert.doesNotMatch(zh, /你(?!們)/, `teacher addressed as 你: ${zh}`);
   }

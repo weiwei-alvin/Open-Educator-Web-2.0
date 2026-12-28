@@ -18,7 +18,7 @@ export const MAX_BODY_BYTES = 64 * 1024;
 export const AI_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 
 // 客戶端（network 定義）送來的模型名。舊名保留相容已部署的 network，
-// 一律映射到 AI_MODEL；回應的 model 欄位照客戶端送來的名字回。
+// 一律映射到 AI_MODEL；回應的 model 欄位填實際模型 AI_MODEL（見 sse.js）。
 export const MODELS = {
   [AI_MODEL]: {},
   "deepseek-v4.1-flash:1017": {},

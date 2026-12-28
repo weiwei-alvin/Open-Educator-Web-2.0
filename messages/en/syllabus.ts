@@ -74,6 +74,7 @@ export const syllabus: Translation<typeof source> = {
     { name: "Focused workshop", detail: "You already have a lesson plan and want to redesign it quickly.", hours: "3–6 hours" },
     { name: "Problem-driven micro-learning", detail: "You face a specific classroom difficulty and start with one small step. The three units available now are this entry.", hours: "15–45 minutes" },
   ],
-  startLink: "Start with the micro-learning entry: backward design through the present perfect",
+  startCourse: "Start with M0",
+  startLink: "15-minute taster: backward design through the present perfect",
   note: "No scores, levels or rankings are shown here. You see your own evidence, rubric descriptions and next steps.",
 };

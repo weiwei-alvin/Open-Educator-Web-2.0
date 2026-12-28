@@ -19,7 +19,7 @@
   --color-heading: var(--ink);
   --color-link: var(--ink);
   --color-line: var(--grid-green);        /* decorative rules and paper grid */
-  --color-line-strong: var(--ink-soft);   /* control boundaries */
+  --color-line-strong: #6b8575;   /* control boundaries, >=3.8:1 on paper */
   --color-status: var(--grid-green-deep);
 
   --color-panel: var(--ink);              /* the one dark surface */

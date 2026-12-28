@@ -26,7 +26,21 @@ export function validateCourse(data: unknown): string[] {
       (error) => `${location(error) || "(course)"}: ${error.message}`,
     );
   }
-  return referenceErrors(data as Course);
+  return [...placeholderErrors(data), ...referenceErrors(data as Course)];
+}
+
+/** Placeholder text must never ship: an example or term left as "see the English version" is a hole in the lesson. */
+const placeholders = /見英文版|英文例句見|英文詞見|\bTODO\b|\bTBD\b|Lorem ipsum/i;
+
+function placeholderErrors(value: unknown, path = ""): string[] {
+  if (typeof value === "string") {
+    return placeholders.test(value) ? [`${path || "(course)"}: placeholder text "${value.match(placeholders)?.[0]}"`] : [];
+  }
+  if (Array.isArray(value)) return value.flatMap((item, i) => placeholderErrors(item, `${path}[${i}]`));
+  if (value && typeof value === "object") {
+    return Object.entries(value).flatMap(([key, item]) => placeholderErrors(item, path ? `${path}.${key}` : key));
+  }
+  return [];
 }
 
 /** Rules a schema cannot express: unique ids, valid links between blocks, showable content. */

@@ -6,6 +6,7 @@ import { agentStart, hypothesesFor, scriptedStart, type Answers } from "../lib/m
 import { currentRecord, emptyPortfolio, parsePortfolio, startRecord } from "../lib/portfolio/record.ts";
 import { microCourse as en } from "../messages/en/micro-course.ts";
 import { microCourse as zh } from "../messages/zh/micro-course.ts";
+import { strings as callerStrings } from "../agent/caller/strings.js";
 
 const languages = {
   zh: { tree: localize<OptionTree<string>>(optionTree, "zh"), phrases: zh.tree.phrases },
@@ -126,4 +127,20 @@ test("an AI hypothesis keeps the teacher's words, and drafts only the missing ev
   assert.deepEqual([start.mode, start.difficulty, start.evidence], ["agent", "第一句", "證據一\n證據二"]);
   assert.deepEqual(start.sheet?.prefill, { evidence_task: "d" });
   assert.equal(start.hypotheses?.[0].edited, false);
+});
+
+test("consent copy names the actual provider: Workers AI Llama 3.3, never Ollama", () => {
+  const disclosures = [
+    zh.handback!.disclosure,
+    zh.chat!.disclosure,
+    en.handback!.disclosure,
+    en.chat!.disclosure,
+    callerStrings.zh.chat.consentPath,
+    callerStrings.en.chat.consentPath,
+  ] as string[];
+  for (const text of disclosures) {
+    assert.match(text, /Workers AI/);
+    assert.match(text, /Llama 3\.3/);
+    assert.doesNotMatch(text, /Ollama/);
+  }
 });

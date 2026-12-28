@@ -98,7 +98,8 @@ export function breadcrumbs(
             ? labels.round
             : segment;
     crumbs.push({
-      href,
+      // There is no /courses index page; the "courses" level lives in the Academy.
+      href: segment === "courses" && index === 0 ? `/${locale}/academy` : href,
       label: known ?? fallback ?? segment,
       current: index === segments.length - 1,
     });

@@ -3,7 +3,7 @@
 版本：0.6.1（2026-12-27；以 0.6 審定版為底的補正，合併後生效）
 狀態：已審定（戴良維核准，2026-12-26）；取代 0.5 版，推上 repo 仍須逐次核准
 技術組合（已裁示）：Next.js（App Router）＋ Vercel ＋ Supabase（Auth／Postgres／Storage／RLS）
-模型（已裁示）：Ollama Cloud DeepSeek V4.1 Flash `:1017`（關閉思考），經 Cloudflare Worker 提供預設模式
+模型（2026-12-28 裁示）：Cloudflare Workers AI 免費額度 `@cf/meta/llama-3.3-70b-instruct-fp8-fast`，經 Cloudflare Worker 提供預設模式（取代 Ollama Cloud）
 
 ### 0.6 版修訂摘要
 
@@ -299,14 +299,14 @@ Open Stack 開放書庫是小卡為回應 peer composition 提出的架構，**�
 - API：Next.js Route Handlers 為 BFF；瀏覽器不直連 service role；所有寫入經伺服器驗證身分與權限。
 - Local-first：未登入紀錄存瀏覽器（§7.1）；登入後合併上雲（時間戳與課程狀態機規則解衝突，伺服器為準、本地可匯出）。
 
-### 10.1 模型來源、預算與限流（已裁示 2026-12-26）
+### 10.1 模型來源、預算與限流（已裁示 2026-12-26；2026-12-28 改 Workers AI 免費額度）
 
-- **預設模式必做**：老師與評審不用貼 key 就能跑真的 agent。瀏覽器 → Cloudflare Worker → Ollama Cloud；Worker 使用放在伺服器端的 Ollama key（publisher key），模型 allowlist 鎖定 `deepseek-v4.1-flash:1017`、關閉思考、單次輸出 token 上限寫死。Worker 不記錄對話內容與金鑰；同意畫面告知輸入經 Worker 送 Ollama Cloud（Ollama 表示不記錄、不拿來訓練，主機主要在美國、也可能轉到歐洲）。
-- **預算硬上限每月 US$20**：Worker 以 token 用量即時估算成本（DeepSeek 一律用尖峰價、每次呼叫多算 US$0.00001，只會高估；帳單校準見附錄 A），達上限即停用預設模式、降回 scripted 並明說額度用完，次月（台灣時間）自動恢復。子上限：每日 US$3、每小時 US$1；單一 session 成本上限 US$0.05（取代次數上限）；單一 IP 每天最多 10 個 session；達月額度 50% 與 80% 記錄警示（不記錄對話內容）。IP 只存每天更換的加密雜湊；中途斷線保留預扣金額；呼叫過一次就算一個 session。
+- **預設模式必做**：老師與評審不用貼 key 就能跑真的 agent。瀏覽器 → Cloudflare Worker → Cloudflare Workers AI（env.AI binding，無外部金鑰）；模型鎖定 `@cf/meta/llama-3.3-70b-instruct-fp8-fast`，免費額度限流寫死（每日 200、每小時 60、session 30、IP 每天 10 session），超限降 scripted 明說。Worker 不記錄對話內容；同意畫面告知輸入經 Worker 送 Cloudflare Workers AI。
+- **零費用硬上限**：預設模式用 Cloudflare Workers AI 免費額度，不綁付費模型金鑰；限流寫死（每日 200 次、每小時 60 次、單一 session 30 次、單一 IP 每天 10 個 session），環境變數只能調低。超限即降回 scripted 並明說，不產生費用；額度跨 50% 與 80% 記錄警示（不記錄對話內容）。IP 只存每天更換的加密雜湊。
 - 現有 Worker 是透傳訪客 key 的 BYOK proxy，**不能直接當預設模式**；預設模式用獨立 endpoint 與獨立規矩，兩種模式不得混用金鑰。公開預設 endpoint 須短效 session token、per-IP 限流、模型 allowlist、max tokens、預算熔斷與 kill switch；Origin 檢查不足以防濫用。示範呼叫端網域加入 allowlist，但同套 token 與限流。
-- **BYOK 之後再加**：金鑰只留老師瀏覽器、只送選定 router，永不進 URL、manifest、network spec、prompt、action arguments、traces、analytics 或 peer-site requests。若保留 Ollama BYOK，proxy 做成 2.0 網站同源路徑（例如 `/api/model-proxy`），不用獨立 workers.dev 網域；訪客金鑰不送伺服器儲存、不記錄。官方建置工具要求填 `byok_router`，正式版不得留範本值。
+- **BYOK 之後再加**：金鑰只留老師瀏覽器、只送選定 router，永不進 URL、manifest、network spec、prompt、action arguments、traces、analytics 或 peer-site requests。若做 BYOK，proxy 做成 2.0 網站同源路徑（例如 `/api/model-proxy`），不用獨立 workers.dev 網域；訪客金鑰不送伺服器儲存、不記錄。官方建置工具要求填 `byok_router`，正式版不得留範本值。
 - **scripted fallback**：預算熔斷、模型不可用或格式驗證失敗時降回預寫選項樹，誠實標示。評審期間不得讓額度用完，否則官方檢查的「模型有回應」會失敗。
-- 同一 Ollama 帳號同時最多 3 個請求且有其他程式共用；評審期間 OEW 用獨立帳號或獨立 key，並停掉其他用途，避免排隊逾時。
+- 免費額度為全站共用上限，超限自動降級為固定選項樹並明說，不產生費用。
 - 測試：單元（狀態機、進度計算、內容 Schema、預算帳本）、整合（RLS 權限、同意流程、限流熔斷）、E2E（驗收路徑全程、中英切換、手機版面、跨網域載入）。本機通過、CI 通過、已部署、真人試用分開陳述。
 
 ## 11. 資料模型（摘要）

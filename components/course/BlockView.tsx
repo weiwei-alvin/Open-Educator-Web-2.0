@@ -1,4 +1,5 @@
 import type { Progress } from "@/lib/course/progress";
+import { paragraphs } from "@/lib/course/paragraphs";
 import { isCheck, type Block, type CaseBlock, type ChoiceBlock, type CompareBlock, type MethodCardBlock, type GlossaryBlock, type MultiBlock, type ScaleBlock, type SortBlock } from "@/lib/course/types";
 import type { Messages } from "@/lib/i18n";
 import { Check } from "./Check";
@@ -22,8 +23,14 @@ export function BlockView({ block, progress, messages, onChoose, onWrite, onTry,
       const reply = block.byChoice?.options[progress.choices[block.byChoice.choice]];
       return (
         <div className="stack prose">
-          {block.body && <p>{block.body}</p>}
-          {reply && <p className={styles.reply}>{reply}</p>}
+          {paragraphs(block.body).map((paragraph, index) => (
+            <p key={index}>{paragraph}</p>
+          ))}
+          {paragraphs(reply).map((paragraph, index) => (
+            <p key={`reply-${index}`} className={styles.reply}>
+              {paragraph}
+            </p>
+          ))}
         </div>
       );
     }

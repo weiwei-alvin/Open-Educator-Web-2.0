@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readdirSync } from "node:fs";
 import { test } from "node:test";
 import {
   breadcrumbs,
@@ -32,6 +33,50 @@ test("breadcrumbs name levels, not raw ids, and mark the current page", () => {
   assert.deepEqual(breadcrumbs("/zh/academy", "zh", zh.crumbs), []);
   const syllabus = breadcrumbs("/en/academy/backward-design", "en", en.crumbs as Record<string, string>);
   assert.equal(syllabus.at(-1)?.label, "Backward design, 24-hour syllabus");
+});
+
+test("every breadcrumb href on every route resolves to a real page (crawl)", () => {
+  // Route patterns from the app router; [param] matches one segment.
+  const appDir = new URL("../app/[locale]/", import.meta.url);
+  const patterns = readdirSync(appDir, { recursive: true })
+    .map(String)
+    .filter((entry) => entry.endsWith("page.tsx"))
+    .map((entry) => entry.replace(/\/?page\.tsx$/, "").split("/").filter(Boolean));
+  assert.ok(patterns.length >= 15, `only ${patterns.length} routes found`);
+  const sample: Record<string, string> = {
+    courseId: "teaching-present-perfect",
+    unitId: "unit-1",
+    moduleId: "m0",
+    roundId: "round-1",
+  };
+  const resolves = (href: string, locale: string) => {
+    const segments = href.replace(new RegExp(`^/${locale}`), "").split("/").filter(Boolean);
+    return patterns.some(
+      (pattern) =>
+        pattern.length === segments.length &&
+        pattern.every((part, i) => part.startsWith("[") || part === segments[i]),
+    );
+  };
+  const missing: string[] = [];
+  let checked = 0;
+  for (const locale of ["zh", "en"] as const) {
+    const labels = (locale === "zh" ? zh : en).crumbs as Record<string, string>;
+    for (const pattern of patterns) {
+      const pathname = `/${locale}/${pattern
+        .map((part) => (part.startsWith("[") ? sample[part.slice(1, -1)] ?? "sample" : part))
+        .join("/")}`;
+      for (const crumb of breadcrumbs(pathname, locale, labels)) {
+        checked++;
+        if (!resolves(crumb.href, locale)) missing.push(`${pathname} -> ${crumb.href}`);
+      }
+    }
+  }
+  assert.ok(checked > 0);
+  assert.deepEqual(missing, []);
+  // The courses level itself points at the Academy, not a missing index.
+  const crumbs = breadcrumbs("/zh/courses/teaching-present-perfect/unit-1", "zh", zh.crumbs);
+  assert.equal(crumbs[1].href, "/zh/academy");
+  assert.equal(crumbs[2].href, "/zh/courses/teaching-present-perfect");
 });
 
 test("guidance state is separate and survives bad data", () => {

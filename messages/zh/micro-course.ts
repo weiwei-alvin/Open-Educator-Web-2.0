@@ -102,7 +102,7 @@ export const microCourse = {
     leadPartial: "下面是目前能交回的全部內容。沒做完的部分會留空，不會替您補上。",
     notIncluded: "不會交回：您補充的證據、單元裡的作答、工作表的其他欄位，以及其他紀錄。如果文字裡有人名，請先到工作表改掉。",
     textLabel: "會交回的內容",
-    disclosure: "交回後，示範頁上的 AI 會讀這份摘要，內容會再經本站的 Cloudflare Worker 送到 Ollama Cloud。",
+    disclosure: "交回後，示範頁上的 AI 會讀這份摘要，內容會再經本站的 Cloudflare Worker 送到 Cloudflare Workers AI 的 Llama 3.3 模型。",
     send: "交回原本的 AI",
     copy: "複製文字",
     sending: "正在交回…",
@@ -136,7 +136,7 @@ export const microCourse = {
   chat: {
     label: "最近哪一堂課卡住了？",
     placeholder: "例如：文法選擇題都對，自己寫作文時卻不會用…",
-    disclosure: "送出後，您寫的內容會經本站的 Cloudflare Worker 送到 Ollama Cloud 的 AI 模型。本站不記錄對話內容。請不要寫學生、學校、班級或任何人的姓名。",
+    disclosure: "送出後，您寫的內容會經本站的 Cloudflare Worker 送到 Cloudflare Workers AI 的 Llama 3.3 模型。本站不記錄對話內容。請不要寫學生、學校、班級或任何人的姓名。",
     sendFirst: "同意並送出",
     send: "送出",
     empty: "還沒有寫內容。一句話就可以。",

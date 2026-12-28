@@ -28,8 +28,8 @@ export default async function SyllabusPage({
         <h1>{m.title}</h1>
         <p>{m.intro}</p>
         <p className="action-row">
-          <Link className="btn-primary" href={`/${locale}/courses/teaching-present-perfect`}>
-            {m.startLink}
+          <Link className="btn-primary" href={`/${locale}/academy/backward-design/m0`}>
+            {m.startCourse}
             <Icon name="arrow" size={18} />
           </Link>
           <StatusTag>{m.status}</StatusTag>
@@ -84,7 +84,7 @@ export default async function SyllabusPage({
               </p>
               {["M0", "M1", "M2", "M3", "M4", "M5", "M6", "M7", "M8"].includes(mod.id) ? (
                 <p className="action-row">
-                  <Link className="btn-primary" href={`/${locale}/academy/backward-design/${mod.id.toLowerCase()}`}>
+                  <Link className="btn-secondary" href={`/${locale}/academy/backward-design/${mod.id.toLowerCase()}`}>
                     {m.startModule}
                     <Icon name="arrow" size={18} />
                   </Link>
@@ -121,7 +121,7 @@ export default async function SyllabusPage({
           ))}
         </div>
         <p className="action-row">
-          <Link className="btn-primary" href={`/${locale}/courses/teaching-present-perfect`}>
+          <Link className="btn-secondary" href={`/${locale}/courses/teaching-present-perfect`}>
             {m.startLink}
             <Icon name="arrow" size={18} />
           </Link>

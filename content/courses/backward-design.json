@@ -7386,7 +7386,7 @@
             {
               "body": {
                 "en": "3.1 | The Difference Between Recall, Understanding, and Transfer\n\nYour task in this section: compare three samples — recitation, explanation, and answering in an unfamiliar situation — and state how far each allows you to infer.\n\nSuggested time: 25 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 14 minutes on your own design, and 3 minutes comparing and revising.\n\nKey ideas (Recall, Understanding, Transfer): the same correct answer may come from memorization or from judgment. First look at how much prompting the task provides, then at what decisions the student made independently. Changing the names while keeping the original sentence frame usually remains a near-replica exercise.",
-                "zh": "3.1｜記憶、理解與遷移的差異\n\n本節任務：請您比較背誦、解釋、陌生情境作答三份樣本，指出能推論到哪裡。\n\n建議 25 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 14 分鐘、比對修訂 3 分鐘。\n\n概念要點（記憶 記憶・理解 理解・遷移 遷移）：同一個正確答案，可能來自背誦，也可能來自判斷。請您先看題目給了多少提示，再看學生自己做了什麼決定。換掉人名卻保留原句框，通常仍是近似練習。"
+                "zh": "3.1｜記憶、理解與遷移的差異\n\n本節任務：請您比較背誦、解釋、陌生情境作答三份樣本，指出能推論到哪裡。\n\n建議 25 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 14 分鐘、比對修訂 3 分鐘。\n\n概念要點（記憶 Recall・理解 Understanding・遷移 Transfer）：同一個正確答案，可能來自背誦，也可能來自判斷。請您先看題目給了多少提示，再看學生自己做了什麼決定。換掉人名卻保留原句框，通常仍是近似練習。"
               },
               "id": "m3-pkg-3-1-task",
               "type": "text"
@@ -7395,7 +7395,7 @@
               "id": "m3-pkg-3-1-demo",
               "type": "text",
               "body": {
-                "zh": "示範：三份樣本\n甲背出 （英文例句見英文版）＋過去分詞。乙說明為何問經驗後，追問時間會改用過去式。丙在沒有句型提示的社團訪談中自己切換兩種時態。",
+                "zh": "示範：三份樣本\n甲背出 have＋過去分詞。乙說明為何問經驗後，追問時間會改用過去式。丙在沒有句型提示的社團訪談中自己切換兩種時態。",
                 "en": "Demonstration: Three Samples\nStudent A recites \"have + past participle.\" Student B explains why, after asking about experience, a follow-up question about a specific time switches to the past tense. Student C switches between the two tenses independently during a club interview with no sentence-pattern prompts."
               }
             },
@@ -7703,7 +7703,7 @@
             {
               "body": {
                 "en": "3.2 | The Six Facets of Understanding in UbD\n\nYour task in this section: analyze performance through the six facets — explanation, interpretation, application, perspective, empathy, and self-knowledge — then select the facets that fit this unit and explain your choice.\n\nSuggested time: 25 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 14 minutes on your own design, and 3 minutes comparing and revising.\n\nKey ideas (Six Facets of Understanding): use six angles to look for evidence of understanding. Explanation examines cause and principle; interpretation, meaning in context; application, whether the student can solve a problem; perspective, whether the student can compare standpoints; empathy, whether the student can understand from another person's situation; and self-knowledge, whether the student can recognize their own limitations. The six have no fixed order.",
-                "zh": "3.2｜理解導向設計 理解的六個面向\n\n本節任務：請您以解釋、詮釋、應用、觀點、同理、自我認識六面向分析表現，為本單元選適用面向並說明。\n\n建議 25 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 14 分鐘、比對修訂 3 分鐘。\n\n概念要點（理解的六個面向 六面向 （英文詞見英文版） 理解）：用六個角度找理解的證據。解釋看因果與原理，詮釋看情境意義，應用看能否解決問題，觀點看能否比較立場，同理看能否從他人處境理解，自我認識看能否察覺自己的限制。六者沒有固定先後。"
+                "zh": "3.2｜UbD 理解的六個面向\n\n本節任務：請您以解釋、詮釋、應用、觀點、同理、自我認識六面向分析表現，為本單元選適用面向並說明。\n\n建議 25 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 14 分鐘、比對修訂 3 分鐘。\n\n概念要點（理解的六個面向 Six Facets of Understanding）：用六個角度找理解的證據。解釋看因果與原理，詮釋看情境意義，應用看能否解決問題，觀點看能否比較立場，同理看能否從他人處境理解，自我認識看能否察覺自己的限制。六者沒有固定先後。"
               },
               "id": "m3-pkg-3-2-task",
               "type": "text"
@@ -7957,7 +7957,7 @@
             {
               "body": {
                 "en": "3.3 | Distilling Big Ideas\n\nYour task in this section: distill from the details of the teaching material a concept that can be used across units, ruling out answers that are merely topic names.\n\nSuggested time: 20 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 9 minutes on your own design, and 3 minutes comparing and revising.\n\nKey ideas (Big Ideas): start from relationships that recur throughout the unit. First remove page numbers, question types, and isolated details, then ask whether the concept can explain another text or another life situation. A concept can be expressed as a phrase; in the next section you will expand it into a complete claim.",
-                "zh": "3.3｜提煉核心概念（核心概念）\n\n本節任務：請您從教材細節提煉可跨單元使用的概念，排除只有主題名稱的答案。\n\n建議 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n\n概念要點（核心概念 核心概念）：從單元裡反覆出現的關係出發。先刪除頁碼、題型和孤立細節，再問這個概念能否解釋另一篇文本或另一個生活情境。概念可用短語表達，下一節再寫成完整主張。"
+                "zh": "3.3｜提煉核心概念（Big Ideas）\n\n本節任務：請您從教材細節提煉可跨單元使用的概念，排除只有主題名稱的答案。\n\n建議 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n\n概念要點（核心概念 Big Ideas）：從單元裡反覆出現的關係出發。先刪除頁碼、題型和孤立細節，再問這個概念能否解釋另一篇文本或另一個生活情境。概念可用短語表達，下一節再寫成完整主張。"
               },
               "id": "m3-pkg-3-3-task",
               "type": "text"
@@ -8228,7 +8228,7 @@
             {
               "body": {
                 "en": "3.4 | Building Enduring Understandings\n\nYour task in this section: write the concept as a complete, debatable statement, and use supporting and contrary cases to check its range of applicability.\n\nSuggested time: 25 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 14 minutes on your own design, and 3 minutes comparing and revising.\n\nKey ideas (Enduring Understanding): expand the big idea into a complete, testable claim. Try completing \"Students will understand that…\", then find a counterexample to check whether the conditions of applicability need to be qualified.",
-                "zh": "3.4｜建立核心理解（核心理解）\n\n本節任務：請您將概念寫成可討論的完整陳述，用正反案例檢查適用範圍。\n\n建議 25 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 14 分鐘、比對修訂 3 分鐘。\n\n概念要點（核心理解 （英文例句見英文版）理解）：把核心概念展開為可檢驗的完整主張。試著接上「學生將理解……」，再找一個反例，檢查是否需要限定適用條件。"
+                "zh": "3.4｜建立核心理解（Enduring Understandings）\n\n本節任務：請您將概念寫成可討論的完整陳述，用正反案例檢查適用範圍。\n\n建議 25 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 14 分鐘、比對修訂 3 分鐘。\n\n概念要點（核心理解 Enduring Understanding）：把核心概念展開為可檢驗的完整主張。試著接上「學生將理解……」，再找一個反例，檢查是否需要限定適用條件。"
               },
               "id": "m3-pkg-3-4-task",
               "type": "text"
@@ -8256,7 +8256,7 @@
             {
               "body": {
                 "en": "Reference analysis (read only after completing the judgment above)\n\n\"Have you ever volunteered?\" asks about experience up to now. \"How did it go?\" follows up on a known event and uses the past tense even though no time is stated explicitly. The shared background of the conversation must be taken into account.\n\nBring it back to your lesson plan (workbook task): write one complete claim, one supporting example, and one boundary case, then revise the claim once in light of the counterexample. In the workbook, record your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: write the concept as a complete, debatable statement, and use supporting and contrary cases to check its range of applicability. Mark where in your work a peer can verify this requirement, and fill any gaps with another concrete example.",
-                "zh": "參考解析（先完成上方判斷再讀）\n\n（英文例句見英文版）問截至現在的經驗。（英文例句見英文版）承接已知事件，雖無明寫時間仍用過去式。要考慮對話共同背景。\n\n帶回您的教案（工作表任務）：寫一個完整主張、一個支持例、一個邊界案例，依據反例再改寫一次。請在工作表填寫初稿或回答、支持判斷的材料，以及比對範例後保留或改動的地方。\n\n交件前核對：將概念寫成可討論的完整陳述，用正反案例檢查適用範圍。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。"
+                "zh": "參考解析（先完成上方判斷再讀）\n\nHave you ever volunteered? 問截至現在的經驗。How did it go? 承接已知事件，雖無明寫時間仍用過去式。要考慮對話共同背景。\n\n帶回您的教案（工作表任務）：寫一個完整主張、一個支持例、一個邊界案例，依據反例再改寫一次。請在工作表填寫初稿或回答、支持判斷的材料，以及比對範例後保留或改動的地方。\n\n交件前核對：將概念寫成可討論的完整陳述，用正反案例檢查適用範圍。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。"
               },
               "id": "m3-pkg-3-4-answer",
               "type": "text"
@@ -8408,7 +8408,7 @@
             {
               "body": {
                 "en": "3.5 | Designing Essential Questions\n\nYour task in this section: turn a closed question into one that can be inquired into repeatedly, and describe the different viewpoints it may invite.\n\nSuggested time: 25 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 14 minutes on your own design, and 3 minutes comparing and revising.\n\nKey ideas (Essential Question): a question worth sustained inquiry can be revisited across multiple cases, encouraging students to cite evidence, compare answers, and revise their judgments. An open question still needs a disciplinary focus.",
-                "zh": "3.5｜設計核心問題（核心問題）\n\n本節任務：請您將封閉題改為能反覆探究的問題，說明可能的不同觀點。\n\n建議 25 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 14 分鐘、比對修訂 3 分鐘。\n\n概念要點（核心問題 （英文例句見英文版））：值得持續探究的問題能在多個案例中重訪，鼓勵學生引用證據、比較答案與修正判斷。開放題仍需有學科焦點。"
+                "zh": "3.5｜設計核心問題（Essential Questions）\n\n本節任務：請您將封閉題改為能反覆探究的問題，說明可能的不同觀點。\n\n建議 25 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 14 分鐘、比對修訂 3 分鐘。\n\n概念要點（核心問題 Essential Question）：值得持續探究的問題能在多個案例中重訪，鼓勵學生引用證據、比較答案與修正判斷。開放題仍需有學科焦點。"
               },
               "id": "m3-pkg-3-5-task",
               "type": "text"
@@ -8417,7 +8417,7 @@
               "id": "m3-pkg-3-5-demo",
               "type": "text",
               "body": {
-                "zh": "示範：快問快答與核心問題\n「（英文詞見英文版） 的過去分詞是什麼？」適合快問快答。「同一段經驗，為何在履歷和日記裡會說得不同？」能帶出目的與時間視角。",
+                "zh": "示範：快問快答與核心問題\n「go 的過去分詞是什麼？」適合快問快答。「同一段經驗，為何在履歷和日記裡會說得不同？」能帶出目的與時間視角。",
                 "en": "Demonstration: Quick Recall Versus an Essential Question\n\"What is the past participle of go?\" suits quick-fire recall. \"Why is the same experience told differently in a résumé and in a diary?\" brings out purpose and time perspective."
               }
             },
@@ -8830,7 +8830,7 @@
             {
               "body": {
                 "en": "3.7 | Analyzing Common Student Misconceptions\n\nYour task in this section: predict one misconception, design diagnostic questions, and integrate the Stage 1 table.\n\nSuggested time: 30 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 19 minutes on your own design, and 3 minutes comparing and revising.\n\nKey ideas (Misconception and Diagnostic Questioning): the same error may stem from misunderstanding a rule, not remembering a word form, or time pressure. Design a set of short items that change only one condition at a time, then ask students to explain their reasoning before deciding the next step.",
-                "zh": "3.7｜分析學生常見迷思與錯誤理解\n\n本節任務：請您預測一個迷思，設計辨識問題並整合 階段 1 表。\n\n建議 30 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 19 分鐘、比對修訂 3 分鐘。\n\n概念要點（迷思 迷思・辨識性提問）：同一錯誤可來自規則誤解、詞形記不住或時間壓力。設計一組只改一個條件的短題，再請學生解釋理由，才能決定下一步。"
+                "zh": "3.7｜分析學生常見迷思與錯誤理解\n\n本節任務：請您預測一個迷思，設計辨識問題並整合 階段 1 表。\n\n建議 30 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 19 分鐘、比對修訂 3 分鐘。\n\n概念要點（迷思 Misconception・辨識性提問）：同一錯誤可來自規則誤解、詞形記不住或時間壓力。設計一組只改一個條件的短題，再請學生解釋理由，才能決定下一步。"
               },
               "id": "m3-pkg-3-7-task",
               "type": "text"
@@ -8839,7 +8839,7 @@
               "id": "m3-pkg-3-7-demo",
               "type": "text",
               "body": {
-                "zh": "示範：只改一個條件\n比較 I （英文例句見英文版）與 I （英文例句見英文版）先給動詞形式選項；再撤掉選項，觀察錯誤是否只在自行造句出現。貫穿案例的第一階段成品可供對照：K1 能辨認截至目前的經驗與有明確過去時間的事件；S1 能聽出一個具體細節並組成追問；核心概念為時間視角與表達目的；U1 為同一段經歷可以作為目前的經驗，也可被當成一次特定事件來回述，說話目的會影響時態選擇；Q1 為「為何問經驗和追問那一次，常會換用不同的時態？」；T1 為面對未預演的回答，能獨立問及經驗、承接細節並分清經驗與特定事件。",
+                "zh": "示範：只改一個條件\n比較 I have visited Kyoto. 與 I visited Kyoto last year. 先給動詞形式選項；再撤掉選項，觀察錯誤是否只在自行造句出現。貫穿案例的第一階段成品可供對照：K1 能辨認截至目前的經驗與有明確過去時間的事件；S1 能聽出一個具體細節並組成追問；核心概念為時間視角與表達目的；U1 為同一段經歷可以作為目前的經驗，也可被當成一次特定事件來回述，說話目的會影響時態選擇；Q1 為「為何問經驗和追問那一次，常會換用不同的時態？」；T1 為面對未預演的回答，能獨立問及經驗、承接細節並分清經驗與特定事件。",
                 "en": "Demonstration: Changing Only One Condition\nCompare \"I have visited Kyoto.\" with \"I visited Kyoto last year.\" First provide verb-form options; then withdraw the options and observe whether errors appear only when students construct sentences on their own. The Stage 1 product from the running case offers a reference: K1, distinguishing experience up to now from events at a definite past time; S1, picking out one concrete detail from listening and forming a follow-up question; the big idea, time perspective and communicative purpose; U1, the same experience can be presented as experience up to now or recounted as one specific event, and the speaker's purpose affects tense choice; Q1, \"Why do asking about experience and following up on that one occasion often call for different tenses?\"; and T1, faced with an unrehearsed answer, independently asking about experience, following up on details, and distinguishing experience from a specific event."
               }
             },
@@ -8851,14 +8851,14 @@
               "id": "m3-pkg-3-7-judge",
               "prompt": {
                 "en": "A student writes \"I have visited Kyoto last year.\" List two possible causes and one follow-up question that can distinguish between them.",
-                "zh": "學生寫 I （英文例句見英文版）請您列兩個成因與一個能區分成因的追問。"
+                "zh": "學生寫 I have visited Kyoto last year. 請您列兩個成因與一個能區分成因的追問。"
               },
               "type": "reflection"
             },
             {
               "body": {
                 "en": "Reference analysis (read only after completing the judgment above)\n\nThe student may be overlooking the finished time, or may simply be copying a pattern just practiced. Ask the student to choose sentences in two contexts and explain the reasoning; if the student chooses correctly but errs when constructing sentences, investigate retrieval or word-form difficulty next. The misconception in the running case is \"Without yesterday, the present perfect must be used\"; a diagnostic follow-up asks which sentence establishes the time in \"What did you learn there?\" If the student only looks for time adverbs, ask the student to draw a timeline across sentences.\n\nBring it back to your lesson plan (workbook task): connect the M2 outcome, the big idea, understanding U1, question Q1, T1, knowledge, skills, and the misconception probe, and submit Stage 1. In the workbook, complete the module product (M2 outcome ID and performance; the big idea and two extension contexts; the U1 claim, counterexample, and revision; the Q1 essential question and revisiting occasion; the T1 new situation, independent decisions, and constraints; K1 knowledge and S1 skill; and the misconception, probe, and next step), together with your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: predict one misconception, design diagnostic questions, and integrate the Stage 1 table. Mark where in your work a peer can verify this requirement, and fill any gaps with another concrete example.",
-                "zh": "參考解析（先完成上方判斷再讀）\n\n可能忽略已結束時間，也可能只是照搬剛練過的句型。請該學生在兩段上下文中選句並說理由；能選對但造句錯時，再查提取或詞形困難。貫穿案例的迷思為「沒有 昨天 就一定用現在完成式」，可追問 （英文例句見英文版）的時間由哪句話建立；若學生只找時間副詞，請該學生畫出跨句時間線。\n\n帶回您的教案（工作表任務）：串起 M2 成果、核心概念、理解 U1、問題 Q1、T1、知識、技能與迷思探題，提交 階段 1。請在工作表填寫模組成果（M2 成果 編號／表現、核心概念和兩個延伸情境、U1 主張／反例／修訂、Q1 核心問題／重訪時機、T1 新情境／自主決策／限制、K1 知識與 S1 技能、迷思／探題／下一步），以及初稿或回答、支持判斷的材料、比對範例後保留或改動的地方。\n\n交件前核對：預測一個迷思，設計辨識問題並整合 階段 1 表。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。"
+                "zh": "參考解析（先完成上方判斷再讀）\n\n可能忽略已結束時間，也可能只是照搬剛練過的句型。請該學生在兩段上下文中選句並說理由；能選對但造句錯時，再查提取或詞形困難。貫穿案例的迷思為「沒有 yesterday 就一定用現在完成式」，可追問 What did you learn there? 的時間由哪句話建立；若學生只找時間副詞，請該學生畫出跨句時間線。\n\n帶回您的教案（工作表任務）：串起 M2 成果、核心概念、理解 U1、問題 Q1、T1、知識、技能與迷思探題，提交 階段 1。請在工作表填寫模組成果（M2 成果 編號／表現、核心概念和兩個延伸情境、U1 主張／反例／修訂、Q1 核心問題／重訪時機、T1 新情境／自主決策／限制、K1 知識與 S1 技能、迷思／探題／下一步），以及初稿或回答、支持判斷的材料、比對範例後保留或改動的地方。\n\n交件前核對：預測一個迷思，設計辨識問題並整合 階段 1 表。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。"
               },
               "id": "m3-pkg-3-7-answer",
               "type": "text"
@@ -9096,7 +9096,7 @@
             {
               "body": {
                 "en": "4.1 The Concept of Evidence of Learning\n\nYour task in this section: list the claims that a piece of work can support and those it cannot support.\n\nSuggested time: 20 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 9 minutes on your own design, and 3 minutes comparing and revising.\n\nKey idea: the judgments that evidence of learning can support have a limited scope. Write down the claim, the observable clues, and the relationship between them, then note what evidence is still missing.",
-                "zh": "4.1 學習證據的概念\n\n本節任務：請您列出一份作品能支持和不能支持的主張。\n\n建議 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n\n概念要點：學習證據（證據 （英文詞見英文版） 學習）能支持的判斷有範圍。請您寫出主張、可觀察線索和兩者的關係，再註明缺少的證據。"
+                "zh": "4.1 學習證據的概念\n\n本節任務：請您列出一份作品能支持和不能支持的主張。\n\n建議 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n\n概念要點：學習證據（Evidence of Learning）能支持的判斷有範圍。請您寫出主張、可觀察線索和兩者的關係，再註明缺少的證據。"
               },
               "id": "m4-pkg-4-1-task",
               "type": "text"
@@ -10110,7 +10110,7 @@
             {
               "body": {
                 "en": "4.5 Traditional Tests and Performance Assessment\n\nYour task in this section: compare which abilities multiple-choice questions and performance tasks can measure, and allow a reasonable mix of the two.\n\nSuggested time: 25 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 14 minutes on your own design, and 3 minutes comparing and revising.\n\nKey idea: selected-response items can sample many points of recognition quickly; performance assessment lets students assemble knowledge themselves, but costs more to mark. When choosing a tool, first define the ability you want to infer.",
-                "zh": "4.5 傳統測驗與表現評量\n\n本節任務：請您比較選擇題與表現任務能測到哪些能力，允許合理混用。\n\n建議 25 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 14 分鐘、比對修訂 3 分鐘。\n\n概念要點：選答（（英文例句見英文版））能快速取樣多個辨識點；表現評量（（英文例句見英文版）評量）讓學生自行組合知識，但評閱成本較高。選工具時，請先界定要推論的能力。"
+                "zh": "4.5 傳統測驗與表現評量\n\n本節任務：請您比較選擇題與表現任務能測到哪些能力，允許合理混用。\n\n建議 25 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 14 分鐘、比對修訂 3 分鐘。\n\n概念要點：選答（Selected Response）能快速取樣多個辨識點；表現評量（Performance Assessment）讓學生自行組合知識，但評閱成本較高。選工具時，請先界定要推論的能力。"
               },
               "id": "m4-pkg-4-5-task",
               "type": "text"
@@ -10118,7 +10118,7 @@
             {
               "body": {
                 "en": "Demonstration\n\nFive scenario-based sentence-choice items can locate misconceptions about time clues; then an unscripted interview checks actual use. Report the two separately, so that strong selected-response performance does not mask difficulty in application. Evidence E1 in the running case is just such a sentence-choice item: the partner says, \"I helped at a shelter last Sunday.\" For the next line, choose \"What did you do there?\" or \"Have you ever helped there?\" The former asks directly about that occasion's work; the latter asks about an experience the partner has already revealed. If a student can explain another reasonable intention, check it against the purpose of the conversation.",
-                "zh": "示範\n\n五題情境選句可定位時間線索迷思，再用一段無稿訪談檢查實際使用。分開回報，避免選答表現佳遮蔽應用困難。貫穿案例的 E1 即是選句題：對方說 I （英文例句見英文版）a （英文例句見英文版）下一句選 （英文例句見英文版）或 （英文例句見英文版）前者直接追問該次工作，後者詢問對方已透露的經驗；若學生能說明其他合理用意，請核對對話目的。"
+                "zh": "示範\n\n五題情境選句可定位時間線索迷思，再用一段無稿訪談檢查實際使用。分開回報，避免選答表現佳遮蔽應用困難。貫穿案例的 E1 即是選句題：對方說 I helped at a shelter last Sunday. 下一句選 What did you do there? 或 Have you ever helped there? 前者直接追問該次工作，後者詢問對方已透露的經驗；若學生能說明其他合理用意，請核對對話目的。"
               },
               "id": "m4-pkg-4-5-demo",
               "type": "text"
@@ -10352,7 +10352,7 @@
             {
               "body": {
                 "en": "4.6 Matching Learning Goals with Assessment Methods\n\nYour task in this section: cite each M2 outcome ID in turn and match it to evidence, showing any goals not yet covered.\n\nSuggested time: 30 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 19 minutes on your own design, and 3 minutes comparing and revising.\n\nKey idea: assessment mapping breaks an outcome down into action, conditions, and quality, and asks of each item: does the assessment require students to perform the same action? Is the amount of prompting consistent? Can quality be judged?",
-                "zh": "4.6 學習目標與評量方式配對\n\n本節任務：請您逐項引用 M2 成果 編號 配對證據，顯示未覆蓋的目標。\n\n建議 30 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 19 分鐘、比對修訂 3 分鐘。\n\n概念要點：成果與評量對應（評量 （英文例句見英文版））是把成果拆成動作、條件和品質，逐項問：評量要學生做同一動作嗎？提示量一致嗎？能判斷品質嗎？"
+                "zh": "4.6 學習目標與評量方式配對\n\n本節任務：請您逐項引用 M2 成果 編號 配對證據，顯示未覆蓋的目標。\n\n建議 30 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 19 分鐘、比對修訂 3 分鐘。\n\n概念要點：成果與評量對應（Assessment Mapping）是把成果拆成動作、條件和品質，逐項問：評量要學生做同一動作嗎？提示量一致嗎？能判斷品質嗎？"
               },
               "id": "m4-pkg-4-6-task",
               "type": "text"
@@ -10532,7 +10532,7 @@
             {
               "body": {
                 "en": "4.7 Building Multiple Sources of Evidence of Learning\n\nYour task in this section: deliver an assessment blueprint listing timing, evidence, criteria for success, and the action to take when the target is not met.\n\nSuggested time: 30 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 19 minutes on your own design, and 3 minutes comparing and revising.\n\nKey idea: an assessment blueprint must be able to change teaching. Each row states the timing, the outcome, the task, the observation criteria, and the action if the target is not met. When different pieces of evidence conflict, look first at the performance closest to the goal.",
-                "zh": "4.7 建立多元學習證據\n\n本節任務：請您交付評量藍圖，列出時點、證據、成功規準，以及未達標時的行動。\n\n建議 30 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 19 分鐘、比對修訂 3 分鐘。\n\n概念要點：評量藍圖（評量 （英文例句見英文版））要能改變教學。每列寫清時點、成果、任務、觀察規準與未達標行動。不同證據衝突時，優先查看與目標最接近的表現。"
+                "zh": "4.7 建立多元學習證據\n\n本節任務：請您交付評量藍圖，列出時點、證據、成功規準，以及未達標時的行動。\n\n建議 30 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 19 分鐘、比對修訂 3 分鐘。\n\n概念要點：評量藍圖（Assessment Blueprint）要能改變教學。每列寫清時點、成果、任務、觀察規準與未達標行動。不同證據衝突時，優先查看與目標最接近的表現。"
               },
               "id": "m4-pkg-4-7-task",
               "type": "text"
@@ -10799,7 +10799,7 @@
               "id": "m5-pkg-5-1-task",
               "type": "text",
               "body": {
-                "zh": "5.1 真實評量（（英文例句見英文版）評量）\n\n本節任務：請您比較裝飾性情境與有真實決策的任務，指出差異。\n建議 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n概念：真實感來自受眾會用成果做決定、學生需要權衡及說明。換上記者頭銜，若工作仍只剩填空，並未增加判斷機會。",
+                "zh": "5.1 真實評量（Authentic Assessment）\n\n本節任務：請您比較裝飾性情境與有真實決策的任務，指出差異。\n建議 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n概念：真實感來自受眾會用成果做決定、學生需要權衡及說明。換上記者頭銜，若工作仍只剩填空，並未增加判斷機會。",
                 "en": "5.1 Authentic Assessment\n\nYour task: Compare a decorative scenario with a task involving a real decision, and identify the difference.\nSuggested time: 20 minutes — 4 minutes reading the demonstration, 4 minutes making a situational judgment, 9 minutes on your own design, and 3 minutes comparing and revising.\nConcept: Authenticity comes from an audience using the result to make a decision, and from students needing to weigh options and explain. Giving students the title of reporter adds no opportunity for judgment if the work is still only filling in blanks."
               }
             },
@@ -11363,7 +11363,7 @@
               "id": "m5-pkg-5-3-task",
               "type": "text",
               "body": {
-                "zh": "5.3 六要素 任務設計框架\n\n本節任務：請您逐欄教 六要素 六要素，先拆例再填自己的六欄，逐欄檢查。\n建議 30 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 19 分鐘、比對修訂 3 分鐘。\n概念：G 目標 為任務目的，R （英文例句見英文版）為執行角色，A （英文例句見英文版）為使用者，第一個 S （英文例句見英文版）為情境與限制，P （英文例句見英文版）為產出或表現，末尾 S （英文例句見英文版）為成功規準。",
+                "zh": "5.3 GRASPS 任務設計框架\n\n本節任務：請您逐欄教 GRASPS 六要素，先拆例再填自己的六欄，逐欄檢查。\n建議 30 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 19 分鐘、比對修訂 3 分鐘。\n概念：G Goal 為任務目的，R Role 為執行角色，A Audience 為使用者，第一個 S Situation 為情境與限制，P Product or Performance 為產出或表現，末尾 S Standards 為成功規準。",
                 "en": "5.3 The GRASPS Task Design Framework\n\nYour task: Work through the six GRASPS elements column by column — first unpack the example, then fill in your own six columns, checking each one.\nSuggested time: 30 minutes — 4 minutes reading the demonstration, 4 minutes making a situational judgment, 19 minutes on your own design, and 3 minutes comparing and revising.\nConcept: G (Goal) is the purpose of the task, R (Role) is the role students take on, A (Audience) is who will use the result, the first S (Situation) is the context and constraints, P (Product or Performance) is the product or performance, and the final S (Standards) is the criteria for success."
               }
             },
@@ -11391,7 +11391,7 @@
               "id": "m5-pkg-5-3-answer",
               "type": "text",
               "body": {
-                "zh": "參考解析（先完成上方判斷再讀）\n\n影片是產出，三分鐘是限制。仍需交代目的、角色、受眾、情境與品質；長度達標不能保證內容可信。\n\n帶回您的教案（工作表任務）：完成六欄（G 目的、R 角色、A 受眾、S 情境與限制、P 產出、S 成功規準）後，把目的和最後的標準連起來，刪掉無助判斷的條件；並寫下學生版指令。請在工作表記下初稿或回答、支持判斷的材料，以及比對範例後保留或改動的地方。\n\n交件前核對：逐欄教 六要素 六要素，先拆例再填自己的六欄，逐欄檢查。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。",
+                "zh": "參考解析（先完成上方判斷再讀）\n\n影片是產出，三分鐘是限制。仍需交代目的、角色、受眾、情境與品質；長度達標不能保證內容可信。\n\n帶回您的教案（工作表任務）：完成六欄（G 目的、R 角色、A 受眾、S 情境與限制、P 產出、S 成功規準）後，把目的和最後的標準連起來，刪掉無助判斷的條件；並寫下學生版指令。請在工作表記下初稿或回答、支持判斷的材料，以及比對範例後保留或改動的地方。\n\n交件前核對：逐欄教 GRASPS 六要素，先拆例再填自己的六欄，逐欄檢查。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。",
                 "en": "Reference analysis (complete the judgment above before reading)\n\nThe video is the product and three minutes is a constraint. The goal, role, audience, situation, and quality still need to be specified; meeting the length requirement does not guarantee credible content.\n\nTake it back to your lesson plan (workbook task): After completing the six columns (G goal, R role, A audience, S situation and constraints, P product, S standards for success), connect the goal with the final standards, delete conditions that do not help judgment, and write the student-facing instructions. In the workbook, record your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: Work through the six GRASPS elements column by column — first unpack the example, then fill in your own six columns, checking each one. Mark where in your work a peer can confirm this requirement, and fill any gap with another concrete example."
               }
             },
@@ -11633,7 +11633,7 @@
               "id": "m5-pkg-5-4-task",
               "type": "text",
               "body": {
-                "zh": "5.4 情境、角色與限制條件設計\n\n本節任務：請您調整受眾和資源限制，排除與能力無關的障礙。\n建議 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n概念：任務限制（（英文例句見英文版））與公平參與（（英文例句見英文版））——保留與目標有關的挑戰，降低無關障礙。換受眾會改變資訊選擇，換媒介則可能改變可觀察能力。",
+                "zh": "5.4 情境、角色與限制條件設計\n\n本節任務：請您調整受眾和資源限制，排除與能力無關的障礙。\n建議 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n概念：任務限制（Constraints）與公平參與（Access）——保留與目標有關的挑戰，降低無關障礙。換受眾會改變資訊選擇，換媒介則可能改變可觀察能力。",
                 "en": "5.4 Designing Situation, Role, and Constraints\n\nYour task: Adjust the audience and resource constraints, and remove barriers unrelated to the ability being assessed.\nSuggested time: 20 minutes — 4 minutes reading the demonstration, 4 minutes making a situational judgment, 9 minutes on your own design, and 3 minutes comparing and revising.\nConcept: Constraints and access — keep challenges related to the goal and reduce irrelevant barriers. Changing the audience changes what information is selected; changing the medium may change which ability can be observed."
               }
             },
@@ -11813,7 +11813,7 @@
               "id": "m5-pkg-5-5-task",
               "type": "text",
               "body": {
-                "zh": "5.5 整體式與分析式評量規準\n\n本節任務：請您用同一作品試用整體式與分析式規準，說明選擇。\n建議 25 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 14 分鐘、比對修訂 3 分鐘。\n概念：整體式（（英文例句見英文版））用一組描述判斷整體品質，適合快速形成全貌。分析式（（英文例句見英文版））分面向找優勢與缺口，適合修訂。不要把同一錯誤在多欄重複扣算。",
+                "zh": "5.5 整體式與分析式評量規準\n\n本節任務：請您用同一作品試用整體式與分析式規準，說明選擇。\n建議 25 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 14 分鐘、比對修訂 3 分鐘。\n概念：整體式（Holistic）用一組描述判斷整體品質，適合快速形成全貌。分析式（Analytic）分面向找優勢與缺口，適合修訂。不要把同一錯誤在多欄重複扣算。",
                 "en": "5.5 Holistic and Analytic Rubrics\n\nYour task: Try both a holistic and an analytic rubric on the same piece of work, and explain your choice.\nSuggested time: 25 minutes — 4 minutes reading the demonstration, 4 minutes making a situational judgment, 14 minutes on your own design, and 3 minutes comparing and revising.\nConcept: A holistic rubric uses one set of descriptors to judge overall quality and suits forming a quick overall picture. An analytic rubric separates dimensions to locate strengths and gaps and suits revision. Do not count the same error repeatedly across multiple columns."
               }
             },
@@ -11821,7 +11821,7 @@
               "id": "m5-pkg-5-5-demo",
               "type": "text",
               "body": {
-                "zh": "示範：一段訪談很流利，但追問偏題。整體評語可能是「對話尚可，資訊不足」；分析式能分出時間表達穩定、追問連結待修。\n\n校準材料樣本 B（只評記者）：\n- （英文例句見英文版）a （英文例句見英文版）I （英文例句見英文版）a （英文例句見英文版）a （英文例句見英文版）a （英文例句見英文版）",
+                "zh": "示範：一段訪談很流利，但追問偏題。整體評語可能是「對話尚可，資訊不足」；分析式能分出時間表達穩定、追問連結待修。\n\n校準材料樣本 B（只評記者）：\n- Interviewer: Have you ever helped at a shelter?\n- Guest: Yes. I helped a new volunteer last Saturday. We had a problem with a gate.\n- Interviewer: What has happened to the gate last Saturday? Was it stuck or broken?\n- Guest: It was stuck.",
                 "en": "Demonstration: An interview is fluent, but the follow-up questions drift off topic. A holistic comment might be \"The conversation is passable, but the information is insufficient\"; an analytic rubric can separate steady time expression from follow-up connections that still need work.\n\nCalibration sample B (assess only the interviewer):\n- Interviewer: Have you ever helped at a shelter?\n- Guest: Yes. I helped a new volunteer last Saturday. We had a problem with a gate.\n- Interviewer: What has happened to the gate last Saturday? Was it stuck or broken?\n- Guest: It was stuck."
               }
             },
@@ -12055,7 +12055,7 @@
               "id": "m5-pkg-5-6-task",
               "type": "text",
               "body": {
-                "zh": "5.6 撰寫不同表現等級的描述\n\n本節任務：請您建立四級分析式規準，各級描述可觀察差異，避免只寫優良可差。\n建議 30 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 19 分鐘、比對修訂 3 分鐘。\n概念：表現等級（（英文例句見英文版））先寫達標樣貌，再描述可延伸、部分做到及尚未展現。各級沿同一面向比較；未蒐集證據另記，避免把缺件當成能力低。",
+                "zh": "5.6 撰寫不同表現等級的描述\n\n本節任務：請您建立四級分析式規準，各級描述可觀察差異，避免只寫優良可差。\n建議 30 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 19 分鐘、比對修訂 3 分鐘。\n概念：表現等級（Performance Levels）先寫達標樣貌，再描述可延伸、部分做到及尚未展現。各級沿同一面向比較；未蒐集證據另記，避免把缺件當成能力低。",
                 "en": "5.6 Writing Descriptors for Different Performance Levels\n\nYour task: Build a four-level analytic rubric in which each level describes an observable difference, avoiding labels that only say excellent, good, fair, or poor.\nSuggested time: 30 minutes — 4 minutes reading the demonstration, 4 minutes making a situational judgment, 19 minutes on your own design, and 3 minutes comparing and revising.\nConcept: For performance levels, first write what meeting the standard looks like, then describe extending beyond it, partially achieving it, and not yet showing it. Levels are compared along the same dimension; evidence not yet collected is recorded separately, so missing work is not mistaken for low ability."
               }
             },
@@ -12235,7 +12235,7 @@
               "id": "m5-pkg-5-7-task",
               "type": "text",
               "body": {
-                "zh": "5.7 使用學生作品校準評分標準\n\n本節任務：請您用兩份示範作品試評、比對參考理由、修訂描述，交付 階段 2。\n建議 30 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 19 分鐘、比對修訂 3 分鐘。\n概念：評分校準（（英文例句見英文版））先獨立判讀同一份作品，保留原判，再引用原句比對。差異可能來自線索不足、描述模糊或評閱者加入未公告的要求。",
+                "zh": "5.7 使用學生作品校準評分標準\n\n本節任務：請您用兩份示範作品試評、比對參考理由、修訂描述，交付 階段 2。\n建議 30 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 19 分鐘、比對修訂 3 分鐘。\n概念：評分校準（Calibration）先獨立判讀同一份作品，保留原判，再引用原句比對。差異可能來自線索不足、描述模糊或評閱者加入未公告的要求。",
                 "en": "5.7 Calibrating Scoring Standards with Student Work\n\nYour task: Use two demonstration pieces to trial-score, compare against the reference reasoning, revise the descriptors, and deliver Stage 2.\nSuggested time: 30 minutes — 4 minutes reading the demonstration, 4 minutes making a situational judgment, 19 minutes on your own design, and 3 minutes comparing and revising.\nConcept: In calibration, first judge the same piece of work independently and keep your original judgment, then compare by quoting the original sentences. Differences may come from insufficient clues, vague descriptors, or a rater adding requirements that were never announced."
               }
             },
@@ -12243,7 +12243,7 @@
               "id": "m5-pkg-5-7-demo",
               "type": "text",
               "body": {
-                "zh": "示範：兩人對同一位學生評為二級和三級，先指出「承接」究竟要求提到同一話題，還是必須利用對方剛說出的新訊息。\n\n校準材料（只評記者）：\n樣本 A\n- （英文例句見英文版）a （英文例句見英文版）I （英文例句見英文版）I （英文例句見英文版）樣本 B\n- （英文例句見英文版）a （英文例句見英文版）I （英文例句見英文版）a （英文例句見英文版）a （英文例句見英文版）a （英文例句見英文版）先為兩段各引一句證據，記錄時間視角與承接的初判。若與參考判斷不同，先比較對規準的理解。規準描述可保留，但不計總分。",
+                "zh": "示範：兩人對同一位學生評為二級和三級，先指出「承接」究竟要求提到同一話題，還是必須利用對方剛說出的新訊息。\n\n校準材料（只評記者）：\n樣本 A\n- Interviewer: Have you ever helped at a shelter?\n- Guest: Yes. I fed the dogs last Saturday.\n- Interviewer: What did you do after you fed them?\n- Guest: I cleaned the bowls.\n\n樣本 B\n- Interviewer: Have you ever helped at a shelter?\n- Guest: Yes. I helped a new volunteer last Saturday. We had a problem with a gate.\n- Interviewer: What has happened to the gate last Saturday? Was it stuck or broken?\n- Guest: It was stuck.先為兩段各引一句證據，記錄時間視角與承接的初判。若與參考判斷不同，先比較對規準的理解。規準描述可保留，但不計總分。",
                 "en": "Demonstration: Two raters give the same student level 2 and level 3. First pin down whether \"building on an answer\" requires mentioning the same topic, or must use the new information the other person has just given.\n\nCalibration material (assess only the interviewer):\nSample A\n- Interviewer: Have you ever helped at a shelter?\n- Guest: Yes. I fed the dogs last Saturday.\n- Interviewer: What did you do after you fed them?\n- Guest: I cleaned the bowls.\n\nSample B\n- Interviewer: Have you ever helped at a shelter?\n- Guest: Yes. I helped a new volunteer last Saturday. We had a problem with a gate.\n- Interviewer: What has happened to the gate last Saturday? Was it stuck or broken?\n- Guest: It was stuck.\n\nFirst quote one sentence of evidence from each sample and record your initial judgment of time perspective and building on answers. If it differs from the reference judgment, first compare how the rubric was understood. The rubric descriptors may be kept, but no total score is calculated."
               }
             },
@@ -12263,7 +12263,7 @@
               "id": "m5-pkg-5-7-answer",
               "type": "text",
               "body": {
-                "zh": "參考解析（先完成上方判斷再讀）\n\n若認為 A 的語法漂亮就應全部最高，請重新核對追問的具體程度。若 B 時態有誤，仍應獨立辨認其追問優點。\n\n校準參考與修訂示範：A 的時間視角 3，從經驗切換至某次餵狗活動；承接 3，續問同一次事件但沒有處理明顯歧義。B 的時間視角 2，將 （英文例句見英文版）與已結束的 （英文例句見英文版）配用，可改成 （英文例句見英文版）承接 4，追問門的故障類型。兩份均無摘要，只能標待補。若把 A 的承接評為 4，可能是「未明資訊」範圍太廣。修訂四級為「指出前句中至少兩種合理解讀，提出問題區分它們」，再評 A 為 3、B 為 4。也可接受其他有依據的修訂，但要保留初判。各面向分列回饋，不計總分。\n\n帶回您的教案（工作表任務）：保存第一次評閱、差異、修訂後描述及重評結果，並在工作表記下試評分歧及修改。合併 M4 藍圖、任務與規準為 階段 2。請在工作表記下初稿或回答、支持判斷的材料，以及比對範例後保留或改動的地方。\n\n交件前核對：用兩份示範作品試評、比對參考理由、修訂描述，交付 階段 2。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。",
+                "zh": "參考解析（先完成上方判斷再讀）\n\n若認為 A 的語法漂亮就應全部最高，請重新核對追問的具體程度。若 B 時態有誤，仍應獨立辨認其追問優點。\n\n校準參考與修訂示範：A 的時間視角 3，從經驗切換至某次餵狗活動；承接 3，續問同一次事件但沒有處理明顯歧義。B 的時間視角 2，將 has happened 與已結束的 last Saturday 配用，可改成 What happened to the gate last Saturday? 承接 4，追問門的故障類型。兩份均無摘要，只能標待補。若把 A 的承接評為 4，可能是「未明資訊」範圍太廣。修訂四級為「指出前句中至少兩種合理解讀，提出問題區分它們」，再評 A 為 3、B 為 4。也可接受其他有依據的修訂，但要保留初判。各面向分列回饋，不計總分。\n\n帶回您的教案（工作表任務）：保存第一次評閱、差異、修訂後描述及重評結果，並在工作表記下試評分歧及修改。合併 M4 藍圖、任務與規準為 階段 2。請在工作表記下初稿或回答、支持判斷的材料，以及比對範例後保留或改動的地方。\n\n交件前核對：用兩份示範作品試評、比對參考理由、修訂描述，交付 階段 2。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。",
                 "en": "Reference analysis (complete the judgment above before reading)\n\nIf you think A's polished grammar should earn the highest level everywhere, recheck how specific the follow-up questions are. If B's tense is wrong, still recognize the strength of its follow-up independently.\n\nCalibration reference and revision example: A's time perspective is level 3, switching from experience to one specific dog-feeding occasion; building on answers is level 3, continuing with the same event but not addressing any clear ambiguity. B's time perspective is level 2, pairing has happened with the finished last Saturday; it could be changed to \"What happened to the gate last Saturday?\" Building on answers is level 4, following up on the type of gate failure. Neither sample has a summary, so that can only be marked \"to be supplied.\" If you rated A's building on answers as level 4, the scope of \"unclear information\" may be too broad. Revise level 4 to \"identifies at least two reasonable readings of the previous sentence and asks a question that distinguishes them,\" then rate A as 3 and B as 4. Other well-grounded revisions are also acceptable, but keep your initial judgment. Feedback is given separately by dimension; no total score is calculated.\n\nTake it back to your lesson plan (workbook task): Keep your first scoring, the differences, the revised descriptors, and the re-scored result, and record the trial-scoring disagreements and changes in the workbook. Merge the M4 blueprint, the task, and the rubric into Stage 2. In the workbook, record your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: Use two demonstration pieces to trial-score, compare against the reference reasoning, revise the descriptors, and deliver Stage 2. Mark where in your work a peer can confirm this requirement, and fill any gap with another concrete example."
               }
             },
@@ -12500,7 +12500,7 @@
             {
               "body": {
                 "en": "6.1 | Working Back from the Final Task to Prerequisite Abilities\n\nYour task in this section: break the M5 task down into prerequisite abilities and plan a starting-point check. Suggested time: 20 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 9 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: Task Analysis. Work backward from the final performance. First write down the decisions a successful performer makes, then distinguish whether students are missing a prerequisite concept, expressive resources, or integrated practice.",
-                "zh": "6.1｜從最終任務反推先備能力\n\n本節任務：請您從 M5 任務拆出先備能力，安排起點檢查。建議 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n\n概念：任務分析（（英文例句見英文版）分析）。從最後表現往回推。先寫成功者做了哪些決策，再辨別學生缺的是先備概念、表達資源或整合練習。"
+                "zh": "6.1｜從最終任務反推先備能力\n\n本節任務：請您從 M5 任務拆出先備能力，安排起點檢查。建議 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n\n概念：任務分析（Task Analysis）。從最後表現往回推。先寫成功者做了哪些決策，再辨別學生缺的是先備概念、表達資源或整合練習。"
               },
               "id": "m6-pkg-6-1-task",
               "type": "text"
@@ -12817,7 +12817,7 @@
             {
               "body": {
                 "en": "6.2 | Breaking Down the Learning Task and Sequencing Learning\n\nYour task in this section: build a sequence of three to five lessons and mark the dependency of each step. Suggested time: 20 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 9 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: Sequencing. Order the dependencies. Let learners see the whole task first, then isolate the difficult points, and finally recombine them. Abilities that need repeated practice can be revisited across lessons.",
-                "zh": "6.2｜拆解學習任務與安排學習順序\n\n本節任務：請您建立三至五堂課順序，為每個步驟標出依賴關係。建議 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n\n概念：學習順序（（英文例句見英文版））。排序依賴關係。先讓學員看到完整任務，再隔離難點，最後重組。需要反覆練習的能力可跨堂重訪。"
+                "zh": "6.2｜拆解學習任務與安排學習順序\n\n本節任務：請您建立三至五堂課順序，為每個步驟標出依賴關係。建議 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n\n概念：學習順序（Sequencing）。排序依賴關係。先讓學員看到完整任務，再隔離難點，最後重組。需要反覆練習的能力可跨堂重訪。"
               },
               "id": "m6-pkg-6-2-task",
               "type": "text"
@@ -12911,8 +12911,8 @@
                 {
                   "citation": "Wiggins, G., & McTighe, J. (2005). Understanding by Design, Expanded 2nd Edition. ASCD.",
                   "supports": {
-                    "zh": "核心理解、核心問題與遷移目標的架構出自此書；本課程未讀全文核對，屬書目層級引用。",
-                    "en": "The framework of enduring understandings, essential questions and transfer goals comes from this book; cited at bibliography level, full text not yet checked."
+                    "zh": "第三階段學習經驗與教學的規劃架構出自此書；本課程未讀全文核對，屬書目層級引用。",
+                    "en": "The stage-three framework for planning learning experiences and instruction comes from this book; cited at bibliography level, full text not yet checked."
                   }
                 },
                 {
@@ -13082,7 +13082,7 @@
             {
               "body": {
                 "en": "6.3 | The WHERETO Design Elements\n\nYour task in this section: explain each of the seven WHERETO elements, distinguish the two E's, check your lesson plan against them to find gaps, and avoid forcing them into seven segments. Suggested time: 25 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 14 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: WHERETO as a review of the learning journey. W sets out direction, rationale, and starting point; H hooks and sustains engagement; E₁ provides experience and tools; R is rethinking and revising; E₂ is self-assessment and review; T tailors support; O organizes the sequence. Elements can appear more than once, and one activity can serve several functions.",
-                "zh": "6.3｜七要素 設計要素\n\n本節任務：請您逐項解釋 七要素 七要素，區分兩個 E，對照教案找缺口，避免硬排成七節。建議 25 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 14 分鐘、比對修訂 3 分鐘。\n\n概念：七要素 學習歷程檢視。W 交代方向、理由和起點；H 引起並維持投入；E₁ 提供經驗與工具；R 重想和修訂；E₂ 自評與檢視；T 調整支持；O 組織順序。可多次出現，同一活動也能承擔多種功能。"
+                "zh": "6.3｜WHERETO 設計要素\n\n本節任務：請您逐項解釋 WHERETO 七要素，區分兩個 E，對照教案找缺口，避免硬排成七節。建議 25 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 14 分鐘、比對修訂 3 分鐘。\n\n概念：七要素 學習歷程檢視。W 交代方向、理由和起點；H 引起並維持投入；E₁ 提供經驗與工具；R 重想和修訂；E₂ 自評與檢視；T 調整支持；O 組織順序。可多次出現，同一活動也能承擔多種功能。"
               },
               "id": "m6-pkg-6-3-task",
               "type": "text"
@@ -13110,7 +13110,7 @@
             {
               "body": {
                 "en": "Reference analysis (complete the judgment above before reading): the demonstration provides E₁; merely receiving a result shows no E₂. Have students circle their strongest and weakest follow-up questions, cite the criteria, choose one place to re-record, and explain the change.\n\nWorkbook task (take this back to your lesson plan): mark where each of the seven elements falls beside your lesson plan, choose one gap to strengthen, and explain why it belongs there. Fill in Workbook 6.3 and the WHERETO check fields (W, H, E₁, R, E₂, T, O), and record your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: each of the seven WHERETO elements explained, the two E's distinguished, gaps found against the lesson plan, and no forcing into seven segments. Mark where in your work a peer can confirm this requirement, and fill any gap with another concrete example.",
-                "zh": "參考解析（先完成上方判斷再讀）：示範提供 E₁，單純收到結果看不到 E₂。請學生圈出自己最佳和最弱的追問，引用規準，選一處重錄並說明改動。\n\n工作表任務（帶回您的教案）：在教案旁標七個要素的落點，選一個缺口補強，說明為何放在那裡。填入工作表 6.3 與 七要素 檢核欄（W、H、E₁、R、E₂、T、O），並記下初稿或回答、支持判斷的材料、比對範例後保留或改動的地方。\n\n交件前核對：逐項解釋 七要素 七要素，區分兩個 E，對照教案找缺口，避免硬排成七節。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。"
+                "zh": "參考解析（先完成上方判斷再讀）：示範提供 E₁，單純收到結果看不到 E₂。請學生圈出自己最佳和最弱的追問，引用規準，選一處重錄並說明改動。\n\n工作表任務（帶回您的教案）：在教案旁標七個要素的落點，選一個缺口補強，說明為何放在那裡。填入工作表 6.3 與 七要素 檢核欄（W、H、E₁、R、E₂、T、O），並記下初稿或回答、支持判斷的材料、比對範例後保留或改動的地方。\n\n交件前核對：逐項解釋 WHERETO 七要素，區分兩個 E，對照教案找缺口，避免硬排成七節。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。"
               },
               "id": "m6-pkg-6-3-answer",
               "type": "text"
@@ -13374,7 +13374,7 @@
             {
               "body": {
                 "en": "6.4 | Teaching Demonstration and Scaffolding Design\n\nYour task in this section: demonstrate an expert's thinking process and design temporary support together with its withdrawal conditions. Suggested time: 25 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 14 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: Modeling and Scaffolding. A demonstration should make the judgment process visible. First say which signal you noticed, then what options you had and why you set one aside. Scaffolding needs withdrawal conditions.",
-                "zh": "6.4｜教學示範與鷹架設計\n\n本節任務：請您示範專家思考歷程，設計暫時支援及撤除條件。建議 25 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 14 分鐘、比對修訂 3 分鐘。\n\n概念：示範（（英文例句見英文版））與鷹架（（英文例句見英文版））。示範要讓判斷過程可見。先說注意到哪個訊息，再說有哪些選擇、為何捨棄其中一個。鷹架需有撤除條件。"
+                "zh": "6.4｜教學示範與鷹架設計\n\n本節任務：請您示範專家思考歷程，設計暫時支援及撤除條件。建議 25 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 14 分鐘、比對修訂 3 分鐘。\n\n概念：示範（Modeling）與鷹架（Scaffolding）。示範要讓判斷過程可見。先說注意到哪個訊息，再說有哪些選擇、為何捨棄其中一個。鷹架需有撤除條件。"
               },
               "id": "m6-pkg-6-4-task",
               "type": "text"
@@ -13382,7 +13382,7 @@
             {
               "body": {
                 "en": "Demonstration: \"I heard 'last Saturday,' so I know he is talking about one particular occasion. I was going to ask whether he has ever done it, but now I will ask, 'What did you do there?'\" Give a timeline first, then leave only one keyword.\n\nIn the case timetable, the teacher's 7-minute think-aloud in lesson one speaks the judgment out loud; in lesson two, students first ask and answer in turn holding a card, then the card is removed and roles swap. Support decreases step by step, and each step leaves observable performance.",
-                "zh": "示範：「我聽見 （英文例句見英文版），知道他說的是某一次。我本來想再問有沒有做過，現在改問 （英文例句見英文版）」先給時間線，再只留一個關鍵詞。\n\n案例課表中，第一堂教師口述思考 7 分鐘把判斷說出來；第二堂先持卡輪流問答，再撤卡換角，支持量逐步減少，每一步都留下可觀察的表現。"
+                "zh": "示範：「我聽見 last Saturday，知道他說的是某一次。我本來想再問有沒有做過，現在改問 What did you do there?」先給時間線，再只留一個關鍵詞。\n\n案例課表中，第一堂教師口述思考 7 分鐘把判斷說出來；第二堂先持卡輪流問答，再撤卡換角，支持量逐步減少，每一步都留下可觀察的表現。"
               },
               "id": "m6-pkg-6-4-demo",
               "type": "text"
@@ -13554,7 +13554,7 @@
             {
               "body": {
                 "en": "6.5 | Guided Practice and Independent Practice\n\nYour task in this section: divide the same exercise into a prompted version and an unprompted version, and mark the basis for moving between them. Suggested time: 20 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 9 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: Guided Practice and Independent Practice. Practice can reduce cues step by step. To judge whether support is still needed, first keep task difficulty similar, then change the situation.",
-                "zh": "6.5｜引導練習與獨立練習\n\n本節任務：請您將同一練習分為有提示與無提示兩版，標示轉換依據。建議 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n\n概念：引導練習（（英文例句見英文版））與獨立練習（獨立練習）。練習可逐步減少線索。為判斷支持是否必要，先保持任務難度近似，再替換情境。"
+                "zh": "6.5｜引導練習與獨立練習\n\n本節任務：請您將同一練習分為有提示與無提示兩版，標示轉換依據。建議 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n\n概念：引導練習（Guided Practice）與獨立練習（Independent Practice）。練習可逐步減少線索。為判斷支持是否必要，先保持任務難度近似，再替換情境。"
               },
               "id": "m6-pkg-6-5-task",
               "type": "text"
@@ -13734,7 +13734,7 @@
             {
               "body": {
                 "en": "6.6 | Formative Assessment and Feedback Mechanisms\n\nYour task in this section: set up checkpoints and two branches that adjust according to student performance. Suggested time: 20 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 9 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: Formative Feedback. Effective feedback lets students see the goal, their current gap, and a next step they can try immediately, and it leaves time to perform again.",
-                "zh": "6.6｜形成性評量與回饋機制\n\n本節任務：請您建立檢查點及兩條依學生表現調整的分支。建議 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n\n概念：形成性回饋（形成性 （英文例句見英文版））。有效回饋讓學生看出目標、目前差距和能立即嘗試的下一步，還要留時間再次表現。"
+                "zh": "6.6｜形成性評量與回饋機制\n\n本節任務：請您建立檢查點及兩條依學生表現調整的分支。建議 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n\n概念：形成性回饋（Formative Feedback）。有效回饋讓學生看出目標、目前差距和能立即嘗試的下一步，還要留時間再次表現。"
               },
               "id": "m6-pkg-6-6-task",
               "type": "text"
@@ -13976,7 +13976,7 @@
             {
               "body": {
                 "en": "6.7 | Differentiated Teaching and Learning Support\n\nYour task in this section: provide alternative support for different levels of readiness and explain how the common goal is maintained. Suggested time: 20 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 9 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: Differentiation. Keep the common goal and adjust input, practice resources, or preparation time. If support in a formal assessment replaces a key decision, record the evidence conditions separately.",
-                "zh": "6.7｜差異化教學與學習支持\n\n本節任務：請您對不同準備度提供替代支援，說明如何維持共同目標。建議 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n\n概念：差異化教學（（英文例句見英文版））。保持共同目標，調整輸入、練習資源或準備時間。若正式評量的支援代替了關鍵決策，就要另記證據條件。"
+                "zh": "6.7｜差異化教學與學習支持\n\n本節任務：請您對不同準備度提供替代支援，說明如何維持共同目標。建議 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n\n概念：差異化教學（Differentiation）。保持共同目標，調整輸入、練習資源或準備時間。若正式評量的支援代替了關鍵決策，就要另記證據條件。"
               },
               "id": "m6-pkg-6-7-task",
               "type": "text"
@@ -14156,7 +14156,7 @@
             {
               "body": {
                 "en": "6.8 | Arranging Independent Transfer and Reflection Activities\n\nYour task in this section: schedule an unprompted new task and reflection, and submit a Stage 3 table that includes timing and feedback. Suggested time: 30 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 19 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: Independent Transfer and reflection. Change the situation while keeping the core ability. Record students' unprompted performance first, then give the criteria and reflection questions, so prompts do not make decisions for students.",
-                "zh": "6.8｜安排獨立遷移與反思活動\n\n本節任務：請您排入無提示新任務與反思，提交含時間與回饋的 階段 3 表。建議 30 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 19 分鐘、比對修訂 3 分鐘。\n\n概念：獨立遷移與反思（（英文例句見英文版）遷移）。變換情境並保留核心能力。先記錄學生未受提示的表現，再給規準和反思問題，避免提示替學生做決策。"
+                "zh": "6.8｜安排獨立遷移與反思活動\n\n本節任務：請您排入無提示新任務與反思，提交含時間與回饋的 階段 3 表。建議 30 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 19 分鐘、比對修訂 3 分鐘。\n\n概念：獨立遷移與反思（Independent Transfer）。變換情境並保留核心能力。先記錄學生未受提示的表現，再給規準和反思問題，避免提示替學生做決策。"
               },
               "id": "m6-pkg-6-8-task",
               "type": "text"
@@ -14739,7 +14739,7 @@
             {
               "body": {
                 "en": "7.2 | Aligning Learning Objectives and Assessment\n\nYour task in this section: compare objectives and evidence row by row, and note missing evidence or over-inference.\n\nSuggested time: 15 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 4 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept | Objective–Evidence Alignment: first compare the action and the situation, then look at the unit of judgment. A group product can answer a group-level question; individual ability still requires individual evidence.",
-                "zh": "7.2｜學習目標與評量對齊\n\n本節任務：請您逐列比對目標與證據，註記缺證或過度推論。\n\n建議時間 15 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 4 分鐘、比對修訂 3 分鐘。\n\n概念｜成果與證據對齊（（英文例句見英文版）–證據 對齊）：先比對動作和情境，再看判斷單位。團體作品能回答團體問題，個人能力仍需個人證據。"
+                "zh": "7.2｜學習目標與評量對齊\n\n本節任務：請您逐列比對目標與證據，註記缺證或過度推論。\n\n建議時間 15 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 4 分鐘、比對修訂 3 分鐘。\n\n概念｜成果與證據對齊（Objective–Evidence Alignment）：先比對動作和情境，再看判斷單位。團體作品能回答團體問題，個人能力仍需個人證據。"
               },
               "id": "m7-pkg-7-2-task",
               "type": "text"
@@ -14829,8 +14829,8 @@
                 {
                   "citation": "Wiggins, G., & McTighe, J. (2005). Understanding by Design, Expanded 2nd Edition. ASCD.",
                   "supports": {
-                    "zh": "核心理解、核心問題與遷移目標的架構出自此書；本課程未讀全文核對，屬書目層級引用。",
-                    "en": "The framework of enduring understandings, essential questions and transfer goals comes from this book; cited at bibliography level, full text not yet checked."
+                    "zh": "三階段對齊審查的架構出自此書；本課程未讀全文核對，屬書目層級引用。",
+                    "en": "The three-stage alignment review framework comes from this book; cited at bibliography level, full text not yet checked."
                   }
                 }
               ],
@@ -14986,7 +14986,7 @@
             {
               "body": {
                 "en": "7.3 | Aligning Assessment and Learning Activities\n\nYour task in this section: check whether students have had an opportunity to practise the abilities the task requires.\n\nSuggested time: 15 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 4 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept | Opportunity to Learn: work backwards from what the assessment requires to the practice students have actually done. A teacher explaining a technique is not the same as learners having practised it.",
-                "zh": "7.3｜評量與學習活動對齊\n\n本節任務：請您核對任務所需能力是否有練習機會。\n\n建議時間 15 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 4 分鐘、比對修訂 3 分鐘。\n\n概念｜學習機會（（英文例句見英文版））：由評量要求往前找學生實際做過的練習。教師講解一項技巧不等於學員練過它。"
+                "zh": "7.3｜評量與學習活動對齊\n\n本節任務：請您核對任務所需能力是否有練習機會。\n\n建議時間 15 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 4 分鐘、比對修訂 3 分鐘。\n\n概念｜學習機會（Opportunity to Learn）：由評量要求往前找學生實際做過的練習。教師講解一項技巧不等於學員練過它。"
               },
               "id": "m7-pkg-7-3-task",
               "type": "text"
@@ -14994,7 +14994,7 @@
             {
               "body": {
                 "en": "Demonstration\n\nThe formal interview requires handling a negative answer, but all the in-class practice uses \"Yes, I have.\" Students have never practised changing direction.",
-                "zh": "示範\n\n正式訪談要應付否定回答，但課內練習全是 （英文詞見英文版）, I （英文例句見英文版）學生沒練過改換方向。"
+                "zh": "示範\n\n正式訪談要應付否定回答，但課內練習全是 Yes, I have. 學生沒練過改換方向。"
               },
               "id": "m7-pkg-7-3-demo",
               "type": "text"
@@ -15007,7 +15007,7 @@
               "id": "m7-pkg-7-3-judge",
               "prompt": {
                 "en": "Judge independently first: the interviewee says, \"No, I haven't.\" How can this be practised in class without giving away the formal task?",
-                "zh": "請先獨立判斷：受訪者說 （英文詞見英文版）, I （英文例句見英文版）t. 要如何在課內補練又不洩漏正式題？"
+                "zh": "請先獨立判斷：受訪者說 No, I haven’t. 要如何在課內補練又不洩漏正式題？"
               },
               "type": "reflection"
             },
@@ -15277,7 +15277,7 @@
             {
               "body": {
                 "en": "7.4 | Checking Cognitive Level and Task Difficulty\n\nYour task in this section: compare the cognitive demands, level of prompting, and time limits of practice and assessment.\n\nSuggested time: 15 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 4 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept | Cognitive Demand: compare what learners must retrieve, recognise, explain, choose, or create. Task difficulty is also affected by cues, familiarity, speed, and medium.",
-                "zh": "7.4｜認知層次與任務難度檢查\n\n本節任務：請您比較練習與評量的認知要求、提示程度及時間限制。\n\n建議時間 15 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 4 分鐘、比對修訂 3 分鐘。\n\n概念｜認知要求（（英文例句見英文版））：比較學員要提取、辨認、解釋、選擇或創作什麼。任務難度還受線索、熟悉度、速度和媒介影響。"
+                "zh": "7.4｜認知層次與任務難度檢查\n\n本節任務：請您比較練習與評量的認知要求、提示程度及時間限制。\n\n建議時間 15 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 4 分鐘、比對修訂 3 分鐘。\n\n概念｜認知要求（Cognitive Demand）：比較學員要提取、辨認、解釋、選擇或創作什麼。任務難度還受線索、熟悉度、速度和媒介影響。"
               },
               "id": "m7-pkg-7-4-task",
               "type": "text"
@@ -15457,7 +15457,7 @@
             {
               "body": {
                 "en": "7.5 | Finding Ineffective Activities and Learning Gaps\n\nYour task in this section: find activities with no corresponding outcome and objectives that lack support, and record your reasons for keeping, removing, or adding.\n\nSuggested time: 15 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 4 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept | Gap Analysis: when an activity does not map directly onto an outcome, first check whether it supports prerequisite skills, participation, or accessibility. Only decide how long to keep it once its function can be stated clearly.",
-                "zh": "7.5｜找出無效活動與學習缺口\n\n本節任務：請您找出無對應活動及缺少支持的目標，記錄保留、刪除或新增理由。\n\n建議時間 15 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 4 分鐘、比對修訂 3 分鐘。\n\n概念｜活動取捨與缺口（（英文詞見英文版） 分析）：活動沒有直接對照成果時，先查是否支援先備能力、參與或可近性。能說清作用才決定保留多久。"
+                "zh": "7.5｜找出無效活動與學習缺口\n\n本節任務：請您找出無對應活動及缺少支持的目標，記錄保留、刪除或新增理由。\n\n建議時間 15 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 4 分鐘、比對修訂 3 分鐘。\n\n概念｜活動取捨與缺口（Gap Analysis）：活動沒有直接對照成果時，先查是否支援先備能力、參與或可近性。能說清作用才決定保留多久。"
               },
               "id": "m7-pkg-7-5-task",
               "type": "text"
@@ -15699,7 +15699,7 @@
             {
               "body": {
                 "en": "7.6 | Peer Lesson-Plan Review Workshop\n\nYour task in this section: provide a peer review form and a record of responses; if you are working alone, you may use a clearly labelled demonstration review, which does not count as real peer review.\n\nSuggested time: 20 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 9 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept | Peer Review: the author first raises one question they want feedback on. The reviewer points to a specific place, its likely effect, and a feasible change; the author records reasons for accepting, adapting, or keeping the original.",
-                "zh": "7.6｜同儕教案審查工作坊\n\n本節任務：請您提供同儕審查表與回應紀錄；單人可用標示清楚的示範審查，不計真實互評。\n\n建議時間 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n\n概念｜同儕審查（（英文例句見英文版））：作者先提出一個希望獲得回饋的問題。審查者指出具體位置、可能影響及可行修改；作者記下接受、調整或保留的理由。"
+                "zh": "7.6｜同儕教案審查工作坊\n\n本節任務：請您提供同儕審查表與回應紀錄；單人可用標示清楚的示範審查，不計真實互評。\n\n建議時間 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n\n概念｜同儕審查（Peer Review）：作者先提出一個希望獲得回饋的問題。審查者指出具體位置、可能影響及可行修改；作者記下接受、調整或保留的理由。"
               },
               "id": "m7-pkg-7-6-task",
               "type": "text"
@@ -15879,7 +15879,7 @@
             {
               "body": {
                 "en": "7.7 | Checking Time, Resources, and Feasibility\n\nYour task in this section: check the total time, resources, and backup plans, and keep the versions before and after revision together with the alignment matrix.\n\nSuggested time: 25 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 14 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept | Feasibility and Revision: time accounting must include regrouping, handing out materials, collecting work, and retries. When finished, stress-test the plan against one real constraint and check whether the backup plan can still provide the key evidence.",
-                "zh": "7.7｜時間、資源與可行性檢查\n\n本節任務：請您檢查時間總和、資源與備案，保存修訂前後版本及對齊矩陣。\n\n建議時間 25 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 14 分鐘、比對修訂 3 分鐘。\n\n概念｜可行性（（英文例句見英文版））・版本修訂（（英文例句見英文版））：時間核算要含換組、發材料、收件及重試。完成後以一個真實限制壓力測試，檢查備案還能否提供關鍵證據。"
+                "zh": "7.7｜時間、資源與可行性檢查\n\n本節任務：請您檢查時間總和、資源與備案，保存修訂前後版本及對齊矩陣。\n\n建議時間 25 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 14 分鐘、比對修訂 3 分鐘。\n\n概念｜可行性（Feasibility）・版本修訂（Revision）：時間核算要含換組、發材料、收件及重試。完成後以一個真實限制壓力測試，檢查備案還能否提供關鍵證據。"
               },
               "id": "m7-pkg-7-7-task",
               "type": "text"
@@ -16484,8 +16484,8 @@
                 {
                   "citation": "Wiggins, G., & McTighe, J. (2005). Understanding by Design, Expanded 2nd Edition. ASCD.",
                   "supports": {
-                    "zh": "核心理解、核心問題與遷移目標的架構出自此書；本課程未讀全文核對，屬書目層級引用。",
-                    "en": "The framework of enduring understandings, essential questions and transfer goals comes from this book; cited at bibliography level, full text not yet checked."
+                    "zh": "依學習證據修正設計的架構出自此書；本課程未讀全文核對，屬書目層級引用。",
+                    "en": "The framework for revising design from learning evidence comes from this book; cited at bibliography level, full text not yet checked."
                   }
                 },
                 {

@@ -42,7 +42,7 @@ try {
     await answerFixed(page, FIXED.slice(1));
     await page.waitForSelector(".oew-consent button");
     assert.equal(await page.textContent(".oew-request"), composed());
-    assert.match(await page.textContent(".oew-consent"), /Cloudflare Worker 送到 Ollama Cloud/);
+    assert.match(await page.textContent(".oew-consent"), /Cloudflare Workers AI 的 Llama 3.3/);
     await page.waitForTimeout(300);
     assert.deepEqual(sites.log, []);
     await shot(page, "1-同意卡");
@@ -176,7 +176,7 @@ try {
   }
   await check("OEW 頁面自己跑同一份 network；open_unit 由 OEW 的 runtime 在 OEW 網域執行", async () => {
     const p = await open(browser, `${OEW}/zh/micro-course`);
-    assert.match(await p.textContent("#oew-disclosure"), /Cloudflare Worker 送到 Ollama Cloud/);
+    assert.match(await p.textContent("#oew-disclosure"), /Cloudflare Workers AI 的 Llama 3.3/);
     const start = seen.length;
     await send(p, "take 和 cost 教不會");
     await p.waitForSelector(".oew-hypothesis");

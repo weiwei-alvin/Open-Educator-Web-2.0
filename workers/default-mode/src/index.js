@@ -5,6 +5,7 @@ import { DurableObject } from "cloudflare:workers";
 import { Ledger, periods } from "./ledger.js";
 import { JSON_SCHEMA, SCHEMA_LINE, checkHypotheses, scriptedHypotheses } from "../../../agent/shared/hypotheses.js";
 import { AI_MODEL, MAX_BODY_BYTES, MAX_OUTPUT_TOKENS, MODELS, limitsFrom } from "./policy.js";
+import { sse } from "./sse.js";
 
 const MESSAGES = {
   budget_day: "今天的免費 AI 額度已經用完，明天自動恢復。目前改用固定規則模式，不是 AI。 / Today's free AI quota is used up. It resets tomorrow. Now in scripted mode, not AI.",
@@ -124,7 +125,7 @@ async function chat(request, env, ctx, cors) {
 
   const first = await callModel(body, call);
   if (first.refused) return refuse(first.status, first.refused, cors, first.resetsAt);
-  return new Response(sse(body.model, first), { headers: { ...stream, "X-OEW-Mode": "agent" } });
+  return new Response(sse(first), { headers: { ...stream, "X-OEW-Mode": "agent" } });
 }
 
 // 每一次上游呼叫都先預扣 1 次請求，包括格式不符時的重試。
@@ -155,23 +156,6 @@ async function callModel(body, { env, session, ip }) {
   return { text, toolCalls };
 }
 
-// OpenAI 相容 SSE：文字或 tool_calls 一次送出，再送 finish 與 [DONE]。
-function sse(model, { text, toolCalls }) {
-  const event = (data) => `data: ${JSON.stringify({ id: "oew", object: "chat.completion.chunk", model, ...data })}\n\n`;
-  const delta = toolCalls?.length
-    ? { role: "assistant", content: text || null, tool_calls: toolCalls.map((t, i) => ({
-        index: i, id: t.id || `call_${i}`, type: "function",
-        function: { name: t.name || t.function?.name || "",
-          arguments: typeof (t.arguments ?? t.function?.arguments) === "string"
-            ? (t.arguments ?? t.function.arguments)
-            : JSON.stringify(t.arguments ?? t.function?.arguments ?? {}) },
-      })) }
-    : { role: "assistant", content: text };
-  return event({ choices: [{ index: 0, delta }] })
-    + event({ choices: [{ index: 0, delta: {}, finish_reason: toolCalls?.length ? "tool_calls" : "stop" }] })
-    + "data: [DONE]\n\n";
-}
-
 const needsSchema = (body) => !body.tools && body.messages.some((m) => m.role === "system" && m.content.split("\n").some((line) => line.trim() === SCHEMA_LINE));
 
 // 診斷員的假設：檢查格式，不符就帶著錯誤重試一次，再不符就改用固定規則版本並明說。
@@ -196,9 +180,7 @@ async function structured(body, call, cors, stream) {
     const asked = body.messages.findLast((m) => m.role === "user")?.content || "";
     value = scriptedHypotheses(/[\u3400-\u9fff]/.test(asked) ? "zh" : "en");
   }
-  const event = (data) => `data: ${JSON.stringify({ id: "oew", object: "chat.completion.chunk", model: body.model, ...data })}\n\n`;
-  const text = event({ choices: [{ index: 0, delta: { role: "assistant", content: JSON.stringify(value) } }] })
-    + event({ choices: [{ index: 0, delta: {}, finish_reason: "stop" }] }) + "data: [DONE]\n\n";
+  const text = sse({ text: JSON.stringify(value) });
   return new Response(text, { headers: { ...stream, "X-OEW-Mode": scripted ? "scripted" : "agent", ...(scripted ? { "X-OEW-Reason": "schema_invalid" } : {}) } });
 }
 

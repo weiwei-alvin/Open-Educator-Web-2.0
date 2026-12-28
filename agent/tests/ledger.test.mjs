@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { DatabaseSync } from "node:sqlite";
 import { Ledger } from "../../workers/default-mode/src/ledger.js";
 import { AI_MODEL, HARD, MODELS, limitsFrom } from "../../workers/default-mode/src/policy.js";
+import { sse } from "../../workers/default-mode/src/sse.js";
 
 const at = (taipei) => Date.parse(`${taipei}+08:00`);
 function setup({ perVisitor = false, env = {} } = {}) {
@@ -24,6 +25,17 @@ test("模型是 Workers AI Llama 3.3，舊名保留相容", () => {
   assert.equal(AI_MODEL, "@cf/meta/llama-3.3-70b-instruct-fp8-fast");
   assert.ok(Object.hasOwn(MODELS, AI_MODEL));
   assert.ok(Object.hasOwn(MODELS, "deepseek-v4.1-flash:1017"));
+});
+
+test("回應 model 欄位是實際模型，不是客戶端送來的舊名", () => {
+  for (const payload of [{ text: "hi" }, { text: "", toolCalls: [{ name: "f", arguments: {} }] }]) {
+    const chunks = sse(payload)
+      .split("\n")
+      .filter((line) => line.startsWith("data: {"))
+      .map((line) => JSON.parse(line.slice(6)));
+    assert.ok(chunks.length >= 2);
+    for (const chunk of chunks) assert.equal(chunk.model, AI_MODEL);
+  }
 });
 
 test("環境變數只能調低每日請求上限", () => {
