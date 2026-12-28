@@ -27,8 +27,8 @@ test("mandarin specialization is C01 to C12 with names in both languages", () =>
     Array.from({ length: 12 }, (_, i) => `C${String(i + 1).padStart(2, "0")}`),
   );
   for (const code of mandarinSpecialization) {
-    assert.ok(zh.mandarinDisciplines[code].length > 0, `zh ${code}`);
-    assert.ok(en.mandarinDisciplines![code].length > 0, `en ${code}`);
+    assert.ok(zh.mandarinDisciplines[code]!.length > 0, `zh ${code}`);
+    assert.ok(en.mandarinDisciplines![code]!.length > 0, `en ${code}`);
   }
 });
 
