@@ -53,7 +53,7 @@ export function SiteHeader({ locale, messages, rounds }: Props) {
               const isHere = here === area;
               return (
                 <li key={area}>
-                  <Link href={href} aria-current={isHere ? "page" : undefined}>
+                  <Link href={href} aria-current={isHere ? "page" : undefined} data-tour={area === "help" || area === "pathway" ? area : undefined}>
                     {isHere && <span aria-hidden="true">▸ </span>}
                     {messages.nav[area]}
                     {isHere && <span className="visually-hidden">（{messages.currentHere}）</span>}

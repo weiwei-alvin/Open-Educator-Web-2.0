@@ -1,0 +1,94 @@
+.root {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+}
+
+.spotlight {
+  position: fixed;
+  border: 2px solid var(--color-mark);
+  border-radius: 14px;
+  box-shadow: 0 0 0 9999px rgb(19 31 49 / 0.55);
+  pointer-events: none;
+  transition: top 0.35s var(--ease-out, ease), left 0.35s var(--ease-out, ease),
+    width 0.35s var(--ease-out, ease), height 0.35s var(--ease-out, ease);
+}
+
+.popover {
+  position: fixed;
+  width: min(320px, calc(100vw - 24px));
+  background: var(--color-bg);
+  color: var(--color-text);
+  border: 1px solid var(--color-line-strong);
+  border-top: 3px solid var(--color-mark);
+  border-radius: 12px;
+  box-shadow: var(--shadow-lift, 0 12px 32px rgb(19 31 49 / 0.25));
+  padding: var(--space-2);
+  outline: none;
+  animation: tour-in 0.3s var(--ease-out, ease);
+}
+
+@keyframes tour-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+
+.popover h3 {
+  margin: 0.25rem 0;
+  font-family: var(--font-title);
+}
+
+.popover p {
+  margin: 0.25rem 0;
+}
+
+.stepOf {
+  font-size: var(--text-small);
+  color: var(--color-text-muted);
+}
+
+.dots {
+  display: flex;
+  gap: 6px;
+  margin: 0.75rem 0;
+}
+
+.dot,
+.dotOn {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid var(--color-line-strong);
+}
+
+.dotOn {
+  background: var(--color-mark);
+  border-color: var(--color-mark);
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.skip {
+  margin-left: auto;
+  background: none;
+  border: none;
+  color: var(--color-text-muted);
+  text-decoration: underline;
+  cursor: pointer;
+  min-height: var(--target);
+  font: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spotlight {
+    transition: none;
+  }
+  .popover {
+    animation: none;
+  }
+}

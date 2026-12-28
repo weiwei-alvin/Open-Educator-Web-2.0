@@ -10,9 +10,11 @@ import {
   GUIDANCE_KEY,
   parseGuidance,
   serializeGuidance,
+  shouldAutoStartTour,
   shouldShowWelcome,
   type GuidanceState,
 } from "@/lib/navigation";
+import { SpotlightTour } from "./SpotlightTour";
 import { Icon } from "../Icon";
 import { usePortfolio } from "../portfolio/usePortfolio";
 import styles from "./Navigation.module.css";
@@ -34,32 +36,43 @@ export function WelcomeGuide({ locale, messages: m }: { locale: Locale; messages
     () => "",
   );
   const { portfolio, ready } = usePortfolio();
-  const [introOpen, setIntroOpen] = useState(false);
-  const [step, setStep] = useState(0);
+  const [tourOpen, setTourOpen] = useState(false);
+  const [tourStarted, setTourStarted] = useState(false);
 
   const state = parseGuidance(raw ?? null);
   const hasProgress =
     ready && (portfolio.records.length > 0 || portfolio.experiments.length > 0 || progressRaw.replaceAll("|", "") !== "");
 
+  const state0 = parseGuidance(raw ?? null);
   useEffect(() => {
-    if (!introOpen) return;
-    const onKey = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setIntroOpen(false);
-    };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [introOpen]);
+    if (raw === undefined || tourStarted || !shouldAutoStartTour(state0)) return;
+    const timer = window.setTimeout(() => {
+      setTourStarted(true);
+      setTourOpen(true);
+    }, 600);
+    return () => window.clearTimeout(timer);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [raw, tourStarted]);
 
-  if (raw === undefined || !shouldShowWelcome(state)) return null;
 
-  const dismiss = () => {
-    setIntroOpen(false);
-    save({ status: "dismissed", step: 0 });
-  };
-  const steps = m.intro.steps;
-  const last = step === steps.length - 1;
+  if (raw === undefined) return null;
+
+  const tour = tourOpen ? (
+    <SpotlightTour
+      messages={m.tour}
+      onClose={(completed) => {
+        setTourOpen(false);
+        save({ ...state, tour: completed ? "completed" : "dismissed" });
+      }}
+    />
+  ) : null;
+  if (!shouldShowWelcome(state)) return tour;
+
+  const dismiss = () => save({ ...state, status: "dismissed", step: 0 });
 
   return (
+    <>
+    {tour}
     <section className={styles.welcome} aria-labelledby="welcome-guide-title">
       <div className={styles.welcomeHead}>
         <h2 id="welcome-guide-title">{m.welcome.title}</h2>
@@ -68,8 +81,7 @@ export function WelcomeGuide({ locale, messages: m }: { locale: Locale; messages
         </button>
       </div>
       <p>{m.welcome.body}</p>
-      {!introOpen ? (
-        <ul className={styles.tasks}>
+      <ul className={styles.tasks}>
           <li className="reveal">
             <Link href={`/${locale}/micro-course`}>
               <span className={styles.taskIcon}><Icon name="stuck" /></span>
@@ -97,9 +109,8 @@ export function WelcomeGuide({ locale, messages: m }: { locale: Locale; messages
             <button
               type="button"
               onClick={() => {
-                setStep(0);
-                setIntroOpen(true);
-                save({ status: "in_progress", step: 0 });
+                setTourStarted(true);
+                setTourOpen(true);
               }}
             >
               <span className={styles.taskIcon}><Icon name="intro" /></span>
@@ -115,55 +126,9 @@ export function WelcomeGuide({ locale, messages: m }: { locale: Locale; messages
             </button>
           </li>
         </ul>
-      ) : (
-        <div className={styles.intro} role="group" aria-label={m.intro.title}>
-          <p className={styles.stepOf}>
-            {m.intro.stepOf.replace("{n}", String(step + 1)).replace("{m}", String(steps.length))}
-          </p>
-          <h3>{steps[step].title}</h3>
-          <p>{steps[step].body}</p>
-          <div className={styles.introNav}>
-            <button
-              type="button"
-              disabled={step === 0}
-              onClick={() => {
-                const next = Math.max(0, step - 1);
-                setStep(next);
-                save({ status: "in_progress", step: next });
-              }}
-            >
-              {m.intro.previous}
-            </button>
-            {!last ? (
-              <button
-                type="button"
-                onClick={() => {
-                  const next = step + 1;
-                  setStep(next);
-                  save({ status: "in_progress", step: next });
-                }}
-              >
-                {m.intro.next}
-              </button>
-            ) : (
-              <button
-                type="button"
-                onClick={() => {
-                  setIntroOpen(false);
-                  save({ status: "completed", step });
-                }}
-              >
-                {m.intro.finish}
-              </button>
-            )}
-            <button type="button" onClick={() => setIntroOpen(false)}>
-              {m.intro.skip}
-            </button>
-          </div>
-        </div>
-      )}
       <p className="muted small">{m.welcome.localNote}</p>
     </section>
+    </>
   );
 }
 
@@ -175,7 +140,7 @@ export function ReplayGuide({ locale, label }: { locale: Locale; label: string }
       type="button"
       className={styles.replay}
       onClick={() => {
-        save({ status: "not_started", step: 0 });
+        save({ status: "not_started", step: 0, tour: "not_started" });
         router.push(`/${locale}#welcome-guide-title`);
       }}
     >

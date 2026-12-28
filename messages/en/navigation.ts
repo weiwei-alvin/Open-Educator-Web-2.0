@@ -52,6 +52,21 @@ export const navigation: Translation<typeof source> = {
     finish: "Start my first task",
     skip: "Skip introduction",
   },
+  tour: {
+    label: "Site tour",
+    stepOf: "Step {n} of {m}",
+    previous: "Back",
+    next: "Next",
+    skip: "Skip tour",
+    finish: "Done",
+    steps: [
+      { title: "Two doors, pick one", body: "Left is this round's shared experiment; right is where you name a stuck classroom moment. Not sure where to start? Start with what is stuck." },
+      { title: "First course: backward design", body: "Through the present perfect example, in 15 to 45 minutes, ending with one small step for your own lesson." },
+      { title: "The Academy is a training map", body: "A common core plus English or Mandarin specialization. See the whole map, then choose what to build." },
+      { title: "Help lives here", body: "Forgot how something works, or want this tour again? Come back through Help in the menu." },
+      { title: "My learning picks up where you left off", body: "Courses you started and experiments awaiting a report live here, ready when you return." },
+    ],
+  },
   hints: {
     microCourse: {
       purpose: "This page helps you name a stuck moment, find likely causes, then take a short lesson.",

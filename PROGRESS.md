@@ -1,6 +1,10 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
-最後更新：2026-12-28（小卡，導覽與視覺改版，分支 `navigation-visual-redesign`）
+最後更新：2026-12-28（小卡，聚光式分步導覽，分支 `spotlight-tour`）
+
+## 2026-12-28 小卡：聚光式分步導覽（分支 `spotlight-tour`，未推送）
+
+戴良維確認要聚光式分步導覽。原生實作（components/navigation/SpotlightTour.tsx，無新相依）：遮罩挖洞高亮真實元件（data-tour 錨點：首頁雙門、第一堂課卡、學院入口、選單說明、我的學習，共五步），每步標題＋一句說明＋步驟指示與圓點、上一步/下一步/略過/完成、Escape 關閉、左右方向鍵、焦點進提示框；提示框依空間放目標下方或上方，手機不遮目標；捲動定位跟隨、resize 重量；錨點缺失跳過不空白遮罩；reduced-motion 關閉轉場與平滑捲動。首次造訪自動啟動一次，首頁任務入口「認識這個網站」與說明中心重播可再啟動（取代舊四步介紹面板）；狀態存 oew:guidance:v1 的 tour 欄位，與 welcome 及學習進度分離，完成/略過不重播，舊存檔無 tour 欄位視為未看過。中英同步、您稱呼、稿紙視覺紅筆框、無 emoji。驗證：lint 0 錯誤（5 既有警告）、npm test 113/113（新增 tour 狀態測試）、tsc 通過。未驗證：真瀏覽器聚光定位與手機提示框位置、build（VM 連不到 Google Fonts），需部署後真機看。未推送、未部署，待核准。
 
 ## 2026-12-28 小卡：導覽與視覺改版（分支 `navigation-visual-redesign`，未推送）
 

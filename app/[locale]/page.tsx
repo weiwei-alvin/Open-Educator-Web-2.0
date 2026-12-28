@@ -34,7 +34,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
           <ResumeCard part={part} messages={worksheet.resume} only={["compare", "reflect"]} />
         </div>
       )}
-      <div className={styles.doors}>
+      <div className={styles.doors} data-tour="doors">
         <section className={`${styles.experiment} reveal`} aria-labelledby="experiment-heading">
           <div className={styles.heading}>
             <h2 id="experiment-heading">{experiment.heading}</h2>
@@ -76,7 +76,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
         </section>
       </div>
       <div className={styles.cards}>
-        <section className={`${styles.card} reveal`} aria-labelledby="first-course-heading">
+        <section className={`${styles.card} reveal`} aria-labelledby="first-course-heading" data-tour="first-course">
           <p className={styles.cardHeading} id="first-course-heading">{home.firstCourse.heading}</p>
           <h2>{home.firstCourse.title}</h2>
           <p>{home.firstCourse.body}</p>
@@ -90,7 +90,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
             </Link>
           </p>
         </section>
-        <section className={`${styles.card} reveal`} aria-labelledby="academy-heading">
+        <section className={`${styles.card} reveal`} aria-labelledby="academy-heading" data-tour="academy">
           <p className={styles.cardHeading} id="academy-heading">{home.academy.heading}</p>
           <h2>{home.academy.title}</h2>
           <p>{home.academy.body}</p>

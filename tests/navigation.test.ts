@@ -6,7 +6,9 @@ import {
   destinations,
   parseGuidance,
   serializeGuidance,
+  shouldAutoStartTour,
   shouldShowWelcome,
+  TOUR_ANCHORS,
 } from "../lib/navigation.ts";
 import { navigation as zh } from "../messages/zh/navigation.ts";
 import { navigation as en } from "../messages/en/navigation.ts";
@@ -34,11 +36,22 @@ test("breadcrumbs name levels, not raw ids, and mark the current page", () => {
 
 test("guidance state is separate and survives bad data", () => {
   assert.equal(shouldShowWelcome(parseGuidance(null)), true);
-  assert.equal(shouldShowWelcome(parseGuidance(serializeGuidance({ status: "dismissed", step: 0 }))), false);
-  assert.equal(shouldShowWelcome(parseGuidance(serializeGuidance({ status: "completed", step: 3 }))), false);
-  assert.equal(shouldShowWelcome(parseGuidance(serializeGuidance({ status: "in_progress", step: 1 }))), true);
-  assert.deepEqual(parseGuidance("not json"), { status: "not_started", step: 0 });
-  assert.deepEqual(parseGuidance('{"status":"bogus","step":-2}'), { status: "not_started", step: 0 });
+  assert.equal(shouldShowWelcome(parseGuidance(serializeGuidance({ status: "dismissed", step: 0, tour: "dismissed" }))), false);
+  assert.equal(shouldShowWelcome(parseGuidance(serializeGuidance({ status: "completed", step: 3, tour: "completed" }))), false);
+  assert.equal(shouldShowWelcome(parseGuidance(serializeGuidance({ status: "in_progress", step: 1, tour: "not_started" }))), true);
+  assert.deepEqual(parseGuidance("not json"), { status: "not_started", step: 0, tour: "not_started" });
+  assert.deepEqual(parseGuidance('{"status":"bogus","step":-2}'), { status: "not_started", step: 0, tour: "not_started" });
+});
+
+test("spotlight tour auto-starts once and tracks separately from welcome", () => {
+  assert.equal(shouldAutoStartTour(parseGuidance(null)), true);
+  // Old saved state without a tour field still gets the tour once.
+  assert.equal(shouldAutoStartTour(parseGuidance('{"status":"dismissed","step":0}')), true);
+  assert.equal(shouldAutoStartTour(parseGuidance('{"status":"not_started","step":0,"tour":"completed"}')), false);
+  assert.equal(shouldAutoStartTour(parseGuidance('{"status":"not_started","step":0,"tour":"dismissed"}')), false);
+  assert.deepEqual([...TOUR_ANCHORS], ["doors", "first-course", "academy", "help", "pathway"]);
+  assert.equal(zh.tour.steps.length, TOUR_ANCHORS.length);
+  assert.equal(en.tour?.steps?.length, TOUR_ANCHORS.length);
 });
 
 test("welcome tasks only point at real destinations", () => {

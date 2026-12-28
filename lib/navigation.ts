@@ -7,9 +7,11 @@
 export const GUIDANCE_KEY = "oew:guidance:v1";
 
 export type GuidanceStatus = "not_started" | "in_progress" | "completed" | "dismissed";
-export type GuidanceState = { status: GuidanceStatus; step: number };
+/** Welcome tasks and the spotlight tour track separately: finishing or
+ * skipping one never hides or replays the other. */
+export type GuidanceState = { status: GuidanceStatus; step: number; tour: GuidanceStatus };
 
-export const initialGuidance: GuidanceState = { status: "not_started", step: 0 };
+export const initialGuidance: GuidanceState = { status: "not_started", step: 0, tour: "not_started" };
 
 export function parseGuidance(raw: string | null): GuidanceState {
   if (!raw) return initialGuidance;
@@ -18,13 +20,22 @@ export function parseGuidance(raw: string | null): GuidanceState {
     const statuses: GuidanceStatus[] = ["not_started", "in_progress", "completed", "dismissed"];
     if (!statuses.includes(data.status as GuidanceStatus)) return initialGuidance;
     const step = Number.isInteger(data.step) && (data.step as number) >= 0 ? (data.step as number) : 0;
-    return { status: data.status as GuidanceStatus, step };
+    const tour = statuses.includes(data.tour as GuidanceStatus)
+      ? (data.tour as GuidanceStatus)
+      : "not_started";
+    return { status: data.status as GuidanceStatus, step, tour };
   } catch {
     return initialGuidance;
   }
 }
 
 export const serializeGuidance = (state: GuidanceState) => JSON.stringify(state);
+
+/** Spotlight tour anchors, in step order. Missing anchors are skipped. */
+export const TOUR_ANCHORS = ["doors", "first-course", "academy", "help", "pathway"] as const;
+
+/** The tour auto-starts once, until completed or skipped; replay resets it. */
+export const shouldAutoStartTour = (state: GuidanceState) => state.tour === "not_started";
 
 /** The welcome guide shows until dismissed or completed; replay resets it. */
 export const shouldShowWelcome = (state: GuidanceState) =>
