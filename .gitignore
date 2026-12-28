@@ -47,3 +47,7 @@ next-env.d.ts
 
 !.env.example
 /agent/tests/results/
+
+# local secrets (never commit)
+.feedback-export-token
+.ip-hash-secret
