@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useSyncExternalStore } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import { read, subscribe, write } from "@/lib/browser-store";
 import { calmKey, parseCalm, type CalmPreferences } from "@/lib/preferences";
 
@@ -10,8 +10,7 @@ export function useCalm() {
   const setCalm = (next: CalmPreferences) => write(calmKey, JSON.stringify(next));
   useEffect(() => {
     document.documentElement.dataset.motion = calm.motionOff ? "off" : "on";
-    document.body.classList.toggle("focus-mode", calm.focus);
-  }, [calm.motionOff, calm.focus]);
+  }, [calm.motionOff]);
   return { calm, setCalm };
 }
 
@@ -32,13 +31,19 @@ export function MotionToggle({ label }: { label: string }) {
 
 /** Focus mode: hide the site menu and side paths, keep only the task. */
 export function FocusToggle({ label }: { label: string }) {
-  const { calm, setCalm } = useCalm();
+  // Session-only on purpose: focus hides the navigation, so it must never
+  // persist across pages or visits. Leaving the page restores the nav.
+  const [focus, setFocus] = useState(false);
+  useEffect(() => {
+    document.body.classList.toggle("focus-mode", focus);
+    return () => document.body.classList.remove("focus-mode");
+  }, [focus]);
   return (
     <button
       type="button"
       className="btn-secondary"
-      aria-pressed={calm.focus}
-      onClick={() => setCalm({ ...calm, focus: !calm.focus })}
+      aria-pressed={focus}
+      onClick={() => setFocus(!focus)}
     >
       {label}
     </button>

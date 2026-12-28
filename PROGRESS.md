@@ -1,6 +1,10 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
-最後更新：2026-12-28（小卡，華語軌五領域分組＋logo 破圖修復，分支 `academy-domains-logo`）
+最後更新：2026-12-28（小卡，導覽列消失修復，分支 `nav-focus-fix`）
+
+## 2026-12-28 小卡：導覽列消失修復（分支 `nav-focus-fix`，未推送）
+
+戴良維截圖：大綱頁與微課程頁整條導覽列不見。根源：專注模式狀態存在本機 `oew:calm:v1` 且全站套用（`body.focus-mode` 隱藏 header／footer／麵包屑），在課程頁開啟後到其他頁仍隱藏，而那些頁沒有關閉開關，導覽列就一直消失。修復：專注模式改為僅當次頁面有效（FocusToggle 本地狀態，離開頁面自動移除 class），`parseCalm` 永遠回傳 `focus: false`，舊儲存值不再隱藏導覽列；所有頁預設顯示導覽列，動效偏好維持儲存。中英同步（無文案變更）。驗證：lint 0 錯誤（5 既有警告）、npm test 119/119（preferences 測試鎖 stored focus 不隱藏導覽）。未驗證：真瀏覽器畫面、build（VM 連不到 Google Fonts 既有限制）。未推送、未部署，待戴良維核准。
 
 ## 2026-12-28 小卡：華語軌五領域分組＋logo 破圖修復（分支 `academy-domains-logo`，未推送）
 

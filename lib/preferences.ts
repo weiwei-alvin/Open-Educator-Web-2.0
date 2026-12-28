@@ -8,7 +8,9 @@ export function parseCalm(raw: string | null): CalmPreferences {
   if (!raw) return defaultCalm;
   try {
     const value = JSON.parse(raw) as Partial<CalmPreferences>;
-    return { motionOff: value.motionOff === true, focus: value.focus === true };
+    // Focus mode is never restored from storage: every page starts with the
+    // navigation visible, and focus only lasts while the teacher keeps it on.
+    return { motionOff: value.motionOff === true, focus: false };
   } catch {
     return defaultCalm;
   }
