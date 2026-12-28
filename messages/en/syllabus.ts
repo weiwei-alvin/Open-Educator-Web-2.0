@@ -9,7 +9,7 @@ export const syllabus: Translation<typeof source> = {
     "Why do students seem to understand in class, then cannot do the work at home? This course rethinks where lesson design begins: decide what students should finally be able to do, choose the evidence that would show it, and only then plan activities. You will work from your own real materials through design, teaching, assessment and revision. A course that teaches backward design should itself be a demonstration of it.",
   facts: [
     { label: "Study time", value: "24 hours over a suggested 8 weeks" },
-    { label: "Format", value: "Asynchronous online learning, design workshops and classroom practice" },
+    { label: "Format", value: "Asynchronous online learning and classroom practice" },
     { label: "Level", value: "Beginner to intermediate; basic teaching experience is enough" },
     { label: "Final outcome", value: "A complete teaching unit, taught and revised" },
   ],
@@ -71,7 +71,7 @@ export const syllabus: Translation<typeof source> = {
   entriesIntro: "The same learning materials can be entered three ways:",
   entries: [
     { name: "Full course", detail: "Learn backward design systematically, module by module.", hours: "24 hours" },
-    { name: "Focused workshop", detail: "You already have a lesson plan and want to redesign it quickly.", hours: "3–6 hours" },
+    { name: "Self-directed redesign", detail: "You already have a lesson plan and want to redesign it quickly.", hours: "3–6 hours" },
     { name: "Problem-driven micro-learning", detail: "You face a specific classroom difficulty and start with one small step. The three units available now are this entry.", hours: "15–45 minutes" },
   ],
   startCourse: "Start with M0",

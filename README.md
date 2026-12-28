@@ -59,8 +59,7 @@ npm run dev      # http://localhost:3000 ，會導向 /zh
 - 可顯示的區塊：`text`、`case`、`choice`、`compare`、`reflection`、`method-card`。`worksheet` 由工作表頁顯示，必須是單元裡唯一的區塊，欄位代號要和 `lib/portfolio/record.ts` 一致。`rubric`、`experiment`、`transfer`、`reference`、`knowledge-node` 只定義格式，放進已開放的單元會被擋下。
 - `choice` 區塊加上 `answer` 就是檢核題，同時要有 `concept`、`hint`、`explanation`，至少四個選項。答錯先出現該選項的 `feedback`，第二次答錯再加上 `hint`，之後才能選擇看解析；規則在 `lib/course/progress.ts`，不經過模型。提示不能寫出答案，由 `npm test` 檢查。
 - 概念進度由 `conceptMarks()` 計算：自己答對才算，看了解析不算。瀏覽器測試是 `npm run test:unit2`。
-- 進度存在瀏覽器的 `localStorage`，key 是 `oew:progress:v1:<課程>:<單元>`，不會送出。
-- 困難、教案、一小步與預測存在 `localStorage` 的 `oew:portfolio:v1`，格式在 `lib/portfolio/record.ts`，不會送出。
+- 進度與作品存在瀏覽器的 IndexedDB（Dexie，`lib/browser-store.ts`），不會送出；舊 `localStorage` 資料只作遷移來源，遷移後以 IndexedDB 為準。
 - 工作表的檢查是 `lib/portfolio/checks.ts` 的固定規則，只看用字，不是 AI。
 - 瀏覽器測試：先 `npm run build`，再到 `agent/tests` 執行 `npm ci` 與 `npm run test:worksheet`。
 
