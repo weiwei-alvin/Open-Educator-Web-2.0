@@ -13,6 +13,7 @@ import {
   shouldShowWelcome,
   type GuidanceState,
 } from "@/lib/navigation";
+import { Icon } from "../Icon";
 import { usePortfolio } from "../portfolio/usePortfolio";
 import styles from "./Navigation.module.css";
 
@@ -69,14 +70,16 @@ export function WelcomeGuide({ locale, messages: m }: { locale: Locale; messages
       <p>{m.welcome.body}</p>
       {!introOpen ? (
         <ul className={styles.tasks}>
-          <li>
+          <li className="reveal">
             <Link href={`/${locale}/micro-course`}>
+              <span className={styles.taskIcon}><Icon name="stuck" /></span>
               <strong>{m.welcome.tasks.stuck.name}</strong>
               <span>{m.welcome.tasks.stuck.body}</span>
             </Link>
           </li>
           <li>
             <Link href={`/${locale}/academy`}>
+              <span className={styles.taskIcon}><Icon name="learn" /></span>
               <strong>{m.welcome.tasks.learn.name}</strong>
               <span>{m.welcome.tasks.learn.body}</span>
             </Link>
@@ -84,7 +87,8 @@ export function WelcomeGuide({ locale, messages: m }: { locale: Locale; messages
           {hasProgress && (
             <li>
               <Link href={`/${locale}/pathway`}>
-                <strong>{m.welcome.tasks.resume.name}</strong>
+                <span className={styles.taskIcon}><Icon name="resume" /></span>
+              <strong>{m.welcome.tasks.resume.name}</strong>
                 <span>{m.welcome.tasks.resume.body}</span>
               </Link>
             </li>
@@ -98,12 +102,14 @@ export function WelcomeGuide({ locale, messages: m }: { locale: Locale; messages
                 save({ status: "in_progress", step: 0 });
               }}
             >
+              <span className={styles.taskIcon}><Icon name="intro" /></span>
               <strong>{m.welcome.tasks.intro.name}</strong>
               <span>{m.welcome.tasks.intro.body}</span>
             </button>
           </li>
           <li>
             <button type="button" onClick={dismiss}>
+              <span className={styles.taskIcon}><Icon name="explore" /></span>
               <strong>{m.welcome.tasks.explore.name}</strong>
               <span>{m.welcome.tasks.explore.body}</span>
             </button>

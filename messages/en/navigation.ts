@@ -16,7 +16,7 @@ export const navigation: Translation<typeof source> = {
     help: "Help",
     "micro-course": "Micro-course",
     courses: "Courses",
-    course: "Backward design course",
+    course: "Micro-learning: present perfect",
     unit: "Course unit",
     practice: "Classroom practice",
     round: "This round",
@@ -58,7 +58,7 @@ export const navigation: Translation<typeof source> = {
       next: "Next: pick the cause closest to your situation, or rewrite it. Before anything is sent you see the full text and decide whether AI receives it.",
     },
     course: {
-      purpose: "This page is the course entrance: see the units, resume where you stopped, or start from unit one.",
+      purpose: "This is the micro-learning entry to backward design: the present perfect is the worked example, three units in 15 to 45 minutes. The full 24-hour syllabus lives in the Academy.",
       next: "Next: after a unit, use the worksheet on your own topic and choose one small step for your classroom.",
     },
     consent: {

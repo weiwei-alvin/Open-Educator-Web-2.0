@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Icon } from "@/components/Icon";
 import { ContextHint } from "@/components/navigation/ContextHint";
 import { PageIntro } from "@/components/PageIntro";
 import { StatusTag } from "@/components/StatusTag";
@@ -37,7 +38,14 @@ export default async function CoursePage({ params }: Props) {
           <Link href={`/${locale}/academy`}>{m.backToAcademy}</Link>
         </p>
         <PageIntro title={course.title} intro={course.intro} />
-        <p>
+        <p className="action-row">
+          <Link className="btn-primary" href={`/${locale}/courses/${course.id}/${course.units[0].id}`}>
+            {m.startFirst}
+            <Icon name="arrow" size={18} />
+          </Link>
+          <Link className="btn-secondary" href={`/${locale}/academy/backward-design`}>
+            {m.syllabusLink}
+          </Link>
           <StatusTag>{m.reviewStatus[course.reviewStatus]}</StatusTag>
         </p>
       </div>
@@ -47,7 +55,7 @@ export default async function CoursePage({ params }: Props) {
         <h2 id="units">{m.unitsHeading}</h2>
         <ol className={styles.units}>
           {course.units.map((unit) => (
-            <li key={unit.id} className={styles.unit}>
+            <li key={unit.id} className={`${styles.unit} reveal`}>
               <span className={styles.label}>{unit.label}</span>
               <div className={styles.text}>
                 <h3>

@@ -22,7 +22,7 @@ export const common = {
   },
   footer: {
     mission: "讓每一位老師，都有機會成為更好的老師。",
-    preview: "網站建置中。標示「即將開放」的功能目前還不能使用。",
+    preview: "標示「即將開放」的課程還不能上，其餘都可以直接開始。",
     feedback: "給我們回饋",
   },
   notFound: {

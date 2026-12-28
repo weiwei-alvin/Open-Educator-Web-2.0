@@ -1,0 +1,19 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(19rem, 100%), 1fr));
+  gap: var(--space-2);
+}
+.card {
+  display: grid;
+  align-content: start;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  border: 1px solid var(--color-line);
+  border-top: 3px solid var(--grid-green-deep);
+  border-radius: 0.75rem;
+  background: var(--color-bg);
+  box-shadow: var(--shadow-card);
+  transition: transform 240ms var(--ease-out), box-shadow 240ms var(--ease-out);
+}
+.card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lift); }
+.card h2 { font-size: var(--text-h3); }

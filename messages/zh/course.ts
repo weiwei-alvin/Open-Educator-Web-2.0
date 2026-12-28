@@ -10,6 +10,8 @@ export const course = {
     verified: "已通過審查",
   },
   backToAcademy: "回到線上學院",
+  startFirst: "從第一單元開始",
+  syllabusLink: "看 24 小時完整大綱",
   unitsHeading: "這門課的三個單元",
   privacy: "不用登入。您的作答只存在這台裝置的瀏覽器裡，不會送出。",
   backToCourse: "回到課程目錄",

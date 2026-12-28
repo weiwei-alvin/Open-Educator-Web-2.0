@@ -13,6 +13,8 @@ export const course: Translation<typeof source> = {
     verified: "Reviewed",
   },
   backToAcademy: "Back to Academy",
+  startFirst: "Start with unit one",
+  syllabusLink: "See the full 24-hour syllabus",
   unitsHeading: "Three units in this course",
   privacy: "No sign-in needed. Your answers stay in this browser on this device and are never sent.",
   backToCourse: "Back to course contents",

@@ -49,3 +49,13 @@
   .inner { grid-template-columns: 1fr auto auto; }
   .nav { grid-column: 2; grid-row: 1; }
 }
+
+.header { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--color-bg) 92%, transparent); backdrop-filter: blur(8px); }
+.nav a { position: relative; }
+.nav a::after {
+  content: ""; position: absolute; left: 0; right: 100%; bottom: 0.35rem;
+  height: 3px; background: var(--color-mark);
+  transition: right 240ms var(--ease-out);
+}
+.nav a:hover::after, .nav a[aria-current="page"]::after { right: 0; }
+.nav a:hover { text-decoration: none; }

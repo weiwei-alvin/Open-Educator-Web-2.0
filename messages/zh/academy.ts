@@ -2,8 +2,8 @@ export const academy = {
   title: "線上學院",
   intro:
     "共同核心，加上您教的語言的專精科目。這是一份知識骨架，幫您看清教學這門專業包含哪些部分，不是固定的修課順序。",
-  courseStatus: "第一堂課的三個單元都可以上了，其他課程與學科陸續開放。",
-  firstCourse: { label: "第一堂課", syllabusLink: "逆向設計 24 小時課程大綱" },
+  courseStatus: "第一堂課的三個單元都可以上了，其他課程與學科即將開放。",
+  firstCourse: { label: "第一堂課", syllabusLink: "看逆向設計 24 小時大綱", startLink: "先上微學習入口" },
   tracks: {
     label: "您教的是哪一種語言？",
     english: "英文教學",
@@ -13,7 +13,7 @@ export const academy = {
       "華語教學軌道：共同核心十一科，加上華語專精十二科。教材、評量、數位與班級經營的方法論，在華語專精裡有對應的延伸科目。",
     commonCore: "共同核心",
     mandarinSpecialization: "華語專精",
-    mandarinStatus: "華語專精的課程陸續開放，第一堂華語案例正在準備中。",
+    mandarinStatus: "華語專精的課程即將開放，第一堂華語案例正在準備中。",
   },
   mandarinDisciplines: {
     C01: "漢語語言學與跨語言對比",

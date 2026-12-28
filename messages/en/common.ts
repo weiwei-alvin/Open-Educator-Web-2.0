@@ -24,7 +24,7 @@ export const common: Translation<typeof source> = {
   },
   footer: {
     mission: "Empowering every educator to become a better educator.",
-    preview: "This site is being built. Anything marked “Coming soon” does not work yet.",
+    preview: "Courses marked “Coming soon” are not open yet; everything else is ready to start.",
     feedback: "Give us feedback",
   },
   notFound: {

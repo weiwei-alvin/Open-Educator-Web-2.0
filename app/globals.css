@@ -83,3 +83,88 @@ main:focus { outline: none; box-shadow: none; }
   clip: rect(0 0 0 0);
   white-space: nowrap;
 }
+
+/* ---- Motion and action hierarchy (2026-12-28 visual redesign) ---- */
+:root {
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 160ms;
+  --dur-med: 420ms;
+  --shadow-card: 0 1px 2px rgb(27 42 65 / 0.06), 0 8px 24px rgb(27 42 65 / 0.08);
+  --shadow-lift: 0 2px 4px rgb(27 42 65 / 0.08), 0 16px 36px rgb(27 42 65 / 0.14);
+}
+body {
+  background-image:
+    linear-gradient(to right, rgb(169 199 179 / 0.14) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(169 199 179 / 0.14) 1px, transparent 1px);
+  background-size: 3.5rem 3.5rem;
+}
+.page-transition { animation: page-in var(--dur-med) var(--ease-out) backwards; }
+@keyframes page-in {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+/* Scroll reveal: hidden start state only when Motion.tsx is running. */
+.js-motion .reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 560ms var(--ease-out), transform 560ms var(--ease-out);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+.js-motion .reveal.is-visible { opacity: 1; transform: none; }
+
+/* One primary action per page; everything else steps back. */
+.btn-primary, .btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 3rem;
+  padding: 0.65rem 1.6rem;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out),
+    background-color var(--dur-fast) var(--ease-out);
+}
+.btn-primary {
+  background: var(--color-panel);
+  color: var(--color-on-panel);
+  box-shadow: var(--shadow-card);
+}
+.btn-primary:hover { background: var(--color-panel-deep); transform: translateY(-2px); box-shadow: var(--shadow-lift); }
+.btn-primary:active { transform: translateY(0); }
+.btn-secondary {
+  border: 1.5px solid var(--color-line-strong);
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+.btn-secondary:hover { background: var(--color-bg-quiet); transform: translateY(-2px); box-shadow: var(--shadow-card); }
+.btn-primary svg, .btn-secondary svg { flex: none; transition: transform var(--dur-fast) var(--ease-out); }
+.btn-primary:hover svg, .btn-secondary:hover svg { transform: translateX(3px); }
+.action-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); }
+
+/* Cards lift toward the reader instead of sitting flat like documents. */
+.lift {
+  transition: transform 240ms var(--ease-out), box-shadow 240ms var(--ease-out),
+    border-color 240ms var(--ease-out);
+}
+.lift:hover { transform: translateY(-4px); box-shadow: var(--shadow-lift); }
+
+/* Progress bars fill with a hand-drawn ease. */
+.progress-track { height: 0.5rem; border-radius: 999px; background: var(--color-bg-quiet); overflow: hidden; }
+.progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: var(--grid-green-deep);
+  transition: width 800ms var(--ease-out);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .js-motion .reveal { opacity: 1; transform: none; }
+  .lift:hover, .btn-primary:hover, .btn-secondary:hover { transform: none; }
+}

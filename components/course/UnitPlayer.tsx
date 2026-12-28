@@ -90,6 +90,12 @@ export function UnitPlayer({ courseId, unit, units, messages: m, next, afterFini
             </li>
           ))}
         </ol>
+        <div className="progress-track" aria-hidden="true">
+          <div
+            className="progress-fill"
+            style={{ width: `${((progress.finished ? unit.steps.length : progress.step + 1) / unit.steps.length) * 100}%` }}
+          />
+        </div>
         {!progress.finished && (
           <p className="muted small">
             {m.stepCount
@@ -109,8 +115,10 @@ export function UnitPlayer({ courseId, unit, units, messages: m, next, afterFini
           {/* First for teachers in the micro-course: their next step is the worksheet, not the next unit. */}
           {afterFinish}
           {next && (
-            <p>
-              <Link href={next.href}>{m.nextUnit.replace("{unit}", next.title)}</Link>
+            <p className="action-row">
+              <Link className="btn-primary" href={next.href}>
+                {m.nextUnit.replace("{unit}", next.title)}
+              </Link>
             </p>
           )}
         </section>

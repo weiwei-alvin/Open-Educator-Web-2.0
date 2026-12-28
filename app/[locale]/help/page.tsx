@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Icon } from "@/components/Icon";
 import { PageIntro } from "@/components/PageIntro";
+import styles from "./help.module.css";
 import { ReplayGuide } from "@/components/navigation/WelcomeGuide";
 import { getMessages } from "@/lib/i18n";
 import { toLocale } from "@/lib/locale";
@@ -24,15 +26,25 @@ export default async function HelpPage({ params }: PageProps<"/[locale]/help">) 
         </p>
         <p className="muted small">{help.replayNote}</p>
       </section>
-      {help.sections.map((section, index) => (
-        <section key={sectionPaths[index]} className="stack" aria-labelledby={`help-${index}`}>
-          <h2 id={`help-${index}`}>{section.title}</h2>
-          <p>{section.body}</p>
-          <p>
-            <Link href={`/${locale}${sectionPaths[index] === "/" ? "" : sectionPaths[index]}`}>{section.link}</Link>
-          </p>
-        </section>
-      ))}
+      <div className={styles.grid}>
+        {help.sections.map((section, index) => (
+          <section
+            key={sectionPaths[index]}
+            className={`${styles.card} reveal`}
+            style={{ "--reveal-delay": `${index * 60}ms` } as React.CSSProperties}
+            aria-labelledby={`help-${index}`}
+          >
+            <h2 id={`help-${index}`}>{section.title}</h2>
+            <p>{section.body}</p>
+            <p>
+              <Link className="btn-secondary" href={`/${locale}${sectionPaths[index] === "/" ? "" : sectionPaths[index]}`}>
+                {section.link}
+                <Icon name="arrow" size={16} />
+              </Link>
+            </p>
+          </section>
+        ))}
+      </div>
     </div>
   );
 }

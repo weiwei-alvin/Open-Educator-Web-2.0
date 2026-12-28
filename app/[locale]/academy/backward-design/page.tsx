@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Icon } from "@/components/Icon";
 import { StatusTag } from "@/components/StatusTag";
 import { getMessages } from "@/lib/i18n";
 import styles from "./syllabus.module.css";
@@ -26,7 +27,13 @@ export default async function SyllabusPage({
         <p className={styles.eyebrow}>{m.eyebrow}</p>
         <h1>{m.title}</h1>
         <p>{m.intro}</p>
-        <StatusTag>{m.status}</StatusTag>
+        <p className="action-row">
+          <Link className="btn-primary" href={`/${locale}/courses/teaching-present-perfect`}>
+            {m.startLink}
+            <Icon name="arrow" size={18} />
+          </Link>
+          <StatusTag>{m.status}</StatusTag>
+        </p>
         <dl className={styles.facts}>
           {m.facts.map((fact) => (
             <div key={fact.label} className={styles.fact}>
@@ -37,7 +44,7 @@ export default async function SyllabusPage({
         </dl>
       </header>
 
-      <section className={styles.section} aria-labelledby="transfer-heading">
+      <section className={`${styles.section} reveal`} aria-labelledby="transfer-heading">
         <h2 id="transfer-heading">{m.transferHeading}</h2>
         <ul className={styles.list}>
           {m.transfer.map((item) => (
@@ -46,8 +53,8 @@ export default async function SyllabusPage({
         </ul>
       </section>
 
-      <section className={styles.section} aria-labelledby="clo-heading">
-        <h2 id="clo-heading">{m.cloHeading}</h2>
+      <details className={`${styles.section} ${styles.details}`}>
+        <summary id="clo-heading">{m.cloHeading}</summary>
         <p>{m.cloIntro}</p>
         <ol className={styles.list}>
           {m.clo.map((item, index) => (
@@ -57,43 +64,31 @@ export default async function SyllabusPage({
             </li>
           ))}
         </ol>
-      </section>
+      </details>
 
-      <section className={styles.section} aria-labelledby="modules-heading">
+      <section className={`${styles.section} reveal`} aria-labelledby="modules-heading">
         <h2 id="modules-heading">{m.modulesHeading}</h2>
         <p>{m.modulesIntro}</p>
-        <div className={styles.tableWrap}>
-          <table className={styles.table}>
-            <thead>
-              <tr>
-                <th scope="col">{m.moduleColumns.module}</th>
-                <th scope="col">{m.moduleColumns.hours}</th>
-                <th scope="col">{m.moduleColumns.question}</th>
-                <th scope="col">{m.moduleColumns.output}</th>
-                <th scope="col">{m.moduleColumns.status}</th>
-              </tr>
-            </thead>
-            <tbody>
-              {m.modules.map((mod) => (
-                <tr key={mod.id}>
-                  <th scope="row">
-                    <span className={styles.code}>{mod.id}</span>
-                    {mod.name}
-                  </th>
-                  <td className={styles.hours}>
-                    {mod.hours} {m.hoursUnit}
-                  </td>
-                  <td>{mod.question}</td>
-                  <td>{mod.output}</td>
-                  <td>{m.opening}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+        <ol className={styles.moduleCards}>
+          {m.modules.map((mod, index) => (
+            <li key={mod.id} className={`${styles.moduleCard} reveal`} style={{ "--reveal-delay": `${index * 60}ms` } as React.CSSProperties}>
+              <p className={styles.moduleHead}>
+                <span className={styles.code}>{mod.id}</span>
+                <span className={styles.hours}>{mod.hours} {m.hoursUnit}</span>
+              </p>
+              <h3>{mod.name}</h3>
+              <p className={styles.moduleQuestion}>{mod.question}</p>
+              <p className={styles.moduleOutput}>
+                <span>{m.moduleColumns.output}</span>
+                {mod.output}
+              </p>
+              <StatusTag>{m.opening}</StatusTag>
+            </li>
+          ))}
+        </ol>
       </section>
 
-      <section className={styles.section} aria-labelledby="capstone-heading">
+      <section className={`${styles.section} reveal`} aria-labelledby="capstone-heading">
         <h2 id="capstone-heading">{m.capstoneHeading}</h2>
         <p>{m.capstoneIntro}</p>
         <ol className={styles.list}>
@@ -103,7 +98,7 @@ export default async function SyllabusPage({
         </ol>
       </section>
 
-      <section className={styles.section} aria-labelledby="entries-heading">
+      <section className={`${styles.section} reveal`} aria-labelledby="entries-heading">
         <h2 id="entries-heading">{m.entriesHeading}</h2>
         <p>{m.entriesIntro}</p>
         <div className={styles.entries}>
@@ -115,8 +110,11 @@ export default async function SyllabusPage({
             </article>
           ))}
         </div>
-        <p>
-          <Link href={`/${locale}/courses/teaching-present-perfect`}>{m.startLink}</Link>
+        <p className="action-row">
+          <Link className="btn-primary" href={`/${locale}/courses/teaching-present-perfect`}>
+            {m.startLink}
+            <Icon name="arrow" size={18} />
+          </Link>
         </p>
         <p className={styles.note}>{m.note}</p>
       </section>

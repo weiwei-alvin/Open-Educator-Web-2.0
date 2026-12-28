@@ -6,7 +6,7 @@ export const academy: Translation<typeof source> = {
   intro:
     "A common core plus the specialization for the language you teach. This is a knowledge skeleton that shows what the teaching profession is made of, not a fixed order of study.",
   courseStatus: "All three units of the first course are ready to take. More courses and disciplines will open over time.",
-  firstCourse: { label: "First course", syllabusLink: "Backward design: 24-hour syllabus" },
+  firstCourse: { label: "First course", syllabusLink: "See the 24-hour backward design syllabus", startLink: "Start with the micro-learning entry" },
   tracks: {
     label: "Which language do you teach?",
     english: "Teaching English",

@@ -1,6 +1,10 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
-最後更新：2026-12-28（小卡，導覽 P0，分支 `navigation-p0`）
+最後更新：2026-12-28（小卡，導覽與視覺改版，分支 `navigation-visual-redesign`）
+
+## 2026-12-28 小卡：導覽與視覺改版（分支 `navigation-visual-redesign`，未推送）
+
+戴良維回饋導覽草率、只有文字連轉場特效都沒有；依走查清單改版：每頁一個主按鈕（.btn-primary/.btn-secondary 全域層級）、首頁任務入口改圖示卡片、學院未開放學科降級、大綱模組表改卡片且學習成果收合、大綱→微學習過渡說明與麵包屑標籤一致（微學習：現在完成式）、狀態詞統一（即將開放/尚未開始）、移除內部備忘文案（頁尾建置中、課程入口說明改老師語言）、我的學習空狀態主按鈕與五種進度收合、說明中心卡片化。動效：template 頁面轉場、Motion.tsx 捲動浮現（IntersectionObserver，無 JS 內容可見）、卡片懸停浮起、頁首黏性＋紅筆底線動畫、單元進度條、紅筆圈記手寫動畫沿用；全部尊重 prefers-reduced-motion。圖示 inline SVG（components/Icon.tsx），不用 emoji。中英同步、您稱呼。驗證：lint 0 錯誤（5 既有警告）、npm test 112/112、tsc 通過。未驗證：真機動效與手機版面、build（VM 連不到 Google Fonts），需部署後看。
 
 ## 2026-12-28 小卡：網站導覽 P0（分支 `navigation-p0`，未推送）
 - 戴良維採用導覽規格（NAV-01~05 P0）：全站選單巢狀頁所在位置標示（▸＋底線＋「目前位置」，非只顏色）、多層頁麵包屑、手機選單橫向捲動、說明入口進主選單。

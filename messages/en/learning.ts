@@ -9,6 +9,7 @@ export const learning: Translation<typeof source> = {
   last: {
     title: "Pick up where you stopped",
     none: "There are no records in this browser yet. Choose one thing below to begin.",
+    start: "Start the first course",
     unit: "You stopped at step {n} of {m} in “{unit}”.",
     experiment: "Your report for the shared experiment “{topic}” is half written.",
     record: {

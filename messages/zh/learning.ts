@@ -5,7 +5,8 @@ export const learning = {
   loading: "正在讀取這個瀏覽器裡的紀錄…",
   last: {
     title: "接著上次",
-    none: "這個瀏覽器裡還沒有您的紀錄。從下面選一件事開始就好。",
+    none: "這個瀏覽器裡還沒有您的紀錄。從第一堂課開始就好。",
+    start: "開始第一堂課",
     unit: "您停在「{unit}」第 {n} 步，共 {m} 步。",
     experiment: "您的共同實驗回報「{topic}」寫到一半。",
     record: {
@@ -70,7 +71,7 @@ export const learning = {
   course: {
     title: "課程與狀態",
     units: "各單元",
-    status: { "coming-soon": "即將開放", "not-started": "還沒開始", started: "進行中", done: "已完成" },
+    status: { "coming-soon": "即將開放", "not-started": "尚未開始", started: "進行中", done: "已完成" },
     step: "第 {n} 步，共 {m} 步",
     plans: "進行中的教案",
     untitled: "還沒有主題的教案",

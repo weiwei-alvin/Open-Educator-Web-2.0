@@ -1,8 +1,10 @@
 .title {
   max-width: var(--container);
   margin-inline: auto;
-  padding: var(--space-4) var(--gutter);
+  padding: var(--space-5) var(--gutter) var(--space-2);
+  font-size: clamp(2.4rem, 1.6rem + 3.6vw, 4rem);
 }
+.intro { font-size: 1.2rem; max-width: 44rem; }
 .doors { display: grid; grid-template-columns: minmax(0, 1fr); }
 .experiment,
 .bottleneck {
@@ -44,7 +46,8 @@
   text-decoration-thickness: 1px;
   text-underline-offset: 0.25em;
 }
-.levels a:hover { background: var(--color-bg-quiet); }
+.levels a { transition: background-color var(--dur-fast) var(--ease-out), padding-left var(--dur-fast) var(--ease-out); }
+.levels a:hover { background: var(--color-bg-quiet); padding-left: 0.75rem; }
 .levels a:hover strong { text-decoration-thickness: 3px; }
 
 @media (max-width: 30rem) {
@@ -79,9 +82,15 @@
   display: grid;
   align-content: start;
   gap: var(--space-2);
-  border-top: 2px solid var(--color-mark);
-  padding-top: var(--space-3);
+  border: 1px solid var(--color-line);
+  border-top: 3px solid var(--color-mark);
+  border-radius: 0.75rem;
+  background: var(--color-bg);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-4);
+  transition: transform 240ms var(--ease-out), box-shadow 240ms var(--ease-out);
 }
+.card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lift); }
 .cardHeading {
   color: var(--color-mark);
   font-weight: var(--weight-title);

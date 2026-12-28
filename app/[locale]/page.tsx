@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BottleneckForm } from "@/components/BottleneckForm";
+import { Icon } from "@/components/Icon";
 import { RoundStatus } from "@/components/experiment/RoundStatus";
 import { MarkedTopic } from "@/components/MarkedTopic";
 import { WelcomeGuide } from "@/components/navigation/WelcomeGuide";
@@ -34,7 +35,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
         </div>
       )}
       <div className={styles.doors}>
-        <section className={styles.experiment} aria-labelledby="experiment-heading">
+        <section className={`${styles.experiment} reveal`} aria-labelledby="experiment-heading">
           <div className={styles.heading}>
             <h2 id="experiment-heading">{experiment.heading}</h2>
           </div>
@@ -59,11 +60,14 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
               </li>
             ))}
           </ul>
-          <p>
-            <Link href={`/${locale}/studio/${currentRound.id}`}>{experiment.more}</Link>
+          <p className="action-row">
+            <Link className="btn-primary" href={`/${locale}/studio/${currentRound.id}`}>
+              {experiment.more}
+              <Icon name="arrow" size={18} />
+            </Link>
           </p>
         </section>
-        <section className={styles.bottleneck} aria-labelledby="bottleneck-heading">
+        <section className={`${styles.bottleneck} reveal`} aria-labelledby="bottleneck-heading">
           <div className={styles.heading}>
             <h2 id="bottleneck-heading">{bottleneck.heading}</h2>
           </div>
@@ -72,23 +76,29 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
         </section>
       </div>
       <div className={styles.cards}>
-        <section className={styles.card} aria-labelledby="first-course-heading">
+        <section className={`${styles.card} reveal`} aria-labelledby="first-course-heading">
           <p className={styles.cardHeading} id="first-course-heading">{home.firstCourse.heading}</p>
           <h2>{home.firstCourse.title}</h2>
           <p>{home.firstCourse.body}</p>
-          <p>
-            <Link href={`/${locale}/courses/teaching-present-perfect`}>{home.firstCourse.link}</Link>
-          </p>
-          <p>
-            <Link href={`/${locale}/academy/backward-design`}>{home.firstCourse.syllabusLink}</Link>
+          <p className="action-row">
+            <Link className="btn-primary" href={`/${locale}/courses/teaching-present-perfect`}>
+              {home.firstCourse.link}
+              <Icon name="arrow" size={18} />
+            </Link>
+            <Link className="btn-secondary" href={`/${locale}/academy/backward-design`}>
+              {home.firstCourse.syllabusLink}
+            </Link>
           </p>
         </section>
-        <section className={styles.card} aria-labelledby="academy-heading">
+        <section className={`${styles.card} reveal`} aria-labelledby="academy-heading">
           <p className={styles.cardHeading} id="academy-heading">{home.academy.heading}</p>
           <h2>{home.academy.title}</h2>
           <p>{home.academy.body}</p>
-          <p>
-            <Link href={`/${locale}/academy`}>{home.academy.link}</Link>
+          <p className="action-row">
+            <Link className="btn-primary" href={`/${locale}/academy`}>
+              <Icon name="map" size={18} />
+              {home.academy.link}
+            </Link>
           </p>
         </section>
       </div>

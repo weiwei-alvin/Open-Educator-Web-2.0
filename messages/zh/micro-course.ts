@@ -46,7 +46,7 @@ export const microCourse = {
     steps: "接下來的步驟",
     confirmed: "確認假設",
     done: "完成",
-    notStarted: "還沒開始",
+    notStarted: "尚未開始",
     inProgress: "進行中",
     openUnit: "打開單元一",
     openWorksheet: "打開工作表",

@@ -23,7 +23,7 @@ test("breadcrumbs name levels, not raw ids, and mark the current page", () => {
   const crumbs = breadcrumbs("/zh/courses/teaching-present-perfect/unit-1", "zh", zh.crumbs);
   assert.deepEqual(
     crumbs.map((c) => c.label),
-    ["首頁", "課程", "逆向設計課程", "課程單元"],
+    ["首頁", "課程", "微學習：現在完成式", "課程單元"],
   );
   assert.equal(crumbs.at(-1)?.current, true);
   assert.equal(crumbs[0].href, "/zh");

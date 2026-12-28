@@ -90,7 +90,14 @@ export function MyLearning(props: Props) {
             </p>
           </>
         ) : (
-          <p>{m.last.none}</p>
+          <>
+            <p>{m.last.none}</p>
+            <p className="action-row">
+              <Link className="btn-primary" href={courseHref}>
+                {m.last.start}
+              </Link>
+            </p>
+          </>
         )}
       </section>
 
@@ -158,11 +165,11 @@ export function MyLearning(props: Props) {
         )}
       </section>
 
-      <section className={styles.section} aria-labelledby="dimensions-title">
-        <h2 id="dimensions-title">{m.dimensions.title}</h2>
+      <details className={`${styles.section} ${styles.details}`}>
+        <summary id="dimensions-title">{m.dimensions.title}</summary>
         <p className="prose">{m.dimensions.intro}</p>
         <dl className={styles.dimensions}>{dimensionRows()}</dl>
-      </section>
+      </details>
     </>
   );
 
