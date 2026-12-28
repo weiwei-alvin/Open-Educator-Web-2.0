@@ -14,6 +14,15 @@ test("missing and blank translations show the marked source text", () => {
   });
 });
 
+test("non-string values pass through fallback unchanged", () => {
+  const source = { hours: 3, list: [{ hours: 1 }, { hours: 2 }] };
+  const translation = { list: [{}, { hours: 5 }] };
+  assert.deepEqual(withFallback(source, translation, "*"), {
+    hours: 3,
+    list: [{ hours: 1 }, { hours: 5 }],
+  });
+});
+
 test("switching language stays on the same page", () => {
   assert.equal(switchLocalePath("/zh", "en"), "/en");
   assert.equal(switchLocalePath("/zh/academy", "en"), "/en/academy");

@@ -15,6 +15,9 @@ export function withFallback<T>(source: T, translation: unknown, marker: string)
     const translated = typeof translation === "string" && translation.trim() !== "";
     return (translated ? translation : source + marker) as T;
   }
+  if (typeof source !== "object" || source === null) {
+    return (translation ?? source) as T;
+  }
   const from = (translation ?? {}) as Record<string, unknown>;
   if (Array.isArray(source)) {
     return source.map((item, i) => withFallback(item, from[i], marker)) as T;
