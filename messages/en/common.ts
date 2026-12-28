@@ -15,6 +15,7 @@ export const common: Translation<typeof source> = {
     library: "Library",
     community: "Community",
     about: "About",
+    help: "Help",
   },
   pending: ", {n} to report",
   status: {

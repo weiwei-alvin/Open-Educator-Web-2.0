@@ -12,6 +12,7 @@ export const common = {
     library: "開放書庫",
     community: "同儕",
     about: "關於",
+    help: "說明",
   },
   /** Read out after the menu item; sighted readers see the number. */
   pending: "，{n} 件待回報",

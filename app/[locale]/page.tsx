@@ -3,6 +3,7 @@ import Link from "next/link";
 import { BottleneckForm } from "@/components/BottleneckForm";
 import { RoundStatus } from "@/components/experiment/RoundStatus";
 import { MarkedTopic } from "@/components/MarkedTopic";
+import { WelcomeGuide } from "@/components/navigation/WelcomeGuide";
 import { ResumeCard } from "@/components/portfolio/ResumeCard";
 import { firstCoursePart } from "@/lib/course/catalog";
 import { currentRound } from "@/lib/experiment/round";
@@ -20,12 +21,13 @@ export async function generateMetadata({ params }: PageProps<"/[locale]">): Prom
 export default async function HomePage({ params }: PageProps<"/[locale]">) {
   const { locale } = await params;
   const part = firstCoursePart(locale);
-  const { home, experiment: round, worksheet } = getMessages(locale);
+  const { home, experiment: round, worksheet, navigation } = getMessages(locale);
   const { experiment, bottleneck } = home;
   return (
     <>
       <h1 className={styles.title}>{home.title}</h1>
       <p className={styles.intro}>{home.intro}</p>
+      <WelcomeGuide locale={toLocale(locale)} messages={navigation} />
       {part && (
         <div className={styles.reminder}>
           <ResumeCard part={part} messages={worksheet.resume} only={["compare", "reflect"]} />

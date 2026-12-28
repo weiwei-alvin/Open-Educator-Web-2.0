@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
+import { Breadcrumbs } from "@/components/navigation/Breadcrumbs";
 import { rounds } from "@/lib/experiment/round";
 import { fontVariables } from "@/lib/fonts";
 import { getMessages } from "@/lib/i18n";
@@ -26,7 +27,7 @@ export async function generateMetadata({ params }: LayoutProps<"/[locale]">): Pr
 export default async function LocaleLayout({ children, params }: LayoutProps<"/[locale]">) {
   const { locale: segment } = await params;
   const locale = isLocale(segment) ? segment : defaultLocale;
-  const { common } = getMessages(locale);
+  const { common, navigation } = getMessages(locale);
   return (
     <html lang={htmlLang[locale]} className={fontVariables}>
       <body>
@@ -35,10 +36,11 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
         </a>
         <SiteHeader
           locale={locale}
-          messages={{ siteName: common.siteName, navLabel: common.navLabel, nav: common.nav, pending: common.pending }}
+          messages={{ siteName: common.siteName, navLabel: common.navLabel, nav: common.nav, pending: common.pending, currentHere: navigation.currentHere }}
           rounds={rounds.map(({ id, startsOn }) => ({ id, startsOn }))}
         />
         <main id="main" tabIndex={-1}>
+          <Breadcrumbs locale={locale} messages={navigation} />
           {children}
         </main>
         <SiteFooter messages={common} locale={locale} />

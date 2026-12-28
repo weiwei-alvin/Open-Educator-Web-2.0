@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { MicroCourseFlow } from "@/components/micro-course/MicroCourseFlow";
+import { ContextHint } from "@/components/navigation/ContextHint";
 import { PageIntro } from "@/components/PageIntro";
 import { optionTree, type OptionTree } from "@/content/option-tree";
 import { callerOrigin } from "@/lib/caller-origin";
@@ -16,7 +17,7 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/micro-co
 
 export default async function MicroCoursePage({ params }: PageProps<"/[locale]/micro-course">) {
   const { locale } = await params;
-  const { common, microCourse: m } = getMessages(locale);
+  const { common, microCourse: m, navigation } = getMessages(locale);
   const language = isLocale(locale) ? locale : "zh";
   const course = getCourse("teaching-present-perfect", locale);
   const unit = course?.units.find(({ id }) => id === "unit-1");
@@ -27,6 +28,7 @@ export default async function MicroCoursePage({ params }: PageProps<"/[locale]/m
       <link rel="agent-manifest" href="/agent-manifest.json" />
       <link rel="stylesheet" href="/agent/chat.css" precedence="default" />
       <PageIntro title={m.title} intro={m.intro} />
+      <ContextHint purpose={navigation.hints.microCourse.purpose} next={navigation.hints.microCourse.next} />
       <MicroCourseFlow
         language={language}
         messages={m}

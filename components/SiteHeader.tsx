@@ -5,11 +5,12 @@ import { usePathname } from "next/navigation";
 import type { Messages } from "@/lib/i18n";
 import { pendingReports, type Round } from "@/lib/learning/engine";
 import { htmlLang, switchLocalePath, type Locale } from "@/lib/locale";
+import { currentArea } from "@/lib/navigation";
 import { useLocalToday, useToday } from "./experiment/useToday";
 import { usePortfolio } from "./portfolio/usePortfolio";
 import styles from "./SiteHeader.module.css";
 
-const areas = ["home", "pathway", "academy", "studio", "portfolio", "library", "community", "about"] as const;
+const areas = ["home", "pathway", "academy", "studio", "portfolio", "library", "community", "about", "help"] as const;
 
 /** Each language is named in itself, so readers can find their own. */
 const other = {
@@ -19,7 +20,7 @@ const other = {
 
 type Props = {
   locale: Locale;
-  messages: Pick<Messages["common"], "siteName" | "navLabel" | "nav" | "pending">;
+  messages: Pick<Messages["common"], "siteName" | "navLabel" | "nav" | "pending"> & { currentHere: string };
   rounds: Round[];
 };
 
@@ -29,6 +30,7 @@ export function SiteHeader({ locale, messages, rounds }: Props) {
   const { portfolio } = usePortfolio();
   const today = useLocalToday();
   const roundToday = useToday();
+  const here = currentArea(pathname, locale);
   const due = today && roundToday ? pendingReports({ portfolio, rounds, today, roundToday }).filter((item) => item.due).length : 0;
   return (
     <header className={styles.header}>
@@ -48,10 +50,13 @@ export function SiteHeader({ locale, messages, rounds }: Props) {
           <ul>
             {areas.map((area) => {
               const href = area === "home" ? `/${locale}` : `/${locale}/${area}`;
+              const isHere = here === area;
               return (
                 <li key={area}>
-                  <Link href={href} aria-current={pathname === href ? "page" : undefined}>
+                  <Link href={href} aria-current={isHere ? "page" : undefined}>
+                    {isHere && <span aria-hidden="true">▸ </span>}
                     {messages.nav[area]}
+                    {isHere && <span className="visually-hidden">（{messages.currentHere}）</span>}
                     {area === "pathway" && due > 0 && (
                       <>
                         <span className={styles.due} aria-hidden="true">

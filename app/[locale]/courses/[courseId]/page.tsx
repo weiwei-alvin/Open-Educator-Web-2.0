@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ContextHint } from "@/components/navigation/ContextHint";
 import { PageIntro } from "@/components/PageIntro";
 import { StatusTag } from "@/components/StatusTag";
 import { H5pDemo } from "@/components/course/H5pDemo";
@@ -26,7 +27,7 @@ export default async function CoursePage({ params }: Props) {
   const { locale, courseId } = await params;
   const course = getCourse(courseId, locale);
   if (!course) notFound();
-  const { course: m, common, worksheet } = getMessages(locale);
+  const { course: m, common, worksheet, navigation } = getMessages(locale);
   const part = firstCoursePart(locale);
 
   return (
@@ -40,6 +41,7 @@ export default async function CoursePage({ params }: Props) {
           <StatusTag>{m.reviewStatus[course.reviewStatus]}</StatusTag>
         </p>
       </div>
+      <ContextHint purpose={navigation.hints.course.purpose} next={navigation.hints.course.next} />
       {part?.courseId === course.id && <ResumeCard part={part} messages={worksheet.resume} />}
       <section className="stack" aria-labelledby="units">
         <h2 id="units">{m.unitsHeading}</h2>

@@ -8,6 +8,7 @@ import { feedback } from "./feedback";
 import { home } from "./home";
 import { learning } from "./learning";
 import { library } from "./library";
+import { navigation } from "./navigation";
 import { microCourse } from "./micro-course";
 import { portfolio } from "./portfolio";
 import { practice } from "./practice";
@@ -32,4 +33,5 @@ export const en = {
   about,
   feedback,
   syllabus,
+  navigation,
 };
