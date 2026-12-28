@@ -1,6 +1,10 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
-最後更新：2026-12-28（小卡，導覽列消失修復，分支 `nav-focus-fix`）
+最後更新：2026-12-28（小卡，favicon 未更新修復，分支 `favicon-cache-fix`）
+
+## 2026-12-28 小卡：favicon 未更新修復（分支 `favicon-cache-fix`，未推送）
+
+戴良維截圖分頁圖示還是舊的。根源：`app/icon.svg` 舊佔位圖仍在版控，Next.js 檔案慣例優先於 metadata icon 設定，分頁一直用舊圖。修復：刪除 `app/icon.svg`；metadata icon 與 manifest icons 改 `/logo/oew.svg?v=2` 破快取。驗證：`npm run build:agent` 成功且 `public/logo/oew.svg`、`public/manifest.webmanifest` 確實複製存在；lint 0 錯誤（5 既有警告）、npm test 119/119。未驗證：真瀏覽器分頁圖示、完整 build（VM 連不到 Google Fonts 既有限制）。未推送、未部署，待戴良維核准；推送時注意 `app/icon.svg` 是刪除檔。
 
 ## 2026-12-28 小卡：導覽列消失修復（分支 `nav-focus-fix`，未推送）
 

@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect x="1" y="1" width="30" height="30" fill="#fbfcfa" stroke="#a9c7b3" stroke-width="2"/><path d="M23 9C17 4 7 8 7 17c0 7 7 10 12 8 6-2 8-9 5-14-2-3-6-5-10-4" fill="none" stroke="#c4312b" stroke-width="2.5" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" width="1254" height="1254">
+<title>Open Educator Web</title>
+<path fill="#CB8801" d="M627 94 757 232 627 370 497 232Z"/>
+<path fill="#03494A" fill-rule="evenodd" d="M134 183 627 461 1120 183V1108L925 995 627 1159 329 995 134 1108Z M236 355 574 554V1030L347 898V766L526 652 310 518V907L236 950Z M1018 355 680 554V1030L907 898V766L728 652 944 518V907L1018 950Z"/>
+</svg>
