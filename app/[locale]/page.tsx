@@ -26,18 +26,20 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
   const { experiment, bottleneck } = home;
   return (
     <>
-      <h1 className={styles.title}>{home.title}</h1>
-      <p className={styles.intro}>{home.intro}</p>
-      <h2>{home.todayOne}</h2>
-      <p className="muted">{home.todayNote}</p>
+      <div className={styles.hero}>
+        <h1 className={styles.title}>{home.title}</h1>
+        <p className={styles.intro}>{home.intro}</p>
+        <h2 className={styles.todayOne}>{home.todayOne}</h2>
+        <p className={styles.todayNote}>{home.todayNote}</p>
+      </div>
       <WelcomeGuide locale={toLocale(locale)} messages={navigation} />
       {part && (
         <div className={styles.reminder}>
           <ResumeCard part={part} messages={worksheet.resume} />
         </div>
       )}
-      <details>
-        <summary>{home.moreEntries}</summary>
+      <details className={styles.more}>
+        <summary className={styles.moreSummary}>{home.moreEntries}</summary>
       <div className={styles.doors} data-tour="doors">
         <section className={`${styles.experiment} reveal`} aria-labelledby="experiment-heading">
           <div className={styles.heading}>

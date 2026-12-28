@@ -1,6 +1,10 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
-最後更新：2026-12-28（小卡，ADHD 友善改版，分支 `adhd-friendly`）
+最後更新：2026-12-28（小卡，首頁視覺修復，分支 `homepage-visual-fix`）
+
+## 2026-12-28 小卡：首頁視覺修復（分支 `homepage-visual-fix`，未推送）
+
+戴良維截圖回報很醜：左邊內容被切、紅線橫貫、卡片巨大下半空白、字級過大。根源：「今天先做一件就好」區塊無容器 class 貼左緣；WelcomeGuide 紅色 border-top 橫貫；卡片 grid 等高拉伸＋內距過大；hero 標題 4rem。修復：hero 統一容器（標題/定義句/今天先做一件對齊同一邊距）、標題降至 clamp 上限 3rem、移除 welcome 紅線改細綠線、卡片 align-items:start 不等高拉伸、內距 space-4→space-3、卡片標題降級、卡片頂線紅改深綠、「其他入口」摺疊對齊容器。驗證：lint 0 錯誤（5 既有警告）、npm test 115/115。未驗證：真機桌面/手機實際畫面、build（VM 連不到 Google Fonts）。未推送、未部署，待核准。
 
 ## 2026-12-28 小卡：ADHD 友善改版（分支 `adhd-friendly`，未推送）
 
