@@ -1,6 +1,6 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
-最後更新：2026-12-27（Claude，合併分支 `feat/phase-0`）
+最後更新：2026-12-28（Claude，票 19 同意邊界，分支 `feat/ticket-19-consent-boundary`）
 
 ## 目前狀態（2026-12-26）
 - SPEC v0.6 已由戴良維審定，取代 v0.5：微課程 agent 可被其他人的 AI 經同意邀請合作、培訓走到老師卡住處、網站是回來受培訓的家；Open Stack 更正為小卡提案、降可選展示（peer 非比賽門檻）；站內門二與外部邀請統一流程、三卡降摘要；公開 network 只發布成長夥伴、卡點診斷員、教學導師三個 agent；模型 DeepSeek V4.1 Flash :1017 經 Cloudflare Worker 預設模式，每月 US$20 硬上限。
@@ -175,3 +175,12 @@
 - 2026-12-28（小卡）：Academy 共同核心＋領域專精（分支 `mandarin-track`，戴良維同意 agy 研究的華語專精 12 科）。SPEC 新增 §4.1：共同核心 11 科（01–04、06、11、12、18–21）、英文專精 5 科（05、07、08、09、10）、華語專精 C01–C12（中英名稱照 agy 報告，來源待抽查）；13–17 方法論在華語軌由 C09–C12 延伸承接。Academy 頁可切換英文教學／華語教學兩軌（`?track=mandarin`），英文軌維持 21 科五大領域與第一堂課標示，華語軌顯示共同核心＋C01–C12；中文新文案稱呼老師用「您」。未推送、未部署。驗證：lint 0 錯誤（2 個既有警告）、`npm test` 103 項通過（含新增 academy-track 4 項；TBCL／TOCFL 加入中文頁專有名稱允許清單）；build 因 VM 連不到 Google Fonts 失敗，屬環境限制，未親驗。未完成：華語案例整合（掛 C04）、agy 來源抽查、頁面實機走查。
 - 2026-12-28（小卡）：站內回饋表單，本機分支 `feedback-form`（戴良維核准）。新增 `/[locale]/feedback` 頁與中英 `feedback` 訊息模組；三題定版：1「哪裡讓您停下來、想了一下才懂？」2「有沒有哪句話，是老師您覺得奇怪的？」3「什麼樣的地方，會讓老師您想留下來、想多待一下子？」；選填科目與聯絡方式，預設匿名，送出前寫明保存用途與不公開不販售。中文稱呼老師一律用「您」（戴良維裁示）。入口：三卡摘要頁「試完了？告訴我們三件事」與頁尾「給我們回饋」。後端 `/api/feedback` 驗證欄位（至少一題、長度上限）與基本限流，轉送 `FEEDBACK_WORKER_URL`；未設定回 503，頁面誠實顯示暫時無法送出並保留已寫內容。驗證：lint 0 錯誤（2 個既有警告）、單元測試 104 項通過（含新增回饋驗證 5 項）；build 因小卡 VM 連不到 Google Fonts 未親驗。未完成：Worker 端儲存（KV）與部署時設定 `FEEDBACK_WORKER_URL`、回饋匯出方式、真人試用。未推送、未部署。
 - 2026-12-28（小卡）：三件工作合併成一包（分支 `oew-package`，戴良維核准）：合併 `mandarin-track`（Academy 共同核心＋華語專精 C01–C12）與 `feedback-form`（站內回饋表單，基底較舊，PROGRESS 衝突兩邊保留、文案以票 06 新句子為準，已確認無「教不動」舊句）。全站中文改「您」（戴良維裁示）：`messages/zh` 與 `content` 稱呼老師的「你」改「您」共 229 處 13 檔；保留 5 處學生語境例外（共同實驗學生版「請你完成：」、單元二學生寫作題目 3 處、固定選項老師問學生的引句「你選哪一個？為什麼？」）；測試斷言同步更新。驗證：lint 0 錯誤（2 個既有警告）、`npm test` 108 項全過；build 因 VM 連不到 Google Fonts 失敗，屬環境限制，未親驗。未推送、未部署，等戴良維核准一次推送。
+- 2026-12-28（Claude）：票 19 示範呼叫端的同意邊界（小卡工單，2026-12-27），分支 `feat/ticket-19-consent-boundary`，從 `feat/phase-0`（f940de1）開出，因為呼叫端程式還不在 main。
+  - 問題：示範呼叫端自己的 AI（teacher_ai）跑在 OEW 的 Worker 上，老師同意前打的字就送到 Worker；頁面載入時也會向 Worker 問額度。舊測試只記 OEW 網站（localhost:3000）收到的請求，沒記 Worker，所以沒抓到。
+  - 做了什麼：同意前由頁面問四個固定問題（困難、教了什麼怎麼教、學生錯在哪裡、沒有提示時會不會自己用；可以「不知道，跳過」），不是 AI、不連網；照固定格式排出全文放在同意卡，註明沒有經過 AI；老師同意後才第一次聯絡 OEW，直接把同一段全文交給 OEW 的成長夥伴（runtime 的 resolveRemote＋Session.invoke），不經呼叫端自己的 AI，所以送出內容和同意卡一字不差；同意後輸入框收起。呼叫端不在載入時問額度，額度用完要到邀請時才知道並明說。文案同步（同意前的字只留在這一頁；同意卡寫明之後選定的假設與交回摘要也會經 OEW 的 Worker 給這一頁的 AI）。teacher_ai 指示改為只處理選定假設與交回。
+  - 檔案：`agent/shared/chat.js`、`agent/caller/{site.js,strings.js,teacher_ai.hocon}`、`agent/build.mjs`（config 加 inviteUrl）、測試 `agent/tests/consent.e2e.mjs`（新）、`consent.node.mjs` 與 `node-dom/`（新）、`flow.e2e.mjs`、`handback.e2e.mjs`、`steps.mjs`、`fake-ollama.mjs`、README；證據在 `evidence/ticket-19/`。
+  - 驗證層級：只到本機雲端機器（Linux、Node 22.24），上游是假模型，不是 AI。`npm run lint`（0 錯誤，2 個既有警告）、`npm test`（99 項）、`npm run build`（含 build:agent 與官方 build_network --check）通過；`worker.e2e.mjs` 23 項通過；`consent.node.mjs` allow／decline 各 4 項通過（Node 假 DOM 跑真正的頁面程式、真正的 Worker 程式碼，記下每一個 fetch 與模組載入）；對照組：換回修正前的程式，第一項就因載入時向 Worker 發出 `/default/status` 而失敗。
+  - 待驗：這台機器不能下載 Chromium，所以 Chrome 版的 `consent.e2e.mjs`、`flow.e2e.mjs`、`handback.e2e.mjs` 與其他瀏覽器測試（door、story 等，OEW 頁面共用 chat.js）沒有跑；官方 `check_site.mjs` 也需要 Chrome，沒有重跑。未做：CI、部署、真模型、真人試用、獨立驗收。
+  - 與規格不符／待裁示：SPEC §5 第 2 步與票 20 仍寫「先由呼叫端 AI 問清並整理」，本票改成頁面固定問題，SPEC 與票 20 文字未改，待戴良維或小卡更新。
+  - 下一步：小卡在有 Chrome 的機器跑 `cd agent/tests && npm ci && npm run test:consent`（以及 flow、handback）與 check_site，獨立驗收；不部署、不合併。
+- 2026-12-28（小卡）：票 19 同意邊界修正合併進 main 最新版（分支 `consent-merge`，從 `1024210` 切，合併 `feat/ticket-19-consent-boundary` `6016f46`）。唯一衝突 PROGRESS.md，兩邊紀錄都保留；文案以 main 新句子為準：示範呼叫端「最近哪裡教不動？」改「最近哪一堂課卡住了？」（含測試斷言），呼叫端中文稱呼老師的「你」改「您」。未推送、未部署。驗證：見下方測試結果（lint／npm test）；build 因 VM 連不到 Google Fonts 未親驗，屬環境限制。

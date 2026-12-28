@@ -113,7 +113,8 @@ export function build({ publicDir = path.join(ROOT, "public"), callerDir = path.
   mkdirSync(callerDir, { recursive: true });
   copyChat(callerDir);
   for (const file of ["index.html", "site.js", "site-actions.js", "handoff.js", "cards.js", "strings.js", "_headers"]) cpSync(path.join(HERE, "caller", file), path.join(callerDir, file));
-  writeFileSync(path.join(callerDir, "config.js"), `export const config = ${JSON.stringify({ oewOrigin: oew })};\n`);
+  // inviteUrl 和 teacher_ai 的 OEW_INVITE 是同一個網址：同意前的固定問題由頁面自己問，同意後頁面直接邀請這個 network 一次。
+  writeFileSync(path.join(callerDir, "config.js"), `export const config = ${JSON.stringify({ oewOrigin: oew, inviteUrl: `${oew}/invite/oew_micro_course` })};\n`);
   logs.push(buildNetwork(callerDir, path.join(HERE, "caller/teacher_ai.hocon"), { OEW_INVITE: `${oew}/invite/oew_micro_course` }, {
     name: "teacher_ai", frontMan: "teacher_ai", brand: "示範：老師自己的 AI", router, peers: [oew],
     agentTools: { module: "./site-actions.js", names: ["open_oew_page"] },

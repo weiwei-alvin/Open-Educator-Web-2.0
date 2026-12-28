@@ -1,0 +1,25 @@
+PASS 正常請求：串流回來，上游收到伺服器端金鑰
+PASS 輸出上限由 Worker 決定、思考關閉，未知欄位不轉送
+PASS 上游收不到訪客的 session、來源與 IP
+PASS 沒鎖版本的模型名稱被拒
+PASS allowlist 以外的模型被拒
+PASS 模型名稱不能用原型屬性繞過
+PASS 帶著訪客金鑰的請求被拒，不轉送
+PASS 沒有 session 代號被拒
+PASS 圖片內容被拒
+PASS 過大的請求被拒
+PASS 其他網域被拒
+PASS 假設格式正確：一次呼叫就通過，標明 agent
+PASS 第一次格式不符：帶著錯誤重試一次，通過
+PASS 兩次都不符：改用固定規則版本並標明，不再呼叫
+PASS 上游失敗：降回 scripted，不洩漏上游訊息
+PASS 老師中途關頁：上游連線也會停
+PASS 單一 session 達 US$0.05 就停用，其他 session 不受影響
+PASS 同一 session 同時送很多次，也不會衝過 US$0.05
+PASS 單一 IP 每天 10 個 session，第 11 個停用
+PASS 月額度用完：status 變 scripted、下一次被拒並明說；50% 與 80% 各警示一次
+PASS 每日與每小時子上限各自生效
+PASS 手動開關關閉時，直接是 scripted
+PASS Worker 紀錄沒有對話內容、金鑰與 session
+
+23 項通過

@@ -73,11 +73,12 @@ npm run dev      # http://localhost:3000 ，會導向 /zh
 
 ## 示範呼叫端與交回
 
-- 流程：示範呼叫端（`agent/caller/`）邀請一次 → 老師選定假設 → 確認視窗列出全文 → 打開 `/[locale]/micro-course?from=demo-caller` → 老師在 OEW 頁面決定要不要保存 → 單元一、工作表、預測 → 摘要交回呼叫端，或複製文字。
+- 流程：示範呼叫端（`agent/caller/`）先用固定問題問清證據（頁面自己問，不是 AI，不連網）→ 同意卡列出照固定格式排出的全文 → 老師同意後才第一次聯絡 OEW 與 Worker，邀請一次 → 老師選定假設 → 確認視窗列出全文 → 打開 `/[locale]/micro-course?from=demo-caller` → 老師在 OEW 頁面決定要不要保存 → 單元一、工作表、預測 → 摘要交回呼叫端，或複製文字。
 - 兩頁用 `postMessage` 交接，只收指定網域、指定視窗的訊息。格式與檢查在 `agent/shared/handoff.js`。內容不進網址。
 - 網站建置時也要設 `CALLER_ORIGIN`，要和示範呼叫端的網址一致。
 - 故事放在 `content/stories.json`，格式在 `content/story.schema.json`。這個 repo 是公開的，沒核准的文字不能放進來；缺同意或核准紀錄時建置會失敗。中英文分開核准，沒有核准的語言會跳過故事。
 - 單元一的方法卡（`method-card`）至少要有一筆出處，沒有就擋下建置。
+- 同意邊界（票 19）：同意前瀏覽器只向示範頁自己的網域要檔案，回答固定問題時不發出任何請求；`npm run test:consent` 記下每一個請求，存成 `agent/tests/results/consent-network.json`。沒有瀏覽器的機器可以先 `npm run build`，再到 `agent/tests` 執行 `PREBUILT=1 node consent.node.mjs allow`（或 `decline`）：用假 DOM 跑同一份頁面程式，記下頁面發出的每一個 fetch 與模組載入；不是 Chrome。
 - 瀏覽器測試：`npm run test:handback`、`npm run test:story`（在 `agent/tests`）。
 
 ## 我的學習

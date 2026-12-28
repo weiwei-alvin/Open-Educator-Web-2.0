@@ -1,8 +1,9 @@
 // 票 19 的整條流程：真的 Chrome、兩個網域、真正的 Worker 程式碼。上游是照劇本回覆的假模型，不是 AI。
 import assert from "node:assert/strict";
 import { mkdirSync, writeFileSync } from "node:fs";
-import { FAKE_KEY, REQUEST, agentOf, seen, startFakeOllama } from "./fake-ollama.mjs";
+import { FAKE_KEY, agentOf, seen, startFakeOllama } from "./fake-ollama.mjs";
 import { CALLER, OEW, buildAll, launch, open, startSites, worker } from "./harness.mjs";
+import { FIXED, answerFixed, composed } from "./steps.mjs";
 
 const OUT = process.env.OUT || new URL("./results/", import.meta.url).pathname;
 mkdirSync(OUT, { recursive: true });
@@ -20,25 +21,27 @@ const send = async (page, text) => { await page.fill("#oew-input", text); await 
 const idle = (page) => page.waitForFunction(() => !document.querySelector('[data-agent-check="send"]').disabled || document.querySelector(".oew-form").hidden, null, { timeout: 60000 });
 const shot = (page, name) => page.screenshot({ path: `${OUT}/${name}.png`, fullPage: true });
 const actions = (page) => page.evaluate(() => window.oewChat.engine.trace.events.filter((e) => e.kind === "tool" && e.phase === "end" && e.tool.startsWith("website_")).map((e) => ({ tool: e.tool, result: e.resultPreview })));
-const EVIDENCE = "證據：選擇題都對，自己造句就用錯。";
+// 第三題（學生錯在哪裡）可以加上假模型的暗號。
+const withFlag = (flag) => FIXED.map((answer, i) => (i === 2 ? `${answer} ${flag}` : answer));
+/** 等呼叫端自己的 AI 呼叫的 site action 做完，回傳結果。 */
+const actionDone = (page) => page.waitForFunction(() => window.oewChat.engine.trace.events.some((e) => e.kind === "tool" && e.phase === "end" && e.tool.startsWith("website_")), null, { timeout: 60000 });
 
 try {
   let page;
-  await check("呼叫端 AI 先問證據，這時沒有任何對 OEW 的請求", async () => {
+  await check("同意前由頁面問固定問題，不是 AI；這時沒有任何對 OEW 的請求", async () => {
     page = await open(browser, CALLER);
     assert.match(await page.textContent("#intro"), /示範，不是合作夥伴/);
-    assert.match(await page.textContent("#oew-disclosure"), /Cloudflare Worker 送到 Ollama Cloud/);
-    assert.equal(await page.textContent('[data-agent-check="send"]'), "同意並送出");
-    await send(page, "take 和 cost 教不會");
-    await idle(page);
-    assert.match(await page.textContent(".oew-assistant .oew-text"), /錯在哪裡/);
+    assert.match(await page.textContent("#oew-disclosure"), /只留在這一頁/);
+    assert.equal(await page.textContent('[data-agent-check="send"]'), "下一步");
+    await answerFixed(page, FIXED.slice(0, 1));
+    assert.match(await page.textContent(".oew-assistant .oew-text"), /你教了什麼、怎麼教的？/);
+    assert.match(await page.textContent(".oew-assistant .oew-who"), /固定問題（不是 AI）/);
     assert.deepEqual(sites.log, []);
   });
-  await check("同意卡顯示超過 140 字的完整送出內容；同意前仍沒有對 OEW 的請求", async () => {
-    await send(page, EVIDENCE);
+  await check("同意卡顯示照固定格式排出的完整送出內容；同意前仍沒有對 OEW 的請求", async () => {
+    await answerFixed(page, FIXED.slice(1));
     await page.waitForSelector(".oew-consent button");
-    assert.ok(REQUEST.length > 140);
-    assert.equal(await page.textContent(".oew-request"), REQUEST);
+    assert.equal(await page.textContent(".oew-request"), composed());
     assert.match(await page.textContent(".oew-consent"), /Cloudflare Worker 送到 Ollama Cloud/);
     await page.waitForTimeout(300);
     assert.deepEqual(sites.log, []);
@@ -52,15 +55,15 @@ try {
     const paths = sites.log.map((r) => r.path);
     assert.deepEqual(paths, ["/invite/agent-manifest.json", "/oew_micro_course.network.json", "/invite/links.json"].sort((a, b) => paths.indexOf(a) - paths.indexOf(b)));
     assert.ok(sites.log.every((r) => r.origin === CALLER && !r.headers.includes("authorization") && !r.headers.includes("cookie")));
-    assert.deepEqual(seen.slice(from).map(agentOf), ["growth_companion", "challenge_diagnoser", "growth_companion", "learning_tutor", "growth_companion", "teacher_ai"]);
+    assert.deepEqual(seen.slice(from).map(agentOf), ["growth_companion", "challenge_diagnoser", "growth_companion", "learning_tutor", "growth_companion"]);
   });
   await check("同意卡的文字就是 OEW 收到的文字，沒有帶對話紀錄", () => {
     const { messages } = seen[from].body;
     assert.deepEqual(messages.map((m) => m.role), ["system", "user"]);
-    assert.equal(messages[1].content, REQUEST);
+    assert.equal(messages[1].content, composed());
   });
   await check("被邀請時，OEW 的 agent 沒有任何 site action", () => {
-    for (const s of seen.slice(from, -1)) assert.equal((s.body.tools || []).some((t) => t.function.name.startsWith("website_")), false);
+    for (const s of seen.slice(from)) assert.equal((s.body.tools || []).some((t) => t.function.name.startsWith("website_")), false);
   });
   await check("老師改寫假設後，呼叫端的 open_oew_page 先問過才執行；網址不帶內容", async () => {
     assert.match(await page.textContent(".oew-mode"), /由 AI 依你送出的內容整理/);
@@ -75,17 +78,18 @@ try {
     await popup.waitForLoadState();
     assert.equal(popup.url(), `${OEW}/zh/micro-course?from=demo-caller`);
     await popup.waitForSelector("#arrival-title");
-    await idle(page);
+    await actionDone(page);
     const [action] = await actions(page);
     assert.equal(action.tool, "website_open_oew_page");
     assert.match(action.result, new RegExp(`"ranOn":"${CALLER}"`));
     lines.push(`  紀錄：呼叫者 teacher_ai（呼叫端自己的 AI）→ ${action.tool}，執行於 ${CALLER}`);
   });
-  await check("整段流程只有一張邀請同意卡；再要求邀請也不會重送", async () => {
+  await check("整段流程只有一張邀請同意卡；同意後輸入框收起，就算再要求邀請也不會重送", async () => {
     assert.equal(await page.locator(".oew-consent").count(), 1);
+    assert.equal(await page.locator(".oew-form").isHidden(), true);
     const before = sites.log.filter((r) => r.path.startsWith("/invite")).length;
-    await send(page, "AGAIN 再問一次 OEW");
-    await idle(page);
+    const decision = await page.evaluate(() => window.oewChat.engine.onConsent({ kind: "network", peerLabel: "Open Educator Web", peerOrigin: "localhost:3000", requestText: "AGAIN" }));
+    assert.equal(decision, "decline");
     assert.equal(await page.locator(".oew-consent").count(), 1);
     assert.match(await page.locator(".oew-notice").last().textContent(), /已經邀請過 OEW/);
     assert.equal(sites.log.filter((r) => r.path.startsWith("/invite")).length, before);
@@ -95,7 +99,7 @@ try {
   await check("老師拒絕邀請：OEW 完全沒有收到請求", async () => {
     sites.log.length = 0;
     const p = await open(browser, CALLER);
-    await send(p, EVIDENCE);
+    await answerFixed(p);
     await p.click(".oew-consent button >> nth=1");
     await idle(p);
     assert.match(await p.textContent(".oew-answer"), /沒有送出/);
@@ -105,15 +109,14 @@ try {
   });
   await check("老師拒絕打開頁面：沒有開新分頁，也沒有對 OEW 的請求", async () => {
     const p = await open(browser, CALLER);
-    await send(p, EVIDENCE);
+    await answerFixed(p);
     await p.click(".oew-consent button >> nth=0");
     await p.waitForSelector(".oew-hypothesis");
-    await idle(p);
     sites.log.length = 0;
     await p.click(".oew-hypothesis input >> nth=0");
     await p.click('.oew-card button[type="submit"]');
     await p.click("dialog[open] button >> nth=1");
-    await idle(p);
+    await actionDone(p);
     assert.match((await actions(p))[0].result, /cancelled/);
     assert.equal(p.context().pages().length, 1);
     assert.deepEqual(sites.log, []);
@@ -123,7 +126,7 @@ try {
     await check(`bridge 頁${rule === "missing" ? "不見" : "沒有回應"}時，邀請照樣完成`, async () => {
       for (const file of ["/bridge/action-bridge.html", "/bridge/agent-manifest.json"]) sites.rules.set(file, rule);
       const p = await open(browser, CALLER);
-      await send(p, EVIDENCE);
+      await answerFixed(p);
       await p.click(".oew-consent button >> nth=0");
       await p.waitForSelector(".oew-hypothesis", { timeout: 8000 });
       sites.rules.clear();
@@ -147,7 +150,7 @@ try {
   });
   await check("假設格式錯一次：重試後正常，老師看到的是 AI 版本", async () => {
     const p = await open(browser, CALLER);
-    await send(p, `${EVIDENCE} BADONCE`);
+    await answerFixed(p, withFlag("BADONCE"));
     await p.click(".oew-consent button >> nth=0");
     await p.waitForSelector(".oew-hypothesis");
     assert.match(await p.textContent(".oew-mode"), /由 AI 依你送出的內容整理/);
@@ -156,7 +159,7 @@ try {
   for (const [flag, name] of [["BADTWICE", "假設格式錯兩次"], ["NODIAGNOSIS", "OEW 沒有交出假設"]]) {
     await check(`${name}：改用固定規則版本，畫面明說不是 AI，仍可打開 OEW 頁面`, async () => {
       const p = await open(browser, CALLER);
-      await send(p, `${EVIDENCE} ${flag}`);
+      await answerFixed(p, withFlag(flag));
       await p.click(".oew-consent button >> nth=0");
       await p.waitForSelector(".oew-hypothesis");
       await idle(p);
@@ -225,28 +228,30 @@ try {
 
   await w.stop();
   w = await worker({ ...options, vars: { LIMIT_MONTH_USD: "0" } });
-  await check("額度用完：一進頁面就明說，改用固定規則模式，不呼叫模型，仍可打開 OEW", async () => {
+  await check("額度用完：呼叫端同意前不問 Worker，同意邀請時才知道；明說並改用固定規則模式，不呼叫模型，仍可打開 OEW", async () => {
     const before = seen.length;
     // OEW 頁面這時改用票 06 的固定選項，由 door.e2e.mjs 檢查。
-    for (const url of [CALLER]) {
-      const p = await open(browser, url);
-      await p.waitForSelector(".oew-hypothesis");
-      assert.match(await p.textContent(".oew-notice"), /這個月的 AI 額度已經用完/);
-      assert.match(await p.textContent(".oew-mode"), /固定規則模式，不是 AI/);
-      await p.click(".oew-hypothesis input >> nth=0");
-      await p.click('.oew-card button[type="submit"]');
-      await p.click(".oew-unit button");
-      const [popup] = await Promise.all([p.waitForEvent("popup"), p.click("dialog[open] button >> nth=0")]);
-      await popup.waitForSelector("#arrival-title");
-      await p.context().close();
-    }
+    const p = await open(browser, CALLER);
+    assert.equal(await p.locator(".oew-notice").count(), 0);
+    await answerFixed(p);
+    await p.click(".oew-consent button >> nth=0");
+    await p.waitForSelector(".oew-hypothesis");
+    assert.match(await p.textContent(".oew-notice"), /這個月的 AI 額度已經用完/);
+    assert.match(await p.textContent(".oew-mode"), /固定規則模式，不是 AI/);
+    await p.click(".oew-hypothesis input >> nth=0");
+    await p.click('.oew-card button[type="submit"]');
+    await p.click(".oew-unit button");
+    const [popup] = await Promise.all([p.waitForEvent("popup"), p.click("dialog[open] button >> nth=0")]);
+    await popup.waitForSelector("#arrival-title");
+    await p.context().close();
     assert.equal(seen.length, before);
   });
   await w.stop();
   w = await worker(options);
-  await check("對話途中模型不可用：明說並改用固定規則模式", async () => {
+  await check("邀請時模型不可用：明說並改用固定規則模式", async () => {
     const p = await open(browser, CALLER);
-    await send(p, "FAIL500");
+    await answerFixed(p, withFlag("FAIL500"));
+    await p.click(".oew-consent button >> nth=0");
     await p.waitForSelector(".oew-hypothesis");
     assert.match(await p.textContent(".oew-notice"), /AI 模型暫時無法使用/);
     assert.equal(await p.locator(".oew-form").isHidden(), true);

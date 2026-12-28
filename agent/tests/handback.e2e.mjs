@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { handbackErrors } from "../shared/handoff.js";
 import { FAKE_KEY, agentOf, seen, startFakeOllama } from "./fake-ollama.mjs";
 import { CALLER, OEW, buildAll, launch, open, startSites, worker } from "./harness.mjs";
-import { SHEET, UNIT, finishUnit, portfolio } from "./steps.mjs";
+import { FIXED, SHEET, UNIT, answerFixed, finishUnit, portfolio } from "./steps.mjs";
 
 const OUT = process.env.OUT || new URL("./results/", import.meta.url).pathname;
 mkdirSync(OUT, { recursive: true });
@@ -18,21 +18,19 @@ const lines = [];
 let passed = 0;
 const check = async (name, fn) => { await fn(); passed++; lines.push(`PASS ${name}`); console.log(`PASS ${name}`); };
 const shot = (page, name) => page.screenshot({ path: `${OUT}/${name}.png`, fullPage: true });
-const idle = (page) => page.waitForFunction(() => !document.querySelector('[data-agent-check="send"]').disabled || document.querySelector(".oew-form").hidden, null, { timeout: 60000 });
-const DIFFICULTY = "take 和 cost 教不會";
-const EVIDENCE = "證據：選擇題都對，自己造句就用錯。";
+// 呼叫端的 AI 讀完第 n 份交回摘要（同意後輸入框已收起，不能再用送出鈕判斷它做完沒有）。
+const summaries = (page, n) => page.waitForFunction((n) => [...document.querySelectorAll(".oew-assistant .oew-text")].filter((e) => e.textContent.includes("收到交回的摘要")).length >= n, n, { timeout: 60000 });
+const DIFFICULTY = FIXED[0];
+const EVIDENCE = FIXED[2];
+// 帶去 OEW 的證據：同意前三個固定問題的回答，各自標上題目。
+const EVIDENCE_LINES = `教了什麼、怎麼教：${FIXED[1]}\n學生錯在哪裡：${FIXED[2]}\n沒有提示時會不會自己用：${FIXED[3]}`;
 const PRIVATE = { reflection: "反思不外流-7731", activity: "活動不外流-7732" };
 
 /** 在呼叫端走到確認視窗。 */
-async function toDialog(page, difficulty = DIFFICULTY) {
-  for (const text of [difficulty, EVIDENCE]) {
-    await page.fill("#oew-input", text);
-    await page.press("#oew-input", "Enter");
-    if (text === difficulty) await idle(page);
-  }
+async function toDialog(page) {
+  await answerFixed(page);
   await page.click(".oew-consent button >> nth=0");
   await page.waitForSelector(".oew-hypothesis");
-  await idle(page);
   await page.click(".oew-hypothesis input >> nth=1");
   await page.click('.oew-card button[type="submit"]');
   await page.waitForSelector("dialog[open]");
@@ -70,7 +68,7 @@ try {
   await check("老師保存後才寫入，由 OEW 頁面寫；沒有核准的故事就跳過，直接接單元一", async () => {
     await accept(popup);
     const [record] = (await portfolio(popup)).records;
-    assert.deepEqual([record.mode, record.difficulty, record.evidence, record.hypotheses[0].text, record.hypotheses[0].edited], ["agent", DIFFICULTY, EVIDENCE, "兩個字的主詞沒有分清楚", false]);
+    assert.deepEqual([record.mode, record.difficulty, record.evidence, record.hypotheses[0].text, record.hypotheses[0].edited], ["agent", DIFFICULTY, EVIDENCE_LINES, "兩個字的主詞沒有分清楚", false]);
     assert.equal(popup.url(), `${OEW}/zh/micro-course`);
     assert.equal(await popup.locator("text=讀這段經歷").count(), 0);
     assert.equal((await fetch(`${OEW}/zh/micro-course/story`)).status, 404);
@@ -83,7 +81,7 @@ try {
     await popup.waitForSelector("text=已經交回");
     await page.waitForSelector(".oew-handback");
     assert.match(await page.innerText(".oew-handback"), /還沒走完[\s\S]*（沒有寫）/);
-    await idle(page);
+    await summaries(page, 1);
   });
   let handedBack;
   await check("單元一（含方法卡與出處）、工作表、預測做完，頁面列出會交回的全文", async () => {
@@ -113,7 +111,7 @@ try {
     const before = seen.length;
     await popup.click("text=交回原本的 AI");
     await popup.waitForSelector("text=已經交回");
-    await idle(page);
+    await summaries(page, 2);
     const card = await page.locator(".oew-handback").last().innerText();
     for (const part of ["已經走完", "先改三句的主詞", "一半的人會改對", "下週三看新寫的句子", "即將開放"]) assert.ok(card.includes(part), part);
     assert.match(await page.locator(".oew-assistant .oew-text").last().textContent(), /先改三句的主詞/);
@@ -186,6 +184,8 @@ try {
   await check("額度用完：仍可帶著固定規則的假設走到 OEW，全程標示不是 AI，交回時不呼叫模型", async () => {
     const before = seen.length;
     const p = await open(browser, CALLER);
+    await answerFixed(p);
+    await p.click(".oew-consent button >> nth=0");
     await p.click(".oew-hypothesis input >> nth=0");
     await p.click('.oew-card button[type="submit"]');
     await p.click(".oew-unit button");
@@ -209,6 +209,9 @@ try {
       assert.doesNotMatch(text, /[\u3400-\u9fff]/);
       assert.ok(await target.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
     };
+    await answerFixed(p, ["take and cost", null, null, null]);
+    await look(p);
+    await p.click(".oew-consent button >> nth=0");
     await p.click(".oew-hypothesis input >> nth=0");
     await p.click('.oew-card button[type="submit"]');
     await p.click(".oew-unit button");

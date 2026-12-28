@@ -1,6 +1,9 @@
 // 微課程的對話畫面。OEW 頁面與示範呼叫端共用，底下跑官方參考 runtime 的 Engine（runtime 檔案不改）。
 // 官方介面的同意卡只顯示 140 字、只有英文，所以畫面自己做；執行、委派與同意的規則都還是 runtime 的。
 import { Engine } from "../runtime/engine.js";
+import { ChatMessageType } from "../runtime/kernel.js";
+import { RemoteRegistry } from "../runtime/remote.js";
+import { DeadlineClock } from "../runtime/runner.js";
 import { checkHypotheses, scriptedHypotheses } from "./hypotheses.js";
 
 const element = (tag, props = {}, ...children) => {
@@ -52,10 +55,14 @@ function watchDefaultMode(router, onScripted) {
  *   actionDetails 確認視窗裡要多顯示的內容，回傳一個節點
  *   onChosen   老師確認假設時呼叫：{ messages, picked, text, mode }
  *   onScripted 沒有 AI 假設可用時呼叫：{ messages, unsent }，由頁面接手，不放通用的假設卡
+ *   interview  示範呼叫端用：同意前只問固定問題，全在這一頁，不連網（票 19）。
+ *              { questions: [{ label, ask, field }], compose(answers) => 送出的全文, inviteUrl, peerLabel }
+ *              老師在同意卡同意後，才第一次聯絡 OEW 與 Worker，而且只送同意卡上的那段全文。
+ *              這個模式不在載入時問 Worker 額度，額度用完要等邀請時才知道。
  * 回傳 { engine, add, receive, dispose }。add 把一張卡放進對話；
  * receive 把別頁交回的資料交給 AI，等手上的這一輪做完才送，額度用完就不送。
  */
-export async function mountChat(root, { base, language, strings: t, unitUrl, openUnit, actionDetails, initialText = "", onChosen, onScripted }) {
+export async function mountChat(root, { base, language, strings: t, unitUrl, openUnit, actionDetails, initialText = "", onChosen, onScripted, interview }) {
   const log = element("div", { className: "oew-log", role: "log" });
   const status = element("p", { className: "oew-status" });
   status.setAttribute("role", "status");
@@ -64,9 +71,14 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ope
   input.value = initialText;
   const send = element("button", { type: "submit", textContent: t.sendFirst });
   send.dataset.agentCheck = "send";
+  const label = element("label", { htmlFor: "oew-input", textContent: t.label });
+  // 固定問題可以不答：記成「不知道」，不追問。
+  const skip = element("button", { type: "button", className: "oew-quiet", textContent: t.skip ?? "", hidden: true });
+  skip.dataset.agentCheck = "skip";
   const form = element("form", { className: "oew-form" },
-    element("label", { htmlFor: "oew-input", textContent: t.label }), input,
-    element("p", { className: "oew-note", id: "oew-disclosure", textContent: t.disclosure }), send);
+    label, input,
+    element("p", { className: "oew-note", id: "oew-disclosure", textContent: t.disclosure }),
+    interview ? element("div", { className: "oew-actions" }, send, skip) : send);
   input.setAttribute("aria-describedby", "oew-disclosure");
   root.classList.add("oew-chat");
   root.replaceChildren(log, status, form);
@@ -81,8 +93,8 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ope
   let ended = false; // 額度或模型的問題：之後不再送給 AI
 
   const add = (node) => { log.append(node); node.scrollIntoView({ block: "nearest" }); return node; };
-  const say = (who, text) => add(element("div", { className: `oew-message oew-${who}` },
-    element("p", { className: "oew-who", textContent: who === "teacher" ? t.you : t.assistant }),
+  const say = (who, text, name = who === "teacher" ? t.you : t.assistant) => add(element("div", { className: `oew-message oew-${who}` },
+    element("p", { className: "oew-who", textContent: name }),
     element("p", { className: "oew-text", textContent: text })));
   const notice = (text) => add(element("p", { className: "oew-notice", textContent: text }));
 
@@ -106,6 +118,7 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ope
         element("p", { textContent: t.consentTo.replace("{host}", info.peerOrigin) }),
         element("h4", { textContent: t.consentSent }),
         element("blockquote", { className: "oew-request", textContent: info.requestText }),
+        info.note ? element("p", { className: "oew-note", textContent: info.note }) : "",
         element("p", { textContent: t.consentPath }),
         element("p", { textContent: t.consentNotSent }), actions));
       card.setAttribute("aria-label", title.textContent);
@@ -234,9 +247,16 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ope
     } catch (error) {
       console.warn("這一輪沒有完成", error);
     }
-    const { asked, value } = diagnosis(engine.trace.events.slice(from));
+    settle(engine.trace.events.slice(from), reply, { typed });
+    busy = false;
+    send.disabled = false;
+  }
+
+  /** 一輪做完後：顯示回覆、假設卡，或改用固定規則版本。 */
+  function settle(events, reply, { typed = false, name } = {}) {
+    const { asked, value } = diagnosis(events);
     const stopped = scriptedReason && scriptedReason !== "schema_invalid";
-    if (reply && !stopped) say("assistant", reply);
+    if (reply && !stopped) say("assistant", reply, name);
     status.textContent = "";
     if (stopped) {
       endWithScripted(scriptedReason);
@@ -254,8 +274,82 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ope
       if (typed) messages.pop(); // 老師會再送一次，不要記成兩句
       notice(t.failed);
     }
+  }
+
+  // --- 示範呼叫端：同意前只問固定問題，不連網 ---
+  const answers = []; // 老師的回答，順序同 interview.questions；第一個是困難
+  const ask = () => {
+    const question = interview.questions[answers.length];
+    label.textContent = question.label;
+    send.textContent = t.next;
+    skip.hidden = answers.length === 0; // 困難一定要寫
+    if (answers.length) say("assistant", question.ask, t.fixed);
+  };
+
+  function interviewStep(text) {
+    say("teacher", text);
+    answers.push(text);
+    if (answers.length < interview.questions.length) { ask(); return; }
+    form.hidden = true;
+    confirmInvite();
+  }
+
+  /** 照固定格式排出全文，在同意卡給老師看；同意了才第一次聯絡 OEW。 */
+  async function confirmInvite() {
+    const requestText = interview.compose(answers);
+    const decision = await engine.onConsent({
+      kind: "network", peerLabel: interview.peerLabel, peerOrigin: new URL(interview.inviteUrl).host, requestText, note: t.composedNote,
+    });
+    if (decision !== "allow") {
+      // 沒有送出：老師寫的字還在畫面上，可以重新回答。
+      answers.length = 0;
+      form.hidden = false;
+      ask();
+      status.textContent = "";
+      input.focus();
+      return;
+    }
+    messages.push(answers[0], ...interview.questions.slice(1).map((q, i) => `${q.field}${t.colon}${answers[i + 1]}`));
+    busy = true;
+    started = true;
+    status.textContent = t.working;
+    scriptedReason = null;
+    const from = engine.trace.events.length;
+    let reply = null;
+    try {
+      reply = await inviteOnce(requestText);
+    } catch (error) {
+      console.warn("邀請沒有完成", error);
+      scriptedReason ||= "model_unavailable";
+    }
+    settle(engine.trace.events.slice(from), reply, { name: t.oew });
     busy = false;
-    send.disabled = false;
+  }
+
+  /**
+   * 邀請 OEW 一次：只把同意卡上的全文交給 OEW 的成長夥伴，不經過呼叫端自己的 AI，
+   * 所以送出的內容和老師看到的一字不差。用 runtime 自己的載入與執行（resolveRemote、Session.invoke）。
+   */
+  async function inviteOnce(text) {
+    const composition = { remoteCalls: 0, peerCalls: new Map(), maxRemoteCalls: 1, maxCallsPerPeer: 1, agentCalls: 0, maxAgentCalls: 24, deadline: Date.now() + 90_000 };
+    composition.clock = new DeadlineClock(composition);
+    const span = engine.trace.start("run", { origin: new URL(base).host, input: "invite" });
+    try {
+      const chain = [RemoteRegistry.keyOf(engine.top.base, engine.top.network.name)];
+      const session = await engine.resolveRemote(interview.inviteUrl, chain, span, engine.top.manifest, engine.top.base);
+      const { result } = await session.invoke({
+        user_message: { type: ChatMessageType.HUMAN, text },
+        sly_data: {},
+        chat_filter: { chat_filter_type: "MINIMAL" },
+      }, { parentSpan: span, chain, composition });
+      engine.trace.end(span, { answerPreview: result.text.slice(0, 300) });
+      return result.text;
+    } catch (error) {
+      engine.trace.fail(span, error);
+      throw error;
+    } finally {
+      composition.clock.end();
+    }
   }
 
   form.addEventListener("submit", (event) => {
@@ -264,17 +358,21 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ope
     if (busy) return;
     if (!text) { status.textContent = t.empty; input.focus(); return; }
     input.value = "";
-    run(text);
+    status.textContent = "";
+    if (interview) interviewStep(text);
+    else run(text);
   });
+  skip.addEventListener("click", () => { input.value = ""; status.textContent = ""; interviewStep(t.unknown); });
   input.addEventListener("keydown", (event) => {
     if (event.key !== "Enter" || event.shiftKey || event.isComposing || event.keyCode === 229) return;
     event.preventDefault();
     form.requestSubmit();
   });
 
-  await engine.loadTop();
-  // 一進頁面就知道額度用完時，先說，不讓老師白寫。
-  const state = await fetch(`${new URL(manifest.llm_router.base_url).origin}/default/status`).then((r) => r.json()).catch(() => null);
+  await engine.loadTop(); // 只讀這一頁自己網域的檔案
+  if (interview) ask();
+  // 一進頁面就知道額度用完時，先說，不讓老師白寫。示範呼叫端同意前不能問 Worker，所以不問。
+  const state = interview ? null : await fetch(`${new URL(manifest.llm_router.base_url).origin}/default/status`).then((r) => r.json()).catch(() => null);
   if (!started && state?.mode === "scripted") {
     endWithScripted(state.reason);
     showScripted();
