@@ -72,7 +72,7 @@ OEW 不只等老師來到網站。OEW 發布一個可攜帶的微課程 agent ne
 | 區域 | 回答的問題 |
 |---|---|
 | Pathway 學習路徑 | 我現在應該學什麼？（三卡摘要、My Learning 續學） |
-| Academy 線上學院 | 我要怎麼學會這個概念？（21 科、課程播放器） |
+| Academy 線上學院 | 我要怎麼學會這個概念？（共同核心＋領域專精、課程播放器） |
 | Studio 教學實驗室 | 我要怎麼用在教學上？（共同實驗、工作表、教案） |
 | Assessment 能力評量 | 我怎麼知道自己真的學會了？（證據與規準，非分數） |
 | Portfolio 成長檔案 | 我的專業有哪些成長？（私人時間線） |
@@ -86,7 +86,7 @@ LMS 是上述區域共用的底層服務，不另設獨立 LMS 頁面。
 ```
 /[locale]                     首頁雙門
 /[locale]/pathway             三卡摘要、My Learning
-/[locale]/academy             21 科總覽
+/[locale]/academy             學院總覽（共同核心＋領域專精）
 /[locale]/academy/[discipline]
 /[locale]/courses/[courseId]  課程播放器
 /[locale]/micro-course        微課程入口（站內門二與外部邀請共用）
@@ -316,7 +316,7 @@ Open Stack 開放書庫是小卡為回應 peer composition 提出的架構，**�
 | 表 | 用途 | 權限要點 |
 |---|---|---|
 | profiles | 老師基本資料、語言偏好 | 本人讀寫 |
-| disciplines／courses／units／knowledge_nodes | 21 科與課程內容（版本化） | 公開讀；編輯部寫 |
+| disciplines／courses／units／knowledge_nodes | 學科與課程內容（版本化） | 公開讀；編輯部寫 |
 | enrollments | 選課與課程狀態機狀態 | 本人讀寫 |
 | unit_progress | 單元進度、檢核結果 | 本人讀寫 |
 | artifacts | 工作表產出、教案（版本） | 本人讀寫；分享逐筆授權 |
