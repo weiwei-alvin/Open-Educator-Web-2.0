@@ -1,6 +1,6 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
-最後更新：2026-12-28（Claude，票 19 同意邊界，分支 `feat/ticket-19-consent-boundary`）
+最後更新：2026-12-28（Claude，票 19 文件同步，分支 `docs/ticket-19-fixed-questions`）
 
 ## 目前狀態（2026-12-26）
 - SPEC v0.6 已由戴良維審定，取代 v0.5：微課程 agent 可被其他人的 AI 經同意邀請合作、培訓走到老師卡住處、網站是回來受培訓的家；Open Stack 更正為小卡提案、降可選展示（peer 非比賽門檻）；站內門二與外部邀請統一流程、三卡降摘要；公開 network 只發布成長夥伴、卡點診斷員、教學導師三個 agent；模型 DeepSeek V4.1 Flash :1017 經 Cloudflare Worker 預設模式，每月 US$20 硬上限。
@@ -189,3 +189,5 @@
   - 與規格不符／待裁示：SPEC §5 第 2 步與票 20 仍寫「先由呼叫端 AI 問清並整理」，本票改成頁面固定問題，SPEC 與票 20 文字未改，待戴良維或小卡更新。
   - 下一步：小卡在有 Chrome 的機器跑 `cd agent/tests && npm ci && npm run test:consent`（以及 flow、handback）與 check_site，獨立驗收；不部署、不合併。
 - 2026-12-28（小卡）：票 19 同意邊界修正合併進 main 最新版（分支 `consent-merge`，從 `1024210` 切，合併 `feat/ticket-19-consent-boundary` `6016f46`）。唯一衝突 PROGRESS.md，兩邊紀錄都保留；文案以 main 新句子為準：示範呼叫端「最近哪裡教不動？」改「最近哪一堂課卡住了？」（含測試斷言），呼叫端中文稱呼老師的「你」改「您」。未推送、未部署。驗證：見下方測試結果（lint／npm test）；build 因 VM 連不到 Google Fonts 未親驗，屬環境限制。
+- 2026-12-28（Claude）：票 19 文件同步，分支 `docs/ticket-19-fixed-questions`（從 main 79c45ec 開出）。依戴良維裁示（小卡 2026-12-28 轉達），把 SPEC §5 第 2 步、§11 示範腳本第 2 段、票 20 的「呼叫端 AI 先問清並整理」改成與票 19 實作一致的固定問題流程。只改文件，沒有改程式行為。
+  - 另查 Vercel 在 main 1566e08 的建置失敗：本機重現為 `tests/academy-track.test.ts(31,15)` 型別錯誤（TS2532），不是票 19 程式造成；小卡已在 73cab07 修正，main 79c45ec 本機 `npm run build` 通過（`npm test` 108 項通過）。Vercel 上 79c45ec 的建置結果未確認。
