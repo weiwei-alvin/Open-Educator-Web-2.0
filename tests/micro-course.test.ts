@@ -121,12 +121,11 @@ test("a confirmed option is saved with its own worksheet drafts, labelled script
   assert.deepEqual(own.sheet?.prefill, {});
 });
 
-test("an AI hypothesis keeps the teacher's words; missing evidence never prefills the task field (FIX-16)", () => {
+test("an AI hypothesis keeps the teacher's words, and drafts only the missing evidence", () => {
   const picked = { text: "a", support: "b", counter_evidence: "c", missing: "d" };
   const start = agentStart(["第一句", "證據一", "證據二"], picked, "a", "zh");
   assert.deepEqual([start.mode, start.difficulty, start.evidence], ["agent", "第一句", "證據一\n證據二"]);
-  assert.deepEqual(start.sheet?.prefill, {});
-  assert.equal(start.hypotheses?.[0].missing, "d");
+  assert.deepEqual(start.sheet?.prefill, { evidence_task: "d" });
   assert.equal(start.hypotheses?.[0].edited, false);
 });
 

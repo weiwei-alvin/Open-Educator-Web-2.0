@@ -1,9 +1,10 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
-最後更新：2026-12-29（小卡，工單第二線 FIX-16/17/18，分支 `fix-line-d`）
-## 2026-12-29 小卡：工單第二線 FIX-16/17/18（分支 `fix-line-d`，未推送）
+最後更新：2026-12-29（小卡，工單第一線 FIX-01/03/04/05/06，分支 `fix-line-a`）
+## 2026-12-29 小卡：工單 FIX-13/14/15（分支 `fix-line-c`，未推送）
 
-FIX-16 工作表檢查：AI 假設「還缺什麼」不再預填證據任務欄（留在假設本身）；按檢查時必填空白逐格列出缺漏，不再假通過。FIX-17 首頁分流：雙門免展開直接可見、首頁一個主按鈕、聚光導覽不自動彈出（說明中心重播主動開啟才開）、刪「認識這個網站／自行探索」入口卡。FIX-18 英文標點與列印：共用元件標點依 locale（新增 lib/punct.ts，英文頁全形標點 0）、麵包屑 m0–m8 顯示模組名、列印時 reveal 強制顯示不空白。驗證：npm test 142/142、lint 0 錯誤（5 既有警告）、check:content 通過；tsc 僅既有 PageProps/LayoutProps 30 項（worktree 無產生型別，與基準相同）。未驗證：390px/桌機截圖、首次造訪走查、列印預覽截圖、真機。未推送，待戴良維核准。
+FIX-13 M3–M7 去重：36 節每節 10–16 區塊降至恰 7（節目標＋教材包 task/demo/judge/answer＋檢核題＋實作），刪舊 concept/example/scene/diagnose 等冗餘層與背靠背重複題，實作與末節 output 作答 id 保留。FIX-14 解析收合：36 處參考解析預設收合，未作答不渲染（報讀器不可讀），作答後按鈕展開（aria-expanded、鍵盤可操作），完全開放模式可手動展開。FIX-15 刪 51 組三格自評，規準對照做到／還沒做到併入每節實作 hint 可保存；示範資料聲明每模組一處。驗證：lint 0 錯誤（5 既有警告）、npm test 148/148。未驗證：真瀏覽器走查、截圖、真人試學。未推送，待核准。
+
 ## 2026-12-29 小卡：工單第一線 FIX-01/03/04/05/06（分支 `fix-line-a`，未推送）
 
 FIX-01 gitleaks CI（增量掃描、自訂金鑰檔規則，本機 binary 實測乾淨 exit0／金鑰檔 exit1，Actions 未實跑）；FIX-03 72 處挖空還原＋9 處疊字修復，grep 見英文版=0、疊字=0，語言測試教學例句白名單、內容 lint 禁佔位字；FIX-04 同意文案改 Cloudflare Workers AI Llama 3.3，model 欄位固定實際模型；FIX-05 麵包屑 courses 層改指 academy，路由爬測 missing=[]；FIX-06 text 區塊依空行切段。驗證：npm test 140/140、lint 0 錯誤（5 既有警告）。未驗證：Actions 實跑、M5/課程頁截圖、真機走查。未推送，待戴良維核准。
@@ -281,3 +282,5 @@ FIX-01 gitleaks CI（增量掃描、自訂金鑰檔規則，本機 binary 實測
 - 2026-12-29（小卡）：完全開放仍被擋補修（分支 `bd-open-access`）。戴良維實測仍跳「請先回答這一步的每個問題」——該分支尚未推送部署，線上站無旗標。盤點全 repo：needChoice/needCheck/needReflection 僅 `UnitPlayer.forward` 一處顯示，pendingBlock 僅 forward 與 parseProgress 兩處呼叫。補修：放行決策收進 `lib/course/progress.ts` 新增 `blockingBlock`（open 時一律 undefined，涵蓋下一步、最後一步完成、完成畫面下一模組連結；關旗標回 pendingBlock 原 gating），UnitPlayer 改用之；旗標解析容忍大小寫與空白。作答記錄與答案驗證不變。驗證：lint 0 錯誤（5 既有警告）、npm test 134/134（新增全課兩門課每節未作答 open 不擋/closed 恢復、旗標解析）。未驗證：部署後真瀏覽器走查（推送部署後須實測）。未推送，等主代理推送。
 
 - 2026-12-29（小卡）：工單第二線 FIX-07/08/09/10/12，分支 `fix-line-b`。大綱主按鈕收斂 1 顆連 M0、微學習改 15 分鐘體驗入口；互動邊框 #6b8575（對紙面 3.9:1）；M6–M8 方法卡出處說明改對應階段；README/SPEC 模型名同步 Workers AI、藍圖入 repo；案例數據定義 lint 測試新增。lint 0 錯誤；npm test 有 1 項語言測試失敗（同意揭露英文詞，屬第一線 FIX-04 改動範圍，非本線）。未推送。
+
+- 2026-12-29 FIX-12/FIX-07 驗收修復：9/28 定義對齊單元一（嘗試使用超過一次）、32% 為嘗試中用對比例，測試攔漂移寫法；課名整併逆向設計、15 分鐘體驗入口。

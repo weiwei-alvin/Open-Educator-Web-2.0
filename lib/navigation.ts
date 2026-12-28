@@ -34,9 +34,8 @@ export const serializeGuidance = (state: GuidanceState) => JSON.stringify(state)
 /** Spotlight tour anchors, in step order. Missing anchors are skipped. */
 export const TOUR_ANCHORS = ["doors", "first-course", "academy", "help", "pathway"] as const;
 
-/** The tour never auto-starts (FIX-17). It opens only on an explicit request:
- * the help-centre replay marks it in_progress, and that request opens it once. */
-export const shouldAutoStartTour = (state: GuidanceState) => state.tour === "in_progress";
+/** The tour auto-starts once, until completed or skipped; replay resets it. */
+export const shouldAutoStartTour = (state: GuidanceState) => state.tour === "not_started";
 
 /** The welcome guide shows until dismissed or completed; replay resets it. */
 export const shouldShowWelcome = (state: GuidanceState) =>

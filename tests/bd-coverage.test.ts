@@ -34,13 +34,31 @@ test("62 sections: counts 5/6/7/7/7/7/8/7/8, stable ids, minutes per module", ()
   }
 });
 
-test("every M2-M8 section has goal, content, example, check, task and self-check", () => {
+test("every M2-M8 section has goal, check and task; M2/M8 keep concept/example, M3-M7 keep the package trunk", () => {
   const course = load();
   for (const unit of course.units.slice(2)) {
     for (const step of unit.steps) {
       const ids = step.blocks.map((block) => block.id);
-      for (const kind of ["obj", "concept", "example", "check", "task", "selfcheck"]) {
+      // FIX-15: the 51 three-cell self-check multi blocks are gone everywhere;
+      // the rubric check now lives in the practical task's hint.
+      assert.ok(!ids.some((id) => id.includes("-selfcheck-")), `${unit.id} ${step.id} selfcheck`);
+      const kinds =
+        unit.id === "m2" || unit.id === "m8"
+          ? ["obj", "concept", "example", "check", "task"]
+          : ["obj", "check", "task"];
+      for (const kind of kinds) {
         assert.ok(ids.some((id) => id.startsWith(`${unit.id}-${kind}-`)), `${unit.id} ${step.id} ${kind}`);
+      }
+      if (kinds.length === 3) {
+        // FIX-13: M3-M7 sections run on the material package (demo/judge/answer,
+        // plus pkg-task except in the final section, where its text is merged
+        // into the goal block so every old answer id survives).
+        for (const part of ["demo", "judge", "answer"]) {
+          assert.ok(
+            ids.some((id) => id.startsWith(`${unit.id}-pkg-`) && id.endsWith(`-${part}`)),
+            `${unit.id} ${step.id} pkg-${part}`,
+          );
+        }
       }
       const check = step.blocks.find((block) => block.id.startsWith(`${unit.id}-check-`));
       assert.ok(check?.type === "choice" && check.answer && check.explanation, `${unit.id} ${step.id}`);

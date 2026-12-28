@@ -8,7 +8,6 @@ import { UnitPlayer } from "@/components/course/UnitPlayer";
 import { StatusTag } from "@/components/StatusTag";
 import { backwardDesignCourse, getModule } from "@/lib/course/modules";
 import { getMessages } from "@/lib/i18n";
-import { punct } from "@/lib/punct";
 
 export const dynamicParams = false;
 
@@ -39,33 +38,32 @@ export default async function ModulePage({ params }: Props) {
         <p className="small">
           <Link href={`/${locale}/academy/backward-design`}>{syllabus.backToSyllabus}</Link>
         </p>
-        <h1>{unit.label}{punct(locale).colon}{unit.title}</h1>
+        <h1>{unit.label}：{unit.title}</h1>
         <p className="prose">{unit.summary}</p>
         <p>
           <StatusTag>{m.reviewStatus[course.reviewStatus]}</StatusTag>
         </p>
       </header>
       <UnitPlayer
-        locale={locale}
         courseId={course.id}
         unit={unit}
         units={units}
         messages={m}
         afterFinish={
           unit.id === "m1" ? (
-            <AnalysisReport locale={locale} courseId={course.id} unit={unit} messages={m.analysisReport} />
+            <AnalysisReport courseId={course.id} unit={unit} messages={m.analysisReport} />
           ) : unit.id === "m8" ? (
             <>
-              <DiagnosticReport locale={locale} courseId={course.id} unit={units[0]} messages={m.diagnostic} mode="echo" />
+              <DiagnosticReport courseId={course.id} unit={units[0]} messages={m.diagnostic} mode="echo" />
               <CapstoneReport courseId={course.id} locale={locale} units={units} messages={m.capstone} />
             </>
           ) : unit.id === "m0" ? (
-            <DiagnosticReport locale={locale} courseId={course.id} unit={units[0]} messages={m.diagnostic} mode="full" />
+            <DiagnosticReport courseId={course.id} unit={units[0]} messages={m.diagnostic} mode="full" />
           ) : undefined
         }
         next={
           next
-            ? { href: `/${locale}/academy/backward-design/${next.id}`, title: `${next.label}${punct(locale).colon}${next.title}` }
+            ? { href: `/${locale}/academy/backward-design/${next.id}`, title: `${next.label}：${next.title}` }
             : { href: `/${locale}/academy/backward-design`, title: syllabus.backToSyllabus }
         }
       />

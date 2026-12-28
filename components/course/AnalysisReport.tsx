@@ -1,33 +1,31 @@
 "use client";
 
 import { buildAnalysisReport } from "@/lib/course/analysis-report";
-import { punct } from "@/lib/punct";
 import type { Unit } from "@/lib/course/types";
 import { download } from "@/lib/download";
 import type { Messages } from "@/lib/i18n";
 import { useProgress } from "./useProgress";
 
 type Props = {
-  locale: string;
   courseId: string;
   /** The M1 unit, localized; the answers are read from this device. */
   unit: Unit<string>;
   messages: Messages["course"]["analysisReport"];
 };
 
-export function AnalysisReport({ locale, courseId, unit, messages: m }: Props) {
+export function AnalysisReport({ courseId, unit, messages: m }: Props) {
   const { progress } = useProgress(courseId, unit);
   const report = buildAnalysisReport(unit, progress);
   const rows: [string, string][] = [
     [m.exitTicket, report.exitTicket],
-    [m.traps, report.traps.join(punct(locale).join)],
+    [m.traps, report.traps.join("、")],
     [m.alignment, report.alignment],
     [m.threeMinute, report.threeMinute.filter(Boolean).join("\n")],
     [m.partA, report.partA],
     [m.partB, report.partB],
-    [m.partC, report.partC.join(punct(locale).join)],
+    [m.partC, report.partC.join("、")],
     [m.partD, report.partD],
-    [m.selfCheck, `${report.selfCheck.join(punct(locale).join)}${punct(locale).open}${report.selfCheck.length} / ${report.selfCheckTotal}${punct(locale).close}`],
+    [m.selfCheck, `${report.selfCheck.join("、")}（${report.selfCheck.length} / ${report.selfCheckTotal}）`],
   ];
   if (!rows.some(([, value]) => value)) return null;
 
