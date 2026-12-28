@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { CapstoneReport } from "@/components/course/CapstoneReport";
 import { AnalysisReport } from "@/components/course/AnalysisReport";
 import { DiagnosticReport } from "@/components/course/DiagnosticReport";
 import { UnitPlayer } from "@/components/course/UnitPlayer";
@@ -51,13 +52,13 @@ export default async function ModulePage({ params }: Props) {
         afterFinish={
           unit.id === "m1" ? (
             <AnalysisReport courseId={course.id} unit={unit} messages={m.analysisReport} />
-          ) : unit.id === "m0" || unit.id === "m8" ? (
-            <DiagnosticReport
-              courseId={course.id}
-              unit={units[0]}
-              messages={m.diagnostic}
-              mode={unit.id === "m0" ? "full" : "echo"}
-            />
+          ) : unit.id === "m8" ? (
+            <>
+              <DiagnosticReport courseId={course.id} unit={units[0]} messages={m.diagnostic} mode="echo" />
+              <CapstoneReport courseId={course.id} locale={locale} units={units} messages={m.capstone} />
+            </>
+          ) : unit.id === "m0" ? (
+            <DiagnosticReport courseId={course.id} unit={units[0]} messages={m.diagnostic} mode="full" />
           ) : undefined
         }
         next={

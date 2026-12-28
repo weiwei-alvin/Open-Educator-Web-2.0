@@ -12,7 +12,8 @@ import { validateCourse } from "../lib/course/validate.ts";
 const load = (): Course =>
   JSON.parse(readFileSync(new URL("../content/courses/backward-design.json", import.meta.url), "utf8"));
 
-const nineStages = ["scene", "diagnose", "concept", "model", "guided", "independent", "feedback", "transfer", "reflect"];
+const sectionIds = (module: number, count: number) =>
+  Array.from({ length: count }, (_, i) => `s${module}${i + 1}`);
 
 test("open modules are valid, timed per blueprint; M0 is the five-section diagnostic", () => {
   const course = load();
@@ -23,17 +24,13 @@ test("open modules are valid, timed per blueprint; M0 is the five-section diagno
     assert.equal(unit.status, "open");
     assert.deepEqual(
       unit.steps.map((step) => step.id),
-      unit.id === "m0"
-        ? ["s01", "s02", "s03", "s04", "s05"]
-        : unit.id === "m1"
-          ? ["s11", "s12", "s13", "s14", "s15", "s16"]
-          : nineStages,
+      sectionIds(index, [5, 6, 7, 7, 7, 7, 8, 7, 8][index]),
     );
     assert.equal(unit.steps.reduce((sum, step) => sum + (step.minutes ?? 0), 0), [60, 120, 180, 180, 180, 180, 180, 120, 240][index]);
     if (unit.id !== "m0" && unit.id !== "m1") {
-      // The independent step is where the final-task piece is written and kept locally.
-      const independent = unit.steps.find((step) => step.id === "independent");
-      assert.ok(independent?.blocks.some((block) => block.type === "reflection"));
+      // The last section keeps the final-task piece, written and kept locally.
+      const last = unit.steps.at(-1);
+      assert.ok(last?.blocks.some((block) => block.id === `${unit.id}-output`));
     }
   }
 });

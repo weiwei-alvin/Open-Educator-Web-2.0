@@ -52,8 +52,21 @@ export function UnitPlayer({ courseId, unit, units, messages: m, next, afterFini
 
   function goTo(index: number) {
     moved.current = true;
+    // Each section has a stable hash (for example #s21) so it can be located and revisited.
+    window.history.replaceState(null, "", `#${unit.steps[index].id}`);
     update({ step: index, reached: Math.max(progress.reached, index), finished: false });
   }
+
+  // Open the section named in the hash, when it names one of this unit's sections.
+  useEffect(() => {
+    const index = unit.steps.findIndex((item) => `#${item.id}` === window.location.hash);
+    if (index >= 0 && index !== progress.step) {
+      const frame = window.requestAnimationFrame(() => goTo(index));
+      return () => window.cancelAnimationFrame(frame);
+    }
+    // Only on first load; later moves go through goTo.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   function forward() {
     const pending = pendingBlock(unit, progress.step, progress);
@@ -85,10 +98,9 @@ export function UnitPlayer({ courseId, unit, units, messages: m, next, afterFini
                 type="button"
                 aria-label={`${index + 1} ${title}${index < progress.reached || progress.finished ? `（${m.doneStep}）` : ""}`}
                 aria-current={!progress.finished && index === progress.step ? "step" : undefined}
-                disabled={index > progress.reached}
                 onClick={() => goTo(index)}
               >
-                {index < progress.reached || progress.finished ? "✓" : index + 1}
+                {index < progress.reached || progress.finished ? "✓ " : ""}{title}
               </button>
             </li>
           ))}
