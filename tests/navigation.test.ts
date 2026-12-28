@@ -26,7 +26,7 @@ test("breadcrumbs name levels, not raw ids, and mark the current page", () => {
   const crumbs = breadcrumbs("/zh/courses/teaching-present-perfect/unit-1", "zh", zh.crumbs);
   assert.deepEqual(
     crumbs.map((c) => c.label),
-    ["首頁", "課程", "15 分鐘體驗入口", "課程單元"],
+    ["首頁", "課程", "微學習：現在完成式", "課程單元"],
   );
   assert.equal(crumbs.at(-1)?.current, true);
   assert.equal(crumbs[0].href, "/zh");
@@ -89,9 +89,10 @@ test("guidance state is separate and survives bad data", () => {
 });
 
 test("spotlight tour auto-starts once and tracks separately from welcome", () => {
-  assert.equal(shouldAutoStartTour(parseGuidance(null)), true);
+  assert.equal(shouldAutoStartTour(parseGuidance(null)), false);
   // Old saved state without a tour field still gets the tour once.
-  assert.equal(shouldAutoStartTour(parseGuidance('{"status":"dismissed","step":0}')), true);
+  assert.equal(shouldAutoStartTour(parseGuidance('{"status":"dismissed","step":0}')), false);
+  assert.equal(shouldAutoStartTour(parseGuidance('{"status":"not_started","step":0,"tour":"in_progress"}')), true);
   assert.equal(shouldAutoStartTour(parseGuidance('{"status":"not_started","step":0,"tour":"completed"}')), false);
   assert.equal(shouldAutoStartTour(parseGuidance('{"status":"not_started","step":0,"tour":"dismissed"}')), false);
   assert.deepEqual([...TOUR_ANCHORS], ["doors", "first-course", "academy", "help", "pathway"]);

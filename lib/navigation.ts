@@ -35,7 +35,7 @@ export const serializeGuidance = (state: GuidanceState) => JSON.stringify(state)
 export const TOUR_ANCHORS = ["doors", "first-course", "academy", "help", "pathway"] as const;
 
 /** The tour auto-starts once, until completed or skipped; replay resets it. */
-export const shouldAutoStartTour = (state: GuidanceState) => state.tour === "not_started";
+export const shouldAutoStartTour = (state: GuidanceState) => state.tour === "in_progress";
 
 /** The welcome guide shows until dismissed or completed; replay resets it. */
 export const shouldShowWelcome = (state: GuidanceState) =>
