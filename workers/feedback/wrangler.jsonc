@@ -1,0 +1,12 @@
+{
+  // 尚未部署。部署前要戴良維針對該次動作核准。步驟見 README.md。
+  "name": "oew-feedback",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "kv_namespaces": [
+    // id 部署前填入：wrangler kv namespace create FEEDBACK_KV 產生的 id
+    { "binding": "FEEDBACK_KV", "id": "REPLACE_WITH_KV_NAMESPACE_ID" }
+  ],
+  "observability": { "enabled": true, "logs": { "invocation_logs": false } }
+  // EXPORT_TOKEN 用 `wrangler secret put EXPORT_TOKEN` 設定，不寫進檔案。
+}

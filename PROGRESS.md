@@ -1,6 +1,11 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
-最後更新：2026-12-28（Claude，票 19 同意邊界，分支 `feat/ticket-19-consent-boundary`）
+最後更新：2026-12-28（小卡，回饋 Worker 與公開 check_site，分支 `feedback-worker`）
+
+## 2026-12-28 小卡：公開部署後檢查與回饋 Worker
+- 網站已公開部署 Vercel（main 73cab07，部署保護已關閉）：https://open-educator-web-2-0-git-main-alvinthisis-8540s-projects.vercel.app
+- 官方 check_site（cognizant-ai-labs/agentic-web conformance）對公開網址 /zh/micro-course：檔案面 22 項全 PASS（S1/S2、M1-M5、L1、N1-N12、F1、R1）；頁面檢查因 VM Chrome 無法啟動（Hatch WebGL domain policy）未完成，工具原文：The files meet the Stage 1 criteria, but the page check didn't finish。VM DNS 回假位址（198.18.x）會被官方位址守衛擋下，檢查時以真實公開 IP 覆寫 DNS 解析，未改工具判準。頁面檢查須在能跑 Chrome 的機器重跑後才能宣稱官方檢查通過。
+- 新增 workers/feedback/：POST 存 KV（FEEDBACK_KV）、GET /export 需 Bearer EXPORT_TOKEN；wrangler.jsonc 與 README 部署步驟齊，測試 3 項通過。未部署、未推送；部署後設 Vercel FEEDBACK_WORKER_URL。
 
 ## 目前狀態（2026-12-26）
 - SPEC v0.6 已由戴良維審定，取代 v0.5：微課程 agent 可被其他人的 AI 經同意邀請合作、培訓走到老師卡住處、網站是回來受培訓的家；Open Stack 更正為小卡提案、降可選展示（peer 非比賽門檻）；站內門二與外部邀請統一流程、三卡降摘要；公開 network 只發布成長夥伴、卡點診斷員、教學導師三個 agent；模型 DeepSeek V4.1 Flash :1017 經 Cloudflare Worker 預設模式，每月 US$20 硬上限。
