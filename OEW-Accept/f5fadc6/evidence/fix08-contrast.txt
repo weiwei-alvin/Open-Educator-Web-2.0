@@ -1,0 +1,33 @@
+# FIX-08 contrast (WCAG relative luminance)
+#6b8575 on #fbfcfa: 3.90:1
+#6b8575 on #eef4ef: 3.59:1
+#a9c7b3 on #fbfcfa: 1.77:1
+#526075 on #fbfcfa: 6.20:1
+
+7:  --grid-green: #a9c7b3;
+22:  --color-line-strong: #6b8575;   /* control boundaries, >=3.8:1 on paper */
+
+# academy track switcher (nav links) border:
+}
+
+.track,
+.trackCurrent {
+  padding: 0.35rem 0.9rem;
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+        <nav className={styles.tracks} aria-label={m.tracks.label}>
+          <span>{m.tracks.label}</span>
+          {tracks.map((value) => (
+            <Link
+              key={value}
+              href={value === "english" ? `/${locale}/academy` : `/${locale}/academy?track=${value}`}
+              aria-current={track === value ? "page" : undefined}
+              className={track === value ? styles.trackCurrent : styles.track}
+            >
+              {m.tracks[value]}
+            </Link>
+          ))}
+        </nav>

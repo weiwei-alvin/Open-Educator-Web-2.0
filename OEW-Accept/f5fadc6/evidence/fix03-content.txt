@@ -1,0 +1,19 @@
+# FIX-03 placeholders in content/messages/app/components (expect none):
+rc=1
+
+# 疊字 scan (CJK phrase repeated with space), zh fields:
+604e922 9
+   ('.units[3].steps[0].blocks[1].body.zh', '記憶 記憶')
+   ('.units[3].steps[0].blocks[1].body.zh', '理解 理解')
+   ('.units[3].steps[0].blocks[1].body.zh', '遷移 遷移')
+   ('.units[3].steps[2].blocks[1].body.zh', '核心概念 核心概念')
+   ('.units[3].steps[6].blocks[1].body.zh', '迷思 迷思')
+   ('.units[5].steps[2].blocks[1].body.zh', '六要素 六要素')
+   ('.units[5].steps[2].blocks[4].body.zh', '六要素 六要素')
+   ('.units[6].steps[2].blocks[1].body.zh', '七要素 七要素')
+   ('.units[6].steps[2].blocks[4].body.zh', '七要素 七要素')
+f5fadc6 0
+
+# 72 restored: fields that held placeholders at 604e922, now with English:
+old fields 39 occ 72
+fields still lacking English: 0

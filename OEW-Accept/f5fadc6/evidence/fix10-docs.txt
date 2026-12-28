@@ -1,0 +1,22 @@
+# FIX-10 D1–D7
+D1 未推送 count in PROGRESS.md: 59
+## 2026-12-29 小卡：工單第一線 FIX-01/03/04/05/06（分支 `fix-line-a`，未推送）
+
+FIX-01 gitleaks CI（增量掃描、自訂金鑰檔規則，本機 binary 實測乾淨 exit0／金鑰檔 exit1，Actions 未實跑）；FIX-03 72 處挖空還原＋9 處疊字修復，grep 見英文�
+- 2026-12-29（小卡）：工單第二線 FIX-07/08/09/10/12，分支 `fix-line-b`。大綱主按鈕收斂 1 顆連 M0、微學習改 15 分鐘體驗入口；互動邊框 #6b8575（對紙面 3.9:1）
+D2 README:
+62:- 進度存在瀏覽器的 `localStorage`，key 是 `oew:progress:v1:<課程>:<單元>`，不會送出。
+63:- 困難、教案、一小步與預測存在 `localStorage` 的 `oew:portfolio:v1`，格式在 `lib/portfolio/record.ts`，不會送出。
+D3 SPEC:
+模型（2026-12-28 裁示）：Cloudflare Workers AI 免費額度 `@cf/meta/llama-3.3-70b-instruct-fp8-fast`，經 Cloudflare Worker 提供預設模式（取代 Ollama Cloud）
+D4 PROGRESS:
+276:- 2026-12-29（小卡）：整合戴良維上傳 M3–M7 教材包（分支 `bd-m3m7-package`）。36 節各新增�
+D5 syllabus format:
+messages/en/syllabus.ts:12:    { label: "Format", value: "Asynchronous online learning, design workshops and classroom practice" },
+messages/zh/syllabus.ts:9:    { label: "形式", value: "非同步線上學習＋設計工作坊＋教學實踐" },
+D6 tour step 1:
+60:      { title: "兩個入口，先選一個", body: "左邊是這一輪共同實驗，右邊寫下您卡住的課堂時刻。不知道從哪開始，就從卡住的地方開始。" },
+D7 blueprint:
+docs/backward-design/blueprint.md
+docs/backward-design/coverage.md
+docs/backward-design/handoff.md

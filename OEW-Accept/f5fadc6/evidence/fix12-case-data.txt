@@ -1,0 +1,39 @@
+# FIX-12 unit-one definition vs other mentions (zh)
+teaching-present-perfect.json .units[0].steps[2].blocks[0].figures[2].value | 9/28
+teaching-present-perfect.json .units[0].steps[2].blocks[0].figures[2].label.zh | 28 位學生中，只有 9 位嘗試使用超過一次。
+backward-design.json .units[2].steps[2].blocks[4].body.zh | 選擇題 24/28 正確，自由寫作正確使用只有 32%，僅 9/28 嘗試——目標若只寫內容，這個落差永遠不會被看見。
+backward-design.json .units[3].steps[0].blocks[7].body.zh | 現在完成式那一課，選擇題 24/28 答對，自由寫作卻只有 9/28 嘗試、正確使用率 32%。（示範彙總資料）學生記
+backward-design.json .units[3].steps[2].blocks[8].body.zh | ；二，經驗一定要加明確時間；三，寫作不敢用，怕錯。案例裡僅 9/28 嘗試寫作，第三個迷思正是設計要先處理的。迷思寫進
+backward-design.json .units[4].steps[0].blocks[7].body.zh |  答對，看起來教得很好。但自由寫作正確使用只有 32%，僅 9/28 願意嘗試。同一批學生，兩種證據，兩個結論。問題不
+backward-design.json .units[4].steps[2].blocks[8].body.zh | 注意遷移層：再多選擇題也證明不了遷移。案例中 9/28 才嘗試寫作，說明學生缺的不是規則，是在真實表達中
+backward-design.json .units[5].steps[2].blocks[8].body.zh | 去式，選擇說得出理由；還沒做到：時態混用且無理由。案例裡僅 9/28 嘗試寫作，規準事先公開正是降低不敢寫的方法之一。
+backward-design.json .units[6].steps[0].blocks[7].body.zh | 表現任務是訪問同學寫人物介紹，可是案例裡自由寫作只有 9/28 嘗試、正確使用率 32%。（示範彙總資料）目標與
+backward-design.json .units[6].steps[2].blocks[8].body.zh | 句框與範例介紹，第二週只給檢核表，任務週全部撤掉。案例裡僅 9/28 嘗試寫作，半成品改寫與草稿互評正是降低不敢寫的設
+backward-design.json .units[7].steps[0].blocks[7].body.zh | 合起來卻證明不了目標。案例裡選擇題 24/28、自由寫作僅 9/28 嘗試，正是對齊出問題的訊號。（示範彙總資料）這一
+backward-design.json .units[7].steps[2].blocks[7].rows[3].cells[0].text.zh | 提問與寫作沒人教，僅 9/28 嘗試
+backward-design.json .units[8].steps[0].blocks[3].body.zh | 成。案例的起點正是真實落差：選擇題 24/28、自由寫作僅 9/28 嘗試、正確使用率 32%。（示範彙總資料）這一模
+backward-design.json .units[8].steps[2].blocks[3].rows[0].cells[1].text.zh | 選擇題 24/28、寫作僅 9/28 嘗試、正確率 32%
+
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { test } from "node:test";
+
+// FIX-12: case data definitions have one source of truth (unit one of the
+// present-perfect micro course). 24/28 = multiple choice correct;
+// 9/28 = tried the form in free writing; 32% = of those attempts, correct.
+// Any other phrasing of these numbers is definition drift.
+const files = [
+  "content/courses/teaching-present-perfect.json",
+  "content/courses/backward-design.json",
+];
+const text = files.map((f) => readFileSync(f, "utf8")).join("\n");
+
+test("case numbers keep unit-one definitions everywhere", () => {
+  assert.ok(text.includes("24/28"));
+  assert.ok(text.includes("9/28"));
+  assert.ok(text.includes("32%"));
+  // 32% must never be phrased as share of students/class
+  assert.doesNotMatch(text, /32%\s*的學生|32% of (the )?students(?!’ attempts)/);
+  // 9/28 must never be phrased as correct answers
+  assert.doesNotMatch(text, /9\/28\s*(答對|正確)/);
+});

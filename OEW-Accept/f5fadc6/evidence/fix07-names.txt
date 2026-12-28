@@ -1,0 +1,52 @@
+# FIX-07 rendered syllabus (dev server, f5fadc6 code = 8ce73c5)
+zh btn-primary: 1
+<a class="btn-primary" href="/zh/academy/backward-design/m0"
+en btn-primary: 1
+<a class="btn-primary" href="/en/academy/backward-design/m0"
+
+# other course names still in source:
+== 如何教現在完成式
+content/courses/teaching-present-perfect.json:6:    "zh": "如何教現在完成式",
+== 微學習入口
+content/courses/backward-design.json:2860:                  "zh": "只需要一堂課的即時補救時，先用微學習入口",
+content/courses/backward-design.json:6295:                  "zh": "只是短期補救一堂課時，先用微學習入口",
+content/courses/backward-design.json:9527:                  "zh": "只需要即時判斷一堂課時，先用微學習入口",
+messages/zh/academy.ts:6:  firstCourse: { label: "第一堂課", syllabusLink: "看逆向設計 24 小時大綱", startLink: "先上微學習入口" },
+messages/zh/navigation.ts:73:      purpose: "這是逆向設計的微學習入口：拿現在完成式當例子，十五到四十五分鐘走完三個單元。完整的 24 小時課程大綱在線上�
+== 微學習：現在完成式
+messages/zh/navigation.ts:16:    course: "微學習：現在完成式",
+== 逆向設計——以現在完成式為例
+messages/zh/home.ts:10:    title: "逆向設計——以現在完成式為例",
+messages/zh/syllabus.ts:75:  startLink: "15 分鐘體驗入口：逆向設計——以現在完成式為例",
+
+# academy page course row
+6:  firstCourse: { label: "第一堂課", syllabusLink: "看逆向設計 24 小時大綱", startLink: "先上微學習入口" },
+      {firstCourse && number === firstCourse.discipline && (
+        <div className={styles.course}>
+          <p>
+            <span className={styles.courseLabel}>{m.firstCourse.label}</span>
+            <Link className={styles.name} href={`/${locale}/courses/${firstCourse.id}`}>
+              {firstCourse.title}
+            </Link>
+          </p>
+          <StatusTag>{courseMessages.reviewStatus[firstCourse.reviewStatus]}</StatusTag>
+        </div>
+      )}
+    </li>
+  );
+
+  return (
+    <div className="page">
+      <div className={styles.opening}>
+        <PageIntro title={m.title} intro={m.intro} />
+        <p>{track === "mandarin" ? m.tracks.mandarinStatus : m.courseStatus}</p>
+        <p className="action-row">
+          <Link className="btn-primary" href={`/${locale}/academy/backward-design`}>
+            {m.firstCourse.syllabusLink}
+            <Icon name="arrow" size={18} />
+          </Link>
+          <Link className="btn-secondary" href={`/${locale}/courses/${firstCourseId}`}>
+            {m.firstCourse.startLink}
+          </Link>
+        </p>
+        <nav className={styles.tracks} aria-label={m.tracks.label}>

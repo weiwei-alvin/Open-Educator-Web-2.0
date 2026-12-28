@@ -1,0 +1,9 @@
+# FIX-04
+rc=1 (1 = none)
+agent/caller/strings.js:64:    consentPath: "同意後，才會第一次聯絡 OEW：從 OEW 網站載入它的 agent，在這一頁執行，上面的全文會經 OEW 的 Cloudflare Worker 送到 Cloudflare Workers AI 的 Llama 3.3 模型。之後您選定的假設會交給這一頁的 AI，同樣經過 OEW 的 Worker，用來打開 OEW 的頁面。",
+agent/caller/strings.js:162:    consentPath: "Only after you agree is OEW contacted for the first time: its agents are loaded from its site and run on this page, and the text above goes through OEW’s Cloudflare Worker to the Llama 3.3 model on Cloudflare Workers AI. Later, the hypothesis you choose is passed to this page’s AI, also through OEW’s Worker, to open OEW’s page.",
+messages/en/micro-course.ts:108:    disclosure: "Once handed back, the AI on the demo page reads this summary, and it goes through this site’s Cloudflare Worker to the Llama 3.3 model on Cloudflare Workers AI again.",
+messages/en/micro-course.ts:142:    disclosure: "Once you send it, what you write goes through this site’s Cloudflare Worker to the Llama 3.3 model on Cloudflare Workers AI. This site does not log conversations. Please leave out the names of students, schools, classes or anyone else.",
+messages/zh/micro-course.ts:105:    disclosure: "交回後，示範頁上的 AI 會讀這份摘要，內容會再經本站的 Cloudflare Worker 送到 Cloudflare Workers AI 的 Llama 3.3 模型。",
+messages/zh/micro-course.ts:139:    disclosure: "送出後，您寫的內容會經本站的 Cloudflare Worker 送到 Cloudflare Workers AI 的 Llama 3.3 模型。本站不記錄對話內容。請不要寫學生、學校、班級或任何人的姓名。",
+6:模型（2026-12-28 裁示）：Cloudflare Workers AI 免費額度 `@cf/meta/llama-3.3-70b-instruct-fp8-fast`，經 Cloudflare Worker 提供預設模式（取代 Ollama Cloud）

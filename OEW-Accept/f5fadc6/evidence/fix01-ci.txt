@@ -1,0 +1,6 @@
+# FIX-01
+$ ls .github; git ls-files | grep -iE "workflow|\.github|gitleaks"
+ls: cannot access '.github': No such file or directory
+.gitleaks.toml
+$ gh api repos/weiwei-alvin/open-educator-web-2.0/actions/runs --jq .total_count
+0
