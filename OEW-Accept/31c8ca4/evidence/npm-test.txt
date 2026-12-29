@@ -1,0 +1,1011 @@
+npm notice run open-educator-web@0.1.0 test
+npm notice run node --test tests/*.test.ts agent/tests/*.test.mjs
+TAP version 13
+# Subtest: 2 到 3 個欄位齊全的假設才通過
+ok 1 - 2 到 3 個欄位齊全的假設才通過
+  ---
+  duration_ms: 2.199254
+  type: 'test'
+  ...
+# Subtest: 缺欄位、空白、過長、型別不對都不通過
+ok 2 - 缺欄位、空白、過長、型別不對都不通過
+  ---
+  duration_ms: 0.931272
+  type: 'test'
+  ...
+# Subtest: 不是 JSON 物件就不通過；程式碼框可以剝掉
+ok 3 - 不是 JSON 物件就不通過；程式碼框可以剝掉
+  ---
+  duration_ms: 0.601468
+  type: 'test'
+  ...
+# Subtest: 多出的欄位會丟掉，schema 由程式填
+ok 4 - 多出的欄位會丟掉，schema 由程式填
+  ---
+  duration_ms: 3.711032
+  type: 'test'
+  ...
+# (node:20985) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: 模型是 Workers AI Llama 3.3，舊名保留相容
+ok 5 - 模型是 Workers AI Llama 3.3，舊名保留相容
+  ---
+  duration_ms: 4.153269
+  type: 'test'
+  ...
+# Subtest: 回應 model 欄位是實際模型，不是客戶端送來的舊名
+ok 6 - 回應 model 欄位是實際模型，不是客戶端送來的舊名
+  ---
+  duration_ms: 0.862047
+  type: 'test'
+  ...
+# Subtest: 環境變數只能調低每日請求上限
+ok 7 - 環境變數只能調低每日請求上限
+  ---
+  duration_ms: 0.38409
+  type: 'test'
+  ...
+# Subtest: 每日請求上限，台灣時間換日恢復，50% 與 80% 各警示一次
+ok 8 - 每日請求上限，台灣時間換日恢復，50% 與 80% 各警示一次
+  ---
+  duration_ms: 9.621891
+  type: 'test'
+  ...
+# Subtest: 每小時請求上限，下個整點恢復
+ok 9 - 每小時請求上限，下個整點恢復
+  ---
+  duration_ms: 1.735987
+  type: 'test'
+  ...
+# Subtest: 並行請求以預扣計算，不會一起衝過上限
+ok 10 - 並行請求以預扣計算，不會一起衝過上限
+  ---
+  duration_ms: 1.927015
+  type: 'test'
+  ...
+# Subtest: 明確失敗退回預扣；用量不明保留；重複結算無效
+ok 11 - 明確失敗退回預扣；用量不明保留；重複結算無效
+  ---
+  duration_ms: 1.47297
+  type: 'test'
+  ...
+# Subtest: 單一 session 請求上限
+ok 12 - 單一 session 請求上限
+  ---
+  duration_ms: 1.795268
+  type: 'test'
+  ...
+# Subtest: 單一 IP 每天 10 個 session，台灣時間換日恢復
+ok 13 - 單一 IP 每天 10 個 session，台灣時間換日恢復
+  ---
+  duration_ms: 14.113953
+  type: 'test'
+  ...
+# Subtest: english track keeps the 21 disciplines in five domains
+ok 14 - english track keeps the 21 disciplines in five domains
+  ---
+  duration_ms: 2.468625
+  type: 'test'
+  ...
+# Subtest: common core is 11 disciplines and english specialization is 5, without overlap
+ok 15 - common core is 11 disciplines and english specialization is 5, without overlap
+  ---
+  duration_ms: 0.301314
+  type: 'test'
+  ...
+# Subtest: mandarin specialization is C01 to C12 with names in both languages
+ok 16 - mandarin specialization is C01 to C12 with names in both languages
+  ---
+  duration_ms: 0.488696
+  type: 'test'
+  ...
+# Subtest: chinese track copy addresses teachers as 您
+ok 17 - chinese track copy addresses teachers as 您
+  ---
+  duration_ms: 0.198362
+  type: 'test'
+  ...
+# Subtest: mandarin track groups core 11 plus C01-C12 into the same five domains
+ok 18 - mandarin track groups core 11 plus C01-C12 into the same five domains
+  ---
+  duration_ms: 0.461267
+  type: 'test'
+  ...
+# Subtest: export carries contentVersion and only this site's records
+ok 19 - export carries contentVersion and only this site's records
+  ---
+  duration_ms: 3.083212
+  type: 'test'
+  ...
+# Subtest: files that are not a site backup restore nothing
+ok 20 - files that are not a site backup restore nothing
+  ---
+  duration_ms: 0.457372
+  type: 'test'
+  ...
+# Subtest: restore into an empty browser needs no confirmation
+ok 21 - restore into an empty browser needs no confirmation
+  ---
+  duration_ms: 0.429907
+  type: 'test'
+  ...
+# Subtest: restoring the same values is not a conflict
+ok 22 - restoring the same values is not a conflict
+  ---
+  duration_ms: 0.219074
+  type: 'test'
+  ...
+# Subtest: different saved data is a conflict, never silently overwritten
+ok 23 - different saved data is a conflict, never silently overwritten
+  ---
+  duration_ms: 0.438472
+  type: 'test'
+  ...
+# Subtest: capstone backup carries contentVersion; older backups without it still parse
+ok 24 - capstone backup carries contentVersion; older backups without it still parse
+  ---
+  duration_ms: 0.494929
+  type: 'test'
+  ...
+# Subtest: 62 sections: counts 5/6/7/7/7/7/8/7/8, stable ids, minutes per module
+ok 25 - 62 sections: counts 5/6/7/7/7/7/8/7/8, stable ids, minutes per module
+  ---
+  duration_ms: 39.271802
+  type: 'test'
+  ...
+# Subtest: every M2-M8 section has goal, check and task; M2/M8 keep concept/example, M3-M7 keep the package trunk
+ok 26 - every M2-M8 section has goal, check and task; M2/M8 keep concept/example, M3-M7 keep the package trunk
+  ---
+  duration_ms: 20.054951
+  type: 'test'
+  ...
+# Subtest: M1 demo module: 10 concept checks, 12 stage cards, 5 detective, interview case, rubric
+ok 27 - M1 demo module: 10 concept checks, 12 stage cards, 5 detective, interview case, rubric
+  ---
+  duration_ms: 7.973978
+  type: 'test'
+  ...
+# Subtest: old progress survives the restructure; new sections are not pre-completed
+ok 28 - old progress survives the restructure; new sections are not pre-completed
+  ---
+  duration_ms: 21.582972
+  type: 'test'
+  ...
+# Subtest: capstone gathers ten pieces, names missing ones, exports and backs up
+ok 29 - capstone gathers ten pieces, names missing ones, exports and backs up
+  ---
+  duration_ms: 1.08992
+  type: 'test'
+  ...
+# Subtest: M0 snapshot is never overwritten; a broken course fails validation
+ok 30 - M0 snapshot is never overwritten; a broken course fails validation
+  ---
+  duration_ms: 78.718079
+  type: 'test'
+  ...
+# Subtest: FIX-13: every M3-M7 section is at most 7 blocks on the package trunk
+ok 31 - FIX-13: every M3-M7 section is at most 7 blocks on the package trunk
+  ---
+  duration_ms: 72.393372
+  type: 'test'
+  ...
+# Subtest: FIX-15: no three-cell self-check multi remains; rubric check merged into each practical task
+ok 32 - FIX-15: no three-cell self-check multi remains; rubric check merged into each practical task
+  ---
+  duration_ms: 9.013027
+  type: 'test'
+  ...
+# Subtest: FIX-13: the illustrative-data disclaimer appears once per M3-M7 module, figures kept
+ok 33 - FIX-13: the illustrative-data disclaimer appears once per M3-M7 module, figures kept
+  ---
+  duration_ms: 23.41136
+  type: 'test'
+  ...
+# Subtest: open modules are valid, timed per blueprint; M0 is the five-section diagnostic
+ok 34 - open modules are valid, timed per blueprint; M0 is the five-section diagnostic
+  ---
+  duration_ms: 46.529682
+  type: 'test'
+  ...
+# Subtest: case figures stay as decided and both languages stand alone
+ok 35 - case figures stay as decided and both languages stand alone
+  ---
+  duration_ms: 37.612071
+  type: 'test'
+  ...
+# Subtest: remaining minutes use each step's own estimate
+ok 36 - remaining minutes use each step's own estimate
+  ---
+  duration_ms: 0.340333
+  type: 'test'
+  ...
+# Subtest: M0 diagnostic: five sections, 18 self-ratings, 6 scenarios, fictional case labelled
+ok 37 - M0 diagnostic: five sections, 18 self-ratings, 6 scenarios, fictional case labelled
+  ---
+  duration_ms: 25.008272
+  type: 'test'
+  ...
+# Subtest: M0 answers gather into a diagnostic file and survive a reload
+ok 38 - M0 answers gather into a diagnostic file and survive a reload
+  ---
+  duration_ms: 13.24365
+  type: 'test'
+  ...
+# Subtest: M1 foundations: six sections, traps, terms, stage cards, report gathering
+ok 39 - M1 foundations: six sections, traps, terms, stage cards, report gathering
+  ---
+  duration_ms: 16.441119
+  type: 'test'
+  ...
+# Subtest: text block body splits into paragraphs on blank lines
+ok 40 - text block body splits into paragraphs on blank lines
+  ---
+  duration_ms: 4.308929
+  type: 'test'
+  ...
+# Subtest: browser store degrades without IndexedDB and keeps values for the visit
+ok 41 - browser store degrades without IndexedDB and keeps values for the visit
+  ---
+  duration_ms: 1.376679
+  type: 'test'
+  ...
+# Subtest: case numbers keep unit-one definitions everywhere
+ok 42 - case numbers keep unit-one definitions everywhere
+  ---
+  duration_ms: 3.907889
+  type: 'test'
+  ...
+# Subtest: the published course is valid
+ok 43 - the published course is valid
+  ---
+  duration_ms: 18.467709
+  type: 'test'
+  ...
+# Subtest: mistakes are rejected with their location
+ok 44 - mistakes are rejected with their location
+  ---
+  duration_ms: 69.72412
+  type: 'test'
+  ...
+# Subtest: block types for later tickets are accepted in units that are not open
+ok 45 - block types for later tickets are accepted in units that are not open
+  ---
+  duration_ms: 3.760791
+  type: 'test'
+  ...
+# Subtest: a missing English text shows the marked Chinese original
+ok 46 - a missing English text shows the marked Chinese original
+  ---
+  duration_ms: 4.118582
+  type: 'test'
+  ...
+# Subtest: each language stands alone and nothing is untranslated
+ok 47 - each language stands alone and nothing is untranslated
+  ---
+  duration_ms: 3.23077
+  type: 'test'
+  ...
+# Subtest: both languages use the same glossary terms
+ok 48 - both languages use the same glossary terms
+  ---
+  duration_ms: 2.504986
+  type: 'test'
+  ...
+# Subtest: case figures and review status stay as decided in SPEC §5.4
+ok 49 - case figures and review status stay as decided in SPEC §5.4
+  ---
+  duration_ms: 1.633961
+  type: 'test'
+  ...
+# Subtest: every option has its own feedback
+ok 50 - every option has its own feedback
+  ---
+  duration_ms: 1.425017
+  type: 'test'
+  ...
+# Subtest: unit 2 teaches the three stages, and its tutor never gives the answer away
+ok 51 - unit 2 teaches the three stages, and its tutor never gives the answer away
+  ---
+  duration_ms: 2.218901
+  type: 'test'
+  ...
+# Subtest: open access is on by default and only 0/false switch it off
+ok 52 - open access is on by default and only 0/false switch it off
+  ---
+  duration_ms: 1.343686
+  type: 'test'
+  ...
+# Subtest: open: position and finished are kept without any answers
+ok 53 - open: position and finished are kept without any answers
+  ---
+  duration_ms: 1.221999
+  type: 'test'
+  ...
+# Subtest: closed: gating still clamps to the first unanswered step
+ok 54 - closed: gating still clamps to the first unanswered step
+  ---
+  duration_ms: 0.427455
+  type: 'test'
+  ...
+# Subtest: open: answers are still recorded and validated
+ok 55 - open: answers are still recorded and validated
+  ---
+  duration_ms: 0.268877
+  type: 'test'
+  ...
+# Subtest: open: no step in either course blocks next/finish when unanswered
+ok 56 - open: no step in either course blocks next/finish when unanswered
+  ---
+  duration_ms: 27.763153
+  type: 'test'
+  ...
+# Subtest: flag parsing tolerates case and surrounding spaces
+ok 57 - flag parsing tolerates case and surrounding spaces
+  ---
+  duration_ms: 0.212358
+  type: 'test'
+  ...
+# Subtest: saved progress comes back unchanged
+ok 58 - saved progress comes back unchanged
+  ---
+  duration_ms: 5.302032
+  type: 'test'
+  ...
+# Subtest: missing or damaged data starts from the beginning
+ok 59 - missing or damaged data starts from the beginning
+  ---
+  duration_ms: 0.428502
+  type: 'test'
+  ...
+# Subtest: unanswered questions cannot be skipped by editing saved data
+ok 60 - unanswered questions cannot be skipped by editing saved data
+  ---
+  duration_ms: 0.457887
+  type: 'test'
+  ...
+# Subtest: options that no longer exist are dropped
+ok 61 - options that no longer exist are dropped
+  ---
+  duration_ms: 0.259726
+  type: 'test'
+  ...
+# Subtest: a check question gives hints before the answer, and cannot be left unanswered
+ok 62 - a check question gives hints before the answer, and cannot be left unanswered
+  ---
+  duration_ms: 2.090445
+  type: 'test'
+  ...
+# Subtest: concepts are counted when answered, not when the explanation was opened
+ok 63 - concepts are counted when answered, not when the explanation was opened
+  ---
+  duration_ms: 1.013518
+  type: 'test'
+  ...
+# Subtest: answers survive a reload, and edited data cannot pass a question
+ok 64 - answers survive a reload, and edited data cannot pass a question
+  ---
+  duration_ms: 1.724892
+  type: 'test'
+  ...
+# Subtest: days are counted on the Taipei calendar, from the first day to the last
+ok 65 - days are counted on the Taipei calendar, from the first day to the last
+  ---
+  duration_ms: 54.794703
+  type: 'test'
+  ...
+# Subtest: four subjects, each with one marked error and a full teacher's version in both languages
+ok 66 - four subjects, each with one marked error and a full teacher's version in both languages
+  ---
+  duration_ms: 2.379771
+  type: 'test'
+  ...
+# Subtest: the student version does not give the error away
+ok 67 - the student version does not give the error away
+  ---
+  duration_ms: 1.201902
+  type: 'test'
+  ...
+# Subtest: joining twice keeps one private record and what was written
+ok 68 - joining twice keeps one private record and what was written
+  ---
+  duration_ms: 5.146781
+  type: 'test'
+  ...
+# Subtest: an incomplete report cannot be handed in
+ok 69 - an incomplete report cannot be handed in
+  ---
+  duration_ms: 1.130791
+  type: 'test'
+  ...
+# Subtest: counts must be possible
+ok 70 - counts must be possible
+  ---
+  duration_ms: 1.223829
+  type: 'test'
+  ...
+# Subtest: a report is a snapshot of its level, and later edits are noticed
+ok 71 - a report is a snapshot of its level, and later edits are noticed
+  ---
+  duration_ms: 0.89524
+  type: 'test'
+  ...
+# Subtest: records survive a reload; older data and damaged data are handled
+ok 72 - records survive a reload; older data and damaged data are handled
+  ---
+  duration_ms: 7.403196
+  type: 'test'
+  ...
+# Subtest: one answered question is enough, the rest may stay blank
+ok 73 - one answered question is enough, the rest may stay blank
+  ---
+  duration_ms: 1.731781
+  type: 'test'
+  ...
+# Subtest: all three questions blank is refused
+ok 74 - all three questions blank is refused
+  ---
+  duration_ms: 1.473663
+  type: 'test'
+  ...
+# Subtest: fields over their length limit are refused
+ok 75 - fields over their length limit are refused
+  ---
+  duration_ms: 0.285126
+  type: 'test'
+  ...
+# Subtest: non-string fields and non-object bodies are refused
+ok 76 - non-string fields and non-object bodies are refused
+  ---
+  duration_ms: 0.337751
+  type: 'test'
+  ...
+# Subtest: values are trimmed and locale only accepts en or zh
+ok 77 - values are trimmed and locale only accepts en or zh
+  ---
+  duration_ms: 0.335733
+  type: 'test'
+  ...
+# Subtest: catalog registers backward-design without displacing the micro-course
+ok 78 - catalog registers backward-design without displacing the micro-course
+  ---
+  duration_ms: 3.170368
+  type: 'test'
+  ...
+# Subtest: nothing started: M0-M8 all not-started, next is M0, no works written
+ok 79 - nothing started: M0-M8 all not-started, next is M0, no works written
+  ---
+  duration_ms: 0.82223
+  type: 'test'
+  ...
+# Subtest: finishing M0 is reflected at once: done count, next module, capstone work
+ok 80 - finishing M0 is reflected at once: done count, next module, capstone work
+  ---
+  duration_ms: 0.404488
+  type: 'test'
+  ...
+# Subtest: a module with writing but not finished shows as started with its step
+ok 81 - a module with writing but not finished shows as started with its step
+  ---
+  duration_ms: 0.475604
+  type: 'test'
+  ...
+# Subtest: all nine done: no next module
+ok 82 - all nine done: no next module
+  ---
+  duration_ms: 0.378746
+  type: 'test'
+  ...
+# Subtest: a finished handback matches the schema and leaves out every other field
+ok 83 - a finished handback matches the schema and leaves out every other field
+  ---
+  duration_ms: 7.709778
+  type: 'test'
+  ...
+# Subtest: unfinished parts stay empty
+ok 84 - unfinished parts stay empty
+  ---
+  duration_ms: 0.761937
+  type: 'test'
+  ...
+# Subtest: extra, missing or wrong values are refused, in step with a full JSON Schema validator
+ok 85 - extra, missing or wrong values are refused, in step with a full JSON Schema validator
+  ---
+  duration_ms: 51.8727
+  type: 'test'
+  ...
+# Subtest: messages from another origin, another window or another format are ignored
+ok 86 - messages from another origin, another window or another format are ignored
+  ---
+  duration_ms: 0.72183
+  type: 'test'
+  ...
+# Subtest: a story shows only in a language whose text is approved; an unapproved text stops the build
+ok 87 - a story shows only in a language whose text is approved; an unapproved text stops the build
+  ---
+  duration_ms: 6.912069
+  type: 'test'
+  ...
+# Subtest: missing and blank translations show the marked source text
+ok 88 - missing and blank translations show the marked source text
+  ---
+  duration_ms: 3.387981
+  type: 'test'
+  ...
+# Subtest: non-string values pass through fallback unchanged
+ok 89 - non-string values pass through fallback unchanged
+  ---
+  duration_ms: 0.473952
+  type: 'test'
+  ...
+# Subtest: switching language stays on the same page
+ok 90 - switching language stays on the same page
+  ---
+  duration_ms: 0.410043
+  type: 'test'
+  ...
+# Subtest: Chinese text contains no English beyond proper names
+ok 91 - Chinese text contains no English beyond proper names
+  ---
+  duration_ms: 3.530397
+  type: 'test'
+  ...
+# Subtest: course Chinese may carry English teaching examples, never placeholders
+ok 92 - course Chinese may carry English teaching examples, never placeholders
+  ---
+  duration_ms: 48.055089
+  type: 'test'
+  ...
+# Subtest: English text contains no Chinese
+ok 93 - English text contains no Chinese
+  ---
+  duration_ms: 1.135514
+  type: 'test'
+  ...
+# Subtest: every Chinese string has an English translation
+ok 94 - every Chinese string has an English translation
+  ---
+  duration_ms: 2.941879
+  type: 'test'
+  ...
+# Subtest: a new teacher starts at unit 1, with nothing to resume
+ok 95 - a new teacher starts at unit 1, with nothing to resume
+  ---
+  duration_ms: 4.542631
+  type: 'test'
+  ...
+# Subtest: resuming goes back to what was touched last
+ok 96 - resuming goes back to what was touched last
+  ---
+  duration_ms: 1.375795
+  type: 'test'
+  ...
+# Subtest: reports wait until handed in, and only count once they are due
+ok 97 - reports wait until handed in, and only count once they are due
+  ---
+  duration_ms: 1.54714
+  type: 'test'
+  ...
+# Subtest: suggestions follow the order: reports, reflection, left behind, unfinished
+ok 98 - suggestions follow the order: reports, reflection, left behind, unfinished
+  ---
+  duration_ms: 1.372662
+  type: 'test'
+  ...
+# Subtest: work left for a week is brought up first, and one day less is not
+ok 99 - work left for a week is brought up first, and one day less is not
+  ---
+  duration_ms: 0.800917
+  type: 'test'
+  ...
+# Subtest: unit 2 is left out until it opens, and then counted without undoing finished records
+ok 100 - unit 2 is left out until it opens, and then counted without undoing finished records
+  ---
+  duration_ms: 1.298304
+  type: 'test'
+  ...
+# Subtest: looking back at unit 1 does not take away what was finished
+ok 101 - looking back at unit 1 does not take away what was finished
+  ---
+  duration_ms: 0.442095
+  type: 'test'
+  ...
+# Subtest: the five kinds of progress match the records
+ok 102 - the five kinds of progress match the records
+  ---
+  duration_ms: 0.670208
+  type: 'test'
+  ...
+# Subtest: when a unit was last touched survives a reload, and a broken time is dropped
+ok 103 - when a unit was last touched survives a reload, and a broken time is dropped
+  ---
+  duration_ms: 4.005935
+  type: 'test'
+  ...
+# Subtest: the page has no total score or ranking
+ok 104 - the page has no total score or ranking
+  ---
+  duration_ms: 1.010825
+  type: 'test'
+  ...
+# Subtest: a teacher from the micro-course is asked for a day, not held back by unit 2
+ok 105 - a teacher from the micro-course is asked for a day, not held back by unit 2
+  ---
+  duration_ms: 1.372135
+  type: 'test'
+  ...
+# Subtest: every combination of answers gives two or three complete, different hypotheses
+ok 106 - every combination of answers gives two or three complete, different hypotheses
+  ---
+  duration_ms: 16.635207
+  type: 'test'
+  ...
+# Subtest: Chinese options contain no English, and every text is translated
+ok 107 - Chinese options contain no English, and every text is translated
+  ---
+  duration_ms: 0.880501
+  type: 'test'
+  ...
+# Subtest: supports and against only name options that exist
+ok 108 - supports and against only name options that exist
+  ---
+  duration_ms: 1.373916
+  type: 'test'
+  ...
+# Subtest: different situations share no hypothesis and no worksheet draft
+ok 109 - different situations share no hypothesis and no worksheet draft
+  ---
+  duration_ms: 3.254345
+  type: 'test'
+  ...
+# Subtest: later answers change the order, the support and what speaks against it
+ok 110 - later answers change the order, the support and what speaks against it
+  ---
+  duration_ms: 0.735703
+  type: 'test'
+  ...
+# Subtest: the topic is copied as typed into the drafts, never into the hypotheses
+ok 111 - the topic is copied as typed into the drafts, never into the hypotheses
+  ---
+  duration_ms: 0.408716
+  type: 'test'
+  ...
+# Subtest: an unknown situation gives no hypotheses
+ok 112 - an unknown situation gives no hypotheses
+  ---
+  duration_ms: 0.3167
+  type: 'test'
+  ...
+# Subtest: a confirmed option is saved with its own worksheet drafts, labelled scripted
+ok 113 - a confirmed option is saved with its own worksheet drafts, labelled scripted
+  ---
+  duration_ms: 5.92861
+  type: 'test'
+  ...
+# Subtest: an AI hypothesis keeps the teacher's words, and drafts only the missing evidence
+ok 114 - an AI hypothesis keeps the teacher's words, and drafts only the missing evidence
+  ---
+  duration_ms: 1.829165
+  type: 'test'
+  ...
+# Subtest: consent copy names the actual provider: Workers AI Llama 3.3, never Ollama
+ok 115 - consent copy names the actual provider: Workers AI Llama 3.3, never Ollama
+  ---
+  duration_ms: 0.783148
+  type: 'test'
+  ...
+# Subtest: diagnosticSource is far smaller than M0 and yields the same diagnostic
+ok 116 - diagnosticSource is far smaller than M0 and yields the same diagnostic
+  ---
+  duration_ms: 9.082136
+  type: 'test'
+  ...
+# Subtest: progressMark reads started/finished from saved progress alone
+ok 117 - progressMark reads started/finished from saved progress alone
+  ---
+  duration_ms: 0.68301
+  type: 'test'
+  ...
+# Subtest: storedProgress keeps writing for the capstone and drops junk shapes
+ok 118 - storedProgress keeps writing for the capstone and drops junk shapes
+  ---
+  duration_ms: 0.32483
+  type: 'test'
+  ...
+# Subtest: playerMessages carries every player key and nothing else
+ok 119 - playerMessages carries every player key and nothing else
+  ---
+  duration_ms: 0.510346
+  type: 'test'
+  ...
+# Subtest: analysisSource yields the same M1 report as the full unit
+ok 120 - analysisSource yields the same M1 report as the full unit
+  ---
+  duration_ms: 1.915275
+  type: 'test'
+  ...
+# Subtest: mergeProgress keeps answers for sections not loaded yet
+ok 121 - mergeProgress keeps answers for sections not loaded yet
+  ---
+  duration_ms: 0.441974
+  type: 'test'
+  ...
+# Subtest: nested pages still mark their top-level area
+ok 122 - nested pages still mark their top-level area
+  ---
+  duration_ms: 1.623533
+  type: 'test'
+  ...
+# Subtest: breadcrumbs name levels, not raw ids, and mark the current page
+ok 123 - breadcrumbs name levels, not raw ids, and mark the current page
+  ---
+  duration_ms: 1.337309
+  type: 'test'
+  ...
+# Subtest: every breadcrumb href on every route resolves to a real page (crawl)
+ok 124 - every breadcrumb href on every route resolves to a real page (crawl)
+  ---
+  duration_ms: 11.229207
+  type: 'test'
+  ...
+# Subtest: guidance state is separate and survives bad data
+ok 125 - guidance state is separate and survives bad data
+  ---
+  duration_ms: 0.627191
+  type: 'test'
+  ...
+# Subtest: spotlight tour auto-starts once and tracks separately from welcome
+ok 126 - spotlight tour auto-starts once and tracks separately from welcome
+  ---
+  duration_ms: 0.426496
+  type: 'test'
+  ...
+# Subtest: welcome tasks only point at real destinations
+ok 127 - welcome tasks only point at real destinations
+  ---
+  duration_ms: 0.691398
+  type: 'test'
+  ...
+# Subtest: a record comes back unchanged after storing
+ok 128 - a record comes back unchanged after storing
+  ---
+  duration_ms: 3.85959
+  type: 'test'
+  ...
+# Subtest: the example fills untouched fields, but never the teacher's own step and prediction
+ok 129 - the example fills untouched fields, but never the teacher's own step and prediction
+  ---
+  duration_ms: 0.351911
+  type: 'test'
+  ...
+# Subtest: switching the example keeps what the teacher wrote, and a cleared field stays empty
+ok 130 - switching the example keeps what the teacher wrote, and a cleared field stays empty
+  ---
+  duration_ms: 2.273706
+  type: 'test'
+  ...
+# Subtest: text prepared from the difficulty is used, and is not counted as the teacher's
+ok 131 - text prepared from the difficulty is used, and is not counted as the teacher's
+  ---
+  duration_ms: 0.321586
+  type: 'test'
+  ...
+# Subtest: a plan cannot be done without the small step or the prediction
+ok 132 - a plan cannot be done without the small step or the prediction
+  ---
+  duration_ms: 0.64413
+  type: 'test'
+  ...
+# Subtest: editing stored data cannot mark an unfinished plan as done
+ok 133 - editing stored data cannot mark an unfinished plan as done
+  ---
+  duration_ms: 0.551772
+  type: 'test'
+  ...
+# Subtest: changes after saving are noticed, and the saved plan stays as it was
+ok 134 - changes after saving are noticed, and the saved plan stays as it was
+  ---
+  duration_ms: 0.392301
+  type: 'test'
+  ...
+# Subtest: a new record keeps earlier ones, and removing one leaves the rest
+ok 135 - a new record keeps earlier ones, and removing one leaves the rest
+  ---
+  duration_ms: 0.343815
+  type: 'test'
+  ...
+# Subtest: damaged data gives an empty portfolio, and one bad record does not lose the others
+ok 136 - damaged data gives an empty portfolio, and one bad record does not lose the others
+  ---
+  duration_ms: 0.834918
+  type: 'test'
+  ...
+# Subtest: the course walks through every state in order
+ok 137 - the course walks through every state in order
+  ---
+  duration_ms: 2.599209
+  type: 'test'
+  ...
+# Subtest: steps cannot be skipped
+ok 138 - steps cannot be skipped
+  ---
+  duration_ms: 0.680579
+  type: 'test'
+  ...
+# Subtest: an incomplete or impossible report is refused, and says why
+ok 139 - an incomplete or impossible report is refused, and says why
+  ---
+  duration_ms: 1.024845
+  type: 'test'
+  ...
+# Subtest: opening unit 2 later counts for new work, and does not undo what is done
+ok 140 - opening unit 2 later counts for new work, and does not undo what is done
+  ---
+  duration_ms: 0.473019
+  type: 'test'
+  ...
+# Subtest: the content is dated when the last unit was finished, not when it was noticed
+ok 141 - the content is dated when the last unit was finished, not when it was noticed
+  ---
+  duration_ms: 0.387435
+  type: 'test'
+  ...
+# Subtest: everything survives a reload, and records from step 1 still open
+ok 142 - everything survives a reload, and records from step 1 still open
+  ---
+  duration_ms: 2.493247
+  type: 'test'
+  ...
+# Subtest: editing stored data cannot skip a step
+ok 143 - editing stored data cannot skip a step
+  ---
+  duration_ms: 1.5733
+  type: 'test'
+  ...
+# Subtest: after the report the plan and the prediction stay as they were
+ok 144 - after the report the plan and the prediction stay as they were
+  ---
+  duration_ms: 0.455404
+  type: 'test'
+  ...
+# Subtest: changes after handing in are noticed, and the next try starts from the reflection
+ok 145 - changes after handing in are noticed, and the next try starts from the reflection
+  ---
+  duration_ms: 0.802061
+  type: 'test'
+  ...
+# Subtest: the timeline shows each step at its own time, with experiments in between
+ok 146 - the timeline shows each step at its own time, with experiments in between
+  ---
+  duration_ms: 2.303245
+  type: 'test'
+  ...
+# Subtest: only real days count
+ok 147 - only real days count
+  ---
+  duration_ms: 1.486609
+  type: 'test'
+  ...
+# Subtest: a plan saved before the units were done is noted once they are, so a later unit does not reopen it
+ok 148 - a plan saved before the units were done is noted once they are, so a later unit does not reopen it
+  ---
+  duration_ms: 0.412769
+  type: 'test'
+  ...
+# Subtest: a teacher from the micro-course needs its one unit; from the course page, every open unit
+ok 149 - a teacher from the micro-course needs its one unit; from the course page, every open unit
+  ---
+  duration_ms: 0.510256
+  type: 'test'
+  ...
+# Subtest: calm preferences parse safely
+ok 150 - calm preferences parse safely
+  ---
+  duration_ms: 3.756284
+  type: 'test'
+  ...
+# Subtest: minutes left shrinks as steps finish
+ok 151 - minutes left shrinks as steps finish
+  ---
+  duration_ms: 0.348989
+  type: 'test'
+  ...
+# Subtest: every -pkg-…-answer text block has a same-step -judge reflection
+ok 152 - every -pkg-…-answer text block has a same-step -judge reflection
+  ---
+  duration_ms: 2.062166
+  type: 'test'
+  ...
+# Subtest: reference answers are matched by the -pkg-…-answer id shape only
+ok 153 - reference answers are matched by the -pkg-…-answer id shape only
+  ---
+  duration_ms: 0.318033
+  type: 'test'
+  ...
+# Subtest: locked until the judge reflection is written; open access may open by hand
+ok 154 - locked until the judge reflection is written; open access may open by hand
+  ---
+  duration_ms: 0.209971
+  type: 'test'
+  ...
+# Subtest: collapsed or locked content is not rendered, so screen readers cannot read it
+ok 155 - collapsed or locked content is not rendered, so screen readers cannot read it
+  ---
+  duration_ms: 0.466476
+  type: 'test'
+  ...
+# Subtest: the toggle is a real button exposing its expanded state
+ok 156 - the toggle is a real button exposing its expanded state
+  ---
+  duration_ms: 0.286822
+  type: 'test'
+  ...
+# Subtest: both examples line up in both languages
+ok 157 - both examples line up in both languages
+  ---
+  duration_ms: 11.020058
+  type: 'test'
+  ...
+# Subtest: a blank worksheet is not criticised
+ok 158 - a blank worksheet is not criticised
+  ---
+  duration_ms: 0.538168
+  type: 'test'
+  ...
+# Subtest: misalignments are found in Chinese
+ok 159 - misalignments are found in Chinese
+  ---
+  duration_ms: 1.209138
+  type: 'test'
+  ...
+# Subtest: misalignments are found in English
+ok 160 - misalignments are found in English
+  ---
+  duration_ms: 0.611695
+  type: 'test'
+  ...
+# Subtest: reasonable wording is not flagged
+ok 161 - reasonable wording is not flagged
+  ---
+  duration_ms: 0.305611
+  type: 'test'
+  ...
+# Subtest: changing the topic while keeping the example's text is flagged once
+ok 162 - changing the topic while keeping the example's text is flagged once
+  ---
+  duration_ms: 1.088401
+  type: 'test'
+  ...
+# Subtest: the plan file has every field, says what is not the teacher's, and keeps line breaks
+ok 163 - the plan file has every field, says what is not the teacher's, and keeps line breaks
+  ---
+  duration_ms: 2.487369
+  type: 'test'
+  ...
+# Subtest: the portfolio files hold every record and the course progress
+ok 164 - the portfolio files hold every record and the course progress
+  ---
+  duration_ms: 1.868785
+  type: 'test'
+  ...
+# Subtest: a returning teacher is asked about the right thing
+ok 165 - a returning teacher is asked about the right thing
+  ---
+  duration_ms: 1.43331
+  type: 'test'
+  ...
+# Subtest: required blanks are listed, never a false pass (FIX-16)
+ok 166 - required blanks are listed, never a false pass (FIX-16)
+  ---
+  duration_ms: 0.676447
+  type: 'test'
+  ...
+1..166
+# tests 166
+# suites 0
+# pass 166
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3177.545988
+EXIT=0

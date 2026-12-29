@@ -1,0 +1,56 @@
+agy：本機瀏覽器與 HTTP 實測走查紀錄（2026-12-29，對照隔離建置伺服器 http://127.0.0.1:3123，原始碼 main 31c8ca4）
+
+## 1. FIX-19 完成 M0 前後對照
+- 完成 M0 前 `/zh/pathway`（HTTP 200）：
+  - 頂部「接著上次」：`這個瀏覽器裡還沒有您的紀錄。從第一堂課開始就好。`（按鈕 `開始第一堂課` → `/zh/courses/teaching-present-perfect`）。
+  - `.btn-primary` 數量：2（`開始第一堂課`、`開始第一個模組`）。
+  - 旗艦課區塊（`逆向設計旗艦課`）：`已完成 0／9 個模組，期末作品已寫下 0／10 件。`，M0–M8 皆為 `尚未開始`。
+- 完成 M0 前 `/zh/portfolio`（HTTP 200）：
+  - 空狀態：`這個瀏覽器裡還沒有您的紀錄。上完一堂課、寫下預測，或參加共同實驗之後，就會出現在這裡。換過裝置或瀏覽器，或清除過瀏覽資料，之前的紀錄不會跟過來。`
+- 於 `/zh/academy/backward-design/m0` 第 5 節 `#s05`（`0.5 建立個人診斷檔案`）：
+  - 在 `textarea#block-m0-original-plan` 寫入 `驗收測試M0原案內容`，點擊「完成這個單元」，頁面切換至「您完成了這個單元」。
+- 完成 M0 後 `/zh/pathway`（HTTP 200）：
+  - M0 即時顯示 `已完成 · 已寫下 1 處`。
+  - 摘要即時更新為 `已完成 1／9 個模組，期末作品已寫下 1／10 件。`。
+  - 下一步連結：`接著上「模組 M1：重新思考教學設計的起點」`（`/zh/academy/backward-design/m1`）。
+  - 頂部「接著上次」仍顯示 `這個瀏覽器裡還沒有您的紀錄。從第一堂課開始就好。`（未反映旗艦課進度）。
+- 完成 M0 後 `/zh/portfolio`（HTTP 200）：
+  - 出現 `逆向設計旗艦課` 區塊：`已完成 1／9 個模組，期末作品已寫下 1／10 件。完成任一模組，這裡會即時更新。`
+  - 模組進度列：`模組 M0：您的教學真的有效嗎？ 已完成`。
+  - 期末作品（十件）：`1 原案及問題分析` 標示 `草稿（已寫下，待您複核）`，內容顯示 `驗收測試M0原案內容`。
+
+## 2. FIX-19 M8 → practice 試教回報走查
+- 於 `/zh/academy/backward-design/m8` 跳至第 8 節 `#s88`（`8.8 跨單元遷移與四週追蹤`）並點擊「完成這個單元」。
+- 完課畫面出現區塊 `帶進教室試，再回來寫回報` 與按鈕 `去試教回報頁`（連結 `/zh/courses/teaching-present-perfect/practice`）。
+- 開啟 `/zh/courses/teaching-present-perfect/practice`（HTTP 200）：
+  - 標題：`帶進教室，再回來看`。
+  - 顯示阻擋區塊 `#blocked-title`：`還差一點，才能選日期`。
+  - 列出兩項阻擋項目：
+    1. `先上完「為什麼教了卻不會用？」。`（`/zh/courses/teaching-present-perfect/unit-1`）
+    2. `先完成教案，寫下一小步和預測。`（`/zh/courses/teaching-present-perfect/unit-3`）
+  - 結論：純旗艦課完成 M8（含 M0）之學員無法排定試教日期或填寫試教回報。
+
+## 3. FIX-19 / FIX-18 英文頁全形標點檢查
+- `/en/pathway`：實測頁面文字含 10 處全形冒號 `：`（`Continue with “Module M1：Rethinking where design begins”` 與 M0–M8 列表 `Module M0：...` ～ `Module M8：...`）。
+- `/en/academy/backward-design/m0`：實測頁面文字含 2 處全形冒號 `：`（`<h1>Module M0：Is your teaching actually working?</h1>` 與 `Next: Module M1：Rethinking where design begins`），且步驟按鈕 `aria-label` 含全形括號 `（Done）`。
+
+## 4. FIX-20 頁首備份還原走查
+- 於 `/zh/pathway`：
+  - 第 1 次點擊：頁首「備份」按鈕 → 展開面板，顯示「匯出全部備份」、「還原備份」與隱私說明文字。
+  - 第 2 次點擊：「匯出全部備份」→ 下載 `oew-backup-2026-12-29.json`（672 bytes）。
+  - 檢查下載內容：
+    - `kind`: `"oew-site-backup"`
+    - `version`: `1`
+    - `contentVersion`: `"2026-12-29"`
+    - `exportedAt`: `"2026-12-29T09:03:20.708Z"`
+    - `records`: 含 `oew:progress:v1:backward-design:m0`（內含 `"m0-original-plan":"驗收測試M0原案內容"`）與 `oew:progress:v1:backward-design:m8`。
+- 衝突還原（瀏覽器上傳檔案觸發 `window.confirm`）：
+  - 受限於遠端瀏覽器沙盒不開放檔案上傳（`browser_sandbox/uploads` 不可用），無法在此沙盒內操作檔案上傳對話框；衝突邏輯已於程式碼（`lib/backup.ts`、`components/BackupMenu.tsx`）與單元測試（`tests/backup.test.ts` 6/6 PASS）獨立核對，真瀏覽器衝突對話框互動標記為「待真機補驗」。
+
+## 5. FIX-21 按需載入與 HTTP 實測
+- HTTP 實測（對 `http://127.0.0.1:3123`）：
+  - `GET /zh/academy/backward-design/m1` → HTTP 200，43,815 bytes；首節標題在 HTML 內（`true`），第 4 節正文片段 `"三階段是後續模組的知識地圖。第一階段確認"` 不在 HTML 內（`false`）。
+  - `GET /course-units/backward-design/m1/zh` → HTTP 200，45,683 bytes，`Cache-Control: public, max-age=3600, stale-while-revalidate=86400`，回傳完整 6 節 JSON。
+  - `GET /course-units/backward-design/m99/zh` → HTTP 404。
+- 瀏覽器實測 `/zh/academy/backward-design/m1`：依序點選 1.1～1.6（`#s12`～`#s16`）共 6 節皆正常載入渲染（各節字數 1,206 / 1,591 / 1,904 / 2,898 / 1,244 / 2,071）。
+- 限制說明：此瀏覽器沙盒未開放 `performance.getEntriesByType('resource')` 與 4G 網路節流擷取，因此「4G 模擬單節載入 <1.5 秒」尚缺真實節流實測數據。

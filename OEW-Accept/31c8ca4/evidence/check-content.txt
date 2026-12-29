@@ -1,0 +1,6 @@
+npm notice run open-educator-web@0.1.0 check:content
+npm notice run node scripts/check-content.ts
+content/courses/backward-design.json is valid
+content/courses/teaching-present-perfect.json is valid
+content/stories.json is valid
+EXIT=0

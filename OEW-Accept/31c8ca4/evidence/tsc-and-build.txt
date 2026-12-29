@@ -1,0 +1,115 @@
+=== npx tsc --noEmit ===
+npm notice run open-educator-web@0.1.0 npx
+npm notice run 'tsc' --noEmit
+tests/bd-dedup.test.ts(38,43): error TS18048: 'obj.body' is possibly 'undefined'.
+tests/bd-dedup.test.ts(39,43): error TS18048: 'obj.body' is possibly 'undefined'.
+tests/bd-dedup.test.ts(39,43): error TS18048: 'obj.body.en' is possibly 'undefined'.
+tests/bd-dedup.test.ts(73,20): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+tests/bd-dedup.test.ts(74,20): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+TSC_EXIT=1
+
+=== npm run build (unmodified main 31c8ca4) ===
+npm notice run open-educator-web@0.1.0 build
+npm notice run npm run check:content && npm run build:agent && next build
+npm notice run open-educator-web@0.1.0 check:content
+npm notice run node scripts/check-content.ts
+content/courses/backward-design.json is valid
+content/courses/teaching-present-perfect.json is valid
+content/stories.json is valid
+npm notice run open-educator-web@0.1.0 build:agent
+npm notice run node agent/build.mjs
+Network: oew_micro_course
+Front agent: growth_companion
+Agents: 3
+Toolbox agents for website actions: 1, 1 of them added by this build for names agents list
+  - growth_companion: 795 instruction chars (+0 CRUSE context added by the runtime); tools: [challenge_diagnoser, learning_tutor, website_open_unit]
+  - challenge_diagnoser: 556 instruction chars (+0 CRUSE context added by the runtime); tools: []
+  - learning_tutor: 713 instruction chars (+0 CRUSE context added by the runtime); tools: []
+  - website_open_unit: toolbox agent for the website action open_unit (added)
+Website tools: each agent gets only the toolbox agents in its tools. On this site's page, it gets those the page registers as local-only. Called from another site, it gets none, because no bridge shares actions.
+Bridge: bridge/action-bridge.html (shares no actions)
+WARNING: No "cruse" block. The render_cruse tool and generative UI context will be off.
+OK: wrote these files:
+  - /home/antigravity/weiwei-alvin/Open-Educator-Web-2.0/public/oew_micro_course.network.json
+  - /home/antigravity/weiwei-alvin/Open-Educator-Web-2.0/public/agent-mcp.json
+  - /home/antigravity/weiwei-alvin/Open-Educator-Web-2.0/public/.well-known/nsdeploy.json
+  - /home/antigravity/weiwei-alvin/Open-Educator-Web-2.0/public/.well-known/nsdeploy-agent.json
+  - /home/antigravity/weiwei-alvin/Open-Educator-Web-2.0/public/bridge/action-bridge.html
+  - /home/antigravity/weiwei-alvin/Open-Educator-Web-2.0/public/bridge/agent-manifest.json
+Network: oew_micro_course
+Front agent: growth_companion
+Agents: 3
+Toolbox agents for website actions: 1, 1 of them added by this build for names agents list
+  - growth_companion: 795 instruction chars (+0 CRUSE context added by the runtime); tools: [challenge_diagnoser, learning_tutor, website_open_unit]
+  - challenge_diagnoser: 556 instruction chars (+0 CRUSE context added by the runtime); tools: []
+  - learning_tutor: 713 instruction chars (+0 CRUSE context added by the runtime); tools: []
+  - website_open_unit: toolbox agent for the website action open_unit (added)
+Website tools: each agent gets only the toolbox agents in its tools. On this site's page, it gets those the page registers as local-only. Called from another site, it gets none, because no bridge shares actions.
+Bridge: bridge/action-bridge.html (shares no actions)
+WARNING: No "cruse" block. The render_cruse tool and generative UI context will be off.
+OK: these files are up to date:
+  - /home/antigravity/weiwei-alvin/Open-Educator-Web-2.0/public/oew_micro_course.network.json
+  - /home/antigravity/weiwei-alvin/Open-Educator-Web-2.0/public/agent-mcp.json
+  - /home/antigravity/weiwei-alvin/Open-Educator-Web-2.0/public/.well-known/nsdeploy.json
+  - /home/antigravity/weiwei-alvin/Open-Educator-Web-2.0/public/.well-known/nsdeploy-agent.json
+  - /home/antigravity/weiwei-alvin/Open-Educator-Web-2.0/public/bridge/action-bridge.html
+  - /home/antigravity/weiwei-alvin/Open-Educator-Web-2.0/public/bridge/agent-manifest.json
+
+Network: teacher_ai
+Front agent: teacher_ai
+Agents: 1
+Toolbox agents for website actions: 1, 1 of them added by this build for names agents list
+  - teacher_ai: 989 instruction chars (+0 CRUSE context added by the runtime); tools: [http://localhost:3000/invite/oew_micro_course, website_open_oew_page]
+  - website_open_oew_page: toolbox agent for the website action open_oew_page (added)
+Website tools: each agent gets only the toolbox agents in its tools. On this site's page, it gets those the page registers as local-only. Called from another site, it gets none, because no bridge shares actions.
+Bridge: bridge/action-bridge.html (shares no actions)
+Partner tools: invite_oew_micro_course -> http://localhost:3000/invite/oew_micro_course ("Open Educator Web")
+  Before hosting: http://localhost:3000/invite/oew_micro_course works only on this machine. Put the partner's https network URL in tools and link_labels, and its origin in allowed_peers, then build again. The tool name comes from the URL's path, so change the "How to work" line if the build then warns about it.
+WARNING: No "cruse" block. The render_cruse tool and generative UI context will be off.
+OK: wrote these files:
+  - /home/antigravity/weiwei-alvin/Open-Educator-Web-2.0/dist/demo-caller/teacher_ai.network.json
+  - /home/antigravity/weiwei-alvin/Open-Educator-Web-2.0/dist/demo-caller/agent-mcp.json
+  - /home/antigravity/weiwei-alvin/Open-Educator-Web-2.0/dist/demo-caller/.well-known/nsdeploy.json
+  - /home/antigravity/weiwei-alvin/Open-Educator-Web-2.0/dist/demo-caller/.well-known/nsdeploy-agent.json
+  - /home/antigravity/weiwei-alvin/Open-Educator-Web-2.0/dist/demo-caller/bridge/action-bridge.html
+  - /home/antigravity/weiwei-alvin/Open-Educator-Web-2.0/dist/demo-caller/bridge/agent-manifest.json
+Network: teacher_ai
+Front agent: teacher_ai
+Agents: 1
+Toolbox agents for website actions: 1, 1 of them added by this build for names agents list
+  - teacher_ai: 989 instruction chars (+0 CRUSE context added by the runtime); tools: [http://localhost:3000/invite/oew_micro_course, website_open_oew_page]
+  - website_open_oew_page: toolbox agent for the website action open_oew_page (added)
+Website tools: each agent gets only the toolbox agents in its tools. On this site's page, it gets those the page registers as local-only. Called from another site, it gets none, because no bridge shares actions.
+Bridge: bridge/action-bridge.html (shares no actions)
+Partner tools: invite_oew_micro_course -> http://localhost:3000/invite/oew_micro_course ("Open Educator Web")
+  Before hosting: http://localhost:3000/invite/oew_micro_course works only on this machine. Put the partner's https network URL in tools and link_labels, and its origin in allowed_peers, then build again. The tool name comes from the URL's path, so change the "How to work" line if the build then warns about it.
+WARNING: No "cruse" block. The render_cruse tool and generative UI context will be off.
+OK: these files are up to date:
+  - /home/antigravity/weiwei-alvin/Open-Educator-Web-2.0/dist/demo-caller/teacher_ai.network.json
+  - /home/antigravity/weiwei-alvin/Open-Educator-Web-2.0/dist/demo-caller/agent-mcp.json
+  - /home/antigravity/weiwei-alvin/Open-Educator-Web-2.0/dist/demo-caller/.well-known/nsdeploy.json
+  - /home/antigravity/weiwei-alvin/Open-Educator-Web-2.0/dist/demo-caller/.well-known/nsdeploy-agent.json
+  - /home/antigravity/weiwei-alvin/Open-Educator-Web-2.0/dist/demo-caller/bridge/action-bridge.html
+  - /home/antigravity/weiwei-alvin/Open-Educator-Web-2.0/dist/demo-caller/bridge/agent-manifest.json
+
+▲ Next.js 16.5.3 (Turbopack)
+✓ Running next.config.ts took 109ms
+- Experiments (use with caution):
+  ⨯ agentUpgrade
+  ✓ globalNotFound
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 1524ms
+  Running TypeScript ...
+tests/bd-dedup.test.ts(38,43): error TS18048: 'obj.body' is possibly 'undefined'.
+tests/bd-dedup.test.ts(39,43): error TS18048: 'obj.body' is possibly 'undefined'.
+tests/bd-dedup.test.ts(39,43): error TS18048: 'obj.body.en' is possibly 'undefined'.
+tests/bd-dedup.test.ts(73,20): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+tests/bd-dedup.test.ts(74,20): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+Failed to type check.
+
+BUILD_EXIT=1

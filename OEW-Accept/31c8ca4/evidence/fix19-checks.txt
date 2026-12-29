@@ -1,0 +1,19 @@
+=== Hardcoded full-width punctuation in FIX-19/21 touched components ===
+app/[locale]/academy/backward-design/[moduleId]/page.tsx:41:        <h1>{unit.label}：{unit.title}</h1>
+app/[locale]/academy/backward-design/[moduleId]/page.tsx:77:            ? { href: `/${locale}/academy/backward-design/${next.id}`, title: `${next.label}：${next.title}` }
+components/learning/MyLearning.tsx:78:  const list = (items: string[]) => items.join(locale === "zh" ? "、" : ", ");
+components/learning/MyLearning.tsx:197:              {fill(m.flagship.continueNext, { module: `${flagship.next.unit.label}：${flagship.next.unit.title}` })}
+components/learning/MyLearning.tsx:206:                  {unit.label}：{unit.title}
+components/portfolio/Portfolio.tsx:129:                    {unit.label}：{unit.title}
+components/course/CapstoneReport.tsx:68:            {m.from} {piece.from.map((id) => id.toUpperCase()).join("、")}{" "}
+components/course/UnitPlayer.tsx:135:                aria-label={`${index + 1} ${title}${index < progress.reached || progress.finished ? `（${m.doneStep}）` : ""}`}
+
+=== Added lines check: 你 and emoji in 31c8ca4 + a177618 ===
+Added lines containing 你: 0
+Added lines containing emoji: 0
+
+=== M8 practice link target vs Practice.tsx gating ===
+app/[locale]/academy/backward-design/[moduleId]/page.tsx:62:                <h2 id="practice-report-title">{m.practiceReport.title}</h2>
+app/[locale]/academy/backward-design/[moduleId]/page.tsx:63:                <p>{m.practiceReport.body}</p>
+app/[locale]/academy/backward-design/[moduleId]/page.tsx:65:                  <Link className="btn-primary" href={`/${locale}/courses/teaching-present-perfect/practice`}>
+app/[locale]/academy/backward-design/[moduleId]/page.tsx:66:                    {m.practiceReport.link}

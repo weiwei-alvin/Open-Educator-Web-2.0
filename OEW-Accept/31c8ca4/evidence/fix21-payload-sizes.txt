@@ -1,0 +1,30 @@
+=== Isolated production build (/tmp/oew-build-check with ignoreBuildErrors:true) ===
+-- Academy module pages --
+zh/m0: HTML=47759B (gz 13457B) | RSC=30741B (gz 10647B) | JSON=24953B (gz 8584B) | <=80KB? true
+zh/m1: HTML=43815B (gz 12475B) | RSC=25538B (gz 9601B) | JSON=45683B (gz 14360B) | <=80KB? true
+zh/m2: HTML=37266B (gz 11503B) | RSC=23289B (gz 9030B) | JSON=23651B (gz 8735B) | <=80KB? true
+zh/m3: HTML=35066B (gz 11228B) | RSC=22272B (gz 8811B) | JSON=24922B (gz 8057B) | <=80KB? true
+zh/m4: HTML=34694B (gz 11064B) | RSC=22014B (gz 8665B) | JSON=24609B (gz 7711B) | <=80KB? true
+zh/m5: HTML=34431B (gz 11004B) | RSC=21905B (gz 8663B) | JSON=26025B (gz 8607B) | <=80KB? true
+zh/m6: HTML=35698B (gz 11380B) | RSC=22499B (gz 8967B) | JSON=28966B (gz 9017B) | <=80KB? true
+zh/m7: HTML=34501B (gz 10934B) | RSC=21859B (gz 8600B) | JSON=24138B (gz 7679B) | <=80KB? true
+zh/m8: HTML=48642B (gz 14485B) | RSC=32900B (gz 11895B) | JSON=24418B (gz 8604B) | <=80KB? true
+en/m0: HTML=49393B (gz 12339B) | RSC=31973B (gz 9610B) | JSON=27442B (gz 7810B) | <=80KB? true
+en/m1: HTML=44699B (gz 11406B) | RSC=26286B (gz 8614B) | JSON=49691B (gz 13345B) | <=80KB? true
+en/m2: HTML=39114B (gz 10606B) | RSC=24461B (gz 8218B) | JSON=27723B (gz 8489B) | <=80KB? true
+en/m3: HTML=37719B (gz 10495B) | RSC=23953B (gz 8123B) | JSON=31843B (gz 8204B) | <=80KB? true
+en/m4: HTML=36957B (gz 10325B) | RSC=23430B (gz 8009B) | JSON=31148B (gz 7900B) | <=80KB? true
+en/m5: HTML=36290B (gz 10220B) | RSC=23066B (gz 7882B) | JSON=32690B (gz 8661B) | <=80KB? true
+en/m6: HTML=38325B (gz 10613B) | RSC=24073B (gz 8241B) | JSON=36005B (gz 9397B) | <=80KB? true
+en/m7: HTML=36694B (gz 10310B) | RSC=23245B (gz 7940B) | JSON=30307B (gz 7748B) | <=80KB? true
+en/m8: HTML=50696B (gz 13314B) | RSC=34414B (gz 10825B) | JSON=26774B (gz 7909B) | <=80KB? true
+MAX: HTML=50696B (49.5KB), RSC=34414B (33.6KB), JSON=49691B (48.5KB), HTML+JSON gz=26835B
+
+-- Pathway / Portfolio / Courses/backward-design pages --
+zh/pathway: HTML=326234B (318.6KB) | RSC=300575B (293.5KB)
+en/pathway: HTML=378141B (369.3KB) | RSC=351930B (343.7KB)
+zh/portfolio: HTML=337591B (329.7KB) | RSC=310548B (303.3KB)
+en/portfolio: HTML=390246B (381.1KB) | RSC=362635B (354.1KB)
+zh/courses/backward-design/m0: HTML=59466B (58.1KB) | RSC=42533B (41.5KB)
+zh/courses/backward-design/m3: HTML=56108B (54.8KB) | RSC=42505B (41.5KB)
+en/courses/backward-design/m3: HTML=64308B (62.8KB) | RSC=49761B (48.6KB)
