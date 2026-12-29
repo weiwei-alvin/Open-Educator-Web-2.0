@@ -7,7 +7,7 @@
   min-height: calc(var(--line) * 6 + 1px);
   padding: 0 var(--space-2);
   border: 0;
-  border-radius: 2px;
+  border-radius: var(--radius);
   background: repeating-linear-gradient(
       transparent 0 calc(var(--line) - 1px),
       var(--color-line) calc(var(--line) - 1px) var(--line)
@@ -23,7 +23,7 @@
   min-height: var(--target);
   padding: 0.5rem 1.5rem;
   border: 1px solid var(--color-on-panel);
-  border-radius: 2px;
+  border-radius: var(--radius);
   background: var(--color-on-panel);
   color: var(--color-panel);
   font-weight: 700;

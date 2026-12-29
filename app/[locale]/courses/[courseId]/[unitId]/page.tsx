@@ -1,82 +1,168 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { AnalysisReport } from "@/components/course/AnalysisReport";
+import { CapstoneReport } from "@/components/course/CapstoneReport";
+import { DiagnosticReport } from "@/components/course/DiagnosticReport";
 import { UnitPlayer } from "@/components/course/UnitPlayer";
 import { BackToFlow } from "@/components/micro-course/BackToFlow";
 import { Worksheet } from "@/components/worksheet/Worksheet";
 import { StatusTag } from "@/components/StatusTag";
-import { courses, getCourse } from "@/lib/course/catalog";
-import { worksheetOf } from "@/lib/course/types";
-import { getMessages } from "@/lib/i18n";
+import { courses } from "@/lib/course/catalog";
 import { playerMessages } from "@/lib/course/player-messages";
-import { isLocale } from "@/lib/locale";
+import {
+  courseHref,
+  practiceHref,
+  syllabusHref,
+  unitHref,
+  unitPageData,
+  unitParams,
+} from "@/lib/course/routes";
+import { getMessages } from "@/lib/i18n";
+import { defaultLocale, isLocale } from "@/lib/locale";
 
+/**
+ * The generic unit page (FIX-25): every open unit of every catalog
+ * course is served here, flagship modules included. Course-specific
+ * behaviour (diagnostic, analysis, capstone, practice link) is declared
+ * in the course file's afterFinish, not coded per course.
+ */
 export const dynamicParams = false;
 
 /** Only open units get a page; the others return 404 instead of an empty shell. */
 export function generateStaticParams() {
-  return courses.flatMap(({ id, units }) =>
-    units
-      .filter((unit) => unit.status === "open")
-      .map((unit) => ({ courseId: id, unitId: unit.id })),
-  );
+  return unitParams(courses);
 }
 
 type Props = PageProps<"/[locale]/courses/[courseId]/[unitId]">;
 
 async function load(params: Props["params"]) {
   const { locale, courseId, unitId } = await params;
-  const course = getCourse(courseId, locale);
-  const unit = course?.units.find(({ id, status }) => id === unitId && status === "open");
-  return { locale, course, unit };
+  const course = courses.find(({ id }) => id === courseId);
+  const data =
+    course && unitPageData(course, unitId, isLocale(locale) ? locale : defaultLocale);
+  return { locale, courseId, data };
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  return { title: (await load(params)).unit?.title };
+  return { title: (await load(params)).data?.unit.title };
 }
 
 export default async function UnitPage({ params }: Props) {
-  const { locale, course, unit } = await load(params);
-  if (!course || !unit) notFound();
-  const { course: m, worksheet, microCourse } = getMessages(locale);
-  const block = worksheetOf(unit);
-  const units = course.units.filter((item) => item.status === "open" && !worksheetOf(item));
+  const { locale, courseId, data } = await load(params);
+  if (!data) notFound();
+  const { unit, worksheet, unitIds, units, next, afterFinish, diagnosticUnit, analysisUnit } = data;
+  const { course: m, worksheet: worksheetMessages, microCourse, syllabus } =
+    getMessages(locale);
+  const backHref = data.hasSyllabus
+    ? syllabusHref(locale, courseId)
+    : courseHref(locale, courseId);
+  const backLabel = data.hasSyllabus ? syllabus.backToSyllabus : m.backToCourse;
   const back = <BackToFlow href={`/${locale}/micro-course`} label={microCourse.backToFlow} />;
-  const next = course.units.slice(course.units.indexOf(unit) + 1).find(({ status }) => status === "open");
+
+  const panels = afterFinish.map((panel) => {
+    if (panel === "diagnostic" && diagnosticUnit) {
+      return (
+        <DiagnosticReport
+          key={panel}
+          courseId={courseId}
+          unit={diagnosticUnit}
+          messages={m.diagnostic}
+          mode="full"
+        />
+      );
+    }
+    if (panel === "diagnostic-echo" && diagnosticUnit) {
+      return (
+        <DiagnosticReport
+          key={panel}
+          courseId={courseId}
+          unit={diagnosticUnit}
+          messages={m.diagnostic}
+          mode="echo"
+        />
+      );
+    }
+    if (panel === "analysis" && analysisUnit) {
+      return (
+        <AnalysisReport
+          key={panel}
+          courseId={courseId}
+          unit={analysisUnit}
+          messages={m.analysisReport}
+        />
+      );
+    }
+    if (panel === "capstone") {
+      return (
+        <CapstoneReport
+          key={panel}
+          courseId={courseId}
+          locale={locale}
+          unitIds={unitIds}
+          messages={m.capstone}
+        />
+      );
+    }
+    if (typeof panel === "object") {
+      return (
+        <section key="practice" className="stack prose" aria-labelledby="practice-report-title">
+          <h2 id="practice-report-title">{m.practiceReport.title}</h2>
+          <p>{m.practiceReport.body}</p>
+          <p className="action-row">
+            <Link className="btn-primary" href={practiceHref(locale, panel.practiceCourseId)}>
+              {m.practiceReport.link}
+            </Link>
+          </p>
+        </section>
+      );
+    }
+    return null;
+  });
 
   return (
-    <div className="page">
+    <div className="page page--reading">
       <header className="stack">
         <p className="small">
-          <Link href={`/${locale}/courses/${course.id}`}>{m.backToCourse}</Link>
+          <Link href={backHref}>{backLabel}</Link>
         </p>
-        <h1>{unit.title}</h1>
-        {block && <p className="prose">{unit.summary}</p>}
+        <h1>{data.hasSyllabus ? `${unit.label}：${unit.title}` : unit.title}</h1>
+        {(data.hasSyllabus || worksheet) && <p className="prose">{unit.summary}</p>}
         <p>
-          <StatusTag>{m.reviewStatus[course.reviewStatus]}</StatusTag>
+          <StatusTag>{m.reviewStatus[data.reviewStatus]}</StatusTag>
         </p>
       </header>
-      {block ? (
+      {worksheet ? (
         <>
           <Worksheet
-          locale={isLocale(locale) ? locale : "zh"}
-          courseId={course.id}
-          units={units}
-          block={block}
-          closing={unit.closing}
-          messages={worksheet}
-        />
+            locale={isLocale(locale) ? locale : "zh"}
+            courseId={courseId}
+            units={units}
+            block={worksheet}
+            closing={unit.closing}
+            messages={worksheetMessages}
+          />
           {back}
         </>
       ) : (
         <UnitPlayer
           locale={locale}
-          courseId={course.id}
+          courseId={courseId}
           unit={unit}
-          unitIds={units.map(({ id }) => id)}
+          loadUnit={`/course-units/${courseId}/${unit.id}/${locale}`}
+          unitIds={unitIds}
           messages={playerMessages(m)}
-          next={next && { href: `/${locale}/courses/${course.id}/${next.id}`, title: next.title }}
-          afterFinish={back}
+          afterFinish={panels.length > 0 ? <>{panels}</> : back}
+          next={
+            next
+              ? {
+                  href: unitHref(locale, courseId, next.id),
+                  title: data.hasSyllabus ? `${next.label}：${next.title}` : next.title,
+                }
+              : data.hasSyllabus
+                ? { href: backHref, title: backLabel }
+                : undefined
+          }
         />
       )}
     </div>

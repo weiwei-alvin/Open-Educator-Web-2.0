@@ -11,7 +11,7 @@
   align-items: center;
   min-height: var(--target);
   padding: 0.5rem 1.5rem;
-  border-radius: 2px;
+  border-radius: var(--radius);
   background: var(--color-panel);
   color: var(--color-on-panel);
   font-weight: 700;
@@ -56,7 +56,7 @@
 @media (min-width: 48rem) {
   .dimensions > div { grid-template-columns: 16rem minmax(0, 1fr); }
 }
-.last { border: 1px solid var(--color-line); border-radius: 0.75rem; box-shadow: var(--shadow-card); }
+.last { border: 1px solid var(--color-line); border-radius: var(--radius); }
 .details summary {
   cursor: pointer;
   font-family: var(--font-title);
@@ -66,11 +66,10 @@
 }
 .tasks > li {
   border: 1px solid var(--color-line);
-  border-radius: 0.75rem;
+  border-radius: var(--radius);
   background: var(--color-bg);
-  box-shadow: var(--shadow-card);
   padding: var(--space-3);
   margin-bottom: var(--space-2);
-  transition: transform 240ms var(--ease-out), box-shadow 240ms var(--ease-out);
+  transition: border-color 240ms var(--ease-out);
 }
-.tasks > li:hover { transform: translateY(-3px); box-shadow: var(--shadow-lift); }
+.tasks > li:hover { border-color: var(--grid-green-deep); }

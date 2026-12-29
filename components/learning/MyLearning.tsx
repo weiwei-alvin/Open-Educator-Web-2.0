@@ -20,6 +20,7 @@ import {
   type Round,
   type Suggestion,
 } from "@/lib/learning/engine";
+import { syllabusHref, unitHref } from "@/lib/course/routes";
 import { flagshipState } from "@/lib/learning/flagship";
 import type { Locale } from "@/lib/locale";
 import type { Level } from "@/lib/portfolio/experiment";
@@ -72,7 +73,7 @@ export function MyLearning(props: Props) {
   const overview = courseOverview(learning);
   const counts = dimensions(learning);
   const flagship = flagshipState(flagshipCourse, flagshipProgress);
-  const moduleHref = (id: string) => `/${locale}/academy/backward-design/${id}`;
+  const moduleHref = (id: string) => unitHref(locale, flagshipCourse.id, id);
 
   const day = (value: string) => formatDay(value, locale);
   const list = (items: string[]) => items.join(locale === "zh" ? "、" : ", ");
@@ -177,7 +178,7 @@ export function MyLearning(props: Props) {
         <h2 id="flagship-title">{m.flagship.title}</h2>
         <div className={styles.course}>
           <h3>
-            <Link href={`/${locale}/academy/backward-design`}>{flagshipCourse.title}</Link>
+            <Link href={syllabusHref(locale, flagshipCourse.id)}>{flagshipCourse.title}</Link>
           </h3>
           <StatusTag>{fill(m.flagship.summary, { n: flagship.done, m: flagship.total, w: flagship.worksWritten })}</StatusTag>
         </div>

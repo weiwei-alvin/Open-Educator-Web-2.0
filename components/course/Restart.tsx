@@ -13,7 +13,7 @@ export function Restart({ messages: m, onRestart }: Props) {
   const [asking, setAsking] = useState(false);
   if (!asking) {
     return (
-      <button type="button" className={styles.quiet} onClick={() => setAsking(true)}>
+      <button type="button" className="btn-secondary" onClick={() => setAsking(true)}>
         {m.restart}
       </button>
     );
@@ -22,12 +22,12 @@ export function Restart({ messages: m, onRestart }: Props) {
     <div role="group" aria-labelledby={question} className="stack">
       <p id={question}>{m.restartQuestion}</p>
       <div className={styles.actions}>
-        <button type="button" className={styles.main} autoFocus onClick={() => setAsking(false)}>
+        <button type="button" className="btn-primary" autoFocus onClick={() => setAsking(false)}>
           {m.restartCancel}
         </button>
         <button
           type="button"
-          className={styles.quiet}
+          className="btn-secondary"
           onClick={() => {
             setAsking(false);
             onRestart();

@@ -1,12 +1,44 @@
 import { openAccess } from "./access.ts";
+import { CONTENT_VERSION } from "./content-version.ts";
 import { isCheck, type CheckBlock, type Unit } from "./types.ts";
+
+/**
+ * Answers whose block no longer exists in the current content (removed
+ * or renamed). Kept, never counted, so a content edit cannot silently
+ * erase a teacher's writing; if the block id returns, migrateProgress
+ * reattaches them (FIX-26).
+ */
+export type OrphanedAnswers = {
+  choices?: Record<string, string>;
+  reflections?: Record<string, string>;
+  tries?: Record<string, string[]>;
+  revealed?: string[];
+};
 
 /** One teacher's place in one unit. Kept in this browser only. */
 export type Progress = {
-  /** Step being shown. */
+  /**
+   * Step being shown, as an index into the current content. Derived
+   * from activityId on load; kept in the record only as a fallback for
+   * when that activity has been removed, and for readers that have no
+   * unit content to resolve ids against (FIX-21 marks).
+   */
   step: number;
-  /** Furthest step reached; earlier steps can be revisited. */
+  /** Furthest step reached; earlier steps can be revisited. Derived like step. */
   reached: number;
+  /**
+   * Id of the step (activity) being shown. This is the authoritative
+   * position (FIX-26): inserting or reordering steps moves the index,
+   * never the teacher. Missing in progress saved before FIX-26, which
+   * migrateProgress upgrades from the numeric step.
+   */
+  activityId?: string;
+  /** Id of the furthest step reached; authoritative like activityId. */
+  reachedActivityId?: string;
+  /** Course content version this progress was last saved/migrated against. */
+  contentVersion?: string;
+  /** Answers for blocks the current content no longer has. See OrphanedAnswers. */
+  orphaned?: OrphanedAnswers;
   /** choice block id -> option id. For a check question, the latest answer handed in. */
   choices: Record<string, string>;
   /** reflection block id -> text */
@@ -25,10 +57,32 @@ export type Progress = {
 export const emptyProgress: Progress = {
   step: 0,
   reached: 0,
+  contentVersion: CONTENT_VERSION,
   choices: {},
   reflections: {},
   finished: false,
 };
+
+/**
+ * Stamps a progress with the activity ids its numeric position names in
+ * this unit, and the current content version. The save path runs this
+ * so what is stored always carries ids, whichever caller moved the
+ * teacher (FIX-26).
+ */
+export function withActivityIds(progress: Progress, unit: Unit<string>): Progress {
+  const last = unit.steps.length - 1;
+  if (last < 0) return { ...progress, contentVersion: CONTENT_VERSION };
+  const reached = clamp(progress.reached, last);
+  const step = clamp(progress.step, reached);
+  return {
+    ...progress,
+    step,
+    reached,
+    activityId: unit.steps[step].id,
+    reachedActivityId: unit.steps[reached].id,
+    contentVersion: CONTENT_VERSION,
+  };
+}
 
 export function progressKey(courseId: string, unitId: string): string {
   return `oew:progress:v1:${courseId}:${unitId}`;
@@ -112,47 +166,67 @@ export function blockingBlock(unit: Unit<string>, step: number, progress: Progre
 }
 
 /**
- * Reads saved progress, dropping anything that no longer fits the course:
- * unknown options, and steps beyond the first unanswered one.
+ * Migrates saved progress of any older shape onto the current content
+ * (FIX-26) and validates it:
+ *
+ * - Position: activityId / reachedActivityId win whenever they still
+ *   name a step, so inserting or reordering steps cannot move the
+ *   teacher to a different activity. Progress saved before FIX-26 has
+ *   only the numeric step/reached; those are read against the current
+ *   order once, here, and the result carries the ids from then on. If
+ *   an activity was removed, the numeric cache is the fallback.
+ * - Answers are keyed by block id. Answers for blocks the current
+ *   content no longer has are preserved under `orphaned` — not counted,
+ *   not erased — and reattach if the block id returns. Options that no
+ *   longer exist on a block that does exist are still dropped, as are
+ *   steps beyond the first unanswered one.
+ * - The result is stamped with the current contentVersion. Migrating
+ *   an already-migrated progress is a no-op (idempotent).
  *
  * With open access on (development period, see access.ts) the step limit
  * and the finished check are lifted: saved position and finished state are
  * kept as recorded, answered or not. Answers are still validated as usual.
  */
-export function parseProgress(raw: string | null, unit: Unit<string>, open: boolean = openAccess): Progress {
-  let saved: Partial<Progress>;
-  try {
-    saved = JSON.parse(raw ?? "null") ?? {};
-  } catch {
-    return emptyProgress;
-  }
-  if (typeof saved !== "object") return emptyProgress;
+export function migrateProgress(saved: unknown, unit: Unit<string>, open: boolean = openAccess): Progress {
+  const data: Partial<Progress> =
+    saved && typeof saved === "object" && !Array.isArray(saved) ? (saved as Partial<Progress>) : {};
+  const orphanIn: OrphanedAnswers =
+    data.orphaned && typeof data.orphaned === "object" && !Array.isArray(data.orphaned) ? data.orphaned : {};
+  // Orphaned answers reattach when their block exists again; a live
+  // answer for the same block wins over the orphaned one.
+  const savedChoices = { ...recordOf(orphanIn.choices), ...recordOf(data.choices) };
+  const savedReflections = { ...recordOf(orphanIn.reflections), ...recordOf(data.reflections) };
+  const savedTries = { ...recordOf(orphanIn.tries), ...recordOf(data.tries) };
+  const savedRevealed = [
+    ...(Array.isArray(orphanIn.revealed) ? orphanIn.revealed : []),
+    ...(Array.isArray(data.revealed) ? data.revealed : []),
+  ];
 
   const progress: Progress = { ...emptyProgress, choices: {}, reflections: {} };
-  for (const block of unit.steps.flatMap((step) => step.blocks)) {
+  const blocks = unit.steps.flatMap((step) => step.blocks);
+  for (const block of blocks) {
     if (isCheck(block)) {
-      const tries = readTries(saved.tries?.[block.id], block);
+      const tries = readTries(savedTries[block.id], block);
       if (tries.length === 0) continue;
       progress.tries = { ...progress.tries, [block.id]: tries };
       progress.choices[block.id] = tries[tries.length - 1];
-      const opened = Array.isArray(saved.revealed) && saved.revealed.includes(block.id);
-      if (opened && checkState(block, progress).canReveal) {
+      if (savedRevealed.includes(block.id) && checkState(block, progress).canReveal) {
         progress.revealed = [...(progress.revealed ?? []), block.id];
       }
     } else if (block.type === "choice") {
-      const picked = saved.choices?.[block.id];
+      const picked = savedChoices[block.id];
       if (block.options.some((option) => option.id === picked)) {
         progress.choices[block.id] = picked as string;
       }
     } else if (block.type === "multi") {
-      const picked = String(saved.choices?.[block.id] ?? "").split(",").filter((id) =>
+      const picked = String(savedChoices[block.id] ?? "").split(",").filter((id) =>
         block.options.some((option) => option.id === id),
       );
       if (picked.length > 0) progress.choices[block.id] = [...new Set(picked)].join(",");
     } else if (block.type === "scale") {
       for (const group of block.groups) {
         for (const item of group.items) {
-          const value = saved.choices?.[`${block.id}:${item.id}`];
+          const value = savedChoices[`${block.id}:${item.id}`];
           if (typeof value === "string" && /^[1-9]$/.test(value) && Number(value) <= block.levels.length) {
             progress.choices[`${block.id}:${item.id}`] = value;
           }
@@ -160,28 +234,76 @@ export function parseProgress(raw: string | null, unit: Unit<string>, open: bool
       }
     } else if (block.type === "sort") {
       for (const item of block.items) {
-        const value = saved.choices?.[`${block.id}:${item.id}`];
+        const value = savedChoices[`${block.id}:${item.id}`];
         if (block.categories.some((category) => category.id === value)) {
           progress.choices[`${block.id}:${item.id}`] = value as string;
         }
       }
     } else if (block.type === "reflection") {
-      const text = saved.reflections?.[block.id];
+      const text = savedReflections[block.id];
       if (typeof text === "string") progress.reflections[block.id] = text;
     }
   }
 
+  // Whatever names a block the current content does not have is kept
+  // aside instead of dropped. Scale/sort answers are keyed
+  // "block:item", so their block is the part before the colon.
+  const known = new Set(blocks.map(({ id }) => id));
+  const orphaned: OrphanedAnswers = {};
+  for (const [key, value] of Object.entries(savedChoices)) {
+    if (typeof value === "string" && !known.has(key) && !known.has(key.split(":")[0])) {
+      orphaned.choices = { ...orphaned.choices, [key]: value };
+    }
+  }
+  for (const [key, value] of Object.entries(savedReflections)) {
+    if (typeof value === "string" && !known.has(key)) {
+      orphaned.reflections = { ...orphaned.reflections, [key]: value };
+    }
+  }
+  for (const [key, value] of Object.entries(savedTries)) {
+    if (Array.isArray(value) && value.every((item) => typeof item === "string") && !known.has(key)) {
+      orphaned.tries = { ...orphaned.tries, [key]: [...value] };
+    }
+  }
+  const orphanedRevealed = [...new Set(savedRevealed)].filter(
+    (id): id is string => typeof id === "string" && !known.has(id),
+  );
+  if (orphanedRevealed.length > 0) orphaned.revealed = orphanedRevealed;
+  if (Object.keys(orphaned).length > 0) progress.orphaned = orphaned;
+
   const firstPending = unit.steps.findIndex((_, step) => pendingBlock(unit, step, progress));
   const last = unit.steps.length - 1;
   const limit = open || firstPending === -1 ? last : firstPending;
-  progress.reached = clamp(saved.reached, limit);
-  progress.step = clamp(saved.step, progress.reached);
-  progress.finished = saved.finished === true && (open || firstPending === -1);
-  if (progress.finished && typeof saved.finishedAt === "string" && !Number.isNaN(Date.parse(saved.finishedAt))) {
-    progress.finishedAt = saved.finishedAt;
+  // The activity id is the position; the numeric index is only the
+  // fallback for legacy records and removed activities. Being on a
+  // step means having reached it, so reached never trails step.
+  const resolve = (activityId: unknown, index: unknown): number => {
+    const byId = typeof activityId === "string" ? unit.steps.findIndex(({ id }) => id === activityId) : -1;
+    return clamp(byId >= 0 ? byId : index, Math.max(limit, 0));
+  };
+  progress.step = resolve(data.activityId, data.step);
+  progress.reached = Math.max(resolve(data.reachedActivityId, data.reached), progress.step);
+  progress.finished = data.finished === true && (open || firstPending === -1);
+  if (progress.finished && typeof data.finishedAt === "string" && !Number.isNaN(Date.parse(data.finishedAt))) {
+    progress.finishedAt = data.finishedAt;
   }
-  if (typeof saved.savedAt === "string" && !Number.isNaN(Date.parse(saved.savedAt))) progress.savedAt = saved.savedAt;
-  return progress;
+  if (typeof data.savedAt === "string" && !Number.isNaN(Date.parse(data.savedAt))) progress.savedAt = data.savedAt;
+  return withActivityIds(progress, unit);
+}
+
+/** Reads saved progress from storage, migrating older shapes (FIX-26). */
+export function parseProgress(raw: string | null, unit: Unit<string>, open: boolean = openAccess): Progress {
+  let saved: unknown;
+  try {
+    saved = JSON.parse(raw ?? "null");
+  } catch {
+    saved = null;
+  }
+  return migrateProgress(saved, unit, open);
+}
+
+function recordOf<T>(value: Record<string, T> | undefined): Record<string, T> {
+  return value && typeof value === "object" && !Array.isArray(value) ? value : {};
 }
 
 /** Known options, once each, and nothing after the right one. */
@@ -209,9 +331,11 @@ export function storedProgress(raw: string | null): Progress {
   try {
     saved = JSON.parse(raw ?? "null") ?? {};
   } catch {
-    return emptyProgress;
+    return { ...emptyProgress, choices: {}, reflections: {} };
   }
-  if (typeof saved !== "object") return emptyProgress;
+  if (!saved || typeof saved !== "object" || Array.isArray(saved)) {
+    return { ...emptyProgress, choices: {}, reflections: {} };
+  }
   const strings = (value: unknown): Record<string, string> =>
     value && typeof value === "object"
       ? Object.fromEntries(
@@ -242,7 +366,51 @@ export function storedProgress(raw: string | null): Progress {
   if (typeof saved.savedAt === "string" && !Number.isNaN(Date.parse(saved.savedAt))) {
     progress.savedAt = saved.savedAt;
   }
+  // Position identity and preserved answers travel with the record, so
+  // backups and cross-unit gathering lose nothing (FIX-26). Legacy
+  // records without them stay legacy here; migrateProgress upgrades
+  // them when the unit itself is opened.
+  if (typeof saved.activityId === "string" && saved.activityId) progress.activityId = saved.activityId;
+  if (typeof saved.reachedActivityId === "string" && saved.reachedActivityId) {
+    progress.reachedActivityId = saved.reachedActivityId;
+  }
+  if (typeof saved.contentVersion === "string" && saved.contentVersion) {
+    progress.contentVersion = saved.contentVersion;
+  }
+  const orphaned = cleanOrphaned(saved.orphaned);
+  if (orphaned) progress.orphaned = orphaned;
   return progress;
+}
+
+/** Shape-checked orphaned answers, or undefined when there are none. */
+function cleanOrphaned(value: unknown): OrphanedAnswers | undefined {
+  if (!value || typeof value !== "object" || Array.isArray(value)) return undefined;
+  const data = value as OrphanedAnswers;
+  const strings = (record: unknown): Record<string, string> =>
+    record && typeof record === "object" && !Array.isArray(record)
+      ? Object.fromEntries(
+          Object.entries(record).filter((entry): entry is [string, string] => typeof entry[1] === "string"),
+        )
+      : {};
+  const orphaned: OrphanedAnswers = {};
+  const choices = strings(data.choices);
+  if (Object.keys(choices).length > 0) orphaned.choices = choices;
+  const reflections = strings(data.reflections);
+  if (Object.keys(reflections).length > 0) orphaned.reflections = reflections;
+  if (data.tries && typeof data.tries === "object" && !Array.isArray(data.tries)) {
+    const tries = Object.fromEntries(
+      Object.entries(data.tries).filter(
+        (entry): entry is [string, string[]] =>
+          Array.isArray(entry[1]) && entry[1].every((item) => typeof item === "string"),
+      ),
+    );
+    if (Object.keys(tries).length > 0) orphaned.tries = tries;
+  }
+  if (Array.isArray(data.revealed)) {
+    const revealed = data.revealed.filter((item): item is string => typeof item === "string");
+    if (revealed.length > 0) orphaned.revealed = revealed;
+  }
+  return Object.keys(orphaned).length > 0 ? orphaned : undefined;
 }
 
 /**
@@ -256,10 +424,15 @@ export function progressMark(
   id: string,
   raw: string | null,
 ): { id: string; started: boolean; finished: boolean; finishedAt?: string } {
-  const { reached, choices, finished, finishedAt } = storedProgress(raw);
+  const { reached, choices, reflections, orphaned, finished, finishedAt } = storedProgress(raw);
   return {
     id,
-    started: finished || reached > 0 || Object.keys(choices).length > 0,
+    started:
+      finished ||
+      reached > 0 ||
+      Object.keys(choices).length > 0 ||
+      Object.keys(reflections).length > 0 ||
+      orphaned !== undefined,
     finished,
     ...(finished && finishedAt ? { finishedAt } : {}),
   };
@@ -274,7 +447,13 @@ export function progressMark(
  * clearing a unit still goes through an explicit delete, not a save.
  */
 export function mergeProgress(stored: Progress, next: Progress): Progress {
-  return {
+  const orphaned = cleanOrphaned({
+    choices: { ...stored.orphaned?.choices, ...next.orphaned?.choices },
+    reflections: { ...stored.orphaned?.reflections, ...next.orphaned?.reflections },
+    tries: { ...stored.orphaned?.tries, ...next.orphaned?.tries },
+    revealed: [...(stored.orphaned?.revealed ?? []), ...(next.orphaned?.revealed ?? [])],
+  });
+  const merged: Progress = {
     ...stored,
     ...next,
     choices: { ...stored.choices, ...next.choices },
@@ -282,4 +461,28 @@ export function mergeProgress(stored: Progress, next: Progress): Progress {
     tries: { ...stored.tries, ...next.tries },
     revealed: [...new Set([...(stored.revealed ?? []), ...(next.revealed ?? [])])],
   };
+  // A save from a page that had not loaded every section yet can carry
+  // an answer both live (from storage) and orphaned (from the slim
+  // unit it parsed against); the live copy is the one that counts.
+  if (orphaned) {
+    const live = (record: Record<string, unknown> | undefined, key: string) =>
+      record !== undefined && key in record;
+    const kept = cleanOrphaned({
+      choices: Object.fromEntries(
+        Object.entries(orphaned.choices ?? {}).filter(([key]) => !live(merged.choices, key)),
+      ),
+      reflections: Object.fromEntries(
+        Object.entries(orphaned.reflections ?? {}).filter(([key]) => !live(merged.reflections, key)),
+      ),
+      tries: Object.fromEntries(
+        Object.entries(orphaned.tries ?? {}).filter(([key]) => !live(merged.tries, key)),
+      ),
+      revealed: (orphaned.revealed ?? []).filter((id) => !merged.revealed?.includes(id)),
+    });
+    if (kept) merged.orphaned = kept;
+    else delete merged.orphaned;
+  } else {
+    delete merged.orphaned;
+  }
+  return merged;
 }

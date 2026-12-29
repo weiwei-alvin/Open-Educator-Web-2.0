@@ -125,6 +125,20 @@ export const renderedTypes: readonly string[] = [
 
 export type Step<L> = { id: string; title: L; /** Suggested minutes for this step, when the module is timed. */ minutes?: number; blocks: Block<L>[] };
 
+/**
+ * Extra panels shown after a unit is finished, declared in the course
+ * file so the generic unit route needs no per-course code (FIX-25).
+ * "diagnostic" reads this unit, "diagnostic-echo" and "capstone" read
+ * the whole course, "analysis" reads this unit, and a practice entry
+ * links to another catalog course's classroom-practice page.
+ */
+export type AfterFinish =
+  | "diagnostic"
+  | "diagnostic-echo"
+  | "analysis"
+  | "capstone"
+  | { practiceCourseId: string };
+
 export type Unit<L> = {
   id: string;
   label: L;
@@ -134,6 +148,7 @@ export type Unit<L> = {
   steps: Step<L>[];
   /** Shown when the unit is finished. Required for open units. */
   closing?: L;
+  afterFinish?: AfterFinish[];
 };
 
 /** The worksheet of a unit that is one, such as unit 3. */
@@ -142,11 +157,56 @@ export function worksheetOf<L>(unit: Unit<L>): WorksheetBlock<L> | undefined {
   return block?.type === "worksheet" ? block : undefined;
 }
 
+/** One syllabus row: the unit it describes plus what the syllabus adds. */
+export type SyllabusModule<L> = {
+  unitId: string;
+  hours: number;
+  question: L;
+  output: L;
+  /** When the learning tutor should recommend this module (FIX-25). */
+  recommendWhen?: L;
+};
+
+/**
+ * A course's syllabus page content, carried in the course file itself
+ * (FIX-25). The generic syllabus route renders any course that declares
+ * one; module names and open/coming-soon state come from the units, so
+ * they are never written twice. Only generic labels (start, hours unit,
+ * back link) stay in the UI messages.
+ */
+export type Syllabus<L> = {
+  eyebrow: L;
+  /** Overrides the review-status tag when the course says more. */
+  status?: L;
+  intro: L;
+  facts: { label: L; value: L }[];
+  transferHeading: L;
+  transfer: L[];
+  cloHeading: L;
+  cloIntro: L;
+  clo: L[];
+  modulesHeading: L;
+  modulesIntro: L;
+  modules: SyllabusModule<L>[];
+  capstoneHeading?: L;
+  capstoneIntro?: L;
+  capstone?: L[];
+  entriesHeading?: L;
+  entriesIntro?: L;
+  entries?: { name: L; detail: L; hours: L }[];
+  /** Start-button label; defaults to the generic UI label. */
+  startLabel?: L;
+  /** A shorter taster course in the catalog, linked from the entries. */
+  taster?: { courseId: string; label: L };
+  note?: L;
+};
+
 export type Course<L = Localized> = {
   id: string;
   discipline: string;
   reviewStatus: ReviewStatus;
   title: L;
   intro: L;
+  syllabus?: Syllabus<L>;
   units: Unit<L>[];
 };

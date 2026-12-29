@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { legacyRedirects } from "./lib/course/legacy-redirects";
 
 const nextConfig: NextConfig = {
   // AGENTS.md is the team's own rulebook; `next dev` must not write into it.
@@ -27,7 +28,10 @@ const nextConfig: NextConfig = {
     ];
   },
   async redirects() {
-    return [{ source: "/", destination: "/zh", permanent: false }];
+    return [
+      { source: "/", destination: "/zh", permanent: false },
+      ...legacyRedirects,
+    ];
   },
   experimental: {
     // The root layout lives under [locale], so unmatched URLs need their own document.

@@ -18,10 +18,9 @@
 .units { display: grid; gap: var(--space-2); border-top: 0; }
 .unit {
   border: 1px solid var(--color-line);
-  border-radius: 0.75rem;
+  border-radius: var(--radius);
   background: var(--color-bg);
-  box-shadow: var(--shadow-card);
   padding: var(--space-3);
-  transition: transform 240ms var(--ease-out), box-shadow 240ms var(--ease-out);
+  transition: border-color 240ms var(--ease-out);
 }
-.unit:hover { transform: translateY(-3px); box-shadow: var(--shadow-lift); }
+.unit:hover { border-color: var(--grid-green-deep); }

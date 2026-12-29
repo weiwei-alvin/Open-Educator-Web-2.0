@@ -4,6 +4,8 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Motion } from "@/components/Motion";
 import { Breadcrumbs } from "@/components/navigation/Breadcrumbs";
+import { courses } from "@/lib/course/catalog";
+import { courseCrumbLabels } from "@/lib/course/routes";
 import { rounds } from "@/lib/experiment/round";
 import { fontVariables } from "@/lib/fonts";
 import { getMessages } from "@/lib/i18n";
@@ -47,7 +49,11 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
         />
         <Suspense fallback={null}><Motion /></Suspense>
         <main id="main" tabIndex={-1}>
-          <Breadcrumbs locale={locale} messages={navigation} />
+          <Breadcrumbs
+            locale={locale}
+            messages={navigation}
+            courseLabels={courseCrumbLabels(courses, locale)}
+          />
           {children}
         </main>
         <SiteFooter messages={common} locale={locale} />

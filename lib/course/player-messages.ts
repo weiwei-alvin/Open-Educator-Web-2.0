@@ -41,6 +41,8 @@ const playerKeys = [
   "finished",
   "nextUnit",
   "cannotSave",
+  "autoSaved",
+  "autoSaveNote",
   "restart",
   "restartQuestion",
   "restartConfirm",

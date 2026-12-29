@@ -8,9 +8,18 @@ import type { Locale } from "@/lib/locale";
 import { breadcrumbs } from "@/lib/navigation";
 import styles from "./Navigation.module.css";
 
-export function Breadcrumbs({ locale, messages }: { locale: Locale; messages: Messages["navigation"] }) {
+export function Breadcrumbs({
+  locale,
+  messages,
+  courseLabels = {},
+}: {
+  locale: Locale;
+  messages: Messages["navigation"];
+  /** Catalog course/unit names by id, built on the server (FIX-25). */
+  courseLabels?: Record<string, string>;
+}) {
   const pathname = usePathname();
-  const crumbs = breadcrumbs(pathname, locale, messages.crumbs);
+  const crumbs = breadcrumbs(pathname, locale, { ...messages.crumbs, ...courseLabels });
   if (crumbs.length === 0) return null;
   return (
     <nav aria-label={messages.breadcrumbLabel} className={`${styles.crumbs} site-breadcrumb`}>

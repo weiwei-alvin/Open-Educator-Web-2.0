@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import { blockingBlock, conceptMarks, emptyProgress, revealAnswer, tryAnswer, type Progress } from "@/lib/course/progress";
 import { isCheck, type Unit } from "@/lib/course/types";
 import type { PlayerMessages } from "@/lib/course/player-messages";
@@ -63,6 +63,8 @@ export function UnitPlayer({ locale = "zh", courseId, unit, loadUnit, unitIds, m
   const fullUnit = loaded ?? unit;
   const { progress, save, clear, cannotSave } = useProgress(courseId, fullUnit);
   const [problem, setProblem] = useState("");
+  const [drawerOpen, setDrawerOpen] = useState(false);
+  const panelId = useId();
   const heading = useRef<HTMLHeadingElement>(null);
   const moved = useRef(false);
 
@@ -70,6 +72,14 @@ export function UnitPlayer({ locale = "zh", courseId, unit, loadUnit, unitIds, m
   const isLast = progress.step === fullUnit.steps.length - 1;
   const stepReady = step.blocks.length > 0 || !loadUnit || loaded !== null;
   const view = progress.finished ? "finished" : progress.step;
+  const savedTime = progress.savedAt
+    ? new Intl.DateTimeFormat(locale === "en" ? "en" : "zh-TW", { hour: "2-digit", minute: "2-digit" }).format(
+        new Date(progress.savedAt),
+      )
+    : null;
+  const stepCount = m.stepCount
+    .replace("{n}", String(progress.step + 1))
+    .replace("{m}", String(fullUnit.steps.length));
 
   // After the teacher moves, start reading at the new heading. Not on first load.
   useEffect(() => {
@@ -85,9 +95,17 @@ export function UnitPlayer({ locale = "zh", courseId, unit, loadUnit, unitIds, m
 
   function goTo(index: number) {
     moved.current = true;
+    setDrawerOpen(false);
     // Each section has a stable hash (for example #s21) so it can be located and revisited.
     window.history.replaceState(null, "", `#${fullUnit.steps[index].id}`);
-    update({ step: index, reached: Math.max(progress.reached, index), finished: false });
+    const reached = Math.max(progress.reached, index);
+    update({
+      step: index,
+      reached,
+      activityId: fullUnit.steps[index].id,
+      reachedActivityId: fullUnit.steps[reached].id,
+      finished: false,
+    });
   }
 
   // Open the section named in the hash, when it names one of this unit's sections.
@@ -127,44 +145,58 @@ export function UnitPlayer({ locale = "zh", courseId, unit, loadUnit, unitIds, m
   return (
     <div className={styles.player}>
       <nav aria-label={m.stepsLabel} className={styles.nav}>
-        <ol className={styles.steps}>
-          {fullUnit.steps.map(({ id, title }, index) => (
-            <li key={id}>
-              <button
-                type="button"
-                aria-label={`${index + 1} ${title}${index < progress.reached || progress.finished ? `（${m.doneStep}）` : ""}`}
-                aria-current={!progress.finished && index === progress.step ? "step" : undefined}
-                onClick={() => goTo(index)}
-              >
-                {index < progress.reached || progress.finished ? "✓ " : ""}{title}
-              </button>
-            </li>
-          ))}
-        </ol>
-        <div className="progress-track" aria-hidden="true">
-          <div
-            className="progress-fill"
-            style={{ width: `${((progress.finished ? fullUnit.steps.length : progress.step + 1) / fullUnit.steps.length) * 100}%` }}
-          />
-        </div>
-        {!progress.finished && (
-          <p className="muted small">
-            {m.stepCount
-              .replace("{n}", String(progress.step + 1))
-              .replace("{m}", String(fullUnit.steps.length))}
-            {" · "}
-            {m.minutesLeft.replace("{n}", String(stepMinutesLeft(fullUnit.steps.map((item) => item.minutes), progress.step) ?? minutesLeft(fullUnit.steps.length, progress.step, false)))}{step.minutes ? ` · ${m.stepMinutes.replace("{n}", String(step.minutes))}` : ""}
+        <button
+          type="button"
+          className={styles.drawerToggle}
+          aria-expanded={drawerOpen}
+          aria-controls={panelId}
+          onClick={() => setDrawerOpen(!drawerOpen)}
+        >
+          <span>
+            {m.stepsLabel} · {stepCount}
+          </span>
+          <span aria-hidden="true">{drawerOpen ? "▴" : "▾"}</span>
+        </button>
+        <div className={styles.meta}>
+          <div className="progress-track" aria-hidden="true">
+            <div
+              className="progress-fill"
+              style={{ width: `${((progress.finished ? fullUnit.steps.length : progress.step + 1) / fullUnit.steps.length) * 100}%` }}
+            />
+          </div>
+          {!progress.finished && (
+            <p className="muted small">
+              {stepCount}
+              {" · "}
+              {m.minutesLeft.replace("{n}", String(stepMinutesLeft(fullUnit.steps.map((item) => item.minutes), progress.step) ?? minutesLeft(fullUnit.steps.length, progress.step, false)))}{step.minutes ? ` · ${m.stepMinutes.replace("{n}", String(step.minutes))}` : ""}
+            </p>
+          )}
+          <p className="muted small" role="status">
+            {cannotSave ? m.cannotSave : savedTime ? m.autoSaved.replace("{time}", savedTime) : m.autoSaveNote}
           </p>
-        )}
-        <p className="action-row">
-          <FocusToggle label={m.focusMode} />
-          <StepTimer messages={m.timer} />
-        </p>
-        {!progress.finished && progress.step > 0 && (
-          <p role="status">{m.resumeHere.replace("{n}", String(progress.step + 1))}</p>
-        )}
+          {!progress.finished && progress.step > 0 && (
+            <p className="small" role="status">{m.resumeHere.replace("{n}", String(progress.step + 1))}</p>
+          )}
+        </div>
+        <div id={panelId} className={drawerOpen ? `${styles.panel} ${styles.panelOpen}` : styles.panel}>
+          <ol className={styles.steps}>
+            {fullUnit.steps.map(({ id, title }, index) => (
+              <li key={id}>
+                <button
+                  type="button"
+                  aria-label={`${index + 1} ${title}${index < progress.reached || progress.finished ? `（${m.doneStep}）` : ""}`}
+                  aria-current={!progress.finished && index === progress.step ? "step" : undefined}
+                  onClick={() => goTo(index)}
+                >
+                  {index < progress.reached || progress.finished ? "✓ " : ""}{title}
+                </button>
+              </li>
+            ))}
+          </ol>
+        </div>
       </nav>
 
+      <div className={styles.content}>
       {progress.finished ? (
         <section className="stack prose">
           <h2 ref={heading} tabIndex={-1}>
@@ -193,7 +225,7 @@ export function UnitPlayer({ locale = "zh", courseId, unit, loadUnit, unitIds, m
               {loadFailed && (
                 <button
                   type="button"
-                  className={styles.quiet}
+                  className="btn-secondary"
                   onClick={() => {
                     setLoadFailed(false);
                     setAttempt((value) => value + 1);
@@ -232,11 +264,11 @@ export function UnitPlayer({ locale = "zh", courseId, unit, loadUnit, unitIds, m
           {step.blocks.some(isCheck) && <p className="muted small">{m.tutor.note}</p>}
           <div className={styles.actions}>
             {progress.step > 0 && (
-              <button type="button" className={styles.quiet} onClick={() => goTo(progress.step - 1)}>
+              <button type="button" className="btn-secondary" onClick={() => goTo(progress.step - 1)}>
                 {m.back}
               </button>
             )}
-            <button type="button" className={styles.main} onClick={forward} disabled={!stepReady}>
+            <button type="button" className="btn-primary" onClick={forward} disabled={!stepReady}>
               {isLast ? m.finish : m.next}
             </button>
             <p role="status">{problem}</p>
@@ -245,9 +277,14 @@ export function UnitPlayer({ locale = "zh", courseId, unit, loadUnit, unitIds, m
       )}
 
       <footer className={styles.footer}>
-        <p className="muted small">{cannotSave ? m.cannotSave : m.privacy}</p>
+        <p className="action-row">
+          <FocusToggle label={m.focusMode} />
+          <StepTimer messages={m.timer} />
+        </p>
+        <p className="muted small">{m.privacy}</p>
         <Restart messages={m} onRestart={restart} />
       </footer>
+      </div>
     </div>
   );
 }

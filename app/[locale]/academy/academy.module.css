@@ -92,7 +92,7 @@
 .trackCurrent {
   padding: 0.35rem 0.9rem;
   border: 1.5px solid var(--color-line-strong);
-  border-radius: 999px;
+  border-radius: var(--radius);
   text-decoration: none;
 }
 
@@ -104,16 +104,7 @@
 .rowQuiet .number { color: var(--color-text-muted); }
 .rowQuiet .name { color: var(--color-text); }
 .status { grid-column: 2; margin-top: 0.35rem; }
-.row .course { border-radius: 0.75rem; border: 1px solid var(--color-line); box-shadow: var(--shadow-card); }
+.row .course { border-radius: var(--radius); border: 1px solid var(--color-line); }
 .trackCurrent { background: var(--color-panel); color: var(--color-on-panel); border-color: var(--color-panel); }
 .track, .trackCurrent { transition: transform var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out); }
-.track:hover { transform: translateY(-2px); background: var(--color-bg-quiet); }
-
-.paths { display:grid; gap:var(--space-2); border-top:3px double var(--color-line); padding-top:var(--space-3); }
-.pathList { display:grid; gap:var(--space-2); padding-left:1.25rem; }
-.catalog { grid-column:2; margin-top:0.35rem; }
-.catalog summary { cursor:pointer; color:var(--color-text-muted); }
-.module h3 { margin-top:var(--space-2); }
-.catalogCourse { margin-block:0.6rem; }
-.catalogCourse p { margin:0.2rem 0; }
-.meta { color:var(--color-text-muted); font-size:var(--text-small); }
+.track:hover { background: var(--color-bg-quiet); }

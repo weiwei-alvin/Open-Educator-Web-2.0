@@ -5,6 +5,7 @@ import { Fragment, useMemo, useSyncExternalStore } from "react";
 import { read, subscribe } from "@/lib/browser-store";
 import { conceptMarks, parseProgress, progressKey, understood } from "@/lib/course/progress";
 import type { Course, Unit } from "@/lib/course/types";
+import { unitHref as courseUnitHref } from "@/lib/course/routes";
 import { flagshipState } from "@/lib/learning/flagship";
 import { download, fileDate, formatDate, formatDay } from "@/lib/download";
 import type { Messages } from "@/lib/i18n";
@@ -125,7 +126,7 @@ export function Portfolio({ part, messages: m, worksheet: w, experiment, practic
             {flagship.modules.map(({ unit, status }) => (
               <li key={unit.id}>
                 <p>
-                  <Link href={`/${locale}/academy/backward-design/${unit.id}`}>
+                  <Link href={courseUnitHref(locale, flagshipCourse.id, unit.id)}>
                     {unit.label}：{unit.title}
                   </Link>{" "}
                   <StatusTag>{m.flagship.status[status]}</StatusTag>
@@ -143,7 +144,7 @@ export function Portfolio({ part, messages: m, worksheet: w, experiment, practic
                 </p>
                 {work.text && <p className={styles.words}>{work.text}</p>}
                 <p>
-                  <Link href={`/${locale}/academy/backward-design/${work.from[work.from.length - 1]}`}>{m.flagship.openModule}</Link>
+                  <Link href={courseUnitHref(locale, flagshipCourse.id, work.from[work.from.length - 1])}>{m.flagship.openModule}</Link>
                 </p>
               </li>
             ))}

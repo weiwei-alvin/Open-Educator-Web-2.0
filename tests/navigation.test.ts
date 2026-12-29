@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readdirSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import { test } from "node:test";
 import {
   breadcrumbs,
@@ -13,26 +13,48 @@ import {
 } from "../lib/navigation.ts";
 import { navigation as zh } from "../messages/zh/navigation.ts";
 import { navigation as en } from "../messages/en/navigation.ts";
+import { courseCrumbLabels } from "../lib/course/routes.ts";
+import type { Course } from "../lib/course/types.ts";
+
+// Course and unit breadcrumb names come from the catalog (FIX-25),
+// merged over the generic labels exactly as the layout does.
+const catalog = ["teaching-present-perfect", "backward-design"].map(
+  (id) =>
+    JSON.parse(
+      readFileSync(new URL(`../content/courses/${id}.json`, import.meta.url), "utf8"),
+    ) as Course,
+);
+const labels = (locale: "zh" | "en") => ({
+  ...(locale === "zh" ? zh : en).crumbs,
+  ...courseCrumbLabels(catalog, locale),
+});
 
 test("nested pages still mark their top-level area", () => {
   assert.equal(currentArea("/zh", "zh"), "home");
-  assert.equal(currentArea("/zh/academy/backward-design", "zh"), "academy");
+  assert.equal(currentArea("/zh/courses/backward-design/syllabus", "zh"), "academy");
+  assert.equal(currentArea("/zh/courses/backward-design/m0", "zh"), "academy");
   assert.equal(currentArea("/zh/courses/teaching-present-perfect/unit-1", "zh"), "academy");
   assert.equal(currentArea("/en/micro-course", "en"), "pathway");
   assert.equal(currentArea("/zh/help", "zh"), "help");
 });
 
 test("breadcrumbs name levels, not raw ids, and mark the current page", () => {
-  const crumbs = breadcrumbs("/zh/courses/teaching-present-perfect/unit-1", "zh", zh.crumbs);
+  const crumbs = breadcrumbs("/zh/courses/teaching-present-perfect/unit-1", "zh", labels("zh"));
   assert.deepEqual(
     crumbs.map((c) => c.label),
-    ["首頁", "課程", "微學習：現在完成式", "課程單元"],
+    ["首頁", "課程", "逆向設計——以現在完成式為例", "單元一：為什麼教了卻不會用？"],
   );
   assert.equal(crumbs.at(-1)?.current, true);
   assert.equal(crumbs[0].href, "/zh");
   assert.deepEqual(breadcrumbs("/zh/academy", "zh", zh.crumbs), []);
-  const syllabus = breadcrumbs("/en/academy/backward-design", "en", en.crumbs as Record<string, string>);
-  assert.equal(syllabus.at(-1)?.label, "Backward design, 24-hour syllabus");
+  const syllabus = breadcrumbs("/en/courses/backward-design/syllabus", "en", labels("en"));
+  assert.equal(syllabus.at(-1)?.label, "Syllabus");
+  assert.equal(
+    syllabus.at(-2)?.label,
+    "Backward Design: Planning for Understanding and Transfer",
+  );
+  const moduleCrumb = breadcrumbs("/zh/courses/backward-design/m3", "zh", labels("zh"));
+  assert.equal(moduleCrumb.at(-1)?.label, "模組 M3：從記得走向理解與遷移");
 });
 
 test("every breadcrumb href on every route resolves to a real page (crawl)", () => {
@@ -46,7 +68,6 @@ test("every breadcrumb href on every route resolves to a real page (crawl)", () 
   const sample: Record<string, string> = {
     courseId: "teaching-present-perfect",
     unitId: "unit-1",
-    moduleId: "m0",
     roundId: "round-1",
   };
   const resolves = (href: string, locale: string) => {
@@ -60,12 +81,12 @@ test("every breadcrumb href on every route resolves to a real page (crawl)", () 
   const missing: string[] = [];
   let checked = 0;
   for (const locale of ["zh", "en"] as const) {
-    const labels = (locale === "zh" ? zh : en).crumbs as Record<string, string>;
+    const localeLabels = labels(locale);
     for (const pattern of patterns) {
       const pathname = `/${locale}/${pattern
         .map((part) => (part.startsWith("[") ? sample[part.slice(1, -1)] ?? "sample" : part))
         .join("/")}`;
-      for (const crumb of breadcrumbs(pathname, locale, labels)) {
+      for (const crumb of breadcrumbs(pathname, locale, localeLabels)) {
         checked++;
         if (!resolves(crumb.href, locale)) missing.push(`${pathname} -> ${crumb.href}`);
       }
@@ -74,7 +95,7 @@ test("every breadcrumb href on every route resolves to a real page (crawl)", () 
   assert.ok(checked > 0);
   assert.deepEqual(missing, []);
   // The courses level itself points at the Academy, not a missing index.
-  const crumbs = breadcrumbs("/zh/courses/teaching-present-perfect/unit-1", "zh", zh.crumbs);
+  const crumbs = breadcrumbs("/zh/courses/teaching-present-perfect/unit-1", "zh", labels("zh"));
   assert.equal(crumbs[1].href, "/zh/academy");
   assert.equal(crumbs[2].href, "/zh/courses/teaching-present-perfect");
 });

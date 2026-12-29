@@ -9,7 +9,6 @@ import { execFileSync } from "node:child_process";
 import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { loadCourse } from "./load-course.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, "..");
@@ -62,12 +61,12 @@ function buildNetwork(out, source, replacements, options) {
 
 function copyChat(out) {
   mkdirSync(path.join(out, "agent"), { recursive: true });
-  for (const file of ["chat.js", "chat.css", "hypotheses.js", "handoff.js", "evidence-first.js"]) cpSync(path.join(HERE, "shared", file), path.join(out, "agent", file));
+  for (const file of ["chat.js", "chat.css", "hypotheses.js", "handoff.js"]) cpSync(path.join(HERE, "shared", file), path.join(out, "agent", file));
 }
 
 /** 給教學導師與成長夥伴讀的單元重點，直接取自課程檔，不另外寫一份。 */
 function unitSummary() {
-  const course = loadCourse(COURSE);
+  const course = JSON.parse(read(ROOT, "content/courses", `${COURSE}.json`));
   const unit = course.units.find(({ id }) => id === "unit-1");
   const blocks = unit.steps.flatMap((step) => step.blocks);
   const summary = (lang) => ({
@@ -85,6 +84,22 @@ function unitSummary() {
   return { zh: summary("zh"), en: summary("en") };
 }
 
+/**
+ * 教學導師的模組推薦表（FIX-25），直接取自旗艦課課程檔的 syllabus：
+ * 模組名、時數、「什麼情況推薦」與網址都不另外手抄一份。
+ */
+function tutorModules(oew) {
+  const course = JSON.parse(read(ROOT, "content/courses", "backward-design.json"));
+  const titleOf = (unitId) => course.units.find(({ id }) => id === unitId)?.title.zh ?? unitId;
+  return course.syllabus.modules
+    .filter((mod) => mod.recommendWhen)
+    .map(
+      (mod) =>
+        `- ${mod.unitId.toUpperCase()}「${titleOf(mod.unitId)}」（約 ${mod.hours} 小時）：${mod.recommendWhen.zh}。網址：${oew}/zh/courses/${course.id}/${mod.unitId}`,
+    )
+    .join("\n");
+}
+
 export function build({ publicDir = path.join(ROOT, "public"), callerDir = path.join(ROOT, "dist/demo-caller") } = {}) {
   const oew = origin("OEW_ORIGIN", "http://localhost:3000");
   const caller = origin("CALLER_ORIGIN", "http://127.0.0.1:3001");
@@ -100,7 +115,7 @@ export function build({ publicDir = path.join(ROOT, "public"), callerDir = path.
   copyChat(publicDir);
   cpSync(path.join(HERE, "oew/site-actions.js"), path.join(publicDir, "agent/site-actions.js"));
   writeJson(path.join(publicDir, "agent/unit-1.json"), unitSummary());
-  logs.push(buildNetwork(publicDir, path.join(HERE, "oew/oew_micro_course.hocon"), { OEW_ORIGIN: oew }, {
+  logs.push(buildNetwork(publicDir, path.join(HERE, "oew/oew_micro_course.hocon"), { OEW_ORIGIN: oew, TUTOR_MODULES: tutorModules(oew) }, {
     name: "oew_micro_course", frontMan: "growth_companion", brand: "Open Educator Web", router, peers: [],
     agentTools: { module: "./agent/site-actions.js", names: ["open_unit"] },
   }));

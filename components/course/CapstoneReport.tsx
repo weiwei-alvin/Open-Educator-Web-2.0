@@ -12,6 +12,7 @@ import {
 } from "@/lib/course/capstone";
 import { CONTENT_VERSION } from "@/lib/course/content-version";
 import { progressKey, storedProgress, type Progress } from "@/lib/course/progress";
+import { unitHref } from "@/lib/course/routes";
 import { download } from "@/lib/download";
 import type { Messages } from "@/lib/i18n";
 
@@ -66,7 +67,7 @@ export function CapstoneReport({ courseId, locale, unitIds, messages: m }: Props
             {piece.status === "missing" ? m.missing : m.draft}
             {" · "}
             {m.from} {piece.from.map((id) => id.toUpperCase()).join("、")}{" "}
-            <Link href={`/${locale}/academy/backward-design/${piece.from[0]}`}>{m.edit}</Link>
+            <Link href={unitHref(locale, courseId, piece.from[0])}>{m.edit}</Link>
             {piece.text && <p style={{ whiteSpace: "pre-wrap" }}>{piece.text}</p>}
           </li>
         ))}

@@ -48,6 +48,19 @@ function referenceErrors(course: Course): string[] {
   const errors: string[] = [];
   const unitIds = new Set<string>();
 
+  // The syllabus page joins its rows to units by id (FIX-25): a row that
+  // names no unit, or names one twice, would render a nameless module.
+  const syllabusUnitIds = new Set<string>();
+  course.syllabus?.modules.forEach((mod, i) => {
+    if (!course.units.some(({ id }) => id === mod.unitId)) {
+      errors.push(`syllabus.modules[${i}].unitId: no such unit "${mod.unitId}"`);
+    }
+    if (syllabusUnitIds.has(mod.unitId)) {
+      errors.push(`syllabus.modules[${i}].unitId: duplicate unit "${mod.unitId}"`);
+    }
+    syllabusUnitIds.add(mod.unitId);
+  });
+
   course.units.forEach((unit, u) => {
     const at = `units[${u}]`;
     if (unitIds.has(unit.id)) errors.push(`${at}.id: duplicate id "${unit.id}"`);

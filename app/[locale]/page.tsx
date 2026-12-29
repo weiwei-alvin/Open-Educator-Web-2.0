@@ -6,7 +6,8 @@ import { RoundStatus } from "@/components/experiment/RoundStatus";
 import { MarkedTopic } from "@/components/MarkedTopic";
 import { WelcomeGuide } from "@/components/navigation/WelcomeGuide";
 import { ResumeCard } from "@/components/portfolio/ResumeCard";
-import { firstCoursePart } from "@/lib/course/catalog";
+import { courses, firstCoursePart, FLAGSHIP_COURSE_ID } from "@/lib/course/catalog";
+import { courseHref, syllabusHref } from "@/lib/course/routes";
 import { currentRound } from "@/lib/experiment/round";
 import { getMessages } from "@/lib/i18n";
 import { toLocale } from "@/lib/locale";
@@ -85,11 +86,11 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
           <h2>{home.firstCourse.title}</h2>
           <p>{home.firstCourse.body}</p>
           <p className="action-row">
-            <Link className="btn-primary" href={`/${locale}/courses/teaching-present-perfect`}>
+            <Link className="btn-primary" href={courseHref(locale, courses[0].id)}>
               {home.firstCourse.link}
               <Icon name="arrow" size={18} />
             </Link>
-            <Link className="btn-secondary" href={`/${locale}/academy/backward-design`}>
+            <Link className="btn-secondary" href={syllabusHref(locale, FLAGSHIP_COURSE_ID)}>
               {home.firstCourse.syllabusLink}
             </Link>
           </p>

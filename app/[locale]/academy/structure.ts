@@ -37,5 +37,3 @@ export const mandarinDomains = [
   { key: "profession", numeral: "Ⅴ", disciplines: ["19", "20", "21"] },
 ] as const;
 
-/** SPEC §5.4. The course file says which discipline it belongs to. */
-export const firstCourseId = "teaching-present-perfect";

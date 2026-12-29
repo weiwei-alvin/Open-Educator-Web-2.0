@@ -34,6 +34,180 @@
     "intro": {
       "$ref": "#/$defs/localized"
     },
+    "syllabus": {
+      "type": "object",
+      "required": [
+        "eyebrow",
+        "intro",
+        "facts",
+        "transferHeading",
+        "transfer",
+        "cloHeading",
+        "cloIntro",
+        "clo",
+        "modulesHeading",
+        "modulesIntro",
+        "modules"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "eyebrow": {
+          "$ref": "#/$defs/localized"
+        },
+        "status": {
+          "$ref": "#/$defs/localized"
+        },
+        "intro": {
+          "$ref": "#/$defs/localized"
+        },
+        "facts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "label",
+              "value"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "label": {
+                "$ref": "#/$defs/localized"
+              },
+              "value": {
+                "$ref": "#/$defs/localized"
+              }
+            }
+          }
+        },
+        "transferHeading": {
+          "$ref": "#/$defs/localized"
+        },
+        "transfer": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/localized"
+          }
+        },
+        "cloHeading": {
+          "$ref": "#/$defs/localized"
+        },
+        "cloIntro": {
+          "$ref": "#/$defs/localized"
+        },
+        "clo": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/localized"
+          }
+        },
+        "modulesHeading": {
+          "$ref": "#/$defs/localized"
+        },
+        "modulesIntro": {
+          "$ref": "#/$defs/localized"
+        },
+        "modules": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "unitId",
+              "hours",
+              "question",
+              "output"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "unitId": {
+                "$ref": "#/$defs/id"
+              },
+              "hours": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "question": {
+                "$ref": "#/$defs/localized"
+              },
+              "output": {
+                "$ref": "#/$defs/localized"
+              },
+              "recommendWhen": {
+                "$ref": "#/$defs/localized"
+              }
+            }
+          }
+        },
+        "capstoneHeading": {
+          "$ref": "#/$defs/localized"
+        },
+        "capstoneIntro": {
+          "$ref": "#/$defs/localized"
+        },
+        "capstone": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/localized"
+          }
+        },
+        "entriesHeading": {
+          "$ref": "#/$defs/localized"
+        },
+        "entriesIntro": {
+          "$ref": "#/$defs/localized"
+        },
+        "entries": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "detail",
+              "hours"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "$ref": "#/$defs/localized"
+              },
+              "detail": {
+                "$ref": "#/$defs/localized"
+              },
+              "hours": {
+                "$ref": "#/$defs/localized"
+              }
+            }
+          }
+        },
+        "startLabel": {
+          "$ref": "#/$defs/localized"
+        },
+        "taster": {
+          "type": "object",
+          "required": [
+            "courseId",
+            "label"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "courseId": {
+              "$ref": "#/$defs/id"
+            },
+            "label": {
+              "$ref": "#/$defs/localized"
+            }
+          }
+        },
+        "note": {
+          "$ref": "#/$defs/localized"
+        }
+      }
+    },
     "units": {
       "type": "array",
       "minItems": 1,
@@ -157,6 +331,34 @@
           },
           "closing": {
             "$ref": "#/$defs/localized"
+          },
+          "afterFinish": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "diagnostic",
+                    "diagnostic-echo",
+                    "analysis",
+                    "capstone"
+                  ]
+                },
+                {
+                  "type": "object",
+                  "required": [
+                    "practiceCourseId"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "practiceCourseId": {
+                      "$ref": "#/$defs/id"
+                    }
+                  }
+                }
+              ]
+            }
           }
         }
       }

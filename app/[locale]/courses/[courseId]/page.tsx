@@ -7,26 +7,39 @@ import { PageIntro } from "@/components/PageIntro";
 import { StatusTag } from "@/components/StatusTag";
 import { H5pDemo } from "@/components/course/H5pDemo";
 import { ResumeCard } from "@/components/portfolio/ResumeCard";
-import { courses, firstCoursePart, getCourse } from "@/lib/course/catalog";
+import { courses, firstCoursePart } from "@/lib/course/catalog";
+import {
+  coursePageData,
+  courseParams,
+  syllabusHref,
+  unitHref,
+} from "@/lib/course/routes";
 import { getMessages } from "@/lib/i18n";
+import { defaultLocale, isLocale } from "@/lib/locale";
 import styles from "./course.module.css";
 
+/** The generic course landing page (FIX-25): derived from the catalog. */
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return courses.map(({ id }) => ({ courseId: id }));
+  return courseParams(courses);
 }
 
 type Props = PageProps<"/[locale]/courses/[courseId]">;
 
+function load(locale: string, courseId: string) {
+  const course = courses.find(({ id }) => id === courseId);
+  return course && coursePageData(course, isLocale(locale) ? locale : defaultLocale);
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, courseId } = await params;
-  return { title: getCourse(courseId, locale)?.title };
+  return { title: load(locale, courseId)?.title };
 }
 
 export default async function CoursePage({ params }: Props) {
   const { locale, courseId } = await params;
-  const course = getCourse(courseId, locale);
+  const course = load(locale, courseId);
   if (!course) notFound();
   const { course: m, common, worksheet, navigation } = getMessages(locale);
   const part = firstCoursePart(locale);
@@ -39,20 +52,29 @@ export default async function CoursePage({ params }: Props) {
         </p>
         <PageIntro title={course.title} intro={course.intro} />
         <p className="action-row">
-          <Link className="btn-primary" href={`/${locale}/courses/${course.id}/${course.units[0].id}`}>
-            {m.startFirst}
-            <Icon name="arrow" size={18} />
-          </Link>
-          <Link className="btn-secondary" href={`/${locale}/academy/backward-design`}>
-            {m.syllabusLink}
-          </Link>
+          {course.firstOpenUnitId && (
+            <Link
+              className="btn-primary"
+              href={unitHref(locale, course.courseId, course.firstOpenUnitId)}
+            >
+              {m.startFirst}
+              <Icon name="arrow" size={18} />
+            </Link>
+          )}
+          {course.hasSyllabus && (
+            <Link className="btn-secondary" href={syllabusHref(locale, course.courseId)}>
+              {m.syllabusLink}
+            </Link>
+          )}
           <StatusTag>{m.reviewStatus[course.reviewStatus]}</StatusTag>
         </p>
       </div>
       <ContextHint purpose={navigation.hints.course.purpose} next={navigation.hints.course.next} />
-      {part?.courseId === course.id && <ResumeCard part={part} messages={worksheet.resume} />}
+      {part?.courseId === course.courseId && (
+        <ResumeCard part={part} messages={worksheet.resume} />
+      )}
       <section className="stack" aria-labelledby="units">
-        <h2 id="units">{m.unitsHeading}</h2>
+        <h2 id="units">{course.unitsHeading ?? m.unitsHeading}</h2>
         <ol className={styles.units}>
           {course.units.map((unit) => (
             <li key={unit.id} className={`${styles.unit} reveal`}>
@@ -60,7 +82,7 @@ export default async function CoursePage({ params }: Props) {
               <div className={styles.text}>
                 <h3>
                   {unit.status === "open" ? (
-                    <Link href={`/${locale}/courses/${course.id}/${unit.id}`}>{unit.title}</Link>
+                    <Link href={unitHref(locale, course.courseId, unit.id)}>{unit.title}</Link>
                   ) : (
                     unit.title
                   )}

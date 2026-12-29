@@ -19,7 +19,7 @@
   font: inherit;
   padding: var(--space-2);
   border: 1px solid var(--color-line);
-  border-radius: 4px;
+  border-radius: var(--radius);
   background: var(--paper);
   color: inherit;
 }

@@ -31,10 +31,10 @@
 
   --font-latin: var(--font-latin-title), Georgia, serif;
   --font-chinese-body: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
-  --font-chinese-title: var(--font-kai), "BiauKai", "DFKai-SB", "Noto Sans TC", serif;
+  --font-chinese-title: var(--font-serif-tc), "Noto Serif TC", "Songti TC", serif;
   --font-body: var(--font-chinese-body);
   --font-title: var(--font-chinese-title);
-  --weight-title: 400;                    /* the Kai face has one weight */
+  --weight-title: 600;                    /* Noto Serif TC semibold (FIX-27) */
 
   --text-small: 0.9375rem;
   --text-body: 1.0625rem;
@@ -52,6 +52,7 @@
   --measure: 40rem;
   --gutter: clamp(1rem, 4vw, 2.5rem);
   --target: 44px;
+  --radius: 0.5rem;   /* the one corner radius: buttons, cards, controls (FIX-27) */
 }
 
 :lang(en) {

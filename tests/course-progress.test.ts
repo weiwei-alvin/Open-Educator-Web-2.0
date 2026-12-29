@@ -1,11 +1,13 @@
 import assert from "node:assert/strict";
-import { loadCourse } from "../lib/course/load.ts";
+import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { localizeCourse } from "../lib/course/localize.ts";
 import { isCheck } from "../lib/course/types.ts";
+import { CONTENT_VERSION } from "../lib/course/content-version.ts";
 import { checkState, conceptMarks, emptyProgress, parseProgress, pendingBlock, revealAnswer, tryAnswer, understood, type Progress } from "../lib/course/progress.ts";
 
-const [unit, unit2] = localizeCourse(loadCourse("teaching-present-perfect"), "zh").units;
+const file = new URL("../content/courses/teaching-present-perfect.json", import.meta.url);
+const [unit, unit2] = localizeCourse(JSON.parse(readFileSync(file, "utf8")), "zh").units;
 // Gating closed: see parse2 below.
 const parse = (saved: unknown) => parseProgress(JSON.stringify(saved), unit, false);
 
@@ -17,17 +19,34 @@ const done: Progress = {
   finished: true,
 };
 
-test("saved progress comes back unchanged", () => {
-  assert.deepEqual(parse(done), done);
+test("saved progress comes back unchanged, stamped with activity id and content version", () => {
+  // FIX-26: loading migrates the record; answers and position are the
+  // same, and the position now also names its activity.
+  const stamped = {
+    ...done,
+    activityId: unit.steps[done.step].id,
+    reachedActivityId: unit.steps[done.reached].id,
+    contentVersion: CONTENT_VERSION,
+  };
+  assert.deepEqual(parse(done), stamped);
   const dated = { ...done, finishedAt: "2027-01-04T12:00:00.000Z" };
-  assert.deepEqual(parse(dated), dated);
-  assert.deepEqual(parse({ ...done, finishedAt: "soon" }), done);
-  assert.deepEqual(parse({ ...done, step: 2, finished: false }), { ...done, step: 2, finished: false });
+  assert.deepEqual(parse(dated), { ...stamped, finishedAt: dated.finishedAt });
+  assert.deepEqual(parse({ ...done, finishedAt: "soon" }), stamped);
+  assert.deepEqual(parse({ ...done, step: 2, finished: false }), {
+    ...stamped,
+    step: 2,
+    activityId: unit.steps[2].id,
+    finished: false,
+  });
 });
 
 test("missing or damaged data starts from the beginning", () => {
   for (const raw of [null, "", "{", "null", "7", '"x"', "[]"]) {
-    assert.deepEqual(parseProgress(raw, unit), emptyProgress, String(raw));
+    assert.deepEqual(
+      parseProgress(raw, unit),
+      { ...emptyProgress, activityId: unit.steps[0].id, reachedActivityId: unit.steps[0].id },
+      String(raw),
+    );
   }
 });
 
@@ -81,7 +100,13 @@ test("concepts are counted when answered, not when the explanation was opened", 
 
 test("answers survive a reload, and edited data cannot pass a question", () => {
   const shown = revealAnswer(answer(emptyProgress, wrong[0], wrong[1]), first);
-  for (const p of [answer(emptyProgress, wrong[0]), answer(emptyProgress, wrong[0], first.answer), shown]) assert.deepEqual(parse2(p), p);
+  for (const p of [answer(emptyProgress, wrong[0]), answer(emptyProgress, wrong[0], first.answer), shown]) {
+    assert.deepEqual(parse2(p), {
+      ...p,
+      activityId: unit2.steps[0].id,
+      reachedActivityId: unit2.steps[0].id,
+    });
+  }
   assert.deepEqual(parse2({ tries: { [first.id]: [wrong[0], wrong[0], "x", 3, first.answer, wrong[1]] } }).tries, { [first.id]: [wrong[0], first.answer] });
   for (const forged of [
     { choices: { [first.id]: first.answer } },
