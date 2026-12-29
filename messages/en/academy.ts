@@ -30,6 +30,18 @@ export const academy: Translation<typeof source> = {
     C11: "Digital TCSL, Online Teaching and AI Tools",
     C12: "Differentiated TCSL for Diverse and Heritage Classrooms",
   },
+  catalog: {
+    title: "Full course catalog (planning edition)",
+    summary: "Five domains, twenty-one disciplines, sixty-three topic modules, and 126 courses. This catalog is a planning edition: only 11.2 Backward Design is open; the rest are marked as planned and not yet available. Course titles below are in Chinese pending translation.",
+    pathsTitle: "Five problem-based paths",
+    pathsIntro: "Start from the difficulty in front of you and follow a path course by course.",
+    browse: "Browse courses in this discipline",
+    planned: "Planned",
+    open: "Open — see syllabus",
+    prerequisite: "Required prerequisite",
+    suggested: "Suggested before",
+    mandarinNote: "The catalog currently covers the English-teaching track; the Mandarin specialization catalog is in planning, and the common-core courses apply to you as well.",
+  },
   domains: {
     foundations: "Foundations of Education",
     language: "Language Education Specialization",
