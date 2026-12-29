@@ -283,3 +283,5 @@ FIX-01 gitleaks CI（增量掃描、自訂金鑰檔規則，本機 binary 實測
 - 2026-12-29（小卡）：完全開放仍被擋補修（分支 `bd-open-access`）。戴良維實測仍跳「請先回答這一步的每個問題」——該分支尚未推送部署，線上站無旗標。盤點全 repo：needChoice/needCheck/needReflection 僅 `UnitPlayer.forward` 一處顯示，pendingBlock 僅 forward 與 parseProgress 兩處呼叫。補修：放行決策收進 `lib/course/progress.ts` 新增 `blockingBlock`（open 時一律 undefined，涵蓋下一步、最後一步完成、完成畫面下一模組連結；關旗標回 pendingBlock 原 gating），UnitPlayer 改用之；旗標解析容忍大小寫與空白。作答記錄與答案驗證不變。驗證：lint 0 錯誤（5 既有警告）、npm test 134/134（新增全課兩門課每節未作答 open 不擋/closed 恢復、旗標解析）。未驗證：部署後真瀏覽器走查（推送部署後須實測）。未推送，等主代理推送。
 
 - 2026-12-29（小卡）：工單第二線 FIX-07/08/09/10/12，分支 `fix-line-b`。大綱主按鈕收斂 1 顆連 M0、微學習改 15 分鐘體驗入口；互動邊框 #6b8575（對紙面 3.9:1）；M6–M8 方法卡出處說明改對應階段；README/SPEC 模型名同步 Workers AI、藍圖入 repo；案例數據定義 lint 測試新增。lint 0 錯誤；npm test 有 1 項語言測試失敗（同意揭露英文詞，屬第一線 FIX-04 改動範圍，非本線）。未推送。
+
+- 2026-12-29 FIX-22/23/24 投稿包準備文件（docs/submission/FIX-22-23-24-prep.md）：呼叫端部署清單、英文文案草稿、截圖/影片清單、pilot 模板；部署錄影邀請待核准。
