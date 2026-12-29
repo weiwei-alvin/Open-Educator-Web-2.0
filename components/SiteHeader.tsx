@@ -8,6 +8,7 @@ import { pendingReports, type Round } from "@/lib/learning/engine";
 import { htmlLang, switchLocalePath, type Locale } from "@/lib/locale";
 import { currentArea } from "@/lib/navigation";
 import { useLocalToday, useToday } from "./experiment/useToday";
+import { BackupMenu } from "./BackupMenu";
 import { usePortfolio } from "./portfolio/usePortfolio";
 import styles from "./SiteHeader.module.css";
 
@@ -21,7 +22,7 @@ const other = {
 
 type Props = {
   locale: Locale;
-  messages: Pick<Messages["common"], "siteName" | "navLabel" | "nav" | "pending"> & { currentHere: string };
+  messages: Pick<Messages["common"], "siteName" | "navLabel" | "nav" | "pending" | "backup"> & { currentHere: string };
   rounds: Round[];
 };
 
@@ -41,6 +42,7 @@ export function SiteHeader({ locale, messages, rounds }: Props) {
           <img src="/logo/oew.svg" width={40} height={40} alt="" className={styles.logo} />
           {messages.siteName}
         </Link>
+        <BackupMenu messages={messages.backup} />
         <Link
           href={switchLocalePath(pathname, target.locale)}
           hrefLang={htmlLang[target.locale]}

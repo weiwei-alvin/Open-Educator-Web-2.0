@@ -196,3 +196,90 @@ function readTries(data: unknown, block: CheckBlock<string>): string[] {
 function clamp(value: unknown, max: number): number {
   return Number.isInteger(value) ? Math.min(Math.max(value as number, 0), max) : 0;
 }
+
+/**
+ * Saved progress as stored, with only shape checks. For gathering a
+ * teacher's writing across units (the capstone) and for backups, where the
+ * full content of every other unit must not be shipped to the browser just
+ * to validate answers against it (FIX-21). Answer validation against the
+ * course still happens in parseProgress when that unit itself is opened.
+ */
+export function storedProgress(raw: string | null): Progress {
+  let saved: Partial<Progress>;
+  try {
+    saved = JSON.parse(raw ?? "null") ?? {};
+  } catch {
+    return emptyProgress;
+  }
+  if (typeof saved !== "object") return emptyProgress;
+  const strings = (value: unknown): Record<string, string> =>
+    value && typeof value === "object"
+      ? Object.fromEntries(
+          Object.entries(value).filter((entry): entry is [string, string] => typeof entry[1] === "string"),
+        )
+      : {};
+  const progress: Progress = {
+    step: Number.isInteger(saved.step) && (saved.step as number) >= 0 ? (saved.step as number) : 0,
+    reached: Number.isInteger(saved.reached) && (saved.reached as number) >= 0 ? (saved.reached as number) : 0,
+    choices: strings(saved.choices),
+    reflections: strings(saved.reflections),
+    finished: saved.finished === true,
+  };
+  if (saved.tries && typeof saved.tries === "object") {
+    progress.tries = Object.fromEntries(
+      Object.entries(saved.tries).filter(
+        (entry): entry is [string, string[]] =>
+          Array.isArray(entry[1]) && entry[1].every((item) => typeof item === "string"),
+      ),
+    );
+  }
+  if (Array.isArray(saved.revealed)) {
+    progress.revealed = saved.revealed.filter((item): item is string => typeof item === "string");
+  }
+  if (typeof saved.finishedAt === "string" && !Number.isNaN(Date.parse(saved.finishedAt))) {
+    progress.finishedAt = saved.finishedAt;
+  }
+  if (typeof saved.savedAt === "string" && !Number.isNaN(Date.parse(saved.savedAt))) {
+    progress.savedAt = saved.savedAt;
+  }
+  return progress;
+}
+
+/**
+ * Whether a unit was started or finished, read from its saved progress
+ * alone. This is what other units' pages need; shipping every unit's full
+ * content to compute it made each module page carry the whole course
+ * (FIX-21). The finished flag is trusted here; opening the unit itself
+ * still re-validates answers through parseProgress.
+ */
+export function progressMark(
+  id: string,
+  raw: string | null,
+): { id: string; started: boolean; finished: boolean; finishedAt?: string } {
+  const { reached, choices, finished, finishedAt } = storedProgress(raw);
+  return {
+    id,
+    started: finished || reached > 0 || Object.keys(choices).length > 0,
+    finished,
+    ...(finished && finishedAt ? { finishedAt } : {}),
+  };
+}
+
+/**
+ * Merges a save into what is already stored, keeping answers for steps
+ * that are not loaded on this page yet. Module pages send only the first
+ * section up front and load the rest on demand (FIX-21); without this, an
+ * answer given before the rest arrives would erase earlier sections'
+ * answers when saved. The new save wins wherever both have a value;
+ * clearing a unit still goes through an explicit delete, not a save.
+ */
+export function mergeProgress(stored: Progress, next: Progress): Progress {
+  return {
+    ...stored,
+    ...next,
+    choices: { ...stored.choices, ...next.choices },
+    reflections: { ...stored.reflections, ...next.reflections },
+    tries: { ...stored.tries, ...next.tries },
+    revealed: [...new Set([...(stored.revealed ?? []), ...(next.revealed ?? [])])],
+  };
+}

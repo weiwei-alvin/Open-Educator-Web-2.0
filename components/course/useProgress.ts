@@ -2,7 +2,7 @@
 
 import { useCallback, useMemo, useSyncExternalStore } from "react";
 import { isUnsaved, read, subscribe, write } from "@/lib/browser-store";
-import { parseProgress, progressKey, type Progress } from "@/lib/course/progress";
+import { mergeProgress, parseProgress, progressKey, storedProgress, type Progress } from "@/lib/course/progress";
 import type { Unit } from "@/lib/course/types";
 
 export function useProgress(courseId: string, unit: Unit<string>) {
@@ -10,7 +10,16 @@ export function useProgress(courseId: string, unit: Unit<string>) {
   const raw = useSyncExternalStore(subscribe, () => read(key), () => null);
   const cannotSave = useSyncExternalStore(subscribe, () => isUnsaved(key), () => false);
   const progress = useMemo(() => parseProgress(raw, unit), [raw, unit]);
-  const save = useCallback((next: Progress) => write(key, JSON.stringify({ ...next, savedAt: new Date().toISOString() })), [key]);
+  // Merge into what is stored so answers for sections not loaded on
+  // this page yet survive a save (FIX-21 on-demand sections).
+  const save = useCallback(
+    (next: Progress) =>
+      write(
+        key,
+        JSON.stringify({ ...mergeProgress(storedProgress(read(key)), next), savedAt: new Date().toISOString() }),
+      ),
+    [key],
+  );
   const clear = useCallback(() => write(key, null), [key]);
   return { progress, save, clear, cannotSave };
 }

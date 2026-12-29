@@ -2,7 +2,13 @@
 
 > 更正註（2026-12-29，FIX-10）：以下 12-28～12-29 各條「未推送／未部署／待核准」是寫作當下狀態；這些改動多數已推送 main 並部署公開站（見 git log）。D2 README 已改 IndexedDB、D5 課綱形式移除不存在的工作坊、D6 tour 文案改兩個入口、D7 藍圖已入 repo `docs/backward-design/blueprint.md`。
 
-最後更新：2026-12-29（小卡，工單第二線 FIX-16/17/18，分支 `fix-line-d`）
+最後更新：2026-12-29（小卡，FIX-19/20＋FIX-21 合併，分支 `fix-line-e`）
+## 2026-12-29 小卡：FIX-19/20（`77b0e36`）合併 FIX-21（`da6f19c`，分支 `fix-line-e`，未推送）
+
+衝突 5 檔全解、兩邊功能都保留：模組頁 M8 用 FIX-21 的 `courseId`/`unitIds`/`diagnosticUnit` 瘦身傳法，同時保留 FIX-19 試教回報區；`CapstoneReport` 保留 `CONTENT_VERSION` 備份（FIX-20）＋`storedProgress` 已存寫作組裝（FIX-21），刪未用 `parseProgress`/`Unit` import；`modules.ts` 同時讀 catalog 單一登錄（FIX-19）與 `diagnosticSource`/`analysisSource` 瘦身來源（FIX-21）；中英 course 文案同時保留 `practiceReport` 與載入中/失敗/重試三鍵。合併後補一處接縫：`practiceReport` 是頁面層文案，加入 `playerMessages` 的 Omit 與 module-payload 測試排除清單，不進播放器 payload。驗證：npm test 166/166、lint 0 錯誤（5 既有警告）、tsc 僅既有 bd-dedup 5 項（與 FIX-21 記錄相同，非本次引入）。未驗證：真瀏覽器走查、build 載重量測（合併後未重量）、真機。未推送，待戴良維核准。
+## 2026-12-29 小卡：FIX-21 模組頁載重拆分（分支 `fix-line-e2`，未推送）
+
+根源：模組頁把九個模組全文（`units`）傳給播放器等 client 元件，只為算 started/finished 與組裝期末報告，HTML/RSC 每頁都背整門課。拆分：頁面只帶當前模組第一節，其餘節由新靜態路由 `/course-units/backward-design/<m>/<locale>` 按需載入（預渲染 JSON，載入中/失敗重試文案中英同步）；其他模組只傳 id（marks 改讀已存進度 `progressMark`）；期末組裝改讀已存寫作（`storedProgress`）；M0 診斷/M1 分析報告改用瘦身來源（`diagnosticSource`/`analysisSource`，等值測試鎖定）；播放器訊息只傳用到的子集（`playerMessages`）；保存進度改合併寫入（`mergeProgress`），未載入節的答案不會被洗掉；順修 FIX-18 漏接的 locale 傳遞（UnitPlayer→BlockView→Check）。量測（build 預渲染檔，暫時略過既有 TS 錯誤量測、未提交該設定）：改前 zh HTML 296,601–302,081B／RSC 約 268KB、en HTML 344,743–349,626B／RSC 約 315KB；改後 zh HTML 33,707–47,214B／RSC 21,383–31,783B、en HTML 35,551–49,190B／RSC 22,577–33,221B，九模組雙語全 ≤80KB；HTML gzip 最大 13,692B，按需 JSON 最大 49,691B（gzip 14,134B），Slow 4G（1.6Mbps）估算 HTML+JSON 傳輸約 0.14 秒（估算、非真機節流實測）。本機 server 實測：m1 頁 200（43,091B，第一節在 HTML、第四節文字不在）、JSON 200（45,683B，6 節完整）、不存在模組 404。驗證：npm test 155/155（新增 module-payload 6 項）、lint 0 錯誤（5 既有警告）、tsc 僅剩既有 bd-dedup 5 項（改前另有 locale 2 項已修；完整 build 因此仍需該 5 項先修）。未驗證：真瀏覽器走查（載入中畫面、回訪接續、完成後概念標記）、真機 4G、部署後 CDN 快取。內容檔本身未拆檔（每 Lesson 一檔屬 FIX-29）。未推送，待戴良維核准。
 ## 2026-12-29 小卡：工單第二線 FIX-16/17/18（分支 `fix-line-d`，未推送）
 
 FIX-16 工作表檢查：AI 假設「還缺什麼」不再預填證據任務欄（留在假設本身）；按檢查時必填空白逐格列出缺漏，不再假通過。FIX-17 首頁分流：雙門免展開直接可見、首頁一個主按鈕、聚光導覽不自動彈出（說明中心重播主動開啟才開）、刪「認識這個網站／自行探索」入口卡。FIX-18 英文標點與列印：共用元件標點依 locale（新增 lib/punct.ts，英文頁全形標點 0）、麵包屑 m0–m8 顯示模組名、列印時 reveal 強制顯示不空白。驗證：npm test 142/142、lint 0 錯誤（5 既有警告）、check:content 通過；tsc 僅既有 PageProps/LayoutProps 30 項（worktree 無產生型別，與基準相同）。未驗證：390px/桌機截圖、首次造訪走查、列印預覽截圖、真機。未推送，待戴良維核准。
@@ -283,5 +289,7 @@ FIX-01 gitleaks CI（增量掃描、自訂金鑰檔規則，本機 binary 實測
 - 2026-12-29（小卡）：完全開放仍被擋補修（分支 `bd-open-access`）。戴良維實測仍跳「請先回答這一步的每個問題」——該分支尚未推送部署，線上站無旗標。盤點全 repo：needChoice/needCheck/needReflection 僅 `UnitPlayer.forward` 一處顯示，pendingBlock 僅 forward 與 parseProgress 兩處呼叫。補修：放行決策收進 `lib/course/progress.ts` 新增 `blockingBlock`（open 時一律 undefined，涵蓋下一步、最後一步完成、完成畫面下一模組連結；關旗標回 pendingBlock 原 gating），UnitPlayer 改用之；旗標解析容忍大小寫與空白。作答記錄與答案驗證不變。驗證：lint 0 錯誤（5 既有警告）、npm test 134/134（新增全課兩門課每節未作答 open 不擋/closed 恢復、旗標解析）。未驗證：部署後真瀏覽器走查（推送部署後須實測）。未推送，等主代理推送。
 
 - 2026-12-29（小卡）：工單第二線 FIX-07/08/09/10/12，分支 `fix-line-b`。大綱主按鈕收斂 1 顆連 M0、微學習改 15 分鐘體驗入口；互動邊框 #6b8575（對紙面 3.9:1）；M6–M8 方法卡出處說明改對應階段；README/SPEC 模型名同步 Workers AI、藍圖入 repo；案例數據定義 lint 測試新增。lint 0 錯誤；npm test 有 1 項語言測試失敗（同意揭露英文詞，屬第一線 FIX-04 改動範圍，非本線）。未推送。
-
-- 2026-12-29 FIX-22/23/24 投稿包準備文件（docs/submission/FIX-22-23-24-prep.md）：呼叫端部署清單、英文文案草稿、截圖/影片清單、pilot 模板；部署錄影邀請待核准。
+- 2026-12-29（小卡）：工單 FIX-19＋FIX-20，分支 `fix-line-e`（基於 origin/main `ad63c8e`；/tmp 空間被其他線 worktree 佔滿，本線 worktree 改放 `~/workspace/projects/oew-e-wt`）。
+  - FIX-19：`backward-design` 登錄 catalog（微課程仍第一，`firstCoursePart` 不變），`modules.ts` 改讀 catalog 單一登錄；新增 `lib/learning/flagship.ts` 純函式由同一份模組進度算 M0–M8 狀態與期末十件作品。`/zh/pathway` 我的學習新增旗艦課區（完成數、下一模組、M0–M8 各列狀態/步數/寫作處數、試教回報連結）；`/zh/portfolio` 成長檔案新增旗艦課區（模組進度＋十件作品狀態與全文、回模組連結、試教回報連結），只在開始過旗艦課後顯示。兩頁都經 browser-store 即時訂閱，完成任一模組即反映（含跨分頁）。M8 完成畫面新增試教回報區，連到 practice 頁並明說需先有完成教案。中英同步、中文全「您」。
+  - FIX-20：頁首新增「備份」選單（`components/BackupMenu.tsx`＋`lib/backup.ts`）：2 次點擊匯出全部紀錄 JSON（只含 `oew:` 紀錄，含 `contentVersion` 與匯出時間）；還原先驗證檔案，覆寫不同既有紀錄前跳確認（列筆數），取消不動任何紀錄，不靜默覆蓋。`CONTENT_VERSION`（2026-12-29）在 `lib/course/content-version.ts`，catalog 轉出；M8 期末備份也帶 contentVersion，舊備份無此欄仍可還原。成長檔案匯出說明同步改為可還原。
+  - 驗證：`npm test` 160/160（新增 flagship 5 項：登錄、未開始、完成 M0 即反映進度與作品、進行中狀態、全完成；backup 6 項：contentVersion、非備份檔拒絕、空瀏覽器免確認、同值非衝突、衝突扣留不覆寫、舊期末備份相容）；`npm run lint` 0 錯誤（5 個既有警告，皆非本線檔案）。未驗證：截圖走查（VM 無可用瀏覽器，未做完成 M0 前後對照截圖）；`npm run build` 因 worktree 的 node_modules 為 symlink、Turbopack 拒絕解析而未跑通（環境限制，非程式錯誤）；`tsc --noEmit` 有既有錯誤（unitId page、BlockView、bd-dedup，非本線檔案，基底即存在）。catalog 登錄後 `/courses/backward-design` 通用課程頁也會產生（與學院模組頁共用同一份進度），通用路由收斂屬 FIX-25。未推送、未部署，等戴良維核准與獨立驗收。

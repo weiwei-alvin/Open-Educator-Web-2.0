@@ -140,5 +140,13 @@ export const course: Translation<typeof source> = {
       "trial-revision": "10 Trial teaching and revision report",
     },
   },
+  practiceReport: {
+    title: "Try it in your classroom, then report back",
+    body: "The unit you redesigned deserves a real trial. After teaching it, write what your students actually did on the trial-teaching report page, then come back and revise. That page needs a finished lesson plan first; if you don’t have one yet, write one there.",
+    link: "Go to the trial-teaching report",
+  },
+  loadingStep: "Loading this section…",
+  loadFailed: "This section could not be loaded; the connection may be unstable.",
+  retryLoad: "Try again",
   timer: { start: "Use a 5-minute timer (optional)", stop: "Turn the timer off", left: "{m}:{s} left, no rush", done: "Time is up. Stop or keep going, either is fine." },
 };

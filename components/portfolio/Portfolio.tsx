@@ -4,7 +4,8 @@ import Link from "next/link";
 import { Fragment, useMemo, useSyncExternalStore } from "react";
 import { read, subscribe } from "@/lib/browser-store";
 import { conceptMarks, parseProgress, progressKey, understood } from "@/lib/course/progress";
-import type { Unit } from "@/lib/course/types";
+import type { Course, Unit } from "@/lib/course/types";
+import { flagshipState } from "@/lib/learning/flagship";
 import { download, fileDate, formatDate, formatDay } from "@/lib/download";
 import type { Messages } from "@/lib/i18n";
 import { portfolioJson, portfolioMarkdown, type ProgressLine } from "@/lib/portfolio/export";
@@ -15,18 +16,22 @@ import { examplesOf, planNow } from "@/lib/portfolio/worksheet";
 import buttons from "../course/UnitPlayer.module.css";
 import { Restart } from "../course/Restart";
 import { StatusTag } from "../StatusTag";
+import { useCourseProgress } from "../learning/useCourseProgress";
 import { ExperimentEntry, type ExperimentPart } from "./ExperimentEntry";
 import styles from "./Portfolio.module.css";
 import { Timeline } from "./Timeline";
 import { Fact, ResumeCard, type CoursePart } from "./ResumeCard";
 import { updatePortfolio, usePortfolio } from "./usePortfolio";
 
-type Props = { part: CoursePart; messages: Messages["portfolio"]["records"]; worksheet: Messages["worksheet"]; experiment: ExperimentPart; practice: Messages["practice"]; concepts: string };
+type Props = { part: CoursePart; messages: Messages["portfolio"]["records"]; worksheet: Messages["worksheet"]; experiment: ExperimentPart; practice: Messages["practice"]; concepts: string; flagship: Course<string>; pieceTitles: Record<string, string> };
 
-export function Portfolio({ part, messages: m, worksheet: w, experiment, practice: p, concepts }: Props) {
+export function Portfolio({ part, messages: m, worksheet: w, experiment, practice: p, concepts, flagship: flagshipCourse, pieceTitles }: Props) {
   const { locale, courseId, unit, units, sheetUnitId, block } = part;
   const { portfolio, ready, cannotSave } = usePortfolio();
   const taken = useTakenUnits(courseId, units);
+  const flagshipUnits = useMemo(() => flagshipCourse.units.filter(({ status }) => status === "open"), [flagshipCourse]);
+  const flagshipProgress = useCourseProgress(flagshipCourse.id, flagshipUnits);
+  const flagship = flagshipState(flagshipCourse, flagshipProgress);
   if (!ready) return <p role="status">{m.loading}</p>;
 
   const examples = examplesOf(block);
@@ -50,7 +55,7 @@ export function Portfolio({ part, messages: m, worksheet: w, experiment, practic
       }),
     };
   });
-  const nothing = portfolio.records.length === 0 && portfolio.experiments.length === 0 && lines.length === 0;
+  const nothing = portfolio.records.length === 0 && portfolio.experiments.length === 0 && lines.length === 0 && !flagship.started;
   const now = (record: MicroCourseRecord) => planNow(record.sheet, examples);
 
   // Newest first, whatever kind of record it is.
@@ -104,6 +109,50 @@ export function Portfolio({ part, messages: m, worksheet: w, experiment, practic
           ))}
         </ol>
       </section>
+
+
+      {flagship.started && (
+        <section className={styles.records} aria-labelledby="flagship-title">
+          <h2 id="flagship-title">{m.flagship.title}</h2>
+          <p className="prose">
+            {m.flagship.summary
+              .replace("{n}", String(flagship.done))
+              .replace("{m}", String(flagship.total))
+              .replace("{w}", String(flagship.worksWritten))}
+          </p>
+          <h3>{m.flagship.modules}</h3>
+          <ol className={styles.list}>
+            {flagship.modules.map(({ unit, status }) => (
+              <li key={unit.id}>
+                <p>
+                  <Link href={`/${locale}/academy/backward-design/${unit.id}`}>
+                    {unit.label}：{unit.title}
+                  </Link>{" "}
+                  <StatusTag>{m.flagship.status[status]}</StatusTag>
+                </p>
+              </li>
+            ))}
+          </ol>
+          <h3>{m.flagship.works}</h3>
+          <ol className={styles.list}>
+            {flagship.works.map((work) => (
+              <li key={work.id}>
+                <p>
+                  {pieceTitles[work.id] ?? work.id}{" "}
+                  <StatusTag>{work.status === "draft" ? m.flagship.workDraft : m.flagship.workMissing}</StatusTag>
+                </p>
+                {work.text && <p className={styles.words}>{work.text}</p>}
+                <p>
+                  <Link href={`/${locale}/academy/backward-design/${work.from[work.from.length - 1]}`}>{m.flagship.openModule}</Link>
+                </p>
+              </li>
+            ))}
+          </ol>
+          <p>
+            <Link href={`/${locale}/courses/${courseId}/practice`}>{m.flagship.practice}</Link>
+          </p>
+        </section>
+      )}
 
       <Timeline locale={locale} items={timeline(portfolio, { practice: p, experiment, untitled: w.labels.planTitle, day })} messages={p.timeline} />
 

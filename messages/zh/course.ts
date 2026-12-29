@@ -140,5 +140,13 @@ export const course = {
       "trial-revision": "10 試教與修正報告",
     },
   },
+  practiceReport: {
+    title: "帶進教室試，再回來寫回報",
+    body: "您重新設計的單元，值得真的試一次。試過之後，到試教回報頁寫下學生實際的反應，再回來修訂。回報頁需要先有一份完成的教案；還沒有的話，先去寫一份。",
+    link: "去試教回報頁",
+  },
+  loadingStep: "正在載入這一節…",
+  loadFailed: "這一節載入失敗，可能是網路不穩。",
+  retryLoad: "再試一次",
   timer: { start: "用 5 分鐘計時（可選）", stop: "關掉計時", left: "還剩 {m}:{s}，不用趕", done: "時間到了。想停就停，想繼續也可以。" },
 };

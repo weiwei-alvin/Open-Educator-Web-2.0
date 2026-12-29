@@ -42,7 +42,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
         </a>
         <SiteHeader
           locale={locale}
-          messages={{ siteName: common.siteName, navLabel: common.navLabel, nav: common.nav, pending: common.pending, currentHere: navigation.currentHere }}
+          messages={{ siteName: common.siteName, navLabel: common.navLabel, nav: common.nav, pending: common.pending, backup: common.backup, currentHere: navigation.currentHere }}
           rounds={rounds.map(({ id, startsOn }) => ({ id, startsOn }))}
         />
         <Suspense fallback={null}><Motion /></Suspense>

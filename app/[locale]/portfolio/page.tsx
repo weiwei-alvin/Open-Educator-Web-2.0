@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { PageIntro } from "@/components/PageIntro";
 import { Portfolio } from "@/components/portfolio/Portfolio";
-import { firstCoursePart } from "@/lib/course/catalog";
+import { firstCoursePart, flagshipCourse } from "@/lib/course/catalog";
 import { currentRound, getRound } from "@/lib/experiment/round";
 import { getMessages } from "@/lib/i18n";
 import { toLocale } from "@/lib/locale";
@@ -28,7 +28,7 @@ export default async function PortfolioPage({ params }: PageProps<"/[locale]/por
         </p>
       </div>
 
-      {part && <Portfolio part={part} messages={m.records} worksheet={worksheet} experiment={{ messages: experiment, names }} practice={practice} concepts={course.concepts.count} />}
+      {part && <Portfolio part={part} messages={m.records} worksheet={worksheet} experiment={{ messages: experiment, names }} practice={practice} concepts={course.concepts.count} flagship={flagshipCourse(locale)} pieceTitles={course.capstone.pieces} />}
 
       <section className={styles.privacy} aria-labelledby="privacy-title">
         <h2 id="privacy-title">{m.privacy.title}</h2>

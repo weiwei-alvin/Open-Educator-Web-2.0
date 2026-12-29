@@ -6,13 +6,15 @@ import type { Progress } from "@/lib/course/progress";
 import { paragraphs } from "@/lib/course/paragraphs";
 import { isCheck, type Block, type CaseBlock, type ChoiceBlock, type CompareBlock, type MethodCardBlock, type GlossaryBlock, type MultiBlock, type ScaleBlock, type SortBlock, type TextBlock } from "@/lib/course/types";
 import type { Messages } from "@/lib/i18n";
+import type { PlayerMessages } from "@/lib/course/player-messages";
 import { Check } from "./Check";
 import styles from "./BlockView.module.css";
 
 type Props = {
+  locale: string;
   block: Block<string>;
   progress: Progress;
-  messages: Messages["course"];
+  messages: PlayerMessages;
   /** key is the block id, or block:item for scale and sort answers. */
   onChoose: (key: string, option: string) => void;
   onWrite: (text: string) => void;
@@ -21,7 +23,7 @@ type Props = {
 };
 
 /** Types without a case here are rejected in open units by lib/course/validate.ts. */
-export function BlockView({ block, progress, messages, onChoose, onWrite, onTry, onReveal }: Props) {
+export function BlockView({ locale, block, progress, messages, onChoose, onWrite, onTry, onReveal }: Props) {
   switch (block.type) {
     case "text": {
       if (isReferenceAnswer(block.id)) {
@@ -33,7 +35,7 @@ export function BlockView({ block, progress, messages, onChoose, onWrite, onTry,
       return <Case block={block} />;
     case "choice":
       if (isCheck(block)) {
-        return <Check block={block} progress={progress} messages={messages.tutor} onTry={onTry} onReveal={onReveal} />;
+        return <Check locale={locale} block={block} progress={progress} messages={messages.tutor} onTry={onTry} onReveal={onReveal} />;
       }
       return (
         <Choice
@@ -176,7 +178,7 @@ function Case({ block }: { block: CaseBlock<string> }) {
 type ChoiceProps = {
   block: ChoiceBlock<string>;
   picked: string | undefined;
-  messages: Messages["course"];
+  messages: PlayerMessages;
   /** key is the block id, or block:item for scale and sort answers. */
   onChoose: (option: string) => void;
 };
@@ -356,7 +358,7 @@ function Multi({ block, picked, onChoose }: { block: MultiBlock<string>; picked:
   );
 }
 
-function Sort({ block, progress, messages, onChoose }: { block: SortBlock<string>; progress: Progress; messages: Messages["course"]; onChoose: Props["onChoose"] }) {
+function Sort({ block, progress, messages, onChoose }: { block: SortBlock<string>; progress: Progress; messages: PlayerMessages; onChoose: Props["onChoose"] }) {
   const allAnswered = block.items.every((item) => progress.choices[`${block.id}:${item.id}`]);
   return (
     <div id={`block-${block.id}`} tabIndex={-1} className="stack">

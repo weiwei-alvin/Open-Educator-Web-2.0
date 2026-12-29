@@ -34,7 +34,7 @@ type Props = {
 export function ResumeCard({ part, messages: m, only }: Props) {
   const { locale, courseId, units, sheetUnitId, block } = part;
   const { portfolio, ready } = usePortfolio();
-  const marks = useUnitMarks(courseId, units);
+  const marks = useUnitMarks(courseId, units.map(({ id }) => id));
   const resume = ready ? findResume(portfolio, marks, examplesOf(block), fileDate()) : null;
   if (!resume || (only && !only.includes(resume.ask))) return null;
 

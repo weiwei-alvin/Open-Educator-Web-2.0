@@ -10,30 +10,31 @@ import {
   makeBackup,
   parseBackup,
 } from "@/lib/course/capstone";
-import { parseProgress, progressKey, type Progress } from "@/lib/course/progress";
-import type { Unit } from "@/lib/course/types";
+import { CONTENT_VERSION } from "@/lib/course/content-version";
+import { progressKey, storedProgress, type Progress } from "@/lib/course/progress";
 import { download } from "@/lib/download";
 import type { Messages } from "@/lib/i18n";
 
 type Props = {
   courseId: string;
   locale: string;
-  units: Unit<string>[];
+  /** Bare module ids; the pieces are gathered from saved writing alone (FIX-21). */
+  unitIds: readonly string[];
   messages: Messages["course"]["capstone"];
 };
 
 /** The ten capstone pieces gathered from every module, with export and backup. */
-export function CapstoneReport({ courseId, locale, units, messages: m }: Props) {
+export function CapstoneReport({ courseId, locale, unitIds, messages: m }: Props) {
   const [note, setNote] = useState("");
   const raw = useSyncExternalStore(
     subscribe,
-    () => units.map((unit) => read(progressKey(courseId, unit.id)) ?? "").join("\n"),
+    () => unitIds.map((id) => read(progressKey(courseId, id)) ?? "").join("\n"),
     () => "",
   );
   void raw;
   const byUnit: Record<string, Progress> = {};
-  for (const unit of units) {
-    byUnit[unit.id] = parseProgress(read(progressKey(courseId, unit.id)), unit);
+  for (const id of unitIds) {
+    byUnit[id] = storedProgress(read(progressKey(courseId, id)));
   }
   const pieces = buildCapstone(byUnit);
 
@@ -45,9 +46,9 @@ export function CapstoneReport({ courseId, locale, units, messages: m }: Props) 
         return;
       }
       if (backupConflicts(byUnit, backup).length > 0 && !window.confirm(m.restoreConflict)) return;
-      for (const unit of units) {
-        const saved = backup.units[unit.id];
-        if (saved) write(progressKey(courseId, unit.id), JSON.stringify(saved));
+      for (const id of unitIds) {
+        const saved = backup.units[id];
+        if (saved) write(progressKey(courseId, id), JSON.stringify(saved));
       }
       setNote(m.restored);
     });
@@ -84,7 +85,7 @@ export function CapstoneReport({ courseId, locale, units, messages: m }: Props) 
           type="button"
           className="btn-secondary"
           onClick={() =>
-            download(`${m.fileName}-backup.json`, "application/json", JSON.stringify(makeBackup(byUnit), null, 2))
+            download(`${m.fileName}-backup.json`, "application/json", JSON.stringify(makeBackup(byUnit, CONTENT_VERSION), null, 2))
           }
         >
           {m.backup}

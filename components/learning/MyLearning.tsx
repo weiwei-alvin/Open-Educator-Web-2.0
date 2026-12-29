@@ -20,6 +20,7 @@ import {
   type Round,
   type Suggestion,
 } from "@/lib/learning/engine";
+import { flagshipState } from "@/lib/learning/flagship";
 import type { Locale } from "@/lib/locale";
 import type { Level } from "@/lib/portfolio/experiment";
 import type { CourseState } from "@/lib/portfolio/practice";
@@ -34,6 +35,8 @@ import { useCourseProgress } from "./useCourseProgress";
 type Props = {
   locale: Locale;
   course: Course<string>;
+  /** The flagship backward-design course, M0-M8 (FIX-19). */
+  flagship: Course<string>;
   block: WorksheetBlock<string>;
   sheetUnitId: string;
   rounds: Round[];
@@ -52,10 +55,12 @@ const fill = (text: string, values: Record<string, string | number>) =>
 
 /** Everything here is worked out in the browser by lib/learning/engine.ts. */
 export function MyLearning(props: Props) {
-  const { locale, course, block, sheetUnitId, rounds, messages: m, states, levels, topic, planned } = props;
+  const { locale, course, flagship: flagshipCourse, block, sheetUnitId, rounds, messages: m, states, levels, topic, planned } = props;
   const { portfolio, ready } = usePortfolio();
   const units = useMemo(() => playedUnits(course), [course]);
   const progress = useCourseProgress(course.id, units);
+  const flagshipUnits = useMemo(() => flagshipCourse.units.filter(({ status }) => status === "open"), [flagshipCourse]);
+  const flagshipProgress = useCourseProgress(flagshipCourse.id, flagshipUnits);
   const today = useLocalToday();
   const roundToday = useToday();
   if (!ready || !today || !roundToday) return <p role="status">{m.loading}</p>;
@@ -66,6 +71,8 @@ export function MyLearning(props: Props) {
   const tasks = suggestions(learning);
   const overview = courseOverview(learning);
   const counts = dimensions(learning);
+  const flagship = flagshipState(flagshipCourse, flagshipProgress);
+  const moduleHref = (id: string) => `/${locale}/academy/backward-design/${id}`;
 
   const day = (value: string) => formatDay(value, locale);
   const list = (items: string[]) => items.join(locale === "zh" ? "、" : ", ");
@@ -163,6 +170,55 @@ export function MyLearning(props: Props) {
             </ul>
           </>
         )}
+      </section>
+
+
+      <section className={styles.section} aria-labelledby="flagship-title">
+        <h2 id="flagship-title">{m.flagship.title}</h2>
+        <div className={styles.course}>
+          <h3>
+            <Link href={`/${locale}/academy/backward-design`}>{flagshipCourse.title}</Link>
+          </h3>
+          <StatusTag>{fill(m.flagship.summary, { n: flagship.done, m: flagship.total, w: flagship.worksWritten })}</StatusTag>
+        </div>
+        {!flagship.started && (
+          <>
+            <p className="prose">{m.flagship.none}</p>
+            <p className="action-row">
+              <Link className="btn-primary" href={moduleHref(flagship.modules[0].unit.id)}>
+                {m.flagship.start}
+              </Link>
+            </p>
+          </>
+        )}
+        {flagship.started && flagship.next && (
+          <p>
+            <Link href={moduleHref(flagship.next.unit.id)}>
+              {fill(m.flagship.continueNext, { module: `${flagship.next.unit.label}：${flagship.next.unit.title}` })}
+            </Link>
+          </p>
+        )}
+        <ol className={styles.rows} aria-label={m.flagship.modules}>
+          {flagship.modules.map(({ unit, status, step, steps, written }) => (
+            <li key={unit.id}>
+              <span>
+                <Link href={moduleHref(unit.id)}>
+                  {unit.label}：{unit.title}
+                </Link>
+              </span>
+              <span className={styles.state}>
+                {m.flagship.status[status]}
+                {status === "started" && ` · ${fill(m.flagship.step, { n: step + 1, m: steps })}`}
+                {written > 0 && ` · ${fill(m.flagship.written, { n: written })}`}
+              </span>
+            </li>
+          ))}
+        </ol>
+        <p className="prose">
+          <Link href={`${courseHref}/practice`}>{m.flagship.practice}</Link>
+          {locale === "zh" ? "。" : ". "}
+          {m.flagship.practiceNote}
+        </p>
       </section>
 
       <details className={`${styles.section} ${styles.details}`}>

@@ -40,7 +40,7 @@ const namesOf: Record<PartName, readonly PracticeField[]> = { report: reportName
 export function Practice({ part, messages: m, planned, resume, cannotSaveText }: Props) {
   const { locale, courseId, units, sheetUnitId } = part;
   const { portfolio, ready, cannotSave } = usePortfolio();
-  const marks = useUnitMarks(courseId, units);
+  const marks = useUnitMarks(courseId, units.map(({ id }) => id));
   const [day, setDay] = useState("");
   const [problem, setProblem] = useState<{ at: PartName | "day"; text: string } | null>(null);
   if (!ready) return <p role="status">{m.loading}</p>;

@@ -54,7 +54,7 @@ type Props = {
 
 export function Worksheet({ locale, courseId, units, block, closing, messages: m }: Props) {
   const { portfolio, ready, cannotSave } = usePortfolio();
-  const marks = useUnitMarks(courseId, units);
+  const marks = useUnitMarks(courseId, units.map(({ id }) => id));
   const [checking, setChecking] = useState(false);
   const [problem, setProblem] = useState("");
   const examples = useMemo(() => examplesOf(block), [block]);

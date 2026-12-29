@@ -8,6 +8,7 @@ import { StatusTag } from "@/components/StatusTag";
 import { courses, getCourse } from "@/lib/course/catalog";
 import { worksheetOf } from "@/lib/course/types";
 import { getMessages } from "@/lib/i18n";
+import { playerMessages } from "@/lib/course/player-messages";
 import { isLocale } from "@/lib/locale";
 
 export const dynamicParams = false;
@@ -72,8 +73,8 @@ export default async function UnitPage({ params }: Props) {
           locale={locale}
           courseId={course.id}
           unit={unit}
-          units={units}
-          messages={m}
+          unitIds={units.map(({ id }) => id)}
+          messages={playerMessages(m)}
           next={next && { href: `/${locale}/courses/${course.id}/${next.id}`, title: next.title }}
           afterFinish={back}
         />

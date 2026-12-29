@@ -89,10 +89,10 @@ export function capstoneMarkdown(pieces: PieceState[], titles: Record<string, st
     .join("\n\n");
 }
 
-export type Backup = { kind: "oew-backward-design-backup"; version: 1; units: Record<string, Progress> };
+export type Backup = { kind: "oew-backward-design-backup"; version: 1; contentVersion?: string; units: Record<string, Progress> };
 
-export function makeBackup(units: Record<string, Progress>): Backup {
-  return { kind: "oew-backward-design-backup", version: 1, units };
+export function makeBackup(units: Record<string, Progress>, contentVersion?: string): Backup {
+  return { kind: "oew-backward-design-backup", version: 1, ...(contentVersion ? { contentVersion } : {}), units };
 }
 
 /** Validates a backup file before anything is restored; returns null when it is not one. */

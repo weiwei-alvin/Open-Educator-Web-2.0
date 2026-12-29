@@ -22,6 +22,16 @@ export const common: Translation<typeof source> = {
     comingSoon: "Coming soon",
     planned: "Planned",
   },
+  backup: {
+    menu: "Backup",
+    export: "Export full backup",
+    restore: "Restore backup",
+    note: "The backup file holds all your records in this browser and is saved only to your device. Nothing is sent.",
+    bad: "That file is not a backup of this site; nothing was restored.",
+    conflict: "Restoring will overwrite {n} of your existing records. Restore anyway? Cancelling leaves your records untouched.",
+    restored: "Backup restored.",
+    cancelled: "Restore cancelled; your records were not touched.",
+  },
   footer: {
     mission: "Empowering every educator to become a better educator.",
     preview: "Courses marked “Coming soon” are not open yet; everything else is ready to start.",

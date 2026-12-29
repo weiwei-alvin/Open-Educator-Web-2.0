@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { MyLearning } from "@/components/learning/MyLearning";
 import { PageIntro } from "@/components/PageIntro";
-import { courses, firstCoursePart, getCourse } from "@/lib/course/catalog";
+import { courses, firstCoursePart, flagshipCourse, getCourse } from "@/lib/course/catalog";
 import { rounds } from "@/lib/experiment/round";
 import { getMessages } from "@/lib/i18n";
 
@@ -24,6 +24,7 @@ export default async function PathwayPage({ params }: PageProps<"/[locale]/pathw
         <MyLearning
           locale={part.locale}
           course={course}
+          flagship={flagshipCourse(locale)}
           block={part.block}
           sheetUnitId={part.sheetUnitId}
           rounds={rounds.map(({ id, startsOn }) => ({ id, startsOn }))}

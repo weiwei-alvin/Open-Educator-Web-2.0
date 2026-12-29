@@ -97,3 +97,93 @@ export function buildDiagnostic(unit: Unit<string>, progress: Progress): Diagnos
     goal: reflection("m0-personal-goal"),
   };
 }
+
+/** Blocks buildDiagnostic reads, besides the m0-scenario-* check questions. */
+const diagnosticChoiceIds = new Set([
+  "m0-initial-judgment",
+  "m0-habit-start",
+  "m0-habit-timing",
+  "m0-habit-success",
+  "m0-rejudge",
+  "m0-project-kind",
+  "m0-dilemma",
+]);
+const diagnosticReflectionIds = [
+  "m0-initial-reason",
+  "m0-expectation",
+  "m0-rejudge-reason",
+  "m0-project-basic",
+  "m0-project-unit",
+  "m0-original-plan",
+  "m0-hypothesis",
+  "m0-personal-goal",
+];
+
+/**
+ * The smallest form of the M0 unit that still produces the same diagnostic:
+ * only the blocks buildDiagnostic reads, with prompts, feedback and
+ * explanations dropped. The M8 page shows the M0 diagnostic again; sending
+ * the whole M0 unit there would put two modules on one page (FIX-21).
+ * Reflection blocks stay as bare stubs so parseProgress keeps the writing.
+ */
+export function diagnosticSource(unit: Unit<string>): Unit<string> {
+  const blocks: Block<string>[] = [];
+  for (const step of unit.steps) {
+    for (const block of step.blocks) {
+      if (block.id === "m0-self-assessment" && block.type === "scale") {
+        blocks.push({
+          id: block.id,
+          type: "scale",
+          prompt: "",
+          note: "",
+          // Only the count matters (parseProgress range-checks against it).
+          levels: block.levels.map(() => ""),
+          groups: block.groups.map((group) => ({
+            id: group.id,
+            label: group.label,
+            items: group.items.map((item) => ({ id: item.id, label: "" })),
+          })),
+        });
+      } else if (
+        (diagnosticChoiceIds.has(block.id) || block.id.startsWith("m0-scenario-")) &&
+        (block.type === "choice" || block.type === "multi")
+      ) {
+        // Scenario checks only need ids and the answer; other choices
+        // show the picked label in the diagnostic, so theirs stay.
+        const scenario = block.id.startsWith("m0-scenario-");
+        const options = block.options.map((option) => ({
+          id: option.id,
+          label: scenario ? "" : option.label,
+          feedback: "",
+        }));
+        blocks.push(
+          block.type === "multi"
+            ? { id: block.id, type: "multi", prompt: "", options: options.map(({ id, label }) => ({ id, label })) }
+            : isCheck(block)
+              ? {
+                  id: block.id,
+                  type: "choice",
+                  prompt: "",
+                  options,
+                  answer: block.answer,
+                  concept: "",
+                  hint: "",
+                  explanation: "",
+                }
+              : { id: block.id, type: "choice", prompt: "", options },
+        );
+      }
+    }
+  }
+  for (const id of diagnosticReflectionIds) {
+    blocks.push({ id, type: "reflection", prompt: "", hint: "" });
+  }
+  return {
+    id: unit.id,
+    label: unit.label,
+    title: unit.title,
+    summary: "",
+    status: unit.status,
+    steps: [{ id: "diagnostic", title: "", blocks }],
+  };
+}

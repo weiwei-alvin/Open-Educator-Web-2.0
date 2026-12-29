@@ -7,6 +7,7 @@ import { DiagnosticReport } from "@/components/course/DiagnosticReport";
 import { UnitPlayer } from "@/components/course/UnitPlayer";
 import { StatusTag } from "@/components/StatusTag";
 import { backwardDesignCourse, getModule } from "@/lib/course/modules";
+import { playerMessages } from "@/lib/course/player-messages";
 import { getMessages } from "@/lib/i18n";
 
 export const dynamicParams = false;
@@ -28,9 +29,8 @@ export default async function ModulePage({ params }: Props) {
   const { locale, moduleId } = await params;
   const found = getModule(moduleId, locale);
   if (!found) notFound();
-  const { course, unit, units } = found;
+  const { courseId, reviewStatus, unit, unitIds, next, diagnosticUnit, analysisUnit } = found;
   const { course: m, syllabus } = getMessages(locale);
-  const next = units[units.indexOf(unit) + 1];
 
   return (
     <div className="page">
@@ -41,24 +41,35 @@ export default async function ModulePage({ params }: Props) {
         <h1>{unit.label}：{unit.title}</h1>
         <p className="prose">{unit.summary}</p>
         <p>
-          <StatusTag>{m.reviewStatus[course.reviewStatus]}</StatusTag>
+          <StatusTag>{m.reviewStatus[reviewStatus]}</StatusTag>
         </p>
       </header>
       <UnitPlayer
-        courseId={course.id}
+        locale={locale}
+        courseId={courseId}
         unit={unit}
-        units={units}
-        messages={m}
+        loadUnit={`/course-units/${courseId}/${unit.id}/${locale}`}
+        unitIds={unitIds}
+        messages={playerMessages(m)}
         afterFinish={
-          unit.id === "m1" ? (
-            <AnalysisReport courseId={course.id} unit={unit} messages={m.analysisReport} />
-          ) : unit.id === "m8" ? (
+          unit.id === "m1" && analysisUnit ? (
+            <AnalysisReport courseId={courseId} unit={analysisUnit} messages={m.analysisReport} />
+          ) : unit.id === "m8" && diagnosticUnit ? (
             <>
-              <DiagnosticReport courseId={course.id} unit={units[0]} messages={m.diagnostic} mode="echo" />
-              <CapstoneReport courseId={course.id} locale={locale} units={units} messages={m.capstone} />
+              <DiagnosticReport courseId={courseId} unit={diagnosticUnit} messages={m.diagnostic} mode="echo" />
+              <CapstoneReport courseId={courseId} locale={locale} unitIds={unitIds} messages={m.capstone} />
+              <section className="stack prose" aria-labelledby="practice-report-title">
+                <h2 id="practice-report-title">{m.practiceReport.title}</h2>
+                <p>{m.practiceReport.body}</p>
+                <p className="action-row">
+                  <Link className="btn-primary" href={`/${locale}/courses/teaching-present-perfect/practice`}>
+                    {m.practiceReport.link}
+                  </Link>
+                </p>
+              </section>
             </>
-          ) : unit.id === "m0" ? (
-            <DiagnosticReport courseId={course.id} unit={units[0]} messages={m.diagnostic} mode="full" />
+          ) : unit.id === "m0" && diagnosticUnit ? (
+            <DiagnosticReport courseId={courseId} unit={diagnosticUnit} messages={m.diagnostic} mode="full" />
           ) : undefined
         }
         next={
