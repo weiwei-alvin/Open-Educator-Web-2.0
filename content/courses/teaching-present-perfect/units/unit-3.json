@@ -1,0 +1,270 @@
+{
+  "id": "unit-3",
+  "label": {
+    "zh": "單元三",
+    "en": "Unit 3"
+  },
+  "title": {
+    "zh": "設計您自己的",
+    "en": "Design your own"
+  },
+  "summary": {
+    "zh": "把方法用在您要教的主題，做出一份明天能用的教案。",
+    "en": "Apply the method to a topic you teach and make a lesson plan you can use tomorrow."
+  },
+  "status": "open",
+  "steps": [
+    {
+      "id": "worksheet",
+      "title": {
+        "zh": "設計您自己的課",
+        "en": "Design your own lesson"
+      },
+      "blocks": [
+        {
+          "id": "plan",
+          "type": "worksheet",
+          "title": {
+            "zh": "我的教案",
+            "en": "My lesson plan"
+          },
+          "fields": [
+            {
+              "id": "topic",
+              "label": {
+                "zh": "您要教什麼",
+                "en": "What you are teaching"
+              },
+              "hint": {
+                "zh": "一個主題就好，例如一個文法點、一個寫作技巧。",
+                "en": "One topic is enough, such as a grammar point or a writing skill."
+              }
+            },
+            {
+              "id": "outcome",
+              "label": {
+                "zh": "學生最後能做到什麼",
+                "en": "What students will be able to do"
+              },
+              "hint": {
+                "zh": "寫您看得到或聽得到的事。「了解」和「知道」看不出來。",
+                "en": "Write something you can see or hear. You can’t see “understand” or “know”."
+              }
+            },
+            {
+              "id": "evidence_task",
+              "label": {
+                "zh": "用什麼任務看出來",
+                "en": "The task that will show it"
+              },
+              "hint": {
+                "zh": "這個任務要學生做的事，要和上一格一樣，而且不給提示。",
+                "en": "The task should ask for the same thing as the box above, with no prompts."
+              }
+            },
+            {
+              "id": "attempt",
+              "label": {
+                "zh": "嘗試率：多少學生會自己用",
+                "en": "Attempt rate: how many try it unprompted"
+              },
+              "hint": {
+                "zh": "寫下您怎麼數，還有您希望看到的數字。",
+                "en": "Write how you will count, and the number you hope to see."
+              }
+            },
+            {
+              "id": "accuracy",
+              "label": {
+                "zh": "正確使用率：用出來的有多少是對的",
+                "en": "Accuracy rate: how much of what they try is right"
+              },
+              "hint": {
+                "zh": "只算有嘗試的部分。沒有嘗試的學生已經算在上一格。",
+                "en": "Count only the attempts. Students who didn’t try are already covered above."
+              }
+            },
+            {
+              "id": "activities",
+              "label": {
+                "zh": "活動順序",
+                "en": "Order of activities"
+              },
+              "hint": {
+                "zh": "從有幫助的開始，最後一個活動要接近上面的任務。",
+                "en": "Start with support. The last activity should be close to the task above."
+              }
+            },
+            {
+              "id": "scaffold",
+              "label": {
+                "zh": "什麼時候拿掉提示",
+                "en": "When the prompts go away"
+              },
+              "hint": {
+                "zh": "寫清楚哪一個活動可以看提示，哪一個開始不行。",
+                "en": "Say which activity allows prompts and which one doesn’t."
+              }
+            },
+            {
+              "id": "parallel_task",
+              "label": {
+                "zh": "換一個相似的任務，再看一次",
+                "en": "A similar task to check again"
+              },
+              "hint": {
+                "zh": "題目不同、要做的事相同。這樣才知道學生不是只記得那一題。",
+                "en": "A different topic that asks for the same thing. It shows whether students remember more than one task."
+              }
+            },
+            {
+              "id": "next_step",
+              "label": {
+                "zh": "下一堂課的一小步",
+                "en": "One small step for the next lesson"
+              },
+              "hint": {
+                "zh": "只選一件事，小到下一堂課就做得到。",
+                "en": "Choose one thing, small enough to do in the next lesson."
+              }
+            },
+            {
+              "id": "prediction",
+              "label": {
+                "zh": "您的預測",
+                "en": "Your prediction"
+              },
+              "hint": {
+                "zh": "您猜學生會怎麼做？猜錯也很有用，之後拿來和課堂對照。",
+                "en": "What do you think students will do? A wrong guess is useful too. You will compare it with what happens."
+              }
+            },
+            {
+              "id": "compare_later",
+              "label": {
+                "zh": "什麼時候、看什麼來對照",
+                "en": "When you will compare, and with what"
+              },
+              "hint": {
+                "zh": "可以先空著。寫下日期和要看的東西，比較容易記得回來。",
+                "en": "You can leave this blank. A date and something to look at make it easier to come back."
+              }
+            }
+          ],
+          "examples": [
+            {
+              "id": "present-perfect",
+              "label": {
+                "zh": "現在完成式",
+                "en": "Present perfect"
+              },
+              "values": {
+                "topic": {
+                  "zh": "用現在完成式說自己的經驗",
+                  "en": "Using the present perfect to talk about your own experience"
+                },
+                "outcome": {
+                  "zh": "學生不看提示，寫一段自己的近況，至少用上兩句 have 或 has 加過去分詞，而且用對。",
+                  "en": "Without prompts, students write about their recent life and use have or has with a past participle correctly in at least two sentences."
+                },
+                "evidence_task": {
+                  "zh": "十分鐘自由寫作：「寫信給很久沒見的朋友，說說你最近的生活。」不給句型，也不提醒要用現在完成式。",
+                  "en": "Ten minutes of free writing: “Write to a friend you haven’t seen for a long time about your life lately.” No sentence frames, and no reminder to use the present perfect."
+                },
+                "attempt": {
+                  "zh": "數一數至少用了兩次的學生。希望全班有一半以上。",
+                  "en": "Count the students who use it at least twice. I hope to see more than half the class."
+                },
+                "accuracy": {
+                  "zh": "圈出所有嘗試的句子，算用對的比例。希望十句裡有六句對。",
+                  "en": "Circle every attempt and work out the share that is right. I hope for 6 out of 10."
+                },
+                "activities": {
+                  "zh": "1. 讀一封近況信，圈出說經驗的句子。\n2. 兩人一組，看句型卡輪流問答。\n3. 收起句型卡，換一位同學再問答一次。\n4. 自己寫一段近況。",
+                  "en": "1. Read a letter with news and circle the sentences about experience.\n2. In pairs, ask and answer with sentence cards.\n3. Put the cards away and ask a new partner.\n4. Write a paragraph about your own recent life."
+                },
+                "scaffold": {
+                  "zh": "第二個活動可以看句型卡，第三個活動收起來，第四個活動完全不給提示。",
+                  "en": "Sentence cards are allowed in activity 2, put away in activity 3, and activity 4 has no prompts at all."
+                },
+                "parallel_task": {
+                  "zh": "隔一週換題目：「介紹你住的地方最近有什麼改變。」一樣不給提示，用同樣的方法數。",
+                  "en": "A week later, change the topic: “Describe what has changed recently where you live.” Again no prompts, counted in the same way."
+                },
+                "next_step": {
+                  "zh": "下一堂課最後五分鐘，請學生不看筆記，寫三句最近做過的事。收回來，數有幾位自己用了現在完成式。",
+                  "en": "In the last five minutes of the next lesson, students write three sentences about things they have done lately, without notes. I collect them and count who used the present perfect."
+                },
+                "prediction": {
+                  "zh": "我猜大約三分之一的學生會自己用，最常錯的是過去分詞。",
+                  "en": "I think about a third of the students will use it unprompted, and past participles will be the most common mistake."
+                },
+                "compare_later": {
+                  "zh": "下週五收回短文後，數嘗試和用對的人數，再和預測比。",
+                  "en": "Next Friday, after collecting the paragraphs, I count attempts and correct uses and compare them with my prediction."
+                }
+              }
+            },
+            {
+              "id": "take-cost",
+              "label": {
+                "zh": "take、cost、spend、pay",
+                "en": "take, cost, spend, pay"
+              },
+              "values": {
+                "topic": {
+                  "zh": "take、cost、spend、pay：花時間和花錢",
+                  "en": "take, cost, spend, pay: spending time and money"
+                },
+                "outcome": {
+                  "zh": "學生看到一件花了時間或錢的事，能自己選對主詞和動詞，寫出完整的句子。",
+                  "en": "When students see something that took time or money, they choose the right subject and verb and write a full sentence."
+                },
+                "evidence_task": {
+                  "zh": "給四張生活照片，請學生各寫一句花了多少時間或錢。不給選項、單字或句型。",
+                  "en": "Show four everyday photos. Students write one sentence for each about the time or money spent. No options, word list or sentence frames."
+                },
+                "attempt": {
+                  "zh": "數一數四張都寫出完整句子，而且至少用了其中兩個動詞的學生。希望全班有七成。",
+                  "en": "Count the students who write a full sentence for all four photos and use at least two of the verbs. I hope for 70% of the class."
+                },
+                "accuracy": {
+                  "zh": "只看主詞和動詞配不配得起來，算用對的句子比例。希望十句裡有七句對。",
+                  "en": "Look only at whether the subject fits the verb, and work out the share of correct sentences. I hope for 7 out of 10."
+                },
+                "activities": {
+                  "zh": "1. 把例句依主詞分成兩堆：人，還有事物或 it。請學生說出自己看到的規則。\n2. 看句型卡，和同學說昨天花的時間和錢。\n3. 收起句型卡，換一個情境再說一次。\n4. 看照片，自己寫句子。",
+                  "en": "1. Sort example sentences into two piles by subject: people, and things or it. Students say what rule they notice.\n2. With sentence cards, tell a partner about time and money you spent yesterday.\n3. Put the cards away and talk about a new situation.\n4. Look at photos and write your own sentences."
+                },
+                "scaffold": {
+                  "zh": "第二個活動可以看句型卡，第三個活動收起來，第四個活動只有照片。",
+                  "en": "Sentence cards are allowed in activity 2, put away in activity 3, and activity 4 has only the photos."
+                },
+                "parallel_task": {
+                  "zh": "隔幾天換成「準備一次旅行」，請學生寫四句花了多少時間和錢。一樣不給提示。",
+                  "en": "A few days later, change the topic to “getting ready for a trip”. Students write four sentences about time and money, again with no prompts."
+                },
+                "next_step": {
+                  "zh": "下一堂課開始時，給一張照片，請學生不看筆記寫一句。收回來，只看主詞選了人還是事物。",
+                  "en": "At the start of the next lesson, show one photo and have students write one sentence without notes. I collect them and look only at whether the subject is a person or a thing."
+                },
+                "prediction": {
+                  "zh": "我猜一半以上的學生會用人當 cost 的主詞。",
+                  "en": "I think more than half the students will use a person as the subject of cost."
+                },
+                "compare_later": {
+                  "zh": "下一堂課下課後，數主詞選錯的句子，再和預測比。",
+                  "en": "Right after the next lesson, I count the sentences with the wrong subject and compare them with my prediction."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "zh": "您把目標、證據和活動排在一起看，選了一小步，也寫下預測。接下來就是帶進教室試一次。",
+    "en": "You lined up your goal, evidence and activities, chose one small step and wrote a prediction. Next, try it in your classroom."
+  }
+}

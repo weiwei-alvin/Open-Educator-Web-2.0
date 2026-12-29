@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { loadCourse } from "../lib/course/load.ts";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
 
@@ -12,10 +13,11 @@ import { test } from "node:test";
 type JsonBlock = { id: string; type: string };
 type JsonCourse = { units: { steps: { blocks: JsonBlock[] }[] }[] };
 
-const course = JSON.parse(
-  readFileSync(new URL("../content/courses/backward-design.json", import.meta.url), "utf8"),
-) as JsonCourse;
-const source = readFileSync(new URL("../components/course/BlockView.tsx", import.meta.url), "utf8");
+const course = loadCourse("backward-design") as unknown as JsonCourse;
+// FIX-29: the gating markup lives in the GatedReveal primitive now.
+const source =
+  readFileSync(new URL("../components/course/BlockView.tsx", import.meta.url), "utf8") +
+  readFileSync(new URL("../components/course/primitives.tsx", import.meta.url), "utf8");
 
 test("every -pkg-…-answer text block has a same-step -judge reflection", () => {
   let answers = 0;
@@ -49,10 +51,10 @@ test("collapsed or locked content is not rendered, so screen readers cannot read
   // Default state is collapsed, the body only mounts when shown, and the
   // locked branch renders only the hint — never the answer body.
   assert.match(source, /useState\(false\)/);
-  assert.match(source, /const shown = expanded && canOpen;/);
+  assert.match(source, /const shown = expanded && !locked;/);
   assert.match(source, /\{shown && \(/);
-  const locked = source.slice(source.indexOf("if (!canOpen)"), source.indexOf("aria-expanded"));
-  assert.match(locked, /m\.locked/);
+  const locked = source.slice(source.indexOf("if (locked)"), source.indexOf("aria-expanded"));
+  assert.match(locked, /lockedText/);
   assert.doesNotMatch(locked, /TextBody|block\.body/);
 });
 

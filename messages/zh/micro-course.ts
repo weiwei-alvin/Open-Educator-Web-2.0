@@ -1,6 +1,6 @@
 export const microCourse = {
   title: "我的課堂卡住了",
-  intro: "寫下最近一堂課卡住的地方。先列出兩到三個可能的原因，由您判斷哪一個最接近，再接到一堂短課。",
+  intro: "寫下最近一堂課卡住的地方。我們會先追問學生實際的表現，再列出兩到三個可能的原因，由您判斷哪一個最接近，再接到一堂短課。目前只有一個鏡子案例可以對照，就是現在完成式的示範班級。",
   loadFailed: "AI 對話載入失敗。您還是可以用下面的固定選項。",
   useOptions: "不送給 AI，改用固定選項",
   useOptionsNote: "選項和原因都是事先寫好的。您寫的內容只留在這台裝置的瀏覽器裡。",
@@ -9,7 +9,7 @@ export const microCourse = {
   resumeLink: "接著上次的",
   tree: {
     title: "用固定選項找可能的原因",
-    mode: "固定規則模式，不是 AI。下面的原因是事先寫好的，會依您選的答案改變；您寫的文字不會被分析。內容是試行草稿，未經專家審查。",
+    mode: "固定規則模式，不是 AI。下面的原因是事先寫好的，會依您選的答案改變；您寫的文字不會被分析。目前只有一個鏡子案例可以對照，就是現在完成式的示範班級。內容是試行草稿，未經專家審查。",
     difficulty: "用一兩句話寫下您的困難",
     difficultyHint: "會原樣放進您的紀錄。請不要寫學生、學校、班級或任何人的姓名。",
     topic: "您在教什麼？（可以不填）",
@@ -136,8 +136,8 @@ export const microCourse = {
   chat: {
     label: "最近哪一堂課卡住了？",
     placeholder: "例如：文法選擇題都對，自己寫作文時卻不會用…",
-    disclosure: "送出後，您寫的內容會經本站的 Cloudflare Worker 送到 Cloudflare Workers AI 的 Llama 3.3 模型。本站不記錄對話內容。請不要寫學生、學校、班級或任何人的姓名。",
-    sendFirst: "同意並送出",
+    disclosure: "您寫的第一句只留在這一頁，畫面會先追問學生實際的表現。您回答並送出後，兩段文字才會經本站的 Cloudflare Worker 送到 Cloudflare Workers AI 的 Llama 3.3 模型。本站不記錄對話內容。請不要寫學生、學校、班級或任何人的姓名。",
+    sendFirst: "下一步",
     send: "送出",
     empty: "還沒有寫內容。一句話就可以。",
     you: "您",

@@ -1,0 +1,25 @@
+{
+  "id": "backward-design",
+  "discipline": "11",
+  "reviewStatus": "draft-pilot",
+  "title": {
+    "zh": "逆向設計：從學習成果出發的教學設計",
+    "en": "Backward Design: Planning for Understanding and Transfer"
+  },
+  "intro": {
+    "zh": "24 小時完整課程九個模組全數開放：診斷、起點、成果、理解遷移、證據、表現任務、學習經驗、對齊與實踐修正。試行草稿，未經專家審查。",
+    "en": "All nine modules of the 24-hour course are open: diagnosis, starting point, results, understanding and transfer, evidence, performance tasks, learning experiences, alignment and classroom revision. Draft pilot, not reviewed by experts."
+  },
+  "unitFiles": [
+    "units/m0.json",
+    "units/m1.json",
+    "units/m1.part2.json",
+    "units/m2.json",
+    "units/m3.json",
+    "units/m4.json",
+    "units/m5.json",
+    "units/m6.json",
+    "units/m7.json",
+    "units/m8.json"
+  ]
+}

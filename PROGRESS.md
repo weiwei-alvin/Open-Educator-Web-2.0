@@ -2,7 +2,17 @@
 
 > 更正註（2026-12-29，FIX-10）：以下 12-28～12-29 各條「未推送／未部署／待核准」是寫作當下狀態；這些改動多數已推送 main 並部署公開站（見 git log）。D2 README 已改 IndexedDB、D5 課綱形式移除不存在的工作坊、D6 tour 文案改兩個入口、D7 藍圖已入 repo `docs/backward-design/blueprint.md`。
 
-最後更新：2026-12-29（小卡，FIX-19/20＋FIX-21 合併，分支 `fix-line-e`）
+最後更新：2026-12-29（小卡，FIX-29～33，分支 `fix-line-h`，未推送）
+## 2026-12-29 小卡：FIX-29 內容分檔＋lint＋原語、FIX-31 AI 微課程先追問證據（分支 `fix-line-h1`，未推送）
+
+FIX-29：兩門課拆成一課一資料夾、一模組一檔（`content/courses/<id>/course.json`＋`units/<unit>.json`，m1 151KB 再拆 `m1.json`＋`m1.part2.json`），15 檔全 <100KB（最大 m1.part2 89,075B）；組裝 `lib/course/assemble.ts`，網站 catalog 靜態 import、腳本/測試 `lib/course/load.ts`、agent `agent/load-course.mjs` 共用同一組裝規則；組裝結果與 origin/main 原檔 deep-equal，unit/step/block id 全不變，舊作答對得回去。內容 lint `lib/course/content-lint.ts` 接進 `check:content`（build 前）：擋佔位字、重複回饋（7 句刻意通用句列白名單並註明理由）、未定義代號（`DEFINED_CODES` 登記 M0–M8/K1/S1/T1/U1/Q1/E1–E4/A1–A3/L2）、案例數據偏差（24/28 選擇題、9/28 嘗試使用超過一次、嘗試的 32% 用對，改數字或改寫成學生比例都擋）；`tests/content-lint.test.ts` 證明四類都會攔、定版寫法放行。教學原語 `components/course/primitives.tsx` 六件（RichProse、GatedReveal、AnnotatedPair、AlignmentMatrix、RubricBuilder、ArtifactField），BlockView 的 text/reflection/compare/參考解析改走原語，新節組裝範例 `NewSectionExample.tsx`＋作者說明 `docs/content-authoring.md`（含 MDX 評估結論：不採用，雙語與 id 為硬需求）。
+FIX-31：微課程對話第一句由程式固定追問證據（`agent/shared/evidence-first.js`，依寫/說/忘/混淆/考試分流問題），只留在本頁、不送模型、不給假設；老師回答後才連同證據送出（同意文案與按鈕同步改「下一步」）。第一句明說目前只有一個鏡子案例、稱呼用「您」、無第三人稱代言；`tests/evidence-first.test.ts` 10 組輸入全先追問。agent 提示（hocon）同步：先追問證據再假設（被邀請只能回一次也只追問不猜）、反證條件句「如果……，就不是這個原因」、用您、不代老師發言、明說單一鏡子案例、教學導師案例數字改回定版定義。固定選項路徑本就先問三題證據、反證全為「如果」條件句，測試鎖定；固定模式與首頁介紹補單一鏡子案例說明。
+驗證：check:content 通過、npm test 177/177（新增 11 項）、lint 0 錯誤（5 既有警告）、build:agent 成功且產物含 evidence-first.js 與新提示、tsc 僅既有 PageProps/LayoutProps 產生型別缺失＋bd-dedup 既有項。未驗證：真瀏覽器走查（追問後送出、原語畫面）、真模型回覆是否遵守新提示、真機。未推送，待戴良維核准。
+
+
+## 2026-12-29 小卡：FIX-30/32/33（分支 `fix-line-h2`，未推送）
+
+FIX-30：九模組末節各加一組規準對照（3 項規準×合格／尚未合格範例，皆標示範、非真實學員作品）；M2／M8 首節明寫學／試／做／對照結構；M8 8.8 加等值後測 B 卷 6 題（對照 M0 六構念，附前後測對照表，明標尚未試測校準、不宣稱已等值）與 45 分鐘無提示遷移任務（不使用 AI／範例／模板，欄位 `m8-transfer-task` 已接進期末作品「試教紀錄與修正報告」進作品匣，路徑不經 AI；後測與遷移另計時間並請記錄實際分鐘）。FIX-32：方法卡頁碼核對表 `docs/backward-design/method-card-page-check.md`（3 張卡 5 筆來源，全部待核、無專家核對不宣稱已核）；兩門課 citation 統一 APA 7（斜體、句首大寫、同來源逐字一致，未查證 DOI 不臆造）；頁面未定義代號 T1／U1 改全名，grep=0；布魯姆爭議題（2.4）題幹補明排除應用程序知識的讀法；兩班案例區分（M0 案例甲 30 位 vs 貫穿案例乙 28 位，24/28、9/28、32% 未更動）。FIX-33：只做證據包模板＋自動檢查（`docs/backward-design/mass-production-gate.md`、`scripts/check-gate.ts`），目前狀態明標未過，檢查器對現況逐項報未過 exit 1；試學 6–9 人、專家簽核、複評 ≥75 等條件均未達成，不宣稱通過、不量產。驗證：check:content 通過、npm test 174/174（新增 fix30-32-33 8 項；bd-dedup 末節上限因規準區塊 7→8 並鎖定多出者必為規準）、lint 0 錯誤（5 既有警告）。未驗證：真瀏覽器走查（規準對照表與後測在手機的呈現）、真人試學、專家頁碼核對、後測等值校準、E2E／Safari。未推送，待戴良維核准。
 ## 2026-12-29 小卡：FIX-19/20（`77b0e36`）合併 FIX-21（`da6f19c`，分支 `fix-line-e`，未推送）
 
 衝突 5 檔全解、兩邊功能都保留：模組頁 M8 用 FIX-21 的 `courseId`/`unitIds`/`diagnosticUnit` 瘦身傳法，同時保留 FIX-19 試教回報區；`CapstoneReport` 保留 `CONTENT_VERSION` 備份（FIX-20）＋`storedProgress` 已存寫作組裝（FIX-21），刪未用 `parseProgress`/`Unit` import；`modules.ts` 同時讀 catalog 單一登錄（FIX-19）與 `diagnosticSource`/`analysisSource` 瘦身來源（FIX-21）；中英 course 文案同時保留 `practiceReport` 與載入中/失敗/重試三鍵。合併後補一處接縫：`practiceReport` 是頁面層文案，加入 `playerMessages` 的 Omit 與 module-payload 測試排除清單，不進播放器 payload。驗證：npm test 166/166、lint 0 錯誤（5 既有警告）、tsc 僅既有 bd-dedup 5 項（與 FIX-21 記錄相同，非本次引入）。未驗證：真瀏覽器走查、build 載重量測（合併後未重量）、真機。未推送，待戴良維核准。

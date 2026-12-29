@@ -1,13 +1,12 @@
 "use client";
 
-import { useState } from "react";
 import { openAccess } from "@/lib/course/access";
 import type { Progress } from "@/lib/course/progress";
-import { paragraphs } from "@/lib/course/paragraphs";
-import { isCheck, type Block, type CaseBlock, type ChoiceBlock, type CompareBlock, type MethodCardBlock, type GlossaryBlock, type MultiBlock, type ScaleBlock, type SortBlock, type TextBlock } from "@/lib/course/types";
+import { isCheck, type Block, type CaseBlock, type ChoiceBlock, type MethodCardBlock, type GlossaryBlock, type MultiBlock, type ScaleBlock, type SortBlock, type TextBlock } from "@/lib/course/types";
 import type { Messages } from "@/lib/i18n";
 import type { PlayerMessages } from "@/lib/course/player-messages";
 import { Check } from "./Check";
+import { AnnotatedPair, ArtifactField, GatedReveal, RichProse } from "./primitives";
 import styles from "./BlockView.module.css";
 
 type Props = {
@@ -46,23 +45,16 @@ export function BlockView({ locale, block, progress, messages, onChoose, onWrite
         />
       );
     case "compare":
-      return <Compare block={block} sampleNote={messages.sampleNote} />;
+      return <AnnotatedPair id={block.id} title={block.title} columns={block.columns} rows={block.rows} sampleNote={messages.sampleNote} />;
     case "reflection":
       return (
-        <div className={`stack prose ${styles.reflection}`}>
-          <label htmlFor={`block-${block.id}`}>{block.prompt}</label>
-          <textarea
-            id={`block-${block.id}`}
-            rows={5}
-            autoComplete="off"
-            aria-describedby={`hint-${block.id}`}
-            value={progress.reflections[block.id] ?? ""}
-            onChange={(event) => onWrite(event.target.value)}
-          />
-          <p id={`hint-${block.id}`} className="muted small">
-            {block.hint}
-          </p>
-        </div>
+        <ArtifactField
+          id={block.id}
+          label={block.prompt}
+          hint={block.hint}
+          value={progress.reflections[block.id] ?? ""}
+          onChange={onWrite}
+        />
       );
     case "scale":
       return <Scale block={block} progress={progress} onChoose={onChoose} />;
@@ -80,19 +72,7 @@ export function BlockView({ locale, block, progress, messages, onChoose, onWrite
 }
 
 function TextBody({ block, progress }: { block: TextBlock<string>; progress: Progress }) {
-  const reply = block.byChoice?.options[progress.choices[block.byChoice.choice]];
-  return (
-    <div className="stack prose">
-      {paragraphs(block.body).map((paragraph, index) => (
-        <p key={index}>{paragraph}</p>
-      ))}
-      {paragraphs(reply).map((paragraph, index) => (
-        <p key={`reply-${index}`} className={styles.reply}>
-          {paragraph}
-        </p>
-      ))}
-    </div>
-  );
+  return <RichProse body={block.body} reply={block.byChoice?.options[progress.choices[block.byChoice.choice]]} />;
 }
 
 /**
@@ -122,35 +102,16 @@ function ReferenceAnswer({
   progress: Progress;
   messages: Messages["course"]["referenceAnswer"];
 }) {
-  const [expanded, setExpanded] = useState(false);
-  const canOpen = canOpenReferenceAnswer(block.id, progress);
-  // Clearing the judgement locks it again, even if it was opened before.
-  const shown = expanded && canOpen;
-  const panelId = `panel-${block.id}`;
-  if (!canOpen) {
-    return (
-      <div className={styles.answer}>
-        <p className="muted small">{m.locked}</p>
-      </div>
-    );
-  }
   return (
-    <div className={styles.answer}>
-      <button
-        type="button"
-        className="btn-secondary"
-        aria-expanded={shown}
-        aria-controls={panelId}
-        onClick={() => setExpanded(!shown)}
-      >
-        {shown ? m.hide : m.show}
-      </button>
-      {shown && (
-        <div id={panelId} className={styles.answerBody}>
-          <TextBody block={block} progress={progress} />
-        </div>
-      )}
-    </div>
+    <GatedReveal
+      id={block.id}
+      locked={!canOpenReferenceAnswer(block.id, progress)}
+      lockedText={m.locked}
+      showText={m.show}
+      hideText={m.hide}
+    >
+      <TextBody block={block} progress={progress} />
+    </GatedReveal>
   );
 }
 
@@ -209,51 +170,6 @@ function Choice({ block, picked, messages, onChoose }: ChoiceProps) {
         )}
       </div>
     </fieldset>
-  );
-}
-
-function Compare({ block, sampleNote }: { block: CompareBlock<string>; sampleNote: string }) {
-  const hasSample = block.rows.some(({ cells }) => cells.some((cell) => cell.sample));
-  return (
-    <div className="stack">
-      <h3 id={`title-${block.id}`}>{block.title}</h3>
-      {/* Explicit roles keep the table semantics when CSS stacks the cells on phones. */}
-      <table role="table" className={styles.compare} aria-labelledby={`title-${block.id}`}>
-        <thead role="rowgroup">
-          <tr role="row">
-            <td role="cell" />
-            {block.columns.map((column) => (
-              <th key={column} role="columnheader" scope="col">
-                {column}
-              </th>
-            ))}
-          </tr>
-        </thead>
-        <tbody role="rowgroup">
-          {block.rows.map(({ label, cells }) => (
-            <tr key={label} role="row">
-              <th role="rowheader" scope="row">
-                {label}
-              </th>
-              {cells.map(({ text, sample, mismatch }, index) => (
-                <td key={block.columns[index]} role="cell">
-                  <span className={styles.cellColumn} aria-hidden="true">
-                    {block.columns[index]}
-                  </span>
-                  <span className={mismatch ? styles.mismatch : undefined}>{text}</span>
-                  {sample && (
-                    <span lang="en" className={styles.sample}>
-                      {sample}
-                    </span>
-                  )}
-                </td>
-              ))}
-            </tr>
-          ))}
-        </tbody>
-      </table>
-      {hasSample && <p className="muted small">{sampleNote}</p>}
-    </div>
   );
 }
 

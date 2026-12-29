@@ -13,7 +13,7 @@ export const microCourse: Translation<typeof source> = {
   resumeLink: "Pick up where you left off",
   tree: {
     title: "Find possible causes with fixed options",
-    mode: "Scripted mode, not AI. The causes below were written in advance and change with the answers you pick. What you type is not analysed. This is a draft pilot and has not been reviewed by an expert.",
+    mode: "Scripted mode, not AI. The causes below were written in advance and change with the answers you pick. What you type is not analysed. There is currently only one mirror case to compare against, the present-perfect demonstration class. This is a draft pilot and has not been reviewed by an expert.",
     difficulty: "Describe your difficulty in a sentence or two",
     difficultyHint: "It goes into your record exactly as written. Please leave out the names of students, schools, classes or anyone else.",
     topic: "What are you teaching? (optional)",
@@ -139,8 +139,8 @@ export const microCourse: Translation<typeof source> = {
   chat: {
     label: "Where did a recent lesson get stuck?",
     placeholder: "For example: they pass the grammar quiz but never use it when they write…",
-    disclosure: "Once you send it, what you write goes through this site’s Cloudflare Worker to the Llama 3.3 model on Cloudflare Workers AI. This site does not log conversations. Please leave out the names of students, schools, classes or anyone else.",
-    sendFirst: "Agree and send",
+    disclosure: "Your first message stays on this page while you are asked what students actually did. Once you answer and send that, both messages go through this site’s Cloudflare Worker to the Llama 3.3 model on Cloudflare Workers AI. This site does not log conversations. Please leave out the names of students, schools, classes or anyone else.",
+    sendFirst: "Next",
     send: "Send",
     empty: "Nothing written yet. One sentence is enough.",
     you: "You",

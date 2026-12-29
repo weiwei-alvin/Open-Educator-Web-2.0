@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { loadCourse } from "../lib/course/load.ts";
 import { test } from "node:test";
 import { glossary } from "../content/glossary.ts";
 import { untranslatedMarker } from "../lib/fallback.ts";
@@ -7,8 +7,7 @@ import { localizeCourse } from "../lib/course/localize.ts";
 import { isCheck, type ChoiceBlock, type Course, type Localized } from "../lib/course/types.ts";
 import { validateCourse } from "../lib/course/validate.ts";
 
-const file = new URL("../content/courses/teaching-present-perfect.json", import.meta.url);
-const load = (): Course => JSON.parse(readFileSync(file, "utf8"));
+const load = (): Course => loadCourse("teaching-present-perfect");
 
 /** Applies one mistake to the real course and returns the reported errors. */
 // eslint-disable-next-line @typescript-eslint/no-explicit-any -- mistakes break the types on purpose

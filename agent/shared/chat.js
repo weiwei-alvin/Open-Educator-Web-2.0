@@ -5,6 +5,7 @@ import { ChatMessageType } from "../runtime/kernel.js";
 import { RemoteRegistry } from "../runtime/remote.js";
 import { DeadlineClock } from "../runtime/runner.js";
 import { checkHypotheses, scriptedHypotheses } from "./hypotheses.js";
+import { evidenceQuestion } from "./evidence-first.js";
 
 const element = (tag, props = {}, ...children) => {
   const node = Object.assign(document.createElement(tag), props);
@@ -91,6 +92,7 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ope
   let scriptedReason = null; // 這一輪 Worker 回報的原因
   const messages = []; // 老師自己打的話，不含選假設時程式代寫的那一句
   let ended = false; // 額度或模型的問題：之後不再送給 AI
+  let evidenceAsked = false; // FIX-31：第一句先追問證據，不送給 AI、不給假設
 
   const add = (node) => { log.append(node); node.scrollIntoView({ block: "nearest" }); return node; };
   const say = (who, text, name = who === "teacher" ? t.you : t.assistant) => add(element("div", { className: `oew-message oew-${who}` },
@@ -360,7 +362,20 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ope
     input.value = "";
     status.textContent = "";
     if (interview) interviewStep(text);
-    else run(text);
+    else if (!evidenceAsked) {
+      // 先追問證據再假設：這一句只留在本頁，回答後才連同證據一起送出。
+      evidenceAsked = true;
+      started = true;
+      messages.push(text);
+      say("teacher", text);
+      say("assistant", evidenceQuestion(text, language));
+      send.textContent = t.send;
+      input.focus();
+    } else if (messages.length === 1) {
+      messages.push(text);
+      say("teacher", text);
+      run(`${messages[0]}\n證據補充：${text}`, { typed: false, shown: false });
+    } else run(text);
   });
   skip.addEventListener("click", () => { input.value = ""; status.textContent = ""; interviewStep(t.unknown); });
   input.addEventListener("keydown", (event) => {

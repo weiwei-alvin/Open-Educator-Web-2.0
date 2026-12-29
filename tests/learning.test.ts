@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { loadCourse } from "../lib/course/load.ts";
 import { test } from "node:test";
 import { localizeCourse } from "../lib/course/localize.ts";
 import { emptyProgress, parseProgress, type Progress } from "../lib/course/progress.ts";
@@ -11,7 +11,7 @@ import { changeRecord, emptyPortfolio, savePlan, startRecord, type Portfolio } f
 import { learning as en } from "../messages/en/learning.ts";
 import { learning as zh } from "../messages/zh/learning.ts";
 
-const authored = JSON.parse(readFileSync(new URL("../content/courses/teaching-present-perfect.json", import.meta.url), "utf8")) as Course;
+const authored = loadCourse("teaching-present-perfect");
 const live = localizeCourse(authored, "zh");
 const [unit1, , unit3] = live.units;
 const unit2: Unit<string> = {

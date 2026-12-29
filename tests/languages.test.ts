@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
+import { courseFiles, courseIds } from "../lib/course/load.ts";
 
 /** Proper names that stay in English on Chinese pages. */
 const properNames = /Open Agentic Web|Open Educator Web|Open Stack|Cloudflare Workers AI|Cloudflare Worker|Llama|Ollama Cloud|TBCL|TOCFL|\bAI\b/g;
@@ -27,13 +28,12 @@ test("Chinese text contains no English beyond proper names", () => {
 });
 
 test("course Chinese may carry English teaching examples, never placeholders", () => {
-  // Whitelist: course content (content/courses/*.json) teaches English, so its
+  // Whitelist: course content (content/courses/<id>/units/*.json) teaches English, so its
   // Chinese text legitimately contains English terms and example sentences.
   // The strict no-English rule above still applies to UI strings in messages/.
-  const root = new URL("../content/courses/", import.meta.url);
-  const courseZh = readdirSync(root)
-    .filter((file) => file.endsWith(".json"))
-    .flatMap((file) => strings(JSON.parse(readFileSync(new URL(file, root), "utf8")), file))
+  const courseZh = courseIds()
+    .flatMap((id) => courseFiles(id))
+    .flatMap(({ path }) => strings(JSON.parse(readFileSync(path, "utf8")), path))
     .filter(([path]) => path.endsWith(".zh"));
   assert.ok(courseZh.length > 0);
   // The whitelist is real: restored teaching examples contain English.

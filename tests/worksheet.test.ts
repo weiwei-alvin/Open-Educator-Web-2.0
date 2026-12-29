@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { loadCourse } from "../lib/course/load.ts";
 import { test } from "node:test";
 import { localizeCourse } from "../lib/course/localize.ts";
 import { worksheetOf } from "../lib/course/types.ts";
@@ -11,7 +11,7 @@ import { findResume } from "../lib/portfolio/resume.ts";
 import { examplesOf, planNow } from "../lib/portfolio/worksheet.ts";
 import { worksheet as zhText } from "../messages/zh/worksheet.ts";
 
-const course = JSON.parse(readFileSync(new URL("../content/courses/teaching-present-perfect.json", import.meta.url), "utf8"));
+const course = loadCourse("teaching-present-perfect");
 const blockIn = (locale: "zh" | "en") => worksheetOf(localizeCourse(course, locale).units[2])!;
 const zh = examplesOf(blockIn("zh"));
 const en = examplesOf(blockIn("en"));

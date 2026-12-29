@@ -1,17 +1,17 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
+import { courseFiles } from "../lib/course/load.ts";
 
 // FIX-12: case data definitions have one source of truth (unit one of the
 // present-perfect micro course). 24/28 = multiple choice correct;
 // 9/28 = students who tried using the form more than once in free writing;
 // 32% = of the attempts made, the share that were correct.
 // Any other phrasing of these numbers is definition drift.
-const files = [
-  "content/courses/teaching-present-perfect.json",
-  "content/courses/backward-design.json",
-];
-const text = files.map((f) => readFileSync(f, "utf8")).join("\n");
+const text = ["teaching-present-perfect", "backward-design"]
+  .flatMap((id) => courseFiles(id))
+  .map(({ path }) => readFileSync(path, "utf8"))
+  .join("\n");
 
 test("case numbers keep unit-one definitions everywhere", () => {
   assert.ok(text.includes("24/28"));

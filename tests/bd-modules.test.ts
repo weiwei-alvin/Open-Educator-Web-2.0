@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { loadCourse } from "../lib/course/load.ts";
 import { test } from "node:test";
 import { buildAnalysisReport } from "../lib/course/analysis-report.ts";
 import { buildDiagnostic } from "../lib/course/diagnostic.ts";
@@ -10,7 +10,7 @@ import type { Course, Localized } from "../lib/course/types.ts";
 import { validateCourse } from "../lib/course/validate.ts";
 
 const load = (): Course =>
-  JSON.parse(readFileSync(new URL("../content/courses/backward-design.json", import.meta.url), "utf8"));
+  loadCourse("backward-design");
 
 const sectionIds = (module: number, count: number) =>
   Array.from({ length: count }, (_, i) => `s${module}${i + 1}`);

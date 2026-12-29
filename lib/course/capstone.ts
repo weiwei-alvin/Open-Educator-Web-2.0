@@ -53,6 +53,9 @@ export const capstonePieces: CapstonePiece[] = [
   { id: "trial-revision", from: ["m8"], fields: [
     { unit: "m8", block: "m8-task-8-6" },
     { unit: "m8", block: "m8-output" },
+    // FIX-30: the 45-minute unprompted transfer task is written by the
+    // teacher alone (no AI step in this path) and kept in the portfolio.
+    { unit: "m8", block: "m8-transfer-task" },
   ] },
 ];
 

@@ -1,0 +1,18 @@
+{
+  "id": "teaching-present-perfect",
+  "discipline": "11",
+  "reviewStatus": "draft-pilot",
+  "title": {
+    "zh": "逆向設計——以現在完成式為例",
+    "en": "Teaching the Present Perfect with Backward Design"
+  },
+  "intro": {
+    "zh": "從一個常見的課堂難題開始：學生考得很好，寫作時卻用不出來。這門課用逆向設計，陪您把目標、證據和練習對準。",
+    "en": "Start with a familiar classroom problem: students do well on the test but can’t use the grammar when they write. This course uses backward design to help you line up your goal, evidence and practice."
+  },
+  "unitFiles": [
+    "units/unit-1.json",
+    "units/unit-2.json",
+    "units/unit-3.json"
+  ]
+}

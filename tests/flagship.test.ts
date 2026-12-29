@@ -1,14 +1,12 @@
 import assert from "node:assert/strict";
+import { loadCourse } from "../lib/course/load.ts";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { localizeCourse } from "../lib/course/localize.ts";
 import { emptyProgress, type Progress } from "../lib/course/progress.ts";
-import type { Course } from "../lib/course/types.ts";
 import { flagshipState } from "../lib/learning/flagship.ts";
 
-const authored = JSON.parse(
-  readFileSync(new URL("../content/courses/backward-design.json", import.meta.url), "utf8"),
-) as Course;
+const authored = loadCourse("backward-design");
 const course = localizeCourse(authored, "zh");
 const done = (reflections: Record<string, string> = {}): Progress => ({
   ...emptyProgress,
@@ -19,8 +17,8 @@ const done = (reflections: Record<string, string> = {}): Progress => ({
 
 test("catalog registers backward-design without displacing the micro-course", () => {
   const catalog = readFileSync(new URL("../lib/course/catalog.ts", import.meta.url), "utf8");
-  assert.match(catalog, /backward-design\.json/);
-  assert.match(catalog, /courses = \[teachingPresentPerfect, backwardDesign\]/);
+  assert.match(catalog, /backward-design\/course\.json/);
+  assert.match(catalog, /assemble\(ppManifest, \[ppUnit1, ppUnit2, ppUnit3\]\)/);
   assert.equal(authored.id, "backward-design");
   assert.deepEqual(
     course.units.filter(({ status }) => status === "open").map(({ id }) => id),

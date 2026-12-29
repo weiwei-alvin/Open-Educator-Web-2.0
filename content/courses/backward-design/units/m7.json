@@ -1,0 +1,1037 @@
+{
+  "id": "m7",
+  "label": {
+    "zh": "模組 M7",
+    "en": "Module M7"
+  },
+  "title": {
+    "zh": "讓整份教案真正對齊",
+    "en": "Making the whole plan truly align"
+  },
+  "summary": {
+    "zh": "約 2 小時。完成後您能：用對齊矩陣檢查目標、證據與活動、找出無效活動與學習缺口、判斷可行性。產出是期末任務「教學對齊檢核表」與教案修訂版，存在這台裝置。",
+    "en": "About 2 hours. Afterwards you can use an alignment matrix to check goals, evidence and activities, find ineffective activities and learning gaps, and judge feasibility. The output is the final-task piece “teaching alignment checklist” plus a revised plan, kept on this device."
+  },
+  "status": "open",
+  "steps": [
+    {
+      "id": "s71",
+      "title": {
+        "zh": "7.1 對齊審查的概念",
+        "en": "7.1 The Idea of Alignment Review"
+      },
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "m7-obj-7-1",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：完成本節後，您能說明目標、評量與活動三者對齊的審查邏輯。\n\n本模組貫穿案例的數字（選擇題 24/28、自由寫作 9/28 位嘗試使用超過一次）為示範彙總資料，不是真實班級紀錄。",
+            "en": "Section goal: By the end, you can explain how goals, assessment, and activities are reviewed for alignment.\n\nThe figures in this module's running case (24/28 on multiple choice, 9 of 28 trying the form more than once in free writing) are illustrative aggregate data, not records of a real class."
+          }
+        },
+        {
+          "body": {
+            "en": "7.1 | Basic Concepts of Instructional Alignment\n\nYour task in this section: read an alignment matrix that contains errors and identify where the gaps are.\n\nSuggested time: 15 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 4 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept | Alignment: read a matrix across to see whether an outcome is both practised and assessed, and read it down to see whether all the evidence is overly concentrated in a single format. An activity may support prerequisite skills, so check its indirect use before removing it.",
+            "zh": "7.1｜教學對齊的基本概念\n\n本節任務：請您讀一份含錯誤的對齊矩陣，指出缺口位置。\n\n建議時間 15 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 4 分鐘、比對修訂 3 分鐘。\n\n概念｜教學對齊（對齊）：矩陣橫讀一項成果有沒有被練習與驗證，直讀所有證據是否過度集中在同一形式。活動可能支援先備能力，請您先查間接用途再刪。"
+          },
+          "id": "m7-pkg-7-1-task",
+          "type": "text"
+        },
+        {
+          "body": {
+            "en": "Demonstration\n\nthe long-term transfer goal requires an independent interview, E1 only asks students to choose a sentence, and A1 only involves reading aloud in unison. The topic is the same, but the actions the three require are different.",
+            "zh": "示範\n\n長期遷移目標 要求自主訪談，E1 只有選句，A1 只有跟讀。題材相同，三者要求的動作卻不同。"
+          },
+          "id": "m7-pkg-7-1-demo",
+          "type": "text"
+        },
+        {
+          "hint": {
+            "en": "Record your judgment and the clues behind it before reading the analysis below. Hint: check separately whether students get to practise asking questions independently, and whether there is evidence that directly shows that ability.",
+            "zh": "先記下您的判斷與線索，再讀下方解析。提示：分別檢查學生有沒有自主提問的練習機會，以及有沒有能直接顯示這項能力的證據。"
+          },
+          "id": "m7-pkg-7-1-judge",
+          "prompt": {
+            "en": "Judge independently first: if \"reading aloud in unison\" is changed to \"a group read-aloud contest,\" which cell of the matrix would that fix?",
+            "zh": "請先獨立判斷：將「跟讀」改成「小組跟讀比賽」能修補哪一格？"
+          },
+          "type": "reflection"
+        },
+        {
+          "body": {
+            "en": "Reference analysis (complete the judgment above before reading)\n\nIt may change how engaged students are, but practice in asking questions independently and direct evidence are still missing. Add a stretch of practice and one response students have not seen in advance, as two separate fixes.\n\nTake it back to your lesson plan (workbook task): draw a three-column matrix of outcomes, evidence, and activities, and mark each row as aligned, partially aligned, or missing, with your reasons. In the workbook, fill in: your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: read an alignment matrix that contains errors and identify where the gaps are. Mark the place in your work where a peer can confirm this requirement, and fill any gap with another concrete example.",
+            "zh": "參考解析（先完成上方判斷再讀）\n\n可能改變投入程度，仍缺自主提問練習與直接證據。要分別補一段練習及一個未知回應。\n\n帶回您的教案（工作表任務）：畫出成果、證據、活動三欄矩陣，每列標出相符、部分相符或缺漏及理由。工作表請填：初稿或回答、支持判斷的材料、比對範例後保留或改動的地方。\n\n交件前核對：讀一份含錯誤的對齊矩陣，指出缺口位置。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。"
+          },
+          "id": "m7-pkg-7-1-answer",
+          "type": "text"
+        },
+        {
+          "id": "m7-check-7-1",
+          "type": "choice",
+          "prompt": {
+            "zh": "對齊審查主要追蹤什麼？",
+            "en": "What does alignment review mainly trace?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "文件排版是否一致",
+                "en": "Consistent formatting"
+              },
+              "feedback": {
+                "zh": "排版一致不能證明學習方向一致。",
+                "en": "Formatting does not prove shared direction."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "同一能力在目標、評量與活動中的證據鏈",
+                "en": "The evidence chain for one capability across goals, assessment, and activities"
+              },
+              "feedback": {
+                "zh": "正確，三者必須指向同一能力。",
+                "en": "Correct. All three must point to the same capability."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "活動數量是否足夠多",
+                "en": "Whether there are many activities"
+              },
+              "feedback": {
+                "zh": "數量多可能仍偏離目標。",
+                "en": "Many activities can still drift from the goal."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "教師是否喜歡設計",
+                "en": "Whether the teacher likes the design"
+              },
+              "feedback": {
+                "zh": "喜好不能替代證據檢查。",
+                "en": "Preference cannot replace evidence review."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "對齊是同一能力貫穿目標、評量與活動。",
+            "en": "Alignment means one capability runs through goals, assessment, and activities."
+          },
+          "hint": {
+            "zh": "請您沿著一項能力追蹤三份設計。",
+            "en": "Trace one capability through all three parts."
+          },
+          "explanation": {
+            "zh": "證據鏈完整，學生付出的努力才會累積到目標表現。",
+            "en": "A complete evidence chain lets effort accumulate toward the goal."
+          }
+        },
+        {
+          "id": "m7-task-7-1",
+          "type": "reflection",
+          "prompt": {
+            "zh": "請您選一項核心能力，畫出它在目標、評量與活動中的對應證據。",
+            "en": "Choose one core capability and map its evidence across goal, assessment, and activities."
+          },
+          "hint": {
+            "zh": "用同一句能力描述貫穿三欄。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+            "en": "Use the same capability statement across all three columns. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s72",
+      "title": {
+        "zh": "7.2 目標與評量對齊",
+        "en": "7.2 Aligning Goals and Assessment"
+      },
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "m7-obj-7-2",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：完成本節後，您能檢查評量動詞、情境與判準是否真正對應學習目標。",
+            "en": "Section goal: By the end, you can check whether assessment verbs, contexts, and criteria truly match learning goals."
+          }
+        },
+        {
+          "body": {
+            "en": "7.2 | Aligning Learning Objectives and Assessment\n\nYour task in this section: compare objectives and evidence row by row, and note missing evidence or over-inference.\n\nSuggested time: 15 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 4 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept | Objective–Evidence Alignment: first compare the action and the situation, then look at the unit of judgment. A group product can answer a group-level question; individual ability still requires individual evidence.",
+            "zh": "7.2｜學習目標與評量對齊\n\n本節任務：請您逐列比對目標與證據，註記缺證或過度推論。\n\n建議時間 15 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 4 分鐘、比對修訂 3 分鐘。\n\n概念｜成果與證據對齊（Objective–Evidence Alignment）：先比對動作和情境，再看判斷單位。團體作品能回答團體問題，個人能力仍需個人證據。"
+          },
+          "id": "m7-pkg-7-2-task",
+          "type": "text"
+        },
+        {
+          "body": {
+            "en": "Demonstration\n\nThe objective is for each student to ask follow-up questions about a specific event, but only one group's shared summary is assessed, so there is no way to know which student made which decision.",
+            "zh": "示範\n\n目標是每人能針對具體事件追問，只評一組的共同摘要，無法知道哪位學生做了決定。"
+          },
+          "id": "m7-pkg-7-2-demo",
+          "type": "text"
+        },
+        {
+          "hint": {
+            "en": "Record your judgment and the clues behind it before reading the analysis below. Hint: think about what the smallest piece of individual evidence must show, and what the teacher actually needs to check.",
+            "zh": "先記下您的判斷與線索，再讀下方解析。提示：想想最小的一份個人證據要能顯示什麼，以及教師實際需要檢查哪一點。"
+          },
+          "id": "m7-pkg-7-2-judge",
+          "prompt": {
+            "en": "Judge independently first: how can individual evidence be added without greatly increasing marking time?",
+            "zh": "請先獨立判斷：不大幅增加評閱時間，如何補上個人證據？"
+          },
+          "type": "reflection"
+        },
+        {
+          "body": {
+            "en": "Reference analysis (complete the judgment above before reading)\n\nEach student records one follow-up question in response to a different short answer, and the teacher checks only whether it picks up the key information. If the full interaction also needs to be judged, a dialogue excerpt must be kept as well.\n\nTake it back to your lesson plan (workbook task): for each row, write the claims the evidence can support and what cannot yet be inferred, then add one minimal assessment. In the workbook, fill in: your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: compare objectives and evidence row by row, and note missing evidence or over-inference. Mark the place in your work where a peer can confirm this requirement, and fill any gap with another concrete example.",
+            "zh": "參考解析（先完成上方判斷再讀）\n\n每人對不同的短回答錄一個追問，教師只檢查是否接續關鍵資訊。若還要判斷完整互動，須另留對話片段。\n\n帶回您的教案（工作表任務）：逐列填入可支持的主張與尚不可推論事項，補一個最小評量。工作表請填：初稿或回答、支持判斷的材料、比對範例後保留或改動的地方。\n\n交件前核對：逐列比對目標與證據，註記缺證或過度推論。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。"
+          },
+          "id": "m7-pkg-7-2-answer",
+          "type": "text"
+        },
+        {
+          "id": "m7-check-7-2",
+          "type": "choice",
+          "prompt": {
+            "zh": "哪一組最對齊？",
+            "en": "Which pair is best aligned?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "目標評價方案，評量背誦步驟",
+                "en": "Goal: evaluate a plan; test: recite steps"
+              },
+              "feedback": {
+                "zh": "背誦不能證明評價能力。",
+                "en": "Recitation does not prove evaluation."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "目標設計實驗，評量在新情境設計並說明控制變因",
+                "en": "Goal: design an experiment; test: design one in a new context and explain controls"
+              },
+              "feedback": {
+                "zh": "正確，動詞、情境與判準一致。",
+                "en": "Correct. Verb, context, and criteria match."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "目標創作故事，評量圈選生字",
+                "en": "Goal: create a story; test: circle vocabulary"
+              },
+              "feedback": {
+                "zh": "圈選生字遠低於創作要求。",
+                "en": "Circling words is far below creation."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "目標合作解決問題，評量只看出席",
+                "en": "Goal: solve problems collaboratively; test: attendance"
+              },
+              "feedback": {
+                "zh": "出席不是合作解題的證據。",
+                "en": "Attendance is not evidence of collaborative solving."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "評量要要求與目標相同的認知工作。",
+            "en": "Assessment must demand the same cognitive work as the goal."
+          },
+          "hint": {
+            "zh": "請您比較兩邊學生實際要做的事。",
+            "en": "Compare what learners actually do in each."
+          },
+          "explanation": {
+            "zh": "新情境設計實驗並說明控制變因，正是目標能力的直接證據。",
+            "en": "Designing in a new context with controls directly evidences the goal."
+          }
+        },
+        {
+          "id": "m7-task-7-2",
+          "type": "reflection",
+          "prompt": {
+            "zh": "請您逐項核對目標與評量的動詞、情境、產出與判準，標出不一致處。",
+            "en": "Check verbs, contexts, products, and criteria between goal and assessment, marking mismatches."
+          },
+          "hint": {
+            "zh": "不要只圈相同關鍵字，要寫學生實際動作。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+            "en": "Write learner actions, not only shared keywords. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s73",
+      "title": {
+        "zh": "7.3 評量與活動對齊",
+        "en": "7.3 Aligning Assessment and Activities"
+      },
+      "minutes": 20,
+      "blocks": [
+        {
+          "id": "m7-obj-7-3",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：完成本節後，您能判斷學習活動是否讓學生為評量表現做好準備。",
+            "en": "Section goal: By the end, you can judge whether learning activities prepare learners for assessment performance."
+          }
+        },
+        {
+          "body": {
+            "en": "7.3 | Aligning Assessment and Learning Activities\n\nYour task in this section: check whether students have had an opportunity to practise the abilities the task requires.\n\nSuggested time: 15 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 4 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept | Opportunity to Learn: work backwards from what the assessment requires to the practice students have actually done. A teacher explaining a technique is not the same as learners having practised it.",
+            "zh": "7.3｜評量與學習活動對齊\n\n本節任務：請您核對任務所需能力是否有練習機會。\n\n建議時間 15 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 4 分鐘、比對修訂 3 分鐘。\n\n概念｜學習機會（Opportunity to Learn）：由評量要求往前找學生實際做過的練習。教師講解一項技巧不等於學員練過它。"
+          },
+          "id": "m7-pkg-7-3-task",
+          "type": "text"
+        },
+        {
+          "body": {
+            "en": "Demonstration\n\nThe formal interview requires handling a negative answer, but all the in-class practice uses \"Yes, I have.\" Students have never practised changing direction.",
+            "zh": "示範\n\n正式訪談要應付否定回答，但課內練習全是 Yes, I have. 學生沒練過改換方向。"
+          },
+          "id": "m7-pkg-7-3-demo",
+          "type": "text"
+        },
+        {
+          "hint": {
+            "en": "Record your judgment and the clues behind it before reading the analysis below. Hint: practise the same move on a different topic, and keep the response in the formal task unknown in advance.",
+            "zh": "先記下您的判斷與線索，再讀下方解析。提示：換一個話題練同一個動作，正式任務仍保留未知回答。"
+          },
+          "id": "m7-pkg-7-3-judge",
+          "prompt": {
+            "en": "Judge independently first: the interviewee says, \"No, I haven't.\" How can this be practised in class without giving away the formal task?",
+            "zh": "請先獨立判斷：受訪者說 No, I haven’t. 要如何在課內補練又不洩漏正式題？"
+          },
+          "type": "reflection"
+        },
+        {
+          "body": {
+            "en": "Reference analysis (complete the judgment above before reading)\n\nUse a different topic to practise shifting to a related experience or a future intention, and swap roles. The formal task still keeps the response unknown in advance.\n\nTake it back to your lesson plan (workbook task): map each key decision in the task to an activity ID, and add practice and feedback time for anything missing. In the workbook, fill in: your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: check whether students have had an opportunity to practise the abilities the task requires. Mark the place in your work where a peer can confirm this requirement, and fill any gap with another concrete example.",
+            "zh": "參考解析（先完成上方判斷再讀）\n\n用另一話題練習改問相關經驗或未來意願，交換角色。正式任務仍保留未知回答。\n\n帶回您的教案（工作表任務）：逐一映射任務的關鍵決策到活動 編號，缺項補入練習和回饋時間。工作表請填：初稿或回答、支持判斷的材料、比對範例後保留或改動的地方。\n\n交件前核對：核對任務所需能力是否有練習機會。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。"
+          },
+          "id": "m7-pkg-7-3-answer",
+          "type": "text"
+        },
+        {
+          "id": "m7-check-7-3",
+          "type": "choice",
+          "prompt": {
+            "zh": "活動最能為評量做準備的是哪一項？",
+            "en": "Which activity best prepares learners for assessment?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "重複朗讀評量說明",
+                "en": "Rereading assessment instructions"
+              },
+              "feedback": {
+                "zh": "理解說明不等於具備表現能力。",
+                "en": "Understanding instructions is not performance capability."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "練習相同思考並獲得回饋修正",
+                "en": "Practising the same thinking with feedback and revision"
+              },
+              "feedback": {
+                "zh": "正確，練習與回饋使能力逐步成熟。",
+                "en": "Correct. Practice with feedback matures capability."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "觀看與主題無關的影片",
+                "en": "Watching an unrelated video"
+              },
+              "feedback": {
+                "zh": "無關活動不能累積所需能力。",
+                "en": "Unrelated activity builds no required capability."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "背誦評量答案",
+                "en": "Memorising assessment answers"
+              },
+              "feedback": {
+                "zh": "背答案破壞證據效度，也不是學習準備。",
+                "en": "Memorising answers undermines validity."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "活動要預演評量所需的思考並提供回饋。",
+            "en": "Activities rehearse assessment thinking with feedback."
+          },
+          "hint": {
+            "zh": "請您看學生是否練過表現的核心動作。",
+            "en": "Check whether learners practised the core performance moves."
+          },
+          "explanation": {
+            "zh": "相同思考的練習加上修正，才能降低評量當天的陌生感。",
+            "en": "Practising the same thinking with revision reduces assessment-day novelty."
+          }
+        },
+        {
+          "id": "m7-task-7-3",
+          "type": "reflection",
+          "prompt": {
+            "zh": "請您列出評量的三個核心動作，逐一對應至少一項課堂活動與回饋方式。",
+            "en": "List three core assessment moves and match each to a classroom activity and feedback method."
+          },
+          "hint": {
+            "zh": "活動可以換情境，但核心思考要相同。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+            "en": "Contexts may change; core thinking must match. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s74",
+      "title": {
+        "zh": "7.4 認知層次與難度區分",
+        "en": "7.4 Cognitive Level Versus Difficulty"
+      },
+      "minutes": 20,
+      "blocks": [
+        {
+          "id": "m7-obj-7-4",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：完成本節後，您能區分認知層次與任務難度，避免用繁瑣冒充高層次思考。",
+            "en": "Section goal: By the end, you can distinguish cognitive level from task difficulty and avoid mistaking busyness for higher-order thinking."
+          }
+        },
+        {
+          "body": {
+            "en": "7.4 | Checking Cognitive Level and Task Difficulty\n\nYour task in this section: compare the cognitive demands, level of prompting, and time limits of practice and assessment.\n\nSuggested time: 15 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 4 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept | Cognitive Demand: compare what learners must retrieve, recognise, explain, choose, or create. Task difficulty is also affected by cues, familiarity, speed, and medium.",
+            "zh": "7.4｜認知層次與任務難度檢查\n\n本節任務：請您比較練習與評量的認知要求、提示程度及時間限制。\n\n建議時間 15 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 4 分鐘、比對修訂 3 分鐘。\n\n概念｜認知要求（Cognitive Demand）：比較學員要提取、辨認、解釋、選擇或創作什麼。任務難度還受線索、熟悉度、速度和媒介影響。"
+          },
+          "id": "m7-pkg-7-4-task",
+          "type": "text"
+        },
+        {
+          "body": {
+            "en": "Demonstration\n\nDuring practice there is a transcript students can read slowly; in the test, a fast recording is played only once. If the outcome focuses on asking follow-up questions, listening speed may create irrelevant difficulty.",
+            "zh": "示範\n\n練習時有逐字稿並能慢讀，考試時只播放一次快速錄音。若成果重點是追問，聽速可能造成無關困難。"
+          },
+          "id": "m7-pkg-7-4-demo",
+          "type": "text"
+        },
+        {
+          "hint": {
+            "en": "Record your judgment and the clues behind it before reading the analysis below. Hint: compare how many sources each item requires students to integrate, and whether the evidence is given as options or must be selected by the students themselves.",
+            "zh": "先記下您的判斷與線索，再讀下方解析。提示：比較兩題要整合的來源數量，以及證據是現成選項還是須自行選出。"
+          },
+          "id": "m7-pkg-7-4-judge",
+          "prompt": {
+            "en": "Judge independently first: both are called \"analysis\" — one item asks students to find the author's position among options, the other requires comparing two historical sources and citing evidence. Where is the difference?",
+            "zh": "請先獨立判斷：同樣叫「分析」，一題從選項找作者立場，另一題須比較兩篇史料並舉證，差在哪？"
+          },
+          "type": "reflection"
+        },
+        {
+          "body": {
+            "en": "Reference analysis (complete the judgment above before reading)\n\nThe second item requires integrating sources and selecting evidence independently. Keep the recognition item as preparation, then add guided comparison and independent citation.\n\nTake it back to your lesson plan (workbook task): compare the cognitive actions, amount of prompting, time, and language load of practice and assessment, and fix one sudden jump in difficulty. In the workbook, fill in: your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: compare the cognitive demands, level of prompting, and time limits of practice and assessment. Mark the place in your work where a peer can confirm this requirement, and fill any gap with another concrete example.",
+            "zh": "參考解析（先完成上方判斷再讀）\n\n第二題須整合來源和自行選證。保留辨識題作準備，再加入引導比較及獨立引用。\n\n帶回您的教案（工作表任務）：比較練習和評量的認知動作、提示量、時間及語言負荷，修正一項突增難度。工作表請填：初稿或回答、支持判斷的材料、比對範例後保留或改動的地方。\n\n交件前核對：比較練習與評量的認知要求、提示程度及時間限制。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。"
+          },
+          "id": "m7-pkg-7-4-answer",
+          "type": "text"
+        },
+        {
+          "id": "m7-check-7-4",
+          "type": "choice",
+          "prompt": {
+            "zh": "哪一項是高認知層次但難度適中？",
+            "en": "Which is high cognitive level with moderate difficulty?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "抄寫長篇定義",
+                "en": "Copying long definitions"
+              },
+              "feedback": {
+                "zh": "抄寫主要是回憶與耐力。",
+                "en": "Copying is mainly recall and endurance."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "比較兩種解釋並依證據選擇較佳者",
+                "en": "Comparing two explanations and choosing the better one with evidence"
+              },
+              "feedback": {
+                "zh": "正確，核心工作是評價與辯護。",
+                "en": "Correct. The core work is evaluation and defence."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "在短時間內完成大量計算",
+                "en": "Completing many calculations quickly"
+              },
+              "feedback": {
+                "zh": "速度與題量提高難度，不必然提高層次。",
+                "en": "Speed and volume raise difficulty, not necessarily level."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "辨認許多生字",
+                "en": "Recognising many new words"
+              },
+              "feedback": {
+                "zh": "辨認屬於較低層次，數量多只是更難。",
+                "en": "Recognition is lower level; quantity only adds difficulty."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "層次看思考種類，難度看負荷條件。",
+            "en": "Level concerns thinking type; difficulty concerns load conditions."
+          },
+          "hint": {
+            "zh": "請您先命名思考種類，再評估負荷。",
+            "en": "Name the thinking type before judging load."
+          },
+          "explanation": {
+            "zh": "比較並依證據選擇要求評價，資料量適中因此難度可控。",
+            "en": "Comparing and choosing with evidence requires evaluation with manageable load."
+          }
+        },
+        {
+          "id": "m7-task-7-4",
+          "type": "reflection",
+          "prompt": {
+            "zh": "請您檢查三項任務，分別標註認知層次、難度來源與是否需要調整負荷。",
+            "en": "Review three tasks, labelling cognitive level, sources of difficulty, and needed load adjustments."
+          },
+          "hint": {
+            "zh": "把題量、時間與語言負荷分開看。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+            "en": "Separate volume, time, and language load. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s75",
+      "title": {
+        "zh": "7.5 找出無效活動與學習缺口",
+        "en": "7.5 Finding Ineffective Activities and Learning Gaps"
+      },
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "m7-obj-7-5",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：完成本節後，您能辨認與目標無關的活動，以及表現前缺少的練習與回饋。",
+            "en": "Section goal: By the end, you can identify activities unrelated to goals and missing practice or feedback before performance."
+          }
+        },
+        {
+          "body": {
+            "en": "7.5 | Finding Ineffective Activities and Learning Gaps\n\nYour task in this section: find activities with no corresponding outcome and objectives that lack support, and record your reasons for keeping, removing, or adding.\n\nSuggested time: 15 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 4 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept | Gap Analysis: when an activity does not map directly onto an outcome, first check whether it supports prerequisite skills, participation, or accessibility. Only decide how long to keep it once its function can be stated clearly.",
+            "zh": "7.5｜找出無效活動與學習缺口\n\n本節任務：請您找出無對應活動及缺少支持的目標，記錄保留、刪除或新增理由。\n\n建議時間 15 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 4 分鐘、比對修訂 3 分鐘。\n\n概念｜活動取捨與缺口（Gap Analysis）：活動沒有直接對照成果時，先查是否支援先備能力、參與或可近性。能說清作用才決定保留多久。"
+          },
+          "id": "m7-pkg-7-5-task",
+          "type": "text"
+        },
+        {
+          "body": {
+            "en": "Demonstration\n\nRefining poster fonts takes 12 minutes, yet design is not assessed. Shorten it to 2 minutes applying a template, and reclaim 10 minutes for a second round of follow-up questions.",
+            "zh": "示範\n\n精修海報字型花 12 分鐘，卻未評設計。縮成 2 分鐘套用版型，取回 10 分鐘做第二輪追問。"
+          },
+          "id": "m7-pkg-7-5-demo",
+          "type": "text"
+        },
+        {
+          "hint": {
+            "en": "Record your judgment and the clues behind it before reading the analysis below. Hint: first check whether it supports prerequisite skills, participation, or accessibility, then decide what observable sign would confirm its effect.",
+            "zh": "先記下您的判斷與線索，再讀下方解析。提示：先查它支援的是先備能力、參與還是可近性，再決定用什麼可觀察的跡象確認它的作用。"
+          },
+          "id": "m7-pkg-7-5-judge",
+          "prompt": {
+            "en": "Judge independently first: if a warm-up takes only two minutes and lowers students' anxiety about speaking, should it always be removed?",
+            "zh": "請先獨立判斷：若熱身只有兩分鐘且能降低學生開口焦慮，是否一律刪掉？"
+          },
+          "type": "reflection"
+        },
+        {
+          "body": {
+            "en": "Reference analysis (complete the judgment above before reading)\n\nIt can be kept while you observe how many students participate in the first round; adjust it only if it repeatedly takes practice time with no visible effect.\n\nTake it back to your lesson plan (workbook task): make one time-neutral cut and addition, and state your grounds for keeping, shortening, or removing. In the workbook, fill in: your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: find activities with no corresponding outcome and objectives that lack support, and record your reasons for keeping, removing, or adding. Mark the place in your work where a peer can confirm this requirement, and fill any gap with another concrete example.",
+            "zh": "參考解析（先完成上方判斷再讀）\n\n可保留並觀察第一輪參與人數；若反覆佔用練習時間而無可見作用再調整。\n\n帶回您的教案（工作表任務）：做一筆時間等額的刪減與新增，說出保留、縮短或刪除的依據。工作表請填：初稿或回答、支持判斷的材料、比對範例後保留或改動的地方。\n\n交件前核對：找出無對應活動及缺少支持的目標，記錄保留、刪除或新增理由。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。"
+          },
+          "id": "m7-pkg-7-5-answer",
+          "type": "text"
+        },
+        {
+          "id": "m7-check-7-5",
+          "type": "choice",
+          "prompt": {
+            "zh": "哪一項最可能是學習缺口？",
+            "en": "Which is most likely a learning gap?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "有講解與示範，卻沒有學生練習與回饋",
+                "en": "Explanation and modelling but no learner practice or feedback"
+              },
+              "feedback": {
+                "zh": "正確，學生尚未把知道轉成做到。",
+                "en": "Correct. Learners have not turned knowing into doing."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "活動後有短反思",
+                "en": "A short reflection after activity"
+              },
+              "feedback": {
+                "zh": "反思能幫助連結策略與證據。",
+                "en": "Reflection links strategy and evidence."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "評量前有新情境預演",
+                "en": "A new-context rehearsal before assessment"
+              },
+              "feedback": {
+                "zh": "預演能檢查遷移準備。",
+                "en": "Rehearsal checks transfer readiness."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "判準事先公開",
+                "en": "Criteria shared in advance"
+              },
+              "feedback": {
+                "zh": "公開判準有助學生自我檢查。",
+                "en": "Shared criteria support self-checking."
+              }
+            }
+          ],
+          "answer": "a",
+          "concept": {
+            "zh": "缺口常在練習、回饋與遷移機會不足。",
+            "en": "Gaps often mean insufficient practice, feedback, or transfer."
+          },
+          "hint": {
+            "zh": "請您找學生第一次獨立運用發生在哪裡。",
+            "en": "Find where learners first apply independently."
+          },
+          "explanation": {
+            "zh": "只有講解與示範，學生沒有機會暴露錯誤並修正。",
+            "en": "Explanation alone gives no chance to expose and fix errors."
+          }
+        },
+        {
+          "id": "m7-task-7-5",
+          "type": "reflection",
+          "prompt": {
+            "zh": "請您逐項審查活動，標記保留、修改或刪除，並補上最關鍵的一個缺口。",
+            "en": "Review each activity as keep, revise, or remove, and fill the most critical gap."
+          },
+          "hint": {
+            "zh": "每項活動都要回答服務哪個目標。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+            "en": "Each activity must name the goal it serves. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s76",
+      "title": {
+        "zh": "7.6 同儕審查與單人示範",
+        "en": "7.6 Peer Review and Solo Demonstration"
+      },
+      "minutes": 20,
+      "blocks": [
+        {
+          "id": "m7-obj-7-6",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：完成本節後，您能依審查規程給出證據導向的回饋，並清楚標示單人示範的限制。",
+            "en": "Section goal: By the end, you can give evidence-based review feedback and clearly label the limits of a solo demonstration."
+          }
+        },
+        {
+          "body": {
+            "en": "7.6 | Peer Lesson-Plan Review Workshop\n\nYour task in this section: provide a peer review form and a record of responses; if you are working alone, you may use a clearly labelled demonstration review, which does not count as real peer review.\n\nSuggested time: 20 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 9 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept | Peer Review: the author first raises one question they want feedback on. The reviewer points to a specific place, its likely effect, and a feasible change; the author records reasons for accepting, adapting, or keeping the original.",
+            "zh": "7.6｜同儕教案審查工作坊\n\n本節任務：請您提供同儕審查表與回應紀錄；單人可用標示清楚的示範審查，不計真實互評。\n\n建議時間 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n\n概念｜同儕審查（Peer Review）：作者先提出一個希望獲得回饋的問題。審查者指出具體位置、可能影響及可行修改；作者記下接受、調整或保留的理由。"
+          },
+          "id": "m7-pkg-7-6-task",
+          "type": "text"
+        },
+        {
+          "body": {
+            "en": "Demonstration\n\n\"In Lesson 2 only Student A asks questions, so Student B's individual evidence will be blank. After swapping roles, keep one question from each.\" The author changed the plan so roles swap every round, with individual records kept.\n\nFlawed example v1 for solo practice (fictional practice material): the objective is for each student to ask follow-up questions in response to an unfamiliar answer. The teacher lectures for 10 minutes, the whole class reads aloud in unison for 10 minutes, Student A interviews Student B from a script for 10 minutes, students make a poster for 12 minutes, and work is collected in 3 minutes. Each group is assessed only on the attractiveness of one poster. Before reading the revised version, write one alignment gap, one 45-minute alternative plan, and one concrete suggestion for the author.",
+            "zh": "示範\n\n「第 2 堂只讓甲發問，乙的個人證據會空白。建議換角後各留一題。」作者改為每輪均換角，保留個別紀錄。\n\n單人練習錯例 v1（虛構練習材料）：目標是每人能針對陌生回答追問。教師講述 10 分鐘，全班跟讀 10 分鐘，甲照稿訪問乙 10 分鐘，製作海報 12 分鐘，收件 3 分鐘。每組只評一張海報的美觀。請在閱讀修訂示範前，寫一條對齊缺口、一份 45 分鐘替代方案，以及一條給作者的具體建議。"
+          },
+          "id": "m7-pkg-7-6-demo",
+          "type": "text"
+        },
+        {
+          "hint": {
+            "en": "Record your judgment and the clues behind it before reading the analysis below. Hint: point to a specific place, its likely effect, and a feasible change; solo practice must be labelled as simulated.",
+            "zh": "先記下您的判斷與線索，再讀下方解析。提示：指出具體位置、可能影響及可行修改；單人練習須標示模擬。"
+          },
+          "id": "m7-pkg-7-6-judge",
+          "prompt": {
+            "en": "Judge independently first: turn \"the content is rich, but it doesn't quite flow\" into an actionable suggestion.",
+            "zh": "請先獨立判斷：把「內容豐富，但感覺不太順」改成可行動的建議。"
+          },
+          "type": "reflection"
+        },
+        {
+          "body": {
+            "en": "Reference analysis (complete the judgment above before reading)\n\nFor example: \"In Lesson 3 the independent interview comes before follow-up questioning is demonstrated, so beginners lack practice. Move the demonstration to Lesson 2 and add one trial question.\" Solo practice must be labelled as simulated.\n\nTake it back to your lesson plan (workbook task): exchange anonymised lesson plans and complete the review and the author's response. If no peer is available, use the flawed example in the appendix and keep real peer review as a pending task. In the workbook, fill in: your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: provide a peer review form and a record of responses; if you are working alone, you may use a clearly labelled demonstration review, which does not count as real peer review. Mark the place in your work where a peer can confirm this requirement, and fill any gap with another concrete example.",
+            "zh": "參考解析（先完成上方判斷再讀）\n\n例如「第 3 堂先做獨立訪談才示範追問，初學者缺少練習。把示範移到第 2 堂並加一次試問。」單人練習須標示模擬。\n\n帶回您的教案（工作表任務）：交換匿名教案，完成審查與作者回應。無同儕時使用附錄錯例，真實互評保留待辦。工作表請填：初稿或回答、支持判斷的材料、比對範例後保留或改動的地方。\n\n交件前核對：提供同儕審查表與回應紀錄；單人可用標示清楚的示範審查，不計真實互評。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。"
+          },
+          "id": "m7-pkg-7-6-answer",
+          "type": "text"
+        },
+        {
+          "id": "m7-check-7-6",
+          "type": "choice",
+          "prompt": {
+            "zh": "單人完成審查示範時應如何標示？",
+            "en": "How should a solo review demonstration be labelled?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "已通過同儕審查",
+                "en": "Passed peer review"
+              },
+              "feedback": {
+                "zh": "沒有真實同儕參與，不能這樣宣稱。",
+                "en": "Without real peers, this claim is false."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "模擬同儕審查，尚待真實同儕回饋",
+                "en": "Simulated peer review, awaiting real peer feedback"
+              },
+              "feedback": {
+                "zh": "正確，標示清楚證據等級與限制。",
+                "en": "Correct. It states evidence level and limits clearly."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "專家認證完成",
+                "en": "Expert certified"
+              },
+              "feedback": {
+                "zh": "單人示範不等於專家認證。",
+                "en": "Solo demonstration is not expert certification."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "無需標示",
+                "en": "No label needed"
+              },
+              "feedback": {
+                "zh": "不標示會誤導讀者判斷證據強度。",
+                "en": "No label misleads readers about evidence strength."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "模擬審查必須與真實同儕審查清楚區分。",
+            "en": "Simulated review must be distinguished from real peer review."
+          },
+          "hint": {
+            "zh": "請您檢查是否真有外部視角參與。",
+            "en": "Check whether an outside perspective actually participated."
+          },
+          "explanation": {
+            "zh": "誠實標示能保留示範價值，同時避免誇大結論。",
+            "en": "Honest labelling preserves value without overstating conclusions."
+          }
+        },
+        {
+          "id": "m7-task-7-6",
+          "type": "reflection",
+          "prompt": {
+            "zh": "請您依規程完成一次審查；若為單人進行，請在標題與結論中標示模擬性質。",
+            "en": "Complete one protocol-based review; if solo, label its simulated nature in title and conclusion."
+          },
+          "hint": {
+            "zh": "回饋先引證據，再給一個優先修正。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+            "en": "Cite evidence first, then give one priority revision. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s77",
+      "title": {
+        "zh": "7.7 時間、資源與版本保存",
+        "en": "7.7 Time, Resources, Feasibility, and Versions"
+      },
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "m7-obj-7-7",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：完成本節後，您能檢查計畫的時間與資源可行性，並保存可追溯的設計版本。\n\n7.7｜時間、資源與可行性檢查\n\n本節任務：請您檢查時間總和、資源與備案，保存修訂前後版本及對齊矩陣。\n\n建議時間 25 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 14 分鐘、比對修訂 3 分鐘。\n\n概念｜可行性（Feasibility）・版本修訂（Revision）：時間核算要含換組、發材料、收件及重試。完成後以一個真實限制壓力測試，檢查備案還能否提供關鍵證據。",
+            "en": "Section goal: By the end, you can check time and resource feasibility and keep traceable design versions.\n\n7.7 | Checking Time, Resources, and Feasibility\n\nYour task in this section: check the total time, resources, and backup plans, and keep the versions before and after revision together with the alignment matrix.\n\nSuggested time: 25 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 14 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept | Feasibility and Revision: time accounting must include regrouping, handing out materials, collecting work, and retries. When finished, stress-test the plan against one real constraint and check whether the backup plan can still provide the key evidence."
+          }
+        },
+        {
+          "body": {
+            "en": "Demonstration\n\nTwelve students in six pairs practising at the same time saves class time, but one teacher cannot assess six pairs at once. Keep short excerpts to assess in batches, or arrange rotating stations.",
+            "zh": "示範\n\n12 人分成六對，同步練習可省課堂時間，但一位教師不能同時評六對。可另留短片段分批評或安排輪站。"
+          },
+          "id": "m7-pkg-7-7-demo",
+          "type": "text"
+        },
+        {
+          "hint": {
+            "en": "Record your judgment and the clues behind it before reading the analysis below. Hint: count instructions, transitions, individual notes, and feedback in the time account, and mark anything not observed as still to be collected.",
+            "zh": "先記下您的判斷與線索，再讀下方解析。提示：把指令、換場、個人簡記與回饋都算進時間帳，未觀察到的項目註明待補。"
+          },
+          "id": "m7-pkg-7-7-judge",
+          "prompt": {
+            "en": "Judge independently first: Lesson 3 has only 35 minutes left and no recording equipment. How can individual evidence be preserved?",
+            "zh": "請先獨立判斷：第三堂只剩 35 分鐘又無錄音設備，如何保存個別證據？"
+          },
+          "type": "reflection"
+        },
+        {
+          "body": {
+            "en": "Reference analysis (complete the judgment above before reading)\n\nThe six pairs take turns, 3 minutes per pair swapping roles live, for 18 minutes in total; instructions 3, transitions 5, individual notes 5, feedback 4. Keep evidence with an observation form, and mark anything not observed as still to be collected.\n\nRevised version v2 (against the flawed example v1 in 7.6): K1 maps to activity A1 and evidence E1 — reading aloud in unison did not show time judgment, so it is replaced by choosing a sentence and giving reasons; S1 maps to A2 and E2 — Student B had no opportunity, so role-swapping and retries are added; the long-term transfer goal maps to A3 and E3 — the script is removed and replaced by an individual interview in an unseen situation; the enduring understanding maps to A1 and A3 with evidence E4 — an individual summary explaining decisions replaces assessment of attractiveness. If only one lesson can be kept, use the 45-minute arrangement of A3, first confirming that the abilities A1 and A2 build are already in place; otherwise narrow the objective. Solo simulation cannot replace real peer review. Handover to M8: the hypothesis is that after complete question prompts are withdrawn, students will more often use details from the answer; change only the amount of question prompting, use two rounds of tasks of similar difficulty, record for each student whether they picked up the answer effectively, how many students could be observed, and reasons for missing data, keep samples that did not improve, and note possible effects of topic and practice order. This is a hypothesis still to be tested.\n\nTake it back to your lesson plan (workbook task): submit the matrix, the time account, resource backup plans, and the differences between v1 and v2, and choose one change to observe in M8. In the workbook, fill in: your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example; for the module outcome, also fill in the objective ID, corresponding evidence ID, corresponding activity ID, cognitive demand and amount of prompting, gaps and fixes, peer or simulated comments and the author's response, the time account and backup plans, reasons for moving from v1 to v2, and the single M8 change with its observation indicator.\n\nCheck before submitting: check the total time, resources, and backup plans, and keep the versions before and after revision together with the alignment matrix. Mark the place in your work where a peer can confirm this requirement, and fill any gap with another concrete example.",
+            "zh": "參考解析（先完成上方判斷再讀）\n\n六對依序每對 3 分鐘現場互換角色共 18 分鐘；指令 3、換場 5、個人簡記 5、回饋 4。以觀察表留證，未觀察項註待補。\n\n修訂 v2（對照 7.6 錯例 v1）：K1 對應活動 A1、證據 E1——跟讀未顯示時間判斷，改用選句與理由；S1 對應 A2、E2——乙沒有機會，加入交換角色和重試；長期遷移目標 對應 A3、E3——去掉腳本，改為逐人未知情境訪談；核心理解 對應 A1 與 A3、E4——用個人摘要解釋決策，取代美觀評分。若只能留一堂，採用 A3 的 45 分鐘配置，先確認 A1、A2 所需能力已具備，否則應縮小目標。單人模擬不能代替真實同儕審查。交接 M8：假設撤除完整問句後，學生會更常利用回答中的細節；只改問句提示量，用難度相近的兩輪任務，分別紀錄每人是否有效承接、可觀察人數及缺測原因，保留未改善的樣本，另記話題與練習順序可能造成的影響。這是待驗假設。\n\n帶回您的教案（工作表任務）：提交矩陣、時間帳、資源備案、v1 與 v2 差異，選出 M8 要觀察的一項改變。工作表請填：初稿或回答、支持判斷的材料、比對範例後保留或改動的地方；模組成果另填目標 編號、對應證據 編號、對應活動 編號、認知要求及提示量、缺口及修正、同儕或模擬意見與作者回應、時間帳與備案、v1 到 v2 理由、M8 單一改變及觀察指標。\n\n交件前核對：檢查時間總和、資源與備案，保存修訂前後版本及對齊矩陣。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。"
+          },
+          "id": "m7-pkg-7-7-answer",
+          "type": "text"
+        },
+        {
+          "id": "m7-check-7-7",
+          "type": "choice",
+          "prompt": {
+            "zh": "時間不足時應優先保留什麼？",
+            "en": "When time is short, what should be protected first?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "裝飾性活動",
+                "en": "Decorative activities"
+              },
+              "feedback": {
+                "zh": "裝飾不累積核心能力，應先刪減。",
+                "en": "Decoration does not build core capability."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "核心思考練習與回饋",
+                "en": "Core thinking practice and feedback"
+              },
+              "feedback": {
+                "zh": "正確，這兩者直接支持目標表現。",
+                "en": "Correct. These directly support goal performance."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "重複講解同一內容",
+                "en": "Repeating the same explanation"
+              },
+              "feedback": {
+                "zh": "重複講解通常不如練習與回饋有效。",
+                "en": "Repetition is usually weaker than practice with feedback."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "更長的活動說明",
+                "en": "Longer activity instructions"
+              },
+              "feedback": {
+                "zh": "說明變長不能替代學習機會。",
+                "en": "Longer instructions cannot replace learning opportunities."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "可行性取捨要保護核心思考與回饋。",
+            "en": "Feasibility trade-offs protect core thinking and feedback."
+          },
+          "hint": {
+            "zh": "請您問哪一項被刪會直接傷害目標表現。",
+            "en": "Ask what removal would directly harm goal performance."
+          },
+          "explanation": {
+            "zh": "核心練習與回饋是能力形成的必要條件，應優先保留。",
+            "en": "Core practice and feedback are necessary for capability growth."
+          }
+        },
+        {
+          "id": "m7-output",
+          "type": "reflection",
+          "prompt": {
+            "zh": "為您的單元做教學對齊檢核表：目標逐列、證據與活動填入、標出無效活動與學習缺口、寫修訂決定與可行性檢查。這是期末任務「教學對齊檢核表」與教案修訂版，存在這台裝置。",
+            "en": "Build the alignment checklist for your unit: goals row by row, evidence and activities filled in, ineffective activities and gaps marked, revision decisions and feasibility check written. This is the final-task piece “teaching alignment checklist” plus the revised plan, kept on this device."
+          },
+          "hint": {
+            "zh": "目標不動，改證據與活動；每個修訂寫一句理由。",
+            "en": "Keep the goal; change evidence and activities. Give one reason per revision."
+          }
+        },
+        {
+          "id": "m7-task-7-7",
+          "type": "reflection",
+          "prompt": {
+            "zh": "請您估算每項活動與轉換時間，刪減低價值項目，並建立含修改理由的版本紀錄。",
+            "en": "Estimate activity and transition time, cut low-value items, and create a version record with reasons."
+          },
+          "hint": {
+            "zh": "版本紀錄寫日期、改動、理由與證據。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+            "en": "Record date, change, reason, and evidence. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+          }
+        },
+        {
+          "id": "fix30-rubric-m7",
+          "type": "compare",
+          "title": {
+            "zh": "本模組作品規準與範例對照（以下範例皆為示範，不是真實學員作品）",
+            "en": "Module work rubric and example contrast (all examples below are illustrative, not real learner work)"
+          },
+          "columns": [
+            {
+              "zh": "合格範例（示範）",
+              "en": "Meeting example (illustrative)"
+            },
+            {
+              "zh": "尚未合格範例（示範）",
+              "en": "Not-yet-meeting example (illustrative)"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "對齊矩陣完整",
+                "en": "Alignment matrix is complete"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "示範：每個成果都對到證據與活動，缺口明標待補。",
+                    "en": "Example: Every outcome maps to evidence and activities; gaps are marked."
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "示範：目標、評量、活動各寫各的，沒有對照。",
+                    "en": "Example: Goals, assessment, and activities are written separately with no mapping."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "缺口有修正",
+                "en": "Gaps are fixed"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "示範：跟讀不能證明時間判斷，改為選句並說明理由。",
+                    "en": "Example: Reading aloud cannot show time judgement, so it becomes sentence choice with reasons."
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "示範：發現缺口但保留原活動不改。",
+                    "en": "Example: A gap is found but the activity stays unchanged."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "時間算得出來",
+                "en": "Time adds up"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "示範：各段分鐘加總不超過課時，換場與回饋都計入。",
+                    "en": "Example: Segment minutes sum within the lesson, including transitions and feedback."
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "示範：活動很多，時間之後再說。",
+                    "en": "Example: Many activities; time will be sorted out later."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "zh": "對齊檢核表與修訂版已經存在這台裝置。下一模組，我們把設計帶進真實課堂。",
+    "en": "Your alignment checklist and revised plan are saved on this device. In the next module, we take the design into the real classroom."
+  }
+}

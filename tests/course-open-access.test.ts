@@ -1,12 +1,11 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { openAccess, openAccessFrom } from "../lib/course/access.ts";
+import { loadCourse } from "../lib/course/load.ts";
 import { localizeCourse } from "../lib/course/localize.ts";
 import { blockingBlock, emptyProgress, parseProgress, pendingBlock } from "../lib/course/progress.ts";
 
-const file = new URL("../content/courses/teaching-present-perfect.json", import.meta.url);
-const [unit] = localizeCourse(JSON.parse(readFileSync(file, "utf8")), "zh").units;
+const [unit] = localizeCourse(loadCourse("teaching-present-perfect"), "zh").units;
 const last = unit.steps.length - 1;
 
 test("open access is on by default and only 0/false switch it off", () => {
@@ -46,10 +45,9 @@ test("open: answers are still recorded and validated", () => {
 });
 
 test("open: no step in either course blocks next/finish when unanswered", () => {
-  const bd = new URL("../content/courses/backward-design.json", import.meta.url);
   const courses = [
-    localizeCourse(JSON.parse(readFileSync(file, "utf8")), "zh"),
-    localizeCourse(JSON.parse(readFileSync(bd, "utf8")), "zh"),
+    localizeCourse(loadCourse("teaching-present-perfect"), "zh"),
+    localizeCourse(loadCourse("backward-design"), "zh"),
   ];
   let blockedWhenClosed = 0;
   for (const course of courses) {

@@ -1,13 +1,14 @@
 // 票 09：我的學習。續學、待回報、今日建議與五種進度，和瀏覽器裡的紀錄逐項對照。正式建置的網站、真的 Chrome，不需要模型。
+import { loadCourse } from "../load-course.mjs";
 import assert from "node:assert/strict";
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, writeFileSync } from "node:fs";
 import { OEW, launch, startSites } from "./harness.mjs";
 import { answerStep, finishUnit } from "./steps.mjs";
 
 const OUT = process.env.OUT || new URL("./results/", import.meta.url).pathname;
 mkdirSync(OUT, { recursive: true });
 const COURSE = "/courses/teaching-present-perfect";
-const course = JSON.parse(readFileSync(new URL("../../content/courses/teaching-present-perfect.json", import.meta.url), "utf8"));
+const course = loadCourse("teaching-present-perfect");
 const sites = await startSites({ worker: "http://127.0.0.1:9" });
 const browser = await launch();
 const lines = [];

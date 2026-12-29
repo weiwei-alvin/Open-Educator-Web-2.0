@@ -1,27 +1,38 @@
-import { readdirSync, readFileSync } from "node:fs";
+import { readFileSync } from "node:fs";
+import { lintCourse } from "../lib/course/content-lint.ts";
+import { courseFiles, courseIds, loadCourse } from "../lib/course/load.ts";
 import { validateCourse } from "../lib/course/validate.ts";
 import { validateStories } from "../lib/story/validate.ts";
 
-/** Runs before every build: invalid course content stops the build and names the location. */
-const folder = new URL("../content/courses/", import.meta.url);
-const files = readdirSync(folder).filter((file) => file.endsWith(".json"));
-let failed = files.length === 0;
-if (failed) console.error("content/courses: no course files found");
+/**
+ * Runs before every build: invalid course content stops the build and names
+ * the location. FIX-29 adds the per-file size cap and the content lint
+ * (placeholder text, duplicated feedback, undefined codes, case-data drift).
+ */
+const MAX_FILE_BYTES = 100_000;
+let failed = false;
 
-for (const file of files) {
-  let errors: string[];
+for (const id of courseIds()) {
+  const errors: string[] = [];
   try {
-    const course = JSON.parse(readFileSync(new URL(file, folder), "utf8"));
-    errors = validateCourse(course);
-    if (errors.length === 0 && course.id !== file.replace(/\.json$/, "")) {
-      errors = [`id: must match the file name, found "${course.id}"`];
+    for (const file of courseFiles(id)) {
+      if (file.bytes >= MAX_FILE_BYTES) {
+        errors.push(`${file.path}: ${file.bytes} bytes, must stay under ${MAX_FILE_BYTES}`);
+      }
     }
+    const course = loadCourse(id);
+    if (course.id !== id) errors.push(`id: must match the folder name, found "${course.id}"`);
+    errors.push(...validateCourse(course), ...lintCourse(course));
   } catch (error) {
-    errors = [String(error)];
+    errors.push(String(error));
   }
-  for (const error of errors) console.error(`content/courses/${file} ${error}`);
+  for (const error of errors) console.error(`content/courses/${id} ${error}`);
   if (errors.length > 0) failed = true;
-  else console.log(`content/courses/${file} is valid`);
+  else console.log(`content/courses/${id} is valid`);
+}
+if (courseIds().length === 0) {
+  console.error("content/courses: no course folders found");
+  failed = true;
 }
 
 let storyErrors: string[];

@@ -1,12 +1,11 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { loadCourse } from "../lib/course/load.ts";
 import { test } from "node:test";
 import { localizeCourse } from "../lib/course/localize.ts";
 import { isCheck } from "../lib/course/types.ts";
 import { checkState, conceptMarks, emptyProgress, parseProgress, pendingBlock, revealAnswer, tryAnswer, understood, type Progress } from "../lib/course/progress.ts";
 
-const file = new URL("../content/courses/teaching-present-perfect.json", import.meta.url);
-const [unit, unit2] = localizeCourse(JSON.parse(readFileSync(file, "utf8")), "zh").units;
+const [unit, unit2] = localizeCourse(loadCourse("teaching-present-perfect"), "zh").units;
 // Gating closed: see parse2 below.
 const parse = (saved: unknown) => parseProgress(JSON.stringify(saved), unit, false);
 

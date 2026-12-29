@@ -1,11 +1,11 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { loadCourse } from "../lib/course/load.ts";
 import { test } from "node:test";
 import { validateCourse } from "../lib/course/validate.ts";
 import type { Course } from "../lib/course/types.ts";
 
 const load = (): Course =>
-  JSON.parse(readFileSync(new URL("../content/courses/backward-design.json", import.meta.url), "utf8"));
+  loadCourse("backward-design");
 
 const DEDUPED = ["m3", "m4", "m5", "m6", "m7"];
 
@@ -15,7 +15,10 @@ test("FIX-13: every M3-M7 section is at most 7 blocks on the package trunk", () 
   for (const unit of course.units.filter((u) => DEDUPED.includes(u.id))) {
     unit.steps.forEach((step, index) => {
       const ids = step.blocks.map((block) => block.id);
-      assert.ok(step.blocks.length <= 7, `${unit.id} ${step.id} has ${step.blocks.length} blocks`);
+      // FIX-30 adds one rubric/example contrast block to each final section.
+      const limit = index === unit.steps.length - 1 ? 8 : 7;
+      assert.ok(step.blocks.length <= limit, `${unit.id} ${step.id} has ${step.blocks.length} blocks`);
+      if (step.blocks.length === 8) assert.ok(ids.includes(`fix30-rubric-${unit.id}`), `${step.id} extra block is the FIX-30 rubric`);
       // Section goal, one check question, one practical reflection.
       assert.equal(ids.filter((id) => id.startsWith(`${unit.id}-obj-`)).length, 1, `${step.id} obj`);
       assert.equal(ids.filter((id) => id.startsWith(`${unit.id}-check-`)).length, 1, `${step.id} check`);

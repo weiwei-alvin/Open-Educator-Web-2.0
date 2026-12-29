@@ -1,4 +1,5 @@
 // 票 03：單元二的檢核、教學導師的提示與概念進度。正式建置的網站、真的 Chrome，不需要模型。
+import { loadCourse } from "../load-course.mjs";
 import assert from "node:assert/strict";
 import { mkdirSync, readFileSync } from "node:fs";
 import { OEW, launch, startSites } from "./harness.mjs";
@@ -8,7 +9,7 @@ const OUT = process.env.OUT || new URL("./results/", import.meta.url).pathname;
 mkdirSync(OUT, { recursive: true });
 const PATH = "/courses/teaching-present-perfect/unit-2";
 const KEY = "oew:progress:v1:teaching-present-perfect:unit-2";
-const course = JSON.parse(readFileSync(new URL("../../content/courses/teaching-present-perfect.json", import.meta.url), "utf8"));
+const course = loadCourse("teaching-present-perfect");
 const unit = course.units.find(({ id }) => id === "unit-2");
 const checks = unit.steps.flatMap(({ blocks }) => blocks).filter((block) => block.answer);
 const right = (block, language = "zh") => block.options.find(({ id }) => id === block.answer).label[language];
