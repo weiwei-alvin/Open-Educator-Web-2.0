@@ -10,6 +10,397 @@
     "zh": "24 小時完整課程九個模組全數開放：診斷、起點、成果、理解遷移、證據、表現任務、學習經驗、對齊與實踐修正。試行草稿，未經專家審查。",
     "en": "All nine modules of the 24-hour course are open: diagnosis, starting point, results, understanding and transfer, evidence, performance tasks, learning experiences, alignment and classroom revision. Draft pilot, not reviewed by experts."
   },
+  "syllabus": {
+    "eyebrow": {
+      "zh": "課程大綱",
+      "en": "Course syllabus · COURSE-11-BD"
+    },
+    "status": {
+      "zh": "試行草稿，未經專家審查。九個模組現在都可以上。",
+      "en": "Draft pilot, not reviewed by experts. All nine modules are open now."
+    },
+    "intro": {
+      "zh": "為什麼學生上課時聽得懂，回家卻不會做？這門課帶您重新思考教學設計的起點：先想清楚學生最後要做到什麼，再決定用什麼證據判斷，最後才安排活動。您會以自己的真實教材為基礎，完成設計、實踐、評估與修正的完整歷程。這門教授逆向設計的課程，本身就是逆向設計的示範。",
+      "en": "Why do students seem to understand in class, then cannot do the work at home? This course rethinks where lesson design begins: decide what students should finally be able to do, choose the evidence that would show it, and only then plan activities. You will work from your own real materials through design, teaching, assessment and revision. A course that teaches backward design should itself be a demonstration of it."
+    },
+    "facts": [
+      {
+        "label": {
+          "zh": "學習時數",
+          "en": "Study time"
+        },
+        "value": {
+          "zh": "24 小時，建議 8 週完成",
+          "en": "24 hours over a suggested 8 weeks"
+        }
+      },
+      {
+        "label": {
+          "zh": "形式",
+          "en": "Format"
+        },
+        "value": {
+          "zh": "非同步線上學習＋教學實踐",
+          "en": "Asynchronous online learning and classroom practice"
+        }
+      },
+      {
+        "label": {
+          "zh": "程度",
+          "en": "Level"
+        },
+        "value": {
+          "zh": "初階至中階，具備基本教學經驗即可",
+          "en": "Beginner to intermediate; basic teaching experience is enough"
+        }
+      },
+      {
+        "label": {
+          "zh": "完成成果",
+          "en": "Final outcome"
+        },
+        "value": {
+          "zh": "一份經過試教與修正的完整教學單元",
+          "en": "A complete teaching unit, taught and revised"
+        }
+      }
+    ],
+    "transferHeading": {
+      "zh": "完成這門課後，您將能夠",
+      "en": "After this course, you will be able to"
+    },
+    "transfer": [
+      {
+        "zh": "從學生應具備的能力出發，獨立規劃教學單元",
+        "en": "Plan a teaching unit independently, starting from what students should be able to do"
+      },
+      {
+        "zh": "根據學習目標，設計能夠證明學生理解的評量",
+        "en": "Design assessment that can show whether students understand"
+      },
+      {
+        "zh": "選擇與目標及評量一致的教學活動",
+        "en": "Choose activities that align with the goals and the assessment"
+      },
+      {
+        "zh": "根據學生的實際表現調整教學",
+        "en": "Adjust teaching based on students' actual performance"
+      },
+      {
+        "zh": "將逆向設計應用於不同科目、程度與教學情境",
+        "en": "Apply backward design across subjects, levels and teaching contexts"
+      }
+    ],
+    "cloHeading": {
+      "zh": "課程學習成果",
+      "en": "Course learning outcomes"
+    },
+    "cloIntro": {
+      "zh": "完成本課程後，您能夠：",
+      "en": "By the end of this course, you will be able to:"
+    },
+    "clo": [
+      {
+        "zh": "分析傳統備課方式與逆向設計的差異",
+        "en": "Analyse the difference between conventional preparation and backward design"
+      },
+      {
+        "zh": "將教材內容轉化為具體的學習成果",
+        "en": "Turn textbook content into concrete learning outcomes"
+      },
+      {
+        "zh": "建立核心概念、核心理解、核心問題與遷移目標",
+        "en": "Build big ideas, enduring understandings, essential questions and transfer goals"
+      },
+      {
+        "zh": "設計能夠驗證學生理解與應用能力的評量",
+        "en": "Design assessment that verifies understanding and application"
+      },
+      {
+        "zh": "建立具有明確表現描述的評量規準",
+        "en": "Build rubrics with clear performance descriptions"
+      },
+      {
+        "zh": "規劃具有連貫性與適當鷹架的學習歷程",
+        "en": "Plan a coherent learning journey with appropriate scaffolding"
+      },
+      {
+        "zh": "檢驗學習目標、評量與教學活動的一致性",
+        "en": "Check the alignment of goals, assessment and activities"
+      },
+      {
+        "zh": "根據學習證據評估及修正教學設計",
+        "en": "Evaluate and revise a design using learning evidence"
+      }
+    ],
+    "modulesHeading": {
+      "zh": "九個模組，24 小時",
+      "en": "Nine modules, 24 hours"
+    },
+    "modulesIntro": {
+      "zh": "每個模組的產出，都是期末任務的一塊，不做一次性的作業。",
+      "en": "Each module's output is one piece of the final task, not a one-off assignment."
+    },
+    "modules": [
+      {
+        "unitId": "m0",
+        "hours": 1,
+        "question": {
+          "zh": "您如何知道學生真正學會了？",
+          "en": "How do you know students have really learned?"
+        },
+        "output": {
+          "zh": "個人診斷檔案與原始教案",
+          "en": "Personal diagnostic file and original lesson plan"
+        }
+      },
+      {
+        "unitId": "m1",
+        "hours": 2,
+        "question": {
+          "zh": "備課應該從哪裡開始？",
+          "en": "Where should lesson preparation begin?"
+        },
+        "output": {
+          "zh": "原始教案問題分析報告",
+          "en": "Problem analysis of your original lesson plan"
+        },
+        "recommendWhen": {
+          "zh": "備課習慣從活動、教材或進度出發，說不清這堂課的起點；或原始教案的問題還沒被看清",
+          "en": "Planning starts from activities, materials or pacing, and the starting point is unclear; or the original plan's problem has not been named yet"
+        }
+      },
+      {
+        "unitId": "m2",
+        "hours": 3,
+        "question": {
+          "zh": "如何把「我要教什麼」轉化為「學生能做到什麼」？",
+          "en": "How do you turn “what I will teach” into “what students can do”?"
+        },
+        "output": {
+          "zh": "個人教學單元學習成果表",
+          "en": "Learning outcomes table for your unit"
+        },
+        "recommendWhen": {
+          "zh": "學習目標寫成老師要教什麼，學生最後要做到什麼不具體",
+          "en": "Goals are written as what the teacher will cover, not what students will finally be able to do"
+        }
+      },
+      {
+        "unitId": "m3",
+        "hours": 3,
+        "question": {
+          "zh": "學生離開教室後，還能運用所學嗎？",
+          "en": "Can students still use this after leaving the classroom?"
+        },
+        "output": {
+          "zh": "完整第一階段設計表",
+          "en": "Complete UbD Stage 1 design"
+        },
+        "recommendWhen": {
+          "zh": "學生記得內容卻無法遷移運用，核心概念與核心問題還沒建立",
+          "en": "Students remember content but cannot transfer it; big ideas and essential questions are not yet built"
+        }
+      },
+      {
+        "unitId": "m4",
+        "hours": 3,
+        "question": {
+          "zh": "什麼樣的表現才足以證明學生具備目標能力？",
+          "en": "What performance is enough to show the target ability?"
+        },
+        "output": {
+          "zh": "學習成果與評量證據對照表",
+          "en": "Outcomes-to-evidence map"
+        },
+        "recommendWhen": {
+          "zh": "不知道用什麼證據證明學生學會，評量與目標對不起來，只看參與或選擇題成績",
+          "en": "It is unclear what evidence would prove learning; assessment and goals do not line up, or only engagement and quiz scores are watched"
+        }
+      },
+      {
+        "unitId": "m5",
+        "hours": 3,
+        "question": {
+          "zh": "如何讓學生在接近真實的情境中展現能力？",
+          "en": "How do students show ability in a near-real context?"
+        },
+        "output": {
+          "zh": "完整第二階段設計表",
+          "en": "Complete UbD Stage 2 design"
+        },
+        "recommendWhen": {
+          "zh": "需要設計能在接近真實的情境中展現能力的表現任務與規準",
+          "en": "A performance task and rubric are needed so students can show ability in a near-real context"
+        }
+      },
+      {
+        "unitId": "m6",
+        "hours": 3,
+        "question": {
+          "zh": "學生需要經歷哪些學習過程，才能完成最終任務？",
+          "en": "What must students experience to complete the final task?"
+        },
+        "output": {
+          "zh": "完整第三階段設計表",
+          "en": "Complete UbD Stage 3 design"
+        },
+        "recommendWhen": {
+          "zh": "活動順序與鷹架安排不出來，學生不知道如何一步步走向最終任務",
+          "en": "Activity sequence and scaffolding are unclear; students cannot see how to move step by step toward the final task"
+        }
+      },
+      {
+        "unitId": "m7",
+        "hours": 2,
+        "question": {
+          "zh": "教案中的每一項活動都有存在的必要嗎？",
+          "en": "Does every activity in the plan need to exist?"
+        },
+        "output": {
+          "zh": "教學對齊矩陣與教案修訂版",
+          "en": "Alignment matrix and revised lesson plan"
+        },
+        "recommendWhen": {
+          "zh": "教案活動很多但與目標、評量對不齊，需要檢驗每一項活動的必要性",
+          "en": "The plan has many activities that do not align with goals and assessment; each activity's necessity needs checking"
+        }
+      },
+      {
+        "unitId": "m8",
+        "hours": 4,
+        "question": {
+          "zh": "當實際學習成果與預期不同時，應該如何調整？",
+          "en": "When results differ from expectations, what do you change?"
+        },
+        "output": {
+          "zh": "最終教案、學生學習證據及教學反思報告",
+          "en": "Final lesson plan, student evidence and reflection"
+        },
+        "recommendWhen": {
+          "zh": "已經試教或即將試教，想用學生證據評估並修正設計",
+          "en": "The unit has been taught or is about to be; student evidence should be used to evaluate and revise the design"
+        }
+      }
+    ],
+    "capstoneHeading": {
+      "zh": "期末任務：重新設計您的一個真實教學單元",
+      "en": "Final task: redesign one of your real teaching units"
+    },
+    "capstoneIntro": {
+      "zh": "選擇一個您曾經教授、正在教授或即將教授的單元，運用逆向設計重新規劃，並透過學生的學習證據檢驗設計成效。您將提交：",
+      "en": "Choose a unit you have taught, are teaching, or are about to teach. Redesign it with backward design and test the design against student learning evidence. You will submit:"
+    },
+    "capstone": [
+      {
+        "zh": "原始教案與問題分析",
+        "en": "Original lesson plan and problem analysis"
+      },
+      {
+        "zh": "預期學習成果",
+        "en": "Expected learning outcomes"
+      },
+      {
+        "zh": "長期遷移目標",
+        "en": "Long-term transfer goals"
+      },
+      {
+        "zh": "核心理解與核心問題",
+        "en": "Enduring understandings and essential questions"
+      },
+      {
+        "zh": "表現任務",
+        "en": "Performance task"
+      },
+      {
+        "zh": "評量規準",
+        "en": "Assessment rubric"
+      },
+      {
+        "zh": "形成性評量",
+        "en": "Formative assessment"
+      },
+      {
+        "zh": "完整學習活動與教學流程",
+        "en": "Complete learning activities and teaching sequence"
+      },
+      {
+        "zh": "教學對齊檢核表",
+        "en": "Alignment checklist"
+      },
+      {
+        "zh": "試教紀錄與修正報告",
+        "en": "Teaching record and revision report"
+      }
+    ],
+    "entriesHeading": {
+      "zh": "三種入口，同一門課",
+      "en": "Three ways in, one course"
+    },
+    "entriesIntro": {
+      "zh": "同一批學習內容，可以用三種方式進入：",
+      "en": "The same learning materials can be entered three ways:"
+    },
+    "entries": [
+      {
+        "name": {
+          "zh": "完整課程",
+          "en": "Full course"
+        },
+        "detail": {
+          "zh": "系統性學習逆向設計，九個模組依序完成。",
+          "en": "Learn backward design systematically, module by module."
+        },
+        "hours": {
+          "zh": "24 小時",
+          "en": "24 hours"
+        }
+      },
+      {
+        "name": {
+          "zh": "自主改造",
+          "en": "Self-directed redesign"
+        },
+        "detail": {
+          "zh": "您已有教案，希望快速改造。",
+          "en": "You already have a lesson plan and want to redesign it quickly."
+        },
+        "hours": {
+          "zh": "3–6 小時",
+          "en": "3–6 hours"
+        }
+      },
+      {
+        "name": {
+          "zh": "問題導向微學習",
+          "en": "Problem-driven micro-learning"
+        },
+        "detail": {
+          "zh": "您正面臨特定教學困境，先從一小步開始。現在可以上的三單元就是這個入口。",
+          "en": "You face a specific classroom difficulty and start with one small step. The three units available now are this entry."
+        },
+        "hours": {
+          "zh": "15–45 分鐘",
+          "en": "15–45 minutes"
+        }
+      }
+    ],
+    "startLabel": {
+      "zh": "從 M0 開始",
+      "en": "Start with M0"
+    },
+    "taster": {
+      "courseId": "teaching-present-perfect",
+      "label": {
+        "zh": "15 分鐘體驗入口：逆向設計——以現在完成式為例",
+        "en": "15-minute taster: backward design through the present perfect"
+      }
+    },
+    "note": {
+      "zh": "這裡不顯示分數、等級或排名。您看到的是自己的證據、規準描述與下一步。",
+      "en": "No scores, levels or rankings are shown here. You see your own evidence, rubric descriptions and next steps."
+    }
+  },
   "unitFiles": [
     "units/m0.json",
     "units/m1.json",

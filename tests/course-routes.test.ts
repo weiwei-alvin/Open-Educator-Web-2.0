@@ -15,6 +15,7 @@ import {
   unitPageData,
   unitParams,
 } from "../lib/course/routes.ts";
+import { loadCourse } from "../lib/course/load.ts";
 import type { Course } from "../lib/course/types.ts";
 import { validateCourse } from "../lib/course/validate.ts";
 
@@ -23,10 +24,9 @@ import { validateCourse } from "../lib/course/validate.ts";
 // exists only here, and crawl the legacy redirects against the routes
 // the catalog actually generates.
 
-const readCourse = (id: string) =>
-  JSON.parse(
-    readFileSync(new URL(`../content/courses/${id}.json`, import.meta.url), "utf8"),
-  ) as Course;
+// The split layout (FIX-29) is the catalog's source; crawl that, not the
+// stale flat duplicates beside the course folders.
+const readCourse = (id: string) => loadCourse(id);
 
 const micro = readCourse("teaching-present-perfect");
 const flagship = readCourse("backward-design");
@@ -280,6 +280,8 @@ test("learning_tutor recommends M1-M8 from the catalog syllabus", () => {
   assert.doesNotMatch(hocon, /academy\/backward-design/);
   const build = readFileSync(new URL("../agent/build.mjs", import.meta.url), "utf8");
   assert.match(build, /tutorModules/);
-  assert.match(build, /backward-design\.json/);
+  // Split layout (FIX-29): the table is generated from the assembled
+  // course (manifest syllabus), not the stale flat duplicate.
+  assert.match(build, /loadCourse\("backward-design"\)/);
   assert.match(build, /recommendWhen/);
 });

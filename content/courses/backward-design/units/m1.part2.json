@@ -1094,8 +1094,8 @@
             "en": "Return to this section case and ask which option the evidence supports."
           },
           "explanation": {
-            "zh": "正確選項的理由已寫在回饋裡；答錯可重試，揭答與獨立答對分開記錄。",
-            "en": "The reason is in the feedback; you may retry, and revealed answers are recorded separately from independent ones."
+            "zh": "第二階段問如何知道學生已經學會，也就是先決定能接受的學習證據。",
+            "en": "Stage 2 asks how we will know students have learned — deciding acceptable evidence first."
           }
         },
         {
@@ -1161,8 +1161,8 @@
             "en": "Return to this section case and ask which option the evidence supports."
           },
           "explanation": {
-            "zh": "正確選項的理由已寫在回饋裡；答錯可重試，揭答與獨立答對分開記錄。",
-            "en": "The reason is in the feedback; you may retry, and revealed answers are recorded separately from independent ones."
+            "zh": "遷移是在新情境自主運用所學，不只是把學過的內容再做一次。",
+            "en": "Transfer is using what was learned independently in a new situation, not just repeating it."
           }
         },
         {
@@ -1228,8 +1228,8 @@
             "en": "Return to this section case and ask which option the evidence supports."
           },
           "explanation": {
-            "zh": "正確選項的理由已寫在回饋裡；答錯可重試，揭答與獨立答對分開記錄。",
-            "en": "The reason is in the feedback; you may retry, and revealed answers are recorded separately from independent ones."
+            "zh": "教學對齊是目標、評量與活動互相支持，三者指向同一個學習成果。",
+            "en": "Alignment means goals, assessment and activities support each other, all pointing at the same outcome."
           }
         }
       ]
@@ -2262,8 +2262,8 @@
             "en": "Return to this section case and ask which option the evidence supports."
           },
           "explanation": {
-            "zh": "正確選項的理由已寫在回饋裡；答錯可重試，揭答與獨立答對分開記錄。",
-            "en": "The reason is in the feedback; you may retry, and revealed answers are recorded separately from independent ones."
+            "zh": "學習證據用來判斷學生學到哪裡，作為下一步教學決定的根據。",
+            "en": "Evidence of learning shows where students are, and grounds the next teaching decision."
           }
         },
         {
@@ -2329,8 +2329,8 @@
             "en": "Return to this section case and ask which option the evidence supports."
           },
           "explanation": {
-            "zh": "正確選項的理由已寫在回饋裡；答錯可重試，揭答與獨立答對分開記錄。",
-            "en": "The reason is in the feedback; you may retry, and revealed answers are recorded separately from independent ones."
+            "zh": "記得是能回憶，理解還能解釋意義並在需要時運用。",
+            "en": "Remembering is recall; understanding can also explain meaning and apply it when needed."
           }
         },
         {
@@ -2396,8 +2396,8 @@
             "en": "Return to this section case and ask which option the evidence supports."
           },
           "explanation": {
-            "zh": "正確選項的理由已寫在回饋裡；答錯可重試，揭答與獨立答對分開記錄。",
-            "en": "The reason is in the feedback; you may retry, and revealed answers are recorded separately from independent ones."
+            "zh": "逆向設計初期要花較多設計時間，這是它的已知限制之一。",
+            "en": "Backward design takes more design time up front; that is one of its known limits."
           }
         },
         {

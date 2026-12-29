@@ -1,7 +1,7 @@
 "use client";
 
 import { openAccess } from "@/lib/course/access";
-import type { Progress } from "@/lib/course/progress";
+import { rubricKey, rubricMark, type Progress } from "@/lib/course/progress";
 import { isCheck, type Block, type CaseBlock, type ChoiceBlock, type MethodCardBlock, type GlossaryBlock, type MultiBlock, type ScaleBlock, type SortBlock, type TextBlock } from "@/lib/course/types";
 import type { Messages } from "@/lib/i18n";
 import type { PlayerMessages } from "@/lib/course/player-messages";
@@ -46,16 +46,45 @@ export function BlockView({ locale, block, progress, messages, onChoose, onWrite
       );
     case "compare":
       return <AnnotatedPair id={block.id} title={block.title} columns={block.columns} rows={block.rows} sampleNote={messages.sampleNote} />;
-    case "reflection":
+    case "reflection": {
+      // FIX-15: the rubric check lives in the task hint, but the
+      // 做到 / 還沒做到 mark itself is pickable and saved to progress.
+      const hasRubric = block.hint.includes("規準對照") || block.hint.includes("Rubric check");
+      const mark = rubricMark(progress, block.id);
       return (
-        <ArtifactField
-          id={block.id}
-          label={block.prompt}
-          hint={block.hint}
-          value={progress.reflections[block.id] ?? ""}
-          onChange={onWrite}
-        />
+        <div className="stack">
+          <ArtifactField
+            id={block.id}
+            label={block.prompt}
+            hint={block.hint}
+            value={progress.reflections[block.id] ?? ""}
+            onChange={onWrite}
+          />
+          {hasRubric && (
+            <fieldset className={styles.choice}>
+              <legend>{messages.rubric.label}</legend>
+              {(
+                [
+                  ["done", messages.rubric.done],
+                  ["not-yet", messages.rubric.notYet],
+                ] as const
+              ).map(([value, label]) => (
+                <label key={value}>
+                  <input
+                    type="radio"
+                    name={`${block.id}-rubric`}
+                    value={value}
+                    checked={mark === value}
+                    onChange={() => onChoose(rubricKey(block.id), value)}
+                  />
+                  <span>{label}</span>
+                </label>
+              ))}
+            </fieldset>
+          )}
+        </div>
       );
+    }
     case "scale":
       return <Scale block={block} progress={progress} onChoose={onChoose} />;
     case "multi":

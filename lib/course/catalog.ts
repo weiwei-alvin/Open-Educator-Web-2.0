@@ -1,6 +1,20 @@
-import backwardDesign from "@/content/courses/backward-design.json";
-import teachingPresentPerfect from "@/content/courses/teaching-present-perfect.json";
+import bdManifest from "@/content/courses/backward-design/course.json";
+import bdM0 from "@/content/courses/backward-design/units/m0.json";
+import bdM1 from "@/content/courses/backward-design/units/m1.json";
+import bdM1Part2 from "@/content/courses/backward-design/units/m1.part2.json";
+import bdM2 from "@/content/courses/backward-design/units/m2.json";
+import bdM3 from "@/content/courses/backward-design/units/m3.json";
+import bdM4 from "@/content/courses/backward-design/units/m4.json";
+import bdM5 from "@/content/courses/backward-design/units/m5.json";
+import bdM6 from "@/content/courses/backward-design/units/m6.json";
+import bdM7 from "@/content/courses/backward-design/units/m7.json";
+import bdM8 from "@/content/courses/backward-design/units/m8.json";
+import ppManifest from "@/content/courses/teaching-present-perfect/course.json";
+import ppUnit1 from "@/content/courses/teaching-present-perfect/units/unit-1.json";
+import ppUnit2 from "@/content/courses/teaching-present-perfect/units/unit-2.json";
+import ppUnit3 from "@/content/courses/teaching-present-perfect/units/unit-3.json";
 import { defaultLocale, isLocale } from "@/lib/locale";
+import { assembleCourse, type CourseManifest, type UnitPart } from "./assemble";
 import { localizeCourse } from "./localize";
 import { worksheetOf, type Course } from "./types";
 
@@ -11,15 +25,22 @@ export const FLAGSHIP_COURSE_ID = "backward-design";
 
 /**
  * The catalog (FIX-25): registering a course here is the whole launch
- * step. Add its file under content/courses/, import it, and add it to
- * this list — the landing, syllabus (when the file declares one), unit,
+ * step. Add its folder under content/courses/ (FIX-29: course.json
+ * manifest plus one file per module, each under 100 KB), import the
+ * manifest and unit files, assemble them, and add the course to this
+ * list — the landing, syllabus (when the manifest declares one), unit,
  * practice and unit-content routes, the Academy listing and the
  * breadcrumbs are all derived from this list (lib/course/routes.ts).
- * The JSON is checked against its schema by scripts/check-content.ts
- * before each build. The micro-course stays first: firstCoursePart and
- * the worksheet flow read courses[0].
+ * The JSON is checked against its schema and linted by
+ * scripts/check-content.ts before each build. The micro-course stays
+ * first: firstCoursePart and the worksheet flow read courses[0].
  */
-export const courses = [teachingPresentPerfect, backwardDesign] as unknown as Course[];
+const assemble = (manifest: unknown, parts: unknown[]) =>
+  assembleCourse(manifest as CourseManifest, parts as UnitPart[]);
+export const courses: Course[] = [
+  assemble(ppManifest, [ppUnit1, ppUnit2, ppUnit3]),
+  assemble(bdManifest, [bdM0, bdM1, bdM1Part2, bdM2, bdM3, bdM4, bdM5, bdM6, bdM7, bdM8]),
+];
 
 export function getCourse(id: string, locale: string): Course<string> | undefined {
   const course = courses.find((item) => item.id === id);

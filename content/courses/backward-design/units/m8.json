@@ -2025,5 +2025,12 @@
   "closing": {
     "zh": "期末任務組裝與自評已經存在這台裝置。下一輪，從修正報告開始設計新單元。",
     "en": "Your assembled final task and self-check are saved on this device. Next round, start designing the new unit from your revision report."
-  }
+  },
+  "afterFinish": [
+    "diagnostic-echo",
+    "capstone",
+    {
+      "practiceCourseId": "teaching-present-perfect"
+    }
+  ]
 }

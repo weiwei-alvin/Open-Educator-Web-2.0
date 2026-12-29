@@ -49,6 +49,7 @@ const playerKeys = [
   "restartCancel",
   "minutesLeft",
   "stepMinutes",
+  "rubric",
   "resumeHere",
   "doneStep",
   "focusMode",

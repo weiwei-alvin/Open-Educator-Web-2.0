@@ -111,6 +111,25 @@ export function tryAnswer(progress: Progress, block: CheckBlock<string>, option:
   };
 }
 
+/**
+ * FIX-15 rubric self-check merged into a practical task's hint: the
+ * teacher can still record 做到 / 還沒做到 per task. Stored in choices
+ * under `${taskId}:rubric`, like scale/sort item answers, so it saves,
+ * backs up and merges with the rest of progress. It never gates leaving
+ * the step and is never counted as a score.
+ */
+export type RubricMark = "done" | "not-yet";
+export const rubricKey = (taskId: string): string => `${taskId}:rubric`;
+
+export function rubricMark(progress: Progress, taskId: string): RubricMark | undefined {
+  const value = progress.choices[rubricKey(taskId)];
+  return value === "done" || value === "not-yet" ? value : undefined;
+}
+
+export function withRubricMark(progress: Progress, taskId: string, mark: RubricMark): Progress {
+  return { ...progress, choices: { ...progress.choices, [rubricKey(taskId)]: mark } };
+}
+
 /** Opens the explanation. Does not count as answering, so the concept is not counted as understood. */
 export function revealAnswer(progress: Progress, block: CheckBlock<string>): Progress {
   if (!checkState(block, progress).canReveal) return progress;
@@ -242,6 +261,10 @@ export function migrateProgress(saved: unknown, unit: Unit<string>, open: boolea
     } else if (block.type === "reflection") {
       const text = savedReflections[block.id];
       if (typeof text === "string") progress.reflections[block.id] = text;
+      // The task's rubric self-check (FIX-15) rides in choices; restore
+      // it here or migration would silently drop the teacher's mark.
+      const mark = savedChoices[rubricKey(block.id)];
+      if (mark === "done" || mark === "not-yet") progress.choices[rubricKey(block.id)] = mark;
     }
   }
 

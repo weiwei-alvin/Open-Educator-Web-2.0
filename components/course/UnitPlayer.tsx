@@ -144,7 +144,17 @@ export function UnitPlayer({ locale = "zh", courseId, unit, loadUnit, unitIds, m
 
   return (
     <div className={styles.player}>
-      <nav aria-label={m.stepsLabel} className={styles.nav}>
+      <nav
+        aria-label={m.stepsLabel}
+        className={styles.nav}
+        onKeyDown={(event) => {
+          // FIX-14: Escape closes the step drawer and returns focus to its toggle.
+          if (event.key === "Escape" && drawerOpen) {
+            setDrawerOpen(false);
+            event.currentTarget.querySelector<HTMLButtonElement>(`.${styles.drawerToggle}`)?.focus();
+          }
+        }}
+      >
         <button
           type="button"
           className={styles.drawerToggle}
@@ -258,10 +268,13 @@ export function UnitPlayer({ locale = "zh", courseId, unit, loadUnit, unitIds, m
               }}
             />
           ))}
-          {step.blocks.some((block) => block.type === "choice" && !isCheck(block)) && (
+          {/* FIX-15: one "not AI-generated" note per section, even when a
+              section has both a plain choice and a check question. */}
+          {step.blocks.some(isCheck) ? (
+            <p className="muted small">{m.tutor.note}</p>
+          ) : step.blocks.some((block) => block.type === "choice") ? (
             <p className="muted small">{m.feedbackNote}</p>
-          )}
-          {step.blocks.some(isCheck) && <p className="muted small">{m.tutor.note}</p>}
+          ) : null}
           <div className={styles.actions}>
             {progress.step > 0 && (
               <button type="button" className="btn-secondary" onClick={() => goTo(progress.step - 1)}>

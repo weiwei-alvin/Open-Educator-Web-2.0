@@ -1,3 +1,7 @@
+/* Desktop: no box of its own, sections flow as before. Phones turn it
+   into a grid so the two doors can move above the welcome guide and the
+   resume reminder (FIX-17, see the phone block at the end). */
+.home { display: contents; }
 .hero {
   max-width: var(--container);
   margin-inline: auto;
@@ -129,4 +133,88 @@
 .agenticStatus { color: var(--color-text-muted); font-size: var(--text-small); }
 @media (min-width: 62rem) {
   .agenticSteps, .agenticAgents { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* ---- Phones (FIX-17): both paths in the first screen, no expanding ----
+   At 390x844 the stacked doors could never both show: the experiment
+   door alone (topic grid, status table, three levels) is taller than
+   the space under the header and hero, and the first-visit welcome
+   guide sits between hero and doors. So on phones the hero compresses,
+   the doors move above the welcome guide / resume reminder (visual
+   order only; DOM and desktop order are unchanged), and the two doors
+   sit side by side as the two-choice cards they are on desktop, with
+   tighter type inside. Nothing is removed; each door's full content
+   continues below the fold in its own column. */
+@media (max-width: 40rem) {
+  .home {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .hero { order: 1; }
+  .doors { order: 2; }
+  .welcomeSlot { order: 3; }
+  .reminder { order: 4; }
+  .cards { order: 5; }
+  .agentic { order: 6; }
+
+  .hero {
+    padding: var(--space-2) var(--gutter) var(--space-1);
+    gap: var(--space-1);
+  }
+  .title { font-size: 1.75rem; }
+  .intro { font-size: 1rem; line-height: 1.65; }
+  .todayOne { font-size: 1.125rem; margin-top: var(--space-1); }
+  .todayNote { font-size: 0.875rem; line-height: 1.55; }
+
+  .doors { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .experiment,
+  .bottleneck {
+    gap: 0.75rem;
+    padding: 0.875rem 0.75rem var(--space-3);
+  }
+  .doors .heading h2 { font-size: 1.125rem; line-height: 1.35; }
+  .experiment > p,
+  .bottleneck > p { font-size: 0.875rem; line-height: 1.65; }
+
+  /* Manuscript squares shrink with the column; keep the ruling tight. */
+  .doors .topicWrap > p { padding-block: 0.375rem; row-gap: 0.375rem; }
+  /* Ruled paper (English) is the topic paragraph with a single circled
+     span; the manuscript grid (Chinese) has one span per square. */
+  .doors .topicWrap > p:not(:has(> span:nth-of-type(2))) { font-size: 1.375rem; line-height: 1.5; }
+
+  .doors .statusWrap { font-size: 0.8125rem; }
+  .doors .statusWrap dl > div {
+    grid-template-columns: 4.25rem minmax(0, 1fr);
+    gap: 0 0.5rem;
+    padding-block: 0.4rem;
+    line-height: 1.55;
+  }
+  .doors .statusWrap p { line-height: 1.6; }
+
+  .levels a {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.125rem;
+    min-height: var(--target);
+    padding-block: 0.5rem;
+  }
+  .levels strong { font-size: 1rem; line-height: 1.4; }
+  .levels span { font-size: 0.8125rem; line-height: 1.55; }
+  .doors .experiment :global(.btn-secondary) {
+    min-height: var(--target);
+    padding: 0.5rem 0.75rem;
+    font-size: 0.875rem;
+    text-align: center;
+  }
+
+  .doors .bottleneck form { gap: 0.75rem; }
+  .doors .bottleneck label { font-size: 1.125rem; }
+  .doors .bottleneck textarea {
+    min-height: calc(2.25rem * 4 + 1px);
+    padding-inline: 0.75rem;
+  }
+  .doors .bottleneck form p { font-size: 0.8125rem; line-height: 1.6; }
+  .doors .bottleneck form button {
+    min-height: var(--target);
+    padding: 0.5rem 1rem;
+  }
 }

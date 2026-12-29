@@ -434,8 +434,8 @@
                 "en": "Activity-oriented"
               },
               "feedback": {
-                "zh": "想想：是進度在推著走，還是活動在推著走？",
-                "en": "Ask: is the schedule driving, or the activities?"
+                "zh": "學生喜歡遊戲是活動本身的吸引力；這節課要確認的學習目的在哪裡？",
+                "en": "Students enjoying the game is the activity's own appeal; where is the learning purpose this lesson should confirm?"
               }
             },
             {
@@ -490,8 +490,8 @@
                 "en": "Coverage-oriented"
               },
               "feedback": {
-                "zh": "想想：是進度在推著走，還是活動在推著走？",
-                "en": "Ask: is the schedule driving, or the activities?"
+                "zh": "挑三篇文章是為了教完教材，還是為了閱讀理解目標？看決定的出發點。",
+                "en": "Were the three articles chosen to finish the material, or for the reading-comprehension goal? Look at where the decision starts."
               }
             },
             {
@@ -501,8 +501,8 @@
                 "en": "Activity-oriented"
               },
               "feedback": {
-                "zh": "想想：是進度在推著走，還是活動在推著走？",
-                "en": "Ask: is the schedule driving, or the activities?"
+                "zh": "文章挑選有沒有先對準閱讀理解目標？再判斷這是哪一類問題。",
+                "en": "Was the article selection aimed at the reading-comprehension goal first? Then judge which kind of problem this is."
               }
             },
             {
@@ -557,8 +557,8 @@
                 "en": "Coverage-oriented"
               },
               "feedback": {
-                "zh": "想想：是進度在推著走，還是活動在推著走？",
-                "en": "Ask: is the schedule driving, or the activities?"
+                "zh": "海報精美是進度問題嗎？想想評分標準對準的是美觀還是歷史分析。",
+                "en": "Is a polished poster a pacing problem? Think about whether the marking criteria aim at appearance or historical analysis."
               }
             },
             {
@@ -568,8 +568,8 @@
                 "en": "Activity-oriented"
               },
               "feedback": {
-                "zh": "想想：是進度在推著走，還是活動在推著走？",
-                "en": "Ask: is the schedule driving, or the activities?"
+                "zh": "活動本身和評分標準要分開看：哪一個偏離了歷史分析目標？",
+                "en": "Look at the activity and the marking criteria separately: which one drifts from the historical-analysis goal?"
               }
             },
             {
@@ -579,8 +579,8 @@
                 "en": "Neither trap"
               },
               "feedback": {
-                "zh": "再看一次：這個決定有沒有對準學習成果？",
-                "en": "Look again: is this decision aimed at a learning outcome?"
+                "zh": "再看一次：評分只看美觀，對準的是歷史分析目標嗎？",
+                "en": "Look again: if marking looks only at appearance, is it aimed at the historical-analysis goal?"
               }
             },
             {
@@ -590,8 +590,8 @@
                 "en": "Activity-oriented, and assessment misaligned"
               },
               "feedback": {
-                "zh": "活動和評量，要分開看它們各自對準什麼。",
-                "en": "Look at the activity and the assessment separately: what does each aim at?"
+                "zh": "海報活動與只看美觀的評分，要分開看各自對準什麼。",
+                "en": "The poster activity and appearance-only marking: look separately at what each aims at."
               }
             }
           ],
@@ -624,8 +624,8 @@
                 "en": "Coverage-oriented"
               },
               "feedback": {
-                "zh": "想想：是進度在推著走，還是活動在推著走？",
-                "en": "Ask: is the schedule driving, or the activities?"
+                "zh": "依錯誤表現調整順序，是被進度推著走，還是回應學習證據？",
+                "en": "Reordering material based on errors: is the schedule driving, or is this responding to evidence of learning?"
               }
             },
             {
@@ -635,8 +635,8 @@
                 "en": "Activity-oriented"
               },
               "feedback": {
-                "zh": "想想：是進度在推著走，還是活動在推著走？",
-                "en": "Ask: is the schedule driving, or the activities?"
+                "zh": "重新安排教材順序的理由是活動好玩，還是學生表現？看決定的依據。",
+                "en": "Is the reordering driven by a fun activity, or by student performance? Look at the basis for the decision."
               }
             },
             {
@@ -646,8 +646,8 @@
                 "en": "Neither trap"
               },
               "feedback": {
-                "zh": "再看一次：這個決定有沒有對準學習成果？",
-                "en": "Look again: is this decision aimed at a learning outcome?"
+                "zh": "再看一次：依錯誤表現調整順序，有沒有回應學習成果？",
+                "en": "Look again: does reordering based on errors respond to the learning outcome?"
               }
             },
             {
@@ -657,8 +657,8 @@
                 "en": "Activity-oriented, and assessment misaligned"
               },
               "feedback": {
-                "zh": "活動和評量，要分開看它們各自對準什麼。",
-                "en": "Look at the activity and the assessment separately: what does each aim at?"
+                "zh": "教材順序的調整與評量是否失配，要分開判斷。",
+                "en": "Judge the reordering of material and any assessment mismatch separately."
               }
             }
           ],
@@ -1519,11 +1519,14 @@
             "en": "Return to this section case and ask which option the evidence supports."
           },
           "explanation": {
-            "zh": "正確選項的理由已寫在回饋裡；答錯可重試，揭答與獨立答對分開記錄。",
-            "en": "The reason is in the feedback; you may retry, and revealed answers are recorded separately from independent ones."
+            "zh": "第一階段先回答學生最後應該學會什麼，評量與活動才有對準的目標。",
+            "en": "Stage 1 first answers what students should learn by the end, so assessment and activities have a target to aim at."
           }
         }
       ]
     }
+  ],
+  "afterFinish": [
+    "analysis"
   ]
 }

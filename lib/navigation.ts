@@ -37,6 +37,44 @@ export const TOUR_ANCHORS = ["doors", "first-course", "academy", "help", "pathwa
 /** The tour auto-starts once, until completed or skipped; replay resets it. */
 export const shouldAutoStartTour = (state: GuidanceState) => state.tour === "in_progress";
 
+export type TourRect = { top: number; left: number; width: number; height: number };
+export type TourSize = { width: number; height: number };
+
+/**
+ * Place the tour popover next to its target without leaving the viewport
+ * (FIX-17). Prefers below the target, then above it; when neither side
+ * fits — step 1 highlights the whole two-door block, which is taller than
+ * a phone screen, so both sides are off-screen — the popover is clamped
+ * inside the viewport, overlapping the target rather than disappearing.
+ * Left/right and top/bottom are all clamped with the same margin, using
+ * the popover's real measured size. A popover larger than the viewport
+ * minus margins pins to the margin (the CSS max-height/width keep the
+ * real box inside, so this only guards the maths).
+ */
+export function clampTourPopover({
+  target,
+  popover,
+  viewport,
+  margin = 12,
+  gap = 20,
+}: {
+  target: TourRect;
+  popover: TourSize;
+  viewport: TourSize;
+  margin?: number;
+  gap?: number;
+}): { top: number; left: number } {
+  const clamp = (value: number, min: number, max: number) =>
+    Math.min(Math.max(value, min), Math.max(min, max));
+  const left = clamp(target.left, margin, viewport.width - margin - popover.width);
+  const maxTop = viewport.height - margin - popover.height;
+  const belowTop = target.top + target.height + gap;
+  const aboveTop = target.top - gap - popover.height;
+  const fits = (top: number) => top >= margin && top <= maxTop;
+  const top = fits(belowTop) ? belowTop : fits(aboveTop) ? aboveTop : clamp(belowTop, margin, maxTop);
+  return { top, left };
+}
+
 /** The welcome guide shows until dismissed or completed; replay resets it. */
 export const shouldShowWelcome = (state: GuidanceState) =>
   state.status === "not_started" || state.status === "in_progress";

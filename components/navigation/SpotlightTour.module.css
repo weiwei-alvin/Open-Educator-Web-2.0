@@ -17,6 +17,11 @@
 .popover {
   position: fixed;
   width: min(320px, calc(100vw - 24px));
+  /* Never taller than the viewport minus the 12px clamp margin (FIX-17);
+     short landscape screens scroll the popover instead of clipping it. */
+  max-height: calc(100vh - 24px);
+  max-height: calc(100dvh - 24px);
+  overflow-y: auto;
   background: var(--color-bg);
   color: var(--color-text);
   border: 1px solid var(--color-line-strong);

@@ -1,5 +1,13 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { loadCourse } from "../lib/course/load.ts";
+import { localizeCourse } from "../lib/course/localize.ts";
+import {
+  emptyProgress,
+  migrateProgress,
+  rubricMark,
+  withRubricMark,
+} from "../lib/course/progress.ts";
 import { test } from "node:test";
 import { validateCourse } from "../lib/course/validate.ts";
 import type { Course } from "../lib/course/types.ts";
@@ -38,8 +46,8 @@ test("FIX-13: every M3-M7 section is at most 7 blocks on the package trunk", () 
         // Old answer ids survive: the module output piece stays beside the task.
         assert.ok(ids.includes(`${unit.id}-output`), `${step.id} output`);
         const obj = step.blocks.find((block) => block.id.startsWith(`${unit.id}-obj-`));
-        assert.ok(obj?.type === "text" && obj.body.zh.includes("本節任務"), `${step.id} merged pkg-task`);
-        assert.ok(obj?.type === "text" && obj.body.en.includes("Your task"), `${step.id} merged pkg-task en`);
+        assert.ok(obj?.type === "text" && obj.body?.zh.includes("本節任務"), `${step.id} merged pkg-task`);
+        assert.ok(obj?.type === "text" && obj.body?.en?.includes("Your task"), `${step.id} merged pkg-task en`);
       } else {
         assert.ok(
           ids.some((id) => id.startsWith(`${unit.id}-pkg-`) && id.endsWith("-task")),
@@ -70,11 +78,11 @@ test("FIX-15: no three-cell self-check multi remains; rubric check merged into e
       const task = step.blocks.find(
         (block) => block.id.startsWith(`${unit.id}-task-`) && block.type === "reflection",
       );
-      assert.ok(task?.type === "reflection", `${unit.id} ${step.id} task`);
+      if (task?.type !== "reflection") assert.fail(`${unit.id} ${step.id} task`);
       assert.match(task.hint.zh, /規準對照（自評，不是正式評閱）/, `${task.id} rubric zh`);
       assert.match(task.hint.zh, /做到／還沒做到/, `${task.id} done/not-yet zh`);
-      assert.match(task.hint.en, /Rubric check \(self-assessment, not formal marking\)/, `${task.id} rubric en`);
-      assert.match(task.hint.en, /done or not yet done/, `${task.id} done/not-yet en`);
+      assert.match(task.hint.en ?? "", /Rubric check \(self-assessment, not formal marking\)/, `${task.id} rubric en`);
+      assert.match(task.hint.en ?? "", /done or not yet done/, `${task.id} done/not-yet en`);
       merged += 1;
     }
   }
@@ -96,4 +104,60 @@ test("FIX-13: the illustrative-data disclaimer appears once per M3-M7 module, fi
   }
   const zh = JSON.stringify(course, (key, value) => (key === "en" ? undefined : value));
   for (const figure of ["24/28", "9/28", "32%"]) assert.ok(zh.includes(figure), figure);
+});
+
+test("FIX-15: validateCourse rejects a feedback sentence repeated more than 3 times", () => {
+  const course = load();
+  assert.deepEqual(validateCourse(course), []);
+  const broken = structuredClone(course);
+  let changed = 0;
+  for (const unit of broken.units) {
+    for (const step of unit.steps) {
+      for (const block of step.blocks) {
+        if (block.type === "choice" && changed < 4) {
+          block.options[0].feedback = { zh: "同一句回饋重複出現。", en: "The same feedback, repeated." };
+          changed += 1;
+        }
+      }
+    }
+  }
+  assert.equal(changed, 4);
+  const errors = validateCourse(broken);
+  assert.ok(errors.some((error) => error.includes("repeated feedback (zh) 4 times")), errors.join("\n"));
+  assert.ok(errors.some((error) => error.includes("repeated feedback (en) 4 times")), errors.join("\n"));
+});
+
+test("FIX-15: rubric 做到/還沒做到 mark saves to progress and survives migration", () => {
+  const unit = localizeCourse(load(), "zh").units.find((u) => u.id === "m3");
+  assert.ok(unit);
+  const task = unit.steps.flatMap((step) => step.blocks).find((block) => block.id.startsWith("m3-task-"));
+  assert.ok(task);
+  const marked = withRubricMark({ ...emptyProgress, choices: {}, reflections: {} }, task.id, "not-yet");
+  assert.equal(rubricMark(marked, task.id), "not-yet");
+  // Round-trip through storage shape + migration against current content.
+  const restored = migrateProgress(JSON.parse(JSON.stringify(marked)), unit, false);
+  assert.equal(rubricMark(restored, task.id), "not-yet");
+  const done = migrateProgress(withRubricMark(restored, task.id, "done"), unit, false);
+  assert.equal(rubricMark(done, task.id), "done");
+  // A forged mark value is dropped, not kept.
+  const forged = migrateProgress(
+    { ...marked, choices: { [`${task.id}:rubric`]: "great" } },
+    unit,
+    false,
+  );
+  assert.equal(rubricMark(forged, task.id), undefined);
+});
+
+test("FIX-15: one not-AI-generated note per section; minutes labelled planned estimate", () => {
+  const player = readFileSync(new URL("../components/course/UnitPlayer.tsx", import.meta.url), "utf8");
+  // The two notes are alternatives in one conditional, never both rendered.
+  assert.match(player, /some\(isCheck\) \?[\s\S]*?m\.tutor\.note[\s\S]*?: step\.blocks\.some/);
+  assert.equal(player.split("m.feedbackNote").length - 1, 1);
+  assert.equal(player.split("m.tutor.note").length - 1, 1);
+  const zh = readFileSync(new URL("../messages/zh/course.ts", import.meta.url), "utf8");
+  const en = readFileSync(new URL("../messages/en/course.ts", import.meta.url), "utf8");
+  assert.match(zh, /minutesLeft:.*規劃值/);
+  assert.match(zh, /stepMinutes:.*規劃值/);
+  assert.match(en, /minutesLeft:.*planned estimate/);
+  assert.match(en, /stepMinutes:.*planned estimate/);
 });

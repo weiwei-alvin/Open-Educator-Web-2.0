@@ -26,14 +26,16 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
   const { home, experiment: round, worksheet, navigation } = getMessages(locale);
   const { experiment, bottleneck } = home;
   return (
-    <>
+    <div className={styles.home}>
       <div className={styles.hero}>
         <h1 className={styles.title}>{home.title}</h1>
         <p className={styles.intro}>{home.intro}</p>
         <h2 className={styles.todayOne}>{home.todayOne}</h2>
         <p className={styles.todayNote}>{home.todayNote}</p>
       </div>
-      <WelcomeGuide locale={toLocale(locale)} messages={navigation} />
+      <div className={styles.welcomeSlot}>
+        <WelcomeGuide locale={toLocale(locale)} messages={navigation} />
+      </div>
       {part && (
         <div className={styles.reminder}>
           <ResumeCard part={part} messages={worksheet.resume} />
@@ -44,17 +46,21 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
           <div className={styles.heading}>
             <h2 id="experiment-heading">{experiment.heading}</h2>
           </div>
-          <MarkedTopic
-            text={experiment.topic}
-            mark={experiment.topicMark}
-            grid={locale === "zh"}
-          />
+          <div className={styles.topicWrap}>
+            <MarkedTopic
+              text={experiment.topic}
+              mark={experiment.topicMark}
+              grid={locale === "zh"}
+            />
+          </div>
           <p>{experiment.body}</p>
-          <RoundStatus
-            locale={toLocale(locale)}
-            round={{ id: currentRound.id, startsOn: currentRound.startsOn }}
-            messages={round.status}
-          />
+          <div className={styles.statusWrap}>
+            <RoundStatus
+              locale={toLocale(locale)}
+              round={{ id: currentRound.id, startsOn: currentRound.startsOn }}
+              messages={round.status}
+            />
+          </div>
           <ul className={styles.levels} aria-label={experiment.levelsLabel}>
             {levels.map((level) => (
               <li key={level}>
@@ -136,6 +142,6 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
           </Link>
         </p>
       </section>
-    </>
+    </div>
   );
 }

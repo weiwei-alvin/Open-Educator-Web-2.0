@@ -108,8 +108,8 @@
                 "en": "It failed, because students could not apply it."
               },
               "feedback": {
-                "zh": "已記錄下來，先不揭露解析。這個判斷會保留到課程結束，讓您比較自己的想法如何改變。",
-                "en": "Recorded, with no explanation revealed yet. This judgement is kept until the end of the course, so you can compare how your thinking changes."
+                "zh": "已記下您以「能否應用」判斷成敗的起點，先不揭露解析；課程結束時再回來看這個判斷。",
+                "en": "Recorded: you judged success by whether students can apply what they learned. No explanation yet; we will revisit this judgement at the end of the course."
               }
             },
             {
@@ -119,8 +119,8 @@
                 "en": "Not enough information; I need the original learning goal."
               },
               "feedback": {
-                "zh": "已記錄下來，先不揭露解析。這個判斷會保留到課程結束，讓您比較自己的想法如何改變。",
-                "en": "Recorded, with no explanation revealed yet. This judgement is kept until the end of the course, so you can compare how your thinking changes."
+                "zh": "已記下您先問原本學習目標的起點，先不揭露解析；這個判斷會保留到課程結束再對照。",
+                "en": "Recorded: you asked for the original learning goal first. No explanation yet; this judgement is kept to compare again at the end of the course."
               }
             }
           ]
@@ -375,8 +375,8 @@
                 "en": "Think about what students should be able to do at the end."
               },
               "feedback": {
-                "zh": "已記錄。這沒有對錯，是您目前的起點，課程結束時會再對照。",
-                "en": "Recorded. There is no right or wrong here; this is your starting point, to compare again at the end of the course."
+                "zh": "已記錄：您備課先想學生最後具備的能力。這是起點，不是評分，課程結束時會再對照。",
+                "en": "Recorded: you start by thinking about what students should be able to do at the end. This is a starting point, not a grade; we will compare again at the end."
               }
             },
             {
@@ -386,8 +386,8 @@
                 "en": "Think about how to confirm students have learned."
               },
               "feedback": {
-                "zh": "已記錄。這沒有對錯，是您目前的起點，課程結束時會再對照。",
-                "en": "Recorded. There is no right or wrong here; this is your starting point, to compare again at the end of the course."
+                "zh": "已記錄：您備課先想如何確認學生學會。這是起點，不是評分，結束時再對照。",
+                "en": "Recorded: you start by thinking about how to confirm students have learned. A starting point, not a grade, to compare again at the end."
               }
             },
             {
@@ -397,8 +397,8 @@
                 "en": "Reuse and revise a past lesson plan."
               },
               "feedback": {
-                "zh": "已記錄。這沒有對錯，是您目前的起點，課程結束時會再對照。",
-                "en": "Recorded. There is no right or wrong here; this is your starting point, to compare again at the end of the course."
+                "zh": "已記錄：您習慣延用舊教案再修改。這沒有對錯，課程結束時會回來看。",
+                "en": "Recorded: you usually reuse and revise an old lesson plan. Neither right nor wrong; we will look back at the end of the course."
               }
             },
             {
@@ -408,8 +408,8 @@
                 "en": "Something else."
               },
               "feedback": {
-                "zh": "已記錄。這沒有對錯，是您目前的起點，課程結束時會再對照。",
-                "en": "Recorded. There is no right or wrong here; this is your starting point, to compare again at the end of the course."
+                "zh": "已記錄您的其他做法。這是目前的起點，課程結束時會再對照。",
+                "en": "Your other approach is recorded. This is your current starting point, to compare again at the end of the course."
               }
             }
           ]
@@ -429,8 +429,8 @@
                 "en": "Before teaching begins."
               },
               "feedback": {
-                "zh": "已記錄。這沒有對錯，是您目前的起點，課程結束時會再對照。",
-                "en": "Recorded. There is no right or wrong here; this is your starting point, to compare again at the end of the course."
+                "zh": "已記錄：您在教學前設計評量。這沒有對錯，是起點，結束時再對照。",
+                "en": "Recorded: you design assessment before teaching begins. Neither right nor wrong; a starting point to compare at the end."
               }
             },
             {
@@ -440,8 +440,8 @@
                 "en": "While teaching is under way."
               },
               "feedback": {
-                "zh": "已記錄。這沒有對錯，是您目前的起點，課程結束時會再對照。",
-                "en": "Recorded. There is no right or wrong here; this is your starting point, to compare again at the end of the course."
+                "zh": "已記錄：您在教學進行中設計評量。這是目前習慣，課程結束時會再對照。",
+                "en": "Recorded: you design assessment while teaching is under way. Your current habit, to compare again at the end of the course."
               }
             },
             {
@@ -451,8 +451,8 @@
                 "en": "After teaching the whole unit."
               },
               "feedback": {
-                "zh": "已記錄。這沒有對錯，是您目前的起點，課程結束時會再對照。",
-                "en": "Recorded. There is no right or wrong here; this is your starting point, to compare again at the end of the course."
+                "zh": "已記錄：您教完整個單元後才設計評量。這沒有對錯，結束時再回來看。",
+                "en": "Recorded: you design assessment after teaching the whole unit. Neither right nor wrong; we will look back at the end."
               }
             },
             {
@@ -462,8 +462,8 @@
                 "en": "Only when the exam approaches."
               },
               "feedback": {
-                "zh": "已記錄。這沒有對錯，是您目前的起點，課程結束時會再對照。",
-                "en": "Recorded. There is no right or wrong here; this is your starting point, to compare again at the end of the course."
+                "zh": "已記錄：您考試前才開始設計評量。這是起點，不是評分，課程結束時會再對照。",
+                "en": "Recorded: you start designing assessment just before the exam. A starting point, not a grade, to compare at the end of the course."
               }
             },
             {
@@ -473,8 +473,8 @@
                 "en": "Use the publisher-provided assessment directly."
               },
               "feedback": {
-                "zh": "已記錄。這沒有對錯，是您目前的起點，課程結束時會再對照。",
-                "en": "Recorded. There is no right or wrong here; this is your starting point, to compare again at the end of the course."
+                "zh": "已記錄：您直接使用出版社的評量。這沒有對錯，課程結束時會再對照這個習慣。",
+                "en": "Recorded: you use the publisher's assessment as it is. Neither right nor wrong; we will compare this habit again at the end."
               }
             }
           ]
@@ -851,8 +851,8 @@
                 "en": "Reciting the past-participle list faster."
               },
               "feedback": {
-                "zh": "再想一想：這題問的是哪一種證據最直接。",
-                "en": "Think again: which kind of evidence is most direct here?"
+                "zh": "再想一想：背得更快，能顯示他在新情境自己運用嗎？",
+                "en": "Think again: would reciting faster show he can use it on his own in a new situation?"
               }
             },
             {
@@ -873,8 +873,8 @@
                 "en": "Reading example sentences aloud after the teacher."
               },
               "feedback": {
-                "zh": "再想一想：這題問的是哪一種證據最直接。",
-                "en": "Think again: which kind of evidence is most direct here?"
+                "zh": "跟著朗讀是模仿；哪一項能顯示他離開提示後還會用？",
+                "en": "Reading aloud after the teacher is imitation; which option shows he can still use it without prompts?"
               }
             },
             {
@@ -884,8 +884,8 @@
                 "en": "Scoring full marks on a grammar quiz."
               },
               "feedback": {
-                "zh": "再想一想：這題問的是哪一種證據最直接。",
-                "en": "Think again: which kind of evidence is most direct here?"
+                "zh": "小考滿分顯示記得規則；哪一項更能顯示理解與遷移？",
+                "en": "A perfect quiz score shows he remembers the rule; which option better shows understanding and transfer?"
               }
             }
           ],
@@ -918,8 +918,8 @@
                 "en": "Writing the start and end years of the Industrial Revolution from memory."
               },
               "feedback": {
-                "zh": "再想一想：這題問的是哪一種證據最直接。",
-                "en": "Think again: which kind of evidence is most direct here?"
+                "zh": "默寫年代測的是記憶；題目要驗證的是分析影響的能力。",
+                "en": "Writing dates from memory tests recall; the question asks for evidence of analysing impact."
               }
             },
             {
@@ -929,8 +929,8 @@
                 "en": "Listing five important inventions."
               },
               "feedback": {
-                "zh": "再想一想：這題問的是哪一種證據最直接。",
-                "en": "Think again: which kind of evidence is most direct here?"
+                "zh": "列出發明是回憶資訊；哪一項要求學生分析不同階層的變化？",
+                "en": "Listing inventions is recalling information; which option asks students to analyse changes across social classes?"
               }
             },
             {
@@ -951,8 +951,8 @@
                 "en": "Completing a timeline of the Industrial Revolution."
               },
               "feedback": {
-                "zh": "再想一想：這題問的是哪一種證據最直接。",
-                "en": "Think again: which kind of evidence is most direct here?"
+                "zh": "時間軸整理先後；它能直接顯示學生分析影響的判斷嗎？",
+                "en": "A timeline orders events; can it directly show a student's judgement about impact?"
               }
             }
           ],
@@ -985,8 +985,8 @@
                 "en": "Teach all the grammar rules first, then write directly."
               },
               "feedback": {
-                "zh": "再想一想：這題問的是哪一種證據最直接。",
-                "en": "Think again: which kind of evidence is most direct here?"
+                "zh": "先講完規則再直接寫作，中間少了什麼逐步放手的安排？",
+                "en": "Teaching all the rules first, then writing at once: what gradual release is missing in between?"
               }
             },
             {
@@ -996,8 +996,8 @@
                 "en": "Start with sentence scaffolds and examples, gradually remove prompts, and end with independent writing."
               },
               "feedback": {
-                "zh": "正是如此。",
-                "en": "Exactly."
+                "zh": "正是如此：鷹架逐步撤除，學生才走向獨立。",
+                "en": "Exactly: scaffolding that gradually fades is what moves students toward independence."
               }
             },
             {
@@ -1007,8 +1007,8 @@
                 "en": "Provide a template to fill in throughout."
               },
               "feedback": {
-                "zh": "再想一想：這題問的是哪一種證據最直接。",
-                "en": "Think again: which kind of evidence is most direct here?"
+                "zh": "全程填空能走到獨立寫作嗎？想想提示該如何逐步撤除。",
+                "en": "Can filling in blanks the whole way lead to independent writing? Think about how prompts should fade."
               }
             },
             {
@@ -1018,8 +1018,8 @@
                 "en": "Use a quiz every lesson to check progress."
               },
               "feedback": {
-                "zh": "再想一想：這題問的是哪一種證據最直接。",
-                "en": "Think again: which kind of evidence is most direct here?"
+                "zh": "小考確認進度，不等於練習獨立寫作；哪種安排有鷹架也有撤除？",
+                "en": "Quizzes check progress; they are not practice in independent writing. Which arrangement scaffolds and then fades?"
               }
             }
           ],
@@ -1052,8 +1052,8 @@
                 "en": "Pairs interview each other about travel experiences."
               },
               "feedback": {
-                "zh": "再想一想：這題問的是哪一種證據最直接。",
-                "en": "Think again: which kind of evidence is most direct here?"
+                "zh": "訪談旅行經驗正對準分享經驗的目標；哪一項離這個目標最遠？",
+                "en": "Interviewing each other about travel fits the sharing-experience goal; which option is furthest from it?"
               }
             },
             {
@@ -1063,8 +1063,8 @@
                 "en": "Memorising and dictating the irregular-verb table."
               },
               "feedback": {
-                "zh": "正是如此。",
-                "en": "Exactly."
+                "zh": "正是如此：默寫動詞表離分享個人經驗的目標最遠。",
+                "en": "Exactly: dictating verb tables is furthest from the goal of sharing personal experience."
               }
             },
             {
@@ -1074,8 +1074,8 @@
                 "en": "Writing about one's own experience and giving peer feedback."
               },
               "feedback": {
-                "zh": "再想一想：這題問的是哪一種證據最直接。",
-                "en": "Think again: which kind of evidence is most direct here?"
+                "zh": "寫自己的經驗並互相回饋，正對準分享目標；再找最不對齊的一項。",
+                "en": "Writing about your own experience and giving feedback fits the sharing goal; look for the least aligned option."
               }
             },
             {
@@ -1085,8 +1085,8 @@
                 "en": "Introducing a classmate's experience to the class."
               },
               "feedback": {
-                "zh": "再想一想：這題問的是哪一種證據最直接。",
-                "en": "Think again: which kind of evidence is most direct here?"
+                "zh": "介紹同學的經驗也在分享經驗；哪一項與目標最不對齊？",
+                "en": "Introducing a classmate's experience is also sharing experience; which option aligns least with the goal?"
               }
             }
           ],
@@ -1119,8 +1119,8 @@
                 "en": "Teach the same explanation again, more slowly."
               },
               "feedback": {
-                "zh": "再想一想：這題問的是哪一種證據最直接。",
-                "en": "Think again: which kind of evidence is most direct here?"
+                "zh": "重講一次之前，先知道學生卡在哪裡了嗎？",
+                "en": "Before teaching it again, do we know where students actually got stuck?"
               }
             },
             {
@@ -1130,8 +1130,8 @@
                 "en": "Analyse student work to find whether the block is tense choice, vocabulary, or writing itself, then decide the revision."
               },
               "feedback": {
-                "zh": "正是如此。",
-                "en": "Exactly."
+                "zh": "正是如此：先從作品找出卡點，修正才有根據。",
+                "en": "Exactly: find the sticking point in the work first, so the fix has a basis."
               }
             },
             {
@@ -1141,8 +1141,8 @@
                 "en": "Add more multiple-choice practice."
               },
               "feedback": {
-                "zh": "再想一想：這題問的是哪一種證據最直接。",
-                "en": "Think again: which kind of evidence is most direct here?"
+                "zh": "增加選擇題量，能對準寫作不理想的原因嗎？先看作品證據。",
+                "en": "Would more multiple-choice practice address why the writing fell short? Look at the work itself first."
               }
             },
             {
@@ -1152,8 +1152,8 @@
                 "en": "Remind students to review at home."
               },
               "feedback": {
-                "zh": "再想一想：這題問的是哪一種證據最直接。",
-                "en": "Think again: which kind of evidence is most direct here?"
+                "zh": "提醒複習是猜測原因；哪一步先找出寫作卡住的位置？",
+                "en": "Telling students to revise guesses at the cause; which step first finds where the writing got stuck?"
               }
             }
           ],
@@ -1936,5 +1936,8 @@
         }
       ]
     }
+  ],
+  "afterFinish": [
+    "diagnostic"
   ]
 }

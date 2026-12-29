@@ -2,11 +2,14 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { CONTENT_VERSION } from "../lib/course/content-version.ts";
+import { loadCourse } from "../lib/course/load.ts";
 import { localizeCourse } from "../lib/course/localize.ts";
 import {
+  conceptMarks,
   mergeProgress,
   migrateProgress,
   parseProgress,
+  pendingBlock,
   storedProgress,
   withActivityIds,
   type Progress,
@@ -242,4 +245,67 @@ test("real legacy progress (backward-design M2) migrates without losing writing"
   // m2-removed-field is not in the current content: preserved, not dropped.
   assert.deepEqual(migrated.orphaned?.reflections, { "m2-removed-field": "舊反思" });
   assert.deepEqual(migrateProgress(migrated, m2, false), migrated);
+});
+
+test("FIX-13: pre-dedup M3 progress does not mark undone sections complete", () => {
+  const m3 = localizeCourse(loadCourse("backward-design"), "zh").units.find((u) => u.id === "m3");
+  assert.ok(m3);
+  const last = m3.steps.length - 1;
+  // Fixture in the shape saved against the pre-FIX-13 M3, whose blocks
+  // (concept/example/selfcheck layers and the old scene/diagnose ids)
+  // were removed by the dedup. It claims the module was finished.
+  const legacy = {
+    step: last,
+    reached: last,
+    choices: {
+      "m3-selfcheck-s01": "a,b,c",
+      "m3-concept-s01": "x",
+      "diagnose-check": "y",
+    },
+    reflections: {
+      "m3-example-s01": "舊版範例反思",
+      "scene-text": "舊版情境寫作",
+    },
+    tries: { "m3-concept-s01": ["x"] },
+    revealed: ["diagnose-check"],
+    finished: true,
+    savedAt: "2026-12-20T08:00:00.000Z",
+  };
+  const migrated = migrateProgress(legacy, m3, false);
+  // Removed-block answers must not count: not finished, back at the
+  // first section that still has work, no concept counted understood.
+  assert.equal(migrated.finished, false);
+  const firstPending = m3.steps.findIndex((_, step) => pendingBlock(m3, step, migrated));
+  assert.ok(firstPending >= 0);
+  assert.equal(migrated.step, firstPending);
+  assert.equal(migrated.reached, firstPending);
+  assert.deepEqual(migrated.choices, {});
+  assert.deepEqual(migrated.reflections, {});
+  assert.ok(conceptMarks(m3, migrated).every((mark) => mark.result === null));
+  // …but the old writing is preserved as orphaned, never erased.
+  assert.deepEqual(migrated.orphaned?.reflections, legacy.reflections);
+  assert.deepEqual(migrated.orphaned?.choices, legacy.choices);
+  // Partial surviving answers likewise cannot finish the module:
+  // answer only the first section's surviving blocks, claim finished.
+  const first = m3.steps[0];
+  const partial: Record<string, unknown> = {
+    step: last,
+    reached: last,
+    choices: {},
+    reflections: {},
+    tries: {},
+    finished: true,
+  };
+  for (const block of first.blocks) {
+    if (block.type === "choice" && block.answer) {
+      (partial.tries as Record<string, string[]>)[block.id] = [block.answer];
+    } else if (block.type === "choice") {
+      (partial.choices as Record<string, string>)[block.id] = block.options[0].id;
+    } else if (block.type === "reflection") {
+      (partial.reflections as Record<string, string>)[block.id] = "寫好了";
+    }
+  }
+  const partialMigrated = migrateProgress(partial, m3, false);
+  assert.equal(partialMigrated.finished, false);
+  assert.ok(partialMigrated.step < last, "undone sections are not skipped");
 });

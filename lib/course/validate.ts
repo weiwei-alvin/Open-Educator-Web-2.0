@@ -26,7 +26,46 @@ export function validateCourse(data: unknown): string[] {
       (error) => `${location(error) || "(course)"}: ${error.message}`,
     );
   }
-  return [...placeholderErrors(data), ...referenceErrors(data as Course)];
+  return [...placeholderErrors(data), ...referenceErrors(data as Course), ...repeatedFeedbackErrors(data as Course)];
+}
+
+/**
+ * FIX-15: the same feedback/explanation sentence may appear at most three
+ * times in a course (per language). Past that it is a generic filler the
+ * teacher stops reading; rewrite it for the question it sits on.
+ */
+export const MAX_REPEATED_FEEDBACK = 3;
+
+function repeatedFeedbackErrors(course: Course): string[] {
+  const seen = new Map<string, string[]>();
+  const note = (text: Localized | undefined, at: string) => {
+    if (!text) return;
+    for (const lang of ["zh", "en"] as const) {
+      const value = text[lang]?.trim();
+      if (!value) continue;
+      const key = `${lang}\0${value}`;
+      seen.set(key, [...(seen.get(key) ?? []), at]);
+    }
+  };
+  course.units.forEach((unit, u) => {
+    unit.steps.forEach((step, s) => {
+      step.blocks.forEach((block, b) => {
+        const at = `units[${u}].steps[${s}].blocks[${b}]`;
+        if (block.type === "choice") {
+          note(block.explanation, `${at}.explanation`);
+          block.options.forEach((option, o) => note(option.feedback, `${at}.options[${o}].feedback`));
+        } else if (block.type === "sort") {
+          block.items.forEach((item, i) => note(item.feedback, `${at}.items[${i}].feedback`));
+        }
+      });
+    });
+  });
+  return [...seen.entries()]
+    .filter(([, places]) => places.length > MAX_REPEATED_FEEDBACK)
+    .map(([key, places]) => {
+      const [lang, text] = key.split("\0");
+      return `${places[0]}: repeated feedback (${lang}) ${places.length} times, at most ${MAX_REPEATED_FEEDBACK} allowed: "${text}" (${places.join(", ")})`;
+    });
 }
 
 /** Placeholder text must never ship: an example or term left as "see the English version" is a hole in the lesson. */

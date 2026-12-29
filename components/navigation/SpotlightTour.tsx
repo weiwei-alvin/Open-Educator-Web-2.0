@@ -1,19 +1,28 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import type { Messages } from "@/lib/i18n";
-import { TOUR_ANCHORS } from "@/lib/navigation";
+import { clampTourPopover, TOUR_ANCHORS, type TourRect, type TourSize } from "@/lib/navigation";
 import styles from "./SpotlightTour.module.css";
 
-type Rect = { top: number; left: number; width: number; height: number };
+type Rect = TourRect;
 
 const PAD = 8;
+/** Matches the popover CSS width cap; height is an estimate until measured. */
+const POPOVER_ESTIMATE: TourSize = { width: 320, height: 280 };
+
+// Measure before paint on the client so the first frame is already clamped;
+// on the server there is nothing to measure (the tour renders null there).
+const useMeasureEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
 
 /**
  * Spotlight step tour (native, no dependency). Highlights real elements by
  * data-tour anchor; missing anchors are skipped so there is never a blank
  * mask. The popover sits below the target when there is room, above it
- * otherwise, so on phones it does not cover what it points at.
+ * otherwise, and is always clamped inside the viewport (FIX-17): step 1
+ * highlights the whole two-door block, taller than a phone screen, so
+ * neither side fits and the popover overlaps the block's lower part
+ * instead of landing off-screen.
  */
 export function SpotlightTour({
   messages: m,
@@ -32,6 +41,7 @@ export function SpotlightTour({
   );
   const [index, setIndex] = useState(0);
   const [rect, setRect] = useState<Rect | null>(null);
+  const [popoverSize, setPopoverSize] = useState<TourSize>(POPOVER_ESTIMATE);
   const popoverRef = useRef<HTMLDivElement>(null);
   const closed = useRef(false);
 
@@ -88,6 +98,29 @@ export function SpotlightTour({
     popoverRef.current?.focus();
   }, [index]);
 
+  // Clamp with the popover's real size, not a guess: measure after every
+  // render (step change, scroll, resize) before paint, and watch for size
+  // changes that come without a render (webfont swap, wrapped nav row).
+  const measurePopover = useCallback(() => {
+    const el = popoverRef.current;
+    if (!el) return;
+    const size = { width: el.offsetWidth, height: el.offsetHeight };
+    setPopoverSize((prev) =>
+      Math.abs(prev.width - size.width) > 0.5 || Math.abs(prev.height - size.height) > 0.5
+        ? size
+        : prev,
+    );
+  }, []);
+  useMeasureEffect(measurePopover);
+  const popoverMounted = rect !== null;
+  useEffect(() => {
+    const el = popoverRef.current;
+    if (!el || typeof ResizeObserver === "undefined") return;
+    const observer = new ResizeObserver(measurePopover);
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [measurePopover, popoverMounted]);
+
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
       if (event.key === "Escape") close(false);
@@ -101,12 +134,18 @@ export function SpotlightTour({
   if (!steps.length || !rect) return null;
   const step = steps[index];
   const last = index === steps.length - 1;
-  const viewportH = typeof window === "undefined" ? 800 : window.innerHeight;
-  const viewportW = typeof window === "undefined" ? 400 : window.innerWidth;
-  const below = rect.top + rect.height + 240 < viewportH;
-  const popTop = below ? rect.top + rect.height + PAD + 12 : undefined;
-  const popBottom = below ? undefined : viewportH - rect.top + PAD + 12;
-  const popLeft = Math.min(Math.max(12, rect.left), Math.max(12, viewportW - 332));
+  const viewport: TourSize =
+    typeof window === "undefined"
+      ? { width: 400, height: 800 }
+      : { width: window.innerWidth, height: window.innerHeight };
+  // Gap clears the spotlight ring (PAD) plus the 12px viewport margin.
+  const popoverPos = clampTourPopover({
+    target: rect,
+    popover: popoverSize,
+    viewport,
+    margin: 12,
+    gap: PAD + 12,
+  });
 
   return (
     <div className={styles.root} role="dialog" aria-modal="true" aria-label={m.label}>
@@ -124,7 +163,7 @@ export function SpotlightTour({
         ref={popoverRef}
         tabIndex={-1}
         className={styles.popover}
-        style={{ top: popTop, bottom: popBottom, left: popLeft }}
+        style={{ top: popoverPos.top, left: popoverPos.left }}
       >
         <p className={styles.stepOf}>
           {m.stepOf.replace("{n}", String(index + 1)).replace("{m}", String(steps.length))}

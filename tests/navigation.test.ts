@@ -3,6 +3,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import { test } from "node:test";
 import {
   breadcrumbs,
+  clampTourPopover,
   currentArea,
   destinations,
   parseGuidance,
@@ -131,4 +132,56 @@ test("welcome tasks only point at real destinations", () => {
   assert.equal(en.intro?.steps?.length, 4);
   assert.match(zh.welcome.title, /您/);
   assert.doesNotMatch(JSON.stringify(zh), /你/);
+});
+
+test("tour popover stays inside the viewport on every side (FIX-17)", () => {
+  const viewport = { width: 390, height: 844 };
+  const popover = { width: 320, height: 280 };
+  const place = (target: { top: number; left: number; width: number; height: number }) =>
+    clampTourPopover({ target, popover, viewport, margin: 12, gap: 20 });
+  const inside = (pos: { top: number; left: number }) => {
+    assert.ok(pos.left >= 12 && pos.left + popover.width <= viewport.width - 12, JSON.stringify(pos));
+    assert.ok(pos.top >= 12 && pos.top + popover.height <= viewport.height - 12, JSON.stringify(pos));
+  };
+
+  // Room below: sits under the target, clear of the spotlight ring.
+  assert.deepEqual(place({ top: 100, left: 16, width: 358, height: 120 }), { top: 240, left: 16 });
+  // No room below, room above: sits over the target.
+  assert.deepEqual(place({ top: 700, left: 16, width: 358, height: 100 }), { top: 400, left: 16 });
+  // Step 1 regression: the two-door block is taller than the screen and
+  // centred, so below and above are both off-screen. The old maths put the
+  // popover entirely above the viewport; now it clamps to the bottom edge.
+  const doors = place({ top: -200, left: 0, width: 390, height: 1244 });
+  assert.deepEqual(doors, { top: 844 - 12 - 280, left: 12 });
+  inside(doors);
+  // Target partly off each edge still clamps left/right and top/bottom.
+  inside(place({ top: -80, left: -40, width: 200, height: 120 }));
+  inside(place({ top: 800, left: 320, width: 200, height: 120 }));
+  inside(place({ top: -600, left: 16, width: 358, height: 120 }));
+  inside(place({ top: 1200, left: 16, width: 358, height: 120 }));
+  // Right-edge target (header help/pathway links) pulls left to the margin.
+  assert.equal(place({ top: 60, left: 340, width: 44, height: 44 }).left, 390 - 12 - 320);
+
+  // Small phone: popover width follows the CSS cap (100vw - 24px).
+  const small = clampTourPopover({
+    target: { top: 40, left: 0, width: 320, height: 900 },
+    popover: { width: 296, height: 300 },
+    viewport: { width: 320, height: 568 },
+    margin: 12,
+    gap: 20,
+  });
+  assert.deepEqual(small, { top: 568 - 12 - 300, left: 12 });
+
+  // Popover larger than the viewport minus margins pins to the margin
+  // instead of producing a negative or off-screen position.
+  assert.deepEqual(
+    clampTourPopover({
+      target: { top: 100, left: 100, width: 50, height: 50 },
+      popover: { width: 500, height: 900 },
+      viewport,
+      margin: 12,
+      gap: 20,
+    }),
+    { top: 12, left: 12 },
+  );
 });
