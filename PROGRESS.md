@@ -2,6 +2,14 @@
 
 > 更正註（2026-12-29，FIX-10）：以下 12-28～12-29 各條「未推送／未部署／待核准」是寫作當下狀態；這些改動多數已推送 main 並部署公開站（見 git log）。D2 README 已改 IndexedDB、D5 課綱形式移除不存在的工作坊、D6 tour 文案改兩個入口、D7 藍圖已入 repo `docs/backward-design/blueprint.md`。
 
+最後更新：2026-12-30（agy：三層學科架構實作，分支 `feat/three-tier-academy-architecture` 基於 `origin/main` `a00ac34`）
+## 2026-12-30 agy：三層學科架構（全學科共同核心 → 學科群組核心 → 單科專精）
+
+- **做了什麼**：新增宣告式註冊表 `lib/academy/registry.ts`（單一真相來源，純相對 `.ts` import）：將 `06 第二語言習得` 移入 `language` 群組核心，全學科共同核心改為 15 科（`01`–`04`, `11`–`21`），預留規劃中 `humanities`（`HUM-01`）與 `stem`（`STEM-01`）群組，保留英（21 科）與華（23 科，C09–C12 標註 `extends` 並透過 `replacedUniversal` 取代 `13`–`17`）既有編號零更動；實作 `resolveTrackLayers`、`resolveTrackDomains`、`courseMatchesTrack`、`getPublicTracks`（`draft` 不公開）。`app/[locale]/academy/structure.ts` 改為薄轉接層；`app/[locale]/academy/page.tsx` 移除 `startsWith("C")` 與二選一分支，上方新增三層架構說明（不加回學科列小標籤）；`content/course.schema.json`、`lib/course/types.ts`、`lib/course/validate.ts` 放寬 `discipline` 並新增選填 `tracks`／`examples[].track` 及註冊表驗證；更新中英 `messages/*/academy.ts`（統一 `disciplines` 與 `tracks.byId`、領域 Ⅱ 泛化為 `specialization`、嚴守中文「您」與無白名單外英文）與 `messages/*/home.ts`；增補 `SPEC.md` §4.2。
+- **驗證到哪一層（本機）**：`npm run check:content` 通過（`backward-design`、`teaching-present-perfect`、`stories.json`）、`npm test` 213/213 通過、`npm run lint` 0 errors（5 個既有 warnings）、`npx next typegen && npx tsc --noEmit` 0 errors、`npm run build:agent` 與 `npm run build`（Turbopack、88/88 靜態頁面）全部通過。
+- **未完成／未驗證**：真瀏覽器／手機 390px 畫面走查、正式部署、獨立審查；歷史與數學等實際新科目尚未研究定案或加入 `TRACKS`（目前僅 `english`、`mandarin` 為 `public`）。
+- **下一步**：交獨立審查代理複驗 `feat/three-tier-academy-architecture`，通過後由戴良維裁示合併與後續非語言科目研究。
+
 最後更新：2026-12-29（小卡，FIX-13/14/15/17 退件修復，分支 `fix-13-14-15-17-repair` 基於 main 28c6c7d，未推送）
 ## 2026-12-29 小卡：FIX-13/14/15/17 退件修復（未推送，待獨立複驗）
 

@@ -1,8 +1,21 @@
 import { readFileSync } from "node:fs";
 import { Ajv, type ErrorObject } from "ajv";
+import {
+  DISCIPLINES,
+  TRACKS,
+  getTrack,
+  isKnownDiscipline,
+  type DisciplineDef,
+  type TrackDef,
+} from "../academy/registry.ts";
 import { defaultSheet, ownFields, sheetFields } from "../portfolio/record.ts";
 import { TRIES_BEFORE_REVEAL } from "./progress.ts";
 import { renderedTypes, worksheetOf, type Block, type Course, type Localized, type WorksheetBlock } from "./types.ts";
+
+export type ValidationRegistry = {
+  disciplines?: readonly DisciplineDef[];
+  tracks?: readonly TrackDef[];
+};
 
 const schema = JSON.parse(
   readFileSync(new URL("../../content/course.schema.json", import.meta.url), "utf8"),
@@ -20,13 +33,17 @@ function location(error: ErrorObject): string {
 }
 
 /** Returns one "location: problem" line per error; an empty list means the course is valid. */
-export function validateCourse(data: unknown): string[] {
+export function validateCourse(data: unknown, registry?: ValidationRegistry): string[] {
   if (!matchesSchema(data)) {
     return (matchesSchema.errors ?? []).map(
       (error) => `${location(error) || "(course)"}: ${error.message}`,
     );
   }
-  return [...placeholderErrors(data), ...referenceErrors(data as Course), ...repeatedFeedbackErrors(data as Course)];
+  return [
+    ...placeholderErrors(data),
+    ...referenceErrors(data as Course, registry),
+    ...repeatedFeedbackErrors(data as Course),
+  ];
 }
 
 /**
@@ -83,9 +100,20 @@ function placeholderErrors(value: unknown, path = ""): string[] {
 }
 
 /** Rules a schema cannot express: unique ids, valid links between blocks, showable content. */
-function referenceErrors(course: Course): string[] {
+function referenceErrors(course: Course, registry?: ValidationRegistry): string[] {
   const errors: string[] = [];
   const unitIds = new Set<string>();
+  const disciplines = registry?.disciplines ?? DISCIPLINES;
+  const tracks = registry?.tracks ?? TRACKS;
+
+  if (!isKnownDiscipline(course.discipline, disciplines)) {
+    errors.push(`discipline: unknown discipline "${course.discipline}"`);
+  }
+  course.tracks?.forEach((trackId, i) => {
+    if (!getTrack(trackId, tracks)) {
+      errors.push(`tracks[${i}]: unknown track "${trackId}"`);
+    }
+  });
 
   // The syllabus page joins its rows to units by id (FIX-25): a row that
   // names no unit, or names one twice, would render a nameless module.
@@ -124,7 +152,7 @@ function referenceErrors(course: Course): string[] {
           if (s > 0 || b > 0 || step.blocks.length > 1 || unit.steps.length > 1) {
             errors.push(`${here}: a worksheet must be the only block in its unit`);
           }
-          errors.push(...worksheetErrors(block, here));
+          errors.push(...worksheetErrors(block, here, tracks));
         } else if (unit.status === "open" && !renderedTypes.includes(block.type)) {
           errors.push(`${here}.type: the player cannot show "${block.type}" yet`);
         }
@@ -187,7 +215,11 @@ function referenceErrors(course: Course): string[] {
 }
 
 /** The worksheet page saves these exact fields, so content and code must agree. */
-function worksheetErrors(block: WorksheetBlock<Localized>, at: string): string[] {
+function worksheetErrors(
+  block: WorksheetBlock<Localized>,
+  at: string,
+  tracks: readonly TrackDef[],
+): string[] {
   const errors: string[] = [];
   const ids = block.fields.map(({ id }) => id);
   if (ids.join() !== sheetFields.join()) {
@@ -197,9 +229,12 @@ function worksheetErrors(block: WorksheetBlock<Localized>, at: string): string[]
   if (!examples.some(({ id }) => id === defaultSheet.example)) {
     errors.push(`${at}.examples: needs "${defaultSheet.example}", which a new worksheet starts with`);
   }
-  examples.forEach(({ id, values }, e) => {
+  examples.forEach(({ id, track, values }, e) => {
     if (examples.findIndex((other) => other.id === id) !== e) {
       errors.push(`${at}.examples[${e}].id: duplicate id "${id}"`);
+    }
+    if (track !== undefined && !getTrack(track, tracks)) {
+      errors.push(`${at}.examples[${e}].track: unknown track "${track}"`);
     }
     for (const field of sheetFields) {
       if (!values[field] && !ownFields.includes(field)) {

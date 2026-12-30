@@ -147,3 +147,65 @@ test("unit 2 teaches the three stages, and its tutor never gives the answer away
   const [method] = unit.steps.flatMap(({ blocks }) => blocks.filter((block) => block.type === "method-card"));
   assert.ok(method.sources.length > 0);
 });
+
+test("discipline codes and optional track fields validate against the academy registry", () => {
+  for (const code of ["C04", "HUM-01", "STEM-01"]) {
+    const course = load();
+    course.discipline = code;
+    assert.deepEqual(validateCourse(course), [], `${code} should validate`);
+  }
+
+  // Prefixed code outside the default registry is rejected by registry check.
+  const unknownPrefixed = load();
+  unknownPrefixed.discipline = "FAKE-01";
+  assert.ok(
+    validateCourse(unknownPrefixed).some((e) => e.includes('discipline: unknown discipline "FAKE-01"')),
+  );
+
+  // Numeric code outside 01–21 is rejected by schema pattern.
+  const unknownNumeric = load();
+  unknownNumeric.discipline = "99";
+  assert.ok(validateCourse(unknownNumeric).some((e) => e.includes("discipline: must match pattern")));
+
+  // Future subject discipline validates once registered.
+  const historyCourse = load();
+  historyCourse.discipline = "HIST-01";
+  assert.ok(
+    validateCourse(historyCourse).some((e) => e.includes('unknown discipline "HIST-01"')),
+  );
+  assert.deepEqual(
+    validateCourse(historyCourse, {
+      disciplines: [
+        { code: "HIST-01", layer: "subject", domain: "specialization", trackId: "history" },
+      ],
+      tracks: [{ id: "history", clusterId: "humanities", visibility: "draft" }],
+    }),
+    [],
+  );
+
+  // Optional course.tracks validates against registered tracks.
+  const targeted = load();
+  targeted.tracks = ["english", "mandarin"];
+  assert.deepEqual(validateCourse(targeted), []);
+
+  const badTracks = load();
+  badTracks.tracks = ["english", "astronomy"];
+  assert.ok(
+    validateCourse(badTracks).some((e) => e.includes('tracks[1]: unknown track "astronomy"')),
+  );
+
+  // Optional worksheet.examples[].track validates against registered tracks.
+  const withExampleTrack = load();
+  const sheet = withExampleTrack.units[2].steps[0].blocks[0];
+  assert.equal(sheet.type, "worksheet");
+  if (sheet.type === "worksheet" && sheet.examples?.[0]) {
+    sheet.examples[0].track = "english";
+    assert.deepEqual(validateCourse(withExampleTrack), []);
+    sheet.examples[0].track = "astronomy";
+    assert.ok(
+      validateCourse(withExampleTrack).some((e) =>
+        e.includes('examples[0].track: unknown track "astronomy"'),
+      ),
+    );
+  }
+});

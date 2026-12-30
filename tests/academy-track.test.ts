@@ -1,54 +1,191 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import {
-  commonCore,
+  CLUSTERS,
+  DISCIPLINE_CODE_PATTERN,
+  DISCIPLINES,
+  DOMAIN_ORDER,
+  ENGLISH_SPECIALIZATION,
+  LANGUAGE_CLUSTER_CORE,
+  MANDARIN_SPECIALIZATION,
+  TRACKS,
+  UNIVERSAL_CORE,
+  courseMatchesTrack,
+  getDiscipline,
+  getPublicTracks,
+  resolveTrackDomains,
+  resolveTrackLayers,
+  type DisciplineDef,
+  type TrackDef,
+} from "../lib/academy/registry.ts";
+import {
   domains,
   englishSpecialization,
   mandarinDomains,
   mandarinSpecialization,
+  tracks,
+  universalCore,
 } from "../app/[locale]/academy/structure.ts";
 import { academy as en } from "../messages/en/academy.ts";
 import { academy as zh } from "../messages/zh/academy.ts";
 
-test("english track keeps the 21 disciplines in five domains", () => {
-  const all = domains.flatMap(({ disciplines }) => [...disciplines]);
-  assert.equal(all.length, 21);
-  assert.deepEqual([...all].sort(), Array.from({ length: 21 }, (_, i) => String(i + 1).padStart(2, "0")));
-});
-
-test("common core is 11 disciplines and english specialization is 5, without overlap", () => {
-  assert.equal(commonCore.length, 11);
-  assert.equal(englishSpecialization.length, 5);
-  assert.equal(new Set([...commonCore, ...englishSpecialization]).size, 16);
-});
-
-test("mandarin specialization is C01 to C12 with names in both languages", () => {
-  assert.deepEqual(
-    [...mandarinSpecialization],
-    Array.from({ length: 12 }, (_, i) => `C${String(i + 1).padStart(2, "0")}`),
-  );
-  for (const code of mandarinSpecialization) {
-    assert.ok(zh.mandarinDisciplines[code]!.length > 0, `zh ${code}`);
-    assert.ok(en.mandarinDisciplines![code]!.length > 0, `en ${code}`);
+test("universal core is 15 disciplines and excludes language-cluster 06 and subject codes", () => {
+  const expected = [
+    "01", "02", "03", "04",
+    "11", "12", "13", "14", "15",
+    "16", "17", "18",
+    "19", "20", "21",
+  ];
+  assert.deepEqual([...UNIVERSAL_CORE].sort(), expected);
+  assert.deepEqual([...universalCore].sort(), expected);
+  assert.equal(UNIVERSAL_CORE.includes("06"), false);
+  for (const code of [...ENGLISH_SPECIALIZATION, ...MANDARIN_SPECIALIZATION]) {
+    assert.equal(UNIVERSAL_CORE.includes(code), false, `${code} must not be in universal core`);
   }
 });
 
-test("chinese track copy addresses teachers as 您", () => {
-  const copy = Object.values(zh.tracks).join("");
-  assert.ok(!copy.includes("你"), copy);
+test("clusters define language (active), humanities (planned), and stem (planned) with zero overlap", () => {
+  assert.deepEqual(
+    CLUSTERS.map(({ id, status, disciplines }) => ({ id, status, disciplines: [...disciplines] })),
+    [
+      { id: "language", status: "active", disciplines: ["06"] },
+      { id: "humanities", status: "planned", disciplines: ["HUM-01"] },
+      { id: "stem", status: "planned", disciplines: ["STEM-01"] },
+    ],
+  );
+  assert.deepEqual([...LANGUAGE_CLUSTER_CORE], ["06"]);
+  assert.equal(DISCIPLINES.length, 35);
+  assert.equal(new Set(DISCIPLINES.map((d) => d.code)).size, 35);
+  for (const d of DISCIPLINES) {
+    assert.match(d.code, DISCIPLINE_CODE_PATTERN, d.code);
+  }
 });
 
-test("mandarin track groups core 11 plus C01-C12 into the same five domains", () => {
-  assert.deepEqual(mandarinDomains.map(({ key }) => key), domains.map(({ key }) => key));
-  const all = mandarinDomains.flatMap(({ disciplines }) => [...disciplines]);
-  assert.equal(all.length, 23);
-  assert.equal(new Set(all).size, 23);
+test("english track resolves to 21 disciplines in five domains with backward-compatible order", () => {
+  const layers = resolveTrackLayers("english");
+  assert.equal(layers.universal.length, 15);
+  assert.deepEqual(layers.cluster.map((d) => d.code), ["06"]);
+  assert.deepEqual(layers.subject.map((d) => d.code), [...ENGLISH_SPECIALIZATION]);
+  assert.deepEqual([...englishSpecialization], ["05", "07", "08", "09", "10"]);
+
   assert.deepEqual(
-    all.filter((code) => !code.startsWith("C")).sort(),
-    [...commonCore].sort(),
+    domains.map(({ key, disciplines }) => [key, disciplines]),
+    [
+      ["foundations", ["01", "02", "03", "04"]],
+      ["specialization", ["05", "06", "07", "08", "09", "10"]],
+      ["curriculum", ["11", "12", "13", "14", "15"]],
+      ["practice", ["16", "17", "18"]],
+      ["profession", ["19", "20", "21"]],
+    ],
+  );
+  assert.deepEqual(domains.map(({ key }) => key), DOMAIN_ORDER.map(({ key }) => key));
+});
+
+test("mandarin track resolves to 23 disciplines with C09-C12 extending 13-17", () => {
+  const layers = resolveTrackLayers("mandarin");
+  assert.equal(layers.universal.length, 10);
+  assert.deepEqual(layers.cluster.map((d) => d.code), ["06"]);
+  assert.deepEqual(
+    layers.subject.map((d) => d.code),
+    Array.from({ length: 12 }, (_, i) => `C${String(i + 1).padStart(2, "0")}`),
+  );
+  assert.deepEqual([...mandarinSpecialization], layers.subject.map((d) => d.code));
+
+  assert.deepEqual(getDiscipline("C09")?.extends, ["13"]);
+  assert.deepEqual(getDiscipline("C10")?.extends, ["14"]);
+  assert.deepEqual(getDiscipline("C11")?.extends, ["15"]);
+  assert.deepEqual(getDiscipline("C12")?.extends, ["16", "17"]);
+
+  assert.deepEqual(
+    mandarinDomains.map(({ key, disciplines }) => [key, disciplines]),
+    [
+      ["foundations", ["01", "02", "03", "04"]],
+      ["specialization", ["06", "C01", "C02", "C03", "C04", "C05", "C06", "C07", "C08"]],
+      ["curriculum", ["11", "12", "C09", "C10", "C11"]],
+      ["practice", ["18", "C12"]],
+      ["profession", ["19", "20", "21"]],
+    ],
+  );
+});
+
+test("future history and math tracks attach cleanly via cluster without modifying page logic", () => {
+  const extendedDisciplines: readonly DisciplineDef[] = [
+    ...DISCIPLINES,
+    { code: "HIST-01", layer: "subject", domain: "specialization", trackId: "history" },
+    { code: "HIST-02", layer: "subject", domain: "specialization", trackId: "history" },
+    { code: "MATH-01", layer: "subject", domain: "specialization", trackId: "math" },
+    { code: "MATH-02", layer: "subject", domain: "specialization", trackId: "math" },
+  ];
+  const extendedTracks: readonly TrackDef[] = [
+    ...TRACKS,
+    { id: "history", clusterId: "humanities", visibility: "draft" },
+    { id: "math", clusterId: "stem", visibility: "public" },
+  ];
+  const options = { disciplines: extendedDisciplines, tracks: extendedTracks };
+
+  const historyDomains = resolveTrackDomains("history", options);
+  const mathDomains = resolveTrackDomains("math", options);
+
+  assert.deepEqual(
+    historyDomains.find((d) => d.key === "specialization")?.disciplines,
+    ["HUM-01", "HIST-01", "HIST-02"],
   );
   assert.deepEqual(
-    all.filter((code) => code.startsWith("C")).sort(),
-    [...mandarinSpecialization].sort(),
+    mathDomains.find((d) => d.key === "specialization")?.disciplines,
+    ["STEM-01", "MATH-01", "MATH-02"],
   );
+  assert.equal(historyDomains.flatMap((d) => d.disciplines).length, 18);
+  assert.equal(mathDomains.flatMap((d) => d.disciplines).length, 18);
+
+  // Language cluster core 06 never leaks into non-language tracks.
+  assert.equal(courseMatchesTrack({ discipline: "06" }, "english", options), true);
+  assert.equal(courseMatchesTrack({ discipline: "06" }, "mandarin", options), true);
+  assert.equal(courseMatchesTrack({ discipline: "06" }, "history", options), false);
+  assert.equal(courseMatchesTrack({ discipline: "06" }, "math", options), false);
+
+  // Universal core appears on every track unless narrowed by course.tracks or replacedUniversal.
+  assert.equal(courseMatchesTrack({ discipline: "11" }, "english", options), true);
+  assert.equal(courseMatchesTrack({ discipline: "11" }, "mandarin", options), true);
+  assert.equal(courseMatchesTrack({ discipline: "11" }, "history", options), true);
+  assert.equal(courseMatchesTrack({ discipline: "11" }, "math", options), true);
+  assert.equal(
+    courseMatchesTrack({ discipline: "11", tracks: ["english", "history"] }, "history", options),
+    true,
+  );
+  assert.equal(
+    courseMatchesTrack({ discipline: "11", tracks: ["english", "history"] }, "math", options),
+    false,
+  );
+  assert.equal(courseMatchesTrack({ discipline: "13" }, "mandarin", options), false);
+  assert.equal(courseMatchesTrack({ discipline: "13" }, "history", options), true);
+  assert.equal(courseMatchesTrack({ discipline: "13" }, "math", options), true);
+
+  // Subject specialization stays isolated to its own track.
+  assert.equal(courseMatchesTrack({ discipline: "HIST-01" }, "history", options), true);
+  assert.equal(courseMatchesTrack({ discipline: "HIST-01" }, "math", options), false);
+  assert.equal(courseMatchesTrack({ discipline: "MATH-01" }, "math", options), true);
+  assert.equal(courseMatchesTrack({ discipline: "C04" }, "mandarin", options), true);
+  assert.equal(courseMatchesTrack({ discipline: "C04" }, "english", options), false);
+
+  // Draft tracks are hidden from public listing.
+  assert.deepEqual(
+    getPublicTracks(extendedTracks).map((t) => t.id),
+    ["english", "mandarin", "math"],
+  );
+  assert.deepEqual([...tracks], ["english", "mandarin"]);
+});
+
+test("all 35 registered disciplines have bilingual names and Chinese copy addresses teachers as 您", () => {
+  for (const { code } of DISCIPLINES) {
+    assert.ok(zh.disciplines[code as keyof typeof zh.disciplines]?.length > 0, `zh ${code}`);
+    assert.ok(en.disciplines?.[code as keyof typeof en.disciplines]?.length > 0, `en ${code}`);
+  }
+  const zhCopy = JSON.stringify({
+    intro: zh.intro,
+    layers: zh.layers,
+    tracks: zh.tracks,
+    domains: zh.domains,
+    disciplines: zh.disciplines,
+  });
+  assert.ok(!zhCopy.includes("你"), zhCopy);
 });
