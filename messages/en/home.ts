@@ -17,7 +17,7 @@ export const home: Translation<typeof source> = {
   academy: {
     heading: "Academy",
     title: "A map of teacher training, not just one course",
-    body: "A common core plus a specialization in teaching English or teaching Mandarin. See the whole profession first, then decide which part you want to build.",
+    body: "A universal core, a cluster core shared by related subjects, and a subject specialization. English and Mandarin tracks are open first, with more subjects added as research completes. See the whole profession first, then decide which part you want to build.",
     link: "See the Academy map",
   },
   agentic: {

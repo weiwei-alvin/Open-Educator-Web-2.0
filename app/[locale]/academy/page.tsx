@@ -9,7 +9,7 @@ import { courseHref, syllabusHref } from "@/lib/course/routes";
 import { getMessages } from "@/lib/i18n";
 import { defaultLocale, isLocale } from "@/lib/locale";
 import styles from "./academy.module.css";
-import { domains, mandarinDomains, tracks, type Track } from "./structure";
+import { courseMatchesTrack, getPublicTracks, resolveTrackDomains } from "./structure";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/academy">): Promise<Metadata> {
   return { title: getMessages((await params).locale).academy.title };
@@ -20,31 +20,36 @@ export default async function AcademyPage({
   searchParams,
 }: PageProps<"/[locale]/academy"> & { searchParams: Promise<{ track?: string }> }) {
   const { locale } = await params;
+  const publicTracks = getPublicTracks();
   const requested = (await searchParams).track;
-  const track: Track = tracks.includes(requested as Track) ? (requested as Track) : "english";
+  const activeTrack =
+    publicTracks.find((item) => item.id === requested) ?? publicTracks[0];
   const { academy: m, common, course: courseMessages } = getMessages(locale);
   const language = isLocale(locale) ? locale : defaultLocale;
+  const trackCopy = m.tracks.byId[activeTrack.id as keyof typeof m.tracks.byId];
+  const activeDomains = resolveTrackDomains(activeTrack);
+
   // Every catalog course appears under its discipline (FIX-25): a new
   // course is listed here by registering it, with no page edit.
-  const catalog = courses.map((course) => ({
+  const allCatalog = courses.map((course) => ({
     id: course.id,
     discipline: course.discipline,
+    tracks: course.tracks,
     reviewStatus: course.reviewStatus,
     hasSyllabus: Boolean(course.syllabus),
     title: localize<string>(course.title, language),
   }));
-  const firstCourse = catalog[0];
+  const firstCourse = allCatalog[0];
+  const catalog = allCatalog.filter((course) => courseMatchesTrack(course, activeTrack));
 
-  const disciplineName = (number: string) =>
-    number.startsWith("C")
-      ? m.mandarinDisciplines[number as keyof typeof m.mandarinDisciplines]
-      : m.disciplines[number as keyof typeof m.disciplines];
-  const disciplineRow = (number: string) => {
-    const offered = catalog.filter((course) => course.discipline === number);
+  const disciplineName = (code: string) =>
+    m.disciplines[code as keyof typeof m.disciplines] ?? code;
+  const disciplineRow = (code: string) => {
+    const offered = catalog.filter((course) => course.discipline === code);
     return (
-      <li key={number} className={offered.length > 0 ? styles.row : `${styles.row} ${styles.rowQuiet}`}>
-        <span className={styles.number}>{number}</span>
-        <span className={styles.name}>{disciplineName(number)}</span>
+      <li key={code} className={offered.length > 0 ? styles.row : `${styles.row} ${styles.rowQuiet}`}>
+        <span className={styles.number}>{code}</span>
+        <span className={styles.name}>{disciplineName(code)}</span>
         {offered.length === 0 && (
           <span className={styles.status}>
             <StatusTag>{common.status.comingSoon}</StatusTag>
@@ -79,7 +84,7 @@ export default async function AcademyPage({
     <div className="page">
       <div className={styles.opening}>
         <PageIntro title={m.title} intro={m.intro} />
-        <p>{track === "mandarin" ? m.tracks.mandarinStatus : m.courseStatus}</p>
+        <p>{trackCopy.status}</p>
         <p className="action-row">
           <Link className="btn-primary" href={syllabusHref(locale, FLAGSHIP_COURSE_ID)}>
             {m.firstCourse.syllabusLink}
@@ -89,38 +94,62 @@ export default async function AcademyPage({
             {m.firstCourse.startLink}
           </Link>
         </p>
+        <section className={styles.tiers} aria-labelledby="academy-tiers-heading">
+          <h2 id="academy-tiers-heading" className={styles.tiersHeading}>{m.layers.heading}</h2>
+          <dl className={styles.tierList}>
+            <div className={styles.tierItem}>
+              <dt>{m.layers.universal.title}</dt>
+              <dd>{m.layers.universal.summary}</dd>
+            </div>
+            <div className={styles.tierItem}>
+              <dt>{m.layers.cluster.title}</dt>
+              <dd>{m.layers.cluster.summary}</dd>
+            </div>
+            <div className={styles.tierItem}>
+              <dt>{m.layers.subject.title}</dt>
+              <dd>{m.layers.subject.summary}</dd>
+            </div>
+          </dl>
+        </section>
         <nav className={styles.tracks} aria-label={m.tracks.label}>
           <span>{m.tracks.label}</span>
-          {tracks.map((value) => (
-            <Link
-              key={value}
-              href={value === "english" ? `/${locale}/academy` : `/${locale}/academy?track=${value}`}
-              aria-current={track === value ? "page" : undefined}
-              className={track === value ? styles.trackCurrent : styles.track}
-            >
-              {m.tracks[value]}
-            </Link>
-          ))}
+          {publicTracks.map((item) => {
+            const itemCopy = m.tracks.byId[item.id as keyof typeof m.tracks.byId];
+            return (
+              <Link
+                key={item.id}
+                href={item.id === publicTracks[0].id ? `/${locale}/academy` : `/${locale}/academy?track=${item.id}`}
+                aria-current={activeTrack.id === item.id ? "page" : undefined}
+                className={activeTrack.id === item.id ? styles.trackCurrent : styles.track}
+              >
+                {itemCopy.label}
+              </Link>
+            );
+          })}
         </nav>
-        <p>{track === "mandarin" ? m.tracks.mandarinIntro : m.tracks.englishIntro}</p>
+        <p>{trackCopy.intro}</p>
       </div>
 
       <div className={styles.contents}>
-        {(track === "english" ? domains : mandarinDomains).map(({ key, numeral, disciplines }) => (
-          <section key={key} className={`${styles.domain}`} aria-labelledby={`domain-${key}`}>
-            <div className={styles.heading}>
-              <span className={styles.numeral} aria-hidden="true">
-                {numeral}
-              </span>
-              <div>
-                <h2 id={`domain-${key}`}>{m.domains[key]}</h2>
+        {activeDomains.map(({ key, numeral, disciplines }) => {
+          const domainTitle =
+            key === "specialization" ? trackCopy.specializationDomain : m.domains[key];
+          return (
+            <section key={key} className={`${styles.domain}`} aria-labelledby={`domain-${key}`}>
+              <div className={styles.heading}>
+                <span className={styles.numeral} aria-hidden="true">
+                  {numeral}
+                </span>
+                <div>
+                  <h2 id={`domain-${key}`}>{domainTitle}</h2>
+                </div>
               </div>
-            </div>
-            <ol className={styles.list}>
-              {disciplines.map((number) => disciplineRow(number))}
-            </ol>
-          </section>
-        ))}
+              <ol className={styles.list}>
+                {disciplines.map((code) => disciplineRow(code))}
+              </ol>
+            </section>
+          );
+        })}
       </div>
     </div>
   );

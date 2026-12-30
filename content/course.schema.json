@@ -18,7 +18,17 @@
     },
     "discipline": {
       "type": "string",
-      "pattern": "^(0[1-9]|1[0-9]|2[01])$"
+      "pattern": "^(0[1-9]|1[0-9]|2[01]|C(0[1-9]|1[0-2])|[A-Z]{2,6}-[0-9]{2})$"
+    },
+    "tracks": {
+      "description": "Optional subject track IDs this course targets. Omit when the course applies to every track that includes its discipline.",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9-]*$"
+      }
     },
     "reviewStatus": {
       "enum": [
@@ -718,6 +728,11 @@
             "properties": {
               "id": {
                 "$ref": "#/$defs/id"
+              },
+              "track": {
+                "description": "Optional subject track ID this example illustrates.",
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9-]*$"
               },
               "label": {
                 "$ref": "#/$defs/localized"

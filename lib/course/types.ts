@@ -85,7 +85,7 @@ export type WorksheetBlock<L> = Of<"worksheet", {
   title: L;
   fields: { id: string; label: L; hint?: L }[];
   /** Field id -> text. The first example is the one a new worksheet starts with. */
-  examples?: { id: string; label: L; values: Record<string, L> }[];
+  examples?: { id: string; track?: string; label: L; values: Record<string, L> }[];
 }>;
 
 /** Defined for later tickets; the player cannot show these yet. */
@@ -204,6 +204,7 @@ export type Syllabus<L> = {
 export type Course<L = Localized> = {
   id: string;
   discipline: string;
+  tracks?: string[];
   reviewStatus: ReviewStatus;
   title: L;
   intro: L;
