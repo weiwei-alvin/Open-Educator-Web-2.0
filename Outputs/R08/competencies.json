@@ -1,10 +1,3866 @@
 {
-  "schema_version": "OEW-R08-v1.0",
+  "schema_version": "OEW-R08-v1.1-COMP001-Mapped",
   "generated_date": "2026-12-30",
-  "fine_78_competencies_table_status": "MISSING_NOT_ATTACHED",
-  "fine_78_codes_policy": "正式 78 項五級能力原表未附於輸入包及 repo（詳見 tickets/13-competency-mapping.md）；所有細碼一律保留 null，絕不編造、不宣稱已完成正式能力覆蓋或認證。",
-  "provisional_domains_status": "provisional",
-  "domains": [
+  "fine_78_competencies_table_status": "VERIFIED_FROM_COMP001_V02_NEEDS_REVIEW",
+  "comp001_framework_metadata": {
+    "source_id": "R08-S025",
+    "level_model_source_id": "R08-S026",
+    "source_url": "https://github.com/weiwei-alvin/Open-Educator-Web/blob/main/research/competency/COMP-001/Teacher-Competency-Framework.md",
+    "level_model_url": "https://github.com/weiwei-alvin/Open-Educator-Web/blob/main/research/competency/COMP-002/Competency-Level-Model.md",
+    "version": "v0.2-needs-review (2026-12-12)",
+    "upstream_gate_status": "NEEDS_REVIEW (INT-007 Phase 2 gate 未 PASS；不得宣稱已定版或等同官方資格)",
+    "total_cd_domains": 12,
+    "total_competencies": 78,
+    "status_breakdown": {
+      "provisional": 74,
+      "needs-review": 4
+    },
+    "needs_review_ids": [
+      "OEW-C-0023",
+      "OEW-C-0045",
+      "OEW-C-0049",
+      "OEW-C-0063"
+    ],
+    "conditional_source_only_warning_id": "OEW-C-0048",
+    "l5_compliance_alt_ids": [
+      "OEW-C-0015",
+      "OEW-C-0060",
+      "OEW-C-0069",
+      "OEW-C-0075",
+      "OEW-C-0076"
+    ],
+    "non_ranking_policy": "不排名、不計算單一總分、不作官方教師認證；等級不得作為硬性擋修門檻。",
+    "comp002_five_levels": [
+      "L1 知識理解",
+      "L2 引導式應用",
+      "L3 獨立實踐",
+      "L4 專業判斷與適應",
+      "L5 創新研究與引領（法規邊界項改用 L5-compliance-alt）"
+    ]
+  },
+  "cd_domains": [
+    {
+      "cd_domain_code": "CD01",
+      "cd_domain_full": "CD01 教育目的、公平與倫理",
+      "item_count": 6,
+      "competency_ids": [
+        "OEW-C-0001",
+        "OEW-C-0002",
+        "OEW-C-0003",
+        "OEW-C-0004",
+        "OEW-C-0005",
+        "OEW-C-0006"
+      ],
+      "needs_review_item_ids": [],
+      "total_unique_courses_covered": 17,
+      "covered_course_ids": [
+        "OEW-01-01",
+        "OEW-01-02",
+        "OEW-01-03",
+        "OEW-03-04",
+        "OEW-04-01",
+        "OEW-04-02",
+        "OEW-04-03",
+        "OEW-07-03",
+        "OEW-08-09",
+        "OEW-14-03",
+        "OEW-16-01",
+        "OEW-19-01",
+        "OEW-19-03",
+        "OEW-21-01",
+        "OEW-C08-01",
+        "OEW-C08-02",
+        "OEW-C12-02"
+      ],
+      "tier_4_supervised_course_ids": [
+        "OEW-14-03",
+        "OEW-C12-02"
+      ]
+    },
+    {
+      "cd_domain_code": "CD02",
+      "cd_domain_full": "CD02 學習者理解、動機與學習科學",
+      "item_count": 9,
+      "competency_ids": [
+        "OEW-C-0007",
+        "OEW-C-0008",
+        "OEW-C-0009",
+        "OEW-C-0010",
+        "OEW-C-0011",
+        "OEW-C-0012",
+        "OEW-C-0013",
+        "OEW-C-0014",
+        "OEW-C-0015"
+      ],
+      "needs_review_item_ids": [],
+      "total_unique_courses_covered": 23,
+      "covered_course_ids": [
+        "OEW-02-01",
+        "OEW-02-02",
+        "OEW-02-03",
+        "OEW-03-01",
+        "OEW-03-02",
+        "OEW-03-03",
+        "OEW-03-04",
+        "OEW-06-03",
+        "OEW-06-04",
+        "OEW-08-02",
+        "OEW-08-04",
+        "OEW-08-05",
+        "OEW-12-02",
+        "OEW-12-03",
+        "OEW-13-02",
+        "OEW-16-01",
+        "OEW-17-02",
+        "OEW-19-01",
+        "OEW-C03-01",
+        "OEW-C03-02",
+        "OEW-C05-03",
+        "OEW-C06-03",
+        "OEW-C12-01"
+      ],
+      "tier_4_supervised_course_ids": [
+        "OEW-12-03"
+      ]
+    },
+    {
+      "cd_domain_code": "CD03",
+      "cd_domain_full": "CD03 語言知識與語言習得",
+      "item_count": 9,
+      "competency_ids": [
+        "OEW-C-0016",
+        "OEW-C-0017",
+        "OEW-C-0018",
+        "OEW-C-0019",
+        "OEW-C-0020",
+        "OEW-C-0021",
+        "OEW-C-0022",
+        "OEW-C-0023",
+        "OEW-C-0024"
+      ],
+      "needs_review_item_ids": [
+        "OEW-C-0023"
+      ],
+      "total_unique_courses_covered": 39,
+      "covered_course_ids": [
+        "OEW-05-01",
+        "OEW-05-02",
+        "OEW-05-03",
+        "OEW-05-04",
+        "OEW-05-05",
+        "OEW-05-06",
+        "OEW-06-01",
+        "OEW-06-02",
+        "OEW-06-03",
+        "OEW-06-04",
+        "OEW-07-02",
+        "OEW-07-03",
+        "OEW-08-01",
+        "OEW-08-02",
+        "OEW-08-03",
+        "OEW-08-04",
+        "OEW-08-06",
+        "OEW-08-09",
+        "OEW-09-01",
+        "OEW-17-03",
+        "OEW-C01-01",
+        "OEW-C01-02",
+        "OEW-C01-03",
+        "OEW-C01-04",
+        "OEW-C02-01",
+        "OEW-C02-02",
+        "OEW-C02-03",
+        "OEW-C03-01",
+        "OEW-C03-03",
+        "OEW-C04-01",
+        "OEW-C04-02",
+        "OEW-C04-03",
+        "OEW-C05-01",
+        "OEW-C05-02",
+        "OEW-C05-03",
+        "OEW-C06-01",
+        "OEW-C06-04",
+        "OEW-C07-01",
+        "OEW-C08-01"
+      ],
+      "tier_4_supervised_course_ids": [
+        "OEW-08-01",
+        "OEW-08-06",
+        "OEW-C02-02",
+        "OEW-C02-03",
+        "OEW-C04-02",
+        "OEW-C04-03",
+        "OEW-C06-01",
+        "OEW-C07-01"
+      ]
+    },
+    {
+      "cd_domain_code": "CD04",
+      "cd_domain_full": "CD04 課堂語言與互動",
+      "item_count": 4,
+      "competency_ids": [
+        "OEW-C-0025",
+        "OEW-C-0026",
+        "OEW-C-0027",
+        "OEW-C-0028"
+      ],
+      "needs_review_item_ids": [],
+      "total_unique_courses_covered": 15,
+      "covered_course_ids": [
+        "OEW-06-02",
+        "OEW-08-06",
+        "OEW-08-07",
+        "OEW-09-01",
+        "OEW-09-02",
+        "OEW-09-03",
+        "OEW-09-04",
+        "OEW-12-02",
+        "OEW-C02-02",
+        "OEW-C02-03",
+        "OEW-C04-03",
+        "OEW-C06-02",
+        "OEW-C07-01",
+        "OEW-C07-02",
+        "OEW-C07-03"
+      ],
+      "tier_4_supervised_course_ids": [
+        "OEW-08-06",
+        "OEW-09-02",
+        "OEW-09-04",
+        "OEW-C02-02",
+        "OEW-C02-03",
+        "OEW-C04-03",
+        "OEW-C06-02",
+        "OEW-C07-01",
+        "OEW-C07-02",
+        "OEW-C07-03"
+      ]
+    },
+    {
+      "cd_domain_code": "CD05",
+      "cd_domain_full": "CD05 語言教學法與技能教學",
+      "item_count": 9,
+      "competency_ids": [
+        "OEW-C-0029",
+        "OEW-C-0030",
+        "OEW-C-0031",
+        "OEW-C-0032",
+        "OEW-C-0033",
+        "OEW-C-0034",
+        "OEW-C-0035",
+        "OEW-C-0036",
+        "OEW-C-0037"
+      ],
+      "needs_review_item_ids": [],
+      "total_unique_courses_covered": 35,
+      "covered_course_ids": [
+        "OEW-05-05",
+        "OEW-07-01",
+        "OEW-07-02",
+        "OEW-07-03",
+        "OEW-07-04",
+        "OEW-08-01",
+        "OEW-08-02",
+        "OEW-08-03",
+        "OEW-08-04",
+        "OEW-08-05",
+        "OEW-08-06",
+        "OEW-08-07",
+        "OEW-08-08",
+        "OEW-08-09",
+        "OEW-17-03",
+        "OEW-C02-01",
+        "OEW-C02-02",
+        "OEW-C02-03",
+        "OEW-C03-01",
+        "OEW-C03-02",
+        "OEW-C03-03",
+        "OEW-C04-01",
+        "OEW-C04-02",
+        "OEW-C04-03",
+        "OEW-C05-01",
+        "OEW-C05-02",
+        "OEW-C05-03",
+        "OEW-C06-01",
+        "OEW-C06-02",
+        "OEW-C06-03",
+        "OEW-C06-04",
+        "OEW-C06-05",
+        "OEW-C07-02",
+        "OEW-C08-01",
+        "OEW-C08-02"
+      ],
+      "tier_4_supervised_course_ids": [
+        "OEW-07-04",
+        "OEW-08-01",
+        "OEW-08-06",
+        "OEW-08-08",
+        "OEW-C02-02",
+        "OEW-C02-03",
+        "OEW-C04-02",
+        "OEW-C04-03",
+        "OEW-C06-01",
+        "OEW-C06-02",
+        "OEW-C06-05",
+        "OEW-C07-02"
+      ]
+    },
+    {
+      "cd_domain_code": "CD06",
+      "cd_domain_full": "CD06 課程與教學設計",
+      "item_count": 7,
+      "competency_ids": [
+        "OEW-C-0038",
+        "OEW-C-0039",
+        "OEW-C-0040",
+        "OEW-C-0041",
+        "OEW-C-0042",
+        "OEW-C-0043",
+        "OEW-C-0044"
+      ],
+      "needs_review_item_ids": [],
+      "total_unique_courses_covered": 16,
+      "covered_course_ids": [
+        "MOD-C01",
+        "OEW-01-02",
+        "OEW-03-01",
+        "OEW-11-02",
+        "OEW-11-03",
+        "OEW-12-01",
+        "OEW-12-02",
+        "OEW-12-03",
+        "OEW-12-04",
+        "OEW-14-01",
+        "OEW-15-01",
+        "OEW-18-02",
+        "OEW-18-03",
+        "OEW-C06-05",
+        "OEW-C09-03",
+        "OEW-C12-03"
+      ],
+      "tier_4_supervised_course_ids": [
+        "OEW-12-03",
+        "OEW-12-04",
+        "OEW-14-01",
+        "OEW-18-03",
+        "OEW-C06-05",
+        "OEW-C12-03"
+      ]
+    },
+    {
+      "cd_domain_code": "CD07",
+      "cd_domain_full": "CD07 教材與資源",
+      "item_count": 4,
+      "competency_ids": [
+        "OEW-C-0045",
+        "OEW-C-0046",
+        "OEW-C-0047",
+        "OEW-C-0048"
+      ],
+      "needs_review_item_ids": [
+        "OEW-C-0045"
+      ],
+      "total_unique_courses_covered": 11,
+      "covered_course_ids": [
+        "OEW-05-06",
+        "OEW-13-01",
+        "OEW-13-02",
+        "OEW-13-03",
+        "OEW-13-04",
+        "OEW-20-02",
+        "OEW-C05-01",
+        "OEW-C08-02",
+        "OEW-C09-01",
+        "OEW-C09-02",
+        "OEW-C09-03"
+      ],
+      "tier_4_supervised_course_ids": []
+    },
+    {
+      "cd_domain_code": "CD08",
+      "cd_domain_full": "CD08 評量、測驗與回饋",
+      "item_count": 7,
+      "competency_ids": [
+        "OEW-C-0049",
+        "OEW-C-0050",
+        "OEW-C-0051",
+        "OEW-C-0052",
+        "OEW-C-0053",
+        "OEW-C-0054",
+        "OEW-C-0055"
+      ],
+      "needs_review_item_ids": [
+        "OEW-C-0049"
+      ],
+      "total_unique_courses_covered": 17,
+      "covered_course_ids": [
+        "MOD-C01",
+        "OEW-08-07",
+        "OEW-08-08",
+        "OEW-10-01",
+        "OEW-10-02",
+        "OEW-10-03",
+        "OEW-10-04",
+        "OEW-12-04",
+        "OEW-14-01",
+        "OEW-14-02",
+        "OEW-14-03",
+        "OEW-15-03",
+        "OEW-19-03",
+        "OEW-21-01",
+        "OEW-C06-04",
+        "OEW-C10-01",
+        "OEW-C10-02"
+      ],
+      "tier_4_supervised_course_ids": [
+        "OEW-08-08",
+        "OEW-10-03",
+        "OEW-12-04",
+        "OEW-14-01",
+        "OEW-14-03",
+        "OEW-C10-02"
+      ]
+    },
+    {
+      "cd_domain_code": "CD09",
+      "cd_domain_full": "CD09 課室經營與參與",
+      "item_count": 5,
+      "competency_ids": [
+        "OEW-C-0056",
+        "OEW-C-0057",
+        "OEW-C-0058",
+        "OEW-C-0059",
+        "OEW-C-0060"
+      ],
+      "needs_review_item_ids": [],
+      "total_unique_courses_covered": 11,
+      "covered_course_ids": [
+        "OEW-02-02",
+        "OEW-09-03",
+        "OEW-15-02",
+        "OEW-16-01",
+        "OEW-16-02",
+        "OEW-16-03",
+        "OEW-17-02",
+        "OEW-20-01",
+        "OEW-C11-01",
+        "OEW-C12-01",
+        "OEW-C12-02"
+      ],
+      "tier_4_supervised_course_ids": [
+        "OEW-15-02",
+        "OEW-C11-01",
+        "OEW-C12-02"
+      ]
+    },
+    {
+      "cd_domain_code": "CD10",
+      "cd_domain_full": "CD10 差異化、融合與無障礙",
+      "item_count": 4,
+      "competency_ids": [
+        "OEW-C-0061",
+        "OEW-C-0062",
+        "OEW-C-0063",
+        "OEW-C-0064"
+      ],
+      "needs_review_item_ids": [
+        "OEW-C-0063"
+      ],
+      "total_unique_courses_covered": 8,
+      "covered_course_ids": [
+        "OEW-13-04",
+        "OEW-17-01",
+        "OEW-17-02",
+        "OEW-17-03",
+        "OEW-C03-02",
+        "OEW-C12-01",
+        "OEW-C12-02",
+        "OEW-C12-03"
+      ],
+      "tier_4_supervised_course_ids": [
+        "OEW-C12-02",
+        "OEW-C12-03"
+      ]
+    },
+    {
+      "cd_domain_code": "CD11",
+      "cd_domain_full": "CD11 數位教育與人工智慧",
+      "item_count": 5,
+      "competency_ids": [
+        "OEW-C-0065",
+        "OEW-C-0066",
+        "OEW-C-0067",
+        "OEW-C-0068",
+        "OEW-C-0069"
+      ],
+      "needs_review_item_ids": [],
+      "total_unique_courses_covered": 11,
+      "covered_course_ids": [
+        "OEW-04-02",
+        "OEW-13-04",
+        "OEW-15-01",
+        "OEW-15-02",
+        "OEW-15-03",
+        "OEW-16-03",
+        "OEW-20-02",
+        "OEW-C03-03",
+        "OEW-C11-01",
+        "OEW-C11-02",
+        "OEW-C11-03"
+      ],
+      "tier_4_supervised_course_ids": [
+        "OEW-15-02",
+        "OEW-C11-01",
+        "OEW-C11-03"
+      ]
+    },
+    {
+      "cd_domain_code": "CD12",
+      "cd_domain_full": "CD12 專業實踐、研究、法規與福祉",
+      "item_count": 9,
+      "competency_ids": [
+        "OEW-C-0070",
+        "OEW-C-0071",
+        "OEW-C-0072",
+        "OEW-C-0073",
+        "OEW-C-0074",
+        "OEW-C-0075",
+        "OEW-C-0076",
+        "OEW-C-0077",
+        "OEW-C-0078"
+      ],
+      "needs_review_item_ids": [],
+      "total_unique_courses_covered": 24,
+      "covered_course_ids": [
+        "OEW-04-02",
+        "OEW-09-04",
+        "OEW-13-03",
+        "OEW-17-02",
+        "OEW-18-01",
+        "OEW-18-02",
+        "OEW-18-03",
+        "OEW-18-04",
+        "OEW-19-01",
+        "OEW-19-02",
+        "OEW-19-03",
+        "OEW-19-04",
+        "OEW-20-01",
+        "OEW-20-02",
+        "OEW-20-03",
+        "OEW-21-01",
+        "OEW-21-02",
+        "OEW-21-03",
+        "OEW-C06-05",
+        "OEW-C07-03",
+        "OEW-C09-01",
+        "OEW-C09-02",
+        "OEW-C11-02",
+        "OEW-C12-03"
+      ],
+      "tier_4_supervised_course_ids": [
+        "OEW-09-04",
+        "OEW-18-03",
+        "OEW-18-04",
+        "OEW-C06-05",
+        "OEW-C07-03",
+        "OEW-C12-03"
+      ]
+    }
+  ],
+  "items_78": [
+    {
+      "competency_id": "OEW-C-0001",
+      "cd_domain_code": "CD01",
+      "cd_domain_full": "CD01 教育目的、公平與倫理",
+      "scope_type": "通用",
+      "label": "辨識教育目的與制度脈絡",
+      "observable_performance": "以資格化／社會化／主體化分析課程或政策文件，指出比重、缺席者與自身目的排序及代價",
+      "comp001_status": "provisional",
+      "comp001_status_note": "繼承警示：concept_ids 含 INT-002 無主責模組合成概念 OEW-K-0040（教育三功能），與成分概念 OEW-K-0001／0003 同列有冗餘；待 INT-002／INT-005 修補決議後同步檢視去冗（保留上位概念或改階層引用），本輪不刪改概念以免未經上游裁決",
+      "comp001_subject_ids": [
+        "OEW-R-01",
+        "OEW-R-04"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-01-01",
+        "OEW-01-03",
+        "OEW-04-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-01-02",
+        "OEW-04-01"
+      ],
+      "total_unique_courses_covered": 5,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-01-01",
+        "OEW-01-02",
+        "OEW-01-03",
+        "OEW-04-01",
+        "OEW-04-03"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-01-01",
+        "OEW-01-02",
+        "OEW-01-03",
+        "OEW-04-01",
+        "OEW-04-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0002",
+      "cd_domain_code": "CD01",
+      "cd_domain_full": "CD01 教育目的、公平與倫理",
+      "scope_type": "通用",
+      "label": "明示隱含規則並設計公平參與",
+      "observable_performance": "在教案列出隱含前提（詞彙、求助方式、格式、科技需求）並提供明示教學或替代路徑；參與機會可監測且分配均等",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-01"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-01-01",
+        "OEW-01-02"
+      ],
+      "secondary_course_ids": [
+        "OEW-01-03",
+        "OEW-16-01",
+        "OEW-C08-02"
+      ],
+      "total_unique_courses_covered": 5,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-01-01",
+        "OEW-01-02",
+        "OEW-01-03",
+        "OEW-16-01"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-01-01",
+        "OEW-01-02",
+        "OEW-01-03",
+        "OEW-16-01",
+        "OEW-C08-02"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0003",
+      "cd_domain_code": "CD01",
+      "cd_domain_full": "CD01 教育目的、公平與倫理",
+      "scope_type": "通用",
+      "label": "運用學習者知識資金與文化資源",
+      "observable_performance": "以尊重方式盤點學習者家庭／工作／社區經驗，轉化為課程例子或任務，不含可識別個資",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-01"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-C08-01",
+        "OEW-C08-02"
+      ],
+      "secondary_course_ids": [
+        "OEW-01-01",
+        "OEW-03-04",
+        "OEW-07-03",
+        "OEW-08-09",
+        "OEW-C12-02"
+      ],
+      "total_unique_courses_covered": 7,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-C12-02"
+      ],
+      "english_track_course_ids": [
+        "OEW-01-01",
+        "OEW-03-04",
+        "OEW-07-03",
+        "OEW-08-09"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-01-01",
+        "OEW-03-04",
+        "OEW-07-03",
+        "OEW-C08-01",
+        "OEW-C08-02",
+        "OEW-C12-02"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0004",
+      "cd_domain_code": "CD01",
+      "cd_domain_full": "CD01 教育目的、公平與倫理",
+      "scope_type": "通用",
+      "label": "判讀分布、不均機制與證據強度",
+      "observable_performance": "判讀成就資料時同時報告平均、分布、群體差距與不確定性，不把相關說成因果",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-01"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-01-02"
+      ],
+      "secondary_course_ids": [
+        "OEW-01-01",
+        "OEW-14-03",
+        "OEW-19-01",
+        "OEW-19-03"
+      ],
+      "total_unique_courses_covered": 5,
+      "highest_target_comp002_level": "L5 創新研究與引領",
+      "tier_4_supervised_course_ids": [
+        "OEW-14-03"
+      ],
+      "english_track_course_ids": [
+        "OEW-01-01",
+        "OEW-01-02",
+        "OEW-14-03",
+        "OEW-19-01",
+        "OEW-19-03"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-01-01",
+        "OEW-01-02",
+        "OEW-14-03",
+        "OEW-19-01",
+        "OEW-19-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0005",
+      "cd_domain_code": "CD01",
+      "cd_domain_full": "CD01 教育目的、公平與倫理",
+      "scope_type": "通用",
+      "label": "處理倫理兩難並辯護專業抉擇",
+      "observable_performance": "列出利害關係人、衝突原則、替代方案與最小傷害選擇；面對質疑提出理由、證據、監測指標與修正條件",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-04",
+        "OEW-R-01"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-04-01",
+        "OEW-04-02",
+        "OEW-04-03"
+      ],
+      "secondary_course_ids": [],
+      "total_unique_courses_covered": 3,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-04-01",
+        "OEW-04-02",
+        "OEW-04-03"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-04-01",
+        "OEW-04-02",
+        "OEW-04-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0006",
+      "cd_domain_code": "CD01",
+      "cd_domain_full": "CD01 教育目的、公平與倫理",
+      "scope_type": "通用",
+      "label": "設計權威邊界與公平分配",
+      "observable_performance": "事前公開評分規準、溝通管道與利益衝突揭露；分配以門檻與最不利者原則說明，調整不降低核心標準",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-04"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-04-01"
+      ],
+      "secondary_course_ids": [
+        "OEW-04-02",
+        "OEW-04-03",
+        "OEW-21-01"
+      ],
+      "total_unique_courses_covered": 4,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-04-01",
+        "OEW-04-02",
+        "OEW-04-03",
+        "OEW-21-01"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-04-01",
+        "OEW-04-02",
+        "OEW-04-03",
+        "OEW-21-01"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0007",
+      "cd_domain_code": "CD02",
+      "cd_domain_full": "CD02 學習者理解、動機與學習科學",
+      "scope_type": "通用",
+      "label": "判讀發展、個別差異與學習理論透鏡",
+      "observable_performance": "以先備知識、發展與社會情緒能力描述學習者，提出競爭解釋與對應介入，不以階段或學習風格標籤決定教學",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-02"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-02-01",
+        "OEW-06-04"
+      ],
+      "secondary_course_ids": [
+        "OEW-03-03",
+        "OEW-03-04",
+        "OEW-C12-01"
+      ],
+      "total_unique_courses_covered": 5,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-02-01",
+        "OEW-03-03",
+        "OEW-03-04",
+        "OEW-06-04"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-02-01",
+        "OEW-03-03",
+        "OEW-03-04",
+        "OEW-06-04",
+        "OEW-C12-01"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0008",
+      "cd_domain_code": "CD02",
+      "cd_domain_full": "CD02 學習者理解、動機與學習科學",
+      "scope_type": "通用",
+      "label": "動機分診與自主支持",
+      "observable_performance": "面對低參與提出期望／價值／成本／歸因／關係等競爭假設並以指標驗證；提供有意義選擇、說明理由、訊息性回饋",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-02"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-02-02"
+      ],
+      "secondary_course_ids": [
+        "OEW-02-03",
+        "OEW-06-04"
+      ],
+      "total_unique_courses_covered": 3,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-02-02",
+        "OEW-02-03",
+        "OEW-06-04"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-02-02",
+        "OEW-02-03",
+        "OEW-06-04"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0009",
+      "cd_domain_code": "CD02",
+      "cd_domain_full": "CD02 學習者理解、動機與學習科學",
+      "scope_type": "通用",
+      "label": "設計精熟經驗、校準難度並維護心理安全",
+      "observable_performance": "安排由易到難可獨立完成的小步任務，寫明成功判準與支架淡出；訂定提問／犯錯規範並錯誤正常化",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-02"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-02-02"
+      ],
+      "secondary_course_ids": [
+        "OEW-02-03",
+        "OEW-03-01",
+        "OEW-12-03",
+        "OEW-16-01"
+      ],
+      "total_unique_courses_covered": 5,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-12-03"
+      ],
+      "english_track_course_ids": [
+        "OEW-02-02",
+        "OEW-02-03",
+        "OEW-03-01",
+        "OEW-12-03",
+        "OEW-16-01"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-02-02",
+        "OEW-02-03",
+        "OEW-03-01",
+        "OEW-12-03",
+        "OEW-16-01"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0010",
+      "cd_domain_code": "CD02",
+      "cd_domain_full": "CD02 學習者理解、動機與學習科學",
+      "scope_type": "通用",
+      "label": "教導自我調節策略",
+      "observable_performance": "外顯示範計畫—監控—評估，提供檢核工具並安排學生自我記錄與調整",
+      "comp001_status": "provisional",
+      "comp001_status_note": "繼承警示：concept_ids 含 INT-002 合成概念 OEW-K-0078，與成分概念同列可能冗餘；待 INT-002／INT-005 決議後同步檢視，本輪不刪改",
+      "comp001_subject_ids": [
+        "OEW-R-02",
+        "OEW-R-03"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-02-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-08-04"
+      ],
+      "total_unique_courses_covered": 2,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-02-03",
+        "OEW-08-04"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-02-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0011",
+      "cd_domain_code": "CD02",
+      "cd_domain_full": "CD02 學習者理解、動機與學習科學",
+      "scope_type": "通用",
+      "label": "設計負荷管理教學序列",
+      "observable_performance": "依先備知識設計範例→完成題→獨立解題淡出序列，移除分割注意力與冗餘，說明撤除支架時機",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-03",
+        "OEW-R-12"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-03-01"
+      ],
+      "secondary_course_ids": [
+        "OEW-08-05",
+        "OEW-12-02",
+        "OEW-13-02",
+        "OEW-C03-01",
+        "OEW-C06-03"
+      ],
+      "total_unique_courses_covered": 6,
+      "highest_target_comp002_level": "L3 獨立實踐",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-03-01",
+        "OEW-08-05",
+        "OEW-12-02",
+        "OEW-13-02"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-03-01",
+        "OEW-12-02",
+        "OEW-13-02",
+        "OEW-C03-01",
+        "OEW-C06-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0012",
+      "cd_domain_code": "CD02",
+      "cd_domain_full": "CD02 學習者理解、動機與學習科學",
+      "scope_type": "通用",
+      "label": "安排提取、間隔與交錯練習",
+      "observable_performance": "依目標保持期安排間隔與低風險提取（含回饋），依材料相似度決定交錯或區塊",
+      "comp001_status": "provisional",
+      "comp001_status_note": "繼承警示：concept_ids 含 INT-002 合成概念 OEW-K-0116（練習安排），與 OEW-K-0092（提取）／0093（分散）／0094（交錯）成分概念同列有冗餘；待 INT-002／INT-005 決議後同步檢視，本輪不刪改",
+      "comp001_subject_ids": [
+        "OEW-R-03"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-03-02",
+        "OEW-C05-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-06-03",
+        "OEW-08-02",
+        "OEW-C03-02"
+      ],
+      "total_unique_courses_covered": 5,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-03-02",
+        "OEW-06-03",
+        "OEW-08-02"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-03-02",
+        "OEW-06-03",
+        "OEW-C03-02",
+        "OEW-C05-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0013",
+      "cd_domain_code": "CD02",
+      "cd_domain_full": "CD02 學習者理解、動機與學習科學",
+      "scope_type": "通用",
+      "label": "設計共同建構協作活動",
+      "observable_performance": "設計具共同任務、個人責任與互相解釋要求的協作活動，並檢核參與層次",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-03"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-03-04"
+      ],
+      "secondary_course_ids": [],
+      "total_unique_courses_covered": 1,
+      "highest_target_comp002_level": "L3 獨立實踐",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-03-04"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-03-04"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0014",
+      "cd_domain_code": "CD02",
+      "cd_domain_full": "CD02 學習者理解、動機與學習科學",
+      "scope_type": "通用",
+      "label": "界定遷移主張並測量保持與遷移",
+      "observable_performance": "以遷移向度具體化主張，區分當下表現、延宕保持與遷移測量並指出限制",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-03"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-03-03",
+        "OEW-C05-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-03-02",
+        "OEW-06-03"
+      ],
+      "total_unique_courses_covered": 4,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-03-02",
+        "OEW-03-03",
+        "OEW-06-03"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-03-02",
+        "OEW-03-03",
+        "OEW-06-03",
+        "OEW-C05-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0015",
+      "cd_domain_code": "CD02",
+      "cd_domain_full": "CD02 學習者理解、動機與學習科學",
+      "scope_type": "通用",
+      "label": "辨識證據邊界、迷思宣稱與轉介時機",
+      "observable_performance": "指出主張證據強度，拒絕學習風格配對與口號式介入；疑似臨床議題轉介而非診斷",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-02",
+        "OEW-R-03"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "conditional-not-applicable-as-innovation (use L5-compliance-alt)",
+      "primary_course_ids": [
+        "OEW-03-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-02-01",
+        "OEW-17-02",
+        "OEW-19-01"
+      ],
+      "total_unique_courses_covered": 4,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-02-01",
+        "OEW-03-03",
+        "OEW-17-02",
+        "OEW-19-01"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-02-01",
+        "OEW-03-03",
+        "OEW-17-02",
+        "OEW-19-01"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0016",
+      "cd_domain_code": "CD03",
+      "cd_domain_full": "CD03 語言知識與語言習得",
+      "scope_type": "語言專精",
+      "label": "說明聲音系統與可理解性判準",
+      "observable_performance": "以最小對立組與核重音例子說明影響理解的特徵與可接受變異，區分 intelligibility／comprehensibility／accent",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-05"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-05-01",
+        "OEW-08-01",
+        "OEW-C01-02",
+        "OEW-C02-01",
+        "OEW-C02-02",
+        "OEW-C02-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-08-04",
+        "OEW-08-06",
+        "OEW-09-01",
+        "OEW-C01-01",
+        "OEW-C06-01",
+        "OEW-C07-01"
+      ],
+      "total_unique_courses_covered": 12,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-08-01",
+        "OEW-08-06",
+        "OEW-C02-02",
+        "OEW-C02-03",
+        "OEW-C06-01",
+        "OEW-C07-01"
+      ],
+      "english_track_course_ids": [
+        "OEW-05-01",
+        "OEW-08-01",
+        "OEW-08-04",
+        "OEW-08-06",
+        "OEW-09-01"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-C01-01",
+        "OEW-C01-02",
+        "OEW-C02-01",
+        "OEW-C02-02",
+        "OEW-C02-03",
+        "OEW-C06-01",
+        "OEW-C07-01"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0017",
+      "cd_domain_code": "CD03",
+      "cd_domain_full": "CD03 語言知識與語言習得",
+      "scope_type": "語言專精",
+      "label": "說明構詞、句法、語意與語用分工",
+      "observable_performance": "拆解派生詞與詞類變化；以同一例句從形式、意義、使用三層分析，說明構式與搭配限制",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-05"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-05-02",
+        "OEW-05-03",
+        "OEW-05-04",
+        "OEW-C01-01",
+        "OEW-C01-02",
+        "OEW-C03-01",
+        "OEW-C05-02"
+      ],
+      "secondary_course_ids": [
+        "OEW-C01-03",
+        "OEW-C01-04",
+        "OEW-C04-01"
+      ],
+      "total_unique_courses_covered": 10,
+      "highest_target_comp002_level": "L3 獨立實踐",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-05-02",
+        "OEW-05-03",
+        "OEW-05-04"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-C01-01",
+        "OEW-C01-02",
+        "OEW-C01-03",
+        "OEW-C01-04",
+        "OEW-C03-01",
+        "OEW-C04-01",
+        "OEW-C05-02"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0018",
+      "cd_domain_code": "CD03",
+      "cd_domain_full": "CD03 語言知識與語言習得",
+      "scope_type": "語言專精",
+      "label": "依目標語域排序教學優先級並查證用法",
+      "observable_performance": "以頻率與語域證據排序結構與詞彙並註明來源；以語料庫／詞典查證典型性並記錄查詢與結論邊界",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-05"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-05-04",
+        "OEW-05-05",
+        "OEW-05-06",
+        "OEW-C01-03",
+        "OEW-C05-01",
+        "OEW-C06-04",
+        "OEW-C07-01",
+        "OEW-C08-01"
+      ],
+      "secondary_course_ids": [
+        "OEW-05-02",
+        "OEW-08-02",
+        "OEW-C01-02",
+        "OEW-C04-01",
+        "OEW-C05-02"
+      ],
+      "total_unique_courses_covered": 13,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-C07-01"
+      ],
+      "english_track_course_ids": [
+        "OEW-05-02",
+        "OEW-05-04",
+        "OEW-05-05",
+        "OEW-05-06",
+        "OEW-08-02"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-C01-02",
+        "OEW-C01-03",
+        "OEW-C04-01",
+        "OEW-C05-01",
+        "OEW-C05-02",
+        "OEW-C06-04",
+        "OEW-C07-01",
+        "OEW-C08-01"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0019",
+      "cd_domain_code": "CD03",
+      "cd_domain_full": "CD03 語言知識與語言習得",
+      "scope_type": "語言專精",
+      "label": "設計形式—意義—使用整合練習",
+      "observable_performance": "練習同時要求形式正確、意義適切與情境得體，含搭配與請求梯度等任務",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-05"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-05-03",
+        "OEW-08-02",
+        "OEW-08-03",
+        "OEW-C04-01",
+        "OEW-C05-02"
+      ],
+      "secondary_course_ids": [
+        "OEW-05-04",
+        "OEW-05-06",
+        "OEW-07-02",
+        "OEW-C01-03",
+        "OEW-C05-03"
+      ],
+      "total_unique_courses_covered": 10,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-05-03",
+        "OEW-05-04",
+        "OEW-05-06",
+        "OEW-07-02",
+        "OEW-08-02",
+        "OEW-08-03"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-07-02",
+        "OEW-C01-03",
+        "OEW-C04-01",
+        "OEW-C05-02",
+        "OEW-C05-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0020",
+      "cd_domain_code": "CD03",
+      "cd_domain_full": "CD03 語言知識與語言習得",
+      "scope_type": "語言專精",
+      "label": "分析學習者錯誤並區分評判準",
+      "observable_performance": "將錯誤分為形式／意義／使用／可接受變體，評估嚴重度與成因假設；批改明示考試、語域或 ELF 判準",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-05",
+        "OEW-R-08"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-05-05",
+        "OEW-06-01",
+        "OEW-C01-04",
+        "OEW-C02-03",
+        "OEW-C04-02"
+      ],
+      "secondary_course_ids": [
+        "OEW-05-01",
+        "OEW-05-03",
+        "OEW-08-01",
+        "OEW-08-09",
+        "OEW-C03-03",
+        "OEW-C04-03"
+      ],
+      "total_unique_courses_covered": 11,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-08-01",
+        "OEW-C02-03",
+        "OEW-C04-02",
+        "OEW-C04-03"
+      ],
+      "english_track_course_ids": [
+        "OEW-05-01",
+        "OEW-05-03",
+        "OEW-05-05",
+        "OEW-06-01",
+        "OEW-08-01",
+        "OEW-08-09"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-06-01",
+        "OEW-C01-04",
+        "OEW-C02-03",
+        "OEW-C03-03",
+        "OEW-C04-02",
+        "OEW-C04-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0021",
+      "cd_domain_code": "CD03",
+      "cd_domain_full": "CD03 語言知識與語言習得",
+      "scope_type": "語言專精",
+      "label": "以中介語與發展證據解釋學習者語言",
+      "observable_performance": "提出跨語言影響、過度類化、迴避、發展階段等競爭假設，以浮現與錯誤型態改變判讀進步",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-06"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-06-01",
+        "OEW-06-04",
+        "OEW-C01-04",
+        "OEW-C04-02"
+      ],
+      "secondary_course_ids": [
+        "OEW-06-02"
+      ],
+      "total_unique_courses_covered": 5,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-C04-02"
+      ],
+      "english_track_course_ids": [
+        "OEW-06-01",
+        "OEW-06-02",
+        "OEW-06-04"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-06-01",
+        "OEW-06-02",
+        "OEW-06-04",
+        "OEW-C01-04",
+        "OEW-C04-02"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0022",
+      "cd_domain_code": "CD03",
+      "cd_domain_full": "CD03 語言知識與語言習得",
+      "scope_type": "語言專精",
+      "label": "區分顯性／隱性知識與測量落差",
+      "observable_performance": "判斷測驗主要測到哪種知識，預測並處理『會解釋但不會用』的落差",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-06"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-06-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-07-02",
+        "OEW-08-03",
+        "OEW-C04-02"
+      ],
+      "total_unique_courses_covered": 4,
+      "highest_target_comp002_level": "L3 獨立實踐",
+      "tier_4_supervised_course_ids": [
+        "OEW-C04-02"
+      ],
+      "english_track_course_ids": [
+        "OEW-06-03",
+        "OEW-07-02",
+        "OEW-08-03"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-06-03",
+        "OEW-07-02",
+        "OEW-C04-02"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0023",
+      "cd_domain_code": "CD03",
+      "cd_domain_full": "CD03 語言知識與語言習得",
+      "scope_type": "語言專精",
+      "label": "調整輸入、輸出、互動比例並促進注意",
+      "observable_performance": "在計畫中標明可理解輸入、被迫輸出、意義協商與低顯著性形式注意活動及其理由",
+      "comp001_status": "needs-review",
+      "comp001_status_note": "needs-review：核心概念（可理解輸入、攝入、被迫輸出等，OEW-K-0203 等鄰近概念以外之核心群）在 INT-007 為 background-only；所列 concept_ids 僅為鄰近背景參考，非核心構念，補證前僅作待驗證設計假設，不得作正式診斷或核心主張",
+      "comp001_subject_ids": [
+        "OEW-R-06"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-06-02"
+      ],
+      "secondary_course_ids": [
+        "OEW-C04-03",
+        "OEW-C06-01"
+      ],
+      "total_unique_courses_covered": 3,
+      "highest_target_comp002_level": "L3 獨立實踐",
+      "tier_4_supervised_course_ids": [
+        "OEW-C04-03",
+        "OEW-C06-01"
+      ],
+      "english_track_course_ids": [
+        "OEW-06-02"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-06-02",
+        "OEW-C04-03",
+        "OEW-C06-01"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0024",
+      "cd_domain_code": "CD03",
+      "cd_domain_full": "CD03 語言知識與語言習得",
+      "scope_type": "語言專精",
+      "label": "以多語整體觀規劃語言庫支持",
+      "observable_performance": "盤點學習者完整語言庫，將母語／家庭語言視為資源，規劃跨語使用與逐步撤除",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-06",
+        "OEW-R-07"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-07-03",
+        "OEW-08-09",
+        "OEW-17-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-06-01",
+        "OEW-06-04",
+        "OEW-C08-01"
+      ],
+      "total_unique_courses_covered": 6,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-06-01",
+        "OEW-06-04",
+        "OEW-07-03",
+        "OEW-08-09",
+        "OEW-17-03"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-06-01",
+        "OEW-06-04",
+        "OEW-07-03",
+        "OEW-17-03",
+        "OEW-C08-01"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0025",
+      "cd_domain_code": "CD04",
+      "cd_domain_full": "CD04 課堂語言與互動",
+      "scope_type": "語言專精",
+      "label": "下達指令、示範、解釋與改述",
+      "observable_performance": "以分步指令、示範、理解檢查、解釋結構與改述使任務可執行，區分一般語言能力與教學專用語言",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-09"
+      ],
+      "comp001_dependencies_non_gating": "soft:OEW-C-0017;non-gating（軟相依，非硬性門檻，設計假設待驗證）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-09-02",
+        "OEW-09-04",
+        "OEW-C07-02"
+      ],
+      "secondary_course_ids": [
+        "OEW-09-03",
+        "OEW-12-02",
+        "OEW-C07-01"
+      ],
+      "total_unique_courses_covered": 6,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-09-02",
+        "OEW-09-04",
+        "OEW-C07-01",
+        "OEW-C07-02"
+      ],
+      "english_track_course_ids": [
+        "OEW-09-02",
+        "OEW-09-03",
+        "OEW-09-04",
+        "OEW-12-02"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-09-02",
+        "OEW-09-03",
+        "OEW-09-04",
+        "OEW-12-02",
+        "OEW-C07-01",
+        "OEW-C07-02"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0026",
+      "cd_domain_code": "CD04",
+      "cd_domain_full": "CD04 課堂語言與互動",
+      "scope_type": "語言專精",
+      "label": "提問、等待與追問",
+      "observable_performance": "依目的選擇展示性／參照性問題，給予等待時間並以追問深化回應",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-09"
+      ],
+      "comp001_dependencies_non_gating": "soft:OEW-C-0017;non-gating（軟相依，非硬性門檻，設計假設待驗證）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-09-03",
+        "OEW-C07-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-09-04"
+      ],
+      "total_unique_courses_covered": 3,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-09-04",
+        "OEW-C07-03"
+      ],
+      "english_track_course_ids": [
+        "OEW-09-03",
+        "OEW-09-04"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-09-03",
+        "OEW-09-04",
+        "OEW-C07-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0027",
+      "cd_domain_code": "CD04",
+      "cd_domain_full": "CD04 課堂語言與互動",
+      "scope_type": "語言專精",
+      "label": "選擇糾錯回饋類型、時機與語言",
+      "observable_performance": "依程度、形式類型與活動目的在重述、提示、顯性糾正、延後回饋間選擇，兼顧面子並給予修正機會",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-09",
+        "OEW-R-06",
+        "OEW-R-07"
+      ],
+      "comp001_dependencies_non_gating": "soft:OEW-C-0020;soft:OEW-C-0025;non-gating（軟相依，非硬性門檻，設計假設待驗證）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-06-02",
+        "OEW-C04-03",
+        "OEW-C07-02"
+      ],
+      "secondary_course_ids": [
+        "OEW-08-06",
+        "OEW-08-07",
+        "OEW-C02-03",
+        "OEW-C06-02"
+      ],
+      "total_unique_courses_covered": 7,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-08-06",
+        "OEW-C02-03",
+        "OEW-C04-03",
+        "OEW-C06-02",
+        "OEW-C07-02"
+      ],
+      "english_track_course_ids": [
+        "OEW-06-02",
+        "OEW-08-06",
+        "OEW-08-07"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-06-02",
+        "OEW-C02-03",
+        "OEW-C04-03",
+        "OEW-C06-02",
+        "OEW-C07-02"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0028",
+      "cd_domain_code": "CD04",
+      "cd_domain_full": "CD04 課堂語言與互動",
+      "scope_type": "情境專屬",
+      "label": "調整語音清晰度、語域與多語使用並自我評估",
+      "observable_performance": "調整重音、停頓、語速與分段，依情境切換語域／語碼；以學生反應為證據評估並改進自身課堂語言",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-09"
+      ],
+      "comp001_dependencies_non_gating": "soft:OEW-C-0017;non-gating（軟相依，非硬性門檻，設計假設待驗證）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-09-01",
+        "OEW-09-04",
+        "OEW-C02-02",
+        "OEW-C07-01",
+        "OEW-C07-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-09-02",
+        "OEW-C06-02",
+        "OEW-C07-02"
+      ],
+      "total_unique_courses_covered": 8,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-09-02",
+        "OEW-09-04",
+        "OEW-C02-02",
+        "OEW-C06-02",
+        "OEW-C07-01",
+        "OEW-C07-02",
+        "OEW-C07-03"
+      ],
+      "english_track_course_ids": [
+        "OEW-09-01",
+        "OEW-09-02",
+        "OEW-09-04"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-09-02",
+        "OEW-09-04",
+        "OEW-C02-02",
+        "OEW-C06-02",
+        "OEW-C07-01",
+        "OEW-C07-02",
+        "OEW-C07-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0029",
+      "cd_domain_code": "CD05",
+      "cd_domain_full": "CD05 語言教學法與技能教學",
+      "scope_type": "語言專精",
+      "label": "辨析教學法假設並依場域組合迭代",
+      "observable_performance": "以取向—設計—程序辨析方法假設，依時數、人數、異質度與評量壓力比較組合並以證據迭代",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-07"
+      ],
+      "comp001_dependencies_non_gating": "soft:OEW-C-0017;non-gating（軟相依，非硬性門檻，設計假設待驗證）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-07-01",
+        "OEW-07-02",
+        "OEW-07-04"
+      ],
+      "secondary_course_ids": [],
+      "total_unique_courses_covered": 3,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-07-04"
+      ],
+      "english_track_course_ids": [
+        "OEW-07-01",
+        "OEW-07-02",
+        "OEW-07-04"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-07-01",
+        "OEW-07-02",
+        "OEW-07-04"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0030",
+      "cd_domain_code": "CD05",
+      "cd_domain_full": "CD05 語言教學法與技能教學",
+      "scope_type": "語言專精",
+      "label": "設計真實溝通互動活動",
+      "observable_performance": "將封閉對話改寫為具資訊差／意見差的活動，確保須理解對方訊息才能完成目標",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-07"
+      ],
+      "comp001_dependencies_non_gating": "soft:OEW-C-0017;non-gating（軟相依，非硬性門檻，設計假設待驗證）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-07-01",
+        "OEW-08-06",
+        "OEW-C06-02"
+      ],
+      "secondary_course_ids": [
+        "OEW-07-04"
+      ],
+      "total_unique_courses_covered": 4,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-07-04",
+        "OEW-08-06",
+        "OEW-C06-02"
+      ],
+      "english_track_course_ids": [
+        "OEW-07-01",
+        "OEW-07-04",
+        "OEW-08-06"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-07-01",
+        "OEW-07-04",
+        "OEW-C06-02"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0031",
+      "cd_domain_code": "CD05",
+      "cd_domain_full": "CD05 語言教學法與技能教學",
+      "scope_type": "情境專屬",
+      "label": "規劃任務型與內容整合教學流程",
+      "observable_performance": "設計三階段任務循環，或在雙語單元並列學科內容目標與語言支持目標並提供鷹架",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-07"
+      ],
+      "comp001_dependencies_non_gating": "soft:OEW-C-0017;non-gating（軟相依，非硬性門檻，設計假設待驗證）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-07-04",
+        "OEW-08-08"
+      ],
+      "secondary_course_ids": [
+        "OEW-07-01"
+      ],
+      "total_unique_courses_covered": 3,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-07-04",
+        "OEW-08-08"
+      ],
+      "english_track_course_ids": [
+        "OEW-07-01",
+        "OEW-07-04",
+        "OEW-08-08"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-07-01",
+        "OEW-07-04"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0032",
+      "cd_domain_code": "CD05",
+      "cd_domain_full": "CD05 語言教學法與技能教學",
+      "scope_type": "語言專精",
+      "label": "在溝通脈絡嵌入形式聚焦",
+      "observable_performance": "設計事前規劃或任務後形式聚焦並銜接第二次溝通任務檢驗遷移",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-07"
+      ],
+      "comp001_dependencies_non_gating": "soft:OEW-C-0017;non-gating（軟相依，非硬性門檻，設計假設待驗證）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-07-02",
+        "OEW-08-03",
+        "OEW-C04-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-07-04",
+        "OEW-C04-02"
+      ],
+      "total_unique_courses_covered": 5,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-07-04",
+        "OEW-C04-02",
+        "OEW-C04-03"
+      ],
+      "english_track_course_ids": [
+        "OEW-07-02",
+        "OEW-07-04",
+        "OEW-08-03"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-07-02",
+        "OEW-07-04",
+        "OEW-C04-02",
+        "OEW-C04-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0033",
+      "cd_domain_code": "CD05",
+      "cd_domain_full": "CD05 語言教學法與技能教學",
+      "scope_type": "語言專精",
+      "label": "運用多模態與跨語資源支持學習",
+      "observable_performance": "明訂何時使用母語／圖像／操作、鷹架功能與撤除時機，維持目標語主要輸入",
+      "comp001_status": "provisional",
+      "comp001_status_note": "繼承警示：concept_ids 含 INT-002 合成概念 OEW-K-0263，與成分概念同列可能冗餘；待 INT-002／INT-005 決議後同步檢視，本輪不刪改",
+      "comp001_subject_ids": [
+        "OEW-R-07"
+      ],
+      "comp001_dependencies_non_gating": "soft:OEW-C-0017;non-gating（軟相依，非硬性門檻，設計假設待驗證）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-07-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-17-03",
+        "OEW-C07-02"
+      ],
+      "total_unique_courses_covered": 3,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-C07-02"
+      ],
+      "english_track_course_ids": [
+        "OEW-07-03",
+        "OEW-17-03"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-07-03",
+        "OEW-17-03",
+        "OEW-C07-02"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0034",
+      "cd_domain_code": "CD05",
+      "cd_domain_full": "CD05 語言教學法與技能教學",
+      "scope_type": "語言專精",
+      "label": "校準程度難度並累積學科教學知識",
+      "observable_performance": "依程度描述校準任務難度，組織、表徵並適應語言成分教學，按主題累積難點知識",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-08"
+      ],
+      "comp001_dependencies_non_gating": "soft:OEW-C-0017;non-gating（軟相依，非硬性門檻，設計假設待驗證）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-08-01",
+        "OEW-08-02",
+        "OEW-C03-01",
+        "OEW-C03-02",
+        "OEW-C03-03",
+        "OEW-C04-01",
+        "OEW-C05-01"
+      ],
+      "secondary_course_ids": [
+        "OEW-08-03",
+        "OEW-08-05",
+        "OEW-C02-01",
+        "OEW-C02-02",
+        "OEW-C02-03",
+        "OEW-C05-02",
+        "OEW-C05-03",
+        "OEW-C06-03"
+      ],
+      "total_unique_courses_covered": 15,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-08-01",
+        "OEW-C02-02",
+        "OEW-C02-03"
+      ],
+      "english_track_course_ids": [
+        "OEW-08-01",
+        "OEW-08-02",
+        "OEW-08-03",
+        "OEW-08-05"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-C02-01",
+        "OEW-C02-02",
+        "OEW-C02-03",
+        "OEW-C03-01",
+        "OEW-C03-02",
+        "OEW-C03-03",
+        "OEW-C04-01",
+        "OEW-C05-01",
+        "OEW-C05-02",
+        "OEW-C05-03",
+        "OEW-C06-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0035",
+      "cd_domain_code": "CD05",
+      "cd_domain_full": "CD05 語言教學法與技能教學",
+      "scope_type": "語言專精",
+      "label": "設計接收技能教學",
+      "observable_performance": "設計聽力／閱讀支援、泛讀與分級選文，依技能選擇策略並串連輸入到產出",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-08"
+      ],
+      "comp001_dependencies_non_gating": "soft:OEW-C-0017;non-gating（軟相依，非硬性門檻，設計假設待驗證）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-08-04",
+        "OEW-08-05",
+        "OEW-C03-02",
+        "OEW-C06-01",
+        "OEW-C06-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-08-08",
+        "OEW-C06-05"
+      ],
+      "total_unique_courses_covered": 7,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-08-08",
+        "OEW-C06-01",
+        "OEW-C06-05"
+      ],
+      "english_track_course_ids": [
+        "OEW-08-04",
+        "OEW-08-05",
+        "OEW-08-08"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-C03-02",
+        "OEW-C06-01",
+        "OEW-C06-03",
+        "OEW-C06-05"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0036",
+      "cd_domain_code": "CD05",
+      "cd_domain_full": "CD05 語言教學法與技能教學",
+      "scope_type": "語言專精",
+      "label": "設計產出技能教學",
+      "observable_performance": "設計口說／寫作任務，管理規劃時間、任務重複、體裁與書面糾正回饋程度",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-08"
+      ],
+      "comp001_dependencies_non_gating": "soft:OEW-C-0017;non-gating（軟相依，非硬性門檻，設計假設待驗證）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-08-06",
+        "OEW-08-07",
+        "OEW-C06-02",
+        "OEW-C06-04"
+      ],
+      "secondary_course_ids": [
+        "OEW-08-08",
+        "OEW-C06-05"
+      ],
+      "total_unique_courses_covered": 6,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-08-06",
+        "OEW-08-08",
+        "OEW-C06-02",
+        "OEW-C06-05"
+      ],
+      "english_track_course_ids": [
+        "OEW-08-06",
+        "OEW-08-07",
+        "OEW-08-08"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-C06-02",
+        "OEW-C06-04",
+        "OEW-C06-05"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0037",
+      "cd_domain_code": "CD05",
+      "cd_domain_full": "CD05 語言教學法與技能教學",
+      "scope_type": "語言專精",
+      "label": "設計整合與跨文化中介任務",
+      "observable_performance": "設計接收—產出—互動—中介整合任務，處理跨文化誤解修復",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-08"
+      ],
+      "comp001_dependencies_non_gating": "soft:OEW-C-0017;non-gating（軟相依，非硬性門檻，設計假設待驗證）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-08-08",
+        "OEW-08-09",
+        "OEW-C06-05",
+        "OEW-C08-02"
+      ],
+      "secondary_course_ids": [
+        "OEW-05-05",
+        "OEW-C08-01"
+      ],
+      "total_unique_courses_covered": 6,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-08-08",
+        "OEW-C06-05"
+      ],
+      "english_track_course_ids": [
+        "OEW-05-05",
+        "OEW-08-08",
+        "OEW-08-09"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-C06-05",
+        "OEW-C08-01",
+        "OEW-C08-02"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0038",
+      "cd_domain_code": "CD06",
+      "cd_domain_full": "CD06 課程與教學設計",
+      "scope_type": "通用",
+      "label": "執行需求情境分析並辨課程層級模式",
+      "observable_performance": "分析利害關係人與情境限制做取捨，區辨課程層級與模式邏輯",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-11",
+        "OEW-R-12"
+      ],
+      "comp001_dependencies_non_gating": "soft:OEW-C-0007;non-gating（軟相依，非硬性門檻，設計假設待驗證）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-11-02"
+      ],
+      "secondary_course_ids": [
+        "MOD-C01",
+        "OEW-01-02",
+        "OEW-11-03"
+      ],
+      "total_unique_courses_covered": 4,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "MOD-C01",
+        "OEW-01-02",
+        "OEW-11-02",
+        "OEW-11-03"
+      ],
+      "mandarin_track_course_ids": [
+        "MOD-C01",
+        "OEW-01-02",
+        "OEW-11-02",
+        "OEW-11-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0039",
+      "cd_domain_code": "CD06",
+      "cd_domain_full": "CD06 課程與教學設計",
+      "scope_type": "通用",
+      "label": "以逆向設計規劃目標、證據與學習經驗",
+      "observable_performance": "說明目標、素養與進程關係，將目標轉譯為可觀察表現並對齊評量證據與學習活動",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-11",
+        "OEW-R-12"
+      ],
+      "comp001_dependencies_non_gating": "soft:OEW-C-0049;soft:OEW-C-0051;non-gating（雙向對齊，軟相依，非硬性門檻，設計假設待驗證）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "MOD-C01",
+        "OEW-C09-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-11-02",
+        "OEW-11-03",
+        "OEW-12-01"
+      ],
+      "total_unique_courses_covered": 5,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "MOD-C01",
+        "OEW-11-02",
+        "OEW-11-03",
+        "OEW-12-01"
+      ],
+      "mandarin_track_course_ids": [
+        "MOD-C01",
+        "OEW-11-02",
+        "OEW-11-03",
+        "OEW-12-01",
+        "OEW-C09-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0040",
+      "cd_domain_code": "CD06",
+      "cd_domain_full": "CD06 課程與教學設計",
+      "scope_type": "通用",
+      "label": "決定範圍序列並製作對齊銜接圖",
+      "observable_performance": "決定內容範圍與序列並明示原則，製作目標—單元—評量對齊圖並判讀銜接缺口",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-11"
+      ],
+      "comp001_dependencies_non_gating": "soft:OEW-C-0007;non-gating（軟相依，非硬性門檻，設計假設待驗證）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-11-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-11-02"
+      ],
+      "total_unique_courses_covered": 2,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-11-02",
+        "OEW-11-03"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-11-02",
+        "OEW-11-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0041",
+      "cd_domain_code": "CD06",
+      "cd_domain_full": "CD06 課程與教學設計",
+      "scope_type": "通用",
+      "label": "分析學習任務與起點瓶頸",
+      "observable_performance": "以任務分析辨識先備依賴、隱性決策與起點瓶頸，估計學習者負荷",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-12"
+      ],
+      "comp001_dependencies_non_gating": "soft:OEW-C-0007;non-gating（軟相依，非硬性門檻，設計假設待驗證）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-12-01"
+      ],
+      "secondary_course_ids": [
+        "OEW-03-01",
+        "OEW-12-03"
+      ],
+      "total_unique_courses_covered": 3,
+      "highest_target_comp002_level": "L3 獨立實踐",
+      "tier_4_supervised_course_ids": [
+        "OEW-12-03"
+      ],
+      "english_track_course_ids": [
+        "OEW-03-01",
+        "OEW-12-01",
+        "OEW-12-03"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-03-01",
+        "OEW-12-01",
+        "OEW-12-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0042",
+      "cd_domain_code": "CD06",
+      "cd_domain_full": "CD06 課程與教學設計",
+      "scope_type": "通用",
+      "label": "設計示範、鷹架與漸隱",
+      "observable_performance": "以認知示範、小步驟引導練習與權變鷹架支持，依證據漸隱",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-12"
+      ],
+      "comp001_dependencies_non_gating": "soft:OEW-C-0007;non-gating（軟相依，非硬性門檻，設計假設待驗證）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-12-02",
+        "OEW-12-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-12-04"
+      ],
+      "total_unique_courses_covered": 3,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-12-03",
+        "OEW-12-04"
+      ],
+      "english_track_course_ids": [
+        "OEW-12-02",
+        "OEW-12-03",
+        "OEW-12-04"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-12-02",
+        "OEW-12-03",
+        "OEW-12-04"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0043",
+      "cd_domain_code": "CD06",
+      "cd_domain_full": "CD06 課程與教學設計",
+      "scope_type": "通用",
+      "label": "選用教學模式並守護活動順序與認知需求",
+      "observable_performance": "依脈絡選用／整合設計模式，安排活動順序避免認知需求降階與熱鬧取代深度參與",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-12"
+      ],
+      "comp001_dependencies_non_gating": "soft:OEW-C-0007;non-gating（軟相依，非硬性門檻，設計假設待驗證）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-12-01",
+        "OEW-12-04"
+      ],
+      "secondary_course_ids": [
+        "OEW-15-01",
+        "OEW-18-02"
+      ],
+      "total_unique_courses_covered": 4,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-12-04"
+      ],
+      "english_track_course_ids": [
+        "OEW-12-01",
+        "OEW-12-04",
+        "OEW-15-01",
+        "OEW-18-02"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-12-01",
+        "OEW-12-04",
+        "OEW-15-01",
+        "OEW-18-02"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0044",
+      "cd_domain_code": "CD06",
+      "cd_domain_full": "CD06 課程與教學設計",
+      "scope_type": "通用",
+      "label": "形成性檢核、即時調適與證據迭代",
+      "observable_performance": "預埋分流決策點，以代表性形成性檢核即時調適，課後以證據診斷問題歸屬並維護修訂紀錄",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-12",
+        "OEW-R-11"
+      ],
+      "comp001_dependencies_non_gating": "soft:OEW-C-0007;non-gating（軟相依，非硬性門檻，設計假設待驗證）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-11-03",
+        "OEW-12-04"
+      ],
+      "secondary_course_ids": [
+        "MOD-C01",
+        "OEW-14-01",
+        "OEW-18-03",
+        "OEW-C06-05",
+        "OEW-C12-03"
+      ],
+      "total_unique_courses_covered": 7,
+      "highest_target_comp002_level": "L5 創新研究與引領",
+      "tier_4_supervised_course_ids": [
+        "OEW-12-04",
+        "OEW-14-01",
+        "OEW-18-03",
+        "OEW-C06-05",
+        "OEW-C12-03"
+      ],
+      "english_track_course_ids": [
+        "MOD-C01",
+        "OEW-11-03",
+        "OEW-12-04",
+        "OEW-14-01",
+        "OEW-18-03"
+      ],
+      "mandarin_track_course_ids": [
+        "MOD-C01",
+        "OEW-11-03",
+        "OEW-12-04",
+        "OEW-14-01",
+        "OEW-18-03",
+        "OEW-C06-05",
+        "OEW-C12-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0045",
+      "cd_domain_code": "CD07",
+      "cd_domain_full": "CD07 教材與資源",
+      "scope_type": "通用",
+      "label": "評估、選擇與改作教材",
+      "observable_performance": "依對象、目標表現、時間、設備與風險規格評估適配並選擇／改作",
+      "comp001_status": "needs-review",
+      "comp001_status_note": "needs-review：適配規格等核心概念（OEW-K-0428–0435）為 background-only；所列 OEW-K-0427（詞彙覆蓋率）／0440（可讀性公式）／0441（真實素材難度調整）屬 OEW-C-0046 難度分析之鄰近背景參考，非本能力核心構念；另 OEW-R-13 M3 正確性查核 4 概念（OEW-K-0436–0439：三層正確性／查核來源層級／勘誤流程／AI 生成待查草稿）目前無明確承載能力，屬已知缺口，待上游補證後一併裁決歸屬",
+      "comp001_subject_ids": [
+        "OEW-R-13"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-13-01",
+        "OEW-C09-01"
+      ],
+      "secondary_course_ids": [
+        "OEW-05-06",
+        "OEW-13-02",
+        "OEW-C09-03"
+      ],
+      "total_unique_courses_covered": 5,
+      "highest_target_comp002_level": "L3 獨立實踐",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-05-06",
+        "OEW-13-01",
+        "OEW-13-02"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-13-01",
+        "OEW-13-02",
+        "OEW-C09-01",
+        "OEW-C09-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0046",
+      "cd_domain_code": "CD07",
+      "cd_domain_full": "CD07 教材與資源",
+      "scope_type": "通用",
+      "label": "設計教材難度、多媒體與練習回饋結構",
+      "observable_performance": "管理句法／銜接／背景知識／任務四維難度，依多媒體原則設計鷹架、練習與解析式回饋",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-13"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-13-02",
+        "OEW-C09-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-C05-01"
+      ],
+      "total_unique_courses_covered": 3,
+      "highest_target_comp002_level": "L3 獨立實踐",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-13-02"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-13-02",
+        "OEW-C05-01",
+        "OEW-C09-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0047",
+      "cd_domain_code": "CD07",
+      "cd_domain_full": "CD07 教材與資源",
+      "scope_type": "通用",
+      "label": "執行無障礙、文化適切與授權修訂",
+      "observable_performance": "修訂數位無障礙與代表性／在地化表述，判讀 CC 授權與著作權範圍並管理資源登記",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-13"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-13-03",
+        "OEW-13-04",
+        "OEW-C09-01",
+        "OEW-C09-02"
+      ],
+      "secondary_course_ids": [
+        "OEW-13-01",
+        "OEW-20-02",
+        "OEW-C08-02"
+      ],
+      "total_unique_courses_covered": 7,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-13-01",
+        "OEW-13-03",
+        "OEW-13-04",
+        "OEW-20-02"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-13-01",
+        "OEW-13-03",
+        "OEW-13-04",
+        "OEW-20-02",
+        "OEW-C08-02",
+        "OEW-C09-01",
+        "OEW-C09-02"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0048",
+      "cd_domain_code": "CD07",
+      "cd_domain_full": "CD07 教材與資源",
+      "scope_type": "通用",
+      "label": "以試用證據評估修訂教材並反思偏見",
+      "observable_performance": "執行使用前審查→試用證據→修訂紀錄→版本管理，檢視自身判斷偏見與證據品質",
+      "comp001_status": "provisional",
+      "comp001_status_note": "證據較薄警示：本項全部 concept_ids（OEW-K-0451／0454）僅具 conditional（摘錄／二手核對）來源，且僅連至 OEW-SRC-0249（CC 授權）與 OEW-SRC-0250（智慧財產局著作權解釋），屬模組層級歸屬偏差；下游不得以該兩筆著作權來源支撐「教材試用評估與偏見反思」之實證主張，status 維持 provisional 但引用須帶此警示",
+      "comp001_subject_ids": [
+        "OEW-R-13"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-13-01"
+      ],
+      "secondary_course_ids": [
+        "OEW-C09-01",
+        "OEW-C09-03"
+      ],
+      "total_unique_courses_covered": 3,
+      "highest_target_comp002_level": "L3 獨立實踐",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-13-01"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-13-01",
+        "OEW-C09-01",
+        "OEW-C09-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0049",
+      "cd_domain_code": "CD08",
+      "cd_domain_full": "CD08 評量、測驗與回饋",
+      "scope_type": "通用",
+      "label": "界定評量目的、構念與主張",
+      "observable_performance": "界定目的、構念、主張、證據與推論，區分診斷／形成／總結與測驗目的類型",
+      "comp001_status": "needs-review",
+      "comp001_status_note": "needs-review：語言測驗構念群為 background-only，語言測驗主張僅作待驗證；所列 concept_ids 中一般評量概念為鄰近背景參考，非語言測驗核心構念，補證前不得作正式診斷或核心主張",
+      "comp001_subject_ids": [
+        "OEW-R-14",
+        "OEW-R-10"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-10-01",
+        "OEW-14-01",
+        "OEW-C10-01"
+      ],
+      "secondary_course_ids": [
+        "OEW-10-04"
+      ],
+      "total_unique_courses_covered": 4,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-14-01"
+      ],
+      "english_track_course_ids": [
+        "OEW-10-01",
+        "OEW-10-04",
+        "OEW-14-01"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-10-01",
+        "OEW-14-01",
+        "OEW-C10-01"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0050",
+      "cd_domain_code": "CD08",
+      "cd_domain_full": "CD08 評量、測驗與回饋",
+      "scope_type": "通用",
+      "label": "審查效度、信度、公平性與反撥",
+      "observable_performance": "說明並審查效度、信度、公平與反撥關係，辨識構念代表不足、無關變異與評分者效應",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-14",
+        "OEW-R-10"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-10-01",
+        "OEW-14-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-10-02",
+        "OEW-10-03",
+        "OEW-10-04",
+        "OEW-14-02",
+        "OEW-19-03",
+        "OEW-C10-01",
+        "OEW-C10-02"
+      ],
+      "total_unique_courses_covered": 9,
+      "highest_target_comp002_level": "L5 創新研究與引領",
+      "tier_4_supervised_course_ids": [
+        "OEW-10-03",
+        "OEW-14-03",
+        "OEW-C10-02"
+      ],
+      "english_track_course_ids": [
+        "OEW-10-01",
+        "OEW-10-02",
+        "OEW-10-03",
+        "OEW-10-04",
+        "OEW-14-02",
+        "OEW-14-03",
+        "OEW-19-03"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-10-01",
+        "OEW-10-02",
+        "OEW-10-03",
+        "OEW-14-02",
+        "OEW-14-03",
+        "OEW-19-03",
+        "OEW-C10-01",
+        "OEW-C10-02"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0051",
+      "cd_domain_code": "CD08",
+      "cd_domain_full": "CD08 評量、測驗與回饋",
+      "scope_type": "通用",
+      "label": "設計評量藍圖、題項與表現任務",
+      "observable_performance": "依藍圖設計題項與表現任務，控制閱讀負荷、誘答與任務特徵",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-14",
+        "OEW-R-10"
+      ],
+      "comp001_dependencies_non_gating": "soft:OEW-C-0039;non-gating（雙向對齊，軟相依，非硬性門檻，設計假設待驗證）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-10-02",
+        "OEW-14-02",
+        "OEW-C10-02"
+      ],
+      "secondary_course_ids": [
+        "MOD-C01"
+      ],
+      "total_unique_courses_covered": 4,
+      "highest_target_comp002_level": "L3 獨立實踐",
+      "tier_4_supervised_course_ids": [
+        "OEW-C10-02"
+      ],
+      "english_track_course_ids": [
+        "MOD-C01",
+        "OEW-10-02",
+        "OEW-14-02"
+      ],
+      "mandarin_track_course_ids": [
+        "MOD-C01",
+        "OEW-10-02",
+        "OEW-14-02",
+        "OEW-C10-02"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0052",
+      "cd_domain_code": "CD08",
+      "cd_domain_full": "CD08 評量、測驗與回饋",
+      "scope_type": "通用",
+      "label": "建立並使用評分規準與量尺",
+      "observable_performance": "建立層級描述與評分範例，校準評分者並一致使用規準／量尺",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-14",
+        "OEW-R-10"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-10-03",
+        "OEW-14-02",
+        "OEW-C10-02"
+      ],
+      "secondary_course_ids": [],
+      "total_unique_courses_covered": 3,
+      "highest_target_comp002_level": "L3 獨立實踐",
+      "tier_4_supervised_course_ids": [
+        "OEW-10-03",
+        "OEW-C10-02"
+      ],
+      "english_track_course_ids": [
+        "OEW-10-03",
+        "OEW-14-02"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-10-03",
+        "OEW-14-02",
+        "OEW-C10-02"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0053",
+      "cd_domain_code": "CD08",
+      "cd_domain_full": "CD08 評量、測驗與回饋",
+      "scope_type": "通用",
+      "label": "解讀溝通結果並作教學決策",
+      "observable_performance": "解讀分數／模式與不確定性，向學習者與家長溝通並轉化為教學決策與再檢核",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-08",
+        "OEW-R-10",
+        "OEW-R-14"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-10-04",
+        "OEW-14-03",
+        "OEW-C10-01"
+      ],
+      "secondary_course_ids": [
+        "OEW-08-08",
+        "OEW-21-01",
+        "OEW-C10-02"
+      ],
+      "total_unique_courses_covered": 6,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-08-08",
+        "OEW-14-03",
+        "OEW-C10-02"
+      ],
+      "english_track_course_ids": [
+        "OEW-08-08",
+        "OEW-10-04",
+        "OEW-14-03",
+        "OEW-21-01"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-14-03",
+        "OEW-21-01",
+        "OEW-C10-01",
+        "OEW-C10-02"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0054",
+      "cd_domain_code": "CD08",
+      "cd_domain_full": "CD08 評量、測驗與回饋",
+      "scope_type": "通用",
+      "label": "提供可行動回饋並安排修訂",
+      "observable_performance": "回饋聚焦目標—現況—下一步與任務，安排自評與修訂機會",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-14"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-14-01"
+      ],
+      "secondary_course_ids": [
+        "OEW-08-07",
+        "OEW-12-04",
+        "OEW-C06-04"
+      ],
+      "total_unique_courses_covered": 4,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-12-04",
+        "OEW-14-01"
+      ],
+      "english_track_course_ids": [
+        "OEW-08-07",
+        "OEW-12-04",
+        "OEW-14-01"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-12-04",
+        "OEW-14-01",
+        "OEW-C06-04"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0055",
+      "cd_domain_code": "CD08",
+      "cd_domain_full": "CD08 評量、測驗與回饋",
+      "scope_type": "情境專屬",
+      "label": "評估科技評分、評量後果與負荷並迭代系統",
+      "observable_performance": "評估科技評分工具誤判與公平、評量後果與工作負荷，迭代修訂測驗系統",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-10",
+        "OEW-R-14"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-10-04"
+      ],
+      "secondary_course_ids": [
+        "OEW-10-01",
+        "OEW-10-03",
+        "OEW-14-03",
+        "OEW-15-03",
+        "OEW-C10-01"
+      ],
+      "total_unique_courses_covered": 6,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-10-03",
+        "OEW-14-03"
+      ],
+      "english_track_course_ids": [
+        "OEW-10-01",
+        "OEW-10-03",
+        "OEW-10-04",
+        "OEW-14-03",
+        "OEW-15-03"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-10-01",
+        "OEW-10-03",
+        "OEW-14-03",
+        "OEW-15-03",
+        "OEW-C10-01"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0056",
+      "cd_domain_code": "CD09",
+      "cd_domain_full": "CD09 課室經營與參與",
+      "scope_type": "通用",
+      "label": "教會並維持規範、程序與關鍵流程",
+      "observable_performance": "區辨規範、程序與後果並說明預防邏輯，教會進場、轉換、求助、討論等關鍵程序",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-16"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-16-01"
+      ],
+      "secondary_course_ids": [
+        "OEW-16-03"
+      ],
+      "total_unique_courses_covered": 2,
+      "highest_target_comp002_level": "L3 獨立實踐",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-16-01",
+        "OEW-16-03"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-16-01",
+        "OEW-16-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0057",
+      "cd_domain_code": "CD09",
+      "cd_domain_full": "CD09 課室經營與參與",
+      "scope_type": "通用",
+      "label": "設計關係、心理安全與公平互動",
+      "observable_performance": "以等待／準備時間與發言分布設計公平互動，維護關係品質與心理安全",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-16",
+        "OEW-R-02"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-16-01"
+      ],
+      "secondary_course_ids": [
+        "OEW-02-02",
+        "OEW-09-03",
+        "OEW-16-02",
+        "OEW-C12-02"
+      ],
+      "total_unique_courses_covered": 5,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-C12-02"
+      ],
+      "english_track_course_ids": [
+        "OEW-02-02",
+        "OEW-09-03",
+        "OEW-16-01",
+        "OEW-16-02"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-02-02",
+        "OEW-09-03",
+        "OEW-16-01",
+        "OEW-16-02",
+        "OEW-C12-02"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0058",
+      "cd_domain_code": "CD09",
+      "cd_domain_full": "CD09 課室經營與參與",
+      "scope_type": "通用",
+      "label": "以行為功能描述事件並去升級修復",
+      "observable_performance": "以行為功能觀點描述事件不作人格歸因，執行去升級與修復對話",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-16"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-16-02"
+      ],
+      "secondary_course_ids": [],
+      "total_unique_courses_covered": 1,
+      "highest_target_comp002_level": "L3 獨立實踐",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-16-02"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-16-02"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0059",
+      "cd_domain_code": "CD09",
+      "cd_domain_full": "CD09 課室經營與參與",
+      "scope_type": "情境專屬",
+      "label": "遷移經營設計並以低負擔指標評估",
+      "observable_performance": "將經營設計遷移至線上／補習班／成人場域，以低負擔指標評估調整並謹慎歸因",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-16"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-16-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-15-02",
+        "OEW-C11-01",
+        "OEW-C12-02"
+      ],
+      "total_unique_courses_covered": 4,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-15-02",
+        "OEW-C11-01",
+        "OEW-C12-02"
+      ],
+      "english_track_course_ids": [
+        "OEW-15-02",
+        "OEW-16-03"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-15-02",
+        "OEW-16-03",
+        "OEW-C11-01",
+        "OEW-C12-02"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0060",
+      "cd_domain_code": "CD09",
+      "cd_domain_full": "CD09 課室經營與參與",
+      "scope_type": "通用",
+      "label": "辨識經營邊界、轉介與通報時機",
+      "observable_performance": "辨識何時轉介、何時通報、何者不可自動判斷，不逾越專業邊界",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-16",
+        "OEW-R-17"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "conditional-not-applicable-as-innovation (use L5-compliance-alt)",
+      "primary_course_ids": [
+        "OEW-16-02",
+        "OEW-17-02",
+        "OEW-20-01"
+      ],
+      "secondary_course_ids": [
+        "OEW-C12-01"
+      ],
+      "total_unique_courses_covered": 4,
+      "highest_target_comp002_level": "L3 獨立實踐",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-16-02",
+        "OEW-17-02",
+        "OEW-20-01"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-16-02",
+        "OEW-17-02",
+        "OEW-20-01",
+        "OEW-C12-01"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0061",
+      "cd_domain_code": "CD10",
+      "cd_domain_full": "CD10 差異化、融合與無障礙",
+      "scope_type": "通用",
+      "label": "區分融合、UDL、差異化與合理調整",
+      "observable_performance": "區分融合／整合、UDL、差異化、調整與修改的定位界線，以資產觀點辨識準備度與資源差異",
+      "comp001_status": "provisional",
+      "comp001_status_note": "繼承警示：concept_ids 含 INT-002 合成概念 OEW-K-0577，與成分概念同列可能冗餘；待 INT-002／INT-005 決議後同步檢視，本輪不刪改",
+      "comp001_subject_ids": [
+        "OEW-R-17"
+      ],
+      "comp001_dependencies_non_gating": "soft:OEW-C-0007;non-gating（軟相依，非硬性門檻，設計假設待驗證）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-17-01",
+        "OEW-C12-01"
+      ],
+      "secondary_course_ids": [],
+      "total_unique_courses_covered": 2,
+      "highest_target_comp002_level": "L3 獨立實踐",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-17-01"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-17-01",
+        "OEW-C12-01"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0062",
+      "cd_domain_code": "CD10",
+      "cd_domain_full": "CD10 差異化、融合與無障礙",
+      "scope_type": "通用",
+      "label": "以 UDL 設計共同目標多路徑學習",
+      "observable_performance": "以多種表徵、行動表達與參與設計共同目標多路徑，控制選擇負荷",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-17"
+      ],
+      "comp001_dependencies_non_gating": "soft:OEW-C-0007;non-gating（軟相依，非硬性門檻，設計假設待驗證）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-17-01",
+        "OEW-C12-02"
+      ],
+      "secondary_course_ids": [
+        "OEW-13-04",
+        "OEW-17-03",
+        "OEW-C03-02"
+      ],
+      "total_unique_courses_covered": 5,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-C12-02"
+      ],
+      "english_track_course_ids": [
+        "OEW-13-04",
+        "OEW-17-01",
+        "OEW-17-03"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-13-04",
+        "OEW-17-01",
+        "OEW-17-03",
+        "OEW-C03-02",
+        "OEW-C12-02"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0063",
+      "cd_domain_code": "CD10",
+      "cd_domain_full": "CD10 差異化、融合與無障礙",
+      "scope_type": "通用",
+      "label": "依形成性證據實施差異化與彈性分組",
+      "observable_performance": "依形成性證據調整任務與分組並再調整",
+      "comp001_status": "needs-review",
+      "comp001_status_note": "needs-review：四調整面向、彈性分組等核心概念（OEW-K-0592–0595）為 background-only；所列 OEW-K-0597（功能需求）／0598（個別化教育／支持計畫 IEP）／0599（輔助科技）屬特教支持之鄰近背景參考，非彈性分組核心構念，補證前僅作待驗證設計假設",
+      "comp001_subject_ids": [
+        "OEW-R-17"
+      ],
+      "comp001_dependencies_non_gating": "soft:OEW-C-0007;soft:OEW-C-0044;non-gating（軟相依，非硬性門檻，設計假設待驗證）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-17-03",
+        "OEW-C12-02",
+        "OEW-C12-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-17-01"
+      ],
+      "total_unique_courses_covered": 4,
+      "highest_target_comp002_level": "L5 創新研究與引領",
+      "tier_4_supervised_course_ids": [
+        "OEW-C12-02",
+        "OEW-C12-03"
+      ],
+      "english_track_course_ids": [
+        "OEW-17-01",
+        "OEW-17-03"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-17-01",
+        "OEW-17-03",
+        "OEW-C12-02",
+        "OEW-C12-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0064",
+      "cd_domain_code": "CD10",
+      "cd_domain_full": "CD10 差異化、融合與無障礙",
+      "scope_type": "通用",
+      "label": "在層級支持中協作、監測、轉介並檢驗公平",
+      "observable_performance": "在 MTSS／層級支持中協作監測轉介，檢驗標籤風險、期待與證據品質，維護權利與隱私",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-17"
+      ],
+      "comp001_dependencies_non_gating": "soft:OEW-C-0007;non-gating（軟相依，非硬性門檻，設計假設待驗證）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-17-02",
+        "OEW-C12-01"
+      ],
+      "secondary_course_ids": [],
+      "total_unique_courses_covered": 2,
+      "highest_target_comp002_level": "L3 獨立實踐",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-17-02"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-17-02",
+        "OEW-C12-01"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0065",
+      "cd_domain_code": "CD11",
+      "cd_domain_full": "CD11 數位教育與人工智慧",
+      "scope_type": "通用",
+      "label": "判讀數位媒體、整合框架與證據性質",
+      "observable_performance": "以橫向閱讀查核資訊，區分 TPACK／SAMR 等整合框架與證據性質",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-15"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-15-01",
+        "OEW-C03-03",
+        "OEW-C11-01"
+      ],
+      "secondary_course_ids": [
+        "OEW-15-02"
+      ],
+      "total_unique_courses_covered": 4,
+      "highest_target_comp002_level": "L3 獨立實踐",
+      "tier_4_supervised_course_ids": [
+        "OEW-15-02",
+        "OEW-C11-01"
+      ],
+      "english_track_course_ids": [
+        "OEW-15-01",
+        "OEW-15-02"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-15-01",
+        "OEW-15-02",
+        "OEW-C03-03",
+        "OEW-C11-01"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0066",
+      "cd_domain_code": "CD11",
+      "cd_domain_full": "CD11 數位教育與人工智慧",
+      "scope_type": "通用",
+      "label": "理解 LLM 限制並執行輸出查核",
+      "observable_performance": "說明 LLM 統計生成、幻覺與偏誤，執行輸出查核並揭露 AI 使用",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-15"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-15-03",
+        "OEW-C11-02"
+      ],
+      "secondary_course_ids": [
+        "OEW-C11-03"
+      ],
+      "total_unique_courses_covered": 3,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-C11-03"
+      ],
+      "english_track_course_ids": [
+        "OEW-15-03"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-15-03",
+        "OEW-C11-02",
+        "OEW-C11-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0067",
+      "cd_domain_code": "CD11",
+      "cd_domain_full": "CD11 數位教育與人工智慧",
+      "scope_type": "情境專屬",
+      "label": "設計混成與線上活動",
+      "observable_performance": "設計混成／線上活動並維護教學臨場感與探究社群",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-15"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-15-02",
+        "OEW-C11-01",
+        "OEW-C11-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-16-03",
+        "OEW-C03-03"
+      ],
+      "total_unique_courses_covered": 5,
+      "highest_target_comp002_level": "L3 獨立實踐",
+      "tier_4_supervised_course_ids": [
+        "OEW-15-02",
+        "OEW-C11-01",
+        "OEW-C11-03"
+      ],
+      "english_track_course_ids": [
+        "OEW-15-02",
+        "OEW-16-03"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-15-02",
+        "OEW-16-03",
+        "OEW-C03-03",
+        "OEW-C11-01",
+        "OEW-C11-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0068",
+      "cd_domain_code": "CD11",
+      "cd_domain_full": "CD11 數位教育與人工智慧",
+      "scope_type": "通用",
+      "label": "設計護欄式 AI 任務並評估續用停用",
+      "observable_performance": "設計扣住答案的護欄式 AI 任務，以無 AI 表現評估續用／停用",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-15"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-15-03",
+        "OEW-C11-03"
+      ],
+      "secondary_course_ids": [],
+      "total_unique_courses_covered": 2,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-C11-03"
+      ],
+      "english_track_course_ids": [
+        "OEW-15-03"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-15-03",
+        "OEW-C11-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0069",
+      "cd_domain_code": "CD11",
+      "cd_domain_full": "CD11 數位教育與人工智慧",
+      "scope_type": "通用",
+      "label": "落實資料最低化、無障礙與誠信公平審查",
+      "observable_performance": "採用工具前完成目的、最小化、同意、誤判、退出檢查；落實資料最低化與數位無障礙",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-15",
+        "OEW-R-04"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "conditional-not-applicable-as-innovation (use L5-compliance-alt)",
+      "primary_course_ids": [
+        "OEW-04-02",
+        "OEW-13-04",
+        "OEW-20-02",
+        "OEW-C11-02"
+      ],
+      "secondary_course_ids": [
+        "OEW-15-03"
+      ],
+      "total_unique_courses_covered": 5,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-04-02",
+        "OEW-13-04",
+        "OEW-15-03",
+        "OEW-20-02"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-04-02",
+        "OEW-13-04",
+        "OEW-15-03",
+        "OEW-20-02",
+        "OEW-C11-02"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0070",
+      "cd_domain_code": "CD12",
+      "cd_domain_full": "CD12 專業實踐、研究、法規與福祉",
+      "scope_type": "通用",
+      "label": "設計觀課、演練與再教循環",
+      "observable_performance": "設計約定焦點觀課與微型教學／演練，完成 teach–reteach 並區分發展性／考核性用途",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-18"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-18-01",
+        "OEW-18-02",
+        "OEW-18-03"
+      ],
+      "secondary_course_ids": [],
+      "total_unique_courses_covered": 3,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [
+        "OEW-18-03"
+      ],
+      "english_track_course_ids": [
+        "OEW-18-01",
+        "OEW-18-02",
+        "OEW-18-03"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-18-01",
+        "OEW-18-02",
+        "OEW-18-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0071",
+      "cd_domain_code": "CD12",
+      "cd_domain_full": "CD12 專業實踐、研究、法規與福祉",
+      "scope_type": "通用",
+      "label": "給出描述性回饋並完成批判反思",
+      "observable_performance": "區分證據、詮釋與判斷，給出／接收描述性回饋，以多透鏡完成批判反思",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-18"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-18-01",
+        "OEW-18-04",
+        "OEW-19-04"
+      ],
+      "secondary_course_ids": [
+        "OEW-09-04",
+        "OEW-18-02",
+        "OEW-18-03",
+        "OEW-C07-03",
+        "OEW-C12-03"
+      ],
+      "total_unique_courses_covered": 8,
+      "highest_target_comp002_level": "L5 創新研究與引領",
+      "tier_4_supervised_course_ids": [
+        "OEW-09-04",
+        "OEW-18-03",
+        "OEW-18-04",
+        "OEW-C07-03",
+        "OEW-C12-03"
+      ],
+      "english_track_course_ids": [
+        "OEW-09-04",
+        "OEW-18-01",
+        "OEW-18-02",
+        "OEW-18-03",
+        "OEW-18-04",
+        "OEW-19-04"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-09-04",
+        "OEW-18-01",
+        "OEW-18-02",
+        "OEW-18-03",
+        "OEW-18-04",
+        "OEW-19-04",
+        "OEW-C07-03",
+        "OEW-C12-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0072",
+      "cd_domain_code": "CD12",
+      "cd_domain_full": "CD12 專業實踐、研究、法規與福祉",
+      "scope_type": "通用",
+      "label": "建構作品集條目並完成改進循環",
+      "observable_performance": "建構主張—證據—詮釋作品集條目，以 PDSA 小步快測完成改進循環並依證據決策",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-18"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-18-03",
+        "OEW-18-04",
+        "OEW-C06-05",
+        "OEW-C12-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-19-02",
+        "OEW-21-02"
+      ],
+      "total_unique_courses_covered": 6,
+      "highest_target_comp002_level": "L5 創新研究與引領",
+      "tier_4_supervised_course_ids": [
+        "OEW-18-03",
+        "OEW-18-04",
+        "OEW-C06-05",
+        "OEW-C12-03"
+      ],
+      "english_track_course_ids": [
+        "OEW-18-03",
+        "OEW-18-04",
+        "OEW-19-02",
+        "OEW-21-02"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-18-03",
+        "OEW-18-04",
+        "OEW-19-02",
+        "OEW-21-02",
+        "OEW-C06-05",
+        "OEW-C12-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0073",
+      "cd_domain_code": "CD12",
+      "cd_domain_full": "CD12 專業實踐、研究、法規與福祉",
+      "scope_type": "通用",
+      "label": "辨識研究問題、證據宣稱並批判閱讀",
+      "observable_performance": "辨識問題類型與證據宣稱，說明效度、信度、效應量與信賴區間，作證據合成判斷",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-19"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-19-01",
+        "OEW-19-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-19-02",
+        "OEW-19-04"
+      ],
+      "total_unique_courses_covered": 4,
+      "highest_target_comp002_level": "L5 創新研究與引領",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-19-01",
+        "OEW-19-02",
+        "OEW-19-03",
+        "OEW-19-04"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-19-01",
+        "OEW-19-02",
+        "OEW-19-03",
+        "OEW-19-04"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0074",
+      "cd_domain_code": "CD12",
+      "cd_domain_full": "CD12 專業實踐、研究、法規與福祉",
+      "scope_type": "通用",
+      "label": "設計小規模探究並治理資料、限定結論",
+      "observable_performance": "設計合乎問題的小規模探究，執行倫理與資料治理，記錄缺失流失，分析並限定結論",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-19"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-19-02",
+        "OEW-19-03",
+        "OEW-19-04"
+      ],
+      "secondary_course_ids": [
+        "OEW-18-04",
+        "OEW-C12-03"
+      ],
+      "total_unique_courses_covered": 5,
+      "highest_target_comp002_level": "L5 創新研究與引領",
+      "tier_4_supervised_course_ids": [
+        "OEW-18-04",
+        "OEW-C12-03"
+      ],
+      "english_track_course_ids": [
+        "OEW-18-04",
+        "OEW-19-02",
+        "OEW-19-03",
+        "OEW-19-04"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-18-04",
+        "OEW-19-02",
+        "OEW-19-03",
+        "OEW-19-04",
+        "OEW-C12-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0075",
+      "cd_domain_code": "CD12",
+      "cd_domain_full": "CD12 專業實踐、研究、法規與福祉",
+      "scope_type": "情境專屬",
+      "label": "辨別法規層級、權利原則並查驗法源",
+      "observable_performance": "區分法律／政策／機構規範與適用對象，記錄法規名稱、條次、沿革、生效日與主管機關，辨識不確定性",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-20"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "conditional-not-applicable-as-innovation (use L5-compliance-alt)",
+      "primary_course_ids": [
+        "OEW-20-01",
+        "OEW-20-03",
+        "OEW-C09-02"
+      ],
+      "secondary_course_ids": [
+        "OEW-04-02",
+        "OEW-13-03",
+        "OEW-20-02",
+        "OEW-C09-01"
+      ],
+      "total_unique_courses_covered": 7,
+      "highest_target_comp002_level": "L3 獨立實踐",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-04-02",
+        "OEW-13-03",
+        "OEW-20-01",
+        "OEW-20-02",
+        "OEW-20-03"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-04-02",
+        "OEW-13-03",
+        "OEW-20-01",
+        "OEW-20-02",
+        "OEW-20-03",
+        "OEW-C09-01",
+        "OEW-C09-02"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0076",
+      "cd_domain_code": "CD12",
+      "cd_domain_full": "CD12 專業實踐、研究、法規與福祉",
+      "scope_type": "情境專屬",
+      "label": "維護資料最小化、啟動適當程序並避免越權",
+      "observable_performance": "先定目的與必要資料，依場域轉介權責單位並保存客觀紀錄，不自行作個案法律結論",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-20"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "conditional-not-applicable-as-innovation (use L5-compliance-alt)",
+      "primary_course_ids": [
+        "OEW-20-02"
+      ],
+      "secondary_course_ids": [
+        "OEW-17-02",
+        "OEW-18-01",
+        "OEW-19-02",
+        "OEW-20-01",
+        "OEW-C11-02"
+      ],
+      "total_unique_courses_covered": 6,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-17-02",
+        "OEW-18-01",
+        "OEW-19-02",
+        "OEW-20-01",
+        "OEW-20-02"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-17-02",
+        "OEW-18-01",
+        "OEW-19-02",
+        "OEW-20-01",
+        "OEW-20-02",
+        "OEW-C11-02"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0077",
+      "cd_domain_code": "CD12",
+      "cd_domain_full": "CD12 專業實踐、研究、法規與福祉",
+      "scope_type": "通用",
+      "label": "設計家長溝通、邊界與同儕支持",
+      "observable_performance": "設計家長溝通系統與升級路徑，執行關係邊界判斷，建立同儕支持與專業學習社群",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-21"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-21-01",
+        "OEW-21-02"
+      ],
+      "secondary_course_ids": [
+        "OEW-21-03"
+      ],
+      "total_unique_courses_covered": 3,
+      "highest_target_comp002_level": "L4 專業判斷與適應",
+      "tier_4_supervised_course_ids": [],
+      "english_track_course_ids": [
+        "OEW-21-01",
+        "OEW-21-02",
+        "OEW-21-03"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-21-01",
+        "OEW-21-02",
+        "OEW-21-03"
+      ]
+    },
+    {
+      "competency_id": "OEW-C-0078",
+      "cd_domain_code": "CD12",
+      "cd_domain_full": "CD12 專業實踐、研究、法規與福祉",
+      "scope_type": "通用",
+      "label": "定位認同職涯、分析負荷並規劃持續發展",
+      "observable_performance": "定位認同與職涯課題，以工作要求—資源模型分析負荷並提出組織改善，規劃 CPD 與作品集指標",
+      "comp001_status": "provisional",
+      "comp001_status_note": "—",
+      "comp001_subject_ids": [
+        "OEW-R-21"
+      ],
+      "comp001_dependencies_non_gating": "none;non-gating（無已登錄軟相依；非硬性門檻）",
+      "comp002_l5_applicability": "standard-L5-applicable",
+      "primary_course_ids": [
+        "OEW-21-02",
+        "OEW-21-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-18-04",
+        "OEW-20-03"
+      ],
+      "total_unique_courses_covered": 4,
+      "highest_target_comp002_level": "L5 創新研究與引領",
+      "tier_4_supervised_course_ids": [
+        "OEW-18-04"
+      ],
+      "english_track_course_ids": [
+        "OEW-18-04",
+        "OEW-20-03",
+        "OEW-21-02",
+        "OEW-21-03"
+      ],
+      "mandarin_track_course_ids": [
+        "OEW-18-04",
+        "OEW-20-03",
+        "OEW-21-02",
+        "OEW-21-03"
+      ]
+    }
+  ],
+  "mandarin_extension_proposals": [
+    {
+      "proposal_id": "ZH-EXT-01",
+      "status": "PROPOSED_EXTENSION_NOT_IN_COMP001_V02",
+      "label": "漢語聲調、變調、輕聲與注音／漢語拼音雙軌正音教學",
+      "closest_comp001_ids": [
+        "OEW-C-0016",
+        "OEW-C-0028"
+      ],
+      "mapped_courses": [
+        "OEW-C02-01",
+        "OEW-C02-02",
+        "OEW-C02-03"
+      ],
+      "rationale": "COMP-001 係由 21 門通用與英語學科導出，OEW-C-0016 以最小對立組與核重音為主，尚未明列漢語聲調、三聲變調與台灣雙軌標音轉換之專精表現，建議 COMP-001 v0.3 評估以華語情境擴充或子指標承接（不自創 OEW-C-0079+）。"
+    },
+    {
+      "proposal_id": "ZH-EXT-02",
+      "status": "PROPOSED_EXTENSION_NOT_IN_COMP001_V02",
+      "label": "繁體漢字構形部件、識寫分流、正簡對照與數位輸入法教學",
+      "closest_comp001_ids": [
+        "OEW-C-0017",
+        "OEW-C-0034",
+        "OEW-C-0035",
+        "OEW-C-0067"
+      ],
+      "mapped_courses": [
+        "OEW-C03-01",
+        "OEW-C03-02",
+        "OEW-C03-03",
+        "OEW-C06-03",
+        "OEW-C11-01"
+      ],
+      "rationale": "非表音文字系統（繁體漢字部件意識、無空格閱讀斷詞、認寫分流與數位同音選字錯誤）屬華語教學核心難點，COMP-001 原 78 項未有對應漢字素養專條。"
+    },
+    {
+      "proposal_id": "ZH-EXT-03",
+      "status": "PROPOSED_EXTENSION_NOT_IN_COMP001_V02",
+      "label": "現代漢語話題句法、核心句式（把／被／補語／了）教學語法轉化與偏誤閉環",
+      "closest_comp001_ids": [
+        "OEW-C-0017",
+        "OEW-C-0019",
+        "OEW-C-0020",
+        "OEW-C-0021"
+      ],
+      "mapped_courses": [
+        "OEW-C01-01",
+        "OEW-C01-02",
+        "OEW-C01-04",
+        "OEW-C04-01",
+        "OEW-C04-02",
+        "OEW-C04-03"
+      ],
+      "rationale": "COMP-001 OEW-C-0017 以派生詞／詞類變化為主（偏英語形態結構），華語孤立語特性與話題優先句法需於華語專精評量規準中補充具體指標。"
+    },
+    {
+      "proposal_id": "ZH-EXT-04",
+      "status": "PROPOSED_EXTENSION_NOT_IN_COMP001_V02",
+      "label": "TBCL 2026 修訂版（13,290 詞）動態控詞、教材改編與 TOCFL 2.0／CCCC 不換算判讀",
+      "closest_comp001_ids": [
+        "OEW-C-0018",
+        "OEW-C-0045",
+        "OEW-C-0049",
+        "OEW-C-0053"
+      ],
+      "mapped_courses": [
+        "OEW-C01-03",
+        "OEW-C05-01",
+        "OEW-C05-02",
+        "OEW-C05-03",
+        "OEW-C07-01",
+        "OEW-C09-01",
+        "OEW-C09-03",
+        "OEW-C10-01",
+        "OEW-C10-02"
+      ],
+      "rationale": "台灣華語教學須精準依據國教院 TBCL 2026 修訂版與華測會 TOCFL 2.0（且嚴禁跨測驗非法換算），屬台灣華語場域特有之情境專屬能力。"
+    },
+    {
+      "proposal_id": "ZH-EXT-05",
+      "status": "PROPOSED_EXTENSION_NOT_IN_COMP001_V02",
+      "label": "台灣多語語境、跨地區華語變體與反本質化跨文化中介",
+      "closest_comp001_ids": [
+        "OEW-C-0003",
+        "OEW-C-0024",
+        "OEW-C-0037",
+        "OEW-C-0066"
+      ],
+      "mapped_courses": [
+        "OEW-C08-01",
+        "OEW-C08-02",
+        "OEW-C11-02"
+      ],
+      "rationale": "呼應 COMP-001 §4 #11 已明列之『跨文化能力覆蓋缺口』，並補齊台灣華語用語在地化與查核 AI 簡體／中國大陸用語偏差之實務要求。"
+    },
+    {
+      "proposal_id": "ZH-EXT-06",
+      "status": "PROPOSED_EXTENSION_NOT_IN_COMP001_V02",
+      "label": "海外／在台華裔（口強識弱）六維差異診斷與多國籍混齡華語班教學",
+      "closest_comp001_ids": [
+        "OEW-C-0061",
+        "OEW-C-0062",
+        "OEW-C-0063",
+        "OEW-C-0064"
+      ],
+      "mapped_courses": [
+        "OEW-C12-01",
+        "OEW-C12-02",
+        "OEW-C12-03"
+      ],
+      "rationale": "華裔生口語流利但識字薄弱（口強識弱）與多國籍混齡課室為台灣華語現場高頻難題，建議於 COMP-001 情境專屬項目補充華語差異化範例。"
+    }
+  ],
+  "legacy_d01_d15_provisional_bridge": [
     {
       "domain_id": "D01",
       "status": "provisional",
@@ -14,7 +3870,25 @@
         "05",
         "C01"
       ],
-      "fine_78_competency_codes": null,
+      "fine_78_competency_codes": [
+        "OEW-C-0010",
+        "OEW-C-0011",
+        "OEW-C-0012",
+        "OEW-C-0016",
+        "OEW-C-0017",
+        "OEW-C-0018",
+        "OEW-C-0019",
+        "OEW-C-0020",
+        "OEW-C-0021",
+        "OEW-C-0022",
+        "OEW-C-0024",
+        "OEW-C-0028",
+        "OEW-C-0032",
+        "OEW-C-0034",
+        "OEW-C-0035",
+        "OEW-C-0037",
+        "OEW-C-0045"
+      ],
       "primary_course_ids": [
         "OEW-05-01",
         "OEW-05-02",
@@ -46,7 +3920,8 @@
       ],
       "knowledge_only_course_ids": [
         "OEW-C01-01"
-      ]
+      ],
+      "reconciliation_note": "舊網站 D01–D15 與官方 COMP-001 能力領域 CD01–CD12 不同（詳見 COMP-001 §4）；此處僅為對照橋接。"
     },
     {
       "domain_id": "D02",
@@ -56,7 +3931,25 @@
       "lead_disciplines": [
         "06"
       ],
-      "fine_78_competency_codes": null,
+      "fine_78_competency_codes": [
+        "OEW-C-0007",
+        "OEW-C-0008",
+        "OEW-C-0012",
+        "OEW-C-0014",
+        "OEW-C-0016",
+        "OEW-C-0017",
+        "OEW-C-0019",
+        "OEW-C-0020",
+        "OEW-C-0021",
+        "OEW-C-0022",
+        "OEW-C-0023",
+        "OEW-C-0024",
+        "OEW-C-0027",
+        "OEW-C-0029",
+        "OEW-C-0032",
+        "OEW-C-0034",
+        "OEW-C-0035"
+      ],
       "primary_course_ids": [
         "OEW-06-01",
         "OEW-06-02",
@@ -80,7 +3973,8 @@
       ],
       "knowledge_only_course_ids": [
         "OEW-C01-01"
-      ]
+      ],
+      "reconciliation_note": "舊網站 D01–D15 與官方 COMP-001 能力領域 CD01–CD12 不同（詳見 COMP-001 §4）；此處僅為對照橋接。"
     },
     {
       "domain_id": "D03",
@@ -91,7 +3985,41 @@
         "02",
         "03"
       ],
-      "fine_78_competency_codes": null,
+      "fine_78_competency_codes": [
+        "OEW-C-0002",
+        "OEW-C-0003",
+        "OEW-C-0007",
+        "OEW-C-0008",
+        "OEW-C-0009",
+        "OEW-C-0010",
+        "OEW-C-0011",
+        "OEW-C-0012",
+        "OEW-C-0013",
+        "OEW-C-0014",
+        "OEW-C-0015",
+        "OEW-C-0017",
+        "OEW-C-0018",
+        "OEW-C-0019",
+        "OEW-C-0021",
+        "OEW-C-0024",
+        "OEW-C-0025",
+        "OEW-C-0034",
+        "OEW-C-0035",
+        "OEW-C-0041",
+        "OEW-C-0042",
+        "OEW-C-0044",
+        "OEW-C-0045",
+        "OEW-C-0046",
+        "OEW-C-0049",
+        "OEW-C-0054",
+        "OEW-C-0056",
+        "OEW-C-0057",
+        "OEW-C-0058",
+        "OEW-C-0060",
+        "OEW-C-0061",
+        "OEW-C-0062",
+        "OEW-C-0063"
+      ],
       "primary_course_ids": [
         "OEW-02-01",
         "OEW-02-02",
@@ -122,7 +4050,8 @@
         "OEW-12-03",
         "OEW-14-01"
       ],
-      "knowledge_only_course_ids": []
+      "knowledge_only_course_ids": [],
+      "reconciliation_note": "舊網站 D01–D15 與官方 COMP-001 能力領域 CD01–CD12 不同（詳見 COMP-001 §4）；此處僅為對照橋接。"
     },
     {
       "domain_id": "D04",
@@ -133,7 +4062,22 @@
         "09",
         "C07"
       ],
-      "fine_78_competency_codes": null,
+      "fine_78_competency_codes": [
+        "OEW-C-0011",
+        "OEW-C-0016",
+        "OEW-C-0018",
+        "OEW-C-0025",
+        "OEW-C-0026",
+        "OEW-C-0027",
+        "OEW-C-0028",
+        "OEW-C-0030",
+        "OEW-C-0033",
+        "OEW-C-0034",
+        "OEW-C-0036",
+        "OEW-C-0042",
+        "OEW-C-0057",
+        "OEW-C-0071"
+      ],
       "primary_course_ids": [
         "OEW-09-01",
         "OEW-09-02",
@@ -160,7 +4104,8 @@
       ],
       "knowledge_only_course_ids": [
         "OEW-09-01"
-      ]
+      ],
+      "reconciliation_note": "舊網站 D01–D15 與官方 COMP-001 能力領域 CD01–CD12 不同（詳見 COMP-001 §4）；此處僅為對照橋接。"
     },
     {
       "domain_id": "D05",
@@ -171,7 +4116,34 @@
         "11",
         "C09"
       ],
-      "fine_78_competency_codes": null,
+      "fine_78_competency_codes": [
+        "OEW-C-0001",
+        "OEW-C-0005",
+        "OEW-C-0006",
+        "OEW-C-0018",
+        "OEW-C-0031",
+        "OEW-C-0034",
+        "OEW-C-0035",
+        "OEW-C-0036",
+        "OEW-C-0037",
+        "OEW-C-0038",
+        "OEW-C-0039",
+        "OEW-C-0040",
+        "OEW-C-0041",
+        "OEW-C-0043",
+        "OEW-C-0044",
+        "OEW-C-0045",
+        "OEW-C-0046",
+        "OEW-C-0047",
+        "OEW-C-0048",
+        "OEW-C-0049",
+        "OEW-C-0050",
+        "OEW-C-0051",
+        "OEW-C-0052",
+        "OEW-C-0053",
+        "OEW-C-0055",
+        "OEW-C-0075"
+      ],
       "primary_course_ids": [
         "MOD-C01",
         "OEW-11-02",
@@ -195,7 +4167,8 @@
         "OEW-08-08",
         "OEW-C10-02"
       ],
-      "knowledge_only_course_ids": []
+      "knowledge_only_course_ids": [],
+      "reconciliation_note": "舊網站 D01–D15 與官方 COMP-001 能力領域 CD01–CD12 不同（詳見 COMP-001 §4）；此處僅為對照橋接。"
     },
     {
       "domain_id": "D06",
@@ -205,7 +4178,43 @@
       "lead_disciplines": [
         "12"
       ],
-      "fine_78_competency_codes": null,
+      "fine_78_competency_codes": [
+        "OEW-C-0007",
+        "OEW-C-0009",
+        "OEW-C-0011",
+        "OEW-C-0014",
+        "OEW-C-0015",
+        "OEW-C-0025",
+        "OEW-C-0029",
+        "OEW-C-0030",
+        "OEW-C-0031",
+        "OEW-C-0032",
+        "OEW-C-0035",
+        "OEW-C-0036",
+        "OEW-C-0037",
+        "OEW-C-0038",
+        "OEW-C-0039",
+        "OEW-C-0040",
+        "OEW-C-0041",
+        "OEW-C-0042",
+        "OEW-C-0043",
+        "OEW-C-0044",
+        "OEW-C-0045",
+        "OEW-C-0046",
+        "OEW-C-0048",
+        "OEW-C-0049",
+        "OEW-C-0051",
+        "OEW-C-0054",
+        "OEW-C-0059",
+        "OEW-C-0061",
+        "OEW-C-0062",
+        "OEW-C-0063",
+        "OEW-C-0065",
+        "OEW-C-0067",
+        "OEW-C-0070",
+        "OEW-C-0071",
+        "OEW-C-0072"
+      ],
       "primary_course_ids": [
         "OEW-12-01",
         "OEW-12-02",
@@ -238,7 +4247,8 @@
         "OEW-18-03",
         "OEW-C06-05"
       ],
-      "knowledge_only_course_ids": []
+      "knowledge_only_course_ids": [],
+      "reconciliation_note": "舊網站 D01–D15 與官方 COMP-001 能力領域 CD01–CD12 不同（詳見 COMP-001 §4）；此處僅為對照橋接。"
     },
     {
       "domain_id": "D07",
@@ -248,7 +4258,32 @@
       "lead_disciplines": [
         "07"
       ],
-      "fine_78_competency_codes": null,
+      "fine_78_competency_codes": [
+        "OEW-C-0003",
+        "OEW-C-0016",
+        "OEW-C-0017",
+        "OEW-C-0018",
+        "OEW-C-0019",
+        "OEW-C-0020",
+        "OEW-C-0021",
+        "OEW-C-0022",
+        "OEW-C-0023",
+        "OEW-C-0024",
+        "OEW-C-0025",
+        "OEW-C-0026",
+        "OEW-C-0027",
+        "OEW-C-0028",
+        "OEW-C-0029",
+        "OEW-C-0030",
+        "OEW-C-0031",
+        "OEW-C-0032",
+        "OEW-C-0033",
+        "OEW-C-0034",
+        "OEW-C-0036",
+        "OEW-C-0057",
+        "OEW-C-0062",
+        "OEW-C-0063"
+      ],
       "primary_course_ids": [
         "OEW-07-01",
         "OEW-07-02",
@@ -276,7 +4311,8 @@
         "OEW-C06-02",
         "OEW-C07-02"
       ],
-      "knowledge_only_course_ids": []
+      "knowledge_only_course_ids": [],
+      "reconciliation_note": "舊網站 D01–D15 與官方 COMP-001 能力領域 CD01–CD12 不同（詳見 COMP-001 §4）；此處僅為對照橋接。"
     },
     {
       "domain_id": "D08",
@@ -291,7 +4327,56 @@
         "C05",
         "C06"
       ],
-      "fine_78_competency_codes": null,
+      "fine_78_competency_codes": [
+        "OEW-C-0003",
+        "OEW-C-0007",
+        "OEW-C-0010",
+        "OEW-C-0011",
+        "OEW-C-0012",
+        "OEW-C-0014",
+        "OEW-C-0016",
+        "OEW-C-0017",
+        "OEW-C-0018",
+        "OEW-C-0019",
+        "OEW-C-0020",
+        "OEW-C-0021",
+        "OEW-C-0022",
+        "OEW-C-0023",
+        "OEW-C-0024",
+        "OEW-C-0025",
+        "OEW-C-0027",
+        "OEW-C-0028",
+        "OEW-C-0029",
+        "OEW-C-0030",
+        "OEW-C-0031",
+        "OEW-C-0032",
+        "OEW-C-0034",
+        "OEW-C-0035",
+        "OEW-C-0036",
+        "OEW-C-0037",
+        "OEW-C-0044",
+        "OEW-C-0045",
+        "OEW-C-0046",
+        "OEW-C-0050",
+        "OEW-C-0051",
+        "OEW-C-0052",
+        "OEW-C-0053",
+        "OEW-C-0054",
+        "OEW-C-0055",
+        "OEW-C-0059",
+        "OEW-C-0060",
+        "OEW-C-0061",
+        "OEW-C-0062",
+        "OEW-C-0063",
+        "OEW-C-0064",
+        "OEW-C-0065",
+        "OEW-C-0066",
+        "OEW-C-0067",
+        "OEW-C-0068",
+        "OEW-C-0071",
+        "OEW-C-0072",
+        "OEW-C-0074"
+      ],
       "primary_course_ids": [
         "OEW-08-01",
         "OEW-08-02",
@@ -358,7 +4443,8 @@
         "OEW-C11-03",
         "OEW-C12-03"
       ],
-      "knowledge_only_course_ids": []
+      "knowledge_only_course_ids": [],
+      "reconciliation_note": "舊網站 D01–D15 與官方 COMP-001 能力領域 CD01–CD12 不同（詳見 COMP-001 §4）；此處僅為對照橋接。"
     },
     {
       "domain_id": "D09",
@@ -369,7 +4455,30 @@
         "13",
         "C09"
       ],
-      "fine_78_competency_codes": null,
+      "fine_78_competency_codes": [
+        "OEW-C-0002",
+        "OEW-C-0003",
+        "OEW-C-0011",
+        "OEW-C-0012",
+        "OEW-C-0017",
+        "OEW-C-0018",
+        "OEW-C-0019",
+        "OEW-C-0034",
+        "OEW-C-0035",
+        "OEW-C-0037",
+        "OEW-C-0039",
+        "OEW-C-0043",
+        "OEW-C-0045",
+        "OEW-C-0046",
+        "OEW-C-0047",
+        "OEW-C-0048",
+        "OEW-C-0062",
+        "OEW-C-0065",
+        "OEW-C-0066",
+        "OEW-C-0069",
+        "OEW-C-0075",
+        "OEW-C-0076"
+      ],
       "primary_course_ids": [
         "OEW-13-01",
         "OEW-13-02",
@@ -395,7 +4504,8 @@
       "knowledge_only_course_ids": [
         "OEW-13-03",
         "OEW-C09-02"
-      ]
+      ],
+      "reconciliation_note": "舊網站 D01–D15 與官方 COMP-001 能力領域 CD01–CD12 不同（詳見 COMP-001 §4）；此處僅為對照橋接。"
     },
     {
       "domain_id": "D10",
@@ -407,7 +4517,51 @@
         "10",
         "C10"
       ],
-      "fine_78_competency_codes": null,
+      "fine_78_competency_codes": [
+        "OEW-C-0004",
+        "OEW-C-0012",
+        "OEW-C-0014",
+        "OEW-C-0015",
+        "OEW-C-0016",
+        "OEW-C-0018",
+        "OEW-C-0020",
+        "OEW-C-0022",
+        "OEW-C-0023",
+        "OEW-C-0025",
+        "OEW-C-0026",
+        "OEW-C-0027",
+        "OEW-C-0031",
+        "OEW-C-0032",
+        "OEW-C-0034",
+        "OEW-C-0035",
+        "OEW-C-0036",
+        "OEW-C-0037",
+        "OEW-C-0038",
+        "OEW-C-0039",
+        "OEW-C-0040",
+        "OEW-C-0042",
+        "OEW-C-0043",
+        "OEW-C-0044",
+        "OEW-C-0049",
+        "OEW-C-0050",
+        "OEW-C-0051",
+        "OEW-C-0052",
+        "OEW-C-0053",
+        "OEW-C-0054",
+        "OEW-C-0055",
+        "OEW-C-0057",
+        "OEW-C-0063",
+        "OEW-C-0066",
+        "OEW-C-0068",
+        "OEW-C-0069",
+        "OEW-C-0070",
+        "OEW-C-0071",
+        "OEW-C-0072",
+        "OEW-C-0073",
+        "OEW-C-0074",
+        "OEW-C-0076",
+        "OEW-C-0078"
+      ],
       "primary_course_ids": [
         "OEW-10-01",
         "OEW-10-02",
@@ -459,7 +4613,8 @@
         "OEW-C10-02",
         "OEW-C12-03"
       ],
-      "knowledge_only_course_ids": []
+      "knowledge_only_course_ids": [],
+      "reconciliation_note": "舊網站 D01–D15 與官方 COMP-001 能力領域 CD01–CD12 不同（詳見 COMP-001 §4）；此處僅為對照橋接。"
     },
     {
       "domain_id": "D11",
@@ -469,7 +4624,42 @@
       "lead_disciplines": [
         "16"
       ],
-      "fine_78_competency_codes": null,
+      "fine_78_competency_codes": [
+        "OEW-C-0001",
+        "OEW-C-0002",
+        "OEW-C-0003",
+        "OEW-C-0006",
+        "OEW-C-0008",
+        "OEW-C-0009",
+        "OEW-C-0025",
+        "OEW-C-0026",
+        "OEW-C-0027",
+        "OEW-C-0028",
+        "OEW-C-0029",
+        "OEW-C-0030",
+        "OEW-C-0031",
+        "OEW-C-0032",
+        "OEW-C-0033",
+        "OEW-C-0044",
+        "OEW-C-0053",
+        "OEW-C-0056",
+        "OEW-C-0057",
+        "OEW-C-0058",
+        "OEW-C-0059",
+        "OEW-C-0060",
+        "OEW-C-0062",
+        "OEW-C-0063",
+        "OEW-C-0065",
+        "OEW-C-0066",
+        "OEW-C-0067",
+        "OEW-C-0068",
+        "OEW-C-0070",
+        "OEW-C-0071",
+        "OEW-C-0072",
+        "OEW-C-0076",
+        "OEW-C-0077",
+        "OEW-C-0078"
+      ],
       "primary_course_ids": [
         "OEW-16-01",
         "OEW-16-02",
@@ -505,7 +4695,8 @@
       ],
       "knowledge_only_course_ids": [
         "OEW-01-03"
-      ]
+      ],
+      "reconciliation_note": "舊網站 D01–D15 與官方 COMP-001 能力領域 CD01–CD12 不同（詳見 COMP-001 §4）；此處僅為對照橋接。"
     },
     {
       "domain_id": "D12",
@@ -516,7 +4707,41 @@
         "17",
         "C12"
       ],
-      "fine_78_competency_codes": null,
+      "fine_78_competency_codes": [
+        "OEW-C-0001",
+        "OEW-C-0002",
+        "OEW-C-0003",
+        "OEW-C-0004",
+        "OEW-C-0005",
+        "OEW-C-0006",
+        "OEW-C-0007",
+        "OEW-C-0008",
+        "OEW-C-0009",
+        "OEW-C-0010",
+        "OEW-C-0015",
+        "OEW-C-0021",
+        "OEW-C-0024",
+        "OEW-C-0033",
+        "OEW-C-0037",
+        "OEW-C-0042",
+        "OEW-C-0043",
+        "OEW-C-0044",
+        "OEW-C-0047",
+        "OEW-C-0054",
+        "OEW-C-0057",
+        "OEW-C-0059",
+        "OEW-C-0060",
+        "OEW-C-0061",
+        "OEW-C-0062",
+        "OEW-C-0063",
+        "OEW-C-0064",
+        "OEW-C-0069",
+        "OEW-C-0071",
+        "OEW-C-0072",
+        "OEW-C-0074",
+        "OEW-C-0075",
+        "OEW-C-0076"
+      ],
       "primary_course_ids": [
         "OEW-17-01",
         "OEW-17-02",
@@ -544,7 +4769,8 @@
       ],
       "knowledge_only_course_ids": [
         "OEW-20-01"
-      ]
+      ],
+      "reconciliation_note": "舊網站 D01–D15 與官方 COMP-001 能力領域 CD01–CD12 不同（詳見 COMP-001 §4）；此處僅為對照橋接。"
     },
     {
       "domain_id": "D13",
@@ -556,7 +4782,38 @@
         "08",
         "17"
       ],
-      "fine_78_competency_codes": null,
+      "fine_78_competency_codes": [
+        "OEW-C-0001",
+        "OEW-C-0002",
+        "OEW-C-0003",
+        "OEW-C-0004",
+        "OEW-C-0006",
+        "OEW-C-0007",
+        "OEW-C-0013",
+        "OEW-C-0017",
+        "OEW-C-0018",
+        "OEW-C-0019",
+        "OEW-C-0020",
+        "OEW-C-0021",
+        "OEW-C-0024",
+        "OEW-C-0033",
+        "OEW-C-0037",
+        "OEW-C-0038",
+        "OEW-C-0045",
+        "OEW-C-0047",
+        "OEW-C-0048",
+        "OEW-C-0053",
+        "OEW-C-0057",
+        "OEW-C-0059",
+        "OEW-C-0060",
+        "OEW-C-0061",
+        "OEW-C-0062",
+        "OEW-C-0063",
+        "OEW-C-0064",
+        "OEW-C-0072",
+        "OEW-C-0077",
+        "OEW-C-0078"
+      ],
       "primary_course_ids": [
         "OEW-08-09",
         "OEW-C08-01",
@@ -581,7 +4838,8 @@
       "tier_4_supervised_course_ids": [
         "OEW-C12-02"
       ],
-      "knowledge_only_course_ids": []
+      "knowledge_only_course_ids": [],
+      "reconciliation_note": "舊網站 D01–D15 與官方 COMP-001 能力領域 CD01–CD12 不同（詳見 COMP-001 §4）；此處僅為對照橋接。"
     },
     {
       "domain_id": "D14",
@@ -592,7 +4850,33 @@
         "15",
         "C11"
       ],
-      "fine_78_competency_codes": null,
+      "fine_78_competency_codes": [
+        "OEW-C-0005",
+        "OEW-C-0006",
+        "OEW-C-0017",
+        "OEW-C-0018",
+        "OEW-C-0019",
+        "OEW-C-0020",
+        "OEW-C-0027",
+        "OEW-C-0034",
+        "OEW-C-0036",
+        "OEW-C-0043",
+        "OEW-C-0045",
+        "OEW-C-0047",
+        "OEW-C-0054",
+        "OEW-C-0055",
+        "OEW-C-0056",
+        "OEW-C-0059",
+        "OEW-C-0062",
+        "OEW-C-0065",
+        "OEW-C-0066",
+        "OEW-C-0067",
+        "OEW-C-0068",
+        "OEW-C-0069",
+        "OEW-C-0075",
+        "OEW-C-0076",
+        "OEW-C-0078"
+      ],
       "primary_course_ids": [
         "OEW-15-01",
         "OEW-15-02",
@@ -620,7 +4904,8 @@
       ],
       "knowledge_only_course_ids": [
         "OEW-20-03"
-      ]
+      ],
+      "reconciliation_note": "舊網站 D01–D15 與官方 COMP-001 能力領域 CD01–CD12 不同（詳見 COMP-001 §4）；此處僅為對照橋接。"
     },
     {
       "domain_id": "D15",
@@ -635,7 +4920,51 @@
         "20",
         "21"
       ],
-      "fine_78_competency_codes": null,
+      "fine_78_competency_codes": [
+        "OEW-C-0001",
+        "OEW-C-0002",
+        "OEW-C-0003",
+        "OEW-C-0004",
+        "OEW-C-0005",
+        "OEW-C-0006",
+        "OEW-C-0007",
+        "OEW-C-0013",
+        "OEW-C-0015",
+        "OEW-C-0016",
+        "OEW-C-0025",
+        "OEW-C-0026",
+        "OEW-C-0028",
+        "OEW-C-0035",
+        "OEW-C-0036",
+        "OEW-C-0037",
+        "OEW-C-0038",
+        "OEW-C-0039",
+        "OEW-C-0040",
+        "OEW-C-0043",
+        "OEW-C-0044",
+        "OEW-C-0047",
+        "OEW-C-0049",
+        "OEW-C-0050",
+        "OEW-C-0053",
+        "OEW-C-0055",
+        "OEW-C-0057",
+        "OEW-C-0058",
+        "OEW-C-0060",
+        "OEW-C-0063",
+        "OEW-C-0064",
+        "OEW-C-0066",
+        "OEW-C-0068",
+        "OEW-C-0069",
+        "OEW-C-0070",
+        "OEW-C-0071",
+        "OEW-C-0072",
+        "OEW-C-0073",
+        "OEW-C-0074",
+        "OEW-C-0075",
+        "OEW-C-0076",
+        "OEW-C-0077",
+        "OEW-C-0078"
+      ],
       "primary_course_ids": [
         "OEW-01-01",
         "OEW-01-02",
@@ -693,13 +5022,57 @@
         "OEW-20-01",
         "OEW-20-03",
         "OEW-C09-02"
-      ]
+      ],
+      "reconciliation_note": "舊網站 D01–D15 與官方 COMP-001 能力領域 CD01–CD12 不同（詳見 COMP-001 §4）；此處僅為對照橋接。"
     }
   ],
   "bidirectional_audit": {
-    "all_15_provisional_domains_covered": true,
-    "uncovered_domains": [],
-    "orphan_courses_without_domain": [],
+    "total_78_items_covered": 78,
+    "uncovered_78_items": [],
+    "items_without_primary_course": [],
+    "items_capped_at_L1_only": [],
+    "items_without_tier4_supervision_count": 32,
+    "items_without_tier4_supervision": [
+      "OEW-C-0001",
+      "OEW-C-0002",
+      "OEW-C-0005",
+      "OEW-C-0006",
+      "OEW-C-0007",
+      "OEW-C-0008",
+      "OEW-C-0010",
+      "OEW-C-0011",
+      "OEW-C-0012",
+      "OEW-C-0013",
+      "OEW-C-0014",
+      "OEW-C-0015",
+      "OEW-C-0017",
+      "OEW-C-0019",
+      "OEW-C-0024",
+      "OEW-C-0038",
+      "OEW-C-0039",
+      "OEW-C-0040",
+      "OEW-C-0045",
+      "OEW-C-0046",
+      "OEW-C-0047",
+      "OEW-C-0048",
+      "OEW-C-0056",
+      "OEW-C-0058",
+      "OEW-C-0060",
+      "OEW-C-0061",
+      "OEW-C-0064",
+      "OEW-C-0069",
+      "OEW-C-0073",
+      "OEW-C-0075",
+      "OEW-C-0076",
+      "OEW-C-0077"
+    ],
+    "items_zero_english_track_coverage": [],
+    "items_zero_mandarin_track_coverage": [],
+    "cd_domains_without_tier4_supervision": [
+      "CD07"
+    ],
+    "all_15_legacy_domains_covered": true,
+    "orphan_courses_without_comp78": [],
     "orphan_l3_modules": 0,
     "knowledge_only_courses_no_transfer_claim": {
       "count": 7,
@@ -720,9 +5093,6 @@
       "Tier-3-Classroom-No-Sup": 59,
       "Tier-4-Supervised-Calibrated": 29
     },
-    "domains_lacking_tier4_supervision_check": [
-      "D09"
-    ],
     "duplicate_resolution_notes": [
       "已移除 C10.5（與共同評量底盤 OEW-14-01 重複）",
       "已整併 R04-15-C04 進入全院唯一法規閘門 OEW-20-02（消除四重法遵重工）",

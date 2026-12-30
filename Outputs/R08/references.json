@@ -3,9 +3,9 @@
   "generated_date": "2026-12-30",
   "audit_governance_note": "統一採五維查核（書目存在、存取深度、主張驗證、適用性、限制）；嚴守『網址有效不等於主張成立』原則。",
   "summary_statistics": {
-    "r08_primary_sources_count": 24,
+    "r08_primary_sources_count": 26,
     "r01_to_r07_audited_sources_count": 478,
-    "total_consolidated_sources": 502,
+    "total_consolidated_sources": 504,
     "legal_and_official_items_verified": 15,
     "downgraded_from_verified_to_partial": 287,
     "r08_audit_action_breakdown": {
@@ -471,6 +471,42 @@
       "CounterEvidenceOrLimit": "屬於專案內部已實作草稿（draft-pilot），尚未經外部專家審查與大規模真人實證驗證；不可當成研究成效證據，僅作課程對照與整合依據。",
       "ReuseLicense": "本專案內部開源儲存庫原檔",
       "MappedSubjects": "11|12|14"
+    },
+    {
+      "SourceID": "R08-S025",
+      "ClaimID": "R08-CLM-025",
+      "EvidenceType": "E2",
+      "VerificationStatus": "Verified",
+      "AuthorOrOrg": "Open Educator Web (COMP-001 v0.2-needs-review)",
+      "YearVersion": "2026-12-12 (v0.2-needs-review)",
+      "Title": "COMP-001 教師專業能力總架構（Teacher-Competency-Framework.md 與 Competency-Register.csv，12領域 CD01–CD12、78項 OEW-C-0001–OEW-C-0078）",
+      "DirectURL": "https://github.com/weiwei-alvin/Open-Educator-Web/blob/main/research/competency/COMP-001/Teacher-Competency-Framework.md",
+      "DOI_or_ISBN": "N/A (GitHub primary artifact)",
+      "SectionOrPage": "§1–§6 及 Competency-Register.csv（78列）",
+      "AccessDate": "2026-12-30",
+      "AccessDepth": "Full-text",
+      "SupportedClaim": "提供 OEW 正式 78 項能力原表（OEW-C-0001–0078、CD01–CD12，與網站舊 D01–D15 及知識領域 OEW-D01–D05 區隔）；含 74 provisional、4 needs-review（0023/0045/0049/0063）與 OEW-C-0048 conditional-only 警示；嚴守不排名、不打總分、非官方資格原則",
+      "CounterEvidenceOrLimit": "COMP-001 本身狀態為 v0.2-needs-review（前置 INT-007 Phase 2 gate 未 PASS），且僅自 21 門通用與英語學科導出，缺華語專精（漢字/聲調/TBCL/華裔）原生條目與獨立跨文化領域（§4 #11）",
+      "ReuseLicense": "OEW Internal Project Artifact",
+      "MappedSubjects": "01-21|C01-C12"
+    },
+    {
+      "SourceID": "R08-S026",
+      "ClaimID": "R08-CLM-026",
+      "EvidenceType": "E2",
+      "VerificationStatus": "Verified",
+      "AuthorOrOrg": "Open Educator Web (COMP-002 v0.2-needs-review)",
+      "YearVersion": "2026-12-12 (v0.2-needs-review)",
+      "Title": "COMP-002 教師專業能力五級熟練度模型（Competency-Level-Model.md，L1–L5 與 L5-compliance-alt）",
+      "DirectURL": "https://github.com/weiwei-alvin/Open-Educator-Web/blob/main/research/competency/COMP-002/Competency-Level-Model.md",
+      "DOI_or_ISBN": "N/A (GitHub primary artifact)",
+      "SectionOrPage": "§1–§4（五級模型與舊四階段對照裁決）",
+      "AccessDate": "2026-12-30",
+      "AccessDepth": "Full-text",
+      "SupportedClaim": "定義唯一五級等級語意：L1 知識理解、L2 引導式應用、L3 獨立實踐、L4 專業判斷與適應、L5 創新研究與引領；禁止以完課率、年資、學歷或選擇題分數推定等級；法規／轉介／邊界能力（0015/0060/0069/0075/0076）L5 改採 L5-compliance-alt",
+      "CounterEvidenceOrLimit": "390 列細項描述尚未逐項經學科專家改寫或教師理解度測試，78×5 評量負荷尚未實證驗證，且等級不得轉為先修擋修規則",
+      "ReuseLicense": "OEW Internal Project Artifact",
+      "MappedSubjects": "01-21|C01-C12"
     }
   ],
   "legal_and_official_verification": [

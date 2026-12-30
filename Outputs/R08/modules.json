@@ -24,7 +24,15 @@
       "competencies_provisional": [
         "D15"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0001",
+        "OEW-C-0002",
+        "OEW-C-0003",
+        "OEW-C-0004"
+      ],
+      "comp001_cd_domains": [
+        "CD01"
+      ]
     },
     {
       "id": "L3-01-B",
@@ -48,7 +56,16 @@
       "competencies_provisional": [
         "D15"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0001",
+        "OEW-C-0002",
+        "OEW-C-0004",
+        "OEW-C-0038"
+      ],
+      "comp001_cd_domains": [
+        "CD01",
+        "CD06"
+      ]
     },
     {
       "id": "L3-02-A",
@@ -70,7 +87,17 @@
       "competencies_provisional": [
         "D03"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0007",
+        "OEW-C-0008",
+        "OEW-C-0009",
+        "OEW-C-0015",
+        "OEW-C-0057"
+      ],
+      "comp001_cd_domains": [
+        "CD02",
+        "CD09"
+      ]
     },
     {
       "id": "L3-02-B",
@@ -93,7 +120,14 @@
       "competencies_provisional": [
         "D03"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0008",
+        "OEW-C-0009",
+        "OEW-C-0010"
+      ],
+      "comp001_cd_domains": [
+        "CD02"
+      ]
     },
     {
       "id": "L3-03-A",
@@ -116,7 +150,19 @@
       "competencies_provisional": [
         "D03"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0007",
+        "OEW-C-0009",
+        "OEW-C-0011",
+        "OEW-C-0012",
+        "OEW-C-0014",
+        "OEW-C-0015",
+        "OEW-C-0041"
+      ],
+      "comp001_cd_domains": [
+        "CD02",
+        "CD06"
+      ]
     },
     {
       "id": "L3-03-B",
@@ -139,7 +185,15 @@
       "competencies_provisional": [
         "D03"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0003",
+        "OEW-C-0007",
+        "OEW-C-0013"
+      ],
+      "comp001_cd_domains": [
+        "CD01",
+        "CD02"
+      ]
     },
     {
       "id": "L3-04-A",
@@ -163,7 +217,18 @@
       "competencies_provisional": [
         "D15"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0001",
+        "OEW-C-0005",
+        "OEW-C-0006",
+        "OEW-C-0069",
+        "OEW-C-0075"
+      ],
+      "comp001_cd_domains": [
+        "CD01",
+        "CD11",
+        "CD12"
+      ]
     },
     {
       "id": "L3-04-B",
@@ -186,7 +251,14 @@
       "competencies_provisional": [
         "D15"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0001",
+        "OEW-C-0005",
+        "OEW-C-0006"
+      ],
+      "comp001_cd_domains": [
+        "CD01"
+      ]
     },
     {
       "id": "L3-05-A",
@@ -209,7 +281,16 @@
       "competencies_provisional": [
         "D01"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0016",
+        "OEW-C-0017",
+        "OEW-C-0018",
+        "OEW-C-0019",
+        "OEW-C-0020"
+      ],
+      "comp001_cd_domains": [
+        "CD03"
+      ]
     },
     {
       "id": "L3-05-B",
@@ -234,7 +315,19 @@
       "competencies_provisional": [
         "D01"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0017",
+        "OEW-C-0018",
+        "OEW-C-0019",
+        "OEW-C-0020",
+        "OEW-C-0037",
+        "OEW-C-0045"
+      ],
+      "comp001_cd_domains": [
+        "CD03",
+        "CD05",
+        "CD07"
+      ]
     },
     {
       "id": "L3-06-A",
@@ -259,7 +352,21 @@
       "competencies_provisional": [
         "D02"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0012",
+        "OEW-C-0014",
+        "OEW-C-0020",
+        "OEW-C-0021",
+        "OEW-C-0022",
+        "OEW-C-0023",
+        "OEW-C-0024",
+        "OEW-C-0027"
+      ],
+      "comp001_cd_domains": [
+        "CD02",
+        "CD03",
+        "CD04"
+      ]
     },
     {
       "id": "L3-06-B",
@@ -282,7 +389,16 @@
       "competencies_provisional": [
         "D02"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0007",
+        "OEW-C-0008",
+        "OEW-C-0021",
+        "OEW-C-0024"
+      ],
+      "comp001_cd_domains": [
+        "CD02",
+        "CD03"
+      ]
     },
     {
       "id": "L3-07-A",
@@ -306,7 +422,18 @@
       "competencies_provisional": [
         "D07"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0019",
+        "OEW-C-0022",
+        "OEW-C-0029",
+        "OEW-C-0030",
+        "OEW-C-0031",
+        "OEW-C-0032"
+      ],
+      "comp001_cd_domains": [
+        "CD03",
+        "CD05"
+      ]
     },
     {
       "id": "L3-07-B",
@@ -331,7 +458,20 @@
       "competencies_provisional": [
         "D07"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0003",
+        "OEW-C-0024",
+        "OEW-C-0029",
+        "OEW-C-0030",
+        "OEW-C-0031",
+        "OEW-C-0032",
+        "OEW-C-0033"
+      ],
+      "comp001_cd_domains": [
+        "CD01",
+        "CD03",
+        "CD05"
+      ]
     },
     {
       "id": "L3-08-A",
@@ -357,7 +497,21 @@
       "competencies_provisional": [
         "D08"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0012",
+        "OEW-C-0016",
+        "OEW-C-0018",
+        "OEW-C-0019",
+        "OEW-C-0020",
+        "OEW-C-0022",
+        "OEW-C-0032",
+        "OEW-C-0034"
+      ],
+      "comp001_cd_domains": [
+        "CD02",
+        "CD03",
+        "CD05"
+      ]
     },
     {
       "id": "L3-08-B",
@@ -383,7 +537,24 @@
       "competencies_provisional": [
         "D08"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0010",
+        "OEW-C-0011",
+        "OEW-C-0016",
+        "OEW-C-0027",
+        "OEW-C-0030",
+        "OEW-C-0034",
+        "OEW-C-0035",
+        "OEW-C-0036",
+        "OEW-C-0054"
+      ],
+      "comp001_cd_domains": [
+        "CD02",
+        "CD03",
+        "CD04",
+        "CD05",
+        "CD08"
+      ]
     },
     {
       "id": "L3-08-C",
@@ -408,7 +579,22 @@
         "D08",
         "D13"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0003",
+        "OEW-C-0020",
+        "OEW-C-0024",
+        "OEW-C-0031",
+        "OEW-C-0035",
+        "OEW-C-0036",
+        "OEW-C-0037",
+        "OEW-C-0053"
+      ],
+      "comp001_cd_domains": [
+        "CD01",
+        "CD03",
+        "CD05",
+        "CD08"
+      ]
     },
     {
       "id": "L3-09-A",
@@ -429,7 +615,14 @@
       "competencies_provisional": [
         "D04"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0016",
+        "OEW-C-0028"
+      ],
+      "comp001_cd_domains": [
+        "CD03",
+        "CD04"
+      ]
     },
     {
       "id": "L3-09-B",
@@ -454,7 +647,18 @@
       "competencies_provisional": [
         "D04"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0025",
+        "OEW-C-0026",
+        "OEW-C-0028",
+        "OEW-C-0057",
+        "OEW-C-0071"
+      ],
+      "comp001_cd_domains": [
+        "CD04",
+        "CD09",
+        "CD12"
+      ]
     },
     {
       "id": "L3-10-A",
@@ -480,7 +684,16 @@
       "competencies_provisional": [
         "D10"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0049",
+        "OEW-C-0050",
+        "OEW-C-0051",
+        "OEW-C-0052",
+        "OEW-C-0055"
+      ],
+      "comp001_cd_domains": [
+        "CD08"
+      ]
     },
     {
       "id": "L3-10-B",
@@ -503,7 +716,15 @@
       "competencies_provisional": [
         "D10"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0049",
+        "OEW-C-0050",
+        "OEW-C-0053",
+        "OEW-C-0055"
+      ],
+      "comp001_cd_domains": [
+        "CD08"
+      ]
     },
     {
       "id": "L3-11-A",
@@ -525,7 +746,17 @@
       "competencies_provisional": [
         "D05"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0038",
+        "OEW-C-0039",
+        "OEW-C-0040",
+        "OEW-C-0044",
+        "OEW-C-0051"
+      ],
+      "comp001_cd_domains": [
+        "CD06",
+        "CD08"
+      ]
     },
     {
       "id": "L3-11-B",
@@ -548,7 +779,15 @@
       "competencies_provisional": [
         "D05"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0038",
+        "OEW-C-0039",
+        "OEW-C-0040",
+        "OEW-C-0044"
+      ],
+      "comp001_cd_domains": [
+        "CD06"
+      ]
     },
     {
       "id": "L3-12-A",
@@ -573,7 +812,20 @@
       "competencies_provisional": [
         "D06"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0009",
+        "OEW-C-0011",
+        "OEW-C-0025",
+        "OEW-C-0039",
+        "OEW-C-0041",
+        "OEW-C-0042",
+        "OEW-C-0043"
+      ],
+      "comp001_cd_domains": [
+        "CD02",
+        "CD04",
+        "CD06"
+      ]
     },
     {
       "id": "L3-12-B",
@@ -597,7 +849,16 @@
       "competencies_provisional": [
         "D06"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0042",
+        "OEW-C-0043",
+        "OEW-C-0044",
+        "OEW-C-0054"
+      ],
+      "comp001_cd_domains": [
+        "CD06",
+        "CD08"
+      ]
     },
     {
       "id": "L3-13-A",
@@ -623,7 +884,19 @@
       "competencies_provisional": [
         "D09"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0011",
+        "OEW-C-0045",
+        "OEW-C-0046",
+        "OEW-C-0047",
+        "OEW-C-0048",
+        "OEW-C-0075"
+      ],
+      "comp001_cd_domains": [
+        "CD02",
+        "CD07",
+        "CD12"
+      ]
     },
     {
       "id": "L3-13-B",
@@ -646,7 +919,16 @@
       "competencies_provisional": [
         "D09"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0047",
+        "OEW-C-0062",
+        "OEW-C-0069"
+      ],
+      "comp001_cd_domains": [
+        "CD07",
+        "CD10",
+        "CD11"
+      ]
     },
     {
       "id": "L3-14-A",
@@ -670,7 +952,18 @@
       "competencies_provisional": [
         "D10"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0044",
+        "OEW-C-0049",
+        "OEW-C-0050",
+        "OEW-C-0051",
+        "OEW-C-0052",
+        "OEW-C-0054"
+      ],
+      "comp001_cd_domains": [
+        "CD06",
+        "CD08"
+      ]
     },
     {
       "id": "L3-14-B",
@@ -693,7 +986,16 @@
       "competencies_provisional": [
         "D10"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0004",
+        "OEW-C-0050",
+        "OEW-C-0053",
+        "OEW-C-0055"
+      ],
+      "comp001_cd_domains": [
+        "CD01",
+        "CD08"
+      ]
     },
     {
       "id": "L3-15-A",
@@ -718,7 +1020,22 @@
       "competencies_provisional": [
         "D14"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0043",
+        "OEW-C-0055",
+        "OEW-C-0059",
+        "OEW-C-0065",
+        "OEW-C-0066",
+        "OEW-C-0067",
+        "OEW-C-0068",
+        "OEW-C-0069"
+      ],
+      "comp001_cd_domains": [
+        "CD06",
+        "CD08",
+        "CD09",
+        "CD11"
+      ]
     },
     {
       "id": "L3-16-A",
@@ -740,7 +1057,19 @@
       "competencies_provisional": [
         "D11"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0002",
+        "OEW-C-0009",
+        "OEW-C-0056",
+        "OEW-C-0057",
+        "OEW-C-0058",
+        "OEW-C-0060"
+      ],
+      "comp001_cd_domains": [
+        "CD01",
+        "CD02",
+        "CD09"
+      ]
     },
     {
       "id": "L3-16-B",
@@ -764,7 +1093,15 @@
       "competencies_provisional": [
         "D11"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0056",
+        "OEW-C-0059",
+        "OEW-C-0067"
+      ],
+      "comp001_cd_domains": [
+        "CD09",
+        "CD11"
+      ]
     },
     {
       "id": "L3-17-A",
@@ -789,7 +1126,25 @@
       "competencies_provisional": [
         "D12"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0015",
+        "OEW-C-0024",
+        "OEW-C-0033",
+        "OEW-C-0060",
+        "OEW-C-0061",
+        "OEW-C-0062",
+        "OEW-C-0063",
+        "OEW-C-0064",
+        "OEW-C-0076"
+      ],
+      "comp001_cd_domains": [
+        "CD02",
+        "CD03",
+        "CD05",
+        "CD09",
+        "CD10",
+        "CD12"
+      ]
     },
     {
       "id": "L3-18-A",
@@ -813,7 +1168,16 @@
       "competencies_provisional": [
         "D15"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0043",
+        "OEW-C-0070",
+        "OEW-C-0071",
+        "OEW-C-0076"
+      ],
+      "comp001_cd_domains": [
+        "CD06",
+        "CD12"
+      ]
     },
     {
       "id": "L3-18-B",
@@ -835,7 +1199,18 @@
       "competencies_provisional": [
         "D15"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0044",
+        "OEW-C-0070",
+        "OEW-C-0071",
+        "OEW-C-0072",
+        "OEW-C-0074",
+        "OEW-C-0078"
+      ],
+      "comp001_cd_domains": [
+        "CD06",
+        "CD12"
+      ]
     },
     {
       "id": "L3-19-A",
@@ -859,7 +1234,19 @@
       "competencies_provisional": [
         "D15"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0004",
+        "OEW-C-0015",
+        "OEW-C-0072",
+        "OEW-C-0073",
+        "OEW-C-0074",
+        "OEW-C-0076"
+      ],
+      "comp001_cd_domains": [
+        "CD01",
+        "CD02",
+        "CD12"
+      ]
     },
     {
       "id": "L3-19-B",
@@ -881,7 +1268,18 @@
       "competencies_provisional": [
         "D15"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0004",
+        "OEW-C-0050",
+        "OEW-C-0071",
+        "OEW-C-0073",
+        "OEW-C-0074"
+      ],
+      "comp001_cd_domains": [
+        "CD01",
+        "CD08",
+        "CD12"
+      ]
     },
     {
       "id": "L3-20-A",
@@ -906,7 +1304,20 @@
       "competencies_provisional": [
         "D15"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0047",
+        "OEW-C-0060",
+        "OEW-C-0069",
+        "OEW-C-0075",
+        "OEW-C-0076",
+        "OEW-C-0078"
+      ],
+      "comp001_cd_domains": [
+        "CD07",
+        "CD09",
+        "CD11",
+        "CD12"
+      ]
     },
     {
       "id": "L3-21-A",
@@ -929,7 +1340,18 @@
       "competencies_provisional": [
         "D15"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0006",
+        "OEW-C-0053",
+        "OEW-C-0072",
+        "OEW-C-0077",
+        "OEW-C-0078"
+      ],
+      "comp001_cd_domains": [
+        "CD01",
+        "CD08",
+        "CD12"
+      ]
     },
     {
       "id": "L3-C01-A",
@@ -951,7 +1373,14 @@
       "competencies_provisional": [
         "D01"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0016",
+        "OEW-C-0017",
+        "OEW-C-0018"
+      ],
+      "comp001_cd_domains": [
+        "CD03"
+      ]
     },
     {
       "id": "L3-C01-B",
@@ -975,7 +1404,16 @@
       "competencies_provisional": [
         "D01"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0017",
+        "OEW-C-0018",
+        "OEW-C-0019",
+        "OEW-C-0020",
+        "OEW-C-0021"
+      ],
+      "comp001_cd_domains": [
+        "CD03"
+      ]
     },
     {
       "id": "L3-C02-A",
@@ -1000,7 +1438,18 @@
       "competencies_provisional": [
         "D08"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0016",
+        "OEW-C-0020",
+        "OEW-C-0027",
+        "OEW-C-0028",
+        "OEW-C-0034"
+      ],
+      "comp001_cd_domains": [
+        "CD03",
+        "CD04",
+        "CD05"
+      ]
     },
     {
       "id": "L3-C03-A",
@@ -1025,7 +1474,24 @@
       "competencies_provisional": [
         "D08"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0011",
+        "OEW-C-0012",
+        "OEW-C-0017",
+        "OEW-C-0020",
+        "OEW-C-0034",
+        "OEW-C-0035",
+        "OEW-C-0062",
+        "OEW-C-0065",
+        "OEW-C-0067"
+      ],
+      "comp001_cd_domains": [
+        "CD02",
+        "CD03",
+        "CD05",
+        "CD10",
+        "CD11"
+      ]
     },
     {
       "id": "L3-C04-A",
@@ -1051,7 +1517,23 @@
       "competencies_provisional": [
         "D08"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0017",
+        "OEW-C-0018",
+        "OEW-C-0019",
+        "OEW-C-0020",
+        "OEW-C-0021",
+        "OEW-C-0022",
+        "OEW-C-0023",
+        "OEW-C-0027",
+        "OEW-C-0032",
+        "OEW-C-0034"
+      ],
+      "comp001_cd_domains": [
+        "CD03",
+        "CD04",
+        "CD05"
+      ]
     },
     {
       "id": "L3-C05-A",
@@ -1078,7 +1560,21 @@
       "competencies_provisional": [
         "D08"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0012",
+        "OEW-C-0014",
+        "OEW-C-0017",
+        "OEW-C-0018",
+        "OEW-C-0019",
+        "OEW-C-0034",
+        "OEW-C-0046"
+      ],
+      "comp001_cd_domains": [
+        "CD02",
+        "CD03",
+        "CD05",
+        "CD07"
+      ]
     },
     {
       "id": "L3-C06-A",
@@ -1105,7 +1601,26 @@
       "competencies_provisional": [
         "D08"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0011",
+        "OEW-C-0016",
+        "OEW-C-0018",
+        "OEW-C-0023",
+        "OEW-C-0027",
+        "OEW-C-0028",
+        "OEW-C-0030",
+        "OEW-C-0034",
+        "OEW-C-0035",
+        "OEW-C-0036",
+        "OEW-C-0054"
+      ],
+      "comp001_cd_domains": [
+        "CD02",
+        "CD03",
+        "CD04",
+        "CD05",
+        "CD08"
+      ]
     },
     {
       "id": "L3-C06-B",
@@ -1128,7 +1643,18 @@
       "competencies_provisional": [
         "D08"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0035",
+        "OEW-C-0036",
+        "OEW-C-0037",
+        "OEW-C-0044",
+        "OEW-C-0072"
+      ],
+      "comp001_cd_domains": [
+        "CD05",
+        "CD06",
+        "CD12"
+      ]
     },
     {
       "id": "L3-C07-A",
@@ -1154,7 +1680,22 @@
       "competencies_provisional": [
         "D04"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0016",
+        "OEW-C-0018",
+        "OEW-C-0025",
+        "OEW-C-0026",
+        "OEW-C-0027",
+        "OEW-C-0028",
+        "OEW-C-0033",
+        "OEW-C-0071"
+      ],
+      "comp001_cd_domains": [
+        "CD03",
+        "CD04",
+        "CD05",
+        "CD12"
+      ]
     },
     {
       "id": "L3-C08-A",
@@ -1178,7 +1719,20 @@
       "competencies_provisional": [
         "D13"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0002",
+        "OEW-C-0003",
+        "OEW-C-0018",
+        "OEW-C-0024",
+        "OEW-C-0037",
+        "OEW-C-0047"
+      ],
+      "comp001_cd_domains": [
+        "CD01",
+        "CD03",
+        "CD05",
+        "CD07"
+      ]
     },
     {
       "id": "L3-C09-A",
@@ -1204,7 +1758,19 @@
       "competencies_provisional": [
         "D09"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0039",
+        "OEW-C-0045",
+        "OEW-C-0046",
+        "OEW-C-0047",
+        "OEW-C-0048",
+        "OEW-C-0075"
+      ],
+      "comp001_cd_domains": [
+        "CD06",
+        "CD07",
+        "CD12"
+      ]
     },
     {
       "id": "L3-C10-A",
@@ -1229,7 +1795,17 @@
       "competencies_provisional": [
         "D10"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0049",
+        "OEW-C-0050",
+        "OEW-C-0051",
+        "OEW-C-0052",
+        "OEW-C-0053",
+        "OEW-C-0055"
+      ],
+      "comp001_cd_domains": [
+        "CD08"
+      ]
     },
     {
       "id": "L3-C11-A",
@@ -1255,7 +1831,20 @@
       "competencies_provisional": [
         "D14"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0059",
+        "OEW-C-0065",
+        "OEW-C-0066",
+        "OEW-C-0067",
+        "OEW-C-0068",
+        "OEW-C-0069",
+        "OEW-C-0076"
+      ],
+      "comp001_cd_domains": [
+        "CD09",
+        "CD11",
+        "CD12"
+      ]
     },
     {
       "id": "L3-C12-A",
@@ -1280,7 +1869,23 @@
       "competencies_provisional": [
         "D12"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0003",
+        "OEW-C-0007",
+        "OEW-C-0057",
+        "OEW-C-0059",
+        "OEW-C-0060",
+        "OEW-C-0061",
+        "OEW-C-0062",
+        "OEW-C-0063",
+        "OEW-C-0064"
+      ],
+      "comp001_cd_domains": [
+        "CD01",
+        "CD02",
+        "CD09",
+        "CD10"
+      ]
     },
     {
       "id": "L3-C12-B",
@@ -1302,7 +1907,18 @@
       "competencies_provisional": [
         "D12"
       ],
-      "fine_78_competency_codes": null
+      "fine_78_competency_codes": [
+        "OEW-C-0044",
+        "OEW-C-0063",
+        "OEW-C-0071",
+        "OEW-C-0072",
+        "OEW-C-0074"
+      ],
+      "comp001_cd_domains": [
+        "CD06",
+        "CD10",
+        "CD12"
+      ]
     }
   ]
 }
