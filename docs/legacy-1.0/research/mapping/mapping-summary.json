@@ -1,0 +1,80 @@
+{
+ "map001_rows": 120,
+ "map001_relations": {
+  "PARTIAL": 62,
+  "RELATED": 42,
+  "UNCERTAIN": 5,
+  "EQ": 3,
+  "NARROW": 3,
+  "NONE": 5
+ },
+ "site_covered": 45,
+ "cd_covered": 78,
+ "cd_direct": 56,
+ "cd_uncertain_only": [
+  "OEW-C-0023",
+  "OEW-C-0045",
+  "OEW-C-0049",
+  "OEW-C-0063"
+ ],
+ "cd_related_or_none": [
+  "OEW-C-0004",
+  "OEW-C-0005",
+  "OEW-C-0006",
+  "OEW-C-0010",
+  "OEW-C-0013",
+  "OEW-C-0014",
+  "OEW-C-0015",
+  "OEW-C-0029",
+  "OEW-C-0034",
+  "OEW-C-0035",
+  "OEW-C-0038",
+  "OEW-C-0052",
+  "OEW-C-0055",
+  "OEW-C-0059",
+  "OEW-C-0060",
+  "OEW-C-0070",
+  "OEW-C-0075",
+  "OEW-C-0077"
+ ],
+ "map002_rows": 78,
+ "map003_rows": 210,
+ "map003_relations": {
+  "BROAD": 4,
+  "RELATED": 66,
+  "PARTIAL": 100,
+  "EQ": 14,
+  "UNCERTAIN": 26
+ },
+ "kn_covered": 63,
+ "concepts_mapped": 201,
+ "concepts_total": 760,
+ "research_nodes": 2000,
+ "unmatched": 1799,
+ "unmatched_by_type": {
+  "domain": 5,
+  "subject": 21,
+  "module": 157,
+  "concept": 559,
+  "source": 393,
+  "claim": 434,
+  "research_question": 125,
+  "knowledge_gap": 105
+ },
+ "eligibility": {
+  "candidate-after-review": 86,
+  "research-link-only": 57,
+  "hold-concept-needs-review": 16,
+  "hold-concept-background-only": 2,
+  "hold-site-pending-review": 49
+ },
+ "kn_status": {
+  "approved": 48,
+  "structure-adopted-content-pending-review": 15
+ },
+ "concept_status_mapped": {
+  "active": 174,
+  "background-only": 5,
+  "needs-review": 22
+ }
+}

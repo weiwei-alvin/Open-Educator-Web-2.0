@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:oew:schemas:curriculum-module-index",
+  "title": "OEW L3 Curriculum Module Index",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["$schema", "id", "version", "status", "description", "modules", "policy"],
+  "properties": {
+    "$schema": {"const": "schemas/curriculum-module-index.schema.json"},
+    "id": {"const": "oew-l3-curriculum-module-index"},
+    "version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+    "status": {"const": "planning-index-pending-human-review"},
+    "description": {"type": "string", "minLength": 20},
+    "modules": {
+      "type": "array", "minItems": 21, "maxItems": 21,
+      "items": {"$ref": "#/$defs/module"}
+    },
+    "policy": {
+      "type": "object", "additionalProperties": false,
+      "required": ["oneModulePerDiscipline", "stableIdRule", "pendingItemsRecommendationEligible", "courseProductionAllowed"],
+      "properties": {
+        "oneModulePerDiscipline": {"const": true},
+        "stableIdRule": {"type": "string", "minLength": 20},
+        "pendingItemsRecommendationEligible": {"const": false},
+        "courseProductionAllowed": {"const": false}
+      }
+    }
+  },
+  "$defs": {
+    "module": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "level", "parentId", "titleZh", "titleEn", "status", "recommendationEligible", "teacherProblem", "focus", "knowledgeNodeIds", "prerequisiteDisciplineIds", "competencyDomains", "relatedExistingCourseIds", "scopeExclusions", "humanReviewRequired"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^L3-DISC[0-9]{2}-01$"},
+        "level": {"const": 3},
+        "parentId": {"type": "string", "pattern": "^DISC-[0-9]{2}$"},
+        "titleZh": {"type": "string", "minLength": 2},
+        "titleEn": {"type": "string", "minLength": 2},
+        "status": {"enum": ["existing-structure-content-pending-review", "proposed-outline-pending-human-review"]},
+        "recommendationEligible": {"const": false},
+        "teacherProblem": {"type": "string", "minLength": 8},
+        "focus": {"type": "string", "minLength": 8},
+        "knowledgeNodeIds": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "pattern": "^KN-"}},
+        "prerequisiteDisciplineIds": {"type": "array", "uniqueItems": true, "items": {"type": "string", "pattern": "^DISC-[0-9]{2}$"}},
+        "competencyDomains": {
+          "type": "array", "minItems": 1,
+          "items": {"type": "object", "additionalProperties": false, "required": ["code", "relation"], "properties": {"code": {"type": "string", "pattern": "^D(0[1-9]|1[0-5])$"}, "relation": {"enum": ["primary", "supporting"]}}}
+        },
+        "relatedExistingCourseIds": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 3}},
+        "scopeExclusions": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 8}},
+        "humanReviewRequired": {"const": true}
+      }
+    }
+  }
+}
