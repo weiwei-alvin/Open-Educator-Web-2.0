@@ -1,0 +1,244 @@
+{
+  "approvalPolicy": "External resources are reference-only. Creator approval of original OEW micro-modules (2026-12-11) does not approve external resource reuse or recommendation; resources remain pending-human-approval until source, link, competency fit, practice task, and licence are separately approved. Learning paths use approved OEW micro-modules, not external resources.",
+  "frameworkVersion": "0.2.0",
+  "id": "oew-approved-resource-library",
+  "resources": [
+    {
+      "approvalStatus": "pending-human-approval",
+      "competencyIds": [
+        "d12-differentiation-and-inclusion.learner-variability",
+        "d12-differentiation-and-inclusion.differentiation"
+      ],
+      "costStatus": "free",
+      "domainId": "d12-differentiation-and-inclusion",
+      "estimatedMinutes": 30,
+      "id": "learner-context-mixed-ability-needs-analysis",
+      "practiceTask": "Draft five de-identified needs-analysis questions and identify one low-risk participation route for learners who rarely speak.",
+      "publisher": "British Council TeachingEnglish",
+      "sourceUrl": "https://www.teachingenglish.org.uk/professional-development/teachers/planning-lessons-and-courses/teaching-mixed-ability-classes-1",
+      "title": "Teaching mixed ability classes 1",
+      "verificationBasis": "Official TeachingEnglish page indexed with needs-analysis content; direct HEAD request timed out during verification.",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "approvalStatus": "pending-human-approval",
+      "competencyIds": [
+        "d02-second-language-acquisition.learner-development",
+        "d02-second-language-acquisition.input-interaction-output"
+      ],
+      "costStatus": "free",
+      "domainId": "d02-second-language-acquisition",
+      "estimatedMinutes": 25,
+      "id": "learner-context-cambridge-learning-and-learner",
+      "practiceTask": "Choose one language-learning concept and write how it changes the support offered to a silent learner.",
+      "publisher": "Cambridge English",
+      "sourceUrl": "https://www.cambridgeenglish.org/educators-organisations/professional-development/teaching-framework/learning/",
+      "title": "Learning and the learner",
+      "verificationBasis": "Official Cambridge English page returned HTTP 200 and describes language-learning concepts and learner awareness.",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "approvalStatus": "pending-human-approval",
+      "competencyIds": [
+        "d01-linguistic-knowledge.grammar",
+        "d01-linguistic-knowledge.discourse"
+      ],
+      "costStatus": "free",
+      "domainId": "d01-linguistic-knowledge",
+      "estimatedMinutes": 30,
+      "id": "language-expertise-jazzing-up-grammar",
+      "practiceTask": "For one grammar point, write its form, meaning, real use, likely learner error, and three level-appropriate examples.",
+      "publisher": "British Council TeachingEnglish",
+      "sourceUrl": "https://www.teachingenglish.org.uk/professional-development/teachers/planning-lessons-and-courses/jazzing-grammar",
+      "title": "Jazzing up grammar",
+      "verificationBasis": "Official TeachingEnglish article indexed with grammar-teaching content; direct HEAD request timed out during verification.",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "approvalStatus": "pending-human-approval",
+      "competencyIds": [
+        "d08-language-skills-pedagogy.pronunciation-pedagogy"
+      ],
+      "costStatus": "free",
+      "domainId": "d08-language-skills-pedagogy",
+      "estimatedMinutes": 30,
+      "id": "language-expertise-phonemic-chart-activities",
+      "practiceTask": "Select one sound contrast learners confuse and plan a five-minute listening-and-production check.",
+      "publisher": "British Council TeachingEnglish",
+      "sourceUrl": "https://www.teachingenglish.org.uk/comment/212872",
+      "title": "Core pronunciation activities using the phonemic chart",
+      "verificationBasis": "Official TeachingEnglish article indexed with phonemic-chart pronunciation activities; direct HEAD request timed out during verification.",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "approvalStatus": "pending-human-approval",
+      "competencyIds": [
+        "d05-curriculum-design.backward-design",
+        "d05-curriculum-design.curriculum-alignment"
+      ],
+      "costStatus": "free",
+      "domainId": "d05-curriculum-design",
+      "estimatedMinutes": 35,
+      "id": "instructional-design-ucsd-course-design",
+      "practiceTask": "Rewrite one lesson as desired result, acceptable evidence, then learning activities; remove any activity that does not serve the evidence.",
+      "publisher": "UC San Diego Digital Learning",
+      "sourceUrl": "https://digitallearning.ucsd.edu/instructors/resources/course-design.html",
+      "title": "Course Design Resources",
+      "verificationBasis": "University page returned HTTP 200 and is indexed with the three backward-design stages and alignment guidance.",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "approvalStatus": "pending-human-approval",
+      "competencyIds": [
+        "d12-differentiation-and-inclusion.inclusion",
+        "d12-differentiation-and-inclusion.differentiation"
+      ],
+      "costStatus": "free",
+      "domainId": "d12-differentiation-and-inclusion",
+      "estimatedMinutes": 35,
+      "id": "instructional-design-cast-udl-guidelines",
+      "practiceTask": "Add one alternative way to participate and one scaffold that can be gradually removed from an existing speaking task.",
+      "publisher": "CAST",
+      "sourceUrl": "https://udlguidelines.cast.org/",
+      "title": "CAST Universal Design for Learning Guidelines",
+      "verificationBasis": "Official CAST UDL Guidelines site returned HTTP 200.",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "approvalStatus": "pending-human-approval",
+      "competencyIds": [
+        "d07-language-teaching-methodology.questioning"
+      ],
+      "costStatus": "free",
+      "domainId": "d07-language-teaching-methodology",
+      "estimatedMinutes": 30,
+      "id": "classroom-interaction-asking-questions",
+      "practiceTask": "Script three open questions and mark a deliberate five-second wait after each before nomination.",
+      "publisher": "British Council TeachingEnglish",
+      "sourceUrl": "https://www.teachingenglish.org.uk/comment/214707",
+      "title": "Asking questions",
+      "verificationBasis": "Official TeachingEnglish article indexed with questioning and wait-time guidance; direct HEAD request timed out during verification.",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "approvalStatus": "pending-human-approval",
+      "competencyIds": [
+        "d11-classroom-management.participation-structures",
+        "d11-classroom-management.classroom-management"
+      ],
+      "costStatus": "free",
+      "domainId": "d11-classroom-management",
+      "estimatedMinutes": 30,
+      "id": "classroom-interaction-collaborative-classroom",
+      "practiceTask": "Design a pair task with assigned roles, sentence starters, and a low-risk route into whole-class sharing.",
+      "publisher": "British Council TeachingEnglish",
+      "sourceUrl": "https://www.teachingenglish.org.uk/community/magazine/how-can-i-make-my-classroom-more-collaborative",
+      "title": "How can I make my classroom more collaborative?",
+      "verificationBasis": "Official TeachingEnglish article indexed with collaborative group-work guidance; direct HEAD request timed out during verification.",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "approvalStatus": "pending-human-approval",
+      "competencyIds": [
+        "d10-assessment-and-feedback.formative-assessment",
+        "d10-assessment-and-feedback.assessment-alignment"
+      ],
+      "costStatus": "free",
+      "domainId": "d10-assessment-and-feedback",
+      "estimatedMinutes": 35,
+      "id": "assessment-evidence-cambridge-formative-assessment-kit",
+      "practiceTask": "Choose one low-burden formative tool and define what result would change the next lesson.",
+      "publisher": "Cambridge University Press & Assessment",
+      "sourceUrl": "https://www.cambridgeenglish.org/latinamerica/images/637019-end-of-year-celebration-and-formative-assessment-kit-2021.pdf",
+      "title": "Formative assessment kit",
+      "verificationBasis": "Official Cambridge PDF returned HTTP 200 and contains practical formative-assessment tools.",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "approvalStatus": "pending-human-approval",
+      "competencyIds": [
+        "d10-assessment-and-feedback.feedback"
+      ],
+      "costStatus": "free",
+      "domainId": "d10-assessment-and-feedback",
+      "estimatedMinutes": 30,
+      "id": "assessment-evidence-feedback-that-works",
+      "practiceTask": "Rewrite three vague comments as specific, actionable feedback with a clear next step.",
+      "publisher": "British Council TeachingEnglish",
+      "sourceUrl": "https://www.teachingenglish.org.uk/sites/teacheng/files/media/documents/HANDOUT_WEBINAR_Zarina_Zhakhanova_August2026.pdf",
+      "title": "Feedback that works: Turning assessment into growth",
+      "verificationBasis": "Official TeachingEnglish webinar handout indexed with effective-feedback criteria; direct HEAD request timed out during verification.",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "approvalStatus": "pending-human-approval",
+      "competencyIds": [
+        "d14-digital-and-ai-pedagogy.ai-output-evaluation",
+        "d14-digital-and-ai-pedagogy.privacy-safety"
+      ],
+      "costStatus": "free",
+      "domainId": "d14-digital-and-ai-pedagogy",
+      "estimatedMinutes": 35,
+      "id": "technology-ai-unesco-teacher-framework",
+      "practiceTask": "Audit one AI-generated activity for accuracy, learner agency, privacy, bias, and a low-technology alternative.",
+      "publisher": "UNESCO",
+      "sourceUrl": "https://www.unesco.org/en/articles/ai-competency-framework-teachers",
+      "title": "AI competency framework for teachers",
+      "verificationBasis": "Official UNESCO page indexed with the teacher AI competency framework; direct HEAD request was closed by the remote server.",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "approvalStatus": "pending-human-approval",
+      "competencyIds": [
+        "d14-digital-and-ai-pedagogy.digital-resources",
+        "d14-digital-and-ai-pedagogy.privacy-safety"
+      ],
+      "costStatus": "free",
+      "domainId": "d14-digital-and-ai-pedagogy",
+      "estimatedMinutes": 35,
+      "id": "technology-ai-digcompedu-framework",
+      "practiceTask": "Select one digital resource and record its learning purpose, accessibility barriers, copyright status, and fallback if technology fails.",
+      "publisher": "European Commission Joint Research Centre",
+      "sourceUrl": "https://joint-research-centre.ec.europa.eu/scientific-activities/key-competences-lifelong-learning/digcompedu/digcompedu-framework_en",
+      "title": "DigCompEdu framework",
+      "verificationBasis": "Official European Commission JRC page indexed with DigCompEdu areas; direct HEAD request returned HTTP 429.",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "approvalStatus": "pending-human-approval",
+      "competencyIds": [
+        "d15-professional-development.reflection",
+        "d15-professional-development.professional-growth"
+      ],
+      "costStatus": "free",
+      "domainId": "d15-professional-development",
+      "estimatedMinutes": 40,
+      "id": "ethics-reflection-taking-responsibility-pd",
+      "practiceTask": "Write a one-page development plan linking one classroom problem, evidence, learning action, and review date.",
+      "publisher": "British Council TeachingEnglish",
+      "sourceUrl": "https://www.teachingenglish.org.uk/sites/teacheng/files/J105_09_Taking_responsibility_professional%20development_web.pdf",
+      "title": "Taking responsibility for professional development",
+      "verificationBasis": "Official TeachingEnglish PDF indexed with reflective practice and teacher-research guidance; direct HEAD request timed out during verification.",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "approvalStatus": "pending-human-approval",
+      "competencyIds": [
+        "d15-professional-development.teacher-inquiry",
+        "d15-professional-development.reflection"
+      ],
+      "costStatus": "free",
+      "domainId": "d15-professional-development",
+      "estimatedMinutes": 30,
+      "id": "ethics-reflection-classroom-action-research",
+      "practiceTask": "Turn one teaching puzzle into a question, one de-identified evidence source, and a keep-adjust-stop review.",
+      "publisher": "British Council TeachingEnglish",
+      "sourceUrl": "https://www.teachingenglish.org.uk/professional-development/teacher-educators/teaching-teachers/classroom-action-research",
+      "title": "Classroom action research",
+      "verificationBasis": "Official TeachingEnglish article indexed with classroom action-research steps; direct HEAD request timed out during verification.",
+      "verifiedAt": "2026-12-11"
+    }
+  ],
+  "version": "0.1.0",
+  "coverageNote": "Fourteen candidate resources remapped to the RS-001 fifteen-domain framework. Coverage is incomplete: D03, D04, D06, D09, and D13 currently have no candidate resource. All resources remain pending-human-approval."
+}

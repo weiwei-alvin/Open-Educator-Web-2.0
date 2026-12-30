@@ -1,0 +1,28 @@
+claim_id,location,claim_summary,unit_concept,source_id,source_status,allowed_wording,prohibited_wording
+P1-C01,01 §0,先寫預期結果再定證據最後排活動的程序,MOD-C01,OEW-R-11-S010 Wiggins & McTighe 2005,HOLD - bibliographic only; original not read,程序引自已核准 MOD-C01 原創表述;書目引用,宣稱讀過原典;複製 UbD 文字/模板/圖表/WHERETO 細節;宣稱效果
+P1-C02,01 課1.2,內容持續增加而時間固定時深度被壓縮的條件式取捨,OEW-U-0075 K-0362,OEW-R-11-S014 OECD 2020,CONDITIONAL - official full text located QA-002 pending INT-001,跨國政策分析的條件式敘述,刪減必然改善學習;複製 OECD 圖表 (OECD Terms 非 CC)
+P1-C03,01 課1.1/1.3,利害關係人成功定義拉扯與刪減決策紀錄 (原創合成判準),OEW-U-0075 K-0360/K-0363,S014 CONDITIONAL + original synthesis,CONDITIONAL,原創判讀工具;來源範圍揭露,宣稱逐概念來源已修復 (B-P0-1 模組共用 source_ids 未解)
+P1-C04,01 課2.1,分科 vs 整合何者較優證據不足,OEW-U-0078 K-0376,OEW-R-11-S020 Kreijkes & Greatorex 2024,PASS-WITH-SCOPE in register; full text read in QA-002 pending INT-001 re-review,保守結論:9 篇回顧皆 critically low,反向宣稱整合課程有效
+P1-C05,01 課2.2,核心基礎依賴/補救兩檢驗 (原創合成);總綱核心素養參照,OEW-U-0078 K-0378,S015 MOE 2021 school-scope + original synthesis,PASS limited scope (school only),學校場域規範;其他場域明示參照,外推總綱法規效力至補習/線上/成人
+P1-C06,01 課3.1,意圖/實施/評量三層課程對比操作 (原創整理);建構對齊K-0372屬NO-GO U-0077未講授,OEW-U-0080 K-0382,original synthesis; K-0382 trace pending B-P0-1,NEEDS REVIEW - per-concept trace not repaired,概念層操作整理;揭露追溯待修復,宣稱對齊提升成效;把Biggs S007歸屬K-0382或講授K-0372
+P1-C07,01 課3.2,DOK 四層標籤粗分任務深度,OEW-U-0080 K-0383,OEW-R-11-S006 Webb 1997,HOLD - secondary labels only,二手標籤教學;逐處揭露未讀專論,宣稱逐字出自專論;當已驗證量尺
+P1-C08,01 課3.3,主題x認知要求矩陣與對齊指數為測量工具,OEW-U-0080 K-0384,OEW-R-11-S009 Porter 2002,PASS-WITH-SCOPE - abstract,對齊指數=分布一致性測量,對齊指數高=教學品質高/成效好
+P1-C09,01 課4.2,實施理解由忠實演進至相互調適/生成,OEW-U-0081 K-0386/K-0387/K-0388,OEW-R-11-S017 Hou & Gau 2018,PASS-WITH-SCOPE - abstract; history analysis,歷史/概念層敘述,調適比忠實有效的效應宣稱
+P1-C10,01 課4.3,單一個案中時間教材不匹配等與回報失真並存,OEW-U-0081 K-0390,OEW-R-11-S018 Adnan & Prihananto 2022,PASS-WITH-SCOPE - abstract; single Indonesia case,可能/在此個案中;能力因素不能排除,必然導致形式主義與造假的因果定律;普遍化
+P1-C11,accessible,替代格式降低存取障礙的設計意圖;WCAG 2.2 AA 目標,accessible GO items,OEW-R-11-S016 CAST UDL 3.0,HOLD - background only; copyright CAST,目標非符合宣稱;官方頁背景引用,宣稱符合 AA 未實測;複製 CAST 圖形組織者;UDL 效果已驗證
+P1-C12,全課程,完成課程不等於能力認證;主張上限 L2;不排名不給總分,all,COMP-002/COMP-003 provisional; QA-002 B-P1-5,NEEDS REVIEW,暫定判準形成性使用,切截分數;認證;正式診斷目標 (含 C-0049 軟相依 B-P1-3)
+P1-C13,排除聲明,U-0076/0077/0079/0082 理論與六個 needs-review 概念未講授,NO-GO + excluded concepts,QA-002 B-P0-1/B-P0-2/B-P1-6,NO-GO / needs-review,僅點名缺口與解鎖條件,以案例/練習/摘要繞過阻斷
+P1-C14,01 課2.1,範圍與廣度-深度取捨兩欄操作 (原創合成),OEW-U-0078 K-0376,S014 OECD 2020 CONDITIONAL + original synthesis,CONDITIONAL,原創判讀工具;刪減決策歸K-0363工作表D,設立不教清單欄位或判準 (K-0377排除);宣稱刪減改善學習
+P1-C15,01 課3.4,垂直與水平銜接入口假設/出口承諾操作 (原創合成),OEW-U-0080 K-0385,original synthesis,NEEDS REVIEW - trace pending,實務檢查問題,宣稱來源已逐概念核驗
+P1-C16,01 課4.1,設計/實施/證據三分診斷 (原創合成),OEW-U-0081 K-0386,original synthesis,NEEDS REVIEW,診斷歸屬工具;承認單次證據有限,因果歸因宣稱
+P1-C17,02 工作表A-E,利害關係人/超載/範圍/刪減/基線盤點工具,U-0075/0078 practice,K-0360/0362/0363/0376/0378 + MOD-C01 baseline,CONDITIONAL / approved MOD-C01,去識別彙總;小班間接識別警語;合成標明,把盤點當K-0359/K-0361理論框架;蒐集可識別資料
+P1-C18,03 全步,MOD-C01程序:預期產出/證據/活動/鷹架淡出/決策點,practice CONT-0015/0023/0027,MOD-C01 creator-approved 2026-12-11; S010 HOLD tool-label disclosure,approved module; S010 HOLD bibliographic/tool note only,MOD-C01原創欄位;Studio模板欄位可留空並揭露,講授Enduring understanding等模板欄位;宣稱讀過UbD原典;複製模板
+P1-C19,03 §二,證據設計鄰接C-0049軟相依揭露,OEW-C-0049 soft dependency,QA-002 B-P1-3,needs-review competency,程序練習;非正式診斷,構念/主張框架作正式診斷目標
+P1-C20,04 維度1-3/6,MOD-C01四維判準改寫為檢核項目+落差型態+不適用條件,rubric review,MOD-C01 rubric; B-P1-5 untrialled,NEEDS REVIEW provisional,形成性自評/互評;無總分排名切截,序位量尺彙總;認證/績效判斷
+P1-C21,04 維度4/5,對齊銜接與實施可行性判讀 (時間算術K-0362),U-0080/0081 practice,K-0382-0385/K-0386-0390; K-0389 excluded,NEEDS REVIEW provisional,文件一致性檢視;K-0389邊界揭露,把對齊寫成有效;以實施條件框架判讀
+P1-C22,05 全步,反思/修訂/keep-adjust-stop;隱私邊界,U-0075/0081 practice,MOD-C01 improvement plan; QA-002 B-P1-4,NEEDS REVIEW; privacy protocol not legally reviewed,個人教學筆記/合成預演;去識別彙總,平台蒐集真實證據作正式判讀;因果宣稱
+P1-C23,cases 75/78,合成案例判讀:利害關係人/超載/範圍兩欄/核心基礎,U-0075/0078 case,S014 CONDITIONAL + original synthesis,CONDITIONAL; provisional keys B-P1-5,合成標明;不適用條件,切截分數;不教清單判準
+P1-C24,cases 80-A/B,DOK二手標籤判讀;對齊指數測量邊界,U-0080 case,S006 Webb HOLD secondary; S009 Porter abstract-scope,HOLD / PASS-WITH-SCOPE abstract,二手標籤揭露;指數=分布一致性,逐字出自Webb專論;指數高=品質高/成效好
+P1-C25,cases 81-A/B,預埋決策/歸屬判斷;單一個案型態判讀,U-0081 case,S018 Adnan abstract single case; K-0389 excluded,PASS-WITH-SCOPE abstract,相似不等於同因;K-0389邊界註記,必然導致形式主義造假;普遍化
+P1-C26,accessible,R-13-Q5間接gap-blocking揭露;worked-example等值,accessible GO items,OEW-R-13-Q5 gap-blocking; B-P2-5,NEEDS REVIEW,格式工程規格;WCAG目標未實測,宣稱無障礙設計已由研究驗證或符合AA
+P1-C27,worked-example,合成端到端範例 (工作表/草案/對齊圖/判讀/修訂),all GO practice,步驟2合成情境 + MOD-C01,synthetic; provisional,示範推理寫法;非標準答案,宣稱設計有效;作能力認證依據
