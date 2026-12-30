@@ -1,9 +1,0 @@
-{
-  "title": "OEW 互動教材示範：哪一個目標可以驗證？",
-  "language": "zh-TW",
-  "mainLibrary": "H5P.OewDemo",
-  "embedTypes": ["div"],
-  "preloadedDependencies": [
-    { "machineName": "H5P.OewDemo", "majorVersion": 1, "minorVersion": 0 }
-  ]
-}
