@@ -1,4 +1,13 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
+
+最後更新：2026-12-30（agy：新增自建課程設計 SOP v2.0 與 M3 3.1 標竿示範，分支 `docs/course-design-sop` 基於 `origin/main` `fee5871`）
+## 2026-12-30 agy：收錄 `docs/oew-course-design-sop.md`（v2.0）與 `docs/backward-design/m3-3-1-before-after-demo.md`
+
+- **做了什麼**：新增 `docs/oew-course-design-sop.md`（v2.0 自建課程設計與製作 SOP，含「教學本體四件套」、雙邊比例護欄與 6 大 Anti-Task-Dump 紅旗閘門）與 `docs/backward-design/m3-3-1-before-after-demo.md`（`M3 3.1` 完整 Before／After 標竿重寫示範）。全部本機 `file://` 連結已轉為 GitHub 相對路徑；**未更動任何正式課程 JSON**。
+- **與 `fee5871` 現況對齊**：建立分支時偵測到 `origin/main` 已推進至 `fee5871`（小卡：全課 62 節補教學）。已完整保留小卡變更，並於兩份文件中將 Before 盤點數據誠實錨定為 `a00ac34`（補教學前版本），同時註記 `fee5871` 已補齊 `text` 文字講解，而示範聚焦後續結構化深化（方法卡、術語卡、並排 `compare`、學生原文切片與移除重複任務）。
+- **驗證到哪一層（本機）**：檔案連結與區塊閉合檢查、`npm run check:content`、`npm test`、`npm run lint`（見本次回報）。
+- **未完成**：尚未開 PR／合併 `main`；`../lib/academy/registry.ts` 與 `./oew-new-subject-sop.md` 兩處連結待 `feat/three-tier-academy-architecture`（`4a18ab6`）與 `docs/new-subject-sop`（`6845027`）合併進 `main` 後生效。
+
 ## 2026-12-31 小卡：全課62節補教學教材（分支 `fix-53-teaching`，未推送）
 
 使用者指出 5.3 GRASPS 只有任務無教學，確認全課同病。M0–M8 共62節逐節擴寫既有 text 區塊：概念講解、好壞例子對照、常見錯誤、示範拆解，教學在任務之前；5.3 六要素逐欄（是什麼／好例／壞例／常見錯誤）＋完整示範拆解。中英同步、中文您稱呼、id／答案／案例數據未動、區塊數不變。教學變長使 m1.part2/m2/m3/m5/m6/m8 超100KB，依 FIX-29 拆 part2/part3 檔並更新 course.json unitFiles 與 catalog 接線，組裝後內容不變。驗證：lint 0 錯誤（5既有警告）、check:content 通過、npm test 211/211。未驗證：真瀏覽器閱讀體驗、各節建議時間未隨教學長度調整（待裁示）、試學。未推送，待核准。
