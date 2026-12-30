@@ -2,6 +2,14 @@
 
 > 更正註（2026-12-29，FIX-10）：以下 12-28～12-29 各條「未推送／未部署／待核准」是寫作當下狀態；這些改動多數已推送 main 並部署公開站（見 git log）。D2 README 已改 IndexedDB、D5 課綱形式移除不存在的工作坊、D6 tour 文案改兩個入口、D7 藍圖已入 repo `docs/backward-design/blueprint.md`。
 
+最後更新：2026-12-30（agy：新增新科目擴充 SOP，分支 `docs/new-subject-sop` 基於 `origin/main` `a00ac34`）
+## 2026-12-30 agy：收錄 `docs/oew-new-subject-sop.md`
+
+- **做了什麼**：新增 `docs/oew-new-subject-sop.md`（v1.0 新科目擴充標準作業手冊與 `S01`–`S04` 研究／整合／設計／審查指令模板），已將本機 `file://` 連結轉換為 GitHub 相對路徑。
+- **相關分支狀態備註**：戴良維於 2026-12-30 回報 `feat/three-tier-academy-architecture`（`4a18ab6`）審核通過；該分支維持原狀，尚未合併進 `main`（本文件引用的 `../lib/academy/registry.ts` 將於該分支合併後在 `main` 生效）。
+- **驗證到哪一層（本機）**：檔案相對連結與區塊閉合檢查、`npm run check:content`、`npm test`、`npm run lint`（見本次回報）。
+- **未完成**：尚未開 PR／合併 `main`；`oew-course-design-sop.md`（OEW 自建課程 SOP）尚待戴良維裁示是否收錄進 `docs/`。
+
 最後更新：2026-12-29（小卡，FIX-13/14/15/17 退件修復，分支 `fix-13-14-15-17-repair` 基於 main 28c6c7d，未推送）
 ## 2026-12-29 小卡：FIX-13/14/15/17 退件修復（未推送，待獨立複驗）
 
