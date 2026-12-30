@@ -13,6 +13,10 @@
   "en": "About 3 hours. Afterwards you can design near-authentic performance tasks with six elements, write rubric descriptions students understand, and show students beforehand what good looks like. The output is the formal version of the final task pieces “performance task” and “rubric”."
  },
  "status": "open",
+ "closing": {
+  "zh": "第二階段設計表已經存在這台裝置。成果、證據與任務都齊了，接下來規劃學生如何一步步走到任務那裡。",
+  "en": "Your stage-two design table is saved on this device. Results, evidence and task are ready; next, plan how students walk step by step towards the task."
+ },
  "steps": [
   {
    "id": "s51",
@@ -26,25 +30,251 @@
      "id": "m5-obj-5-1",
      "type": "text",
      "body": {
-      "zh": "本節目標：您能說明真實評量的判準，並判斷一項任務是否接近真實世界的運用情境。\n\n本模組貫穿案例的數字為示範彙總資料，不是真實班級紀錄。",
-      "en": "Section goal: You can state the criteria for authentic assessment and judge whether a task approaches real-world use.\n\nThe figures in this module's running case are illustrative aggregate data, not records of a real class."
+      "zh": "本節目標：您能說明真實評量的判準，並判斷一項任務是否接近真實世界的運用情境。\n\n本模組貫穿案例的數字為示範彙總資料，不是真實班級紀錄。\n\n本節約25分鐘（規劃值）：教學與拆解示範約占四成，引導練習與個人實作約占六成。",
+      "en": "Section goal: You can state the criteria for authentic assessment and judge whether a task approaches real-world use.\n\nThe figures in this module's running case are illustrative aggregate data, not records of a real class.\n\nAbout 25 minutes (planned value): instruction and worked demonstration take about forty percent; guided practice and individual work take about sixty percent."
+     }
+    },
+    {
+     "id": "m5-s51-case",
+     "type": "text",
+     "body": {
+      "zh": "先走進這間教室：穿上記者背心，做的還是選擇題\n\n為了讓評量「更真實」，老師把教室布置成新聞編輯室，學生穿上記者背心、拿著採訪證，任務卻是完成十題文法選擇。學生玩得很開心，照片也拍得很好看。活動結束後老師看著答卷想：拿掉背心與布景，這份評量和上週的小考有什麼不同？讀者是誰、成果給誰用、學生做了什麼決定，全都沒有改變。真實感被裝飾出來了，任務本身卻沒有靠近真實運用。這一節用四項判準檢查一項任務到底有多真實，並練習把裝飾換成受眾與決策。",
+      "en": "Step into this classroom: reporter vests on, multiple choice underneath\n\nTo make assessment “more authentic,” the teacher turns the classroom into a newsroom; students wear reporter vests and press passes, yet the task is ten grammar multiple-choice items. Students have fun and the photos look great. Afterwards the teacher looks at the answer sheets and wonders: remove the vests and set, and how does this differ from last week’s quiz? Who the audience is, who uses the product, and what decisions students made — none of it changed. Authenticity was decorated on; the task itself never moved closer to real use. This section checks how authentic a task really is with four criteria and practices replacing decoration with audience and decisions."
      }
     },
     {
      "id": "m5-pkg-5-1-task",
      "type": "text",
      "body": {
-      "zh": "5.1 真實評量（Authentic Assessment）\n\n概念講解：真實評量不是把題目搬到校外，也不是加上故事包裝，而是讓學生在接近真實運用的條件下，整合所學完成一件有用途的事。判斷真實程度可用四項判準：\n- 真實受眾與用途：有具體的人會使用成果，並因此做決定，而不是只有教師打分數。\n- 真實決策與權衡：學生需要自己判斷、取捨與說明理由，答案不是唯一抄寫路徑。\n- 接近真實的限制與資源：時間、資訊、工具的條件像真實情境，包含事前未知的部分。\n- 整合運用：產出需要組合多項知識與技能，而不是重現單一記憶點。\n真實與否是程度問題。教室內的模擬可以很真實，只要受眾、決策與限制成立；校外活動也可能只是裝飾，若學生全程照指令填空。檢驗法很簡單：拿掉情境包裝，工作有沒有改變？受眾會不會因為成果而做不同決定？兩者皆否，情境就是裝飾。\n\n好壞對照：弱的設計是購物故事包裝的拼字測驗——故事拿掉，題目完全一樣。較好的設計是寫信給交換學生報告近況：讀者真的需要資訊，學生要決定說什麼、怎麼說，時態選擇會影響讀者理解。\n常見錯誤：角色扮演加填空、受眾存在但學生無決策、為了真實犧牲可評量性或隱私安全。真實評量仍要能取證：若情境太真實而無法觀察個人表現，就要調整設計，而不是放棄判斷。\n\n本節任務：請您比較裝飾性情境與有真實決策的任務，指出差異。\n建議 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。",
-      "en": "5.1 Authentic Assessment\n\nConcept: authentic assessment does not mean moving tasks outside school or wrapping them in a story; it means students integrate what they have learned to complete something useful under conditions close to real use. Four criteria judge the degree of authenticity:\n- Real audience and purpose: a specific person will use the result and make a decision because of it, rather than only a teacher assigning a score.\n- Real decisions and trade-offs: students must judge, choose, and explain reasons themselves; there is no single copying path to the answer.\n- Near-real constraints and resources: time, information, and tool conditions resemble the real situation, including parts unknown in advance.\n- Integrated use: the product requires combining several kinds of knowledge and skill, not reproducing a single memory point.\nAuthenticity is a matter of degree. A classroom simulation can be highly authentic if audience, decisions, and constraints hold; an off-campus activity can still be mere decoration if students fill in blanks under instructions throughout. The test is simple: remove the scenario wrapping — does the work change? Will the audience decide differently because of the result? If both answers are no, the scenario is decoration.\n\nStrong vs. weak: a weak design is a spelling test wrapped in a shopping story — remove the story and the items are identical. A stronger design is writing to an exchange student about recent life: the reader genuinely needs the information, the student decides what to say and how, and tense choices affect the reader's understanding.\nCommon mistakes: role-play plus fill-in-the-blank, an audience that exists while students make no decisions, and sacrificing assessability or privacy and safety for authenticity. Authentic assessment must still yield evidence: if a situation is so real that individual performance cannot be observed, adjust the design rather than abandoning judgment.\n\nYour task: Compare a decorative scenario with a task involving a real decision, and identify the difference.\nSuggested time: 20 minutes — 4 minutes reading the demonstration, 4 minutes making a situational judgment, 9 minutes on your own design, and 3 minutes comparing and revising."
+      "zh": "5.1 真實評量（Authentic Assessment）\n\n概念講解：真實評量不是把題目搬到校外，也不是加上故事包裝，而是讓學生在接近真實運用的條件下，整合所學完成一件有用途的事。判斷真實程度可用四項判準：\n- 真實受眾與用途：有具體的人會使用成果，並因此做決定，而不是只有教師打分數。\n- 真實決策與權衡：學生需要自己判斷、取捨與說明理由，答案不是唯一抄寫路徑。\n- 接近真實的限制與資源：時間、資訊、工具的條件像真實情境，包含事前未知的部分。\n- 整合運用：產出需要組合多項知識與技能，而不是重現單一記憶點。\n真實與否是程度問題。教室內的模擬可以很真實，只要受眾、決策與限制成立；校外活動也可能只是裝飾，若學生全程照指令填空。檢驗法很簡單：拿掉情境包裝，工作有沒有改變？受眾會不會因為成果而做不同決定？兩者皆否，情境就是裝飾。",
+      "en": "5.1 Authentic Assessment\n\nConcept: authentic assessment does not mean moving tasks outside school or wrapping them in a story; it means students integrate what they have learned to complete something useful under conditions close to real use. Four criteria judge the degree of authenticity:\n- Real audience and purpose: a specific person will use the result and make a decision because of it, rather than only a teacher assigning a score.\n- Real decisions and trade-offs: students must judge, choose, and explain reasons themselves; there is no single copying path to the answer.\n- Near-real constraints and resources: time, information, and tool conditions resemble the real situation, including parts unknown in advance.\n- Integrated use: the product requires combining several kinds of knowledge and skill, not reproducing a single memory point.\nAuthenticity is a matter of degree. A classroom simulation can be highly authentic if audience, decisions, and constraints hold; an off-campus activity can still be mere decoration if students fill in blanks under instructions throughout. The test is simple: remove the scenario wrapping — does the work change? Will the audience decide differently because of the result? If both answers are no, the scenario is decoration."
      }
+    },
+    {
+     "id": "m5-s51-core",
+     "type": "text",
+     "body": {
+      "zh": "好壞對照：弱的設計是購物故事包裝的拼字測驗——故事拿掉，題目完全一樣。較好的設計是寫信給交換學生報告近況：讀者真的需要資訊，學生要決定說什麼、怎麼說，時態選擇會影響讀者理解。\n常見錯誤：角色扮演加填空、受眾存在但學生無決策、為了真實犧牲可評量性或隱私安全。真實評量仍要能取證：若情境太真實而無法觀察個人表現，就要調整設計，而不是放棄判斷。",
+      "en": "Strong vs. weak: a weak design is a spelling test wrapped in a shopping story — remove the story and the items are identical. A stronger design is writing to an exchange student about recent life: the reader genuinely needs the information, the student decides what to say and how, and tense choices affect the reader's understanding.\nCommon mistakes: role-play plus fill-in-the-blank, an audience that exists while students make no decisions, and sacrificing assessability or privacy and safety for authenticity. Authentic assessment must still yield evidence: if a situation is so real that individual performance cannot be observed, adjust the design rather than abandoning judgment."
+     }
+    },
+    {
+     "id": "m5-s51-method",
+     "type": "method-card",
+     "name": {
+      "zh": "真實任務四判準檢查",
+      "en": "Four-criteria check for authentic tasks"
+     },
+     "how": [
+      {
+       "zh": "逐項問：成果有真實使用者嗎？學生要做取捨決定嗎？限制接近真實運用嗎？需要整合多種能力嗎？",
+       "en": "Ask item by item: Is there a real user of the product? Must students make trade-off decisions? Do constraints resemble real use? Must several abilities be integrated?"
+      },
+      {
+       "zh": "拿掉裝飾（服裝、布景、地點）再看一次：任務若與小考無異，先改受眾與決策，不要加裝飾。",
+       "en": "Remove decoration (costumes, sets, location) and look again: if the task is then identical to a quiz, revise audience and decisions first instead of adding decoration."
+      },
+      {
+       "zh": "最後對照成果：四判準通過的同時，目標能力必須在交付物中看得見。",
+       "en": "Finally check against outcomes: while passing the four criteria, the target ability must remain visible in the deliverable."
+      }
+     ],
+     "why": {
+      "zh": "四判準把「看起來真實」換成可檢查的條件，避免角色扮演與故事包裝冒充真實評量。",
+      "en": "The four criteria replace “looks authentic” with checkable conditions, preventing role-play and story packaging from impersonating authentic assessment."
+     },
+     "sources": [
+      {
+       "citation": "Wiggins, G., & McTighe, J. (2005). *Understanding by design* (expanded 2nd ed.). ASCD.",
+       "supports": {
+        "zh": "第二階段表現任務與真實情境證據的設計框架（書目層級引用，未讀全文核對）。",
+        "en": "The Stage 2 design framework for performance tasks and authentic-context evidence (bibliography-level citation, full text not yet checked)."
+       }
+      },
+      {
+       "citation": "Brookhart, S. M. (2013). *How to create and use rubrics for formative assessment and grading*. ASCD.",
+       "supports": {
+        "zh": "規準描述與表現品質判讀的實務背景（書目層級引用，未讀全文核對）。",
+        "en": "Practical background on rubric descriptors and judging performance quality (bibliography-level citation, full text not yet checked)."
+       }
+      }
+     ],
+     "when": [
+      {
+       "zh": "設計表現任務或檢視現有活動是否只是包裝時。",
+       "en": "When designing performance tasks or checking whether an existing activity is only packaging."
+      },
+      {
+       "zh": "學生玩得開心、卻看不出目標能力時。",
+       "en": "When students enjoy themselves but the target ability stays invisible."
+      }
+     ],
+     "notWhen": [
+      {
+       "zh": "目標只是快速確認記憶或辨識時，用選答題即可，不必包裝成真實任務。",
+       "en": "When the goal is only quick recall or recognition checks; selected-response items suffice without authentic packaging."
+      },
+      {
+       "zh": "真實情境涉及隱私或安全風險時，先處理同意與替代方案，不要為了真實硬闖。",
+       "en": "When real contexts involve privacy or safety risks, handle consent and alternatives first instead of forcing authenticity."
+      }
+     ]
+    },
+    {
+     "id": "m5-s51-terms",
+     "type": "glossary",
+     "title": {
+      "zh": "本模組術語（點開看白話解釋）",
+      "en": "Module terms (open each for a plain explanation)"
+     },
+     "note": {
+      "zh": "真實評量、表現任務與規準是本模組的三個支點。",
+      "en": "Authentic assessment, performance tasks, and rubrics are this module’s three pivots."
+     },
+     "terms": [
+      {
+       "id": "authentic-assessment",
+       "term": "Authentic Assessment",
+       "name": {
+        "zh": "真實評量",
+        "en": "Authentic assessment"
+       },
+       "plain": {
+        "zh": "讓學生在接近真實運用的條件下整合所學，成果有使用者、決策與限制。",
+        "en": "Students integrate learning under conditions close to real use, with a user, decisions, and constraints."
+       },
+       "example": {
+        "zh": "校刊訪談摘要幫助新生決定是否參加社團，編輯決定是否刊登。",
+        "en": "A school-paper interview summary helps new students decide whether to join; an editor decides on publication."
+       },
+       "confusion": {
+        "zh": "搬到校外或加上故事包裝，不自動變真實；關鍵在受眾與決策。",
+        "en": "Moving off campus or adding story packaging does not automatically create authenticity; audience and decisions are key."
+       },
+       "later": {
+        "zh": "本節與 5.4 情境、角色與限制",
+        "en": "This section and 5.4, situation, role, and constraints"
+       }
+      },
+      {
+       "id": "performance-task",
+       "term": "Performance Task",
+       "name": {
+        "zh": "表現任務",
+        "en": "Performance task"
+       },
+       "plain": {
+        "zh": "學生要產出或表現的完整任務，構成包含角色、受眾、條件、交付物與規準。",
+        "en": "A complete task students produce or perform, composed of role, audience, conditions, deliverables, and standards."
+       },
+       "example": {
+        "zh": "未預演訪談加個人摘要，分別證明承接與忠實轉述。",
+        "en": "An unrehearsed interview plus a personal summary, evidencing follow-up and faithful retelling separately."
+       },
+       "confusion": {
+        "zh": "只有題目沒有構成，學生各答各的，評閱無從比較。",
+        "en": "A topic without components makes students answer different questions and marking incomparable."
+       },
+       "later": {
+        "zh": "5.2 表現任務的構成、5.3 六要素框架",
+        "en": "5.2 components of performance tasks; 5.3 the six-element framework"
+       }
+      },
+      {
+       "id": "rubric",
+       "term": "Rubric",
+       "name": {
+        "zh": "評量規準",
+        "en": "Rubric"
+       },
+       "plain": {
+        "zh": "用可觀察的行為描述說明做到什麼樣子算好，分面向或整體判斷，不合併成單一數字。",
+        "en": "Observable behavioral descriptions of what good looks like, judged by facet or holistically, not merged into a single number."
+       },
+       "example": {
+        "zh": "承接回答分四級，從查清歧義到有機會卻未接續。",
+        "en": "Responding to answers in four levels, from clarifying ambiguity to not responding despite the opportunity."
+       },
+       "confusion": {
+        "zh": "優良、認真等評價標籤不是規準描述；要寫看得見的行為。",
+        "en": "Labels like excellent or earnest are not rubric descriptors; write visible behavior."
+       },
+       "later": {
+        "zh": "5.5 整體與分析規準、5.6 四級表現描述",
+        "en": "5.5 holistic and analytic rubrics; 5.6 four-level descriptions"
+       }
+      }
+     ]
     },
     {
      "id": "m5-pkg-5-1-demo",
      "type": "text",
      "body": {
-      "zh": "示範：校刊需要一段能讓新生了解社團經驗的受訪者介紹。採訪者要決定追問哪件事，確認內容後交給編輯。\n\n示範拆解：逐項對照四項判準。受眾與用途：新生要靠這段介紹了解社團，編輯要決定是否刊登，成果真的被使用。決策與權衡：採訪者要自己決定追問哪件事、保留哪些內容，沒有唯一答案。限制與資源：受訪者的經驗事前未知，必須當場聽、當場判斷。整合運用：提問、承接、摘要、時態選擇要同時運作。請注意，這個任務完全在教室內完成，卻具備真實評量的條件——真實感來自受眾與決策，不來自地點。下面的判斷，請您也用四項判準逐項檢查，而不是憑感覺。",
-      "en": "Demonstration: The school newspaper needs an introduction to an interviewee that helps new students understand club experience. The interviewer must decide what to follow up on, confirm the content, and then hand it to the editor.\n\nUnpacking the demonstration: check the four criteria one by one. Audience and purpose: new students rely on this introduction to understand the club, and the editor decides whether to publish, so the result is genuinely used. Decisions and trade-offs: the interviewer decides what to follow up on and what content to keep; there is no single answer. Constraints and resources: the interviewee's experience is unknown in advance and must be heard and judged on the spot. Integrated use: questioning, building on answers, summarizing, and tense choice must operate together. Note that this task is completed entirely in the classroom yet meets the conditions of authentic assessment — authenticity comes from audience and decisions, not from location. In the judgment below, check the four criteria one by one rather than going by feel."
+      "zh": "示範：校刊需要一段能讓新生了解社團經驗的受訪者介紹。採訪者要決定追問哪件事，確認內容後交給編輯。\n\n示範拆解：逐項對照四項判準。受眾與用途：新生要靠這段介紹了解社團，編輯要決定是否刊登，成果真的被使用。決策與權衡：採訪者要自己決定追問哪件事、保留哪些內容，沒有唯一答案。限制與資源：受訪者的經驗事前未知，必須當場聽、當場判斷。整合運用：提問、承接、摘要、時態選擇要同時運作。請注意，這個任務完全在教室內完成，卻具備真實評量的條件——真實感來自受眾與決策，不來自地點。下面的判斷，請您也用四項判準逐項檢查，而不是憑感覺。\n\n專家帶著想：把新聞編輯室改成真實任務\n\n問題原版是背心加選擇題。起疑的線索，是拿掉布景後任務與小考毫無差別——裝飾沒有改變學生要做的決定。逐步改分三步：先給成果一個真實使用者——校刊需要一段讓新生了解社團經驗的受訪者介紹；再把決策交給學生——追問哪件事、確認哪些內容，由採訪者判斷；最後保留真實限制——受訪者經驗事前未知，必須當場聽、當場判斷。改完的好版本完全在教室內完成，卻具備受眾、決策、限制與整合四項條件。改過頭的反例，是為了真實把學生直接送到校外採訪陌生人，卻沒有處理同意與安全，也沒有讓任務對準成果——地點變真了，評量反而失焦。真實感來自受眾與決策，不來自地點與服裝。",
+      "en": "Demonstration: The school newspaper needs an introduction to an interviewee that helps new students understand club experience. The interviewer must decide what to follow up on, confirm the content, and then hand it to the editor.\n\nUnpacking the demonstration: check the four criteria one by one. Audience and purpose: new students rely on this introduction to understand the club, and the editor decides whether to publish, so the result is genuinely used. Decisions and trade-offs: the interviewer decides what to follow up on and what content to keep; there is no single answer. Constraints and resources: the interviewee's experience is unknown in advance and must be heard and judged on the spot. Integrated use: questioning, building on answers, summarizing, and tense choice must operate together. Note that this task is completed entirely in the classroom yet meets the conditions of authentic assessment — authenticity comes from audience and decisions, not from location. In the judgment below, check the four criteria one by one rather than going by feel.\n\nThinking with an expert: turning the newsroom into an authentic task\n\nThe original version is vests plus multiple choice. The clue that raises doubt: strip the set away and the task is identical to a quiz — decoration changed no decision students had to make. The revision takes three steps: give the product a real user — the school paper needs an interviewee introduction that helps new students understand club experience; hand decisions to students — what to follow up and what to verify is the interviewer’s judgment; keep real constraints — the interviewee’s experience is unknown in advance and must be heard and judged on the spot. The improved version happens entirely inside the classroom yet meets all four conditions: audience, decisions, constraints, and integration. The overdone version sends students off campus to interview strangers in the name of authenticity, without consent or safety arrangements and without aligning the task to outcomes — the location becomes real while the assessment loses focus. Authenticity comes from audience and decisions, not from place and costume."
      }
+    },
+    {
+     "id": "m5-s51-compare",
+     "type": "compare",
+     "title": {
+      "zh": "正反例對照：裝飾的真實與判準的真實",
+      "en": "Contrast: decorated authenticity versus criterial authenticity"
+     },
+     "columns": [
+      {
+       "zh": "看似做到，其實還差一步",
+       "en": "Looks done, one step short"
+      },
+      {
+       "zh": "真正往前一步",
+       "en": "A real step further"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "任務",
+        "en": "Task"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "扮演記者完成十題文法選擇，讀者與用途都不存在。",
+          "en": "Role-play a reporter and complete ten grammar items; no audience or use exists."
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "交付一段訪談摘要，幫助新生決定是否參加社團，編輯決定是否刊登。",
+          "en": "Deliver an interview summary that helps new students decide whether to join the club; an editor decides whether to publish."
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "決策",
+        "en": "Decisions"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "答案唯一，學生不做任何取捨。",
+          "en": "One correct answer; students make no trade-offs."
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "採訪者自己決定追問哪件事、保留哪些內容，沒有唯一答案。",
+          "en": "The interviewer decides what to follow up and what to keep; there is no single answer."
+         }
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "m5-pkg-5-1-judge",
@@ -62,8 +292,8 @@
      "id": "m5-pkg-5-1-answer",
      "type": "text",
      "body": {
-      "zh": "參考解析（先完成上方判斷再讀）\n\n交付一段幫助新生決定是否參加社團的訪談摘要，保留具體事件與經驗差異。文法選擇題可留作準備。\n\n帶回您的教案（工作表任務）：指出真正會使用成果的人、需要做的決定，以及能刪去的一項情境裝飾。請在工作表記下初稿或回答、支持判斷的材料，以及比對範例後保留或改動的地方。\n\n交件前核對：比較裝飾性情境與有真實決策的任務，指出差異。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。",
-      "en": "Reference analysis (complete the judgment above before reading)\n\nHave students produce an interview summary that helps new students decide whether to join a club, preserving specific events and differences in experience. The grammar multiple-choice questions can remain as preparation.\n\nTake it back to your lesson plan (workbook task): Identify the person who will actually use the result, the decision they need to make, and one piece of scenario decoration that can be removed. In the workbook, record your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: Compare a decorative scenario with a task involving a real decision, and identify the difference. Mark where in your work a peer can confirm this requirement, and fill any gap with another concrete example."
+      "zh": "參考解析（先完成上方判斷再讀）\n\n交付一段幫助新生決定是否參加社團的訪談摘要，保留具體事件與經驗差異。文法選擇題可留作準備。",
+      "en": "Reference analysis (complete the judgment above before reading)\n\nHave students produce an interview summary that helps new students decide whether to join a club, preserving specific events and differences in experience. The grammar multiple-choice questions can remain as preparation.\n\nTake it back to your lesson plan (workbook task): Identify the person who will actually use the result, the decision they need to make, and one piece of scenario decoration that can be removed. In the workbook, record your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example."
      }
     },
     {
@@ -159,25 +389,103 @@
      "id": "m5-obj-5-2",
      "type": "text",
      "body": {
-      "zh": "本節目標：您能拆解表現任務的構成要素，檢查任務是否完整且指向成果。",
-      "en": "Section goal: You can break a performance task into its components and check that it is complete and outcome-focused."
+      "zh": "本節目標：您能拆解表現任務的構成要素，檢查任務是否完整且指向成果。\n\n本節約25分鐘（規劃值）：教學與拆解示範約占四成，引導練習與個人實作約占六成。",
+      "en": "Section goal: You can break a performance task into its components and check that it is complete and outcome-focused.\n\nAbout 25 minutes (planned value): instruction and worked demonstration take about forty percent; guided practice and individual work take about sixty percent."
+     }
+    },
+    {
+     "id": "m5-s52-case",
+     "type": "text",
+     "body": {
+      "zh": "先走進這間教室：「寫一篇關於近況的作文」，收回來什麼都有\n\n老師在黑板寫下任務：「寫一篇關於近況的作文。」收回來的作品五花八門：有人寫三行，有人寫兩頁；有人抄課文改幾個字，有人認真寫自己的生活。評閱時老師發現自己無從下手——要評的是經驗表達、事件敘述，還是文法正確？學生也不知道寫給誰、寫多長、做到什麼樣算好。任務只有一個題目，構成要素幾乎全缺，於是每份作品都在回答不同的問題。這一節拆解表現任務的構成，檢查任務是否完整且指向成果。",
+      "en": "Step into this classroom: “write a composition about your recent life” brings back everything\n\nThe teacher writes the task on the board: “Write a composition about your recent life.” The returned work is all over the place: three lines from one student, two pages from another; one copies the textbook with a few words changed, another writes earnestly about their own life. Marking, the teacher finds no foothold — is this assessing expressing experience, recounting events, or grammatical accuracy? Students do not know who they are writing for, how long it should be, or what counts as good. The task is only a topic; nearly every component is missing, so each piece answers a different question. This section unpacks the components of a performance task and checks whether a task is complete and pointed at outcomes."
      }
     },
     {
      "id": "m5-pkg-5-2-task",
      "type": "text",
      "body": {
-      "zh": "5.2 表現任務的基本構成\n\n概念講解：表現任務（Performance Task）是從評量藍圖中挑出最需要整合的成果，設計成學生要產出或表現的完整任務。一個完整的表現任務有五個構成部分：\n- 成果指向：這個任務要證明哪項成果，教師心裡要清楚，學生也要知道方向。\n- 產出或表現：學生交什麼——作品、對話、簡報、實作，個人還是小組。\n- 過程證據：除了最終產品，是否需要留下過程紀錄，如草稿、錄音、決策紀錄；評協商能力就要有討論過程，只交成品看不到協商。\n- 條件與限制：可用資源、時間、是否可查資料、哪些部分必須個人完成、如何交件。\n- 成功規準：做到什麼樣子算好，學生事前看得懂，教師評閱時用同一把尺。\n設計順序是由成果反推：先定要證明的成果，再決定產出形式能讓那種能力現形，然後補過程證據、條件與規準。順序顛倒——先想好玩的產出再硬湊成果——最容易做出熱鬧但無法取證的任務。\n\n好壞對照：弱的任務只寫「寫一篇關於近況的作文」——讀者不明、形式不明、標準不明，學生只能猜教師想要什麼。較好的任務寫清讀者、產出、限制與規準，學生能直接照做，教師也能依規準判斷。\n常見錯誤：只寫產出不寫條件、用小組成品評個人能力、規準只存在教師腦中。學生版指令的檢查法：請一位讀者指出交什麼、怎麼做、怎樣算好；指不出來，就是構成缺漏。\n\n本節任務：請您由成果反推產出、限制與可觀察表現，寫出學生版任務。\n建議 25 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 14 分鐘、比對修訂 3 分鐘。",
-      "en": "5.2 The Basic Components of a Performance Task\n\nConcept: a performance task selects from the assessment blueprint the outcome that most needs integration and designs it as a complete task in which students produce or perform. A complete performance task has five components:\n- Outcome focus: which outcome the task is meant to evidence — clear in the teacher's mind, and known in direction to students.\n- Product or performance: what students submit — work, dialogue, presentation, practical performance — individually or in a group.\n- Process evidence: whether, beyond the final product, a record of the process is needed, such as drafts, recordings, or decision records; assessing negotiation requires the discussion process, since a finished product alone does not show negotiation.\n- Conditions and constraints: available resources, time, whether references may be consulted, which parts must be done individually, and how work is submitted.\n- Criteria for success: what counts as good, understandable to students beforehand and used as the same yardstick when the teacher marks.\nThe design order works backward from the outcome: first fix the outcome to be evidenced, then decide which product form lets that ability appear, then add process evidence, conditions, and criteria. Reversing the order — thinking of a fun product first and forcing an outcome onto it — most easily produces lively tasks that yield no evidence.\n\nStrong vs. weak: a weak task says only \"write an essay about recent life\" — reader unclear, format unclear, standards unclear, leaving students to guess what the teacher wants. A stronger task states the reader, product, constraints, and criteria clearly, so students can follow it directly and the teacher can judge by the criteria.\nCommon mistakes: stating the product but not the conditions, assessing individual ability from a group product, and keeping criteria only in the teacher's head. A check for student-facing instructions: ask a reader to point out what to submit, how to do it, and what counts as good; whatever cannot be pointed out is a missing component.\n\nYour task: Work backward from the outcome to the product, constraints, and observable performance, and write a student-facing version of the task.\nSuggested time: 25 minutes — 4 minutes reading the demonstration, 4 minutes making a situational judgment, 14 minutes on your own design, and 3 minutes comparing and revising."
+      "zh": "5.2 表現任務的基本構成\n\n概念講解：表現任務（Performance Task）是從評量藍圖中挑出最需要整合的成果，設計成學生要產出或表現的完整任務。一個完整的表現任務有五個構成部分：\n- 成果指向：這個任務要證明哪項成果，教師心裡要清楚，學生也要知道方向。\n- 產出或表現：學生交什麼——作品、對話、簡報、實作，個人還是小組。\n- 過程證據：除了最終產品，是否需要留下過程紀錄，如草稿、錄音、決策紀錄；評協商能力就要有討論過程，只交成品看不到協商。\n- 條件與限制：可用資源、時間、是否可查資料、哪些部分必須個人完成、如何交件。\n- 成功規準：做到什麼樣子算好，學生事前看得懂，教師評閱時用同一把尺。\n設計順序是由成果反推：先定要證明的成果，再決定產出形式能讓那種能力現形，然後補過程證據、條件與規準。順序顛倒——先想好玩的產出再硬湊成果——最容易做出熱鬧但無法取證的任務。",
+      "en": "5.2 The Basic Components of a Performance Task\n\nConcept: a performance task selects from the assessment blueprint the outcome that most needs integration and designs it as a complete task in which students produce or perform. A complete performance task has five components:\n- Outcome focus: which outcome the task is meant to evidence — clear in the teacher's mind, and known in direction to students.\n- Product or performance: what students submit — work, dialogue, presentation, practical performance — individually or in a group.\n- Process evidence: whether, beyond the final product, a record of the process is needed, such as drafts, recordings, or decision records; assessing negotiation requires the discussion process, since a finished product alone does not show negotiation.\n- Conditions and constraints: available resources, time, whether references may be consulted, which parts must be done individually, and how work is submitted.\n- Criteria for success: what counts as good, understandable to students beforehand and used as the same yardstick when the teacher marks.\nThe design order works backward from the outcome: first fix the outcome to be evidenced, then decide which product form lets that ability appear, then add process evidence, conditions, and criteria. Reversing the order — thinking of a fun product first and forcing an outcome onto it — most easily produces lively tasks that yield no evidence."
+     }
+    },
+    {
+     "id": "m5-s52-core",
+     "type": "text",
+     "body": {
+      "zh": "好壞對照：弱的任務只寫「寫一篇關於近況的作文」——讀者不明、形式不明、標準不明，學生只能猜教師想要什麼。較好的任務寫清讀者、產出、限制與規準，學生能直接照做，教師也能依規準判斷。\n常見錯誤：只寫產出不寫條件、用小組成品評個人能力、規準只存在教師腦中。學生版指令的檢查法：請一位讀者指出交什麼、怎麼做、怎樣算好；指不出來，就是構成缺漏。",
+      "en": "Strong vs. weak: a weak task says only \"write an essay about recent life\" — reader unclear, format unclear, standards unclear, leaving students to guess what the teacher wants. A stronger task states the reader, product, constraints, and criteria clearly, so students can follow it directly and the teacher can judge by the criteria.\nCommon mistakes: stating the product but not the conditions, assessing individual ability from a group product, and keeping criteria only in the teacher's head. A check for student-facing instructions: ask a reader to point out what to submit, how to do it, and what counts as good; whatever cannot be pointed out is a missing component."
      }
     },
     {
      "id": "m5-pkg-5-2-demo",
      "type": "text",
      "body": {
-      "zh": "示範：每人交一段未預演的訪談及個人摘要。訪談看能否承接，摘要看意思是否保留；不能從潤飾後文章推論即時口語。\n\n學生收到的正式任務（貫穿案例）：您是校刊採訪者。請替想參加志工服務的新生了解實際工作。與一位未事先排練的同學交換角色，各訪談約 90 秒。詢問經驗，聽到回答後找出一件事追問。可看地點與活動名詞，不可照讀問句。允許使用虛構角色，避免透露私人資料。每人交一段現場對話或教師觀察紀錄，以及兩至三句英文摘要。請圈出一處時態選擇並寫下理由。\n\n示範拆解：逐句標出構成——「您是校刊採訪者」是角色與成果方向；「替想參加志工服務的新生」是受眾；「未事先排練」「約 90 秒」「可看名詞、不可照讀問句」是條件與限制，保留判斷、移除無關障礙；「允許虛構角色」處理隱私；「現場對話或觀察紀錄」是過程證據，「兩至三句摘要」是產品，「圈出時態選擇並寫理由」讓理解現形。訪談與摘要分開交，是因為兩者證明不同能力，不能互相代替。下面的判斷，請您先問：要評的能力，在交付物中看得見嗎？",
-      "en": "Demonstration: Each student submits an unrehearsed interview and a personal summary. The interview shows whether they can build on responses; the summary shows whether meaning is preserved. Spontaneous speaking cannot be inferred from a polished piece of writing.\n\nThe formal task students receive (running case): You are a school-newspaper interviewer. Help new students who want to volunteer understand the actual work. Exchange roles with a classmate who has not rehearsed in advance, interviewing each other for about 90 seconds each. Ask about experience, and after hearing the answer, pick one thing to follow up on. You may look at place and activity nouns, but may not read questions aloud from a script. Fictional roles are allowed, to avoid revealing private information. Each person submits a record of the live dialogue or a teacher observation record, plus a two- to three-sentence English summary. Circle one tense choice and write down your reason.\n\nUnpacking the demonstration: label the components sentence by sentence — \"You are a school-newspaper interviewer\" gives the role and outcome direction; \"new students who want to volunteer\" is the audience; \"not rehearsed in advance,\" \"about 90 seconds,\" and \"may look at nouns, may not read questions from a script\" are conditions and constraints that keep judgment and remove irrelevant barriers; \"fictional roles are allowed\" handles privacy; the live dialogue or observation record is process evidence, the two- to three-sentence summary is the product, and circling a tense choice with a reason makes understanding visible. Interview and summary are submitted separately because they evidence different abilities and cannot replace each other. In the judgment below, first ask: is the ability to be assessed visible in what is submitted?"
+      "zh": "示範：每人交一段未預演的訪談及個人摘要。訪談看能否承接，摘要看意思是否保留；不能從潤飾後文章推論即時口語。\n\n學生收到的正式任務（貫穿案例）：您是校刊採訪者。請替想參加志工服務的新生了解實際工作。與一位未事先排練的同學交換角色，各訪談約 90 秒。詢問經驗，聽到回答後找出一件事追問。可看地點與活動名詞，不可照讀問句。允許使用虛構角色，避免透露私人資料。每人交一段現場對話或教師觀察紀錄，以及兩至三句英文摘要。請圈出一處時態選擇並寫下理由。\n\n示範拆解：逐句標出構成——「您是校刊採訪者」是角色與成果方向；「替想參加志工服務的新生」是受眾；「未事先排練」「約 90 秒」「可看名詞、不可照讀問句」是條件與限制，保留判斷、移除無關障礙；「允許虛構角色」處理隱私；「現場對話或觀察紀錄」是過程證據，「兩至三句摘要」是產品，「圈出時態選擇並寫理由」讓理解現形。訪談與摘要分開交，是因為兩者證明不同能力，不能互相代替。下面的判斷，請您先問：要評的能力，在交付物中看得見嗎？\n\n改過頭的反例提醒\n\n改完的好版本，每個構成部分都讓一種能力現形。改過頭的反例，是把指令寫成兩頁細則，連每句話的開頭都規定好——構成是齊全了，學生要做的判斷卻被指令全部做完。",
+      "en": "Demonstration: Each student submits an unrehearsed interview and a personal summary. The interview shows whether they can build on responses; the summary shows whether meaning is preserved. Spontaneous speaking cannot be inferred from a polished piece of writing.\n\nThe formal task students receive (running case): You are a school-newspaper interviewer. Help new students who want to volunteer understand the actual work. Exchange roles with a classmate who has not rehearsed in advance, interviewing each other for about 90 seconds each. Ask about experience, and after hearing the answer, pick one thing to follow up on. You may look at place and activity nouns, but may not read questions aloud from a script. Fictional roles are allowed, to avoid revealing private information. Each person submits a record of the live dialogue or a teacher observation record, plus a two- to three-sentence English summary. Circle one tense choice and write down your reason.\n\nUnpacking the demonstration: label the components sentence by sentence — \"You are a school-newspaper interviewer\" gives the role and outcome direction; \"new students who want to volunteer\" is the audience; \"not rehearsed in advance,\" \"about 90 seconds,\" and \"may look at nouns, may not read questions from a script\" are conditions and constraints that keep judgment and remove irrelevant barriers; \"fictional roles are allowed\" handles privacy; the live dialogue or observation record is process evidence, the two- to three-sentence summary is the product, and circling a tense choice with a reason makes understanding visible. Interview and summary are submitted separately because they evidence different abilities and cannot replace each other. In the judgment below, first ask: is the ability to be assessed visible in what is submitted?\n\nA warning about going too far\n\nIn the improved version each component makes one ability visible. The overdone version writes two pages of instructions prescribing even sentence openings — components are complete, but every judgment has been made by the instructions."
      }
+    },
+    {
+     "id": "m5-s52-compare",
+     "type": "compare",
+     "title": {
+      "zh": "正反例對照：只有題目與構成完整",
+      "en": "Contrast: topic only versus complete components"
+     },
+     "columns": [
+      {
+       "zh": "看似做到，其實還差一步",
+       "en": "Looks done, one step short"
+      },
+      {
+       "zh": "真正往前一步",
+       "en": "A real step further"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "指令",
+        "en": "Instructions"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "「寫一篇關於近況的作文。」受眾、條件、規準全缺。",
+          "en": "“Write a composition about your recent life.” Audience, conditions, and standards are all missing."
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "角色、受眾、條件、交付物與規準逐項寫清，學生知道為誰做、做到什麼樣。",
+          "en": "Role, audience, conditions, deliverables, and standards are each stated; students know for whom and how well."
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "交付物",
+        "en": "Deliverables"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "只交潤飾後文章，卻要評即時口語，能力被產出遮住。",
+          "en": "Only a polished essay is submitted, yet spontaneous speaking is judged; the product hides the ability."
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "現場對話紀錄加個人摘要，承接與忠實轉述各有證據。",
+          "en": "A live dialogue record plus a personal summary; follow-up and faithful retelling each have evidence."
+         }
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "m5-pkg-5-2-judge",
@@ -195,8 +503,8 @@
      "id": "m5-pkg-5-2-answer",
      "type": "text",
      "body": {
-      "zh": "參考解析（先完成上方判斷再讀）\n\n補一段討論錄音或個人決策紀錄，標出提案、回應與修正。不能讓版面美感代替協商表現。\n\n帶回您的教案（工作表任務）：寫一段學生能直接照做的任務指令，請讀者指出交什麼、怎麼做、怎樣算好。請在工作表記下初稿或回答、支持判斷的材料，以及比對範例後保留或改動的地方。\n\n交件前核對：由成果反推產出、限制與可觀察表現，寫出學生版任務。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。",
-      "en": "Reference analysis (complete the judgment above before reading)\n\nAdd a recording of the discussion or an individual decision record marking proposals, responses, and revisions. Layout aesthetics must not stand in for negotiation performance.\n\nTake it back to your lesson plan (workbook task): Write task instructions students can follow directly, and ask a reader to point out what to submit, how to do it, and what counts as good. In the workbook, record your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: Work backward from the outcome to the product, constraints, and observable performance, and write a student-facing version of the task. Mark where in your work a peer can confirm this requirement, and fill any gap with another concrete example."
+      "zh": "參考解析（先完成上方判斷再讀）\n\n補一段討論錄音或個人決策紀錄，標出提案、回應與修正。不能讓版面美感代替協商表現。",
+      "en": "Reference analysis (complete the judgment above before reading)\n\nAdd a recording of the discussion or an individual decision record marking proposals, responses, and revisions. Layout aesthetics must not stand in for negotiation performance.\n\nTake it back to your lesson plan (workbook task): Write task instructions students can follow directly, and ask a reader to point out what to submit, how to do it, and what counts as good. In the workbook, record your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example."
      }
     },
     {
@@ -292,25 +600,111 @@
      "id": "m5-obj-5-3",
      "type": "text",
      "body": {
-      "zh": "本節目標：您能運用六要素框架逐欄設計表現任務，確保任務完整且可評量。",
-      "en": "Section goal: You can use the six-element frame field by field to design a complete, assessable performance task."
+      "zh": "本節目標：您能運用六要素框架逐欄設計表現任務，確保任務完整且可評量。\n\n本節約30分鐘（規劃值）：教學與拆解示範約占四成，引導練習與個人實作約占六成。",
+      "en": "Section goal: You can use the six-element frame field by field to design a complete, assessable performance task.\n\nAbout 30 minutes (planned value): instruction and worked demonstration take about forty percent; guided practice and individual work take about sixty percent."
+     }
+    },
+    {
+     "id": "m5-s53-case",
+     "type": "text",
+     "body": {
+      "zh": "先走進這間教室：六欄都填了，任務卻咬不起來\n\n老師用六要素框架設計任務，六欄寫得滿滿的：目的「增進國際觀」、角色「小記者」、受眾「全班同學」、情境「製作三分鐘影片」、產出「影片一支」、規準「內容豐富、畫面精美」。學生交出來的影片確實精美，卻看不出任何訪談與追問能力；問學生為什麼這樣剪，答案是「這樣比較好看」。六欄形式上齊全，彼此卻沒有咬合：目的太大引導不了取捨，受眾只是評分者，規準獎勵的與目的無關。這一節逐欄檢查六要素的咬合，練習先定目的與受眾，再定產出與規準。",
+      "en": "Step into this classroom: all six boxes are filled, yet the task does not mesh\n\nThe teacher designs with the six-element framework and fills every box: goal “broaden international outlook,” role “junior reporter,” audience “the whole class,” situation “make a three-minute video,” product “one video,” standards “rich content, beautiful visuals.” The submitted videos are indeed beautiful, yet show no interviewing or follow-up ability; asked why they edited this way, students answer, “It looks better.” Formally all six boxes are complete, but they do not mesh: the goal is too large to guide trade-offs, the audience is merely the grader, and the standards reward things unrelated to the goal. This section checks how the six elements interlock, practicing goal and audience first, then product and standards."
      }
     },
     {
      "id": "m5-pkg-5-3-task",
      "type": "text",
      "body": {
-      "zh": "5.3 GRASPS 任務設計框架\n\n概念講解：GRASPS 是設計表現任務的六欄檢查表——G 目的（Goal）、R 角色（Role）、A 受眾（Audience）、S 情境與限制（Situation）、P 產出或表現（Product or Performance）、S 成功規準（Standards）。它不是填空遊戲：六欄互相咬合，改一欄要回看其他欄。設計時建議先定目的與受眾，再定產出與規準，最後包裝角色與情境；先想有趣情境再硬湊學習，最容易做出裝飾性任務。以下逐欄說明每欄是什麼、好壞對照與常見錯誤。\n\nG 目的（Goal）——是什麼：任務要達成什麼、為誰解決什麼問題，以及它與學習成果的關係。目的是學生做取捨時的依據。\n- 好：「協助新生判斷自己是否適合志工服務，並了解實際工作內容。」學生知道要查清什麼、保留什麼。\n- 壞：「完成一次訪談」或「練習現在完成式」——那是活動或教學目標，學生無從判斷內容取捨。\n- 常見錯誤：把課程目標原句抄進來；目的太大，如「增進國際觀」，無法引導任何決定；目的與最後的規準脫節。\n\nR 角色（Role）——是什麼：學生以什麼身分行動，角色帶來什麼責任與視角。角色必須改變學生的決定，否則只是頭銜。\n- 好：「校刊採訪者」要查證、追問並忠實轉述，角色直接決定工作方式。\n- 壞：「扮演記者」但工作只是完成文法選擇題——拿掉頭銜，工作完全不變。\n- 常見錯誤：角色需要學生不存在的權限或專業知識；角色與學生年齡、經驗落差太大，製造與目標無關的障礙。\n\nA 受眾（Audience）——是什麼：誰會使用成果、他們已經知道什麼、需要做什麼決定。受眾決定內容的深淺、術語與取捨。\n- 好：「想報名志工的新生」不懂術語、要決定是否參加，所以介紹要具體、要說清實際工作。\n- 壞：「老師」或「全班同學」的泛稱——那通常只是評分者，不是使用者，學生無從判斷寫給誰看。\n- 常見錯誤：受眾永遠不會看到成果；受眾需求與規準不一致，例如受眾需要簡明資訊，規準卻獎勵堆砌細節。\n\nS 情境與限制（Situation）——是什麼：任務發生的背景、事前未知的資訊，以及時間、資源與規則限制。好的限制製造與目標有關的判斷。\n- 好：「受訪者經驗事前未知；各訪談約 90 秒；可看名詞表，不可照讀問句。」未知迫使學生當場判斷，名詞表移除無關障礙。\n- 壞：限制全是格式，如字體、頁數、邊界；或毫無限制，學生可以照稿背誦，關鍵判斷被事先做完。\n- 常見錯誤：限制與目標能力無關，如拚打字速度；情境資訊全給完，學生無需提問；未處理隱私風險，要求學生透露私人資料。\n\nP 產出或表現（Product or Performance）——是什麼：學生交什麼、個人還是小組、是否包含過程證據。產出形式決定哪種能力看得見。\n- 好：「現場訪談加個人摘要，再圈出一處時態選擇並寫理由。」三部分各證明不同面向：承接、忠實轉述、理解。\n- 壞：只交潤飾後的文章，卻要評即時口語——產出把目標能力遮住了。\n- 常見錯誤：產出形式掩蓋目標能力，如用海報美感代替內容判斷；只有小組成品、沒有個人證據；產出過多，負擔壓過學習。\n\nS 成功規準（Standards）——是什麼：做到什麼樣子算好。規準要學生事前看得懂、評閱時觀察得到，並與目的對齊。這是最常被遺漏、卻最關鍵的一欄：沒有規準，學生只能猜教師想要什麼。\n- 好：「能問出經驗、承接細節追問、摘要忠實保留經驗與事件。」每項都可觀察，也正好回應目的。\n- 壞：「寫滿十句、整齊漂亮」——長度與格式代替了品質，達標也不能保證內容可信。\n- 常見錯誤：規準只有教師知道；規準與目的無關；把努力、態度寫進規準，卻無法一致判斷。\n\n六欄填完後做咬合檢查：目的與規準是否對齊？受眾需求是否反映在產出裡？情境限制是否讓目標能力現形、又沒有製造無關障礙？角色是否真的改變學生的決定？任一欄拿掉任務都不受影響，表示那一欄只是裝飾，應刪改。\n\n本節任務：請您逐欄教 GRASPS 六要素，先拆例再填自己的六欄，逐欄檢查。\n建議 30 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 19 分鐘、比對修訂 3 分鐘。",
-      "en": "5.3 The GRASPS Task Design Framework\n\nConcept: GRASPS is a six-column checklist for designing performance tasks — G Goal, R Role, A Audience, S Situation and constraints, P Product or Performance, and S Standards for success. It is not a fill-in game: the six columns interlock, and changing one means rechecking the others. When designing, fix the goal and audience first, then the product and standards, and package role and situation last; thinking of a fun situation first and forcing learning onto it most easily produces decorative tasks. Below, each column states what it is, a strong-versus-weak contrast, and common mistakes.\n\nG Goal — what it is: what the task is to achieve, whose problem it solves, and how it relates to the learning outcome. The goal is what students use to make trade-offs.\n- Strong: \"Help new students judge whether volunteer service suits them and understand the actual work.\" Students know what to find out and what to keep.\n- Weak: \"Complete an interview\" or \"Practice the present perfect\" — an activity or a teaching objective, giving students no basis for content decisions.\n- Common mistakes: copying the course objective verbatim; a goal so large, such as \"broaden global vision,\" that it guides no decision; a goal disconnected from the final standards.\n\nR Role — what it is: the identity in which students act, and the responsibilities and viewpoint the role brings. The role must change students' decisions, or it is only a title.\n- Strong: a \"school-newspaper interviewer\" must verify, follow up, and report faithfully; the role directly determines how the work is done.\n- Weak: \"Play a reporter\" while the work is only grammar multiple choice — remove the title and the work is unchanged.\n- Common mistakes: a role requiring authority or expertise students do not have; a role too far from students' age and experience, creating barriers unrelated to the goal.\n\nA Audience — what it is: who will use the result, what they already know, and what decision they must make. The audience determines depth, terminology, and selection of content.\n- Strong: \"new students who want to sign up as volunteers\" do not know the terminology and must decide whether to join, so the introduction must be concrete and clear about the actual work.\n- Weak: a generic \"the teacher\" or \"the whole class\" — usually only the marker, not a user, leaving students unable to judge whom they are writing for.\n- Common mistakes: an audience that will never see the result; audience needs inconsistent with the standards, as when the audience needs concise information but the standards reward piling up detail.\n\nS Situation and constraints — what it is: the background in which the task occurs, information unknown in advance, and limits on time, resources, and rules. Good constraints create judgment related to the goal.\n- Strong: \"The interviewee's experience is unknown in advance; about 90 seconds per interview; noun lists may be consulted, questions may not be read from a script.\" The unknown forces on-the-spot judgment, and the noun list removes an irrelevant barrier.\n- Weak: constraints that are all format, such as font, page count, and margins; or no constraints at all, so students can recite a script and the key judgments are made in advance.\n- Common mistakes: constraints unrelated to the target ability, such as typing speed; all situation information given away, so students need not ask anything; privacy risks unaddressed, requiring students to reveal personal information.\n\nP Product or Performance — what it is: what students submit, individually or in a group, and whether process evidence is included. The product form determines which ability becomes visible.\n- Strong: \"a live interview plus a personal summary, with one tense choice circled and a reason written.\" The three parts evidence different facets: building on answers, faithful reporting, and understanding.\n- Weak: submitting only a polished piece of writing while assessing spontaneous speaking — the product hides the target ability.\n- Common mistakes: a product form that masks the target ability, such as poster aesthetics replacing content judgment; only a group product with no individual evidence; so much product that burden overwhelms learning.\n\nS Standards — what it is: what counts as good. Standards must be understandable to students beforehand, observable when marking, and aligned with the goal. This is the most often omitted yet most critical column: without standards, students can only guess what the teacher wants.\n- Strong: \"able to ask about experience, follow up on details, and keep experience and events faithfully in the summary.\" Each item is observable and answers directly to the goal.\n- Weak: \"ten full sentences, neat and attractive\" — length and format replace quality, and meeting them does not guarantee credible content.\n- Common mistakes: standards known only to the teacher; standards unrelated to the goal; effort and attitude written into standards that cannot be judged consistently.\n\nAfter filling in the six columns, run an interlock check: Do goal and standards align? Are audience needs reflected in the product? Do the situation constraints let the target ability appear without creating irrelevant barriers? Does the role genuinely change students' decisions? If removing any column leaves the task unaffected, that column is decoration and should be revised or deleted.\n\nYour task: Work through the six GRASPS elements column by column — first unpack the example, then fill in your own six columns, checking each one.\nSuggested time: 30 minutes — 4 minutes reading the demonstration, 4 minutes making a situational judgment, 19 minutes on your own design, and 3 minutes comparing and revising."
+      "zh": "5.3 GRASPS 任務設計框架\n\n概念講解：GRASPS 是設計表現任務的六欄檢查表——G 目的（Goal）、R 角色（Role）、A 受眾（Audience）、S 情境與限制（Situation）、P 產出或表現（Product or Performance）、S 成功規準（Standards）。它不是填空遊戲：六欄互相咬合，改一欄要回看其他欄。設計時建議先定目的與受眾，再定產出與規準，最後包裝角色與情境；先想有趣情境再硬湊學習，最容易做出裝飾性任務。以下逐欄說明每欄是什麼；好壞對照見本節正反例表。\n\nG 目的（Goal）——是什麼：任務要達成什麼、為誰解決什麼問題，以及它與學習成果的關係。目的是學生做取捨時的依據。\n\nR 角色（Role）——是什麼：學生以什麼身分行動，角色帶來什麼責任與視角。角色必須改變學生的決定，否則只是頭銜。",
+      "en": "5.3 The GRASPS Task Design Framework\n\nConcept: GRASPS is a six-column checklist for designing performance tasks — G Goal, R Role, A Audience, S Situation and constraints, P Product or Performance, and S Standards for success. It is not a fill-in game: the six columns interlock, and changing one means rechecking the others. When designing, fix the goal and audience first, then the product and standards, and package role and situation last; thinking of a fun situation first and forcing learning onto it most easily produces decorative tasks. Below, each column states what it is; see this section’s contrast table for strong versus weak examples.\n\nG Goal — what it is: what the task is to achieve, whose problem it solves, and how it relates to the learning outcome. The goal is what students use to make trade-offs.\n\nR Role — what it is: the identity in which students act, and the responsibilities and viewpoint the role brings. The role must change students' decisions, or it is only a title."
+     }
+    },
+    {
+     "id": "m5-s53-core",
+     "type": "text",
+     "body": {
+      "zh": "A 受眾（Audience）——是什麼：誰會使用成果、他們已經知道什麼、需要做什麼決定。受眾決定內容的深淺、術語與取捨。\n\nS 情境與限制（Situation）——是什麼：任務發生的背景、事前未知的資訊，以及時間、資源與規則限制。好的限制製造與目標有關的判斷。",
+      "en": "A Audience — what it is: who will use the result, what they already know, and what decision they must make. The audience determines depth, terminology, and selection of content.\n\nS Situation and constraints — what it is: the background in which the task occurs, information unknown in advance, and limits on time, resources, and rules. Good constraints create judgment related to the goal."
+     }
+    },
+    {
+     "id": "m5-s53-core-2",
+     "type": "text",
+     "body": {
+      "zh": "P 產出或表現（Product or Performance）——是什麼：學生交什麼、個人還是小組、是否包含過程證據。產出形式決定哪種能力看得見。\n\nS 成功規準（Standards）——是什麼：做到什麼樣子算好。規準要學生事前看得懂、評閱時觀察得到，並與目的對齊。這是最常被遺漏、卻最關鍵的一欄：沒有規準，學生只能猜教師想要什麼。\n\n六欄填完後做咬合檢查：目的與規準是否對齊？受眾需求是否反映在產出裡？情境限制是否讓目標能力現形、又沒有製造無關障礙？角色是否真的改變學生的決定？任一欄拿掉任務都不受影響，表示那一欄只是裝飾，應刪改。",
+      "en": "P Product or Performance — what it is: what students submit, individually or in a group, and whether process evidence is included. The product form determines which ability becomes visible.\n\nS Standards — what it is: what counts as good. Standards must be understandable to students beforehand, observable when marking, and aligned with the goal. This is the most often omitted yet most critical column: without standards, students can only guess what the teacher wants.\n\nAfter filling in the six columns, run an interlock check: Do goal and standards align? Are audience needs reflected in the product? Do the situation constraints let the target ability appear without creating irrelevant barriers? Does the role genuinely change students' decisions? If removing any column leaves the task unaffected, that column is decoration and should be revised or deleted."
      }
     },
     {
      "id": "m5-pkg-5-3-demo",
      "type": "text",
      "body": {
-      "zh": "示範：G 協助新生了解志工生活；R 校刊記者；A 想報名的新生；S 受訪者的經驗事前未知；P 訪談加摘要；S 能釐清經驗、追問事件並忠實轉述。\n\n完整示範拆解：把六欄還原成學生收到的任務，逐句對照——「您是校刊採訪者」是 R，角色帶來查證與忠實轉述的責任；「替想參加志工服務的新生了解實際工作」同時寫了 G 與 A，目的與受眾在一句話裡對齊；「與未事先排練的同學交換角色，各訪談約 90 秒，可看名詞、不可照讀問句，允許虛構角色」是 S，未知資訊迫使當場判斷，名詞表與虛構角色分別移除詞彙障礙與隱私風險；「交現場對話紀錄、兩至三句摘要，圈出時態選擇並寫理由」是 P，三種產出各讓一種能力現形；最後的 S 規準「釐清經驗、追問事件、忠實轉述」正好逐項回應 G——新生能否了解志工生活，就看這三件事做到了沒有。\n咬合檢查示範：若把 A 換成社團幹部，G 要改為了解分工，P 的摘要重點與 S 規準也要跟著改；若拿掉 S 的「事前未知」，學生可以背稿，P 的訪談就不再證明承接能力，規準也無從判斷。六欄中任何一欄變動，其他欄都要回看——這就是逐欄設計、逐欄檢查的意思。下面的判斷，請您先把任務拆回六欄，看看哪幾欄是空的。",
-      "en": "Demonstration: G — help new students understand volunteer life; R — school-newspaper reporter; A — new students who want to sign up; S — the interviewee's experience is unknown in advance; P — an interview plus a summary; S — able to clarify experience, follow up on events, and report faithfully.\n\nUnpacking the complete demonstration: restore the six columns into the task students receive and match sentence by sentence — \"You are a school-newspaper interviewer\" is R, and the role brings responsibilities to verify and report faithfully; \"help new students who want to volunteer understand the actual work\" states G and A together, aligning goal and audience in one sentence; \"exchange roles with a classmate who has not rehearsed, about 90 seconds each, nouns may be consulted, questions may not be read from a script, fictional roles allowed\" is S, where unknown information forces on-the-spot judgment and the noun list and fictional roles remove vocabulary barriers and privacy risks respectively; \"submit a live dialogue record, a two- to three-sentence summary, and circle a tense choice with a reason\" is P, three products each letting one ability appear; and the final S standards, \"clarify experience, follow up on events, report faithfully,\" answer G item by item — whether new students can understand volunteer life depends on exactly these three things.\nInterlock check: if A changed to club officers, G would shift to understanding division of labor, and the summary focus in P and the standards in S would have to change with it; if the \"unknown in advance\" in S were removed, students could recite a script, the interview in P would no longer evidence building on answers, and the standards could not be judged. When any of the six columns changes, the others must be rechecked — that is what designing and checking column by column means. In the judgment below, first break the task back into six columns and see which ones are empty."
+      "zh": "示範：G 協助新生了解志工生活；R 校刊記者；A 想報名的新生；S 受訪者的經驗事前未知；P 訪談加摘要；S 能釐清經驗、追問事件並忠實轉述。\n\n完整示範拆解：把六欄還原成學生收到的任務，逐句對照——「您是校刊採訪者」是 R，角色帶來查證與忠實轉述的責任；「替想參加志工服務的新生了解實際工作」同時寫了 G 與 A，目的與受眾在一句話裡對齊；「與未事先排練的同學交換角色，各訪談約 90 秒，可看名詞、不可照讀問句，允許虛構角色」是 S，未知資訊迫使當場判斷，名詞表與虛構角色分別移除詞彙障礙與隱私風險；「交現場對話紀錄、兩至三句摘要，圈出時態選擇並寫理由」是 P，三種產出各讓一種能力現形；最後的 S 規準「釐清經驗、追問事件、忠實轉述」正好逐項回應 G——新生能否了解志工生活，就看這三件事做到了沒有。\n咬合檢查示範：若把 A 換成社團幹部，G 要改為了解分工，P 的摘要重點與 S 規準也要跟著改；若拿掉 S 的「事前未知」，學生可以背稿，P 的訪談就不再證明承接能力，規準也無從判斷。六欄中任何一欄變動，其他欄都要回看——這就是逐欄設計、逐欄檢查的意思。\n\n改過頭的反例提醒\n\n改完的好版本，拿掉任何一欄，任務都會出現缺口。改過頭的反例，是六欄寫得鉅細靡遺，連受訪者要說什麼都事先安排好——咬合是咬合了，未知與判斷卻被設計掉，任務退回照稿演出。",
+      "en": "Demonstration: G — help new students understand volunteer life; R — school-newspaper reporter; A — new students who want to sign up; S — the interviewee's experience is unknown in advance; P — an interview plus a summary; S — able to clarify experience, follow up on events, and report faithfully.\n\nUnpacking the complete demonstration: restore the six columns into the task students receive and match sentence by sentence — \"You are a school-newspaper interviewer\" is R, and the role brings responsibilities to verify and report faithfully; \"help new students who want to volunteer understand the actual work\" states G and A together, aligning goal and audience in one sentence; \"exchange roles with a classmate who has not rehearsed, about 90 seconds each, nouns may be consulted, questions may not be read from a script, fictional roles allowed\" is S, where unknown information forces on-the-spot judgment and the noun list and fictional roles remove vocabulary barriers and privacy risks respectively; \"submit a live dialogue record, a two- to three-sentence summary, and circle a tense choice with a reason\" is P, three products each letting one ability appear; and the final S standards, \"clarify experience, follow up on events, report faithfully,\" answer G item by item — whether new students can understand volunteer life depends on exactly these three things.\nInterlock check: if A changed to club officers, G would shift to understanding division of labor, and the summary focus in P and the standards in S would have to change with it; if the \"unknown in advance\" in S were removed, students could recite a script, the interview in P would no longer evidence building on answers, and the standards could not be judged. When any of the six columns changes, the others must be rechecked — that is what designing and checking column by column means.\n\nA warning about going too far\n\nIn the improved version, removing any box leaves a gap in the task. The overdone version writes the six boxes in exhaustive detail, even scripting what the interviewee will say — everything meshes, but unknowns and judgment are designed away and the task collapses back into performing a script."
      }
+    },
+    {
+     "id": "m5-s53-compare",
+     "type": "compare",
+     "title": {
+      "zh": "正反例對照：填滿六欄與六欄咬合",
+      "en": "Contrast: six filled boxes versus six meshing elements"
+     },
+     "columns": [
+      {
+       "zh": "看似做到，其實還差一步",
+       "en": "Looks done, one step short"
+      },
+      {
+       "zh": "真正往前一步",
+       "en": "A real step further"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "目的與規準",
+        "en": "Goal and standards"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "目的「增進國際觀」、規準「畫面精美」，兩者互不相干。",
+          "en": "Goal “broaden international outlook,” standards “beautiful visuals” — unrelated to each other."
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "目的「協助新生判斷是否適合志工服務」，規準逐項回應目的。",
+          "en": "Goal “help new students judge whether volunteering suits them,” with standards answering the goal item by item."
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "角色",
+        "en": "Role"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "「扮演記者」但工作是完成文法選擇，拿掉頭銜工作不變。",
+          "en": "“Play a reporter,” but the work is grammar multiple choice; remove the title and nothing changes."
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "校刊採訪者要查證、追問、忠實轉述，角色決定工作方式。",
+          "en": "A school-paper interviewer must verify, follow up, and retell faithfully; the role determines the work."
+         }
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "m5-pkg-5-3-judge",
@@ -328,8 +722,8 @@
      "id": "m5-pkg-5-3-answer",
      "type": "text",
      "body": {
-      "zh": "參考解析（先完成上方判斷再讀）\n\n影片是產出，三分鐘是限制。仍需交代目的、角色、受眾、情境與品質；長度達標不能保證內容可信。\n\n帶回您的教案（工作表任務）：完成六欄（G 目的、R 角色、A 受眾、S 情境與限制、P 產出、S 成功規準）後，把目的和最後的標準連起來，刪掉無助判斷的條件；並寫下學生版指令。請在工作表記下初稿或回答、支持判斷的材料，以及比對範例後保留或改動的地方。\n\n交件前核對：逐欄教 GRASPS 六要素，先拆例再填自己的六欄，逐欄檢查。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。",
-      "en": "Reference analysis (complete the judgment above before reading)\n\nThe video is the product and three minutes is a constraint. The goal, role, audience, situation, and quality still need to be specified; meeting the length requirement does not guarantee credible content.\n\nTake it back to your lesson plan (workbook task): After completing the six columns (G goal, R role, A audience, S situation and constraints, P product, S standards for success), connect the goal with the final standards, delete conditions that do not help judgment, and write the student-facing instructions. In the workbook, record your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: Work through the six GRASPS elements column by column — first unpack the example, then fill in your own six columns, checking each one. Mark where in your work a peer can confirm this requirement, and fill any gap with another concrete example."
+      "zh": "參考解析（先完成上方判斷再讀）\n\n影片是產出，三分鐘是限制。仍需交代目的、角色、受眾、情境與品質；長度達標不能保證內容可信。",
+      "en": "Reference analysis (complete the judgment above before reading)\n\nThe video is the product and three minutes is a constraint. The goal, role, audience, situation, and quality still need to be specified; meeting the length requirement does not guarantee credible content.\n\nTake it back to your lesson plan (workbook task): After completing the six columns (G goal, R role, A audience, S situation and constraints, P product, S standards for success), connect the goal with the final standards, delete conditions that do not help judgment, and write the student-facing instructions. In the workbook, record your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example."
      }
     },
     {
@@ -412,10 +806,217 @@
      }
     }
    ]
+  },
+  {
+   "id": "s54",
+   "title": {
+    "zh": "5.4 情境、角色與限制",
+    "en": "5.4 Situation, Role, and Constraints"
+   },
+   "minutes": 25,
+   "blocks": [
+    {
+     "id": "m5-obj-5-4",
+     "type": "text",
+     "body": {
+      "zh": "本節目標：您能設計有挑戰性但公平的情境、角色與限制，讓任務既真實又可完成。\n\n本節約25分鐘（規劃值）：教學與拆解示範約占四成，引導練習與個人實作約占六成。",
+      "en": "Section goal: You can design challenging yet fair situations, roles, and constraints so tasks are both realistic and doable.\n\nAbout 25 minutes (planned value): instruction and worked demonstration take about forty percent; guided practice and individual work take about sixty percent."
+     }
+    },
+    {
+     "id": "m5-s54-case",
+     "type": "text",
+     "body": {
+      "zh": "先走進這間教室：限制加得越多，學生越不敢開口\n\n為了讓訪談「更嚴謹」，老師加上層層限制：全程錄影公開播放、不得看任何筆記、不得停頓超過三秒、必須問滿五題。結果平常能聊的學生也僵住了，錄影裡多數時間是沉默與道歉。老師原本想測即時口語，測到的卻是公開露面的壓力與記憶負荷。限制本身不是壞事，問題在於限制與目標無關時，它製造的是障礙而不是判斷。這一節設計有挑戰性但公平的情境、角色與限制，練習保留目標挑戰、降低無關障礙。",
+      "en": "Step into this classroom: the more constraints added, the less students dare to speak\n\nTo make the interview “more rigorous,” the teacher layers on constraints: everything is video-recorded and shown publicly, no notes of any kind, no pause longer than three seconds, at least five questions required. Students who normally chat freely freeze; the recordings are mostly silence and apologies. The teacher meant to measure spontaneous speaking and instead measured the pressure of public exposure and memory load. Constraints are not bad in themselves; when they are unrelated to the target, they create barriers rather than judgment. This section designs challenging yet fair situations, roles, and constraints, practicing how to keep the target challenge and lower irrelevant barriers."
+     }
+    },
+    {
+     "id": "m5-pkg-5-4-task",
+     "type": "text",
+     "body": {
+      "zh": "5.4 情境、角色與限制條件設計\n\n概念講解：任務限制（Constraints）與公平參與（Access）的原則是：保留與目標有關的挑戰，降低與目標無關的障礙。設計時把每個限制分成兩類——目標相關的挑戰，如資訊事前未知、必須當場判斷，拿掉就測不到能力；無關障礙，如公開露面、打字速度、器材操作，拿掉不影響能力判斷，卻能讓更多學生公平參與。\n調整的槓桿有五個：受眾（寫給誰，改變資訊取捨）、媒介（口說、書寫、錄音，改變可觀察的能力）、公開程度（全班發表、私下對談、只交教師）、資源（可查資料、提示量）、時間與分組。每次調整都要問兩個問題：目標能力還看得見嗎？調整後還能宣稱同一種能力嗎？換受眾通常不改變能力，換媒介卻常改變——把口說換成書寫，測到的就不再是即時口語。",
+      "en": "5.4 Designing Situation, Role, and Constraints\n\nConcept: the principle behind constraints and access is to keep challenges related to the goal and reduce barriers unrelated to it. When designing, sort each constraint into two kinds — goal-related challenges, such as information unknown in advance and judging on the spot, whose removal makes the ability unmeasurable; and irrelevant barriers, such as appearing in public, typing speed, or operating equipment, whose removal does not affect judging the ability but lets more students participate fairly.\nThere are five adjustment levers: audience (writing for whom changes information selection), medium (speaking, writing, recording changes which ability can be observed), degree of publicity (presenting to the class, private conversation, submitting only to the teacher), resources (references allowed, amount of prompting), and time and grouping. With every adjustment, ask two questions: is the target ability still visible? Can the same ability still be claimed after the adjustment? Changing audience usually does not change the ability; changing medium often does — replacing speaking with writing means spontaneous speaking is no longer what is measured."
+     }
+    },
+    {
+     "id": "m5-s54-core",
+     "type": "text",
+     "body": {
+      "zh": "好壞對照：弱的調整是為了公平，把關鍵決策也一起拿掉——給完整問句讓學生照讀，障礙沒了，能力也測不到了。較好的調整是保留未預演的對話、改為私下進行並由教師記錄：公開露面的障礙移除，即時回應的挑戰保留。\n常見錯誤：限制一視同仁卻造成不同障礙、調整後仍宣稱同一能力、把所有限制都當成嚴格的象徵。公平不是每個人條件完全相同，而是每個人都有機會展現目標能力。",
+      "en": "Strong vs. weak: a weak adjustment removes the key decision in the name of fairness — supplying complete question sentences to read aloud removes the barrier and the measurability together. A stronger adjustment keeps the unrehearsed conversation but moves it to a private setting recorded by the teacher: the public-appearance barrier is removed while the challenge of real-time response remains.\nCommon mistakes: identical constraints that create unequal barriers, still claiming the same ability after an adjustment, and treating every constraint as a symbol of rigor. Fairness is not identical conditions for everyone; it is everyone having a chance to show the target ability."
+     }
+    },
+    {
+     "id": "m5-pkg-5-4-demo",
+     "type": "text",
+     "body": {
+      "zh": "示範：同一段採訪寫給新生要解釋活動；給幹部可聚焦分工。若目標為即時口語，可用私下現場訪談替代公開發表。\n\n示範拆解：兩個調整示範了不同槓桿。換受眾：寫給新生要解釋術語與活動內容，寫給幹部可省略背景、聚焦分工與問題——資訊取捨改變，但採訪與摘要的能力不變。換公開程度：私下現場訪談替代公開發表，移除的是露面壓力，保留的是未預演、即時承接的挑戰，所以仍能判斷即時口語。對照之下，若改成只交文字稿，媒介改變，能力主張就必須跟著縮小。下面的判斷，請您先分清調整的是哪個槓桿，再問能力還看不看得見。\n\n專家帶著想：把層層限制逐項鬆綁到公平\n\n問題原版的限制有四層：公開錄影、禁用筆記、停頓上限、題數下限。起疑的線索，是錄影裡的沉默與道歉——學生卡住的不是追問，而是露面與記憶。逐步改分三步：先把公開播放改成私下現場訪談，移除露面壓力；再允許看名詞表，移除詞彙障礙；最後保留真正製造判斷的限制——未預演、不可照讀問句。改完的好版本，學生仍須當場承接回答，能力主張沒有縮小。改過頭的反例，是把限制全拿掉，改成回家寫好逐字稿再交——壓力是沒了，即時口語也測不到了，主張必須跟著縮小。公平不是降低挑戰，而是讓挑戰只來自目標能力本身。",
+      "en": "Demonstration: The same interview written for new students needs to explain the activity; for club officers it can focus on division of labor. If the goal is spontaneous speaking, a private live interview can replace a public presentation.\n\nUnpacking the demonstration: the two adjustments show different levers. Changing audience: writing for new students requires explaining terminology and activities, while writing for officers can omit background and focus on division of labor and problems — information selection changes, but the interviewing and summarizing abilities do not. Changing degree of publicity: a private live interview replacing a public presentation removes the pressure of appearing before others while keeping the unrehearsed, real-time challenge, so spontaneous speaking can still be judged. By contrast, submitting only a written transcript changes the medium, and the ability claim must shrink accordingly. In the judgment below, first identify which lever is being adjusted, then ask whether the ability is still visible.\n\nThinking with an expert: loosening the layered constraints until they are fair\n\nThe original version stacks four constraints: public video, no notes, a pause limit, and a minimum question count. The clue that raises doubt is the silence and apologies in the recordings — students are stuck not on follow-ups but on exposure and memory. The revision takes three steps: change public showing to a private live interview, removing exposure pressure; allow a noun list, removing the vocabulary barrier; then keep the constraints that truly create judgment — unrehearsed, and questions may not be read aloud. In the improved version students must still respond on the spot, and the ability claim does not shrink. The overdone version removes every constraint and lets students write a full script at home — pressure disappears, but spontaneous speaking can no longer be measured and the claim must shrink with it. Fairness is not lowering the challenge; it is letting the challenge come only from the target ability itself."
+     }
+    },
+    {
+     "id": "m5-s54-compare",
+     "type": "compare",
+     "title": {
+      "zh": "正反例對照：製造判斷與製造障礙",
+      "en": "Contrast: creating judgment versus creating barriers"
+     },
+     "columns": [
+      {
+       "zh": "看似做到，其實還差一步",
+       "en": "Looks done, one step short"
+      },
+      {
+       "zh": "真正往前一步",
+       "en": "A real step further"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "限制",
+        "en": "Constraints"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "公開錄影、不得停頓、問滿五題，測到的是露面壓力。",
+          "en": "Public video, no pauses, five questions minimum — what is measured is exposure pressure."
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "私下現場訪談、可看名詞表、不可照讀問句，保留未預演的承接挑戰。",
+          "en": "A private live interview, noun list allowed, questions may not be read aloud — the unrehearsed follow-up challenge remains."
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "受眾調整",
+        "en": "Audience adjustment"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "同一段採訪寫給所有人，資訊取捨無從判斷。",
+          "en": "The same interview is written for everyone; information choices have no basis."
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "寫給新生要解釋活動，給幹部可聚焦分工，能力不變、取捨改變。",
+          "en": "For new students, explain the activity; for officers, focus on division of labor — ability unchanged, choices changed."
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "m5-pkg-5-4-judge",
+     "type": "reflection",
+     "prompt": {
+      "zh": "能否讓不願公開露面的學生只交文字稿，仍判定即時口語達標？請先獨立判斷。",
+      "en": "Can a student who does not want to appear in public submit only a written transcript and still be judged as meeting the standard for spontaneous speaking? Make your own judgment first."
+     },
+     "hint": {
+      "zh": "先記下您的判斷與線索，再讀下方解析。分開想：要免除的是公開露面，還是即時回應本身？",
+      "en": "Write down your judgment and the clues behind it before reading the analysis below. Separate the two: is what is being waived the public appearance, or the spontaneous response itself?"
+     }
+    },
+    {
+     "id": "m5-pkg-5-4-answer",
+     "type": "text",
+     "body": {
+      "zh": "參考解析（先完成上方判斷再讀）\n\n可免公開露面，改採私下對談並由教師記錄。單靠文字稿看不到臨場回應，應另外取證。",
+      "en": "Reference analysis (complete the judgment above before reading)\n\nThe public appearance can be waived: use a private conversation recorded by the teacher instead. A transcript alone does not show in-the-moment responses, so other evidence is needed.\n\nTake it back to your lesson plan (workbook task): Propose two workable versions, marking the ability that stays constant, the support that changes, and the possible cost. In the workbook, record your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example."
+     }
+    },
+    {
+     "id": "m5-check-5-4",
+     "type": "choice",
+     "prompt": {
+      "zh": "下列哪組限制最能服務「運用現在完成式報告經歷」的成果？",
+      "en": "Which constraints best serve the outcome of reporting experience with the present perfect?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "label": {
+        "zh": "限時五分鐘且不得查任何資料",
+        "en": "Five minutes, no references allowed"
+       },
+       "feedback": {
+        "zh": "過緊的限制測到抗壓而非能力。",
+        "en": "Over-tight constraints measure stress, not ability."
+       }
+      },
+      {
+       "id": "b",
+       "label": {
+        "zh": "限二百字，須提三件近半年經歷",
+        "en": "At most two hundred words, three experiences from six months"
+       },
+       "feedback": {
+        "zh": "正確。限制聚焦任務並逼出目標運用。",
+        "en": "Correct. Constraints focus the task and elicit target use."
+       }
+      },
+      {
+       "id": "c",
+       "label": {
+        "zh": "字數與內容完全不限",
+        "en": "No limits on length or content"
+       },
+       "feedback": {
+        "zh": "太鬆使作品無法比較。",
+        "en": "Too loose makes products incomparable."
+       }
+      },
+      {
+       "id": "d",
+       "label": {
+        "zh": "必須使用十個生字",
+        "en": "Must use ten new words"
+       },
+       "feedback": {
+        "zh": "生字要求偏離時態成果。",
+        "en": "New-word demands drift from the tense outcome."
+       }
+      }
+     ],
+     "answer": "b",
+     "concept": {
+      "zh": "限制要聚焦任務並逼出目標表現。",
+      "en": "Constraints should focus the task and elicit target performance."
+     },
+     "hint": {
+      "zh": "問：這個限制讓學生更展現成果，還是更焦慮？",
+      "en": "Ask whether the constraint reveals the outcome or just adds anxiety."
+     },
+     "explanation": {
+      "zh": "字數與經歷件數的限制直接服務成果，公平且可比較。",
+      "en": "Length and experience-count constraints serve the outcome directly and keep judging fair."
+     }
+    },
+    {
+     "id": "m5-task-5-4",
+     "type": "reflection",
+     "prompt": {
+      "zh": "請為您的任務寫情境、角色與三項限制，並逐項說明每項限制如何服務成果。",
+      "en": "Write the situation, role, and three constraints for your task, explaining how each constraint serves the outcome."
+     },
+     "hint": {
+      "zh": "刪掉任何只製造障礙的限制。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+      "en": "Delete any constraint that only creates obstacles. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+     }
+    }
+   ]
   }
- ],
- "closing": {
-  "zh": "第二階段設計表已經存在這台裝置。成果、證據與任務都齊了，接下來規劃學生如何一步步走到任務那裡。",
-  "en": "Your stage-two design table is saved on this device. Results, evidence and task are ready; next, plan how students walk step by step towards the task."
- }
+ ]
 }

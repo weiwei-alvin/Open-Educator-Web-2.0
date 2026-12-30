@@ -1,1943 +1,2007 @@
 {
-  "id": "m0",
-  "label": {
-    "zh": "模組 M0",
-    "en": "Module M0"
-  },
-  "title": {
-    "zh": "您的教學真的有效嗎？",
-    "en": "Is your teaching actually working?"
-  },
-  "summary": {
-    "zh": "約 60 分鐘，課前診斷與學習準備，必須完成、不計成績。完成後您能：辨識自己的備課習慣、區分參與與學習成果、選定改造單元，並留下一份個人診斷檔案，貫穿整門課。",
-    "en": "About 60 minutes: a pre-course diagnostic and onboarding module that must be completed and carries no grade. Afterwards you can recognise your planning habits, distinguish engagement from learning outcomes, choose your redesign unit, and keep a personal diagnostic file that runs through the whole course."
-  },
-  "status": "open",
-  "closing": {
-    "zh": "您的個人診斷檔案已經存在這台裝置，可以下載保存。下一模組，我們重新思考教學設計的起點。",
-    "en": "Your personal diagnostic file is saved on this device and can be downloaded. In the next module, we rethink where teaching design starts."
-  },
-  "steps": [
+ "id": "m0",
+ "label": {
+  "zh": "模組 M0",
+  "en": "Module M0"
+ },
+ "title": {
+  "zh": "您的教學真的有效嗎？",
+  "en": "Is your teaching actually working?"
+ },
+ "summary": {
+  "zh": "約 60 分鐘，課前診斷與學習準備，必須完成、不計成績。完成後您能：辨識自己的備課習慣、區分參與與學習成果、選定改造單元，並留下一份個人診斷檔案，貫穿整門課。",
+  "en": "About 60 minutes: a pre-course diagnostic and onboarding module that must be completed and carries no grade. Afterwards you can recognise your planning habits, distinguish engagement from learning outcomes, choose your redesign unit, and keep a personal diagnostic file that runs through the whole course."
+ },
+ "status": "open",
+ "closing": {
+  "zh": "您的個人診斷檔案已經存在這台裝置，可以下載保存。下一模組，我們重新思考教學設計的起點。",
+  "en": "Your personal diagnostic file is saved on this device and can be downloaded. In the next module, we rethink where teaching design starts."
+ },
+ "steps": [
+  {
+   "id": "s01",
+   "title": {
+    "zh": "0.1 看見最終成果",
+    "en": "0.1 See the final outcome"
+   },
+   "minutes": 8,
+   "blocks": [
     {
-      "id": "s01",
-      "title": {
-        "zh": "0.1 看見最終成果",
-        "en": "0.1 See the final outcome"
+     "id": "m0-opening-case",
+     "type": "case",
+     "body": [
+      {
+       "zh": "陳老師花了兩個小時準備一堂現在完成式的英文課：精美的簡報、即時答題遊戲、小組競賽。學生上課非常投入，課堂練習平均正確率 92%，下課後還有學生主動說今天的英文課非常有趣。",
+       "en": "Teacher Chen spent two hours preparing a present-perfect English lesson: polished slides, a live quiz game, and a team contest. Students were highly engaged, class practice averaged 92% correct, and some students said afterwards that the lesson was great fun."
       },
-      "minutes": 8,
-      "blocks": [
-        {
-          "id": "m0-opening-case",
-          "type": "case",
-          "body": [
-            {
-              "zh": "陳老師花了兩個小時準備一堂現在完成式的英文課：精美的簡報、即時答題遊戲、小組競賽。學生上課非常投入，課堂練習平均正確率 92%，下課後還有學生主動說今天的英文課非常有趣。",
-              "en": "Teacher Chen spent two hours preparing a present-perfect English lesson: polished slides, a live quiz game, and a team contest. Students were highly engaged, class practice averaged 92% correct, and some students said afterwards that the lesson was great fun."
-            },
-            {
-              "zh": "兩週後，陳老師請學生用英文寫一篇介紹自己人生經驗的短文。全班 30 位學生中，只有 4 位能在沒有提示的情況下，正確且適切地使用現在完成式。",
-              "en": "Two weeks later, Teacher Chen asked students to write a short English text about their own life experiences. Of 30 students, only 4 could use the present perfect correctly and appropriately with no prompts."
-            }
-          ],
-          "figures": [
-            {
-              "value": "92%",
-              "label": {
-                "zh": "課堂練習平均正確率",
-                "en": "Average accuracy in class practice"
-              }
-            },
-            {
-              "value": "4/30",
-              "label": {
-                "zh": "兩週後能獨立正確使用的人數",
-                "en": "Students using it independently two weeks later"
-              }
-            }
-          ],
-          "dataNote": {
-            "zh": "虛構教學案例甲（陳老師的班，30 位學生）：人物與數據皆為示範，不是真實班級紀錄。此班與後面模組的貫穿案例乙（28 位學生，選擇題 24/28、自由寫作 9/28 位嘗試使用超過一次、嘗試使用的 32% 用對）是兩個不同的示範班，數字不可混算。",
-            "en": "Fictional Case A (Teacher Chen’s class, 30 students): people and figures are illustrative, not a real class record. This class is different from the running Case B in later modules (28 students; 24/28 on multiple choice, 9 of 28 trying the form more than once in free writing, 32% of attempts correct); do not combine the figures."
-          }
-        },
-        {
-          "id": "m0-initial-judgment",
-          "type": "choice",
-          "prompt": {
-            "zh": "您認為這堂課成功嗎？",
-            "en": "Do you think this lesson succeeded?"
-          },
-          "options": [
-            {
-              "id": "engaged",
-              "label": {
-                "zh": "成功，學生參與度很高。",
-                "en": "It succeeded; student engagement was high."
-              },
-              "feedback": {
-                "zh": "已記錄下來，先不揭露解析。這個判斷會保留到課程結束，讓您比較自己的想法如何改變。",
-                "en": "Recorded, with no explanation revealed yet. This judgement is kept until the end of the course, so you can compare how your thinking changes."
-              }
-            },
-            {
-              "id": "accuracy",
-              "label": {
-                "zh": "成功，課堂練習正確率達到 92%。",
-                "en": "It succeeded; practice accuracy reached 92%."
-              },
-              "feedback": {
-                "zh": "已記錄下來，先不揭露解析。這個判斷會保留到課程結束，讓您比較自己的想法如何改變。",
-                "en": "Recorded, with no explanation revealed yet. This judgement is kept until the end of the course, so you can compare how your thinking changes."
-              }
-            },
-            {
-              "id": "partial",
-              "label": {
-                "zh": "部分成功，但學習成果可能尚未達成。",
-                "en": "Partly; the learning outcome may not have been reached yet."
-              },
-              "feedback": {
-                "zh": "已記錄下來，先不揭露解析。這個判斷會保留到課程結束，讓您比較自己的想法如何改變。",
-                "en": "Recorded, with no explanation revealed yet. This judgement is kept until the end of the course, so you can compare how your thinking changes."
-              }
-            },
-            {
-              "id": "failed",
-              "label": {
-                "zh": "失敗，因為學生無法應用。",
-                "en": "It failed, because students could not apply it."
-              },
-              "feedback": {
-                "zh": "已記下您以「能否應用」判斷成敗的起點，先不揭露解析；課程結束時再回來看這個判斷。",
-                "en": "Recorded: you judged success by whether students can apply what they learned. No explanation yet; we will revisit this judgement at the end of the course."
-              }
-            },
-            {
-              "id": "need-goal",
-              "label": {
-                "zh": "資訊不足，我需要知道原本的學習目標。",
-                "en": "Not enough information; I need the original learning goal."
-              },
-              "feedback": {
-                "zh": "已記下您先問原本學習目標的起點，先不揭露解析；這個判斷會保留到課程結束再對照。",
-                "en": "Recorded: you asked for the original learning goal first. No explanation yet; this judgement is kept to compare again at the end of the course."
-              }
-            }
-          ]
-        },
-        {
-          "id": "m0-initial-reason",
-          "type": "reflection",
-          "prompt": {
-            "zh": "您是根據什麼判斷這堂課是否成功的？",
-            "en": "What did you base that judgement on?"
-          },
-          "hint": {
-            "zh": "寫一兩句就好。這份回答會保留到課程結束。",
-            "en": "One or two sentences. This answer is kept until the end of the course."
-          }
-        },
-        {
-          "id": "m0-before-after",
-          "type": "compare",
-          "title": {
-            "zh": "這門課將帶您完成什麼：同一單元，改造前與改造後",
-            "en": "What this course leads you to build: the same unit, before and after"
-          },
-          "columns": [
-            {
-              "zh": "改造前",
-              "en": "Before"
-            },
-            {
-              "zh": "改造後",
-              "en": "After"
-            }
-          ],
-          "rows": [
-            {
-              "label": {
-                "zh": "目標",
-                "en": "Goal"
-              },
-              "cells": [
-                {
-                  "text": {
-                    "zh": "教完現在完成式",
-                    "en": "Finish teaching the present perfect"
-                  }
-                },
-                {
-                  "text": {
-                    "zh": "學生能分享個人經驗",
-                    "en": "Students can share personal experiences"
-                  }
-                }
-              ]
-            },
-            {
-              "label": {
-                "zh": "教法",
-                "en": "Teaching"
-              },
-              "cells": [
-                {
-                  "text": {
-                    "zh": "講解文法規則",
-                    "en": "Explain the grammar rules"
-                  }
-                },
-                {
-                  "text": {
-                    "zh": "從溝通情境理解時態",
-                    "en": "Understand the tense through communication"
-                  }
-                }
-              ]
-            },
-            {
-              "label": {
-                "zh": "練習",
-                "en": "Practice"
-              },
-              "cells": [
-                {
-                  "text": {
-                    "zh": "完成 20 題選擇題",
-                    "en": "Complete 20 multiple-choice questions"
-                  }
-                },
-                {
-                  "text": {
-                    "zh": "完成訪談與人物介紹",
-                    "en": "Complete an interview and a profile"
-                  }
-                }
-              ]
-            },
-            {
-              "label": {
-                "zh": "順序",
-                "en": "Order"
-              },
-              "cells": [
-                {
-                  "text": {
-                    "zh": "依照課本順序教學",
-                    "en": "Follow the textbook order"
-                  }
-                },
-                {
-                  "text": {
-                    "zh": "根據最終任務安排練習",
-                    "en": "Plan practice from the final task"
-                  }
-                }
-              ]
-            },
-            {
-              "label": {
-                "zh": "判斷成效",
-                "en": "Judging success"
-              },
-              "cells": [
-                {
-                  "text": {
-                    "zh": "以考試分數判斷成效",
-                    "en": "Judge by test scores"
-                  }
-                },
-                {
-                  "text": {
-                    "zh": "綜合學生作品與獨立應用表現",
-                    "en": "Combine student work and independent use"
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "m0-journey",
-          "type": "text",
-          "body": {
-            "zh": "八週的作品會逐步累積：M0 原始教案與診斷紀錄、M1 教案問題分析、M2 學習成果表、M3 核心理解與遷移目標、M4 評量藍圖、M5 表現任務與評量規準、M6 完整教學流程、M7 教學對齊檢核、M8 試教與修正後的完整教案。\n\n概念講解：這門課不是讀完觀念就結束，而是每一模組交出一件能接著用的作品；前一模組的產出就是下一模組的原料，所以跳過任何一站，後面就得憑空補。好例子：您在 M0 留下原始教案，M1 才能指著真實句子分析問題，M2 再把分析改寫成成果。壞例子：先把九個模組快速滑完、最後才回頭寫教案——那時您寫的已經是「學完之後的版本」，看不見自己原本的想法，整門課的對照就失效了。示範拆解：看上表每一列，問自己三件事——這一站交出什麼、它用到上一站的什麼、它餵給下一站什麼；答得出來，您就知道為什麼順序不能亂。",
-            "en": "Your work builds up over eight weeks: M0 original plan and diagnostic record, M1 plan problem analysis, M2 learning outcomes table, M3 core understanding and transfer goals, M4 assessment blueprint, M5 performance task and rubric, M6 full teaching sequence, M7 alignment check, M8 the complete plan after teaching and revision.\n\nConcept: this course is not finished by reading ideas; each module produces a piece of work the next one uses as raw material, so skipping a stop means inventing replacements later. Good example: you keep your original plan in M0, so in M1 you can point at real sentences to analyse problems, and in M2 rewrite that analysis as outcomes. Poor example: skimming all nine modules first and writing the plan at the end — by then it is your post-course version, your original thinking is invisible, and the whole before-and-after comparison collapses. Worked breakdown: for each row above ask three things — what this stop produces, what it uses from the previous stop, and what it feeds to the next; if you can answer, you know why the order matters."
-          }
-        },
-        {
-          "id": "m0-how-to-learn",
-          "type": "text",
-          "body": {
-            "zh": "學習方式：用課程播放器一步一步走，互動練習直接在頁面上作答，進度自動存在這台裝置，離開後回來接著做。成長夥伴是可選的協助，沒有它也能完成整門課。作品可匯出備份。完成這門課的要求是走完九個模組並交出期末任務；本模組是課前診斷，必須完成，但不計成績。\n\n概念講解：先分清三種東西——進度（您走到哪）、作品（您寫下什麼）、成績（別人怎麼評您）；本模組只管前兩種，不評第三種。好例子：您中途離開、隔天回來接著做，之前的判斷與教案都還在，這就是進度與作品被保存的樣子。壞例子：把「做完這一節」當成「學會了」——點完頁面只證明您走過，不證明您能判斷；真正的證據是您寫下的理由與作品。示範拆解：遇到互動題先自己作答再看回饋，遇到反思題寫真實狀況而非漂亮話；成長夥伴是可選的第二雙眼睛，沒有它，靠頁面上的示範與規準也能走完整門課。",
-            "en": "How learning works: move step by step in the course player, answer interactive exercises on the page, and your progress is saved on this device so you can resume later. The growth companion is optional help; the whole course can be finished without it. Your work can be exported as a backup. Completing this course means finishing all nine modules and the final task; this module is a pre-course diagnostic that must be completed but carries no grade.\n\nConcept: separate three things first — progress (where you are), work (what you have written), and grades (how others judge you); this module handles only the first two. Good example: you leave midway, return the next day, and your earlier judgements and plan are still there — that is progress and work being kept. Poor example: treating “finished this section” as “learned it” — clicking through only proves you passed by; the real evidence is the reasons and work you wrote. Worked breakdown: answer interactive items yourself before reading feedback, and write real situations rather than polished phrases in reflections; the growth companion is an optional second pair of eyes — without it, the on-page examples and rubrics still carry you through."
-          }
-        },
-        {
-          "id": "m0-expectation",
-          "type": "reflection",
-          "prompt": {
-            "zh": "您對這門課的學習期待是什麼？",
-            "en": "What do you hope to get from this course?"
-          },
-          "hint": {
-            "zh": "一句話就好，例如希望解決的一個教學問題。",
-            "en": "One sentence, for example one teaching problem you hope to solve."
-          }
-        },
-        {
-          "id": "m0-confirm",
-          "type": "choice",
-          "prompt": {
-            "zh": "課程要求確認",
-            "en": "Course requirements check"
-          },
-          "options": [
-            {
-              "id": "understood",
-              "label": {
-                "zh": "我了解：本模組必須完成、不計成績，作品存在這台裝置。",
-                "en": "I understand: this module must be completed, carries no grade, and my work stays on this device."
-              },
-              "feedback": {
-                "zh": "好，繼續往下認識您的備課習慣。",
-                "en": "Good. Next, look at your own planning habits."
-              }
-            },
-            {
-              "id": "reread",
-              "label": {
-                "zh": "我想再看一次上面的說明。",
-                "en": "I want to read the explanation above once more."
-              },
-              "feedback": {
-                "zh": "可以，往上捲回去看，看完再選第一個選項往下走。",
-                "en": "Scroll back up to read it, then choose the first option to continue."
-              }
-            }
-          ]
-        }
-      ]
+      {
+       "zh": "兩週後，陳老師請學生用英文寫一篇介紹自己人生經驗的短文。全班 30 位學生中，只有 4 位能在沒有提示的情況下，正確且適切地使用現在完成式。",
+       "en": "Two weeks later, Teacher Chen asked students to write a short English text about their own life experiences. Of 30 students, only 4 could use the present perfect correctly and appropriately with no prompts."
+      }
+     ],
+     "figures": [
+      {
+       "value": "92%",
+       "label": {
+        "zh": "課堂練習平均正確率",
+        "en": "Average accuracy in class practice"
+       }
+      },
+      {
+       "value": "4/30",
+       "label": {
+        "zh": "兩週後能獨立正確使用的人數",
+        "en": "Students using it independently two weeks later"
+       }
+      }
+     ],
+     "dataNote": {
+      "zh": "虛構教學案例甲（陳老師的班，30 位學生）：人物與數據皆為示範，不是真實班級紀錄。此班與後面模組的貫穿案例乙（28 位學生，選擇題 24/28、自由寫作 9/28 位嘗試使用超過一次、嘗試使用的 32% 用對）是兩個不同的示範班，數字不可混算。",
+      "en": "Fictional Case A (Teacher Chen’s class, 30 students): people and figures are illustrative, not a real class record. This class is different from the running Case B in later modules (28 students; 24/28 on multiple choice, 9 of 28 trying the form more than once in free writing, 32% of attempts correct); do not combine the figures."
+     }
     },
     {
-      "id": "s02",
-      "title": {
-        "zh": "0.2 認識自己的備課習慣",
-        "en": "0.2 Know your planning habits"
+     "id": "m0-initial-judgment",
+     "type": "choice",
+     "prompt": {
+      "zh": "您認為這堂課成功嗎？",
+      "en": "Do you think this lesson succeeded?"
+     },
+     "options": [
+      {
+       "id": "engaged",
+       "label": {
+        "zh": "成功，學生參與度很高。",
+        "en": "It succeeded; student engagement was high."
+       },
+       "feedback": {
+        "zh": "已記錄下來，先不揭露解析。這個判斷會保留到課程結束，讓您比較自己的想法如何改變。",
+        "en": "Recorded, with no explanation revealed yet. This judgement is kept until the end of the course, so you can compare how your thinking changes."
+       }
       },
-      "minutes": 12,
-      "blocks": [
-        {
-          "id": "m0-habit-start",
-          "type": "choice",
-          "prompt": {
-            "zh": "當您準備一個新的教學單元時，通常最先做什麼？",
-            "en": "When you prepare a new teaching unit, what do you usually do first?"
-          },
-          "options": [
-            {
-              "id": "textbook",
-              "label": {
-                "zh": "閱讀課本與教師手冊。",
-                "en": "Read the textbook and teacher guide."
-              },
-              "feedback": {
-                "zh": "已記錄。這沒有對錯，是您目前的起點，課程結束時會再對照。",
-                "en": "Recorded. There is no right or wrong here; this is your starting point, to compare again at the end of the course."
-              }
-            },
-            {
-              "id": "materials",
-              "label": {
-                "zh": "蒐集簡報、影片與活動。",
-                "en": "Collect slides, videos, and activities."
-              },
-              "feedback": {
-                "zh": "已記錄。這沒有對錯，是您目前的起點，課程結束時會再對照。",
-                "en": "Recorded. There is no right or wrong here; this is your starting point, to compare again at the end of the course."
-              }
-            },
-            {
-              "id": "exam",
-              "label": {
-                "zh": "確認考試範圍。",
-                "en": "Check the exam scope."
-              },
-              "feedback": {
-                "zh": "已記錄。這沒有對錯，是您目前的起點，課程結束時會再對照。",
-                "en": "Recorded. There is no right or wrong here; this is your starting point, to compare again at the end of the course."
-              }
-            },
-            {
-              "id": "ability",
-              "label": {
-                "zh": "思考學生最後應該具備什麼能力。",
-                "en": "Think about what students should be able to do at the end."
-              },
-              "feedback": {
-                "zh": "已記錄：您備課先想學生最後具備的能力。這是起點，不是評分，課程結束時會再對照。",
-                "en": "Recorded: you start by thinking about what students should be able to do at the end. This is a starting point, not a grade; we will compare again at the end."
-              }
-            },
-            {
-              "id": "evidence",
-              "label": {
-                "zh": "思考如何確認學生已經學會。",
-                "en": "Think about how to confirm students have learned."
-              },
-              "feedback": {
-                "zh": "已記錄：您備課先想如何確認學生學會。這是起點，不是評分，結束時再對照。",
-                "en": "Recorded: you start by thinking about how to confirm students have learned. A starting point, not a grade, to compare again at the end."
-              }
-            },
-            {
-              "id": "reuse",
-              "label": {
-                "zh": "延用過去的教案並加以修改。",
-                "en": "Reuse and revise a past lesson plan."
-              },
-              "feedback": {
-                "zh": "已記錄：您習慣延用舊教案再修改。這沒有對錯，課程結束時會回來看。",
-                "en": "Recorded: you usually reuse and revise an old lesson plan. Neither right nor wrong; we will look back at the end of the course."
-              }
-            },
-            {
-              "id": "other",
-              "label": {
-                "zh": "其他。",
-                "en": "Something else."
-              },
-              "feedback": {
-                "zh": "已記錄您的其他做法。這是目前的起點，課程結束時會再對照。",
-                "en": "Your other approach is recorded. This is your current starting point, to compare again at the end of the course."
-              }
-            }
-          ]
-        },
-        {
-          "id": "m0-habit-timing",
-          "type": "choice",
-          "prompt": {
-            "zh": "您通常在什麼時候設計評量？",
-            "en": "When do you usually design assessment?"
-          },
-          "options": [
-            {
-              "id": "before",
-              "label": {
-                "zh": "教學開始之前。",
-                "en": "Before teaching begins."
-              },
-              "feedback": {
-                "zh": "已記錄：您在教學前設計評量。這沒有對錯，是起點，結束時再對照。",
-                "en": "Recorded: you design assessment before teaching begins. Neither right nor wrong; a starting point to compare at the end."
-              }
-            },
-            {
-              "id": "during",
-              "label": {
-                "zh": "教學進行期間。",
-                "en": "While teaching is under way."
-              },
-              "feedback": {
-                "zh": "已記錄：您在教學進行中設計評量。這是目前習慣，課程結束時會再對照。",
-                "en": "Recorded: you design assessment while teaching is under way. Your current habit, to compare again at the end of the course."
-              }
-            },
-            {
-              "id": "after",
-              "label": {
-                "zh": "教完整個單元之後。",
-                "en": "After teaching the whole unit."
-              },
-              "feedback": {
-                "zh": "已記錄：您教完整個單元後才設計評量。這沒有對錯，結束時再回來看。",
-                "en": "Recorded: you design assessment after teaching the whole unit. Neither right nor wrong; we will look back at the end."
-              }
-            },
-            {
-              "id": "exam-time",
-              "label": {
-                "zh": "考試前才開始。",
-                "en": "Only when the exam approaches."
-              },
-              "feedback": {
-                "zh": "已記錄：您考試前才開始設計評量。這是起點，不是評分，課程結束時會再對照。",
-                "en": "Recorded: you start designing assessment just before the exam. A starting point, not a grade, to compare at the end of the course."
-              }
-            },
-            {
-              "id": "publisher",
-              "label": {
-                "zh": "直接使用出版社提供的評量。",
-                "en": "Use the publisher-provided assessment directly."
-              },
-              "feedback": {
-                "zh": "已記錄：您直接使用出版社的評量。這沒有對錯，課程結束時會再對照這個習慣。",
-                "en": "Recorded: you use the publisher's assessment as it is. Neither right nor wrong; we will compare this habit again at the end."
-              }
-            }
-          ]
-        },
-        {
-          "id": "m0-habit-success",
-          "type": "multi",
-          "prompt": {
-            "zh": "您通常如何判斷一堂課是否成功？（可複選）",
-            "en": "How do you usually judge whether a lesson succeeded? (Choose any number)"
-          },
-          "options": [
-            {
-              "id": "progress",
-              "label": {
-                "zh": "完成預定進度。",
-                "en": "The planned content was covered."
-              }
-            },
-            {
-              "id": "engaged",
-              "label": {
-                "zh": "學生積極參與。",
-                "en": "Students took part actively."
-              }
-            },
-            {
-              "id": "understood",
-              "label": {
-                "zh": "學生表示聽得懂。",
-                "en": "Students said they understood."
-              }
-            },
-            {
-              "id": "answered",
-              "label": {
-                "zh": "學生能回答教師提問。",
-                "en": "Students could answer the teacher's questions."
-              }
-            },
-            {
-              "id": "independent",
-              "label": {
-                "zh": "學生能獨立完成任務。",
-                "en": "Students could complete tasks independently."
-              }
-            },
-            {
-              "id": "scores",
-              "label": {
-                "zh": "學生考試成績提高。",
-                "en": "Test scores improved."
-              }
-            },
-            {
-              "id": "transfer",
-              "label": {
-                "zh": "學生能在新情境中應用所學。",
-                "en": "Students could apply learning in new situations."
-              }
-            },
-            {
-              "id": "explain",
-              "label": {
-                "zh": "學生能解釋自己的思考過程。",
-                "en": "Students could explain their thinking."
-              }
-            }
-          ]
-        },
-        {
-          "id": "m0-self-assessment",
-          "type": "scale",
-          "prompt": {
-            "zh": "教學設計能力自評：依過去實際教學經驗，評估以下敘述。",
-            "en": "Teaching-design self-rating: rate each statement from your actual teaching experience."
-          },
-          "note": {
-            "zh": "這是課程自編的診斷工具，尚未經過信效度驗證。自評分數與正式能力等級分開保存，站上不顯示能力等級。",
-            "en": "This is a course-made diagnostic tool, not yet validated. Self-ratings are kept separate from any formal ability level, and no ability level is shown."
-          },
-          "levels": [
-            {
-              "zh": "從未做過或不知道如何進行",
-              "en": "Never done it, or do not know how"
-            },
-            {
-              "zh": "曾經嘗試，但需要大量協助",
-              "en": "Tried it, but need a lot of help"
-            },
-            {
-              "zh": "能在範例或模板協助下完成",
-              "en": "Can do it with examples or templates"
-            },
-            {
-              "zh": "能獨立完成",
-              "en": "Can do it independently"
-            },
-            {
-              "zh": "能靈活應用並協助其他教師",
-              "en": "Can apply it flexibly and help other teachers"
-            }
-          ],
-          "groups": [
-            {
-              "id": "outcomes",
-              "label": {
-                "zh": "學習成果設計",
-                "en": "Learning outcomes design"
-              },
-              "items": [
-                {
-                  "id": "a1",
-                  "label": {
-                    "zh": "我能明確描述學生在課程結束後應具備的能力。",
-                    "en": "I can clearly describe what students should be able to do by the end."
-                  }
-                },
-                {
-                  "id": "a2",
-                  "label": {
-                    "zh": "我能將教材內容轉化為可驗證的學習目標。",
-                    "en": "I can turn textbook content into verifiable learning goals."
-                  }
-                },
-                {
-                  "id": "a3",
-                  "label": {
-                    "zh": "我能區分重要內容與補充內容。",
-                    "en": "I can distinguish essential content from supplementary content."
-                  }
-                }
-              ]
-            },
-            {
-              "id": "understanding",
-              "label": {
-                "zh": "理解與遷移",
-                "en": "Understanding and transfer"
-              },
-              "items": [
-                {
-                  "id": "b1",
-                  "label": {
-                    "zh": "我能區分學生記住知識與真正理解知識的差異。",
-                    "en": "I can distinguish remembering from truly understanding."
-                  }
-                },
-                {
-                  "id": "b2",
-                  "label": {
-                    "zh": "我能提煉一個教學單元的核心概念。",
-                    "en": "I can distil the core concept of a teaching unit."
-                  }
-                },
-                {
-                  "id": "b3",
-                  "label": {
-                    "zh": "我能設計讓學生在新情境中應用所學的任務。",
-                    "en": "I can design tasks where students apply learning in new situations."
-                  }
-                }
-              ]
-            },
-            {
-              "id": "assessment",
-              "label": {
-                "zh": "評量設計",
-                "en": "Assessment design"
-              },
-              "items": [
-                {
-                  "id": "c1",
-                  "label": {
-                    "zh": "我能根據學習目標選擇適當的評量方式。",
-                    "en": "I can choose suitable assessment methods for the learning goals."
-                  }
-                },
-                {
-                  "id": "c2",
-                  "label": {
-                    "zh": "我能設計接近真實情境的表現任務。",
-                    "en": "I can design performance tasks close to real situations."
-                  }
-                },
-                {
-                  "id": "c3",
-                  "label": {
-                    "zh": "我能建立具有明確表現描述的評量規準。",
-                    "en": "I can build rubrics with clear performance descriptions."
-                  }
-                }
-              ]
-            },
-            {
-              "id": "learning",
-              "label": {
-                "zh": "學習歷程設計",
-                "en": "Learning process design"
-              },
-              "items": [
-                {
-                  "id": "d1",
-                  "label": {
-                    "zh": "我能將複雜的學習任務拆解為較小的步驟。",
-                    "en": "I can break complex learning tasks into smaller steps."
-                  }
-                },
-                {
-                  "id": "d2",
-                  "label": {
-                    "zh": "我能根據學生程度提供適當的鷹架。",
-                    "en": "I can provide scaffolding suited to students' level."
-                  }
-                },
-                {
-                  "id": "d3",
-                  "label": {
-                    "zh": "我能逐步撤除協助，讓學生獨立完成任務。",
-                    "en": "I can gradually remove support so students work independently."
-                  }
-                }
-              ]
-            },
-            {
-              "id": "alignment",
-              "label": {
-                "zh": "教學對齊",
-                "en": "Teaching alignment"
-              },
-              "items": [
-                {
-                  "id": "e1",
-                  "label": {
-                    "zh": "我能說明每項教學活動對應的學習目標。",
-                    "en": "I can explain which learning goal each activity serves."
-                  }
-                },
-                {
-                  "id": "e2",
-                  "label": {
-                    "zh": "我能檢查評量是否真正測量預期能力。",
-                    "en": "I can check whether assessment really measures the intended ability."
-                  }
-                },
-                {
-                  "id": "e3",
-                  "label": {
-                    "zh": "我能辨識並刪除與學習成果無關的活動。",
-                    "en": "I can identify and remove activities unrelated to the outcomes."
-                  }
-                }
-              ]
-            },
-            {
-              "id": "evaluation",
-              "label": {
-                "zh": "教學評估與修正",
-                "en": "Evaluation and revision"
-              },
-              "items": [
-                {
-                  "id": "f1",
-                  "label": {
-                    "zh": "我會主動蒐集學生的學習證據。",
-                    "en": "I actively collect evidence of student learning."
-                  }
-                },
-                {
-                  "id": "f2",
-                  "label": {
-                    "zh": "我能根據學生作品分析學習困難。",
-                    "en": "I can analyse learning difficulties from student work."
-                  }
-                },
-                {
-                  "id": "f3",
-                  "label": {
-                    "zh": "我能根據學習證據修正下一次教學。",
-                    "en": "I can revise the next lesson based on learning evidence."
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "m0-situations-intro",
-          "type": "text",
-          "body": {
-            "zh": "接著是六題情境判斷，每個面向一題。答錯沒有關係，答錯越多，代表後續有更多值得探索的學習需求，不需要反覆作答直到滿分。\n\n概念講解：情境判斷測的不是記憶，而是您在具體教案面前先看什麼——先看進度、活動熱不熱鬧，還是先看學生最後能做到什麼、拿什麼證明。好作答方式：先在心裡說出「這題的目標是什麼、證據是什麼」，再選最貼近的選項。壞作答方式：挑看起來最用心、最熱鬧或最像標準答案的選項，卻說不出它證明了什麼。示範拆解：讀題時圈三個詞——主詞是誰（教師還是學生）、動詞看不看得見、情境是練習中還是在新情境獨立完成；三個詞圈完，選項之間的差別通常就浮出來了。答錯正是診斷要的資料，不必重答到滿分。",
-            "en": "Next are six scenario questions, one per area. Wrong answers are fine: more of them simply means more worth exploring later. There is no need to retry until perfect.\n\nConcept: scenario questions test not memory but what you look at first in a concrete plan — pacing, how lively the activity is, or what students will finally do and how that will be proven. Good approach: say to yourself “what is the goal here, and what is the evidence?” before choosing. Poor approach: picking the option that looks most diligent, liveliest, or most like a model answer, without being able to say what it proves. Worked breakdown: circle three things as you read — who the subject is (teacher or students), whether the verb is visible, and whether the situation is guided practice or independent work in a new situation; once those are marked, the differences between options usually surface. Wrong answers are exactly the data the diagnostic wants; there is no need to retry to full marks."
-          }
-        },
-        {
-          "id": "m0-scenario-outcomes",
-          "type": "choice",
-          "prompt": {
-            "zh": "哪一個學習成果的寫法最可驗證？",
-            "en": "Which learning outcome is most verifiable?"
-          },
-          "options": [
-            {
-              "id": "cover",
-              "label": {
-                "zh": "學生了解工業革命的重要性。",
-                "en": "Students understand the importance of the Industrial Revolution."
-              },
-              "feedback": {
-                "zh": "再想一想：這題問的是哪一種證據最直接。",
-                "en": "Think again: which kind of evidence is most direct here?"
-              }
-            },
-            {
-              "id": "analyse",
-              "label": {
-                "zh": "學生能比較工廠主與工人的生活變化，並引用史料支持判斷。",
-                "en": "Students can compare how life changed for factory owners and workers, citing sources to support their judgement."
-              },
-              "feedback": {
-                "zh": "正是如此。",
-                "en": "Exactly."
-              }
-            },
-            {
-              "id": "finish",
-              "label": {
-                "zh": "教師完成工業革命單元的教學。",
-                "en": "The teacher finishes teaching the Industrial Revolution unit."
-              },
-              "feedback": {
-                "zh": "再想一想：這題問的是哪一種證據最直接。",
-                "en": "Think again: which kind of evidence is most direct here?"
-              }
-            },
-            {
-              "id": "interest",
-              "label": {
-                "zh": "學生對工業革命產生興趣。",
-                "en": "Students become interested in the Industrial Revolution."
-              },
-              "feedback": {
-                "zh": "再想一想：這題問的是哪一種證據最直接。",
-                "en": "Think again: which kind of evidence is most direct here?"
-              }
-            }
-          ],
-          "answer": "analyse",
-          "concept": {
-            "zh": "學習成果設計",
-            "en": "Learning outcomes design"
-          },
-          "hint": {
-            "zh": "想想哪一句描述的是學生能展現的行為。",
-            "en": "Which statement describes behaviour students can show?"
-          },
-          "explanation": {
-            "zh": "可驗證的成果寫的是學生能做什麼、做到什麼程度，而不是教師教完什麼或學生感覺如何。",
-            "en": "A verifiable outcome states what students can do and how well, not what the teacher covered or how students feel."
-          }
-        },
-        {
-          "id": "m0-scenario-understanding",
-          "type": "choice",
-          "prompt": {
-            "zh": "學生背得出現在完成式的規則，也做對選擇題。哪一項最能顯示他真正理解、能遷移？",
-            "en": "A student can recite the present-perfect rules and answers multiple-choice questions correctly. What best shows real understanding and transfer?"
-          },
-          "options": [
-            {
-              "id": "recite",
-              "label": {
-                "zh": "更快背出過去分詞表。",
-                "en": "Reciting the past-participle list faster."
-              },
-              "feedback": {
-                "zh": "再想一想：背得更快，能顯示他在新情境自己運用嗎？",
-                "en": "Think again: would reciting faster show he can use it on his own in a new situation?"
-              }
-            },
-            {
-              "id": "choose",
-              "label": {
-                "zh": "在沒有提示的寫作中，自己選擇用現在完成式分享經驗。",
-                "en": "Choosing the present perfect unprompted in writing to share an experience."
-              },
-              "feedback": {
-                "zh": "正是如此。",
-                "en": "Exactly."
-              }
-            },
-            {
-              "id": "repeat",
-              "label": {
-                "zh": "跟著教師朗讀例句。",
-                "en": "Reading example sentences aloud after the teacher."
-              },
-              "feedback": {
-                "zh": "跟著朗讀是模仿；哪一項能顯示他離開提示後還會用？",
-                "en": "Reading aloud after the teacher is imitation; which option shows he can still use it without prompts?"
-              }
-            },
-            {
-              "id": "score",
-              "label": {
-                "zh": "文法小考拿到滿分。",
-                "en": "Scoring full marks on a grammar quiz."
-              },
-              "feedback": {
-                "zh": "小考滿分顯示記得規則；哪一項更能顯示理解與遷移？",
-                "en": "A perfect quiz score shows he remembers the rule; which option better shows understanding and transfer?"
-              }
-            }
-          ],
-          "answer": "choose",
-          "concept": {
-            "zh": "理解與遷移",
-            "en": "Understanding and transfer"
-          },
-          "hint": {
-            "zh": "遷移指的是換到新情境還能自己用。",
-            "en": "Transfer means using it yourself in a new situation."
-          },
-          "explanation": {
-            "zh": "理解與遷移看的是沒有提示、換了情境還能自主選擇與應用，而不是辨識或背誦。",
-            "en": "Understanding and transfer show in unprompted, self-chosen use in a new situation, not in recognition or recitation."
-          }
-        },
-        {
-          "id": "m0-scenario-assessment",
-          "type": "choice",
-          "prompt": {
-            "zh": "一位歷史教師希望學生能夠分析工業革命對不同社會階層的影響。以下哪一種評量最能直接驗證這項能力？",
-            "en": "A history teacher wants students to analyse how the Industrial Revolution affected different social classes. Which assessment most directly verifies that ability?"
-          },
-          "options": [
-            {
-              "id": "dates",
-              "label": {
-                "zh": "默寫工業革命的起訖年代。",
-                "en": "Writing the start and end years of the Industrial Revolution from memory."
-              },
-              "feedback": {
-                "zh": "默寫年代測的是記憶；題目要驗證的是分析影響的能力。",
-                "en": "Writing dates from memory tests recall; the question asks for evidence of analysing impact."
-              }
-            },
-            {
-              "id": "inventions",
-              "label": {
-                "zh": "列出五項重要發明。",
-                "en": "Listing five important inventions."
-              },
-              "feedback": {
-                "zh": "列出發明是回憶資訊；哪一項要求學生分析不同階層的變化？",
-                "en": "Listing inventions is recalling information; which option asks students to analyse changes across social classes?"
-              }
-            },
-            {
-              "id": "compare",
-              "label": {
-                "zh": "比較工廠主與工人的生活變化，並引用史料支持判斷。",
-                "en": "Comparing how life changed for factory owners and workers, citing sources to support the judgement."
-              },
-              "feedback": {
-                "zh": "正是如此。",
-                "en": "Exactly."
-              }
-            },
-            {
-              "id": "timeline",
-              "label": {
-                "zh": "完成工業革命的時間軸。",
-                "en": "Completing a timeline of the Industrial Revolution."
-              },
-              "feedback": {
-                "zh": "時間軸整理先後；它能直接顯示學生分析影響的判斷嗎？",
-                "en": "A timeline orders events; can it directly show a student's judgement about impact?"
-              }
-            }
-          ],
-          "answer": "compare",
-          "concept": {
-            "zh": "評量設計",
-            "en": "Assessment design"
-          },
-          "hint": {
-            "zh": "目標是分析影響，評量就要讓學生真的分析。",
-            "en": "The goal is analysing impact, so the assessment must make students actually analyse."
-          },
-          "explanation": {
-            "zh": "評量要直接測量預期能力：分析影響，就要給學生比較與引用證據的機會，背年代與列發明測的是記憶。",
-            "en": "Assessment should directly measure the intended ability: analysing impact requires comparing and citing evidence; dates and lists measure memory."
-          }
-        },
-        {
-          "id": "m0-scenario-learning",
-          "type": "choice",
-          "prompt": {
-            "zh": "最終任務是獨立寫一篇經驗短文。哪一種安排最能幫助學生走到獨立？",
-            "en": "The final task is writing an experience text independently. Which arrangement best helps students reach independence?"
-          },
-          "options": [
-            {
-              "id": "lecture",
-              "label": {
-                "zh": "先講完整套文法規則，再直接寫作。",
-                "en": "Teach all the grammar rules first, then write directly."
-              },
-              "feedback": {
-                "zh": "先講完規則再直接寫作，中間少了什麼逐步放手的安排？",
-                "en": "Teaching all the rules first, then writing at once: what gradual release is missing in between?"
-              }
-            },
-            {
-              "id": "fade",
-              "label": {
-                "zh": "從句型鷹架與範例開始，逐步撤除提示，最後獨立寫作。",
-                "en": "Start with sentence scaffolds and examples, gradually remove prompts, and end with independent writing."
-              },
-              "feedback": {
-                "zh": "正是如此：鷹架逐步撤除，學生才走向獨立。",
-                "en": "Exactly: scaffolding that gradually fades is what moves students toward independence."
-              }
-            },
-            {
-              "id": "copy",
-              "label": {
-                "zh": "全程提供範本讓學生填空。",
-                "en": "Provide a template to fill in throughout."
-              },
-              "feedback": {
-                "zh": "全程填空能走到獨立寫作嗎？想想提示該如何逐步撤除。",
-                "en": "Can filling in blanks the whole way lead to independent writing? Think about how prompts should fade."
-              }
-            },
-            {
-              "id": "test",
-              "label": {
-                "zh": "每堂課都用小考確認進度。",
-                "en": "Use a quiz every lesson to check progress."
-              },
-              "feedback": {
-                "zh": "小考確認進度，不等於練習獨立寫作；哪種安排有鷹架也有撤除？",
-                "en": "Quizzes check progress; they are not practice in independent writing. Which arrangement scaffolds and then fades?"
-              }
-            }
-          ],
-          "answer": "fade",
-          "concept": {
-            "zh": "學習歷程設計",
-            "en": "Learning process design"
-          },
-          "hint": {
-            "zh": "鷹架的重點是最後要撤掉。",
-            "en": "The point of scaffolding is that it is eventually removed."
-          },
-          "explanation": {
-            "zh": "學習歷程設計把複雜任務拆小步、給鷹架、再逐步撤除，學生才走得到獨立完成。",
-            "en": "Learning-process design breaks the task into steps, scaffolds it, then fades support so students reach independence."
-          }
-        },
-        {
-          "id": "m0-scenario-alignment",
-          "type": "choice",
-          "prompt": {
-            "zh": "學習目標是學生能分享個人經驗。哪一項活動與目標最不對齊？",
-            "en": "The learning goal is that students can share personal experiences. Which activity aligns least with the goal?"
-          },
-          "options": [
-            {
-              "id": "interview",
-              "label": {
-                "zh": "兩人訪談彼此的旅行經驗。",
-                "en": "Pairs interview each other about travel experiences."
-              },
-              "feedback": {
-                "zh": "訪談旅行經驗正對準分享經驗的目標；哪一項離這個目標最遠？",
-                "en": "Interviewing each other about travel fits the sharing-experience goal; which option is furthest from it?"
-              }
-            },
-            {
-              "id": "drill",
-              "label": {
-                "zh": "背誦不規則動詞三態表並默寫。",
-                "en": "Memorising and dictating the irregular-verb table."
-              },
-              "feedback": {
-                "zh": "正是如此：默寫動詞表離分享個人經驗的目標最遠。",
-                "en": "Exactly: dictating verb tables is furthest from the goal of sharing personal experience."
-              }
-            },
-            {
-              "id": "draft",
-              "label": {
-                "zh": "寫一段自己的經驗並互相回饋。",
-                "en": "Writing about one's own experience and giving peer feedback."
-              },
-              "feedback": {
-                "zh": "寫自己的經驗並互相回饋，正對準分享目標；再找最不對齊的一項。",
-                "en": "Writing about your own experience and giving feedback fits the sharing goal; look for the least aligned option."
-              }
-            },
-            {
-              "id": "present",
-              "label": {
-                "zh": "向全班介紹一位同學的經驗。",
-                "en": "Introducing a classmate's experience to the class."
-              },
-              "feedback": {
-                "zh": "介紹同學的經驗也在分享經驗；哪一項與目標最不對齊？",
-                "en": "Introducing a classmate's experience is also sharing experience; which option aligns least with the goal?"
-              }
-            }
-          ],
-          "answer": "drill",
-          "concept": {
-            "zh": "教學對齊",
-            "en": "Teaching alignment"
-          },
-          "hint": {
-            "zh": "想想哪一項活動練的不是分享經驗。",
-            "en": "Which activity does not practise sharing experiences?"
-          },
-          "explanation": {
-            "zh": "對齊檢核問的是每項活動是否朝目標前進；默寫三態表練的是記憶，與分享經驗的目標距離最遠。",
-            "en": "Alignment asks whether each activity moves toward the goal; dictating verb forms practises memory, furthest from sharing experiences."
-          }
-        },
-        {
-          "id": "m0-scenario-evaluation",
-          "type": "choice",
-          "prompt": {
-            "zh": "寫作結果不理想。下一步最有根據的做法是什麼？",
-            "en": "Writing results are disappointing. What is the best-grounded next step?"
-          },
-          "options": [
-            {
-              "id": "reteach",
-              "label": {
-                "zh": "把同一套講解再講一次，講慢一點。",
-                "en": "Teach the same explanation again, more slowly."
-              },
-              "feedback": {
-                "zh": "重講一次之前，先知道學生卡在哪裡了嗎？",
-                "en": "Before teaching it again, do we know where students actually got stuck?"
-              }
-            },
-            {
-              "id": "analyse-work",
-              "label": {
-                "zh": "分析學生作品，找出卡住的是選時態、詞彙還是寫作本身，再決定修正。",
-                "en": "Analyse student work to find whether the block is tense choice, vocabulary, or writing itself, then decide the revision."
-              },
-              "feedback": {
-                "zh": "正是如此：先從作品找出卡點，修正才有根據。",
-                "en": "Exactly: find the sticking point in the work first, so the fix has a basis."
-              }
-            },
-            {
-              "id": "more-quiz",
-              "label": {
-                "zh": "增加選擇題練習量。",
-                "en": "Add more multiple-choice practice."
-              },
-              "feedback": {
-                "zh": "增加選擇題量，能對準寫作不理想的原因嗎？先看作品證據。",
-                "en": "Would more multiple-choice practice address why the writing fell short? Look at the work itself first."
-              }
-            },
-            {
-              "id": "blame",
-              "label": {
-                "zh": "提醒學生回家要複習。",
-                "en": "Remind students to review at home."
-              },
-              "feedback": {
-                "zh": "提醒複習是猜測原因；哪一步先找出寫作卡住的位置？",
-                "en": "Telling students to revise guesses at the cause; which step first finds where the writing got stuck?"
-              }
-            }
-          ],
-          "answer": "analyse-work",
-          "concept": {
-            "zh": "教學評估與修正",
-            "en": "Evaluation and revision"
-          },
-          "hint": {
-            "zh": "修正之前，先用證據找出問題在哪。",
-            "en": "Before revising, use evidence to locate the problem."
-          },
-          "explanation": {
-            "zh": "教學修正要有證據：先從學生作品分辨困難來源，才知道改活動、改鷹架還是改評量。",
-            "en": "Revision needs evidence: student work shows where the difficulty lies, which decides what to change."
-          }
-        },
-        {
-          "id": "m0-diagnostic-note",
-          "type": "text",
-          "body": {
-            "zh": "您的自評與情境判斷會彙整成本模組最後的個人診斷檔案，並依較弱的面向建議重點模組。自評是您對自己的看法，情境判斷是實際展現的判斷，兩者分開看，不合成一個分數。\n\n概念講解：自評與情境判斷是兩種不同的證據。自評回答「我覺得自己多熟」，情境判斷回答「面對具體教案時我實際怎麼判」；兩者不一致不是誰錯了，而是最值得看的地方。好例子：您自評評量設計很高、情境題卻常選到只測記憶的選項——這個落差正好指出後續要練的是分辨證據，而不是再讀一次定義。壞例子：把兩者平均成一個分數，或只挑高的那個相信，落差就被藏起來了。示範拆解：看診斷檔案時逐面向問——我以為我會的，和我實際判的，一致嗎？不一致的面向，就是建議您重點走的模組。",
-            "en": "Your self-ratings and scenario judgements are gathered into your personal diagnostic file at the end of this module, with suggested focus modules from the weaker areas. Self-ratings are your view of yourself; scenario judgements show judgement in action. They are read separately, never combined into one score.\n\nConcept: self-ratings and scenario judgements are two different kinds of evidence. Self-ratings answer “how familiar do I feel?”, scenarios answer “how do I actually judge a concrete plan?”; disagreement between them is not an error — it is the most useful part. Good example: you rate your assessment design highly, yet in scenarios you keep choosing options that only test memory — that gap says what to practise is distinguishing evidence, not re-reading definitions. Poor example: averaging the two into one score, or believing only the higher one, hides the gap. Worked breakdown: in your diagnostic file, ask area by area — does what I thought I could do match how I actually judged? The mismatched areas are the modules suggested for your focus."
-          }
-        }
-      ]
+      {
+       "id": "accuracy",
+       "label": {
+        "zh": "成功，課堂練習正確率達到 92%。",
+        "en": "It succeeded; practice accuracy reached 92%."
+       },
+       "feedback": {
+        "zh": "已記錄下來，先不揭露解析。這個判斷會保留到課程結束，讓您比較自己的想法如何改變。",
+        "en": "Recorded, with no explanation revealed yet. This judgement is kept until the end of the course, so you can compare how your thinking changes."
+       }
+      },
+      {
+       "id": "partial",
+       "label": {
+        "zh": "部分成功，但學習成果可能尚未達成。",
+        "en": "Partly; the learning outcome may not have been reached yet."
+       },
+       "feedback": {
+        "zh": "已記錄下來，先不揭露解析。這個判斷會保留到課程結束，讓您比較自己的想法如何改變。",
+        "en": "Recorded, with no explanation revealed yet. This judgement is kept until the end of the course, so you can compare how your thinking changes."
+       }
+      },
+      {
+       "id": "failed",
+       "label": {
+        "zh": "失敗，因為學生無法應用。",
+        "en": "It failed, because students could not apply it."
+       },
+       "feedback": {
+        "zh": "已記下您以「能否應用」判斷成敗的起點，先不揭露解析；課程結束時再回來看這個判斷。",
+        "en": "Recorded: you judged success by whether students can apply what they learned. No explanation yet; we will revisit this judgement at the end of the course."
+       }
+      },
+      {
+       "id": "need-goal",
+       "label": {
+        "zh": "資訊不足，我需要知道原本的學習目標。",
+        "en": "Not enough information; I need the original learning goal."
+       },
+       "feedback": {
+        "zh": "已記下您先問原本學習目標的起點，先不揭露解析；這個判斷會保留到課程結束再對照。",
+        "en": "Recorded: you asked for the original learning goal first. No explanation yet; this judgement is kept to compare again at the end of the course."
+       }
+      }
+     ]
     },
     {
-      "id": "s03",
-      "title": {
-        "zh": "0.3 分析一堂看似成功的課",
-        "en": "0.3 Analyse a seemingly successful lesson"
-      },
-      "minutes": 15,
-      "blocks": [
-        {
-          "id": "m0-sample-plan",
-          "type": "case",
-          "body": [
-            {
-              "zh": "示範教案：國中八年級，現在完成式，45 分鐘。教學目標是學生能使用現在完成式分享個人經驗；資源有課本、簡報、即時答題遊戲與學習單。",
-              "en": "Sample plan: grade 8, present perfect, 45 minutes. The goal is that students can use the present perfect to share personal experiences; resources include the textbook, slides, a live quiz game, and a worksheet."
-            },
-            {
-              "zh": "流程：5 分鐘播放旅遊影片引起動機，10 分鐘教師講解現在完成式，5 分鐘複習過去分詞，10 分鐘文法競賽，10 分鐘完成文法選擇題，5 分鐘教師統整與訂正。",
-              "en": "Sequence: 5 minutes of travel video for motivation, 10 minutes explaining the present perfect, 5 minutes reviewing past participles, 10 minutes of grammar contest, 10 minutes of multiple-choice questions, 5 minutes of summary and correction."
-            }
-          ],
-          "figures": [
-            {
-              "value": "96%",
-              "label": {
-                "zh": "課堂參與率",
-                "en": "Class participation rate"
-              }
-            },
-            {
-              "value": "92%",
-              "label": {
-                "zh": "學習單平均正確率",
-                "en": "Worksheet average accuracy"
-              }
-            },
-            {
-              "value": "4.8/5",
-              "label": {
-                "zh": "學生滿意度",
-                "en": "Student satisfaction"
-              }
-            },
-            {
-              "value": "100%",
-              "label": {
-                "zh": "完成預定教學進度",
-                "en": "Planned content covered"
-              }
-            },
-            {
-              "value": "未測量",
-              "label": {
-                "zh": "當堂獨立口語表達與獨立寫作",
-                "en": "Independent speaking and writing in class"
-              }
-            }
-          ],
-          "dataNote": {
-            "zh": "虛構教學案例：人物與數據皆為示範。獨立口語與寫作未測量，本身就是這份教案的缺口之一。",
-            "en": "A fictional teaching case: people and figures are illustrative. Independent speaking and writing were not measured, which is itself one of the plan's gaps."
-          }
-        },
-        {
-          "id": "m0-evidence-sort",
-          "type": "sort",
-          "prompt": {
-            "zh": "證據分類：以下資料各屬於哪一類證據？逐項點選分類，全部選完會顯示參考分類。",
-            "en": "Sorting evidence: which kind of evidence is each item? Pick a category for each; the reference sorting appears once all are answered."
-          },
-          "categories": [
-            {
-              "id": "participation",
-              "label": {
-                "zh": "學習參與證據",
-                "en": "Engagement evidence"
-              }
-            },
-            {
-              "id": "satisfaction",
-              "label": {
-                "zh": "學習滿意度證據",
-                "en": "Satisfaction evidence"
-              }
-            },
-            {
-              "id": "recognition",
-              "label": {
-                "zh": "知識辨識證據",
-                "en": "Recognition evidence"
-              }
-            },
-            {
-              "id": "independent",
-              "label": {
-                "zh": "獨立應用證據",
-                "en": "Independent-use evidence"
-              }
-            },
-            {
-              "id": "execution",
-              "label": {
-                "zh": "教學執行紀錄",
-                "en": "Teaching execution record"
-              }
-            }
-          ],
-          "items": [
-            {
-              "id": "quiz-correct",
-              "label": {
-                "zh": "文法選擇題答對",
-                "en": "Answering grammar multiple-choice questions correctly"
-              },
-              "answer": "recognition",
-              "feedback": {
-                "zh": "選擇題答對顯示辨識得出正確形式，還不能證明能自己造句使用。",
-                "en": "Correct multiple-choice answers show recognition of the right form, not yet the ability to produce it."
-              }
-            },
-            {
-              "id": "slides-done",
-              "label": {
-                "zh": "教師完成所有簡報",
-                "en": "The teacher finished all the slides"
-              },
-              "answer": "execution",
-              "feedback": {
-                "zh": "這是教學執行紀錄，證明教完了，不證明學會了。",
-                "en": "This is an execution record: it proves teaching was delivered, not that learning happened."
-              }
-            },
-            {
-              "id": "own-trip",
-              "label": {
-                "zh": "學生自行描述旅行經驗",
-                "en": "A student describes a travel experience in their own words"
-              },
-              "answer": "independent",
-              "feedback": {
-                "zh": "沒有提示、自己組織語言描述經驗，是獨立應用證據，最接近本課目標。",
-                "en": "Describing an experience unprompted, in one's own words, is independent-use evidence, closest to this lesson's goal."
-              }
-            },
-            {
-              "id": "game-active",
-              "label": {
-                "zh": "學生積極參加遊戲",
-                "en": "Students eagerly join the game"
-              },
-              "answer": "participation",
-              "feedback": {
-                "zh": "積極參加是參與證據，參與和學會需要分別觀察。",
-                "en": "Eager participation is engagement evidence; engagement and learning need separate observation."
-              }
-            },
-            {
-              "id": "fun",
-              "label": {
-                "zh": "學生表示課程有趣",
-                "en": "Students say the lesson was fun"
-              },
-              "answer": "satisfaction",
-              "feedback": {
-                "zh": "覺得有趣是滿意度證據，值得珍惜，但回答不了學會了沒有。",
-                "en": "Finding it fun is satisfaction evidence: worth valuing, but it does not answer whether they learned."
-              }
-            }
-          ]
-        },
-        {
-          "id": "m0-gap-goal",
-          "type": "reflection",
-          "prompt": {
-            "zh": "找出教案缺口（一）：這堂課最終希望學生做到什麼？學生實際練習了什麼？",
-            "en": "Finding the gaps (1): What should students finally be able to do? What did they actually practise?"
-          },
-          "hint": {
-            "zh": "兩句分開寫，對照看看距離。",
-            "en": "Write them as two sentences and compare the distance."
-          }
-        },
-        {
-          "id": "m0-gap-evidence",
-          "type": "reflection",
-          "prompt": {
-            "zh": "找出教案缺口（二）：教師實際測量了什麼？哪些資料能直接支持學習目標已經達成？",
-            "en": "Finding the gaps (2): What did the teacher actually measure? Which data directly support that the goal was reached?"
-          },
-          "hint": {
-            "zh": "回想剛才的證據分類。",
-            "en": "Recall the evidence sorting you just did."
-          }
-        },
-        {
-          "id": "m0-gap-missing",
-          "type": "reflection",
-          "prompt": {
-            "zh": "找出教案缺口（三）：哪些資料仍然缺少？如果只能修改一個地方，您會修改哪裡？",
-            "en": "Finding the gaps (3): What data is still missing? If you could change only one thing, what would it be?"
-          },
-          "hint": {
-            "zh": "先寫缺的證據，再寫那一處修改。",
-            "en": "Name the missing evidence first, then the one change."
-          }
-        },
-        {
-          "id": "m0-reveal",
-          "type": "text",
-          "body": {
-            "zh": "揭露後續結果：兩週後全班 30 人，只有 4 人能在沒有提示的情況下正確且適切地使用現在完成式。但請注意，僅憑一次寫作結果不能斷定教學失敗：學生的詞彙量、寫作能力、題目設計與應用機會，都可能影響表現。\n\n概念講解：這裡要學的是「證據能支持多大的推論」。課堂練習正確率高，支持的是「有提示、有剛教完的記憶時，學生選得出正確形式」；兩週後無提示寫作，測的是「自己想起來、自己決定用不用、還用得對」。兩者是不同的能力，數字落差不奇怪。好判讀：先問這份證據讓學生做了什麼、拿掉了什麼支持，再決定能下什麼結論。壞判讀：看到落差就斷定「這堂課失敗」或「學生沒認真」——詞彙、寫作負荷、題目是否給了使用機會，都還沒排除。示範拆解：把兩個數字各寫成一句話——「在什麼條件下，多少人做到什麼」；條件寫清楚，落差就從情緒變成設計問題：中間少了哪一段練習，讓學生從選得出走到自己用？",
-            "en": "The later result: two weeks on, only 4 of 30 students could use the present perfect correctly and appropriately with no prompts. Note, though, that one writing result alone cannot prove the teaching failed: vocabulary, writing ability, task design, and chances to apply it may all have played a part.\n\nConcept: what you are learning here is how large a claim evidence can support. High accuracy in class practice supports “with prompts and fresh memory, students can pick the correct form”; unprompted writing two weeks later tests “recalling it themselves, deciding to use it, and using it correctly”. These are different abilities, so a gap is unsurprising. Good reading: ask what the evidence asked students to do and what support was removed, then decide what conclusion is allowed. Poor reading: seeing the gap and declaring “the lesson failed” or “students did not try” — vocabulary, writing load, and whether the task even invited use have not been ruled out. Worked breakdown: write each figure as one sentence — “under what conditions, how many students did what”; once conditions are explicit, the gap turns from emotion into a design question: what practice in between would move students from choosing correctly to using it themselves?"
-          }
-        },
-        {
-          "id": "m0-rejudge",
-          "type": "choice",
-          "prompt": {
-            "zh": "您是否願意修改最初的判斷？",
-            "en": "Would you revise your initial judgement?"
-          },
-          "options": [
-            {
-              "id": "revise",
-              "label": {
-                "zh": "願意修改。",
-                "en": "Yes, I would revise it."
-              },
-              "feedback": {
-                "zh": "已記錄。最初的判斷和這次的判斷都會保留，課程結束時一起對照。",
-                "en": "Recorded. Both the initial and this judgement are kept for comparison at the end of the course."
-              }
-            },
-            {
-              "id": "keep",
-              "label": {
-                "zh": "不修改，維持最初判斷。",
-                "en": "No, I keep my initial judgement."
-              },
-              "feedback": {
-                "zh": "已記錄。維持判斷也是一種判斷，理由寫在下一題。",
-                "en": "Recorded. Keeping a judgement is also a judgement; give your reason next."
-              }
-            },
-            {
-              "id": "unsure",
-              "label": {
-                "zh": "資訊仍不足，無法判斷。",
-                "en": "Still not enough information to judge."
-              },
-              "feedback": {
-                "zh": "已記錄。知道還缺什麼資訊，本身就是診斷的一部分。",
-                "en": "Recorded. Knowing what information is missing is itself part of diagnosis."
-              }
-            }
-          ]
-        },
-        {
-          "id": "m0-rejudge-reason",
-          "type": "reflection",
-          "prompt": {
-            "zh": "哪一項新證據影響了您的想法？還需要排除哪些可能原因？",
-            "en": "Which new evidence influenced your thinking? What other possible causes still need ruling out?"
-          },
-          "hint": {
-            "zh": "例如詞彙量、寫作能力、題目設計、應用機會。",
-            "en": "For example vocabulary, writing ability, task design, or chances to apply it."
-          }
-        },
-        {
-          "id": "m0-case-summary",
-          "type": "text",
-          "body": {
-            "zh": "本節小結：學生參與度與學習成果需要分別觀察；不同類型的評量提供不同的學習證據；教師需要確認蒐集到的證據能回答原本的教學問題。如何建立有效的教學設計，下一模組正式展開。\n\n概念講解：參與、練習表現、獨立應用是三層不同的事，要分開看。參與回答「學生有沒有投入」，練習表現回答「有支持時做不做得到」，獨立應用回答「拿掉支持、換了情境還做不做得到」。好例子：一位教師記錄時分三欄——今天誰投入了、練習誰答對了、無提示任務誰自己用出來了——三欄對照，問題出在哪一層一目了然。壞例子：只記「今天氣氛很好、學生很開心」，下週寫作不理想時，手邊沒有任何資料能解釋為什麼。示範拆解：回想您最近一堂自認成功的課，試著把證據分進三層；哪一層是空的，就是您下一模組要先補的設計。",
-            "en": "Summary: engagement and learning outcomes need separate observation; different assessments provide different kinds of evidence; and teachers need to check that the evidence collected answers the original teaching question. How to build effective teaching design begins in the next module.\n\nConcept: engagement, practice performance, and independent application are three different layers, to be observed separately. Engagement answers “were students involved?”, practice answers “can they do it with support?”, independent application answers “can they still do it without support, in a new situation?”. Good example: a teacher records three columns — who was engaged today, who answered practice correctly, who used it unprompted — and the comparison shows exactly which layer has the problem. Poor example: recording only “great atmosphere, students were happy”, leaving no data to explain weak writing the next week. Worked breakdown: recall a recent lesson you judged successful and sort its evidence into the three layers; whichever layer is empty is the design gap to fill first in the next module."
-          }
-        }
-      ]
+     "id": "s01-scene",
+     "type": "text",
+     "body": {
+      "zh": "先走進教室看一眼（示範情境）：下課鐘響，陳老師收起簡報，兩位學生邊走邊說「今天的遊戲超好玩」。陳老師心裡踏實——練習正確率 92%，氣氛又熱。可是兩週後收上來的經驗短文裡，全班 30 位只有 4 位能在沒有提示時正確且適切地用現在完成式，其餘多半整篇躲回過去式，或寫出「Yesterday I have visited…」這類句子。這是虛構教學案例甲（陳老師的班），與後面貫穿案例乙不同班，數字不可混算。落差不在學生不努力，而在「課堂上看起來會」與「離開提示還會」是兩種不同的證據。\n\n本節時間分配（規劃值）：教學講解與專家拆解約佔四成，引導練習與您的個人實作約佔六成；您可以隨時停下，進度會保留。",
+      "en": "Step into the classroom first (illustrative scenario): the bell rings, Teacher Chen puts away the slides, and two students say on their way out that today's game was great fun. Teacher Chen feels reassured — practice accuracy was 92% and the energy was high. Yet in the experience essays collected two weeks later, only 4 of 30 students could use the present perfect correctly and appropriately with no prompts; most retreated to the past tense throughout, or wrote sentences like “Yesterday I have visited…”. This is fictional Case A (Teacher Chen's class), a different class from the running Case B later on; do not combine the figures. The gap is not a lack of student effort: “looking able in class” and “still able without prompts” are two different kinds of evidence.\n\nTime split for this section (planned values): teaching and worked breakdown about 40%, guided practice and your own work about 60%. You may stop at any point; your progress is kept."
+     }
     },
     {
-      "id": "s04",
-      "title": {
-        "zh": "0.4 選擇真實教學單元",
-        "en": "0.4 Choose your real teaching unit"
-      },
-      "minutes": 10,
-      "blocks": [
-        {
-          "id": "m0-choose-unit",
-          "type": "text",
-          "body": {
-            "zh": "選擇適合重新設計的單元，建議符合：能在三至五堂課內完成、曾經教授或近期即將教授、有明確教學對象、可以取得學生學習證據、有值得改善的教學問題、能在課程期間安排實踐。沒有真實授課機會時，可選平台提供的模擬案例，系統會標示為模擬實踐，不與真實課堂證據混用。\n\n概念講解：選單元是在選一個「練得完、看得到證據」的改造場地，不是在選您最拿手或最頭痛的單元。範圍太小，看不出設計問題；範圍太大，八週走不完，作品會停在半成品。好例子：選一個三至五堂課、近期要教、手邊有學生作品或能蒐集作品的單元——每改一版，都有真實證據回來對照。壞例子：選一整學期的課程，或選一個永遠不會再教的單元，改得再漂亮也驗證不了。示範拆解：拿候選單元逐項對上面的條件打勾，缺哪一項就先補哪一項（例如先想好證據怎麼蒐集）；若用模擬案例，記得它只能練設計判斷，不能當真實課堂成效。",
-            "en": "Choose a unit suited to redesign: finishable in three to five lessons, taught before or coming up soon, with a clear group of students, obtainable learning evidence, a teaching problem worth improving, and room to practise during the course. Without a real class, you may use a platform simulation case, labelled as simulated practice and never mixed with real classroom evidence.\n\nConcept: choosing a unit means choosing a redesign site you can finish and gather evidence from — not your strongest or most painful unit. Too small and design problems stay invisible; too large and eight weeks cannot finish it, leaving half-built work. Good example: a three-to-five-lesson unit you will teach soon, with student work on hand or collectable — every revision gets real evidence back. Poor example: a whole semester's course, or a unit you will never teach again, which can be polished but never verified. Worked breakdown: check your candidate against each condition above; whatever is missing, fix that first (for example, decide how evidence will be collected). If you use a simulation case, remember it trains design judgement only; it is not real classroom effectiveness."
-          }
-        },
-        {
-          "id": "m0-subject-examples",
-          "type": "compare",
-          "title": {
-            "zh": "不同學科的改造單元範例",
-            "en": "Redesign examples across subjects"
-          },
-          "columns": [
-            {
-              "zh": "適合的改造單元",
-              "en": "A suitable unit"
-            },
-            {
-              "zh": "可能的教學困境",
-              "en": "A possible dilemma"
-            }
-          ],
-          "rows": [
-            {
-              "label": {
-                "zh": "英文",
-                "en": "English"
-              },
-              "cells": [
-                {
-                  "text": {
-                    "zh": "現在完成式",
-                    "en": "Present perfect"
-                  }
-                },
-                {
-                  "text": {
-                    "zh": "會寫文法題，卻不會應用",
-                    "en": "Can answer grammar questions but cannot apply it"
-                  }
-                }
-              ]
-            },
-            {
-              "label": {
-                "zh": "國文",
-                "en": "Chinese language arts"
-              },
-              "cells": [
-                {
-                  "text": {
-                    "zh": "議論文寫作",
-                    "en": "Argumentative writing"
-                  }
-                },
-                {
-                  "text": {
-                    "zh": "找得到論點，卻無法提出論證",
-                    "en": "Can find a claim but cannot build an argument"
-                  }
-                }
-              ]
-            },
-            {
-              "label": {
-                "zh": "歷史",
-                "en": "History"
-              },
-              "cells": [
-                {
-                  "text": {
-                    "zh": "工業革命",
-                    "en": "Industrial Revolution"
-                  }
-                },
-                {
-                  "text": {
-                    "zh": "記得事件，卻無法分析影響",
-                    "en": "Remembers events but cannot analyse impact"
-                  }
-                }
-              ]
-            },
-            {
-              "label": {
-                "zh": "地理",
-                "en": "Geography"
-              },
-              "cells": [
-                {
-                  "text": {
-                    "zh": "氣候判讀",
-                    "en": "Reading climate data"
-                  }
-                },
-                {
-                  "text": {
-                    "zh": "背得出特徵，卻不會判讀圖表",
-                    "en": "Recites features but cannot read charts"
-                  }
-                }
-              ]
-            },
-            {
-              "label": {
-                "zh": "公民",
-                "en": "Civics"
-              },
-              "cells": [
-                {
-                  "text": {
-                    "zh": "民主與法治",
-                    "en": "Democracy and rule of law"
-                  }
-                },
-                {
-                  "text": {
-                    "zh": "熟悉定義，卻不會分析公共事件",
-                    "en": "Knows definitions but cannot analyse public events"
-                  }
-                }
-              ]
-            },
-            {
-              "label": {
-                "zh": "數學",
-                "en": "Mathematics"
-              },
-              "cells": [
-                {
-                  "text": {
-                    "zh": "一元一次方程式",
-                    "en": "Linear equations in one variable"
-                  }
-                },
-                {
-                  "text": {
-                    "zh": "會計算，卻不會建立數學模型",
-                    "en": "Can calculate but cannot build a mathematical model"
-                  }
-                }
-              ]
-            },
-            {
-              "label": {
-                "zh": "自然",
-                "en": "Science"
-              },
-              "cells": [
-                {
-                  "text": {
-                    "zh": "酸鹼與指示劑",
-                    "en": "Acids, bases, and indicators"
-                  }
-                },
-                {
-                  "text": {
-                    "zh": "記得實驗結果，卻無法解釋現象",
-                    "en": "Remembers experiment results but cannot explain phenomena"
-                  }
-                }
-              ]
-            },
-            {
-              "label": {
-                "zh": "華語",
-                "en": "Mandarin"
-              },
-              "cells": [
-                {
-                  "text": {
-                    "zh": "餐廳點餐",
-                    "en": "Ordering food in a restaurant"
-                  }
-                },
-                {
-                  "text": {
-                    "zh": "會背對話，卻無法應付臨時變化",
-                    "en": "Recites dialogues but cannot handle unexpected changes"
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "m0-project-basic",
-          "type": "reflection",
-          "prompt": {
-            "zh": "建立個人教學專案（一）：專案名稱、教學科目、教學對象、學生人數、學生程度。",
-            "en": "Your teaching project (1): project name, subject, students, class size, and student level."
-          },
-          "hint": {
-            "zh": "範例：從文法選擇題到真實英文寫作；英文；國中八年級；12 人；初階程度。",
-            "en": "Example: From grammar questions to real English writing; English; grade 8; 12 students; elementary level."
-          }
-        },
-        {
-          "id": "m0-project-unit",
-          "type": "reflection",
-          "prompt": {
-            "zh": "建立個人教學專案（二）：教學單元、預計堂數、每堂時間、使用教材、教學限制、預計實踐日期。",
-            "en": "Your teaching project (2): unit, number of lessons, minutes per lesson, materials, constraints, and planned practice date."
-          },
-          "hint": {
-            "zh": "範例：現在完成式；3 堂；每堂 90 分鐘；校內課本及自編講義；需要兼顧段考進度；日期自訂。",
-            "en": "Example: present perfect; 3 lessons; 90 minutes each; school textbook and own handouts; must keep up with exam schedule; date of your choice."
-          }
-        },
-        {
-          "id": "m0-project-kind",
-          "type": "choice",
-          "prompt": {
-            "zh": "這個專案是真實授課，還是模擬案例？",
-            "en": "Is this project a real class or a simulation case?"
-          },
-          "options": [
-            {
-              "id": "real",
-              "label": {
-                "zh": "真實授課，我有真實的學生與課堂。",
-                "en": "A real class, with real students."
-              },
-              "feedback": {
-                "zh": "已標示為真實實踐，後續證據來自您的課堂。",
-                "en": "Marked as real practice; later evidence comes from your classroom."
-              }
-            },
-            {
-              "id": "simulated",
-              "label": {
-                "zh": "模擬案例，我目前沒有授課機會。",
-                "en": "A simulation case; I have no class at the moment."
-              },
-              "feedback": {
-                "zh": "已標示為模擬實踐，不會與真實課堂證據混用。",
-                "en": "Marked as simulated practice, never mixed with real classroom evidence."
-              }
-            }
-          ]
-        }
-      ]
+     "id": "s01-core",
+     "type": "text",
+     "body": {
+      "zh": "這一節先講清一個原理：判斷一堂課成不成功，要看學生最後能獨立做到什麼，而不是看課堂當下熱不熱鬧、練習對不對。平常的做法容易失效，是因為參與度與即時正確率都帶著大量提示——題幹給了關鍵字、剛講完規則、同學剛示範過。這些證據只能支持「有扶手時走得穩」，推論不到「拿掉扶手還走得穩」。\n\n逆向設計把順序倒過來：先定終點表現（學生能分享人生經驗），再定證據（無提示的訪談與短文），最後才排活動。它的適用邊界也要說清：終點表現必須是您真心在乎、且課時內到得了的；若把終點訂成「精通所有時態」，證據與活動都會失焦。先看見終點，不是把課變難，而是讓每一步知道自己往哪裡走。",
+      "en": "This section starts with one principle: judge a lesson by what students can finally do independently, not by how lively the class felt or how accurate practice was in the moment. The usual approach fails because engagement and immediate accuracy both carry heavy prompts — keywords in the question, a rule just explained, a classmate's example still ringing. That evidence supports only “steady with a handrail”, not “steady once the handrail is removed”.\n\nBackward design reverses the order: first the final performance (students sharing life experiences), then the evidence (unprompted interviews and writing), then the activities. Its boundary matters too: the final performance must be something you genuinely care about and can reach in the available time; set it as “master every tense” and both evidence and activities lose focus. Seeing the end first does not make the lesson harder; it tells every step where it is heading."
+     }
     },
     {
-      "id": "s05",
-      "title": {
-        "zh": "0.5 建立個人診斷檔案",
-        "en": "0.5 Build your diagnostic file"
+     "id": "s01-worked",
+     "type": "text",
+     "body": {
+      "zh": "專家帶著想：面對陳老師的教案，我先不急著改活動，而是圈出三個起疑線索。第一，目標欄寫「教完現在完成式」，主詞是教師、動詞是教完，看不見學生。第二，練習全是看關鍵字選形式，學生從不需要自己決定「這裡該不該用完成式」。第三，判斷成效只看當堂正確率，沒有任何延後、無提示的表現。\n\n逐步改：先把目標改寫成「學生能訪談同學並介紹其人生經驗」；再把證據定為兩週後的無提示短文與現場追問；最後才回頭安排練習，讓提示一堂比一堂少。改完的好版本，活動可能沒那麼熱鬧，卻每一步都朝終點靠近。改過頭的反例是：直接取消所有文法講解、第一堂就叫學生自由訪談——學生連基本形式都還沒站穩，只會集體沉默。拿掉扶手要循序，不是抽掉地板。",
+      "en": "Thinking it through like an expert: facing Teacher Chen's plan, I do not rush to change activities; I circle three suspicious clues. First, the goal column says “finish teaching the present perfect” — the subject is the teacher and the verb is finishing, so students are invisible. Second, every exercise is choosing a form from keywords; students never decide for themselves whether the present perfect belongs here. Third, success is judged only by same-day accuracy, with no delayed, unprompted performance anywhere.\n\nThen I revise step by step: rewrite the goal as “students can interview a classmate and introduce their life experiences”; set the evidence as an unprompted essay and live follow-up questions two weeks later; only then arrange practice so prompts fade lesson by lesson. The improved version may be less lively, but every step moves towards the end. The over-corrected counterexample: cancelling all grammar teaching and sending students into free interviews in lesson one — without the basic forms under their feet, they simply fall silent. Remove the handrail gradually; do not pull away the floor."
+     }
+    },
+    {
+     "id": "s01-pair",
+     "type": "compare",
+     "title": {
+      "zh": "同一堂課，兩種判斷依據",
+      "en": "The same lesson, two bases for judgement"
+     },
+     "columns": [
+      {
+       "zh": "只看課堂當下",
+       "en": "Looking only at the moment"
       },
-      "minutes": 15,
-      "blocks": [
+      {
+       "zh": "看最終獨立表現",
+       "en": "Looking at final independent performance"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "證據",
+        "en": "Evidence"
+       },
+       "cells": [
         {
-          "id": "m0-original-plan",
-          "type": "reflection",
-          "prompt": {
-            "zh": "提交原始教案：貼上既有教案文字，或依簡易表格逐項寫下。",
-            "en": "Submit your original lesson plan: paste an existing plan, or fill in the simple table item by item."
-          },
-          "hint": {
-            "zh": "教學主題、教學目標、教學內容、教學活動、教學順序、評量方式、成功標準、教學資源。可以寫「尚未規劃」或「不確定」；請保留您原本的設計習慣，先不要改寫。",
-            "en": "Topic, goals, content, activities, sequence, assessment, success criteria, resources. Writing not planned yet or unsure is allowed; keep your original design habits and do not rewrite it yet."
-          }
+         "text": {
+          "zh": "參與熱烈、練習正確率 92%",
+          "en": "High engagement, 92% practice accuracy"
+         }
         },
         {
-          "id": "m0-dilemma",
-          "type": "multi",
-          "prompt": {
-            "zh": "在教授這個單元的過程中，您最希望解決什麼問題？（可複選）",
-            "en": "In teaching this unit, which problems do you most want to solve? (Choose any number)"
-          },
-          "options": [
-            {
-              "id": "understand-not-do",
-              "label": {
-                "zh": "學生上課聽得懂，回家卻不會。",
-                "en": "Students understand in class but cannot do it at home."
-              }
-            },
-            {
-              "id": "drill-not-apply",
-              "label": {
-                "zh": "學生會做練習題，卻無法實際應用。",
-                "en": "Students can do exercises but cannot apply them."
-              }
-            },
-            {
-              "id": "forget",
-              "label": {
-                "zh": "學生很快就忘記教過的內容。",
-                "en": "Students quickly forget what was taught."
-              }
-            },
-            {
-              "id": "motivation",
-              "label": {
-                "zh": "學生缺乏參與動機。",
-                "en": "Students lack motivation to take part."
-              }
-            },
-            {
-              "id": "unclear-outcome",
-              "label": {
-                "zh": "教學活動很多，但學習成果不明確。",
-                "en": "Many activities, but learning outcomes are unclear."
-              }
-            },
-            {
-              "id": "assess",
-              "label": {
-                "zh": "我不知道應該如何評量。",
-                "en": "I do not know how to assess."
-              }
-            },
-            {
-              "id": "sequence",
-              "label": {
-                "zh": "我不知道如何安排教學順序。",
-                "en": "I do not know how to sequence teaching."
-              }
-            },
-            {
-              "id": "goals",
-              "label": {
-                "zh": "我不知道如何設定學習目標。",
-                "en": "I do not know how to set learning goals."
-              }
-            },
-            {
-              "id": "judge",
-              "label": {
-                "zh": "我無法判斷學生是否真正理解。",
-                "en": "I cannot tell whether students truly understand."
-              }
-            },
-            {
-              "id": "other",
-              "label": {
-                "zh": "其他。",
-                "en": "Something else."
-              }
-            }
-          ]
-        },
-        {
-          "id": "m0-hypothesis",
-          "type": "reflection",
-          "prompt": {
-            "zh": "建立初始教學假設：目前觀察到什麼現象？可能的原因是什麼？已有哪些證據？尚未掌握哪些資訊？希望改善什麼？",
-            "en": "Your initial teaching hypothesis: What do you observe? What might cause it? What evidence do you already have? What information is still missing? What do you hope to improve?"
-          },
-          "hint": {
-            "zh": "範例：選擇題正確率高但寫作很少用目標句型；可能缺乏獨立造句機會；已有段考成績與作文紀錄；尚不知學生是否知道何時該用；希望學生能自主選擇適當時態。",
-            "en": "Example: high multiple-choice accuracy but the target pattern rarely appears in writing; possibly too little independent sentence-making; exam scores and writing records exist; unclear whether students know when to use it; hoping students choose the tense themselves."
-          }
-        },
-        {
-          "id": "m0-personal-goal",
-          "type": "reflection",
-          "prompt": {
-            "zh": "建立個人學習目標，依句型完成：完成這門課後，我希望自己能夠＿＿，使我的學生能夠＿＿，而我將透過＿＿判斷是否有所改善。",
-            "en": "Your personal learning goal, completing the frame: After this course, I hope I can __, so that my students can __, and I will judge improvement through __."
-          },
-          "hint": {
-            "zh": "這個目標會在最後一個模組再次顯示。",
-            "en": "This goal will be shown again in the final module."
-          }
-        },
-        {
-          "id": "m0-report-preview",
-          "type": "text",
-          "body": {
-            "zh": "完成本模組後，系統會彙整您的個人診斷檔案：最初判斷、備課習慣、自評與情境判斷、改造專案、原始教案、教學困境、假設與個人目標，存在這台裝置並可下載。正式能力等級尚未評定。\n\n概念講解：診斷檔案的用途是「之後對照」，不是「現在定級」。它保存的是您的起點想法，讓課程結束時您能親眼看見自己哪裡變了、哪裡沒變。好例子：檔案裡最初判斷與備課習慣原封不動，結尾您自己寫下新的判斷，兩相對照，改變有憑有據。壞例子：中途回去把最初的回答改漂亮——檔案還在，對照的價值就沒了。示範拆解：下載保存前快速掃一遍，確認每一欄寫的是真實狀況而非應該的答案；正式能力等級尚未評定，所以檔案裡不會有等級，這是誠實標示，不是漏掉。",
-            "en": "When you finish this module, your personal diagnostic file is gathered for you: initial judgement, planning habits, self-ratings and scenario judgements, redesign project, original plan, dilemma, hypothesis, and personal goal, kept on this device and downloadable. No formal ability level has been assessed.\n\nConcept: the diagnostic file exists for later comparison, not for grading you now. It preserves your starting thinking so that at the end you can see with your own eyes what changed and what did not. Good example: your initial judgement and planning habits stay untouched, you write a new judgement at the end, and the change is documented. Poor example: going back midway to prettify your first answers — the file remains, but its comparative value is gone. Worked breakdown: before downloading, scan each field and confirm it holds your real situation, not the answer you think you should give; no formal ability level has been assessed, so none appears in the file — that is honest labelling, not an omission."
-          }
-        },
-        {
-          "id": "m0-snapshot-note",
-          "type": "text",
-          "body": {
-            "zh": "您在這一節保存的原始教案是起點快照：之後的模組會另外寫修訂版，不會覆蓋這份原始版本。第八模組會把兩者放在一起對照。\n\n概念講解：快照的意思是「凍結起點」。原始教案保存的是您學這門課之前的真實設計，之後每一版修訂另外寫，兩者並排才看得出設計思考的移動。好例子：M8 對照時，您能指出「原版目標欄寫的是進度，修訂版寫的是學生能做到的事」——改變具體、可指認。壞例子：直接在原檔上邊學邊改，改完只剩最新版，您再也說不清自己原本卡在哪裡。示範拆解：保存前確認這份教案是未經本課方法修飾的原貌，粗糙沒關係；粗糙正是它作為起點證據的價值。",
-            "en": "The original plan you save here is your starting snapshot: later modules write revisions separately and never overwrite it. Module 8 puts the two side by side.\n\nConcept: a snapshot freezes the starting point. Your original plan preserves your real design from before this course; each revision is written separately, and only side by side can you see your design thinking move. Good example: in M8 you can point and say “the original goal box held pacing; the revised one holds what students can do” — the change is concrete and identifiable. Poor example: editing the original file as you learn, leaving only the latest version and no way to say where you were stuck. Worked breakdown: before saving, confirm this plan is unpolished by this course's methods; roughness is fine — it is exactly what makes it evidence of your starting point."
-          }
-        },
-        {
-          "id": "fix30-rubric-m0",
-          "type": "compare",
-          "title": {
-            "zh": "本模組作品規準與範例對照（以下範例皆為示範，不是真實學員作品）",
-            "en": "Module work rubric and example contrast (all examples below are illustrative, not real learner work)"
-          },
-          "columns": [
-            {
-              "zh": "合格範例（示範）",
-              "en": "Meeting example (illustrative)"
-            },
-            {
-              "zh": "尚未合格範例（示範）",
-              "en": "Not-yet-meeting example (illustrative)"
-            }
-          ],
-          "rows": [
-            {
-              "label": {
-                "zh": "判斷有依據",
-                "en": "Judgement is grounded"
-              },
-              "cells": [
-                {
-                  "text": {
-                    "zh": "示範：我原先以參與度判斷成功；看見兩週後獨立寫作的證據後，改以無提示表現判斷。",
-                    "en": "Example: I first judged by engagement; after seeing unprompted writing two weeks later, I judge by independent performance."
-                  }
-                },
-                {
-                  "text": {
-                    "zh": "示範：這堂課很熱鬧，所以應該有學會。",
-                    "en": "Example: The lesson was lively, so they must have learned."
-                  }
-                }
-              ]
-            },
-            {
-              "label": {
-                "zh": "改造單元具體",
-                "en": "Redesign unit is concrete"
-              },
-              "cells": [
-                {
-                  "text": {
-                    "zh": "示範：選定下個月要教的經驗分享單元，學生程度與可用時間都寫明。",
-                    "en": "Example: A named upcoming unit, with learner level and available time stated."
-                  }
-                },
-                {
-                  "text": {
-                    "zh": "示範：選一個有趣的單元，之後再想。",
-                    "en": "Example: Pick an interesting unit and decide later."
-                  }
-                }
-              ]
-            },
-            {
-              "label": {
-                "zh": "起點可對照",
-                "en": "Starting point can be revisited"
-              },
-              "cells": [
-                {
-                  "text": {
-                    "zh": "示範：原始教案與初始假設原封保存，M8 可逐項對照。",
-                    "en": "Example: The original plan and initial hypothesis are kept unchanged for M8 comparison."
-                  }
-                },
-                {
-                  "text": {
-                    "zh": "示範：只寫「希望變好」，沒有留下原始教案。",
-                    "en": "Example: Only “hope to improve,” with no original plan kept."
-                  }
-                }
-              ]
-            }
-          ]
+         "text": {
+          "zh": "兩週後無提示短文，4/30 能適切使用",
+          "en": "Unprompted writing two weeks later; 4 of 30 use it appropriately"
+         }
         }
-      ]
+       ]
+      },
+      {
+       "label": {
+        "zh": "能推論什麼",
+        "en": "What it can show"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "有提示時選得出正確形式",
+          "en": "Can choose the right form with prompts"
+         }
+        },
+        {
+         "text": {
+          "zh": "能自己決定用不用、用得對不對",
+          "en": "Can decide whether to use it, and use it well"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "下一步",
+        "en": "Next step"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "再多出同型練習題",
+          "en": "More exercises of the same type"
+         }
+        },
+        {
+         "text": {
+          "zh": "回頭檢查目標、證據與練習是否對準",
+          "en": "Check whether goal, evidence and practice align"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "m0-initial-reason",
+     "type": "reflection",
+     "prompt": {
+      "zh": "您是根據什麼判斷這堂課是否成功的？",
+      "en": "What did you base that judgement on?"
+     },
+     "hint": {
+      "zh": "寫一兩句就好。這份回答會保留到課程結束。",
+      "en": "One or two sentences. This answer is kept until the end of the course."
+     }
+    },
+    {
+     "id": "m0-before-after",
+     "type": "compare",
+     "title": {
+      "zh": "這門課將帶您完成什麼：同一單元，改造前與改造後",
+      "en": "What this course leads you to build: the same unit, before and after"
+     },
+     "columns": [
+      {
+       "zh": "改造前",
+       "en": "Before"
+      },
+      {
+       "zh": "改造後",
+       "en": "After"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "目標",
+        "en": "Goal"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "教完現在完成式",
+          "en": "Finish teaching the present perfect"
+         }
+        },
+        {
+         "text": {
+          "zh": "學生能分享個人經驗",
+          "en": "Students can share personal experiences"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "教法",
+        "en": "Teaching"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "講解文法規則",
+          "en": "Explain the grammar rules"
+         }
+        },
+        {
+         "text": {
+          "zh": "從溝通情境理解時態",
+          "en": "Understand the tense through communication"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "練習",
+        "en": "Practice"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "完成 20 題選擇題",
+          "en": "Complete 20 multiple-choice questions"
+         }
+        },
+        {
+         "text": {
+          "zh": "完成訪談與人物介紹",
+          "en": "Complete an interview and a profile"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "順序",
+        "en": "Order"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "依照課本順序教學",
+          "en": "Follow the textbook order"
+         }
+        },
+        {
+         "text": {
+          "zh": "根據最終任務安排練習",
+          "en": "Plan practice from the final task"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "判斷成效",
+        "en": "Judging success"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "以考試分數判斷成效",
+          "en": "Judge by test scores"
+         }
+        },
+        {
+         "text": {
+          "zh": "綜合學生作品與獨立應用表現",
+          "en": "Combine student work and independent use"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "m0-journey",
+     "type": "text",
+     "body": {
+      "zh": "八週的作品會逐步累積：M0 原始教案與診斷紀錄、M1 教案問題分析、M2 學習成果表、M3 核心理解與遷移目標、M4 評量藍圖、M5 表現任務與評量規準、M6 完整教學流程、M7 教學對齊檢核、M8 試教與修正後的完整教案。\n\n概念講解：這門課不是讀完觀念就結束，而是每一模組交出一件能接著用的作品；前一模組的產出就是下一模組的原料，所以跳過任何一站，後面就得憑空補。好例子：您在 M0 留下原始教案，M1 才能指著真實句子分析問題，M2 再把分析改寫成成果。壞例子：先把九個模組快速滑完、最後才回頭寫教案——那時您寫的已經是「學完之後的版本」，看不見自己原本的想法，整門課的對照就失效了。示範拆解：看上表每一列，問自己三件事——這一站交出什麼、它用到上一站的什麼、它餵給下一站什麼；答得出來，您就知道為什麼順序不能亂。",
+      "en": "Your work builds up over eight weeks: M0 original plan and diagnostic record, M1 plan problem analysis, M2 learning outcomes table, M3 core understanding and transfer goals, M4 assessment blueprint, M5 performance task and rubric, M6 full teaching sequence, M7 alignment check, M8 the complete plan after teaching and revision.\n\nConcept: this course is not finished by reading ideas; each module produces a piece of work the next one uses as raw material, so skipping a stop means inventing replacements later. Good example: you keep your original plan in M0, so in M1 you can point at real sentences to analyse problems, and in M2 rewrite that analysis as outcomes. Poor example: skimming all nine modules first and writing the plan at the end — by then it is your post-course version, your original thinking is invisible, and the whole before-and-after comparison collapses. Worked breakdown: for each row above ask three things — what this stop produces, what it uses from the previous stop, and what it feeds to the next; if you can answer, you know why the order matters."
+     }
+    },
+    {
+     "id": "m0-how-to-learn",
+     "type": "text",
+     "body": {
+      "zh": "學習方式：用課程播放器一步一步走，互動練習直接在頁面上作答，進度自動存在這台裝置，離開後回來接著做。成長夥伴是可選的協助，沒有它也能完成整門課。作品可匯出備份。完成這門課的要求是走完九個模組並交出期末任務；本模組是課前診斷，必須完成，但不計成績。\n\n概念講解：先分清三種東西——進度（您走到哪）、作品（您寫下什麼）、成績（別人怎麼評您）；本模組只管前兩種，不評第三種。好例子：您中途離開、隔天回來接著做，之前的判斷與教案都還在，這就是進度與作品被保存的樣子。壞例子：把「做完這一節」當成「學會了」——點完頁面只證明您走過，不證明您能判斷；真正的證據是您寫下的理由與作品。示範拆解：遇到互動題先自己作答再看回饋，遇到反思題寫真實狀況而非漂亮話；成長夥伴是可選的第二雙眼睛，沒有它，靠頁面上的示範與規準也能走完整門課。",
+      "en": "How learning works: move step by step in the course player, answer interactive exercises on the page, and your progress is saved on this device so you can resume later. The growth companion is optional help; the whole course can be finished without it. Your work can be exported as a backup. Completing this course means finishing all nine modules and the final task; this module is a pre-course diagnostic that must be completed but carries no grade.\n\nConcept: separate three things first — progress (where you are), work (what you have written), and grades (how others judge you); this module handles only the first two. Good example: you leave midway, return the next day, and your earlier judgements and plan are still there — that is progress and work being kept. Poor example: treating “finished this section” as “learned it” — clicking through only proves you passed by; the real evidence is the reasons and work you wrote. Worked breakdown: answer interactive items yourself before reading feedback, and write real situations rather than polished phrases in reflections; the growth companion is an optional second pair of eyes — without it, the on-page examples and rubrics still carry you through."
+     }
+    },
+    {
+     "id": "s01-judge",
+     "type": "reflection",
+     "prompt": {
+      "zh": "幫別人修半成品：一位老師的目標欄寫著「讓學生熟悉現在完成式，課堂氣氛活潑」。請指出這句話兩個問題，並改寫成看得見學生表現的一句話。",
+      "en": "Help repair someone else's draft: a teacher's goal column reads “Make students familiar with the present perfect, with a lively classroom atmosphere.” Point out two problems with that sentence and rewrite it so student performance is visible."
+     },
+     "hint": {
+      "zh": "先寫您自己的判斷，寫完才會打開參考解析。兩三句即可。",
+      "en": "Write your own judgement first; the reference analysis opens only after you write. Two or three sentences are enough."
+     }
+    },
+    {
+     "id": "s01-answer",
+     "type": "text",
+     "body": {
+      "zh": "參考解析：問題一，「熟悉」看不見、量不到，學生做到什麼程度才算熟悉，沒有判準。問題二，「氣氛活潑」是課堂感受，不是學習成果，氣氛好不保證學生會用。合格改寫例如：「學生能在無句型提示下，訪談同學的人生經驗，並寫成一段介紹，正確區分經驗與過去事件。」改過頭的寫法是把目標訂成「學生精通英文時態系統」——範圍大到無法在一單元內蒐集證據，反而讓設計失焦。",
+      "en": "Reference analysis: Problem one — “familiar” is invisible and unmeasurable; there is no criterion for how much counts as familiar. Problem two — a “lively atmosphere” is a classroom feeling, not a learning outcome; a good atmosphere does not guarantee students can use the form. A sound rewrite: “Without sentence-frame prompts, students can interview a classmate about life experiences and write an introduction, correctly distinguishing experience from past events.” An over-corrected version would set the goal as “students master the English tense system” — so broad that no evidence within one unit could cover it, and the design loses focus."
+     }
+    },
+    {
+     "id": "m0-expectation",
+     "type": "reflection",
+     "prompt": {
+      "zh": "您對這門課的學習期待是什麼？",
+      "en": "What do you hope to get from this course?"
+     },
+     "hint": {
+      "zh": "一句話就好，例如希望解決的一個教學問題。",
+      "en": "One sentence, for example one teaching problem you hope to solve."
+     }
+    },
+    {
+     "id": "m0-confirm",
+     "type": "choice",
+     "prompt": {
+      "zh": "課程要求確認",
+      "en": "Course requirements check"
+     },
+     "options": [
+      {
+       "id": "understood",
+       "label": {
+        "zh": "我了解：本模組必須完成、不計成績，作品存在這台裝置。",
+        "en": "I understand: this module must be completed, carries no grade, and my work stays on this device."
+       },
+       "feedback": {
+        "zh": "好，繼續往下認識您的備課習慣。",
+        "en": "Good. Next, look at your own planning habits."
+       }
+      },
+      {
+       "id": "reread",
+       "label": {
+        "zh": "我想再看一次上面的說明。",
+        "en": "I want to read the explanation above once more."
+       },
+       "feedback": {
+        "zh": "可以，往上捲回去看，看完再選第一個選項往下走。",
+        "en": "Scroll back up to read it, then choose the first option to continue."
+       }
+      }
+     ]
     }
-  ],
-  "afterFinish": [
-    "diagnostic"
-  ]
+   ]
+  },
+  {
+   "id": "s02",
+   "title": {
+    "zh": "0.2 認識自己的備課習慣",
+    "en": "0.2 Know your planning habits"
+   },
+   "minutes": 12,
+   "blocks": [
+    {
+     "id": "m0-habit-start",
+     "type": "choice",
+     "prompt": {
+      "zh": "當您準備一個新的教學單元時，通常最先做什麼？",
+      "en": "When you prepare a new teaching unit, what do you usually do first?"
+     },
+     "options": [
+      {
+       "id": "textbook",
+       "label": {
+        "zh": "閱讀課本與教師手冊。",
+        "en": "Read the textbook and teacher guide."
+       },
+       "feedback": {
+        "zh": "已記錄。這沒有對錯，是您目前的起點，課程結束時會再對照。",
+        "en": "Recorded. There is no right or wrong here; this is your starting point, to compare again at the end of the course."
+       }
+      },
+      {
+       "id": "materials",
+       "label": {
+        "zh": "蒐集簡報、影片與活動。",
+        "en": "Collect slides, videos, and activities."
+       },
+       "feedback": {
+        "zh": "已記錄。這沒有對錯，是您目前的起點，課程結束時會再對照。",
+        "en": "Recorded. There is no right or wrong here; this is your starting point, to compare again at the end of the course."
+       }
+      },
+      {
+       "id": "exam",
+       "label": {
+        "zh": "確認考試範圍。",
+        "en": "Check the exam scope."
+       },
+       "feedback": {
+        "zh": "已記錄。這沒有對錯，是您目前的起點，課程結束時會再對照。",
+        "en": "Recorded. There is no right or wrong here; this is your starting point, to compare again at the end of the course."
+       }
+      },
+      {
+       "id": "ability",
+       "label": {
+        "zh": "思考學生最後應該具備什麼能力。",
+        "en": "Think about what students should be able to do at the end."
+       },
+       "feedback": {
+        "zh": "已記錄：您備課先想學生最後具備的能力。這是起點，不是評分，課程結束時會再對照。",
+        "en": "Recorded: you start by thinking about what students should be able to do at the end. This is a starting point, not a grade; we will compare again at the end."
+       }
+      },
+      {
+       "id": "evidence",
+       "label": {
+        "zh": "思考如何確認學生已經學會。",
+        "en": "Think about how to confirm students have learned."
+       },
+       "feedback": {
+        "zh": "已記錄：您備課先想如何確認學生學會。這是起點，不是評分，結束時再對照。",
+        "en": "Recorded: you start by thinking about how to confirm students have learned. A starting point, not a grade, to compare again at the end."
+       }
+      },
+      {
+       "id": "reuse",
+       "label": {
+        "zh": "延用過去的教案並加以修改。",
+        "en": "Reuse and revise a past lesson plan."
+       },
+       "feedback": {
+        "zh": "已記錄：您習慣延用舊教案再修改。這沒有對錯，課程結束時會回來看。",
+        "en": "Recorded: you usually reuse and revise an old lesson plan. Neither right nor wrong; we will look back at the end of the course."
+       }
+      },
+      {
+       "id": "other",
+       "label": {
+        "zh": "其他。",
+        "en": "Something else."
+       },
+       "feedback": {
+        "zh": "已記錄您的其他做法。這是目前的起點，課程結束時會再對照。",
+        "en": "Your other approach is recorded. This is your current starting point, to compare again at the end of the course."
+       }
+      }
+     ]
+    },
+    {
+     "id": "m0-habit-timing",
+     "type": "choice",
+     "prompt": {
+      "zh": "您通常在什麼時候設計評量？",
+      "en": "When do you usually design assessment?"
+     },
+     "options": [
+      {
+       "id": "before",
+       "label": {
+        "zh": "教學開始之前。",
+        "en": "Before teaching begins."
+       },
+       "feedback": {
+        "zh": "已記錄：您在教學前設計評量。這沒有對錯，是起點，結束時再對照。",
+        "en": "Recorded: you design assessment before teaching begins. Neither right nor wrong; a starting point to compare at the end."
+       }
+      },
+      {
+       "id": "during",
+       "label": {
+        "zh": "教學進行期間。",
+        "en": "While teaching is under way."
+       },
+       "feedback": {
+        "zh": "已記錄：您在教學進行中設計評量。這是目前習慣，課程結束時會再對照。",
+        "en": "Recorded: you design assessment while teaching is under way. Your current habit, to compare again at the end of the course."
+       }
+      },
+      {
+       "id": "after",
+       "label": {
+        "zh": "教完整個單元之後。",
+        "en": "After teaching the whole unit."
+       },
+       "feedback": {
+        "zh": "已記錄：您教完整個單元後才設計評量。這沒有對錯，結束時再回來看。",
+        "en": "Recorded: you design assessment after teaching the whole unit. Neither right nor wrong; we will look back at the end."
+       }
+      },
+      {
+       "id": "exam-time",
+       "label": {
+        "zh": "考試前才開始。",
+        "en": "Only when the exam approaches."
+       },
+       "feedback": {
+        "zh": "已記錄：您考試前才開始設計評量。這是起點，不是評分，課程結束時會再對照。",
+        "en": "Recorded: you start designing assessment just before the exam. A starting point, not a grade, to compare at the end of the course."
+       }
+      },
+      {
+       "id": "publisher",
+       "label": {
+        "zh": "直接使用出版社提供的評量。",
+        "en": "Use the publisher-provided assessment directly."
+       },
+       "feedback": {
+        "zh": "已記錄：您直接使用出版社的評量。這沒有對錯，課程結束時會再對照這個習慣。",
+        "en": "Recorded: you use the publisher's assessment as it is. Neither right nor wrong; we will compare this habit again at the end."
+       }
+      }
+     ]
+    },
+    {
+     "id": "s02-scene",
+     "type": "text",
+     "body": {
+      "zh": "示範情境：週日晚間，一位老師打開課本，翻到下一課，先把生字表抄進簡報，再想「這課可以玩什麼遊戲」，最後才想「段考會怎麼考」。另一位老師先寫下「學生最後要能向交換生介紹本校社團」，再回頭挑教材。兩個人都很認真，差別只在第一步踩在哪裡。這一節不評判對錯，先把您自己的第一步看清楚，因為後面所有改造，都從這個起點長出來。\n\n本節時間分配（規劃值）：教學講解與專家拆解約佔四成，引導練習與您的個人實作約佔六成；您可以隨時停下，進度會保留。",
+      "en": "Illustrative scenario: on Sunday evening, one teacher opens the textbook at the next lesson, copies the vocabulary list into slides, then thinks “what game could we play?”, and only at the end “how will the exam test this?”. Another teacher first writes “students will introduce our school clubs to an exchange student”, then chooses materials. Both work hard; the difference is where the first step lands. This section does not judge right or wrong — it makes your own first step visible, because every later revision grows from that starting point.\n\nTime split for this section (planned values): teaching and worked breakdown about 40%, guided practice and your own work about 60%. You may stop at any point; your progress is kept."
+     }
+    },
+    {
+     "id": "s02-core",
+     "type": "text",
+     "body": {
+      "zh": "備課起點大致有四種：從教材出發、從活動出發、從考試出發、從學習成果出發。前三種不是錯，而是各自有盲點：教材出發容易把「教完」當「學會」；活動出發容易熱鬧但不知為何而做；考試出發容易只練題型、窄化能力。平常做法失效，往往不是不努力，而是起點默默決定了後面所有選擇——先選了遊戲，目標就被迫配合遊戲；先抄了生字，評量就只剩聽寫。\n\n原理是：設計順序就是注意力順序。先想終點，教材與活動變成達成終點的工具，可以取捨；先想教材，終點變成教材的附屬品。邊界也要誠實：課綱、段考範圍、課時都是真實限制，逆向設計不是無視它們，而是在限制之內先決定「學生最後要做到什麼」，再讓教材與考試各就其位。",
+      "en": "Planning usually starts in one of four places: the textbook, an activity, the exam, or the learning outcome. The first three are not wrong, but each has a blind spot: starting from the textbook easily confuses “covered” with “learned”; starting from activities can be lively without a purpose; starting from the exam narrows ability to item types. The usual approach fails not from lack of effort but because the starting point silently decides everything after it — choose the game first and the goal must fit the game; copy the vocabulary first and assessment shrinks to dictation.\n\nThe principle: design order is attention order. Think of the end first and materials and activities become tools you can select or drop; think of materials first and the end becomes their appendage. Be honest about boundaries too: curriculum guidelines, exam scope and lesson time are real constraints. Backward design does not ignore them; within them, it decides first what students will finally do, then gives textbook and exam their proper places."
+     }
+    },
+    {
+     "id": "s02-worked",
+     "type": "text",
+     "body": {
+      "zh": "專家帶著想：看一份教案，我先找「第一個被寫下的東西」。示範教案開頭是「本課生字 25 個、文法點 2 個、遊戲 1 個」，起疑線索很清楚：全是輸入與活動，沒有一句學生表現。我不全盤否定它，而是逐步往回推：這些生字最後要讓學生說出什麼？遊戲裡學生做的決定，和終點表現有什麼關係？問完兩問，教案骨架就浮出來了——生字只留終點用得到的 12 個，遊戲改成訪談前的暖身。\n\n改完的好版本，教材沒有被丟掉，只是從主人變成工具。改過頭的反例是：為了逆向而拒用課本、全部自編教材——備課量暴增、程度失準，反而傷害學習。起點換位置，不等於推翻一切。",
+      "en": "Thinking it through: with any plan, I first look for the first thing written down. The illustrative plan opens with “25 new words, 2 grammar points, 1 game” — the suspicious clue is clear: all input and activity, not one line of student performance. I do not reject it wholesale; I work backwards. What will these words finally let students say? What decision do students make in the game, and how does it relate to the final performance? After those two questions the skeleton emerges — keep only the 12 words the end point needs, and turn the game into a warm-up before interviews.\n\nIn the improved version the textbook is not discarded; it moves from master to tool. The over-corrected counterexample is refusing the textbook in the name of backward design and writing all materials from scratch — preparation explodes, level calibration is lost, and learning suffers. Moving the starting point does not mean overturning everything."
+     }
+    },
+    {
+     "id": "s02-pair",
+     "type": "compare",
+     "title": {
+      "zh": "四種備課起點，各自的盲點",
+      "en": "Four planning starting points and their blind spots"
+     },
+     "columns": [
+      {
+       "zh": "起點",
+       "en": "Starting point"
+      },
+      {
+       "zh": "容易忽略的事",
+       "en": "What it easily misses"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "教材",
+        "en": "Textbook"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "從課本頁次出發",
+          "en": "Begin from textbook pages"
+         }
+        },
+        {
+         "text": {
+          "zh": "學生最後要做到什麼",
+          "en": "What students will finally do"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "活動",
+        "en": "Activity"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "從好玩的遊戲出發",
+          "en": "Begin from an enjoyable game"
+         }
+        },
+        {
+         "text": {
+          "zh": "活動為哪個成果服務",
+          "en": "Which outcome the activity serves"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "考試",
+        "en": "Exam"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "從題型出發",
+          "en": "Begin from item types"
+         }
+        },
+        {
+         "text": {
+          "zh": "題型之外的真實運用",
+          "en": "Real use beyond item types"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "成果",
+        "en": "Outcome"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "從最終表現出發",
+          "en": "Begin from the final performance"
+         }
+        },
+        {
+         "text": {
+          "zh": "仍須核對課綱與課時限制",
+          "en": "Must still check curriculum and time limits"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "m0-habit-success",
+     "type": "multi",
+     "prompt": {
+      "zh": "您通常如何判斷一堂課是否成功？（可複選）",
+      "en": "How do you usually judge whether a lesson succeeded? (Choose any number)"
+     },
+     "options": [
+      {
+       "id": "progress",
+       "label": {
+        "zh": "完成預定進度。",
+        "en": "The planned content was covered."
+       }
+      },
+      {
+       "id": "engaged",
+       "label": {
+        "zh": "學生積極參與。",
+        "en": "Students took part actively."
+       }
+      },
+      {
+       "id": "understood",
+       "label": {
+        "zh": "學生表示聽得懂。",
+        "en": "Students said they understood."
+       }
+      },
+      {
+       "id": "answered",
+       "label": {
+        "zh": "學生能回答教師提問。",
+        "en": "Students could answer the teacher's questions."
+       }
+      },
+      {
+       "id": "independent",
+       "label": {
+        "zh": "學生能獨立完成任務。",
+        "en": "Students could complete tasks independently."
+       }
+      },
+      {
+       "id": "scores",
+       "label": {
+        "zh": "學生考試成績提高。",
+        "en": "Test scores improved."
+       }
+      },
+      {
+       "id": "transfer",
+       "label": {
+        "zh": "學生能在新情境中應用所學。",
+        "en": "Students could apply learning in new situations."
+       }
+      },
+      {
+       "id": "explain",
+       "label": {
+        "zh": "學生能解釋自己的思考過程。",
+        "en": "Students could explain their thinking."
+       }
+      }
+     ]
+    },
+    {
+     "id": "m0-self-assessment",
+     "type": "scale",
+     "prompt": {
+      "zh": "教學設計能力自評：依過去實際教學經驗，評估以下敘述。",
+      "en": "Teaching-design self-rating: rate each statement from your actual teaching experience."
+     },
+     "note": {
+      "zh": "這是課程自編的診斷工具，尚未經過信效度驗證。自評分數與正式能力等級分開保存，站上不顯示能力等級。",
+      "en": "This is a course-made diagnostic tool, not yet validated. Self-ratings are kept separate from any formal ability level, and no ability level is shown."
+     },
+     "levels": [
+      {
+       "zh": "從未做過或不知道如何進行",
+       "en": "Never done it, or do not know how"
+      },
+      {
+       "zh": "曾經嘗試，但需要大量協助",
+       "en": "Tried it, but need a lot of help"
+      },
+      {
+       "zh": "能在範例或模板協助下完成",
+       "en": "Can do it with examples or templates"
+      },
+      {
+       "zh": "能獨立完成",
+       "en": "Can do it independently"
+      },
+      {
+       "zh": "能靈活應用並協助其他教師",
+       "en": "Can apply it flexibly and help other teachers"
+      }
+     ],
+     "groups": [
+      {
+       "id": "outcomes",
+       "label": {
+        "zh": "學習成果設計",
+        "en": "Learning outcomes design"
+       },
+       "items": [
+        {
+         "id": "a1",
+         "label": {
+          "zh": "我能明確描述學生在課程結束後應具備的能力。",
+          "en": "I can clearly describe what students should be able to do by the end."
+         }
+        },
+        {
+         "id": "a2",
+         "label": {
+          "zh": "我能將教材內容轉化為可驗證的學習目標。",
+          "en": "I can turn textbook content into verifiable learning goals."
+         }
+        },
+        {
+         "id": "a3",
+         "label": {
+          "zh": "我能區分重要內容與補充內容。",
+          "en": "I can distinguish essential content from supplementary content."
+         }
+        }
+       ]
+      },
+      {
+       "id": "understanding",
+       "label": {
+        "zh": "理解與遷移",
+        "en": "Understanding and transfer"
+       },
+       "items": [
+        {
+         "id": "b1",
+         "label": {
+          "zh": "我能區分學生記住知識與真正理解知識的差異。",
+          "en": "I can distinguish remembering from truly understanding."
+         }
+        },
+        {
+         "id": "b2",
+         "label": {
+          "zh": "我能提煉一個教學單元的核心概念。",
+          "en": "I can distil the core concept of a teaching unit."
+         }
+        },
+        {
+         "id": "b3",
+         "label": {
+          "zh": "我能設計讓學生在新情境中應用所學的任務。",
+          "en": "I can design tasks where students apply learning in new situations."
+         }
+        }
+       ]
+      },
+      {
+       "id": "assessment",
+       "label": {
+        "zh": "評量設計",
+        "en": "Assessment design"
+       },
+       "items": [
+        {
+         "id": "c1",
+         "label": {
+          "zh": "我能根據學習目標選擇適當的評量方式。",
+          "en": "I can choose suitable assessment methods for the learning goals."
+         }
+        },
+        {
+         "id": "c2",
+         "label": {
+          "zh": "我能設計接近真實情境的表現任務。",
+          "en": "I can design performance tasks close to real situations."
+         }
+        },
+        {
+         "id": "c3",
+         "label": {
+          "zh": "我能建立具有明確表現描述的評量規準。",
+          "en": "I can build rubrics with clear performance descriptions."
+         }
+        }
+       ]
+      },
+      {
+       "id": "learning",
+       "label": {
+        "zh": "學習歷程設計",
+        "en": "Learning process design"
+       },
+       "items": [
+        {
+         "id": "d1",
+         "label": {
+          "zh": "我能將複雜的學習任務拆解為較小的步驟。",
+          "en": "I can break complex learning tasks into smaller steps."
+         }
+        },
+        {
+         "id": "d2",
+         "label": {
+          "zh": "我能根據學生程度提供適當的鷹架。",
+          "en": "I can provide scaffolding suited to students' level."
+         }
+        },
+        {
+         "id": "d3",
+         "label": {
+          "zh": "我能逐步撤除協助，讓學生獨立完成任務。",
+          "en": "I can gradually remove support so students work independently."
+         }
+        }
+       ]
+      },
+      {
+       "id": "alignment",
+       "label": {
+        "zh": "教學對齊",
+        "en": "Teaching alignment"
+       },
+       "items": [
+        {
+         "id": "e1",
+         "label": {
+          "zh": "我能說明每項教學活動對應的學習目標。",
+          "en": "I can explain which learning goal each activity serves."
+         }
+        },
+        {
+         "id": "e2",
+         "label": {
+          "zh": "我能檢查評量是否真正測量預期能力。",
+          "en": "I can check whether assessment really measures the intended ability."
+         }
+        },
+        {
+         "id": "e3",
+         "label": {
+          "zh": "我能辨識並刪除與學習成果無關的活動。",
+          "en": "I can identify and remove activities unrelated to the outcomes."
+         }
+        }
+       ]
+      },
+      {
+       "id": "evaluation",
+       "label": {
+        "zh": "教學評估與修正",
+        "en": "Evaluation and revision"
+       },
+       "items": [
+        {
+         "id": "f1",
+         "label": {
+          "zh": "我會主動蒐集學生的學習證據。",
+          "en": "I actively collect evidence of student learning."
+         }
+        },
+        {
+         "id": "f2",
+         "label": {
+          "zh": "我能根據學生作品分析學習困難。",
+          "en": "I can analyse learning difficulties from student work."
+         }
+        },
+        {
+         "id": "f3",
+         "label": {
+          "zh": "我能根據學習證據修正下一次教學。",
+          "en": "I can revise the next lesson based on learning evidence."
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "m0-situations-intro",
+     "type": "text",
+     "body": {
+      "zh": "接著是六題情境判斷，每個面向一題。答錯沒有關係，答錯越多，代表後續有更多值得探索的學習需求，不需要反覆作答直到滿分。\n\n概念講解：情境判斷測的不是記憶，而是您在具體教案面前先看什麼——先看進度、活動熱不熱鬧，還是先看學生最後能做到什麼、拿什麼證明。好作答方式：先在心裡說出「這題的目標是什麼、證據是什麼」，再選最貼近的選項。壞作答方式：挑看起來最用心、最熱鬧或最像標準答案的選項，卻說不出它證明了什麼。示範拆解：讀題時圈三個詞——主詞是誰（教師還是學生）、動詞看不看得見、情境是練習中還是在新情境獨立完成；三個詞圈完，選項之間的差別通常就浮出來了。答錯正是診斷要的資料，不必重答到滿分。",
+      "en": "Next are six scenario questions, one per area. Wrong answers are fine: more of them simply means more worth exploring later. There is no need to retry until perfect.\n\nConcept: scenario questions test not memory but what you look at first in a concrete plan — pacing, how lively the activity is, or what students will finally do and how that will be proven. Good approach: say to yourself “what is the goal here, and what is the evidence?” before choosing. Poor approach: picking the option that looks most diligent, liveliest, or most like a model answer, without being able to say what it proves. Worked breakdown: circle three things as you read — who the subject is (teacher or students), whether the verb is visible, and whether the situation is guided practice or independent work in a new situation; once those are marked, the differences between options usually surface. Wrong answers are exactly the data the diagnostic wants; there is no need to retry to full marks."
+     }
+    },
+    {
+     "id": "m0-scenario-outcomes",
+     "type": "choice",
+     "prompt": {
+      "zh": "哪一個學習成果的寫法最可驗證？",
+      "en": "Which learning outcome is most verifiable?"
+     },
+     "options": [
+      {
+       "id": "cover",
+       "label": {
+        "zh": "學生了解工業革命的重要性。",
+        "en": "Students understand the importance of the Industrial Revolution."
+       },
+       "feedback": {
+        "zh": "再想一想：這題問的是哪一種證據最直接。",
+        "en": "Think again: which kind of evidence is most direct here?"
+       }
+      },
+      {
+       "id": "analyse",
+       "label": {
+        "zh": "學生能比較工廠主與工人的生活變化，並引用史料支持判斷。",
+        "en": "Students can compare how life changed for factory owners and workers, citing sources to support their judgement."
+       },
+       "feedback": {
+        "zh": "正是如此。",
+        "en": "Exactly."
+       }
+      },
+      {
+       "id": "finish",
+       "label": {
+        "zh": "教師完成工業革命單元的教學。",
+        "en": "The teacher finishes teaching the Industrial Revolution unit."
+       },
+       "feedback": {
+        "zh": "再想一想：這題問的是哪一種證據最直接。",
+        "en": "Think again: which kind of evidence is most direct here?"
+       }
+      },
+      {
+       "id": "interest",
+       "label": {
+        "zh": "學生對工業革命產生興趣。",
+        "en": "Students become interested in the Industrial Revolution."
+       },
+       "feedback": {
+        "zh": "再想一想：這題問的是哪一種證據最直接。",
+        "en": "Think again: which kind of evidence is most direct here?"
+       }
+      }
+     ],
+     "answer": "analyse",
+     "concept": {
+      "zh": "學習成果設計",
+      "en": "Learning outcomes design"
+     },
+     "hint": {
+      "zh": "想想哪一句描述的是學生能展現的行為。",
+      "en": "Which statement describes behaviour students can show?"
+     },
+     "explanation": {
+      "zh": "可驗證的成果寫的是學生能做什麼、做到什麼程度，而不是教師教完什麼或學生感覺如何。",
+      "en": "A verifiable outcome states what students can do and how well, not what the teacher covered or how students feel."
+     }
+    },
+    {
+     "id": "m0-scenario-understanding",
+     "type": "choice",
+     "prompt": {
+      "zh": "學生背得出現在完成式的規則，也做對選擇題。哪一項最能顯示他真正理解、能遷移？",
+      "en": "A student can recite the present-perfect rules and answers multiple-choice questions correctly. What best shows real understanding and transfer?"
+     },
+     "options": [
+      {
+       "id": "recite",
+       "label": {
+        "zh": "更快背出過去分詞表。",
+        "en": "Reciting the past-participle list faster."
+       },
+       "feedback": {
+        "zh": "再想一想：背得更快，能顯示他在新情境自己運用嗎？",
+        "en": "Think again: would reciting faster show he can use it on his own in a new situation?"
+       }
+      },
+      {
+       "id": "choose",
+       "label": {
+        "zh": "在沒有提示的寫作中，自己選擇用現在完成式分享經驗。",
+        "en": "Choosing the present perfect unprompted in writing to share an experience."
+       },
+       "feedback": {
+        "zh": "正是如此。",
+        "en": "Exactly."
+       }
+      },
+      {
+       "id": "repeat",
+       "label": {
+        "zh": "跟著教師朗讀例句。",
+        "en": "Reading example sentences aloud after the teacher."
+       },
+       "feedback": {
+        "zh": "跟著朗讀是模仿；哪一項能顯示他離開提示後還會用？",
+        "en": "Reading aloud after the teacher is imitation; which option shows he can still use it without prompts?"
+       }
+      },
+      {
+       "id": "score",
+       "label": {
+        "zh": "文法小考拿到滿分。",
+        "en": "Scoring full marks on a grammar quiz."
+       },
+       "feedback": {
+        "zh": "小考滿分顯示記得規則；哪一項更能顯示理解與遷移？",
+        "en": "A perfect quiz score shows he remembers the rule; which option better shows understanding and transfer?"
+       }
+      }
+     ],
+     "answer": "choose",
+     "concept": {
+      "zh": "理解與遷移",
+      "en": "Understanding and transfer"
+     },
+     "hint": {
+      "zh": "遷移指的是換到新情境還能自己用。",
+      "en": "Transfer means using it yourself in a new situation."
+     },
+     "explanation": {
+      "zh": "理解與遷移看的是沒有提示、換了情境還能自主選擇與應用，而不是辨識或背誦。",
+      "en": "Understanding and transfer show in unprompted, self-chosen use in a new situation, not in recognition or recitation."
+     }
+    },
+    {
+     "id": "m0-scenario-assessment",
+     "type": "choice",
+     "prompt": {
+      "zh": "一位歷史教師希望學生能夠分析工業革命對不同社會階層的影響。以下哪一種評量最能直接驗證這項能力？",
+      "en": "A history teacher wants students to analyse how the Industrial Revolution affected different social classes. Which assessment most directly verifies that ability?"
+     },
+     "options": [
+      {
+       "id": "dates",
+       "label": {
+        "zh": "默寫工業革命的起訖年代。",
+        "en": "Writing the start and end years of the Industrial Revolution from memory."
+       },
+       "feedback": {
+        "zh": "默寫年代測的是記憶；題目要驗證的是分析影響的能力。",
+        "en": "Writing dates from memory tests recall; the question asks for evidence of analysing impact."
+       }
+      },
+      {
+       "id": "inventions",
+       "label": {
+        "zh": "列出五項重要發明。",
+        "en": "Listing five important inventions."
+       },
+       "feedback": {
+        "zh": "列出發明是回憶資訊；哪一項要求學生分析不同階層的變化？",
+        "en": "Listing inventions is recalling information; which option asks students to analyse changes across social classes?"
+       }
+      },
+      {
+       "id": "compare",
+       "label": {
+        "zh": "比較工廠主與工人的生活變化，並引用史料支持判斷。",
+        "en": "Comparing how life changed for factory owners and workers, citing sources to support the judgement."
+       },
+       "feedback": {
+        "zh": "正是如此。",
+        "en": "Exactly."
+       }
+      },
+      {
+       "id": "timeline",
+       "label": {
+        "zh": "完成工業革命的時間軸。",
+        "en": "Completing a timeline of the Industrial Revolution."
+       },
+       "feedback": {
+        "zh": "時間軸整理先後；它能直接顯示學生分析影響的判斷嗎？",
+        "en": "A timeline orders events; can it directly show a student's judgement about impact?"
+       }
+      }
+     ],
+     "answer": "compare",
+     "concept": {
+      "zh": "評量設計",
+      "en": "Assessment design"
+     },
+     "hint": {
+      "zh": "目標是分析影響，評量就要讓學生真的分析。",
+      "en": "The goal is analysing impact, so the assessment must make students actually analyse."
+     },
+     "explanation": {
+      "zh": "評量要直接測量預期能力：分析影響，就要給學生比較與引用證據的機會，背年代與列發明測的是記憶。",
+      "en": "Assessment should directly measure the intended ability: analysing impact requires comparing and citing evidence; dates and lists measure memory."
+     }
+    },
+    {
+     "id": "m0-scenario-learning",
+     "type": "choice",
+     "prompt": {
+      "zh": "最終任務是獨立寫一篇經驗短文。哪一種安排最能幫助學生走到獨立？",
+      "en": "The final task is writing an experience text independently. Which arrangement best helps students reach independence?"
+     },
+     "options": [
+      {
+       "id": "lecture",
+       "label": {
+        "zh": "先講完整套文法規則，再直接寫作。",
+        "en": "Teach all the grammar rules first, then write directly."
+       },
+       "feedback": {
+        "zh": "先講完規則再直接寫作，中間少了什麼逐步放手的安排？",
+        "en": "Teaching all the rules first, then writing at once: what gradual release is missing in between?"
+       }
+      },
+      {
+       "id": "fade",
+       "label": {
+        "zh": "從句型鷹架與範例開始，逐步撤除提示，最後獨立寫作。",
+        "en": "Start with sentence scaffolds and examples, gradually remove prompts, and end with independent writing."
+       },
+       "feedback": {
+        "zh": "正是如此：鷹架逐步撤除，學生才走向獨立。",
+        "en": "Exactly: scaffolding that gradually fades is what moves students toward independence."
+       }
+      },
+      {
+       "id": "copy",
+       "label": {
+        "zh": "全程提供範本讓學生填空。",
+        "en": "Provide a template to fill in throughout."
+       },
+       "feedback": {
+        "zh": "全程填空能走到獨立寫作嗎？想想提示該如何逐步撤除。",
+        "en": "Can filling in blanks the whole way lead to independent writing? Think about how prompts should fade."
+       }
+      },
+      {
+       "id": "test",
+       "label": {
+        "zh": "每堂課都用小考確認進度。",
+        "en": "Use a quiz every lesson to check progress."
+       },
+       "feedback": {
+        "zh": "小考確認進度，不等於練習獨立寫作；哪種安排有鷹架也有撤除？",
+        "en": "Quizzes check progress; they are not practice in independent writing. Which arrangement scaffolds and then fades?"
+       }
+      }
+     ],
+     "answer": "fade",
+     "concept": {
+      "zh": "學習歷程設計",
+      "en": "Learning process design"
+     },
+     "hint": {
+      "zh": "鷹架的重點是最後要撤掉。",
+      "en": "The point of scaffolding is that it is eventually removed."
+     },
+     "explanation": {
+      "zh": "學習歷程設計把複雜任務拆小步、給鷹架、再逐步撤除，學生才走得到獨立完成。",
+      "en": "Learning-process design breaks the task into steps, scaffolds it, then fades support so students reach independence."
+     }
+    },
+    {
+     "id": "m0-scenario-alignment",
+     "type": "choice",
+     "prompt": {
+      "zh": "學習目標是學生能分享個人經驗。哪一項活動與目標最不對齊？",
+      "en": "The learning goal is that students can share personal experiences. Which activity aligns least with the goal?"
+     },
+     "options": [
+      {
+       "id": "interview",
+       "label": {
+        "zh": "兩人訪談彼此的旅行經驗。",
+        "en": "Pairs interview each other about travel experiences."
+       },
+       "feedback": {
+        "zh": "訪談旅行經驗正對準分享經驗的目標；哪一項離這個目標最遠？",
+        "en": "Interviewing each other about travel fits the sharing-experience goal; which option is furthest from it?"
+       }
+      },
+      {
+       "id": "drill",
+       "label": {
+        "zh": "背誦不規則動詞三態表並默寫。",
+        "en": "Memorising and dictating the irregular-verb table."
+       },
+       "feedback": {
+        "zh": "正是如此：默寫動詞表離分享個人經驗的目標最遠。",
+        "en": "Exactly: dictating verb tables is furthest from the goal of sharing personal experience."
+       }
+      },
+      {
+       "id": "draft",
+       "label": {
+        "zh": "寫一段自己的經驗並互相回饋。",
+        "en": "Writing about one's own experience and giving peer feedback."
+       },
+       "feedback": {
+        "zh": "寫自己的經驗並互相回饋，正對準分享目標；再找最不對齊的一項。",
+        "en": "Writing about your own experience and giving feedback fits the sharing goal; look for the least aligned option."
+       }
+      },
+      {
+       "id": "present",
+       "label": {
+        "zh": "向全班介紹一位同學的經驗。",
+        "en": "Introducing a classmate's experience to the class."
+       },
+       "feedback": {
+        "zh": "介紹同學的經驗也在分享經驗；哪一項與目標最不對齊？",
+        "en": "Introducing a classmate's experience is also sharing experience; which option aligns least with the goal?"
+       }
+      }
+     ],
+     "answer": "drill",
+     "concept": {
+      "zh": "教學對齊",
+      "en": "Teaching alignment"
+     },
+     "hint": {
+      "zh": "想想哪一項活動練的不是分享經驗。",
+      "en": "Which activity does not practise sharing experiences?"
+     },
+     "explanation": {
+      "zh": "對齊檢核問的是每項活動是否朝目標前進；默寫三態表練的是記憶，與分享經驗的目標距離最遠。",
+      "en": "Alignment asks whether each activity moves toward the goal; dictating verb forms practises memory, furthest from sharing experiences."
+     }
+    },
+    {
+     "id": "m0-scenario-evaluation",
+     "type": "choice",
+     "prompt": {
+      "zh": "寫作結果不理想。下一步最有根據的做法是什麼？",
+      "en": "Writing results are disappointing. What is the best-grounded next step?"
+     },
+     "options": [
+      {
+       "id": "reteach",
+       "label": {
+        "zh": "把同一套講解再講一次，講慢一點。",
+        "en": "Teach the same explanation again, more slowly."
+       },
+       "feedback": {
+        "zh": "重講一次之前，先知道學生卡在哪裡了嗎？",
+        "en": "Before teaching it again, do we know where students actually got stuck?"
+       }
+      },
+      {
+       "id": "analyse-work",
+       "label": {
+        "zh": "分析學生作品，找出卡住的是選時態、詞彙還是寫作本身，再決定修正。",
+        "en": "Analyse student work to find whether the block is tense choice, vocabulary, or writing itself, then decide the revision."
+       },
+       "feedback": {
+        "zh": "正是如此：先從作品找出卡點，修正才有根據。",
+        "en": "Exactly: find the sticking point in the work first, so the fix has a basis."
+       }
+      },
+      {
+       "id": "more-quiz",
+       "label": {
+        "zh": "增加選擇題練習量。",
+        "en": "Add more multiple-choice practice."
+       },
+       "feedback": {
+        "zh": "增加選擇題量，能對準寫作不理想的原因嗎？先看作品證據。",
+        "en": "Would more multiple-choice practice address why the writing fell short? Look at the work itself first."
+       }
+      },
+      {
+       "id": "blame",
+       "label": {
+        "zh": "提醒學生回家要複習。",
+        "en": "Remind students to review at home."
+       },
+       "feedback": {
+        "zh": "提醒複習是猜測原因；哪一步先找出寫作卡住的位置？",
+        "en": "Telling students to revise guesses at the cause; which step first finds where the writing got stuck?"
+       }
+      }
+     ],
+     "answer": "analyse-work",
+     "concept": {
+      "zh": "教學評估與修正",
+      "en": "Evaluation and revision"
+     },
+     "hint": {
+      "zh": "修正之前，先用證據找出問題在哪。",
+      "en": "Before revising, use evidence to locate the problem."
+     },
+     "explanation": {
+      "zh": "教學修正要有證據：先從學生作品分辨困難來源，才知道改活動、改鷹架還是改評量。",
+      "en": "Revision needs evidence: student work shows where the difficulty lies, which decides what to change."
+     }
+    },
+    {
+     "id": "m0-diagnostic-note",
+     "type": "text",
+     "body": {
+      "zh": "您的自評與情境判斷會彙整成本模組最後的個人診斷檔案，並依較弱的面向建議重點模組。自評是您對自己的看法，情境判斷是實際展現的判斷，兩者分開看，不合成一個分數。\n\n概念講解：自評與情境判斷是兩種不同的證據。自評回答「我覺得自己多熟」，情境判斷回答「面對具體教案時我實際怎麼判」；兩者不一致不是誰錯了，而是最值得看的地方。好例子：您自評評量設計很高、情境題卻常選到只測記憶的選項——這個落差正好指出後續要練的是分辨證據，而不是再讀一次定義。壞例子：把兩者平均成一個分數，或只挑高的那個相信，落差就被藏起來了。示範拆解：看診斷檔案時逐面向問——我以為我會的，和我實際判的，一致嗎？不一致的面向，就是建議您重點走的模組。",
+      "en": "Your self-ratings and scenario judgements are gathered into your personal diagnostic file at the end of this module, with suggested focus modules from the weaker areas. Self-ratings are your view of yourself; scenario judgements show judgement in action. They are read separately, never combined into one score.\n\nConcept: self-ratings and scenario judgements are two different kinds of evidence. Self-ratings answer “how familiar do I feel?”, scenarios answer “how do I actually judge a concrete plan?”; disagreement between them is not an error — it is the most useful part. Good example: you rate your assessment design highly, yet in scenarios you keep choosing options that only test memory — that gap says what to practise is distinguishing evidence, not re-reading definitions. Poor example: averaging the two into one score, or believing only the higher one, hides the gap. Worked breakdown: in your diagnostic file, ask area by area — does what I thought I could do match how I actually judged? The mismatched areas are the modules suggested for your focus."
+     }
+    },
+    {
+     "id": "s02-judge",
+     "type": "reflection",
+     "prompt": {
+      "zh": "幫別人修半成品：一位老師說「我都先想好要玩什麼遊戲，學生開心最重要」。請用一句話指出這個起點的盲點，再建議他保留遊戲、但先補上哪一個問題。",
+      "en": "Help repair someone else's draft: a teacher says “I always decide the game first; student happiness matters most.” In one sentence, name the blind spot of that starting point, then suggest which question to add first while keeping the game."
+     },
+     "hint": {
+      "zh": "先寫您自己的判斷，寫完才會打開參考解析。兩三句即可。",
+      "en": "Write your own judgement first; the reference analysis opens only after you write. Two or three sentences are enough."
+     }
+    },
+    {
+     "id": "s02-answer",
+     "type": "text",
+     "body": {
+      "zh": "參考解析：盲點在於活動先行時，目標只能配合遊戲，學生玩完可能很開心，卻沒有朝任何可命名的表現前進。補上的問題是：「這場遊戲結束時，學生應該比開始時多會做什麼？」答得出來，遊戲就是工具；答不出來，就換遊戲或改規則。改過頭的回應是叫他取消所有遊戲——參與感是真實資產，問題不在遊戲本身，在它沒有服務的終點。",
+      "en": "Reference analysis: the blind spot is that when the activity comes first, the goal must fit the game; students may leave happy without moving towards any nameable performance. The question to add: “When this game ends, what should students be able to do that they could not do at the start?” If it can be answered, the game is a tool; if not, change the game or its rules. The over-corrected response is telling the teacher to cancel all games — engagement is a real asset; the problem is not the game but the missing end point it should serve."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "title": {
+    "zh": "0.3 分析一堂看似成功的課",
+    "en": "0.3 Analyse a seemingly successful lesson"
+   },
+   "minutes": 15,
+   "blocks": [
+    {
+     "id": "m0-sample-plan",
+     "type": "case",
+     "body": [
+      {
+       "zh": "示範教案：國中八年級，現在完成式，45 分鐘。教學目標是學生能使用現在完成式分享個人經驗；資源有課本、簡報、即時答題遊戲與學習單。",
+       "en": "Sample plan: grade 8, present perfect, 45 minutes. The goal is that students can use the present perfect to share personal experiences; resources include the textbook, slides, a live quiz game, and a worksheet."
+      },
+      {
+       "zh": "流程：5 分鐘播放旅遊影片引起動機，10 分鐘教師講解現在完成式，5 分鐘複習過去分詞，10 分鐘文法競賽，10 分鐘完成文法選擇題，5 分鐘教師統整與訂正。",
+       "en": "Sequence: 5 minutes of travel video for motivation, 10 minutes explaining the present perfect, 5 minutes reviewing past participles, 10 minutes of grammar contest, 10 minutes of multiple-choice questions, 5 minutes of summary and correction."
+      }
+     ],
+     "figures": [
+      {
+       "value": "96%",
+       "label": {
+        "zh": "課堂參與率",
+        "en": "Class participation rate"
+       }
+      },
+      {
+       "value": "92%",
+       "label": {
+        "zh": "學習單平均正確率",
+        "en": "Worksheet average accuracy"
+       }
+      },
+      {
+       "value": "4.8/5",
+       "label": {
+        "zh": "學生滿意度",
+        "en": "Student satisfaction"
+       }
+      },
+      {
+       "value": "100%",
+       "label": {
+        "zh": "完成預定教學進度",
+        "en": "Planned content covered"
+       }
+      },
+      {
+       "value": "未測量",
+       "label": {
+        "zh": "當堂獨立口語表達與獨立寫作",
+        "en": "Independent speaking and writing in class"
+       }
+      }
+     ],
+     "dataNote": {
+      "zh": "虛構教學案例：人物與數據皆為示範。獨立口語與寫作未測量，本身就是這份教案的缺口之一。",
+      "en": "A fictional teaching case: people and figures are illustrative. Independent speaking and writing were not measured, which is itself one of the plan's gaps."
+     }
+    },
+    {
+     "id": "m0-evidence-sort",
+     "type": "sort",
+     "prompt": {
+      "zh": "證據分類：以下資料各屬於哪一類證據？逐項點選分類，全部選完會顯示參考分類。",
+      "en": "Sorting evidence: which kind of evidence is each item? Pick a category for each; the reference sorting appears once all are answered."
+     },
+     "categories": [
+      {
+       "id": "participation",
+       "label": {
+        "zh": "學習參與證據",
+        "en": "Engagement evidence"
+       }
+      },
+      {
+       "id": "satisfaction",
+       "label": {
+        "zh": "學習滿意度證據",
+        "en": "Satisfaction evidence"
+       }
+      },
+      {
+       "id": "recognition",
+       "label": {
+        "zh": "知識辨識證據",
+        "en": "Recognition evidence"
+       }
+      },
+      {
+       "id": "independent",
+       "label": {
+        "zh": "獨立應用證據",
+        "en": "Independent-use evidence"
+       }
+      },
+      {
+       "id": "execution",
+       "label": {
+        "zh": "教學執行紀錄",
+        "en": "Teaching execution record"
+       }
+      }
+     ],
+     "items": [
+      {
+       "id": "quiz-correct",
+       "label": {
+        "zh": "文法選擇題答對",
+        "en": "Answering grammar multiple-choice questions correctly"
+       },
+       "answer": "recognition",
+       "feedback": {
+        "zh": "選擇題答對顯示辨識得出正確形式，還不能證明能自己造句使用。",
+        "en": "Correct multiple-choice answers show recognition of the right form, not yet the ability to produce it."
+       }
+      },
+      {
+       "id": "slides-done",
+       "label": {
+        "zh": "教師完成所有簡報",
+        "en": "The teacher finished all the slides"
+       },
+       "answer": "execution",
+       "feedback": {
+        "zh": "這是教學執行紀錄，證明教完了，不證明學會了。",
+        "en": "This is an execution record: it proves teaching was delivered, not that learning happened."
+       }
+      },
+      {
+       "id": "own-trip",
+       "label": {
+        "zh": "學生自行描述旅行經驗",
+        "en": "A student describes a travel experience in their own words"
+       },
+       "answer": "independent",
+       "feedback": {
+        "zh": "沒有提示、自己組織語言描述經驗，是獨立應用證據，最接近本課目標。",
+        "en": "Describing an experience unprompted, in one's own words, is independent-use evidence, closest to this lesson's goal."
+       }
+      },
+      {
+       "id": "game-active",
+       "label": {
+        "zh": "學生積極參加遊戲",
+        "en": "Students eagerly join the game"
+       },
+       "answer": "participation",
+       "feedback": {
+        "zh": "積極參加是參與證據，參與和學會需要分別觀察。",
+        "en": "Eager participation is engagement evidence; engagement and learning need separate observation."
+       }
+      },
+      {
+       "id": "fun",
+       "label": {
+        "zh": "學生表示課程有趣",
+        "en": "Students say the lesson was fun"
+       },
+       "answer": "satisfaction",
+       "feedback": {
+        "zh": "覺得有趣是滿意度證據，值得珍惜，但回答不了學會了沒有。",
+        "en": "Finding it fun is satisfaction evidence: worth valuing, but it does not answer whether they learned."
+       }
+      }
+     ]
+    },
+    {
+     "id": "s03-scene",
+     "type": "text",
+     "body": {
+      "zh": "示範情境：把陳老師的教案攤開看——目標欄寫「學生能理解現在完成式」，流程是講解規則、看影片、即時答題競賽、小組造句，評量是課堂練習正確率 92%。每一格看起來都完整。可是兩週後無提示寫作，全班 30 位只有 4 位能適切使用（虛構案例甲，與貫穿案例乙不同班，不可混算）。這一節我們像偵探一樣，逐格檢查：目標、練習、證據，三者到底有沒有對準同一件事。\n\n本節時間分配（規劃值）：教學講解與專家拆解約佔四成，引導練習與您的個人實作約佔六成；您可以隨時停下，進度會保留。",
+      "en": "Illustrative scenario: lay Teacher Chen's plan out flat — the goal column says “students can understand the present perfect”, the flow is rule explanation, a video, a live quiz contest and group sentence-making, and assessment is 92% accuracy in class practice. Every box looks complete. Yet in unprompted writing two weeks later, only 4 of 30 students used the form appropriately (fictional Case A, a different class from running Case B; do not combine). In this section we work like detectives, checking box by box whether goal, practice and evidence actually point at the same thing.\n\nTime split for this section (planned values): teaching and worked breakdown about 40%, guided practice and your own work about 60%. You may stop at any point; your progress is kept."
+     }
+    },
+    {
+     "id": "s03-core",
+     "type": "text",
+     "body": {
+      "zh": "分析一份教案，先分清三件事：目標宣稱學生要做到什麼、練習實際讓學生做了什麼、證據實際測到了什麼。平常看教案容易失效，是因為我們被「完整感」騙了——流程順、活動多、氣氛好，就覺得設計沒問題。可是目標寫理解、練習在選形式、證據測即時記憶，三格各說各話，落差要到學生獨立表現時才爆開。\n\n原理叫做對齊：目標、證據、活動指向同一個表現，證據才能支持推論。檢查時問三句：目標裡的動詞，練習裡出現了嗎？證據裡的表現，和目標是同一種嗎？拿掉提示，學生還做得到嗎？邊界是：對齊不保證學會，學生程度、詞彙量、題目設計都會影響結果；對齊只是讓「沒學會」的原因變得可診斷，而不是一團霧。",
+      "en": "To analyse a plan, separate three things: what the goal claims students will do, what practice actually has students do, and what the evidence actually measures. Reading plans usually fails because we are fooled by a sense of completeness — smooth flow, many activities, good atmosphere — and conclude the design is fine. But if the goal says understanding, practice is choosing forms, and evidence measures immediate memory, the three boxes talk past each other, and the gap only bursts open when students perform independently.\n\nThe principle is alignment: goal, evidence and activities point at the same performance, so evidence can support a claim. Ask three questions: does the verb in the goal appear in practice? Is the performance in the evidence the same kind as the goal? With prompts removed, can students still do it? The boundary: alignment does not guarantee learning — student level, vocabulary and task design all matter. Alignment only makes the reasons for not learning diagnosable instead of foggy."
+     }
+    },
+    {
+     "id": "s03-worked",
+     "type": "text",
+     "body": {
+      "zh": "專家帶著想：我先讀目標——「理解現在完成式」，起疑一：理解看不見，無法判斷達成沒有。再讀練習——全是看關鍵字選形式，起疑二：學生從未自己決定該不該用完成式。再讀證據——當堂正確率 92%，起疑三：剛教完、有提示，測的是短期記憶，不是獨立運用。三個線索指向同一個缺口：目標、練習、證據沒有對準「無提示分享經驗」。\n\n逐步改：目標改寫成可觀察的分享經驗；練習加入「經驗還是過去事件」的判斷與逐步撤除句型框；證據加上延後的無提示短文。改過頭的反例是：把所有選擇題都刪掉、只剩自由寫作——那樣連基礎形式站穩了沒都看不見，診斷反而更困難。證據要分層，不是只留最難的那一層。",
+      "en": "Thinking it through: I read the goal first — “understand the present perfect”. Suspicion one: understanding is invisible; attainment cannot be judged. Then practice — all choosing forms from keywords. Suspicion two: students never decide for themselves whether the present perfect belongs. Then evidence — 92% accuracy the same day. Suspicion three: just taught, with prompts, this measures short-term memory, not independent use. All three clues point to one gap: goal, practice and evidence do not align on “sharing experience without prompts”.\n\nRevise step by step: rewrite the goal as observable experience-sharing; add practice judging “experience or past event” with sentence frames gradually withdrawn; add delayed unprompted writing as evidence. The over-corrected counterexample is deleting every multiple-choice item and keeping only free writing — then you cannot even see whether basic forms are secure, and diagnosis gets harder. Evidence should be layered, not reduced to the hardest layer alone."
+     }
+    },
+    {
+     "id": "s03-pair",
+     "type": "compare",
+     "title": {
+      "zh": "教案三格，有沒有對準同一件事",
+      "en": "Do the three boxes of a plan point at the same thing?"
+     },
+     "columns": [
+      {
+       "zh": "教案原版（示範）",
+       "en": "Original plan (illustrative)"
+      },
+      {
+       "zh": "對準後的版本",
+       "en": "Aligned version"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "目標",
+        "en": "Goal"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "理解現在完成式",
+          "en": "Understand the present perfect"
+         }
+        },
+        {
+         "text": {
+          "zh": "無提示分享人生經驗",
+          "en": "Share life experiences without prompts"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "練習",
+        "en": "Practice"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "看關鍵字選形式",
+          "en": "Choose forms from keywords"
+         }
+        },
+        {
+         "text": {
+          "zh": "判斷經驗或過去事件，提示逐步撤除",
+          "en": "Judge experience vs past event; prompts fade"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "證據",
+        "en": "Evidence"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "當堂練習正確率 92%",
+          "en": "92% accuracy in same-day practice"
+         }
+        },
+        {
+         "text": {
+          "zh": "延後無提示短文與現場追問",
+          "en": "Delayed unprompted writing and live follow-ups"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s03-method",
+     "type": "method-card",
+     "name": {
+      "zh": "三格對齊檢查",
+      "en": "The three-box alignment check"
+     },
+     "how": [
+      {
+       "zh": "把目標、練習、證據三格並排寫下",
+       "en": "Write goal, practice and evidence side by side"
+      },
+      {
+       "zh": "逐格問：學生實際做出的表現是什麼",
+       "en": "For each box ask what performance students actually produce"
+      },
+      {
+       "zh": "三格表現不一致時，先改證據格，再回頭調整練習",
+       "en": "When the three performances differ, fix the evidence box first, then adjust practice"
+      }
+     ],
+     "why": {
+      "zh": "對齊檢查把「感覺完整」換成可核對的對照，落差在備課時就看得見，不必等學生獨立表現時才爆開。",
+      "en": "The alignment check replaces a feeling of completeness with a checkable comparison, so gaps appear during planning instead of bursting open at independent performance."
+     },
+     "sources": [
+      {
+       "citation": "Wiggins, G., & McTighe, J. (2005). *Understanding by design* (expanded 2nd ed.). ASCD.",
+       "supports": {
+        "zh": "目標、證據與學習經驗三階段對齊的架構出自此書；書目層級引用，未讀全文核對。",
+        "en": "The three-stage alignment of goals, evidence and learning experiences comes from this book; bibliography-level citation, full text not yet checked."
+       }
+      },
+      {
+       "citation": "Black, P., & Wiliam, D. (1998). Inside the black box: Raising standards through classroom assessment. *Phi Delta Kappan, 80*(2), 139–148.",
+       "supports": {
+        "zh": "課堂證據用於調整教學的形成性評量觀點；書目層級引用，未讀全文核對。",
+        "en": "The formative view of using classroom evidence to adjust teaching; bibliography-level citation, full text not yet checked."
+       }
+      }
+     ],
+     "when": [
+      {
+       "zh": "教案看起來完整、學生獨立表現卻落差明顯時",
+       "en": "When a plan looks complete but independent performance falls short"
+      },
+      {
+       "zh": "改造一份既有教案、決定先改哪裡時",
+       "en": "When revising an existing plan and deciding where to start"
+      }
+     ],
+     "notWhen": [
+      {
+       "zh": "目標本身尚未決定時，先回到終點表現再檢查",
+       "en": "When the goal itself is undecided, return to the final performance first"
+      },
+      {
+       "zh": "只憑一次表現就下結論時，先排除題目與程度等其他原因",
+       "en": "When judging from a single performance, first rule out task and level explanations"
+      }
+     ]
+    },
+    {
+     "id": "s03-terms",
+     "type": "glossary",
+     "title": {
+      "zh": "診斷模組術語（點開看白話解釋）",
+      "en": "Diagnostic module terms (open each for a plain explanation)"
+     },
+     "note": {
+      "zh": "這一組術語會在後面模組反覆出現，先建立白話版本即可。",
+      "en": "These terms recur in later modules; a plain-language version is enough for now."
+     },
+     "terms": [
+      {
+       "id": "alignment",
+       "term": "Alignment",
+       "name": {
+        "zh": "教學對齊",
+        "en": "Alignment"
+       },
+       "plain": {
+        "zh": "目標、證據與活動指向同一個學生表現。",
+        "en": "Goal, evidence and activities point at the same student performance."
+       },
+       "example": {
+        "zh": "目標是分享經驗，練習訪談，證據是無提示短文。",
+        "en": "Goal: share experience; practice: interviews; evidence: unprompted writing."
+       },
+       "confusion": {
+        "zh": "活動很多不等於對齊，要看三格表現是否一致。",
+        "en": "Many activities do not equal alignment; check whether the three performances match."
+       },
+       "later": {
+        "zh": "模組一與模組七",
+        "en": "Modules 1 and 7"
+       }
+      },
+      {
+       "id": "evidence",
+       "term": "Evidence",
+       "name": {
+        "zh": "學習證據",
+        "en": "Learning evidence"
+       },
+       "plain": {
+        "zh": "能支持「學生學會了」這個推論的學生表現。",
+        "en": "Student performance that can support the claim that learning happened."
+       },
+       "example": {
+        "zh": "延後無提示寫作中適切使用目標句型。",
+        "en": "Appropriate use of the target form in delayed unprompted writing."
+       },
+       "confusion": {
+        "zh": "參與熱烈是感受，不是證據。",
+        "en": "Lively engagement is a feeling, not evidence."
+       },
+       "later": {
+        "zh": "模組四",
+        "en": "Module 4"
+       }
+      },
+      {
+       "id": "snapshot",
+       "term": "Snapshot",
+       "name": {
+        "zh": "原始快照",
+        "en": "Original snapshot"
+       },
+       "plain": {
+        "zh": "改造前保存下來、不再覆蓋的原始教案與判斷。",
+        "en": "The original plan and judgements saved before revision and never overwritten."
+       },
+       "example": {
+        "zh": "課程開始時貼上的原始教案全文。",
+        "en": "The full original plan pasted at the start of the course."
+       },
+       "confusion": {
+        "zh": "快照不是交差用的存檔，是對照改變的基準。",
+        "en": "A snapshot is not filing for its own sake; it is the baseline for comparing change."
+       },
+       "later": {
+        "zh": "模組八",
+        "en": "Module 8"
+       }
+      }
+     ]
+    },
+    {
+     "id": "s03-judge",
+     "type": "reflection",
+     "prompt": {
+      "zh": "幫別人修半成品：一份歷史教案目標寫「分析工業革命對不同階層的影響」，練習是抄筆記與年份配對，評量是選擇題。請指出最關鍵的錯位，並建議先改哪一格、怎麼改。",
+      "en": "Help repair someone else's draft: a history plan's goal says “analyse the impact of the Industrial Revolution on different social classes”, practice is copying notes and matching years, and assessment is multiple choice. Name the most critical misalignment and suggest which box to change first, and how."
+     },
+     "hint": {
+      "zh": "先寫您自己的判斷，寫完才會打開參考解析。兩三句即可。",
+      "en": "Write your own judgement first; the reference analysis opens only after you write. Two or three sentences are enough."
+     }
+    },
+    {
+     "id": "s03-answer",
+     "type": "text",
+     "body": {
+      "zh": "參考解析：最關鍵的錯位在證據與練習都停在記憶層，目標卻宣稱分析層——學生從未練習比較不同階層的處境，選擇題也測不到分析。先改證據格：定下「用兩則史料寫一段比較不同階層影響的短文」，練習才知道要往哪裡鋪。改過頭的做法是直接把目標降成「記住工業革命年份」來遷就現有評量——那是讓終點配合工具，方向反了。",
+      "en": "Reference analysis: the critical misalignment is that practice and evidence both sit at the memory level while the goal claims analysis — students never practise comparing the situations of different classes, and multiple choice cannot measure analysis. Change the evidence box first: settle on “write a short piece comparing impacts on different classes using two sources”, and practice then knows where to lead. The over-corrected move is lowering the goal to “remember the years of the Industrial Revolution” to fit the existing test — that makes the end point serve the tool, which reverses the direction."
+     }
+    },
+    {
+     "id": "m0-gap-goal",
+     "type": "reflection",
+     "prompt": {
+      "zh": "找出教案缺口（一）：這堂課最終希望學生做到什麼？學生實際練習了什麼？",
+      "en": "Finding the gaps (1): What should students finally be able to do? What did they actually practise?"
+     },
+     "hint": {
+      "zh": "兩句分開寫，對照看看距離。",
+      "en": "Write them as two sentences and compare the distance."
+     }
+    },
+    {
+     "id": "m0-gap-evidence",
+     "type": "reflection",
+     "prompt": {
+      "zh": "找出教案缺口（二）：教師實際測量了什麼？哪些資料能直接支持學習目標已經達成？",
+      "en": "Finding the gaps (2): What did the teacher actually measure? Which data directly support that the goal was reached?"
+     },
+     "hint": {
+      "zh": "回想剛才的證據分類。",
+      "en": "Recall the evidence sorting you just did."
+     }
+    },
+    {
+     "id": "m0-gap-missing",
+     "type": "reflection",
+     "prompt": {
+      "zh": "找出教案缺口（三）：哪些資料仍然缺少？如果只能修改一個地方，您會修改哪裡？",
+      "en": "Finding the gaps (3): What data is still missing? If you could change only one thing, what would it be?"
+     },
+     "hint": {
+      "zh": "先寫缺的證據，再寫那一處修改。",
+      "en": "Name the missing evidence first, then the one change."
+     }
+    },
+    {
+     "id": "m0-reveal",
+     "type": "text",
+     "body": {
+      "zh": "揭露後續結果：兩週後全班 30 人，只有 4 人能在沒有提示的情況下正確且適切地使用現在完成式。但請注意，僅憑一次寫作結果不能斷定教學失敗：學生的詞彙量、寫作能力、題目設計與應用機會，都可能影響表現。\n\n概念講解：這裡要學的是「證據能支持多大的推論」。課堂練習正確率高，支持的是「有提示、有剛教完的記憶時，學生選得出正確形式」；兩週後無提示寫作，測的是「自己想起來、自己決定用不用、還用得對」。兩者是不同的能力，數字落差不奇怪。好判讀：先問這份證據讓學生做了什麼、拿掉了什麼支持，再決定能下什麼結論。壞判讀：看到落差就斷定「這堂課失敗」或「學生沒認真」——詞彙、寫作負荷、題目是否給了使用機會，都還沒排除。示範拆解：把兩個數字各寫成一句話——「在什麼條件下，多少人做到什麼」；條件寫清楚，落差就從情緒變成設計問題：中間少了哪一段練習，讓學生從選得出走到自己用？",
+      "en": "The later result: two weeks on, only 4 of 30 students could use the present perfect correctly and appropriately with no prompts. Note, though, that one writing result alone cannot prove the teaching failed: vocabulary, writing ability, task design, and chances to apply it may all have played a part.\n\nConcept: what you are learning here is how large a claim evidence can support. High accuracy in class practice supports “with prompts and fresh memory, students can pick the correct form”; unprompted writing two weeks later tests “recalling it themselves, deciding to use it, and using it correctly”. These are different abilities, so a gap is unsurprising. Good reading: ask what the evidence asked students to do and what support was removed, then decide what conclusion is allowed. Poor reading: seeing the gap and declaring “the lesson failed” or “students did not try” — vocabulary, writing load, and whether the task even invited use have not been ruled out. Worked breakdown: write each figure as one sentence — “under what conditions, how many students did what”; once conditions are explicit, the gap turns from emotion into a design question: what practice in between would move students from choosing correctly to using it themselves?"
+     }
+    },
+    {
+     "id": "m0-rejudge",
+     "type": "choice",
+     "prompt": {
+      "zh": "您是否願意修改最初的判斷？",
+      "en": "Would you revise your initial judgement?"
+     },
+     "options": [
+      {
+       "id": "revise",
+       "label": {
+        "zh": "願意修改。",
+        "en": "Yes, I would revise it."
+       },
+       "feedback": {
+        "zh": "已記錄。最初的判斷和這次的判斷都會保留，課程結束時一起對照。",
+        "en": "Recorded. Both the initial and this judgement are kept for comparison at the end of the course."
+       }
+      },
+      {
+       "id": "keep",
+       "label": {
+        "zh": "不修改，維持最初判斷。",
+        "en": "No, I keep my initial judgement."
+       },
+       "feedback": {
+        "zh": "已記錄。維持判斷也是一種判斷，理由寫在下一題。",
+        "en": "Recorded. Keeping a judgement is also a judgement; give your reason next."
+       }
+      },
+      {
+       "id": "unsure",
+       "label": {
+        "zh": "資訊仍不足，無法判斷。",
+        "en": "Still not enough information to judge."
+       },
+       "feedback": {
+        "zh": "已記錄。知道還缺什麼資訊，本身就是診斷的一部分。",
+        "en": "Recorded. Knowing what information is missing is itself part of diagnosis."
+       }
+      }
+     ]
+    },
+    {
+     "id": "m0-rejudge-reason",
+     "type": "reflection",
+     "prompt": {
+      "zh": "哪一項新證據影響了您的想法？還需要排除哪些可能原因？",
+      "en": "Which new evidence influenced your thinking? What other possible causes still need ruling out?"
+     },
+     "hint": {
+      "zh": "例如詞彙量、寫作能力、題目設計、應用機會。",
+      "en": "For example vocabulary, writing ability, task design, or chances to apply it."
+     }
+    },
+    {
+     "id": "m0-case-summary",
+     "type": "text",
+     "body": {
+      "zh": "本節小結：學生參與度與學習成果需要分別觀察；不同類型的評量提供不同的學習證據；教師需要確認蒐集到的證據能回答原本的教學問題。如何建立有效的教學設計，下一模組正式展開。\n\n概念講解：參與、練習表現、獨立應用是三層不同的事，要分開看。參與回答「學生有沒有投入」，練習表現回答「有支持時做不做得到」，獨立應用回答「拿掉支持、換了情境還做不做得到」。好例子：一位教師記錄時分三欄——今天誰投入了、練習誰答對了、無提示任務誰自己用出來了——三欄對照，問題出在哪一層一目了然。壞例子：只記「今天氣氛很好、學生很開心」，下週寫作不理想時，手邊沒有任何資料能解釋為什麼。示範拆解：回想您最近一堂自認成功的課，試著把證據分進三層；哪一層是空的，就是您下一模組要先補的設計。",
+      "en": "Summary: engagement and learning outcomes need separate observation; different assessments provide different kinds of evidence; and teachers need to check that the evidence collected answers the original teaching question. How to build effective teaching design begins in the next module.\n\nConcept: engagement, practice performance, and independent application are three different layers, to be observed separately. Engagement answers “were students involved?”, practice answers “can they do it with support?”, independent application answers “can they still do it without support, in a new situation?”. Good example: a teacher records three columns — who was engaged today, who answered practice correctly, who used it unprompted — and the comparison shows exactly which layer has the problem. Poor example: recording only “great atmosphere, students were happy”, leaving no data to explain weak writing the next week. Worked breakdown: recall a recent lesson you judged successful and sort its evidence into the three layers; whichever layer is empty is the design gap to fill first in the next module."
+     }
+    }
+   ]
+  }
+ ],
+ "afterFinish": [
+  "diagnostic"
+ ]
 }

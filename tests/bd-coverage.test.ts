@@ -47,7 +47,12 @@ test("every M2-M8 section has goal, check and task; M2/M8 keep concept/example, 
           ? ["obj", "concept", "example", "check", "task"]
           : ["obj", "check", "task"];
       for (const kind of kinds) {
-        assert.ok(ids.some((id) => id.startsWith(`${unit.id}-${kind}-`)), `${unit.id} ${step.id} ${kind}`);
+        // SOP single-task rule: final M3-M5 sections fold the task into
+        // the module output field instead of a separate task block.
+        const ok =
+          ids.some((id) => id.startsWith(`${unit.id}-${kind}-`)) ||
+          (kind === "task" && ids.includes(`${unit.id}-output`));
+        assert.ok(ok, `${unit.id} ${step.id} ${kind}`);
       }
       if (kinds.length === 3) {
         // FIX-13: M3-M7 sections run on the material package (demo/judge/answer,

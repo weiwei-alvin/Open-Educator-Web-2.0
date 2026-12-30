@@ -13,24 +13,135 @@
      "id": "m8-obj-8-5",
      "type": "text",
      "body": {
-      "zh": "本節目標：完成本節後，您能為同一結果提出兩種可能解釋，並設計分辨證據。",
-      "en": "Section goal: By the end, you can propose two explanations for one result and design evidence to distinguish them."
+      "zh": "本節目標：完成本節後，您能為同一結果提出兩種可能解釋，並設計分辨證據。\n\n本節建議時間 30 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
+      "en": "Section goal: By the end, you can propose two explanations for one result and design evidence to distinguish them.\n\nSuggested time for this section: 30 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
+     }
+    },
+    {
+     "id": "s85-scene",
+     "type": "text",
+     "body": {
+      "zh": "先走進這間教室：自由寫作結果不理想，只有 9/28 位嘗試使用超過一次，嘗試使用的 32% 用對。林老師很快下了結論：「學生就是不敢寫，信心不足。」她安排了鼓勵活動與分享成功作品，下一輪嘗試人數還是差不多。她這才回頭看作品，發現另一種可能：學生不是不敢寫，而是不知道什麼時候該用這個時態，寫了怕錯，乾脆避開。信心與判斷是兩種完全不同的解釋，補法也不同；只抓住第一個想到的解釋，修正就會打在錯的地方。",
+      "en": "Step into this classroom: free writing disappoints, only 9 of 28 tried the form more than once and 32% of attempts were correct. Teacher Lin concludes quickly: 'Students just lack confidence to write.' She arranges encouragement activities and success sharing, and next round the number trying barely moves. Only then does she revisit the work and see another possibility: students may not fear writing but not know when the tense applies, avoiding it for fear of error. Confidence and judgement are entirely different explanations with different remedies; seizing the first explanation that comes to mind aims revision at the wrong place."
      }
     },
     {
      "id": "m8-concept-8-5",
      "type": "text",
      "body": {
-      "zh": "教學結果常有多種原因，太快歸因於學生不用心或方法有效都會誤導修正。提出兩種解釋能迫使教師檢查先備、說明、時間、評量與情境等因素。每種解釋都要能預測不同的後續證據，否則只是換句話說。\n\n概念講解：兩種解釋必須是真正的競爭者：各自指向不同原因，並預測不同的後續證據。例如「概念未懂」預測換個問法學生仍說不清，「題目未要求說明」預測一追問學生就說得出來。兩種解釋若預測相同，只是換句話說，分辨不了。寫解釋時請同時寫：若這個解釋成立，我接下來應該看到什麼。",
-      "en": "Teaching results usually have multiple causes; quick attribution to learner effort or method success misleads revision. Two explanations force checks of prerequisites, instructions, time, assessment, and context. Each explanation should predict different follow-up evidence, or it is only rewording.\n\nConcept in depth: the two explanations must genuinely compete — pointing to different causes and predicting different follow-up evidence. \"The concept is not understood\" predicts students still cannot explain under a different question; \"the item did not ask for explanation\" predicts they can explain once prompted. If both predict the same thing, they are rewordings, not alternatives, and nothing can distinguish them. When writing each explanation, also write what you should see next if it is true."
+      "zh": "教學結果常有多種原因，太快歸因於學生不用心或方法有效都會誤導修正。提出兩種解釋能迫使教師檢查先備、說明、時間、評量與情境等因素。每種解釋都要能預測不同的後續證據，否則只是換句話說。\n\n概念講解：兩種解釋必須是真正的競爭者：各自指向不同原因，並預測不同的後續證據。例如「概念未懂」預測換個問法學生仍說不清，「題目未要求說明」預測一追問學生就說得出來。兩種解釋若預測相同，只是換句話說，分辨不了。寫解釋時請同時寫：若這個解釋成立，我接下來應該看到什麼。\n\n提出兩種解釋的原理，是對抗單一歸因的直覺。同一結果通常有多個可能原因，先強迫自己寫出第二種解釋，再替每種解釋預測一項可觀察證據：如果是信心問題，給句型支援後嘗試應該明顯增加；如果是判斷問題，學生在辨認題上也會選錯時機。預測不同，檢查方法就不同，證據才能分辨。邊界是：兩種解釋都要真的可能、真的可檢驗，湊數的第二種解釋沒有用；分辨之後也要接受結果可能兩者都有，比例各占多少，再決定修正順序。",
+      "en": "Teaching results usually have multiple causes; quick attribution to learner effort or method success misleads revision. Two explanations force checks of prerequisites, instructions, time, assessment, and context. Each explanation should predict different follow-up evidence, or it is only rewording.\n\nConcept in depth: the two explanations must genuinely compete — pointing to different causes and predicting different follow-up evidence. \"The concept is not understood\" predicts students still cannot explain under a different question; \"the item did not ask for explanation\" predicts they can explain once prompted. If both predict the same thing, they are rewordings, not alternatives, and nothing can distinguish them. When writing each explanation, also write what you should see next if it is true.\n\nThe principle of two explanations resists single-cause intuition. One result usually has several possible causes, so force a second explanation, then predict an observable consequence of each: if confidence is the issue, sentence support should clearly raise attempts; if judgement is the issue, students will also choose the wrong moments on recognition items. Different predictions mean different checks, and evidence can then discriminate. The boundary: both explanations must be genuinely possible and testable, since a token second explanation helps nothing; afterwards, accept that both may hold in some proportion and order revisions accordingly."
      }
     },
     {
      "id": "m8-example-8-5",
      "type": "text",
      "body": {
-      "zh": "示範與常見錯誤：正例：學生未說明證據關係，可能是概念未懂，也可能是題目未要求說明，教師用追問分辨。常見錯誤：直接結論學生程度差，於是降低目標。對比可見，正例先驗證原因，錯誤做法用標籤取代分析。\n\n好壞對照拆解：正例用一次追問就分辨兩種解釋，成本低、證據直接，修正因此不會下錯藥。常見錯誤直接結論學生程度差並降低目標——標籤取代了分析，真正的病因若是題目沒要求說明，降目標只會讓學生更少練習說明。請您記住順序：先分辨原因，再決定修正；原因未明時，最小修正是補一個分辨證據。",
-      "en": "Worked example and common errors: Positive example: learners omit evidence links either because the concept is unclear or the prompt did not ask; follow-up questioning distinguishes these. Common error: concluding learners are weak and lowering the goal. Test causes before labelling.\n\nGood versus weak, broken down: the good example distinguishes the two explanations with one follow-up question — low cost, direct evidence — so the revision does not medicate the wrong cause. The common error concludes students are simply weak and lowers the goal; a label replaces analysis, and if the real cause was an item that never asked for explanation, lowering the goal only reduces practice in explaining. Keep the order: distinguish the cause first, then decide the revision; while the cause is unclear, the smallest revision is adding one piece of distinguishing evidence."
+      "zh": "示範與常見錯誤：正例：學生未說明證據關係，可能是概念未懂，也可能是題目未要求說明，教師用追問分辨。常見錯誤：直接結論學生程度差，於是降低目標。對比可見，正例先驗證原因，錯誤做法用標籤取代分析。\n\n好壞對照拆解：正例用一次追問就分辨兩種解釋，成本低、證據直接，修正因此不會下錯藥。常見錯誤直接結論學生程度差並降低目標——標籤取代了分析，真正的病因若是題目沒要求說明，降目標只會讓學生更少練習說明。請您記住順序：先分辨原因，再決定修正；原因未明時，最小修正是補一個分辨證據。\n\n原版分析只有信心一種解釋。我起疑的線索是：鼓勵之後嘗試人數沒動，表示解釋可能錯了，或至少不完整。逐步改：並列兩種解釋，信心不足與時機判斷不清；各寫一項預測證據，給支援後嘗試是否增加、辨認題是否選錯時機；再設計一個小檢查同時看兩者。改完的好版本，修正打在證據指向的地方。改過頭的反例是列出十種解釋、設計十種檢查，試教時間全耗在分辨原因，真正的修正反而一再延後，分析癱瘓行動。",
+      "en": "Worked example and common errors: Positive example: learners omit evidence links either because the concept is unclear or the prompt did not ask; follow-up questioning distinguishes these. Common error: concluding learners are weak and lowering the goal. Test causes before labelling.\n\nGood versus weak, broken down: the good example distinguishes the two explanations with one follow-up question — low cost, direct evidence — so the revision does not medicate the wrong cause. The common error concludes students are simply weak and lowers the goal; a label replaces analysis, and if the real cause was an item that never asked for explanation, lowering the goal only reduces practice in explaining. Keep the order: distinguish the cause first, then decide the revision; while the cause is unclear, the smallest revision is adding one piece of distinguishing evidence.\n\nThe original analysis held only the confidence explanation. My clue: attempts did not move after encouragement, suggesting the explanation was wrong or incomplete. The revision: set two explanations side by side, low confidence and unclear timing judgement; write a predicted consequence for each, whether attempts rise with support and whether recognition items show wrong-moment choices; then design one small check observing both. In the improved version, revision lands where evidence points. The overdone version lists ten explanations and ten checks, spending all trial time discriminating causes while real revision is endlessly postponed; analysis paralyses action."
+     }
+    },
+    {
+     "id": "s85-compare",
+     "type": "compare",
+     "title": {
+      "zh": "結果解釋對照",
+      "en": "Explaining results compared"
+     },
+     "columns": [
+      {
+       "zh": "看似做到、其實還差一步",
+       "en": "Looks done, actually a step short"
+      },
+      {
+       "zh": "真正對準的做法",
+       "en": "Truly aligned practice"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "解釋數量",
+        "en": "Number of explanations"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "第一個想到的就是答案",
+          "en": "The first idea is the answer"
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "至少兩種真的可能的解釋",
+          "en": "At least two genuinely possible explanations"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "分辨方法",
+        "en": "Discriminating"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "直接安排補救再看",
+          "en": "Apply a remedy and see"
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "各預測一項可觀察證據再檢查",
+          "en": "Predict an observable consequence of each, then check"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "修正順序",
+        "en": "Revision order"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "照直覺先補信心",
+          "en": "Fix confidence first by intuition"
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "依證據比例決定先後",
+          "en": "Order by the evidence for each"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s85-judge",
+     "type": "reflection",
+     "prompt": {
+      "zh": "先幫別人修半成品：一份分析寫著「訪談錄音不流暢，原因是學生練習不夠，下週加倍練習」。請您再提出一種不同解釋，並寫出能分辨兩者的證據。",
+      "en": "First repair someone else's draft: an analysis reads, 'Interview recordings are not fluent because students practised too little; double practice next week.' Offer a different explanation and evidence that discriminates between the two."
+     },
+     "hint": {
+      "zh": "先寫下您的判斷與線索，寫完再讀下方參考解析。",
+      "en": "Write your judgement and clues first, then read the reference answer below."
+     }
+    },
+    {
+     "id": "s85-answer",
+     "type": "text",
+     "body": {
+      "zh": "參考解析：另一種解釋可能是活動只練肯定回答，學生接不住意外回應，不流暢來自應變缺口而非練習量。分辨證據：看錄音卡住的位置，若多卡在對方回答偏離預期之後，支持應變解釋；若連固定句也卡，才支持練習量解釋。解析是示範判斷，您自己的兩種解釋在節尾唯一任務完成。",
+      "en": "Reference answer: another explanation is that activities practised only affirmative answers, so students cannot handle unexpected replies; disfluency comes from a responsiveness gap, not practice volume. Discriminating evidence: where recordings stall. Stalling after answers leave the expected path supports responsiveness; stalling even on fixed lines supports practice volume. This demonstrates judgement; your own two explanations belong in the single task at the end of this section."
      }
     },
     {
@@ -126,25 +237,116 @@
      "id": "m8-obj-8-6",
      "type": "text",
      "body": {
-      "zh": "本節目標：完成本節後，您能依證據提出最小有效修正，並更新設計版本紀錄。",
-      "en": "Section goal: By the end, you can make the smallest effective evidence-based revision and update the version record."
+      "zh": "本節目標：完成本節後，您能依證據提出最小有效修正，並更新設計版本紀錄。\n\n本節建議時間 30 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
+      "en": "Section goal: By the end, you can make the smallest effective evidence-based revision and update the version record.\n\nSuggested time for this section: 30 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
+     }
+    },
+    {
+     "id": "s86-scene",
+     "type": "text",
+     "body": {
+      "zh": "先走進這間教室：試教證據顯示學生追問切題率低，陳老師決定大改：目標降低、評量改成選擇題、活動全部重排。她改得很用力，下一輪作品看起來整齊多了，但她心裡不安：目標降了，作品整齊是因為要求變低，還是學生真的進步？她也說不清這次改動跟上次證據的關係。修正的力氣花得越大，越需要紀律：先改最小、最可能的那一環，留下版本與理由，下一輪才知道改對了沒有。",
+      "en": "Step into this classroom: trial evidence shows low rates of apt follow-ups, so Teacher Chen revises big: lower the goal, switch assessment to multiple choice, rearrange every activity. She works hard and next round's work looks tidier, yet she is uneasy: with the goal lowered, is tidiness progress or just lower demands? She also cannot state how this revision relates to the previous evidence. The harder revision works, the more discipline it needs: change the smallest, most likely link first, keep versions and reasons, and next round can tell whether the change was right."
      }
     },
     {
      "id": "m8-concept-8-6",
      "type": "text",
      "body": {
-      "zh": "依證據修正不是看到問題就全面重寫，而是找出最可能造成問題的設計環節，做最小但足夠的改變。修正要連結觀察證據、解釋與預期結果，並保存舊版本以便比較。若修正同時改太多地方，下一次結果仍無法告訴教師什麼有效。\n\n概念講解：最小有效修正要對準病因所在的環節：證據顯示哪一步斷掉，就修哪一步，其餘保留。每次修正留一筆版本紀錄：舊版本是什麼、新版本改了什麼、依據哪份證據、預期看到什麼變化。紀錄齊全，下一次結果才能告訴您修正是否有效；紀錄缺漏，設計就只能憑記憶演進。",
-      "en": "Evidence-based revision is not rewriting everything; it targets the design link most likely causing the problem with the smallest sufficient change. Link evidence, explanation, and expected result, and keep the old version for comparison. Changing too much again prevents learning what worked.\n\nConcept in depth: the smallest effective revision targets the link where the cause sits — repair the step the evidence shows breaking, and keep the rest. Each revision leaves a version record: what the old version was, what the new version changed, which evidence it rests on, and what change is expected. With complete records, the next result can tell you whether the revision worked; without them, the design evolves on memory alone."
+      "zh": "依證據修正不是看到問題就全面重寫，而是找出最可能造成問題的設計環節，做最小但足夠的改變。修正要連結觀察證據、解釋與預期結果，並保存舊版本以便比較。若修正同時改太多地方，下一次結果仍無法告訴教師什麼有效。\n\n概念講解：最小有效修正要對準病因所在的環節：證據顯示哪一步斷掉，就修哪一步，其餘保留。每次修正留一筆版本紀錄：舊版本是什麼、新版本改了什麼、依據哪份證據、預期看到什麼變化。紀錄齊全，下一次結果才能告訴您修正是否有效；紀錄缺漏，設計就只能憑記憶演進。\n\n依證據修正的原理，是分層與最小有效。先判斷問題出在哪一層：活動層是練習方式與支援不對，證據層是任務或規準讓學生無從表現，目標層是目標本身不切實際。順序由小到大，先活動、後證據、最後才動目標，避免一遇落差就降標準。每次修正寫明舊版本、新版本、理由與預期結果，版本紀錄讓修正可追溯、可回退。邊界是：最小修正不等於敷衍，如果證據顯示整層設計錯誤，就要果斷改那一層；紀律在於對準證據，不在於改得小。",
+      "en": "Evidence-based revision is not rewriting everything; it targets the design link most likely causing the problem with the smallest sufficient change. Link evidence, explanation, and expected result, and keep the old version for comparison. Changing too much again prevents learning what worked.\n\nConcept in depth: the smallest effective revision targets the link where the cause sits — repair the step the evidence shows breaking, and keep the rest. Each revision leaves a version record: what the old version was, what the new version changed, which evidence it rests on, and what change is expected. With complete records, the next result can tell you whether the revision worked; without them, the design evolves on memory alone.\n\nThe principle of evidence-based revision is layering and minimal effectiveness. First locate the layer: activities, where practice or support is wrong; evidence, where task or criteria give students no way to perform; goals, where the goal itself is unrealistic. Move small to large, activities first, evidence next, goals last, avoiding lowered standards at the first gap. Record old version, new version, reason, and expected result each time, so revision stays traceable and reversible. The boundary: minimal does not mean token; if evidence indicts a whole layer, change that layer decisively. Discipline means aiming at evidence, not changing little."
      }
     },
     {
      "id": "m8-example-8-6",
      "type": "text",
      "body": {
-      "zh": "示範與常見錯誤：正例：作品顯示學生不會連結證據，教師只新增連結示範與一題練習，保存新版本理由。常見錯誤：因成績不佳就換掉整個單元，舊設計的有效部分也一併消失。對比可見，正例修正精準，錯誤做法成本高且無法歸因。\n\n好壞對照拆解：正例只新增連結示範與一題練習，改變小、對準病因，效果可歸因，舊設計有效的部分也保留下來。常見錯誤因成績不佳換掉整個單元，成本最高、資訊最少：新單元若變好，不知道是新內容還是新鮮感；若沒變好，也不知道舊設計哪裡本來是對的。修正的勇氣不在改得多，而在改得準。",
-      "en": "Worked example and common errors: Positive example: work shows weak evidence links, so the teacher adds modelling and one practice item, recording the rationale. Common error: replacing the whole unit after poor scores, losing effective parts. Precise revision is cheaper and learnable.\n\nGood versus weak, broken down: the good example adds only a linking demonstration and one practice item — a small change aimed at the cause, with attributable effect, keeping what already worked in the old design. The common error replaces the whole unit over poor results: highest cost, least information. If the new unit improves, you cannot tell new content from novelty; if it does not, you cannot tell which parts of the old design were right. The courage in revision is not changing much, but changing accurately."
+      "zh": "示範與常見錯誤：正例：作品顯示學生不會連結證據，教師只新增連結示範與一題練習，保存新版本理由。常見錯誤：因成績不佳就換掉整個單元，舊設計的有效部分也一併消失。對比可見，正例修正精準，錯誤做法成本高且無法歸因。\n\n好壞對照拆解：正例只新增連結示範與一題練習，改變小、對準病因，效果可歸因，舊設計有效的部分也保留下來。常見錯誤因成績不佳換掉整個單元，成本最高、資訊最少：新單元若變好，不知道是新內容還是新鮮感；若沒變好，也不知道舊設計哪裡本來是對的。修正的勇氣不在改得多，而在改得準。\n\n原版修正三層一起動。我起疑的線索是：目標降低後，作品變整齊無法解釋，修正與證據的關係也斷了。逐步改：先回到證據，追問不切題多發生在接不住回答，問題在活動層；只改一項，新增抽卡接話練習，目標與評量維持；寫明預期，下一輪切題追問比例上升，並保留舊版本對照。改完的好版本，改動小而指向明確。改過頭的反例是每次只改一個標點、調整一分鐘，證據明明指向整層問題卻不敢動，修正變成拖延，學生一再經歷同一個缺口。",
+      "en": "Worked example and common errors: Positive example: work shows weak evidence links, so the teacher adds modelling and one practice item, recording the rationale. Common error: replacing the whole unit after poor scores, losing effective parts. Precise revision is cheaper and learnable.\n\nGood versus weak, broken down: the good example adds only a linking demonstration and one practice item — a small change aimed at the cause, with attributable effect, keeping what already worked in the old design. The common error replaces the whole unit over poor results: highest cost, least information. If the new unit improves, you cannot tell new content from novelty; if it does not, you cannot tell which parts of the old design were right. The courage in revision is not changing much, but changing accurately.\n\nThe original revision moved all three layers at once. My clue: after lowering the goal, tidier work explained nothing and the link between revision and evidence was broken. The revision: return to evidence, where off-target follow-ups mostly follow unhandled answers, an activity-layer problem; change one thing, adding card-draw response practice, holding goal and assessment steady; state the expectation, a higher share of apt follow-ups next round, and keep the old version for comparison. The improved version changes little with clear aim. The overdone version tweaks one punctuation mark or one minute at a time, afraid to touch a layer evidence clearly indicts; revision becomes delay and students meet the same gap repeatedly."
      }
+    },
+    {
+     "id": "s86-compare",
+     "type": "compare",
+     "title": {
+      "zh": "證據修正對照",
+      "en": "Evidence-based revision compared"
+     },
+     "columns": [
+      {
+       "zh": "看似做到、其實還差一步",
+       "en": "Looks done, actually a step short"
+      },
+      {
+       "zh": "真正對準的做法",
+       "en": "Truly aligned practice"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "修正範圍",
+        "en": "Scope"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "目標、評量、活動一起大改",
+          "en": "Goal, assessment, and activities all overhauled"
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "先改最可能的那一層一項",
+          "en": "Change one item in the most likely layer first"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "修正順序",
+        "en": "Order"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "先降目標求整齊",
+          "en": "Lower the goal for tidiness"
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "活動、證據、目標由小到大",
+          "en": "Activities, evidence, goals, small to large"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "版本紀錄",
+        "en": "Version record"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "改完說不清理由",
+          "en": "Reasons forgotten after revising"
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "舊版、新版、理由、預期寫清",
+          "en": "Old, new, reason, and expectation recorded"
+         }
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "guided-text",
@@ -207,6 +409,26 @@
        }
       }
      ]
+    },
+    {
+     "id": "s86-judge",
+     "type": "reflection",
+     "prompt": {
+      "zh": "先幫別人修半成品：一份修正報告寫著「學生表現不佳，已全面調整教案，期待改善」。請您指出這份報告缺了什麼，並改寫成可追溯的修正紀錄開頭。",
+      "en": "First repair someone else's draft: a revision report reads, 'Performance was weak, so the plan was comprehensively adjusted; improvement expected.' Name what is missing and rewrite its opening as a traceable record."
+     },
+     "hint": {
+      "zh": "先寫下您的判斷與線索，寫完再讀下方參考解析。",
+      "en": "Write your judgement and clues first, then read the reference answer below."
+     }
+    },
+    {
+     "id": "s86-answer",
+     "type": "text",
+     "body": {
+      "zh": "參考解析：缺的是證據指向哪一層、改了什麼、為什麼、預期什麼結果，也沒有舊版本可對照。合格開頭例如：「證據顯示追問多卡在接不住回答，屬活動層問題；舊版只練肯定回答，新版新增抽卡接話練習，目標與評量不變，預期下一輪切題追問比例上升。」解析是示範判斷，您自己的修正在節尾唯一任務完成。",
+      "en": "Reference answer: missing are which layer evidence indicts, what changed, why, what result is expected, and the old version for comparison. A sound opening: 'Evidence shows follow-ups stall on unhandled answers, an activity-layer problem; the old version practised only affirmative answers, the new version adds card-draw response practice, goal and assessment unchanged, expecting a higher share of apt follow-ups next round.' This demonstrates judgement; your own revision belongs in the single task at the end of this section."
+     }
     },
     {
      "id": "m8-check-8-6",
@@ -301,24 +523,135 @@
      "id": "m8-obj-8-7",
      "type": "text",
      "body": {
-      "zh": "本節目標：完成本節後，您能彙整期末十件證據，並回看起點模組的初始理解與改變。",
-      "en": "Section goal: By the end, you can assemble ten final evidence items and revisit your initial understanding from the opening module."
+      "zh": "本節目標：完成本節後，您能彙整期末十件證據，並回看起點模組的初始理解與改變。\n\n本節建議時間 35 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
+      "en": "Section goal: By the end, you can assemble ten final evidence items and revisit your initial understanding from the opening module.\n\nSuggested time for this section: 35 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
+     }
+    },
+    {
+     "id": "s87-scene",
+     "type": "text",
+     "body": {
+      "zh": "先走進這間教室：期末要彙整十件證據，林老師打開資料夾，檔案散在各處：原始教案在雲端、規準在紙本、試教紀錄在筆記本、學生作品照片在手機。她逐件找、逐件補說明，花了整個下午，最後交出的清單每件都齊全，卻看不出故事：哪件證明目標、哪件證明證據對齊、哪件顯示修正前後差異，讀者要自己猜。更可惜的是，她翻到課程起點寫的初始理解，發現自己的想法早就變了，卻沒有留下對照，成長的證據反而最先遺失。",
+      "en": "Step into this classroom: assembling the final ten pieces of evidence, Teacher Lin opens her folders to find files scattered everywhere: the original plan in the cloud, criteria on paper, trial records in a notebook, photos of student work on her phone. She hunts piece by piece, adding explanations, spending the whole afternoon; the final list is complete yet tells no story, leaving readers to guess which piece proves the goal, which proves alignment, and which shows change across revision. Worse, she finds her starting understanding from the course's beginning and realises her thinking changed long ago with no comparison kept; evidence of growth was lost first."
      }
     },
     {
      "id": "m8-concept-8-7",
      "type": "text",
      "body": {
-      "zh": "期末彙整不是把所有文件堆在一起，而是用十件關鍵證據呈現設計、實踐、分析與修正的完整鏈條。每件證據都要說明它證明什麼、限制是什麼、與其他證據如何連結。回看起點能讓教師看見自己對逆向設計的理解如何改變，也能誠實標出尚未解決的問題。\n\n概念講解：十件證據是一條鏈，不是十份文件。鏈的順序呈現您的思考：起點理解、預期成果、評量證據、學習活動、對齊檢核、試教紀錄、作品分析、修正版本、回看反思。每件請寫三行：它證明什麼、它的限制是什麼、它與前後件如何連結。回看起點時對照 M0 的初始理解，具體指出哪個想法被證據改變了。",
-      "en": "Final assembly is not piling up documents; ten key items should show the full chain of design, practice, analysis, and revision. Each item needs what it proves, its limits, and how it links to others. Revisiting the start reveals changed understanding and unresolved questions honestly.\n\nConcept in depth: the ten pieces form a chain, not ten documents. Their order presents your thinking: starting understanding, intended outcomes, assessment evidence, learning activities, alignment audit, trial record, work analysis, revised version, and looking-back reflection. For each piece write three lines — what it proves, what its limits are, and how it connects to its neighbours. When looking back, compare against your M0 starting understanding and name concretely which idea the evidence changed."
+      "zh": "期末彙整不是把所有文件堆在一起，而是用十件關鍵證據呈現設計、實踐、分析與修正的完整鏈條。每件證據都要說明它證明什麼、限制是什麼、與其他證據如何連結。回看起點能讓教師看見自己對逆向設計的理解如何改變，也能誠實標出尚未解決的問題。\n\n概念講解：十件證據是一條鏈，不是十份文件。鏈的順序呈現您的思考：起點理解、預期成果、評量證據、學習活動、對齊檢核、試教紀錄、作品分析、修正版本、回看反思。每件請寫三行：它證明什麼、它的限制是什麼、它與前後件如何連結。回看起點時對照 M0 的初始理解，具體指出哪個想法被證據改變了。\n\n期末十件的原理，是用一組證據講一個完整的設計故事：從原始問題、預期成果、表現任務、規準、活動、對齊檢核，到試教紀錄與修正報告，逐件證明一件事，並誠實標示限制。彙整不是蒐集，關鍵在連結：每件寫明證明事項、限制與它跟前後件的關係，讀者才能沿著證據走完您的判斷。回看起點則把初始理解與現在對照，改變本身就是學習證據。邊界是：十件齊全不等於十件都強，待補就標待補，限制寫清楚，比把弱證據包裝成強證據更可信。",
+      "en": "Final assembly is not piling up documents; ten key items should show the full chain of design, practice, analysis, and revision. Each item needs what it proves, its limits, and how it links to others. Revisiting the start reveals changed understanding and unresolved questions honestly.\n\nConcept in depth: the ten pieces form a chain, not ten documents. Their order presents your thinking: starting understanding, intended outcomes, assessment evidence, learning activities, alignment audit, trial record, work analysis, revised version, and looking-back reflection. For each piece write three lines — what it proves, what its limits are, and how it connects to its neighbours. When looking back, compare against your M0 starting understanding and name concretely which idea the evidence changed.\n\nThe principle of the final ten is telling one complete design story with a set of evidence: original problem, expected outcomes, performance task, criteria, activities, alignment review, trial records, and revision report, each proving one thing with limits honestly stated. Assembly is not collection; the key is linkage, each piece stating what it proves, its limits, and its relation to neighbours, so readers can walk your judgement along the evidence. Revisiting the start contrasts initial understanding with the present, and the change itself is learning evidence. The boundary: ten complete pieces are not ten strong pieces; mark gaps as gaps and state limits, which is more credible than packaging weak evidence as strong."
      }
     },
     {
      "id": "m8-example-8-7",
      "type": "text",
      "body": {
-      "zh": "示範與常見錯誤：正例：十件證據從初始目標、評量、活動、試教紀錄到修正版本依序排列，並附回看反思。常見錯誤：只交最漂亮的教案，刪去失敗紀錄與學生證據。對比可見，正例呈現學習歷程，錯誤彙整只呈現包裝成果。\n\n好壞對照拆解：正例保留失敗紀錄與學生證據，讀者看得見設計如何被證據推動，學習歷程因此可信。常見錯誤只交最漂亮的教案，刪去試教與修正——那證明的是包裝能力，不是逆向設計能力。彙整時若某件證據缺失，請標示待補並寫補齊計畫，誠實的缺口比補造的完整更有價值。",
-      "en": "Worked example and common errors: Positive example: ten items run from initial goals through assessment, activities, trial records, and revised versions with reflection. Common error: submitting only the polished plan and deleting failures and learner evidence. A portfolio should show learning, not only packaging.\n\nGood versus weak, broken down: the good example keeps failure records and student evidence, so readers see the design being moved by evidence and the learning journey becomes credible. The common error submits only the prettiest plan, deleting trial and revision — that proves packaging ability, not backward-design ability. If a piece of evidence is missing, mark it as pending with a plan to complete it; an honest gap is worth more than manufactured completeness."
+      "zh": "示範與常見錯誤：正例：十件證據從初始目標、評量、活動、試教紀錄到修正版本依序排列，並附回看反思。常見錯誤：只交最漂亮的教案，刪去失敗紀錄與學生證據。對比可見，正例呈現學習歷程，錯誤彙整只呈現包裝成果。\n\n好壞對照拆解：正例保留失敗紀錄與學生證據，讀者看得見設計如何被證據推動，學習歷程因此可信。常見錯誤只交最漂亮的教案，刪去試教與修正——那證明的是包裝能力，不是逆向設計能力。彙整時若某件證據缺失，請標示待補並寫補齊計畫，誠實的缺口比補造的完整更有價值。\n\n原版清單十件齊全卻沒有連結。我起疑的線索是：每件說明都在描述檔案內容，沒有一件寫證明什麼、限制是什麼。逐步改：逐件補三欄，證明事項、限制、連結，例如試教紀錄證明活動層缺口，限制是單班單次，連結到修正報告的改動；最後加回看起點，對照初始理解與現在的判斷差異。改完的好版本，讀者能沿證據讀懂整個設計。改過頭的反例是把十件做成精美簡報，每頁修飾過度、只放成功畫面，限制與待補全消失，作品看起來完美，卻失去證據的可信度。",
+      "en": "Worked example and common errors: Positive example: ten items run from initial goals through assessment, activities, trial records, and revised versions with reflection. Common error: submitting only the polished plan and deleting failures and learner evidence. A portfolio should show learning, not only packaging.\n\nGood versus weak, broken down: the good example keeps failure records and student evidence, so readers see the design being moved by evidence and the learning journey becomes credible. The common error submits only the prettiest plan, deleting trial and revision — that proves packaging ability, not backward-design ability. If a piece of evidence is missing, mark it as pending with a plan to complete it; an honest gap is worth more than manufactured completeness.\n\nThe original list had all ten pieces with no linkage. My clue: every note described file contents, none stated what it proved or its limits. The revision: add three fields per piece, what it proves, its limits, and its links, for example trial records proving an activity-layer gap, limited to one class and one round, linking to the revision report's change; finally revisit the start, contrasting initial understanding with present judgement. In the improved version, readers follow the evidence through the whole design. The overdone version turns the ten into a polished presentation of success scenes only, limits and gaps vanished; it looks perfect and loses evidentiary credibility."
+     }
+    },
+    {
+     "id": "s87-compare",
+     "type": "compare",
+     "title": {
+      "zh": "期末彙整對照",
+      "en": "Final assembly compared"
+     },
+     "columns": [
+      {
+       "zh": "看似做到、其實還差一步",
+       "en": "Looks done, actually a step short"
+      },
+      {
+       "zh": "真正對準的做法",
+       "en": "Truly aligned practice"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "彙整方式",
+        "en": "Assembly"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "十件蒐齊就交",
+          "en": "Collect ten and submit"
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "逐件寫證明、限制、連結",
+          "en": "Each piece: proof, limits, links"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "故事完整性",
+        "en": "Story"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "讀者自己猜關係",
+          "en": "Readers guess the relations"
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "沿證據讀懂設計判斷",
+          "en": "Readers follow the design judgement"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "回看起點",
+        "en": "Revisiting the start"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "初始理解遺失或未對照",
+          "en": "Initial understanding lost or uncompared"
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "對照改變，改變即證據",
+          "en": "Contrast the change; change is evidence"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s87-judge",
+     "type": "reflection",
+     "prompt": {
+      "zh": "先幫別人修半成品：一份清單逐件寫著檔名與日期，第十件試教紀錄標示「已完成」。請您指出這份清單還缺什麼，讀者才讀得懂故事。",
+      "en": "First repair someone else's draft: a list gives each piece's filename and date, with the tenth, trial records, marked complete. Name what is still missing for readers to follow the story."
+     },
+     "hint": {
+      "zh": "先寫下您的判斷與線索，寫完再讀下方參考解析。",
+      "en": "Write your judgement and clues first, then read the reference answer below."
+     }
+    },
+    {
+     "id": "s87-answer",
+     "type": "text",
+     "body": {
+      "zh": "參考解析：缺的是每件證明什麼、限制是什麼、與前後件如何連結；「已完成」只說狀態，不說證據強度。補上三欄並誠實標示待補與限制，清單才從檔案目錄變成證據故事。這十件與節尾任務是同一份期末作品的欄位，不是額外作業；解析是示範判斷。",
+      "en": "Reference answer: missing are what each piece proves, its limits, and how it links to neighbours; 'complete' states status, not evidence strength. Adding those fields and honestly marking gaps and limits turns a file catalogue into an evidence story. These ten pieces and the end-of-section task are fields of one final work, not extra assignments; this answer demonstrates judgement."
      }
     },
     {
@@ -414,32 +747,123 @@
      "id": "m8-obj-8-8",
      "type": "text",
      "body": {
-      "zh": "本節目標：完成本節後，您能規劃跨單元遷移，並把四週後追蹤列為待完成事項。",
-      "en": "Section goal: By the end, you can plan transfer across units and schedule four-week follow-up as pending work."
+      "zh": "本節目標：完成本節後，您能規劃跨單元遷移，並把四週後追蹤列為待完成事項。\n\n本節建議時間 30 分鐘（規劃值，待真人試學實測）。",
+      "en": "Section goal: By the end, you can plan transfer across units and schedule four-week follow-up as pending work.\n\nSuggested time for this section: 30 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
+     }
+    },
+    {
+     "id": "s88-scene",
+     "type": "text",
+     "body": {
+      "zh": "先走進這間教室：課程最後一週，陳老師把逆向設計用在新單元上，寫得比第一次順很多。她很想宣布自己已經學會遷移，但新單元還沒真的教，四週後的追蹤也還沒到。她在紀錄上誠實寫下三種狀態：遷移計畫已寫、課堂執行待進行、四週追蹤待完成。這個誠實很重要：計畫證明她能獨立設計，執行與追蹤才證明設計在真實課堂站得住。把待完成寫成已完成，是整門課最後、也最容易犯的證據錯誤。",
+      "en": "Step into this classroom: in the course's final week, Teacher Chen applies backward design to a new unit, far more fluently than the first time. She wants to declare she has learned to transfer, but the new unit is untaught and the four-week follow-up has not arrived. She honestly records three states: transfer plan written, classroom execution pending, four-week follow-up outstanding. That honesty matters: the plan proves independent design, while execution and follow-up prove the design stands in a real classroom. Writing pending as done is the course's final and easiest evidence error."
      }
     },
     {
      "id": "m8-concept-8-8",
      "type": "text",
      "body": {
-      "zh": "跨單元遷移檢驗的是教師能否把逆向設計原則用到新主題，而不是複製上一單元活動。四週追蹤應在未來實際教學後檢查學生證據與設計調整，在完成前只能標示待追蹤，不能提前宣稱成效。追蹤計畫要先寫明日期、指標、分母與要保存的作品類型。\n\n概念講解：遷移帶走的是原則與工具，不是活動本身。核心理解的寫法、對齊矩陣、觀察指標與分母的紀錄方式，這些可以進新單元；上一單元的題材與活動形式，換了主題未必成立。四週追蹤請在課程結束前就排定：日期、指標、分母、要保存的作品類型先寫好，狀態標示待追蹤——計畫先行，宣稱等證據。",
-      "en": "Transfer across units tests whether backward design principles apply to a new topic, not whether previous activities are copied. Four-week follow-up must wait for real teaching and learner evidence; until then it is pending, not proven impact. Plan the date, indicators, denominator, and work samples in advance.\n\nConcept in depth: transfer carries principles and tools, not the activities themselves. How to write core understandings, the alignment matrix, and recording indicators with denominators can enter a new unit; the previous unit's topics and activity formats may not survive a change of theme. Schedule the four-week follow-up before the course ends — date, indicator, denominator, and the kinds of work to keep, all written in advance, status marked as pending. Plan first; claims wait for evidence."
+      "zh": "跨單元遷移檢驗的是教師能否把逆向設計原則用到新主題，而不是複製上一單元活動。四週追蹤應在未來實際教學後檢查學生證據與設計調整，在完成前只能標示待追蹤，不能提前宣稱成效。追蹤計畫要先寫明日期、指標、分母與要保存的作品類型。\n\n概念講解：遷移帶走的是原則與工具，不是活動本身。核心理解的寫法、對齊矩陣、觀察指標與分母的紀錄方式，這些可以進新單元；上一單元的題材與活動形式，換了主題未必成立。四週追蹤請在課程結束前就排定：日期、指標、分母、要保存的作品類型先寫好，狀態標示待追蹤——計畫先行，宣稱等證據。\n\n跨單元遷移的原理，是換全新主題、撤除模板與協助，檢驗帶走的是判斷方法還是範例記憶。遷移計畫要寫清新單元的成果、證據、活動順序與三者對齊，四週追蹤則排定日期、指標、分母與待追蹤標示，讓未來的證據有位置可放。狀態分辨是紀律核心：計畫、執行、結果三種狀態分開寫，不互相冒充。邊界是：遷移不要求一次完美，新單元出現新缺口很正常；重要的是您能獨立發現並修正，而不是假裝沒有缺口。四週追蹤到時回來填，證據鏈才算閉合。",
+      "en": "Transfer across units tests whether backward design principles apply to a new topic, not whether previous activities are copied. Four-week follow-up must wait for real teaching and learner evidence; until then it is pending, not proven impact. Plan the date, indicators, denominator, and work samples in advance.\n\nConcept in depth: transfer carries principles and tools, not the activities themselves. How to write core understandings, the alignment matrix, and recording indicators with denominators can enter a new unit; the previous unit's topics and activity formats may not survive a change of theme. Schedule the four-week follow-up before the course ends — date, indicator, denominator, and the kinds of work to keep, all written in advance, status marked as pending. Plan first; claims wait for evidence.\n\nThe principle of cross-unit transfer is changing to a wholly new topic, removing templates and assistance, and testing whether judgement or example memory was carried away. The transfer plan states the new unit's outcomes, evidence, activity sequence, and their alignment; the four-week follow-up schedules date, indicators, denominator, and pending markers so future evidence has a place to land. Separating states is the core discipline: plan, execution, and results written apart, none impersonating another. The boundary: transfer need not be perfect first time, and new gaps in a new unit are normal; what matters is finding and fixing them independently, not pretending they are absent. Returning at four weeks to complete the record closes the evidence chain."
      }
     },
     {
      "id": "m8-example-8-8",
      "type": "text",
      "body": {
-      "zh": "示範與常見錯誤：正例：教師把對齊審查用到新單元，並排定四週後以相同指標檢查作品，狀態標示待追蹤。常見錯誤：課程結束當天就宣稱長期成效顯著。對比可見，正例尊重證據時間，錯誤宣稱把計畫當結果。\n\n好壞對照拆解：正例把對齊審查用到新單元，並以相同指標排定四週後檢查，狀態誠實標示待追蹤——方法已遷移，成效待證據。常見錯誤在課程結束當天宣稱長期成效顯著，把計畫當結果，把期待當證據。請您分辨兩句話：「我已排定追蹤」是事實，「學生將長期進步」是預測；報告裡兩者不能混寫。",
-      "en": "Worked example and common errors: Positive example: alignment review is applied to a new unit, with four-week work checks scheduled and marked pending. Common error: claiming significant long-term impact on the final course day. Plans are not results.\n\nGood versus weak, broken down: the good example applies the alignment audit to a new unit, schedules a check four weeks later with the same indicator, and honestly marks the status as pending — the method has transferred, the effect awaits evidence. The common error claims significant long-term effects on the day the course ends, treating a plan as a result and hope as evidence. Distinguish two sentences: \"I have scheduled follow-up\" is a fact; \"students will improve long-term\" is a prediction. They must not be written as one in a report."
+      "zh": "示範與常見錯誤：正例：教師把對齊審查用到新單元，並排定四週後以相同指標檢查作品，狀態標示待追蹤。常見錯誤：課程結束當天就宣稱長期成效顯著。對比可見，正例尊重證據時間，錯誤宣稱把計畫當結果。\n\n好壞對照拆解：正例把對齊審查用到新單元，並以相同指標排定四週後檢查，狀態誠實標示待追蹤——方法已遷移，成效待證據。常見錯誤在課程結束當天宣稱長期成效顯著，把計畫當結果，把期待當證據。請您分辨兩句話：「我已排定追蹤」是事實，「學生將長期進步」是預測；報告裡兩者不能混寫。\n\n原版紀錄把遷移寫成已完成。我起疑的線索是：新單元還沒教，四週追蹤日期還沒到，結論跑在證據前面。逐步改：把同一份期末作品分成三個欄位，十件組裝與自評、遷移計畫與四週追蹤排程、無協助遷移任務的獨立設計；每欄標示狀態，計畫完成、執行待進行、追蹤待完成。改完的好版本，誠實而且可追蹤。改過頭的反例是為了證明遷移，同時開三個新單元、寫三份計畫，每份都淺，追蹤全落空，遷移變成產量表演。",
+      "en": "Worked example and common errors: Positive example: alignment review is applied to a new unit, with four-week work checks scheduled and marked pending. Common error: claiming significant long-term impact on the final course day. Plans are not results.\n\nGood versus weak, broken down: the good example applies the alignment audit to a new unit, schedules a check four weeks later with the same indicator, and honestly marks the status as pending — the method has transferred, the effect awaits evidence. The common error claims significant long-term effects on the day the course ends, treating a plan as a result and hope as evidence. Distinguish two sentences: \"I have scheduled follow-up\" is a fact; \"students will improve long-term\" is a prediction. They must not be written as one in a report.\n\nThe original record wrote transfer as completed. My clue: the new unit was untaught and the follow-up date unarrived, so the conclusion ran ahead of evidence. The revision: split one final work into three fields, the ten-piece assembly with self-assessment, the transfer plan with four-week follow-up scheduled, and the unaided transfer design; label each field's state, plan done, execution pending, follow-up outstanding. The improved version is honest and trackable. The overdone version opens three new units with three plans to prove transfer, each shallow, every follow-up missed; transfer becomes a volume performance."
      }
+    },
+    {
+     "id": "s88-compare",
+     "type": "compare",
+     "title": {
+      "zh": "遷移與追蹤對照",
+      "en": "Transfer and follow-up compared"
+     },
+     "columns": [
+      {
+       "zh": "看似做到、其實還差一步",
+       "en": "Looks done, actually a step short"
+      },
+      {
+       "zh": "真正對準的做法",
+       "en": "Truly aligned practice"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "狀態標示",
+        "en": "State labels"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "待完成寫成已完成",
+          "en": "Pending written as done"
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "計畫、執行、結果分開標示",
+          "en": "Plan, execution, and results labelled apart"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "遷移條件",
+        "en": "Transfer conditions"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "照範例換名詞",
+          "en": "Example with nouns swapped"
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "新主題、無模板、無協助獨立設計",
+          "en": "New topic, no template, unaided design"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "四週追蹤",
+        "en": "Four-week follow-up"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "寫完計畫就結束",
+          "en": "Ends when the plan is written"
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "排日期、指標、分母，到時回填",
+          "en": "Date, indicators, denominator scheduled and completed later"
+         }
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "m8-output",
      "type": "reflection",
      "prompt": {
-      "zh": "組裝期末任務十項並自評對照規準：一原始教案與問題分析、二預期學習成果、三長期遷移目標、四核心理解與核心問題、五表現任務、六評量規準、七形成性評量、八完整學習活動與教學流程、九教學對齊檢核表、十試教紀錄與修正報告。逐項標示完成或待補，並用規準描述自評：成果、理解遷移、評量、對齊、可行、反思六面向，各寫做到與還沒做到，不打分數。存在這台裝置。",
-      "en": "Assemble the ten final-task pieces and self-check against the rubric: one, original plan and problem analysis; two, expected learning results; three, long-term transfer goals; four, enduring understandings and essential questions; five, performance task; six, rubric; seven, formative assessment; eight, full learning activities and teaching flow; nine, alignment checklist; ten, teaching record and revision report. Mark each done or pending, then self-check six aspects — results, understanding and transfer, assessment, alignment, feasibility, reflection — writing “there” and “not yet” for each, with no scores. Kept on this device."
+      "zh": "同一份期末作品欄位一（組裝與自評）：組裝期末任務十項並自評對照規準：一原始教案與問題分析、二預期學習成果、三長期遷移目標、四核心理解與核心問題、五表現任務、六評量規準、七形成性評量、八完整學習活動與教學流程、九教學對齊檢核表、十試教紀錄與修正報告。逐項標示完成或待補，並用規準描述自評：成果、理解遷移、評量、對齊、可行、反思六面向，各寫做到與還沒做到，不打分數。存在這台裝置。",
+      "en": "Field one of one final work (assembly and self-assessment): Assemble the ten final-task pieces and self-check against the rubric: one, original plan and problem analysis; two, expected learning results; three, long-term transfer goals; four, enduring understandings and essential questions; five, performance task; six, rubric; seven, formative assessment; eight, full learning activities and teaching flow; nine, alignment checklist; ten, teaching record and revision report. Mark each done or pending, then self-check six aspects — results, understanding and transfer, assessment, alignment, feasibility, reflection — writing “there” and “not yet” for each, with no scores. Kept on this device."
      },
      "hint": {
       "zh": "待補的項目寫明下一步與時間；自評寫描述，不寫分數。",
@@ -450,52 +874,36 @@
      "id": "feedback-text",
      "type": "text",
      "body": {
-      "zh": "三個誤解：一，試教不順不代表設計失敗，證據正是設計的一部分。二，修正不是降目標，先改活動與鷹架。三，自評不是打分數，是對照規準描述找下一步。同儕審查在社群建立前，先以自評與規準對照替代，並誠實標示；成果發表可先在班級或同儕小圈進行。\n\n三個誤解請各對應一個做法：試教不順時，先寫證據再談感受；想修正時，先改活動與鷹架，最後才考慮目標；自評時，對照規準描述逐項寫做到與還沒做到，並指出下一步。自評的產出不是分數，是一張下一步清單。",
-      "en": "Three misconceptions. One: a rough first teaching does not mean the design failed; evidence is part of design. Two: revision is not lowering the goal; change activities and scaffolding first. Three: self-checking is not scoring; it compares against rubric descriptions to find the next step. Before a peer community exists, self-review stands in, honestly labelled; sharing results can start with your class or a small peer circle.\n\nPair each misconception with a practice: when trial teaching goes badly, write the evidence before discussing feelings; when revising, change activities and scaffolds first and consider the goal last; when self-assessing, write against the criteria descriptions what is done and not yet done, and name the next step. The product of self-assessment is not a score but a next-step list."
-     }
-    },
-    {
-     "id": "m8-revise",
-     "type": "reflection",
-     "prompt": {
-      "zh": "回頭改您的組裝：哪一項待補最重要？寫下補齊計畫。",
-      "en": "Revise your assembly: which pending piece matters most? Write the plan to complete it."
-     },
-     "hint": {
-      "zh": "例如：「先補試教紀錄，下週兩節課記錄指標。」",
-      "en": "For example: “Teaching record first; record indicators across two lessons next week.”"
+      "zh": "三個誤解：一，試教不順不代表設計失敗，證據正是設計的一部分。二，修正不是降目標，先改活動與鷹架。三，自評不是打分數，是對照規準描述找下一步。同儕審查在社群建立前，先以自評與規準對照替代，並誠實標示；成果發表可先在班級或同儕小圈進行。",
+      "en": "Three misconceptions. One: a rough first teaching does not mean the design failed; evidence is part of design. Two: revision is not lowering the goal; change activities and scaffolding first. Three: self-checking is not scoring; it compares against rubric descriptions to find the next step. Before a peer community exists, self-review stands in, honestly labelled; sharing results can start with your class or a small peer circle."
      }
     },
     {
      "id": "transfer-text",
      "type": "text",
      "body": {
-      "zh": "這一輪的修正報告，是下一單元設計的起點。把核心理解的寫法、對齊矩陣、觀察指標帶到新單元，設計速度會變快，判斷也會變準。課程結束後四週，挑一個新單元獨立設計一次，就是遷移的證據。\n\n選工具時請依您的卡點選，不要全帶：若目標常寫得不可驗證，先帶核心理解的寫法；若活動常與評量脫節，先帶對齊矩陣；若試教後常憑印象修正，先帶觀察指標與分母。一次帶一個工具進新單元，用四週後的證據判斷它是否真的改變了您的設計。",
-      "en": "This round's revision report is the starting point for the next unit. Carrying enduring-understanding writing, the alignment matrix and observation indicators into a new unit makes design faster and judgement sharper. Four weeks after the course, designing one new unit independently is the evidence of transfer.\n\nChoose the tool by your sticking point, not all at once: if goals often come out unverifiable, carry the core-understanding writing first; if activities often drift from assessment, carry the alignment matrix; if post-trial revisions often run on impression, carry indicators and denominators. Take one tool into the new unit and let the evidence four weeks later judge whether it truly changed your design."
+      "zh": "這一輪的修正報告，是下一單元設計的起點。把核心理解的寫法、對齊矩陣、觀察指標帶到新單元，設計速度會變快，判斷也會變準。課程結束後四週，挑一個新單元獨立設計一次，就是遷移的證據。\n\n選工具依卡點選一個，不要全帶：目標不可驗證先帶核心理解寫法，活動與評量脫節先帶對齊矩陣，憑印象修正先帶觀察指標與分母。",
+      "en": "This round's revision report is the starting point for the next unit. Carrying enduring-understanding writing, the alignment matrix and observation indicators into a new unit makes design faster and judgement sharper. Four weeks after the course, designing one new unit independently is the evidence of transfer.\n\nChoose one tool by your sticking point: unverifiable goals, carry core-understanding writing; activities drifting from assessment, carry the alignment matrix; impression-based revision, carry indicators and denominators."
      }
     },
     {
-     "id": "m8-transfer",
+     "id": "s88-judge",
      "type": "reflection",
      "prompt": {
-      "zh": "用一句話寫：下一個單元，您會先帶過去哪一個工具？",
-      "en": "In one sentence: which tool will you carry into your next unit first?"
+      "zh": "先幫別人修半成品：一份紀錄寫著「已完成跨單元遷移，四週後效果良好」，但新單元下個月才教。請您指出狀態錯誤，並改寫成誠實的標示。",
+      "en": "First repair someone else's draft: a record reads, 'Cross-unit transfer completed, four-week results good', but the new unit is taught next month. Name the state error and rewrite it honestly."
      },
      "hint": {
-      "zh": "格式：「先寫＿＿，再排＿＿。」",
-      "en": "Format: “Write ___ first, then sequence ___.”"
+      "zh": "先寫下您的判斷與線索，寫完再讀下方參考解析。",
+      "en": "Write your judgement and clues first, then read the reference answer below."
      }
     },
     {
-     "id": "m8-reflect",
-     "type": "reflection",
-     "prompt": {
-      "zh": "整門課結束時，您備課的起點改變了什麼？",
-      "en": "At the end of the whole course, how has your planning starting point changed?"
-     },
-     "hint": {
-      "zh": "寫成一句話，貼在備課桌前也成立的那種。",
-      "en": "One sentence, the kind that works pinned above your desk."
+     "id": "s88-answer",
+     "type": "text",
+     "body": {
+      "zh": "參考解析：計畫、執行、結果被寫成同一件事，執行與追蹤都還沒發生。誠實標示是：「遷移計畫已完成，課堂執行待進行，四週追蹤已排定日期與指標、待回填。」本節的十件組裝、遷移計畫與無協助遷移任務是同一份期末作品的三個欄位，請依序完成，不要當成三份作業；解析是示範判斷。",
+      "en": "Reference answer: plan, execution, and results are written as one thing while execution and follow-up have not happened. Honest labelling: 'Transfer plan completed, classroom execution pending, four-week follow-up scheduled with date and indicators, to be completed later.' This section's ten-piece assembly, transfer plan, and unaided transfer task are three fields of one final work; complete them in order, not as three assignments. This answer demonstrates judgement."
      }
     },
     {
@@ -569,8 +977,8 @@
      "id": "m8-task-8-8",
      "type": "reflection",
      "prompt": {
-      "zh": "請您選一個新單元寫遷移計畫，並排定四週追蹤日期、指標、分母與待追蹤標示。",
-      "en": "Choose a new unit, write a transfer plan, and schedule four-week follow-up with indicators, denominator, and pending status."
+      "zh": "同一份期末作品欄位二（遷移計畫與四週追蹤）：請您選一個新單元寫遷移計畫，並排定四週追蹤日期、指標、分母與待追蹤標示。",
+      "en": "Field two of one final work (transfer plan and four-week follow-up): Choose a new unit, write a transfer plan, and schedule four-week follow-up with indicators, denominator, and pending status."
      },
      "hint": {
       "zh": "遷移的是原則與審查方法，不是複製活動。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
@@ -1131,8 +1539,8 @@
      "id": "m8-transfer-task",
      "type": "reflection",
      "prompt": {
-      "zh": "45 分鐘無提示遷移任務（不使用 AI、不看範例模板）：寫下新單元名稱、預期成果、能證明學會的證據、學習活動順序，以及三者如何對齊。最後註明您實際花的分鐘數與是否全程未用 AI。",
-      "en": "45-minute unprompted transfer task (no AI, no examples or templates): write the new unit name, desired outcomes, evidence of learning, activity sequence, and how the three align. End with your actual minutes and whether you used no AI throughout."
+      "zh": "同一份期末作品欄位三（無協助遷移）：45 分鐘無提示遷移任務（不使用 AI、不看範例模板）：寫下新單元名稱、預期成果、能證明學會的證據、學習活動順序，以及三者如何對齊。最後註明您實際花的分鐘數與是否全程未用 AI。",
+      "en": "Field three of one final work (unaided transfer): 45-minute unprompted transfer task (no AI, no examples or templates): write the new unit name, desired outcomes, evidence of learning, activity sequence, and how the three align. End with your actual minutes and whether you used no AI throughout."
      },
      "hint": {
       "zh": "直接寫，不必先打草稿給 AI 修改；這份原始版本就是遷移證據。",

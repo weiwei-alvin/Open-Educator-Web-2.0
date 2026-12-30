@@ -39,6 +39,110 @@
      }
     },
     {
+     "id": "s21-scene",
+     "type": "text",
+     "body": {
+      "zh": "示範情境：目標欄寫著「現在完成式」「培養國際觀」「完成課本練習」——分別是內容、目的與活動，沒有一行是學習成果，學生最後能做到什麼仍然空白。分不清三者，證據與活動就無從對準。\n\n本節時間分配（規劃值）：教學講解與專家拆解約佔四成，引導練習與您的個人實作約佔六成；您可以隨時停下，進度會保留。",
+      "en": "Illustrative scenario: the goal column reads “the present perfect”, “cultivate an international outlook”, “complete the textbook exercises” — content, purpose and activity respectively; none is a learning outcome, and what students will finally do remains blank. Without the distinction, evidence and activities have nothing to align to.\n\nTime split for this section (planned values): teaching and worked breakdown about 40%, guided practice and your own work about 60%. You may stop at any point; your progress is kept."
+     }
+    },
+    {
+     "id": "s21-core",
+     "type": "text",
+     "body": {
+      "zh": "內容回答教什麼，目的回答為什麼教，成果回答學生最後能做到什麼。三者混寫時讀起來都像目標，但只有成果能被證據檢驗——教完不等於學會，活動完成不等於能力形成。原理是：成果必須包含學生主詞、可觀察動詞與表現情境，缺一就無法設計證據。邊界是：內容與目的不是要刪掉，而是各歸其位——內容進教材欄，目的進理念欄，成果欄只留學生表現。",
+      "en": "Content answers what is taught, purpose why it is taught, and outcome what students will finally do. Mixing them fails because all three are written with nouns or vague verbs and all read like goals; only outcomes can be tested by evidence — content covered is not content learned, a noble purpose is not an achieved one, and a completed activity is not a formed ability. The principle: an outcome needs a student subject, an observable verb and a performance context; missing any one, evidence cannot be designed. The boundary: content and purpose are not deleted but returned to their places — content to the materials column, purpose to the rationale column, and the outcome column keeps only student performance."
+     }
+    },
+    {
+     "id": "s21-worked",
+     "type": "text",
+     "body": {
+      "zh": "專家帶著想：逐行檢查示範目標欄。第一行「現在完成式」是名詞，起疑：沒有學生、沒有動作，是內容。第二行「培養國際觀」主詞是教師、動詞不可觀察，是目的。第三行「完成課本練習」是活動，做完不等於學會。逐步改寫成成果：「學生能在無句型提示下訪談同學經驗並寫成介紹，區分經驗與過去事件。」證據立刻能設計。改過頭的反例是把成果寫成「學生精通英文溝通」——主詞有了，範圍卻大到無法在一單元內證明。",
+      "en": "Thinking it through: check the illustrative goal column line by line. “The present perfect” is a noun — suspicion: no student, no action; it is content. “Cultivate an international outlook” has the teacher as subject and an unobservable verb; it is purpose. “Complete the textbook exercises” is an activity; finishing is not learning. Rewrite step by step into an outcome: “Without sentence-frame prompts, students interview a classmate about experiences and write an introduction, distinguishing experience from past events.” Subject, verb and context are present, and evidence can be designed at once. The over-corrected counterexample writes the outcome as “students master English communication” — subject present, but scope too large to prove within one unit."
+     }
+    },
+    {
+     "id": "s21-pair",
+     "type": "compare",
+     "title": {
+      "zh": "內容、目的、成果，各歸其位",
+      "en": "Content, purpose and outcome in their places"
+     },
+     "columns": [
+      {
+       "zh": "它回答什麼",
+       "en": "What it answers"
+      },
+      {
+       "zh": "例子（示範）",
+       "en": "Example (illustrative)"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "內容",
+        "en": "Content"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "教什麼",
+          "en": "What is taught"
+         }
+        },
+        {
+         "text": {
+          "zh": "現在完成式的形式與用法",
+          "en": "Form and use of the present perfect"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "目的",
+        "en": "Purpose"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "為什麼教",
+          "en": "Why it is taught"
+         }
+        },
+        {
+         "text": {
+          "zh": "培養分享經驗的意願",
+          "en": "Foster willingness to share experiences"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "成果",
+        "en": "Outcome"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "學生最後能做到什麼",
+          "en": "What students will finally do"
+         }
+        },
+        {
+         "text": {
+          "zh": "無提示訪談並介紹同學經驗",
+          "en": "Interview and introduce a classmate's experience unprompted"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
      "id": "m2-concept-2-1",
      "type": "text",
      "body": {
@@ -259,6 +363,26 @@
      }
     },
     {
+     "id": "s21-judge",
+     "type": "reflection",
+     "prompt": {
+      "zh": "幫別人修半成品：目標欄寫「認識台灣地理，培養愛鄉情懷，完成地圖著色」。逐項標出內容、目的與活動，改寫一項學習成果。",
+      "en": "Help repair someone else's draft: the goal column reads “Know Taiwan's geography, cultivate love of home, complete map colouring.” Label content, purpose and activity, and rewrite one learning outcome."
+     },
+     "hint": {
+      "zh": "先寫您自己的判斷，寫完才會打開參考解析。兩三句即可。",
+      "en": "Write your own judgement first; the reference analysis opens only after you write. Two or three sentences are enough."
+     }
+    },
+    {
+     "id": "s21-answer",
+     "type": "text",
+     "body": {
+      "zh": "參考解析：「台灣地理」是內容，「培養愛鄉情懷」是目的，「完成地圖著色」是活動。合格成果例如：「學生能用地圖證據向訪客推薦一個值得造訪的地區，並說明理由。」改過頭的寫法是「學生熱愛台灣並精通地理」——情感與精通都無法在一單元內證明。",
+      "en": "Reference analysis: “Taiwan's geography” is content, “cultivate love of home” is purpose, and “complete map colouring” is an activity. A sound outcome: “Using map evidence, students recommend a region worth visiting to a guest and explain why.” The over-corrected version — “students love Taiwan and master geography” — names feelings and mastery no unit evidence can prove."
+     }
+    },
+    {
      "id": "m2-task-2-1",
      "type": "reflection",
      "prompt": {
@@ -295,6 +419,110 @@
       "zh": "提取目標時應回到正式課綱原文與教材目錄、課文和練習，記錄版本、頁碼或條目位置。憑記憶補寫的條號或措辭看似完整，卻可能根本不存在，會使後續評量失去依據。查不到的項目應標示待查，並在確認前不寫入正式成果表。\n\n概念講解：出處標示保護的是後續所有設計：成果若建立在不存在的條文上，評量、教材、對外說明全跟著錯，而且錯得很難發現，因為文件看起來很完整。好例子：提取時開著正式文件與教材實體頁面，邊看邊記版本與位置，轉述與原文分開寫。壞例子：用網路摘要或 AI 生成的條號充當原文，語氣肯定、格式漂亮，內容卻無從查證。示範拆解：每項依據寫四格——原文摘錄、出處位置、我的轉述、查詢日期；四格缺一格就標待查，確認前不進正式成果表，這是紀律，不是拖延。",
       "en": "Goal extraction should return to the official standards text and to the textbook contents, passages, and exercises, recording edition, page, or clause location. Clause numbers or wording supplied from memory may look complete yet not exist, leaving later assessment without a basis. Items that cannot be found should be marked as to be verified and kept out of the formal outcome table until confirmed.\n\nConcept: source citation protects everything built afterwards: an outcome founded on a non-existent clause corrupts assessment, materials and external explanations, and the error is hard to spot because the document looks complete. Good example: extracting with the official document and actual textbook pages open, recording edition and location as you go, paraphrase kept separate from original. Poor example: an online summary or generated clause number standing in for the original — confident tone, neat format, unverifiable content. Worked breakdown: write four cells per basis — original excerpt, source location, your paraphrase, date checked; any missing cell means mark it to be verified and keep it out of the formal table until confirmed. That is discipline, not delay."
      }
+    },
+    {
+     "id": "s22-scene",
+     "type": "text",
+     "body": {
+      "zh": "示範情境：一位老師在教案寫「依課綱規定，學生須具備溝通能力」，被問哪一條課綱、原文怎麼寫，他說「大概是那個意思」。另一位老師寫下課綱條號、原文摘錄，再轉述成自己單元的成果。兩份教案的專業可信度完全不同。這一節講提取課綱與教材依據的方法：查得到原文、標得出處、轉述不走樣。\n\n本節時間分配（規劃值）：教學講解與專家拆解約佔四成，引導練習與您的個人實作約佔六成；您可以隨時停下，進度會保留。",
+      "en": "Illustrative scenario: one teacher writes “as the curriculum guidelines require, students must have communication ability”, and asked which guideline and what it says, answers “roughly that meaning”. Another teacher records the guideline number and an excerpt of the original, then restates it as the unit outcome. The professional credibility of the two plans differs completely. This section covers extracting curriculum and textbook grounding: find the original, cite the source, and restate without distortion.\n\nTime split for this section (planned values): teaching and worked breakdown about 40%, guided practice and your own work about 60%. You may stop at any point; your progress is kept."
+     }
+    },
+    {
+     "id": "s22-core",
+     "type": "text",
+     "body": {
+      "zh": "提取依據分三步：找原文、標出處、轉述成成果。平常失效有兩種：一是憑印象寫課綱大意，條號與原文都查不到，審查時站不住；二是整段抄課綱當目標，課綱的概括敘述無法直接評量，學生表現仍然空白。原理是：課綱給方向與邊界，教師的專業在於把概括敘述轉成這個班級、這個單元可觀察的表現；轉述時保留原意、加上情境與程度。\n\n邊界與誠實原則：查不到原文就標示待查，絕不臆造條號或引文。標示待查不是弱點，臆造才是——一份教案的可信度，建立在每一句依據都查得回去。",
+      "en": "Extracting grounding takes three steps: find the original, cite the source, restate as an outcome. Two failures are common: writing guideline gist from memory, with neither number nor original findable, which collapses under review; and copying a whole guideline passage as the goal, whose general wording cannot be assessed directly, leaving student performance blank. The principle: guidelines give direction and boundaries; teacher professionalism lies in turning general statements into observable performance for this class and unit, preserving meaning while adding context and degree.\n\nThe boundary and honesty rule: if the original cannot be found, mark it as to be checked; never invent numbers or quotations. Marking “to be checked” is not weakness — invention is. A plan's credibility rests on every grounding claim being traceable."
+     }
+    },
+    {
+     "id": "s22-worked",
+     "type": "text",
+     "body": {
+      "zh": "專家帶著想：看一份依據欄，我先查三件事。原文在嗎？示範教案只寫大意，起疑一。出處標了嗎？沒有條號與頁次，起疑二。轉述成成果了嗎？整段抄課綱，起疑三。逐步改：回頭查課綱原文並摘錄關鍵句；標上條號與教材頁次；把概括敘述轉成「學生能在訪談中分享經驗並追問細節」。查不到的那一條，老實標示待查並寫下查詢管道。\n\n改過頭的反例是：為了看起來專業，編一個看似合理的條號——一旦被查證，整份教案的可信度歸零。誠實標示待查，永遠勝過漂亮的臆造。",
+      "en": "Thinking it through: with a grounding column, I check three things. Is the original present? The illustrative plan gives only gist — suspicion one. Is the source cited? No number or page — suspicion two. Has it been restated as an outcome? A whole guideline passage is copied — suspicion three. Revise step by step: look up the original and excerpt the key sentence; record the number and textbook page; turn the general statement into “students share experiences and ask follow-up details in interviews”. For the item that cannot be found, honestly mark it to be checked and note where to look.\n\nThe over-corrected counterexample invents a plausible-looking guideline number to appear professional — once checked, the whole plan's credibility falls to zero. Honest “to be checked” always beats handsome invention."
+     }
+    },
+    {
+     "id": "s22-pair",
+     "type": "compare",
+     "title": {
+      "zh": "依據欄的合格與未合格寫法",
+      "en": "Sound and unsound grounding entries"
+     },
+     "columns": [
+      {
+       "zh": "未合格（示範）",
+       "en": "Unsound (illustrative)"
+      },
+      {
+       "zh": "合格（示範）",
+       "en": "Sound (illustrative)"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "原文",
+        "en": "Original text"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "憑印象寫大意",
+          "en": "Gist written from memory"
+         }
+        },
+        {
+         "text": {
+          "zh": "摘錄原文關鍵句",
+          "en": "Key sentence excerpted"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "出處",
+        "en": "Source"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "未標條號與頁次",
+          "en": "No number or page cited"
+         }
+        },
+        {
+         "text": {
+          "zh": "條號、頁次齊全，查得到",
+          "en": "Number and page complete and findable"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "轉述",
+        "en": "Restatement"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "整段抄課綱當目標",
+          "en": "Whole passage copied as goal"
+         }
+        },
+        {
+         "text": {
+          "zh": "轉成可觀察的學生表現",
+          "en": "Restated as observable student performance"
+         }
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "m2-example-2-2",
@@ -439,6 +667,26 @@
      }
     },
     {
+     "id": "s22-judge",
+     "type": "reflection",
+     "prompt": {
+      "zh": "幫別人修半成品：依據欄寫「課綱強調素養導向，故本單元培養素養」。請指出兩個問題，並改寫成查得回去的依據寫法。",
+      "en": "Help repair someone else's draft: the grounding column reads “The guidelines emphasise competency orientation, so this unit cultivates competency.” Name two problems and rewrite it as traceable grounding."
+     },
+     "hint": {
+      "zh": "先寫您自己的判斷，寫完才會打開參考解析。兩三句即可。",
+      "en": "Write your own judgement first; the reference analysis opens only after you write. Two or three sentences are enough."
+     }
+    },
+    {
+     "id": "s22-answer",
+     "type": "text",
+     "body": {
+      "zh": "參考解析：問題一，沒有原文與條號，查不回去；問題二，「培養素養」是目的不是成果，無法評量。合格寫法：摘錄課綱原文關鍵句、標條號，再轉述為「學生能用證據向訪客推薦地區並說明理由」這類可觀察表現。查不到原文時標示待查並註明查詢管道，不臆造。改過頭的寫法是抄三頁課綱附在教案後——依據要能支撐設計，不是堆量。",
+      "en": "Reference analysis: problem one — no original text or number, so nothing is traceable; problem two — “cultivate competency” is a purpose, not an outcome, and cannot be assessed. A sound entry excerpts the guideline's key sentence, cites its number, then restates it as observable performance such as “students recommend a region to a guest using evidence and explain why”. When the original cannot be found, mark it to be checked with the lookup route noted; do not invent. The over-corrected version appends three pages of guidelines — grounding must support design, not pile up volume."
+     }
+    },
+    {
      "id": "m2-task-2-2",
      "type": "reflection",
      "prompt": {
@@ -475,6 +723,216 @@
       "zh": "知識是可回憶的事實與術語，技能是經練習而流暢的程序，理解是能解釋、預測與舉例的掌握，遷移則是在新情境中獨立運用。四類目標需要不同的練習與證據，不能用同一種測驗全部取代。分類的目的不是貼標籤，而是避免只教記憶卻宣稱達成理解。\n\n概念講解：四類目標最容易混的是理解與遷移：理解是在熟悉範圍內解釋得通，遷移是到陌生情境還做得出來；前者證明「懂了」，後者證明「能用」。好例子：學生解釋時態差別是理解，訪談新同學時自己選對時態是遷移，教師分開記錄、不互相冒充。壞例子：學生填空全對就宣稱能遷移，或背出定義就宣稱已理解。示範拆解：判斷時問兩件事：情境是不是新的？支持拿掉了嗎？兩者皆是，才往遷移那格放；要解釋理由的放理解；比速度與熟練的放技能；純回憶的放知識。",
       "en": "Knowledge consists of recallable facts and terms, skills are procedures made fluent through practice, understanding is grasp shown by explaining, predicting, and exemplifying, and transfer is independent use in a new situation. The four kinds of goals need different practice and evidence and cannot all be replaced by one test type. Classification is not labeling for its own sake; it prevents teaching only recall while claiming understanding.\n\nConcept: understanding and transfer are the easiest pair to confuse: understanding explains coherently within familiar ground; transfer still performs in unfamiliar situations. One proves “got it”, the other “can use it”. Good example: explaining tense differences is understanding, choosing the right tense while interviewing a new classmate is transfer, recorded separately without impersonation. Poor example: perfect fill-in scores declared as transfer, or a recited definition declared as understanding. Worked breakdown: ask two things — is the situation new, and has support been removed? Both yes points to transfer; explaining reasons points to understanding; speed and fluency to skills; pure recall to knowledge."
      }
+    },
+    {
+     "id": "s23-scene",
+     "type": "text",
+     "body": {
+      "zh": "示範情境：貫穿案例乙的證據攤開來看：選擇題 24/28 答對，自由寫作只有 9/28 位嘗試使用超過一次，嘗試使用的 32% 用對。同一個句型，三種表現，指向四類目標的不同層次——知識站穩了，技能在提示下可用，理解與遷移還沒跟上。這一節把知識、技能、理解、遷移四類分清，因為類別分錯，評量就測錯東西。\n\n本節時間分配（規劃值）：教學講解與專家拆解約佔四成，引導練習與您的個人實作約佔六成；您可以隨時停下，進度會保留。",
+      "en": "Illustrative scenario: lay out running Case B's evidence — 24/28 correct on multiple choice, only 9/28 trying the form more than once in free writing, 32% of attempts correct. One form, three performances, pointing to different levels among four goal types: knowledge is secure, skill works with prompts, understanding and transfer have not caught up. This section separates knowledge, skills, understanding and transfer, because misclassifying the type means assessing the wrong thing.\n\nTime split for this section (planned values): teaching and worked breakdown about 40%, guided practice and your own work about 60%. You may stop at any point; your progress is kept."
+     }
+    },
+    {
+     "id": "s23-core",
+     "type": "text",
+     "body": {
+      "zh": "四類目標各有判準。知識：能回憶與辨認，證據是說得出、選得出。技能：在熟悉情境中熟練執行，證據是做得順、做得準。理解：能說明原理與界線、判斷新例子，證據是講得清為什麼。遷移：在陌生情境自己選用，證據是無提示下用對、用得適切。平常失效，是把四類混寫成一團，再用單一評量宣稱全部達成——選擇題答對，就宣稱學生會遷移。原理是：每一類需要不同證據，證據層次不能向上冒充。\n\n邊界是：四類不是高低貴賤，知識是地基，沒有知識的遷移是空中樓閣；也不是每單元四類都要拉滿，依單元性質配置，但宣稱哪一類，就要拿出哪一類的證據。",
+      "en": "Each of the four types has its criterion. Knowledge: recall and recognition, evidenced by stating and selecting. Skills: fluent execution in familiar situations, evidenced by smooth, accurate doing. Understanding: explaining principles and boundaries and judging new examples, evidenced by saying why. Transfer: self-selected use in unfamiliar situations, evidenced by correct, appropriate use without prompts. The usual failure mixes all four together, then claims all are achieved from a single assessment — multiple choice correct, therefore transfer achieved. The principle: each type needs different evidence, and evidence cannot impersonate a higher layer.\n\nThe boundary: the four types are not ranks of worth — knowledge is the foundation, and transfer without it is a castle in the air. Nor must every unit max out all four; configure by unit nature, but whichever type you claim, produce that type's evidence."
+     }
+    },
+    {
+     "id": "s23-worked",
+     "type": "text",
+     "body": {
+      "zh": "專家帶著想：拿到一項目標，我先問它要求學生做什麼。「背出過去分詞」是知識，起疑線索是動詞背出。「完成十題填空」是技能，情境熟悉、有提示。「說明為什麼追問時間要換過去式」是理解，要講原理。「訪談中自己切換時態」是遷移，情境陌生、自己決定。逐步檢查示範目標表：八項目標裡六項是知識與技能，理解一項，遷移掛零——這正是案例乙落差的來源：教與測都停在下兩層，終點卻宣稱遷移。\n\n改過頭的反例是：把所有目標都改寫成遷移、取消知識技能——學生地基未穩就被丟進陌生情境，只會集體當機。",
+      "en": "Thinking it through: given a goal, I first ask what it requires students to do. “Recite past participles” is knowledge — the clue is the verb recite. “Complete ten gap-fills” is skill: familiar situation, prompts present. “Explain why asking about time switches to past tense” is understanding: principles must be stated. “Switch tenses independently in an interview” is transfer: unfamiliar situation, self-decided. Checking the illustrative goal table step by step: of eight goals, six are knowledge and skills, one understanding, transfer zero — exactly the source of Case B's gap: teaching and testing stay in the lower two layers while the end point claims transfer.\n\nThe over-corrected counterexample rewrites every goal as transfer and cancels knowledge and skills — students thrown into unfamiliar situations before the foundation sets simply freeze."
+     }
+    },
+    {
+     "id": "s23-pair",
+     "type": "compare",
+     "title": {
+      "zh": "四類目標的判準與證據",
+      "en": "Criteria and evidence for the four goal types"
+     },
+     "columns": [
+      {
+       "zh": "判準",
+       "en": "Criterion"
+      },
+      {
+       "zh": "相配的證據",
+       "en": "Matching evidence"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "知識",
+        "en": "Knowledge"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "能回憶與辨認",
+          "en": "Recall and recognition"
+         }
+        },
+        {
+         "text": {
+          "zh": "說得出、選得出正確形式",
+          "en": "State and select the correct form"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "技能",
+        "en": "Skills"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "熟悉情境熟練執行",
+          "en": "Fluent execution when familiar"
+         }
+        },
+        {
+         "text": {
+          "zh": "有提示下做得順又準",
+          "en": "Smooth, accurate work with prompts"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "理解",
+        "en": "Understanding"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "說明原理與界線",
+          "en": "Explain principles and boundaries"
+         }
+        },
+        {
+         "text": {
+          "zh": "判斷新例子並講清為什麼",
+          "en": "Judge new examples and say why"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "遷移",
+        "en": "Transfer"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "陌生情境自己選用",
+          "en": "Self-selected use when unfamiliar"
+         }
+        },
+        {
+         "text": {
+          "zh": "無提示用對且適切",
+          "en": "Correct, appropriate use without prompts"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s23-terms",
+     "type": "glossary",
+     "title": {
+      "zh": "成果模組術語（點開看白話解釋）",
+      "en": "Outcomes module terms (open each for a plain explanation)"
+     },
+     "note": {
+      "zh": "四類目標與穩定編號會在後面模組反覆使用，先建立白話版本。",
+      "en": "The four goal types and stable numbering recur later; start with plain versions."
+     },
+     "terms": [
+      {
+       "id": "transfer",
+       "term": "Transfer",
+       "name": {
+        "zh": "遷移",
+        "en": "Transfer"
+       },
+       "plain": {
+        "zh": "在陌生情境中，自己選用學過的東西並用對。",
+        "en": "In an unfamiliar situation, choosing what was learned and using it well."
+       },
+       "example": {
+        "zh": "無提示訪談中自己切換時態追問。",
+        "en": "Switching tenses independently to follow up in an unprompted interview."
+       },
+       "confusion": {
+        "zh": "換人名地點但保留句型框，只是近似練習。",
+        "en": "Changing names and places while keeping the frame is only near practice."
+       },
+       "later": {
+        "zh": "模組三與模組五",
+        "en": "Modules 3 and 5"
+       }
+      },
+      {
+       "id": "observable",
+       "term": "Observable",
+       "name": {
+        "zh": "可觀察",
+        "en": "Observable"
+       },
+       "plain": {
+        "zh": "第三人看文字就能判定學生做到沒有。",
+        "en": "A third person can judge attainment from the wording alone."
+       },
+       "example": {
+        "zh": "寫出判斷並引用兩處依據。",
+        "en": "Write a judgement citing two pieces of evidence."
+       },
+       "confusion": {
+        "zh": "可觀察不等於寫成數字配額。",
+        "en": "Observable does not mean numeric quotas."
+       },
+       "later": {
+        "zh": "模組四",
+        "en": "Module 4"
+       }
+      },
+      {
+       "id": "stable-numbering",
+       "term": "Stable Numbering",
+       "name": {
+        "zh": "穩定編號",
+        "en": "Stable numbering"
+       },
+       "plain": {
+        "zh": "成果編號一旦給出不重排，新增往後加。",
+        "en": "Outcome numbers never reshuffle once assigned; additions append."
+       },
+       "example": {
+        "zh": "刪除的編號留註記，永不回收。",
+        "en": "Deleted numbers keep a note and are never recycled."
+       },
+       "confusion": {
+        "zh": "編號穩定不等於內容不能修訂。",
+        "en": "Stable numbers do not freeze content."
+       },
+       "later": {
+        "zh": "模組七與模組八",
+        "en": "Modules 7 and 8"
+       }
+      }
+     ]
     },
     {
      "id": "m2-example-2-3",
@@ -639,6 +1097,26 @@
      "explanation": {
       "en": "Explaining a distinction and generating a new example shows grasp of conceptual relations, which is evidence of understanding.",
       "zh": "能解釋差別並生成新例子，表示學生掌握概念關係，這正是理解的證據。"
+     }
+    },
+    {
+     "id": "s23-judge",
+     "type": "reflection",
+     "prompt": {
+      "zh": "幫別人修半成品：目標表八項全是背誦與填空，終點卻寫「學生能自由運用」。請指出錯位，並建議補哪兩類目標各一項。",
+      "en": "Help repair someone else's draft: all eight goals are recitation and gap-fill, yet the end point claims “students use it freely”. Name the misalignment and suggest one goal to add in each of two missing types."
+     },
+     "hint": {
+      "zh": "先寫您自己的判斷，寫完才會打開參考解析。兩三句即可。",
+      "en": "Write your own judgement first; the reference analysis opens only after you write. Two or three sentences are enough."
+     }
+    },
+    {
+     "id": "s23-answer",
+     "type": "text",
+     "body": {
+      "zh": "參考解析：錯位在目標全停知識技能層，終點宣稱的自由運用屬於遷移層，中間沒有橋。補理解一項：「說明經驗與過去事件的時間差別並判斷新例子」；補遷移一項：「無提示訪談中自己選用時態並追問」。改過頭的修法是刪光背誦填空——地基抽掉，遷移無從發生；要補的是上層，不是砍下層。",
+      "en": "Reference analysis: the misalignment is that all goals sit at knowledge and skill level while the claimed free use belongs to transfer, with no bridge between. Add one understanding goal — “explain the time difference between experience and past events and judge new examples” — and one transfer goal — “choose tenses independently and ask follow-ups in an unprompted interview”. The over-corrected fix deletes all recitation and gap-fill — remove the foundation and transfer cannot happen; add the upper layers, do not cut the lower ones."
      }
     },
     {

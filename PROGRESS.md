@@ -1,55 +1,13 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
+## 2026-12-31 小卡：照 SOP v2.0 標竿重做全課62節（分支 `sop-rewrite-62`，未推送）
 
-最後更新：2026-12-31（agy：三分支合併進 `main` 與完整本機驗證）
-## 2026-12-31 agy：合併三分支進 `main`（三層學科架構＋新科目 SOP＋課程設計 SOP v2.0）
-
-- **做了什麼**：依戴良維 2026-12-30 指示直接合併，先將本機 `main` fast-forward 至 `origin/main`（`fee5871`，小卡：全課 62 節補教學），再依序以 `--no-ff` 合併：
-  1. `feat/three-tier-academy-architecture`（`4a18ab6`）→ merge commit `a93dcf7`（無衝突）。
-  2. `docs/new-subject-sop`（`6845027`）→ merge commit `12aae77`（解 `PROGRESS.md` 頂端衝突，保留小卡與 agy 全部既有紀錄）。
-  3. `docs/course-design-sop`（`eedf0d4`）→ merge commit `8d0f06b`（無衝突）。
-  三條工作分支皆保留未刪除。
-- **驗證到哪一層（本機，基於合併後 `8d0f06b`）**：
-  - 跨文件連結檢查（`docs/oew-new-subject-sop.md`、`docs/oew-course-design-sop.md`、`docs/backward-design/m3-3-1-before-after-demo.md`，含 URL decoding）：45 個相對連結全數解析（`missing_rel=[]`）、0 筆 `file://`、0 筆 `/home/antigravity`。
-  - `npm run check:content`：通過（`backward-design` 含 `fee5871` 拆檔後 JSON、`teaching-present-perfect`、`stories.json`）。
-  - `npm test`：213/213 通過（0 fail）。
-  - `npm run lint`：0 errors（5 個既有 warnings）。
-  - `npx next typegen && npx tsc --noEmit`：通過（0 errors）。
-  - `npm run build:agent`：通過（輸出檔皆為最新）。
-  - `npm run build`：通過（Turbopack、88/88 靜態頁面）。
-- **未完成／未驗證**：CI（GitHub Actions）實跑結果、正式站部署驗證、真瀏覽器／手機 `390×844` 畫面走查、專家審查與真人試用；`PROGRESS.md` 內既有分支狀態備註反映各分支合併前之寫作當下狀態。
-- **下一步**：確認是否刪除已合併的三條遠端／本機分支；後續可視優先順序進行線上部署與手機 `390×844` 實機走查、依 `docs/oew-new-subject-sop.md` 試跑新科目（如歷史／數學），或依 `docs/oew-course-design-sop.md` 深度重構 M3–M7（補齊 `method-card`、術語卡、對比案例）。
-
-最後更新：2026-12-30（agy：新增自建課程設計 SOP v2.0 與 M3 3.1 標竿示範，分支 `docs/course-design-sop` 基於 `origin/main` `fee5871`）
-## 2026-12-30 agy：收錄 `docs/oew-course-design-sop.md`（v2.0）與 `docs/backward-design/m3-3-1-before-after-demo.md`
-
-- **做了什麼**：新增 `docs/oew-course-design-sop.md`（v2.0 自建課程設計與製作 SOP，含「教學本體四件套」、雙邊比例護欄與 6 大 Anti-Task-Dump 紅旗閘門）與 `docs/backward-design/m3-3-1-before-after-demo.md`（`M3 3.1` 完整 Before／After 標竿重寫示範）。全部本機 `file://` 連結已轉為 GitHub 相對路徑；**未更動任何正式課程 JSON**。
-- **與 `fee5871` 現況對齊**：建立分支時偵測到 `origin/main` 已推進至 `fee5871`（小卡：全課 62 節補教學）。已完整保留小卡變更，並於兩份文件中將 Before 盤點數據誠實錨定為 `a00ac34`（補教學前版本），同時註記 `fee5871` 已補齊 `text` 文字講解，而示範聚焦後續結構化深化（方法卡、術語卡、並排 `compare`、學生原文切片與移除重複任務）。
-- **驗證到哪一層（本機）**：檔案連結與區塊閉合檢查、`npm run check:content`、`npm test`、`npm run lint`（見本次回報）。
-- **未完成**：尚未開 PR／合併 `main`；`../lib/academy/registry.ts` 與 `./oew-new-subject-sop.md` 兩處連結待 `feat/three-tier-academy-architecture`（`4a18ab6`）與 `docs/new-subject-sop`（`6845027`）合併進 `main` 後生效。
-
+使用者裁示照 docs/course-design-sop 的 SOP v2.0＋M3 3.1 demo 厚度重做全課。三線並行（M0-M2／M3-M5／M6-M8）後整合：每節教學本體四件套（真實情境150-300字、講透原理400-800字、專家帶著想拆解350-600字含改過頭反例、正反例 compare＋judge→answer 引導過渡），教學中文合計約1200-2200字/節（s31 照 demo After 全文轉寫為例外，較長）；每模組至少1 method-card（APA7、supports 書目層級引用未讀全文核對）＋1 glossary，每節至少1 compare；每節只留1聚焦任務，刪 -answer 偷塞作業與重複寫作框（m1-three-minute-1/2/3、m2-transfer、m3/m4/m5-task-*-7 併入 output、m8-revise/transfer/reflect，舊答案進 orphaned 不遺失）。中英同步、中文全您、案例數據鎖定不漂移、既有 id 除上述刪除外不改名。拆檔新增 m0.part2/m1.part4/m4.part2/m7.part2，單檔皆<100KB。舊測試與 SOP 衝突處更新預期：FIX-13 每節≤7區塊上限改為四件套存在檢查、末節 task 改認 output（tests/bd-dedup、bd-coverage）。驗證：check:content 通過、npm test 211/211、lint 0 錯誤（5既有警告）。未驗證：真瀏覽器/手機閱讀、試學、專家頁碼核對、minutes 未調整（測試鎖定，文案標規劃值與教學四成分配）。未推送，待核准。
 ## 2026-12-31 小卡：全課62節補教學教材（分支 `fix-53-teaching`，未推送）
 
 使用者指出 5.3 GRASPS 只有任務無教學，確認全課同病。M0–M8 共62節逐節擴寫既有 text 區塊：概念講解、好壞例子對照、常見錯誤、示範拆解，教學在任務之前；5.3 六要素逐欄（是什麼／好例／壞例／常見錯誤）＋完整示範拆解。中英同步、中文您稱呼、id／答案／案例數據未動、區塊數不變。教學變長使 m1.part2/m2/m3/m5/m6/m8 超100KB，依 FIX-29 拆 part2/part3 檔並更新 course.json unitFiles 與 catalog 接線，組裝後內容不變。驗證：lint 0 錯誤（5既有警告）、check:content 通過、npm test 211/211。未驗證：真瀏覽器閱讀體驗、各節建議時間未隨教學長度調整（待裁示）、試學。未推送，待核准。
 
 
 > 更正註（2026-12-29，FIX-10）：以下 12-28～12-29 各條「未推送／未部署／待核准」是寫作當下狀態；這些改動多數已推送 main 並部署公開站（見 git log）。D2 README 已改 IndexedDB、D5 課綱形式移除不存在的工作坊、D6 tour 文案改兩個入口、D7 藍圖已入 repo `docs/backward-design/blueprint.md`。
-
-最後更新：2026-12-30（agy：新增新科目擴充 SOP，分支 `docs/new-subject-sop` 基於 `origin/main` `a00ac34`）
-## 2026-12-30 agy：收錄 `docs/oew-new-subject-sop.md`
-
-- **做了什麼**：新增 `docs/oew-new-subject-sop.md`（v1.0 新科目擴充標準作業手冊與 `S01`–`S04` 研究／整合／設計／審查指令模板），已將本機 `file://` 連結轉換為 GitHub 相對路徑。
-- **相關分支狀態備註**：戴良維於 2026-12-30 回報 `feat/three-tier-academy-architecture`（`4a18ab6`）審核通過；該分支維持原狀，尚未合併進 `main`（本文件引用的 `../lib/academy/registry.ts` 將於該分支合併後在 `main` 生效）。
-- **驗證到哪一層（本機）**：檔案相對連結與區塊閉合檢查、`npm run check:content`、`npm test`、`npm run lint`（見本次回報）。
-- **未完成**：尚未開 PR／合併 `main`；`oew-course-design-sop.md`（OEW 自建課程 SOP）尚待戴良維裁示是否收錄進 `docs/`。
-
-最後更新：2026-12-30（agy：三層學科架構實作，分支 `feat/three-tier-academy-architecture` 基於 `origin/main` `a00ac34`）
-## 2026-12-30 agy：三層學科架構（全學科共同核心 → 學科群組核心 → 單科專精）
-
-- **做了什麼**：新增宣告式註冊表 `lib/academy/registry.ts`（單一真相來源，純相對 `.ts` import）：將 `06 第二語言習得` 移入 `language` 群組核心，全學科共同核心改為 15 科（`01`–`04`, `11`–`21`），預留規劃中 `humanities`（`HUM-01`）與 `stem`（`STEM-01`）群組，保留英（21 科）與華（23 科，C09–C12 標註 `extends` 並透過 `replacedUniversal` 取代 `13`–`17`）既有編號零更動；實作 `resolveTrackLayers`、`resolveTrackDomains`、`courseMatchesTrack`、`getPublicTracks`（`draft` 不公開）。`app/[locale]/academy/structure.ts` 改為薄轉接層；`app/[locale]/academy/page.tsx` 移除 `startsWith("C")` 與二選一分支，上方新增三層架構說明（不加回學科列小標籤）；`content/course.schema.json`、`lib/course/types.ts`、`lib/course/validate.ts` 放寬 `discipline` 並新增選填 `tracks`／`examples[].track` 及註冊表驗證；更新中英 `messages/*/academy.ts`（統一 `disciplines` 與 `tracks.byId`、領域 Ⅱ 泛化為 `specialization`、嚴守中文「您」與無白名單外英文）與 `messages/*/home.ts`；增補 `SPEC.md` §4.2。
-- **驗證到哪一層（本機）**：`npm run check:content` 通過（`backward-design`、`teaching-present-perfect`、`stories.json`）、`npm test` 213/213 通過、`npm run lint` 0 errors（5 個既有 warnings）、`npx next typegen && npx tsc --noEmit` 0 errors、`npm run build:agent` 與 `npm run build`（Turbopack、88/88 靜態頁面）全部通過。
-- **未完成／未驗證**：真瀏覽器／手機 390px 畫面走查、正式部署、獨立審查；歷史與數學等實際新科目尚未研究定案或加入 `TRACKS`（目前僅 `english`、`mandarin` 為 `public`）。
-- **下一步**：交獨立審查代理複驗 `feat/three-tier-academy-architecture`，通過後由戴良維裁示合併與後續非語言科目研究。
-
 
 最後更新：2026-12-29（小卡，FIX-13/14/15/17 退件修復，分支 `fix-13-14-15-17-repair` 基於 main 28c6c7d，未推送）
 ## 2026-12-29 小卡：FIX-13/14/15/17 退件修復（未推送，待獨立複驗）

@@ -1,0 +1,831 @@
+{
+ "id": "m1",
+ "steps": [
+  {
+   "id": "s13",
+   "title": {
+    "zh": "1.3 逆向設計的核心理念",
+    "en": "1.3 The core idea of backward design"
+   },
+   "minutes": 20,
+   "blocks": [
+    {
+     "id": "m1-definition",
+     "type": "text",
+     "body": {
+      "zh": "逆向設計是一種從預期學習成果出發，先確定可接受的學習證據，再規劃學習經驗與教學活動的課程設計方法。其中的「逆向」，指的是教學規劃的思考順序。這套架構由兩位學者在《理解導向設計》一書中系統化發展，出處在後面的方法卡。\n\n概念講解：「逆向」逆的是設計思考的順序，不是上課的順序，也不是把教案倒著寫。先定成果，設計才有裁判；再定證據，成果才不是口號；最後排活動，每一步都知道要往哪裡走。好例子：先寫「學生能訪談同學並介紹其經驗」，再決定訪談錄音與介紹稿算證據，最後才排句型練習與提示卡。壞例子：先排好兩週活動、做完簡報，最後在目標欄補一句漂亮話——順序沒逆，只是多了裝飾。示範拆解：檢查任何教案時倒著問：活動是為了哪份證據、證據是為了哪個成果？兩問都答得出來，設計就是逆向的；答不出來，先補成果，不要先加活動。",
+      "en": "Backward design starts from desired learning outcomes, decides what evidence would be acceptable, and only then plans learning experiences and activities. The “backward” part is the order of planning thought. The framework was systematised in the book Understanding by Design; the source is on the method card below.\n\nConcept: what is “backward” is the order of design thinking — not the order of teaching, and not writing the plan in reverse. Outcomes first give design a referee; evidence next keeps outcomes from being slogans; activities last, so every step knows where it is heading. Good example: write “students interview a classmate and introduce their experiences”, decide the recording and profile count as evidence, then sequence sentence practice and prompt cards. Poor example: scheduling two weeks of activities and finishing slides, then adding a fine sentence to the goal box — the order never reversed, only decoration was added. Worked breakdown: check any plan backwards — which evidence does this activity serve, which outcome does that evidence serve? If both answers come easily, the design is backward; if not, fix the outcome before adding activities."
+     }
+    },
+    {
+     "id": "m1-travel",
+     "type": "compare",
+     "title": {
+      "zh": "用規劃旅行來理解",
+      "en": "Understanding it through planning a trip"
+     },
+     "columns": [
+      {
+       "zh": "規劃旅行",
+       "en": "Planning a trip"
+      },
+      {
+       "zh": "規劃教學",
+       "en": "Planning teaching"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "目的地",
+        "en": "Destination"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "我想抵達哪裡？",
+          "en": "Where do I want to arrive?"
+         }
+        },
+        {
+         "text": {
+          "zh": "學生應該學會什麼？",
+          "en": "What should students learn?"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "確認抵達",
+        "en": "Confirming arrival"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "我如何確認已經抵達？",
+          "en": "How do I know I have arrived?"
+         }
+        },
+        {
+         "text": {
+          "zh": "如何證明學生已經學會？",
+          "en": "How do I prove students have learned?"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "選擇路線",
+        "en": "Choosing the route"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "我要選擇什麼交通方式與路線？",
+          "en": "Which transport and route do I choose?"
+         }
+        },
+        {
+         "text": {
+          "zh": "應安排哪些學習經驗？",
+          "en": "Which learning experiences should I arrange?"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s13-scene",
+     "type": "text",
+     "body": {
+      "zh": "示範情境：兩位老師教同一個單元。一位先排課表：第一堂生字、第二堂課文、第三堂文法、第四堂考試。另一位先寫一句話：「單元結束時，學生能向訪客介紹自己的學校生活，並回答追問。」再往回排每一堂。兩份教案用同樣的教材，學生最後的表現卻可能完全不同。這一節講清逆向設計的核心：逆的不是教案的書寫順序，而是思考的起點。\n\n本節時間分配（規劃值）：教學講解與專家拆解約佔四成，引導練習與您的個人實作約佔六成；您可以隨時停下，進度會保留。",
+      "en": "Illustrative scenario: two teachers teach the same unit. One schedules first: vocabulary, text, grammar, test. The other first writes one sentence — “At the end of the unit, students can introduce their school life to a visitor and answer follow-up questions” — then plans each lesson backwards from there. Both plans use the same materials, yet final student performance may differ completely. This section clarifies the core of backward design: what is reversed is not the writing order of the plan, but the starting point of thought.\n\nTime split for this section (planned values): teaching and worked breakdown about 40%, guided practice and your own work about 60%. You may stop at any point; your progress is kept."
+     }
+    },
+    {
+     "id": "s13-core",
+     "type": "text",
+     "body": {
+      "zh": "逆向設計的核心只有一句話：先決定學生最後要做到什麼，再決定如何證明，最後才安排如何教。平常的正向設計從輸入出發，終點在過程中慢慢浮現，常常浮現成「教到哪算哪」。逆向設計把終點釘在最前面，讓教材取捨、活動安排、評量設計都有同一個校準點。原理來自一個簡單事實：沒有終點的設計，每一步都合理，合起來卻可能不通向任何地方；有了終點，每一步都可以被問「您朝終點前進了嗎」。\n\n邊界要誠實：逆向設計不保證終點訂得對，終點本身需要專業判斷與課綱依據；它也不取消教師的即興與課堂判斷，計畫是地圖不是鐵軌。它的價值在於讓「為什麼教這個、為什麼這樣評量」都有答案，而不是讓教案變得僵硬。",
+      "en": "The core of backward design is one sentence: decide first what students will finally do, then how it will be proven, and only then how to teach. Ordinary forward design starts from input, and the end point emerges along the way — often as “wherever we get to”. Backward design pins the end point at the front, giving material selection, activity planning and assessment design one shared calibration point. The principle rests on a simple fact: without an end point, every step can be reasonable while the whole leads nowhere; with one, every step can be asked “did you move towards the end?”.\n\nBe honest about boundaries: backward design does not guarantee the end point is right — that still needs professional judgement and curriculum grounding. Nor does it cancel teacher improvisation and classroom judgement; the plan is a map, not rails. Its value is that “why teach this, why assess this way” always has an answer, not that plans become rigid."
+     }
+    },
+    {
+     "id": "s13-worked",
+     "type": "text",
+     "body": {
+      "zh": "專家帶著想：比較兩份教案，我先看第一行寫什麼。正向版第一行是課表，起疑線索是：終點要讀到最後一頁才出現，而且是考試。逆向版第一行是學生表現，後面每一堂都能對照檢查。逐步拆：逆向版第二步定證據——訪客介紹加現場追問；第三步才排活動，發現課本第三課與終點無關，直接跳過，省下的時間給學生練習追問。\n\n改過頭的反例是：把終點訂得鉅細靡遺、連學生每句話都寫好腳本——那是把表現變成背誦，逆向設計反而殺死了遷移。終點要定的是表現的性質，不是逐字稿。",
+      "en": "Thinking it through: comparing two plans, I look at the first line. The forward version opens with a schedule; the suspicious clue is that the end point appears only on the last page, and it is a test. The backward version opens with student performance, and every later lesson can be checked against it. Unpacking further: step two sets evidence — a visitor introduction with live follow-ups; step three arranges activities and finds textbook lesson three unrelated to the end point, skips it, and gives the saved time to practising follow-up questions.\n\nThe over-corrected counterexample is defining the end point in exhaustive detail, scripting every student sentence — that turns performance into recitation, and backward design kills the very transfer it seeks. Define the nature of the performance, not a word-for-word script."
+     }
+    },
+    {
+     "id": "s13-pair",
+     "type": "compare",
+     "title": {
+      "zh": "正向與逆向，思考起點不同",
+      "en": "Forward and backward: different starting points of thought"
+     },
+     "columns": [
+      {
+       "zh": "正向設計",
+       "en": "Forward design"
+      },
+      {
+       "zh": "逆向設計",
+       "en": "Backward design"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "第一步",
+        "en": "First step"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "排課表、挑教材頁次",
+          "en": "Schedule lessons, choose textbook pages"
+         }
+        },
+        {
+         "text": {
+          "zh": "寫下學生最終表現",
+          "en": "Write the final student performance"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "評量位置",
+        "en": "Where assessment sits"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "最後才想，通常是考試",
+          "en": "Thought of last, usually a test"
+         }
+        },
+        {
+         "text": {
+          "zh": "第二步就定，指導活動安排",
+          "en": "Set second, guiding activity planning"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "取捨依據",
+        "en": "Basis for selection"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "教不教得完",
+          "en": "Whether coverage fits"
+         }
+        },
+        {
+         "text": {
+          "zh": "是否朝終點前進",
+          "en": "Whether it moves towards the end point"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "m1-design-vs-teaching",
+     "type": "text",
+     "body": {
+      "zh": "設計順序與教學順序不同，這是初學者容易混淆的地方。設計時想的是：學習成果、評量證據、教學活動。實際教學時走的是：診斷先備能力、建立知識與理解、引導練習、獨立應用、蒐集學習證據、回饋與修正，再回到引導練習。逆向設計要求事先規劃評量，授課時仍可依學生需求安排順序。五項核心原則是：以終為始、重視理解、證據導向、教學對齊、學習遷移。\n\n概念講解：設計順序是備課桌上的思考順序，教學順序是教室裡的時間順序，兩者本來就不同。設計時從終點往回想，上課時從學生的起點往前走；混淆兩者，就會誤以為逆向設計要求第一堂課先考試。好例子：設計時先定好期末訪談任務，上課第一天仍從診斷先備能力、比較對話開始——終點先定，起步照顧學生。壞例子：因為「證據在第二階段」，第一堂課就發期末評量，學生還沒學就被測，證據只測到起點。示範拆解：五項原則各對一個檢查問題——以終為始（終點寫了嗎）、重視理解（要解釋還是只要記住）、證據導向（拿什麼證明）、教學對齊（活動指向證據嗎）、學習遷移（換情境還能用嗎）；五問過一遍，設計的骨架就檢查完了。",
+      "en": "Design order and teaching order differ, and beginners often confuse them. Designing thinks: outcomes, evidence, activities. Teaching actually runs: diagnose prior knowledge, build knowledge and understanding, guided practice, independent application, gather evidence, feedback and revision, then back to guided practice. Backward design asks you to plan assessment in advance; in class you still sequence by student need. Its five principles: begin with the end, value understanding, be evidence-driven, align teaching, and aim for transfer.\n\nConcept: design order is the thinking order at your desk; teaching order is the time order in the classroom. They are different by nature: designing thinks back from the end, teaching walks forward from where students stand. Confusing them makes people think backward design demands an exam on day one. Good example: the final interview task is fixed during design, yet lesson one still begins by diagnosing prior knowledge and comparing dialogues — end fixed first, start caring for students. Poor example: because “evidence is stage two”, handing out the final assessment in lesson one, measuring only the starting point. Worked breakdown: give each of the five principles a check question — begin with the end (is the endpoint written?), value understanding (explain, or merely recall?), evidence-driven (what proves it?), alignment (do activities point at the evidence?), transfer (usable in a new situation?); run the five questions and the design skeleton is checked."
+     }
+    },
+    {
+     "id": "m1-method",
+     "type": "method-card",
+     "name": {
+      "zh": "從終點往回設計",
+      "en": "Designing backwards from the end"
+     },
+     "how": [
+      {
+       "zh": "先寫學生最後能做到的事，要看得見",
+       "en": "Write what students will finally do, in observable terms"
+      },
+      {
+       "zh": "再決定什麼表現足以證明",
+       "en": "Then decide what performance would prove it"
+      },
+      {
+       "zh": "最後排活動，每一步都朝證據靠近",
+       "en": "Finally sequence activities, each step moving towards the evidence"
+      }
+     ],
+     "why": {
+      "zh": "起點在終點，目標、證據與活動才有機會對準；起點在課本或活動，落差通常到考試或寫作時才爆開。",
+      "en": "Starting at the end gives goals, evidence and activities a chance to align; starting from the textbook or activities usually lets the gap surface only at the exam or in writing."
+     },
+     "sources": [
+      {
+       "citation": "Wiggins, G., & McTighe, J. (2005). *Understanding by design* (expanded 2nd ed.). ASCD.",
+       "supports": {
+        "zh": "三階段架構、教材覆蓋與活動導向兩個陷阱的區分出自此書；本課程未讀全文核對，屬書目層級引用。",
+        "en": "The three-stage framework and the coverage and activity-oriented traps come from this book; cited at bibliography level, full text not yet checked."
+       }
+      },
+      {
+       "citation": "Biggs, J. (1996). Enhancing teaching through constructive alignment. *Higher Education, 32*(3), 347–364.",
+       "supports": {
+        "zh": "教學對齊的理論延伸；屬書目層級引用，未讀全文核對。",
+        "en": "A theoretical extension on alignment; cited at bibliography level, full text not yet checked."
+       }
+      }
+     ],
+     "when": [
+      {
+       "zh": "您能決定單元目標與評量方式時",
+       "en": "When you can decide unit goals and assessment"
+      },
+      {
+       "zh": "學生認得卻不會用，落差反覆出現時",
+       "en": "When students recognise but cannot use, again and again"
+      }
+     ],
+     "notWhen": [
+      {
+       "zh": "目標與考試形式完全被外部定死時，先在能動的範圍內對準",
+       "en": "When goals and exam formats are fully fixed externally, align within the room you have first"
+      },
+      {
+       "zh": "只需要一堂課的即時補救時，先用 15 分鐘體驗入口",
+       "en": "When you need an immediate one-lesson fix, use the 15-minute taster first"
+      }
+     ]
+    },
+    {
+     "id": "m1-terms-core",
+     "type": "glossary",
+     "title": {
+      "zh": "第一組核心術語（點開看白話解釋）",
+      "en": "First core terms (open each for a plain explanation)"
+     },
+     "note": {
+      "zh": "這一組要求您能解釋。之後的模組會逐一深化，不必一次精熟。",
+      "en": "You should be able to explain this set. Later modules deepen them one by one; no need to master them all now."
+     },
+     "terms": [
+      {
+       "id": "backward-design",
+       "term": "Backward Design",
+       "name": {
+        "zh": "逆向設計",
+        "en": "Backward design"
+       },
+       "plain": {
+        "zh": "先想學生最後要做到什麼，再決定如何教。",
+        "en": "Decide what students will finally do, then decide how to teach."
+       },
+       "example": {
+        "zh": "先決定學生能分享人生經驗，再安排訪談練習。",
+        "en": "Decide students will share life experiences, then arrange interview practice."
+       },
+       "confusion": {
+        "zh": "不是把教案倒著寫，是思考順序換到終點。",
+        "en": "It is not writing the plan backwards; it moves the starting point of thought to the end."
+       },
+       "later": {
+        "zh": "本模組",
+        "en": "This module"
+       }
+      },
+      {
+       "id": "ubd",
+       "term": "Understanding by Design",
+       "name": {
+        "zh": "理解導向設計",
+        "en": "Understanding by Design"
+       },
+       "plain": {
+        "zh": "以理解與遷移為重點的課程設計架構。",
+        "en": "A design framework centred on understanding and transfer."
+       },
+       "later": {
+        "zh": "本模組",
+        "en": "This module"
+       }
+      },
+      {
+       "id": "learning-outcome",
+       "term": "Learning Outcome",
+       "name": {
+        "zh": "學習成果",
+        "en": "Learning outcome"
+       },
+       "plain": {
+        "zh": "學生學習後能展現的能力或表現。",
+        "en": "The ability or performance students can show after learning."
+       },
+       "later": {
+        "zh": "模組二",
+        "en": "Module 2"
+       }
+      },
+      {
+       "id": "understanding",
+       "term": "Understanding",
+       "name": {
+        "zh": "理解",
+        "en": "Understanding"
+       },
+       "plain": {
+        "zh": "能掌握知識的意義與關係，並加以運用。",
+        "en": "Grasping the meaning and relations of knowledge, and using them."
+       },
+       "example": {
+        "zh": "學生能解釋不同時態選擇造成的意義差異。",
+        "en": "Students explain how tense choices change meaning."
+       },
+       "confusion": {
+        "zh": "記住句型結構是知識，能解釋差異才是理解。",
+        "en": "Remembering the structure is knowledge; explaining the difference is understanding."
+       },
+       "later": {
+        "zh": "模組三",
+        "en": "Module 3"
+       }
+      },
+      {
+       "id": "transfer",
+       "term": "Transfer",
+       "name": {
+        "zh": "學習遷移",
+        "en": "Transfer"
+       },
+       "plain": {
+        "zh": "能夠把學過的知識與技能，運用在不同的情境中。",
+        "en": "Using learned knowledge and skills in a different situation."
+       },
+       "example": {
+        "zh": "學生在英文課學現在完成式，之後在沒有句型提示的求職面試中描述過去的工作經驗。",
+        "en": "Students learn the present perfect in English class, then describe past work experience in a job interview with no sentence prompts."
+       },
+       "confusion": {
+        "zh": "只是把課本例句的人名換掉，還不足以證明能自主遷移。",
+        "en": "Swapping the name in a textbook example does not yet prove independent transfer."
+       },
+       "later": {
+        "zh": "模組三",
+        "en": "Module 3"
+       }
+      },
+      {
+       "id": "evidence",
+       "term": "Evidence of Learning",
+       "name": {
+        "zh": "學習證據",
+        "en": "Evidence of learning"
+       },
+       "plain": {
+        "zh": "用來判斷學生學習情形的資料。",
+        "en": "Data used to judge how students are learning."
+       },
+       "later": {
+        "zh": "模組八",
+        "en": "Module 8"
+       }
+      },
+      {
+       "id": "assessment",
+       "term": "Assessment",
+       "name": {
+        "zh": "評量",
+        "en": "Assessment"
+       },
+       "plain": {
+        "zh": "蒐集、解讀與運用學習證據的過程。",
+        "en": "The process of gathering, interpreting and using learning evidence."
+       },
+       "example": {
+        "zh": "教師蒐集學生的寫作作品，判斷論證能力。",
+        "en": "The teacher collects student writing to judge argumentation."
+       },
+       "confusion": {
+        "zh": "評量不等於考試，觀察與作品也是評量。",
+        "en": "Assessment is not only exams; observation and work samples count too."
+       },
+       "later": {
+        "zh": "模組四",
+        "en": "Module 4"
+       }
+      },
+      {
+       "id": "alignment",
+       "term": "Alignment",
+       "name": {
+        "zh": "教學對齊",
+        "en": "Alignment"
+       },
+       "plain": {
+        "zh": "目標、評量與活動之間的一致性。",
+        "en": "Consistency among goals, assessment and activities."
+       },
+       "example": {
+        "zh": "教師確認課堂練習是否能幫助學生完成最終任務。",
+        "en": "The teacher checks whether class practice helps students complete the final task."
+       },
+       "later": {
+        "zh": "模組七",
+        "en": "Module 7"
+       }
+      }
+     ]
+    },
+    {
+     "id": "m1-term-matching",
+     "type": "sort",
+     "prompt": {
+      "zh": "術語配對：把每個敘述分到對應的術語。",
+      "en": "Term matching: sort each statement to its term."
+     },
+     "categories": [
+      {
+       "id": "transfer",
+       "label": {
+        "zh": "學習遷移",
+        "en": "Transfer"
+       }
+      },
+      {
+       "id": "assessment",
+       "label": {
+        "zh": "評量",
+        "en": "Assessment"
+       }
+      },
+      {
+       "id": "alignment",
+       "label": {
+        "zh": "教學對齊",
+        "en": "Alignment"
+       }
+      },
+      {
+       "id": "understanding",
+       "label": {
+        "zh": "理解",
+        "en": "Understanding"
+       }
+      }
+     ],
+     "items": [
+      {
+       "id": "t1",
+       "label": {
+        "zh": "學生將課堂學到的說服技巧運用於一封申訴信。",
+        "en": "A student uses persuasion skills from class in a complaint letter."
+       },
+       "answer": "transfer",
+       "feedback": {
+        "zh": "在新情境自主運用所學，是遷移。",
+        "en": "Using learning independently in a new situation is transfer."
+       }
+      },
+      {
+       "id": "t2",
+       "label": {
+        "zh": "教師蒐集學生的寫作作品，判斷論證能力。",
+        "en": "The teacher collects student writing to judge argumentation."
+       },
+       "answer": "assessment",
+       "feedback": {
+        "zh": "蒐集與解讀證據的過程，是評量。",
+        "en": "Gathering and interpreting evidence is assessment."
+       }
+      },
+      {
+       "id": "t3",
+       "label": {
+        "zh": "教師確認課堂練習是否能幫助學生完成最終任務。",
+        "en": "The teacher checks whether class practice helps students complete the final task."
+       },
+       "answer": "alignment",
+       "feedback": {
+        "zh": "檢查目標、評量與活動是否一致，是對齊。",
+        "en": "Checking consistency among goals, assessment and activities is alignment."
+       }
+      },
+      {
+       "id": "t4",
+       "label": {
+        "zh": "學生解釋兩個看似不同的歷史事件具有哪些共同原因。",
+        "en": "A student explains what common causes two seemingly different historical events share."
+       },
+       "answer": "understanding",
+       "feedback": {
+        "zh": "掌握意義與關係，是理解。",
+        "en": "Grasping meaning and relations is understanding."
+       }
+      }
+     ]
+    },
+    {
+     "id": "m1-concept-1",
+     "type": "choice",
+     "prompt": {
+      "zh": "逆向設計的「逆向」指的是什麼？",
+      "en": "What does \"backward\" mean in backward design?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "label": {
+        "zh": "先考試再上課",
+        "en": "Testing before teaching"
+       },
+       "feedback": {
+        "zh": "考試時機不是重點，規劃順序才是。",
+        "en": "Test timing is not the point; planning order is."
+       }
+      },
+      {
+       "id": "b",
+       "label": {
+        "zh": "規劃時先想成果與證據，再安排活動",
+        "en": "Planning outcomes and evidence before activities"
+       },
+       "feedback": {
+        "zh": "正是規劃順序的逆向。",
+        "en": "That is exactly the reversed planning order."
+       }
+      },
+      {
+       "id": "c",
+       "label": {
+        "zh": "上課時倒著教課本",
+        "en": "Teaching the textbook backwards in class"
+       },
+       "feedback": {
+        "zh": "上課順序仍依學生需要安排。",
+        "en": "Teaching order still follows student needs."
+       }
+      },
+      {
+       "id": "d",
+       "label": {
+        "zh": "不使用課本",
+        "en": "Not using a textbook"
+       },
+       "feedback": {
+        "zh": "課本可以是達成成果的資源。",
+        "en": "A textbook can be a resource toward outcomes."
+       }
+      }
+     ],
+     "answer": "b",
+     "concept": {
+      "zh": "概念檢核第1題",
+      "en": "Concept check 1"
+     },
+     "hint": {
+      "zh": "回到本節的案例，想想哪個選項能被證據支持。",
+      "en": "Return to this section case and ask which option the evidence supports."
+     },
+     "explanation": {
+      "zh": "正確選項的理由已寫在回饋裡；答錯可重試，揭答與獨立答對分開記錄。",
+      "en": "The reason is in the feedback; you may retry, and revealed answers are recorded separately from independent ones."
+     }
+    },
+    {
+     "id": "m1-concept-2",
+     "type": "choice",
+     "prompt": {
+      "zh": "教材覆蓋導向的主要徵兆是？",
+      "en": "The main sign of coverage-oriented design is?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "label": {
+        "zh": "使用課本",
+        "en": "Using a textbook"
+       },
+       "feedback": {
+        "zh": "用課本本身不是問題。",
+        "en": "Using a textbook is not itself the problem."
+       }
+      },
+      {
+       "id": "b",
+       "label": {
+        "zh": "以教完進度判斷成功",
+        "en": "Judging success by finishing coverage"
+       },
+       "feedback": {
+        "zh": "正是把教材範圍當成果。",
+        "en": "That treats coverage as the outcome."
+       }
+      },
+      {
+       "id": "c",
+       "label": {
+        "zh": "安排小組討論",
+        "en": "Arranging group discussion"
+       },
+       "feedback": {
+        "zh": "討論可以有明確學習功能。",
+        "en": "Discussion can serve a clear learning purpose."
+       }
+      },
+      {
+       "id": "d",
+       "label": {
+        "zh": "設計表現任務",
+        "en": "Designing a performance task"
+       },
+       "feedback": {
+        "zh": "這通常是成果導向。",
+        "en": "That is usually outcome-oriented."
+       }
+      }
+     ],
+     "answer": "b",
+     "concept": {
+      "zh": "概念檢核第2題",
+      "en": "Concept check 2"
+     },
+     "hint": {
+      "zh": "回到本節的案例，想想哪個選項能被證據支持。",
+      "en": "Return to this section case and ask which option the evidence supports."
+     },
+     "explanation": {
+      "zh": "正確選項的理由已寫在回饋裡；答錯可重試，揭答與獨立答對分開記錄。",
+      "en": "The reason is in the feedback; you may retry, and revealed answers are recorded separately from independent ones."
+     }
+    },
+    {
+     "id": "m1-concept-3",
+     "type": "choice",
+     "prompt": {
+      "zh": "活動導向的主要徵兆是？",
+      "en": "The main sign of activity-oriented design is?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "label": {
+        "zh": "學生很投入",
+        "en": "Students are engaged"
+       },
+       "feedback": {
+        "zh": "投入不等於沒有目標。",
+        "en": "Engagement alone does not mean no goal."
+       }
+      },
+      {
+       "id": "b",
+       "label": {
+        "zh": "活動先於目標決定且目的不明",
+        "en": "Activities chosen before goals, purpose unclear"
+       },
+       "feedback": {
+        "zh": "正是活動導向。",
+        "en": "That is activity-oriented design."
+       }
+      },
+      {
+       "id": "c",
+       "label": {
+        "zh": "使用遊戲",
+        "en": "Using a game"
+       },
+       "feedback": {
+        "zh": "遊戲可以承擔學習功能。",
+        "en": "A game can serve learning."
+       }
+      },
+      {
+       "id": "d",
+       "label": {
+        "zh": "有評量規準",
+        "en": "Having a rubric"
+       },
+       "feedback": {
+        "zh": "規準通常幫助對齊。",
+        "en": "A rubric usually helps alignment."
+       }
+      }
+     ],
+     "answer": "b",
+     "concept": {
+      "zh": "概念檢核第3題",
+      "en": "Concept check 3"
+     },
+     "hint": {
+      "zh": "回到本節的案例，想想哪個選項能被證據支持。",
+      "en": "Return to this section case and ask which option the evidence supports."
+     },
+     "explanation": {
+      "zh": "正確選項的理由已寫在回饋裡；答錯可重試，揭答與獨立答對分開記錄。",
+      "en": "The reason is in the feedback; you may retry, and revealed answers are recorded separately from independent ones."
+     }
+    },
+    {
+     "id": "m1-concept-4",
+     "type": "choice",
+     "prompt": {
+      "zh": "第一階段要回答的問題是？",
+      "en": "Stage 1 answers which question?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "label": {
+        "zh": "如何證明學會",
+        "en": "How to prove learning"
+       },
+       "feedback": {
+        "zh": "那是第二階段。",
+        "en": "That is Stage 2."
+       }
+      },
+      {
+       "id": "b",
+       "label": {
+        "zh": "學生最後應該學會什麼",
+        "en": "What students should finally learn"
+       },
+       "feedback": {
+        "zh": "正是第一階段。",
+        "en": "That is Stage 1."
+       }
+      },
+      {
+       "id": "c",
+       "label": {
+        "zh": "安排什麼活動",
+        "en": "Which activities to arrange"
+       },
+       "feedback": {
+        "zh": "那是第三階段。",
+        "en": "That is Stage 3."
+       }
+      },
+      {
+       "id": "d",
+       "label": {
+        "zh": "考試排在哪一天",
+        "en": "Which day the test falls on"
+       },
+       "feedback": {
+        "zh": "那是行政安排。",
+        "en": "That is scheduling."
+       }
+      }
+     ],
+     "answer": "b",
+     "concept": {
+      "zh": "概念檢核第4題",
+      "en": "Concept check 4"
+     },
+     "hint": {
+      "zh": "回到本節的案例，想想哪個選項能被證據支持。",
+      "en": "Return to this section case and ask which option the evidence supports."
+     },
+     "explanation": {
+      "zh": "第一階段先回答學生最後應該學會什麼，評量與活動才有對準的目標。",
+      "en": "Stage 1 first answers what students should learn by the end, so assessment and activities have a target to aim at."
+     }
+    },
+    {
+     "id": "s13-judge",
+     "type": "reflection",
+     "prompt": {
+      "zh": "幫別人修半成品：一位老師把教案倒著寫，從考試寫回第一堂課，宣稱這就是逆向設計。請指出他的誤解，並說明真正的逆向發生在哪裡。",
+      "en": "Help repair someone else's draft: a teacher writes the plan in reverse order, from the test back to lesson one, and calls it backward design. Name the misunderstanding and explain where the real reversal happens."
+     },
+     "hint": {
+      "zh": "先寫您自己的判斷，寫完才會打開參考解析。兩三句即可。",
+      "en": "Write your own judgement first; the reference analysis opens only after you write. Two or three sentences are enough."
+     }
+    },
+    {
+     "id": "s13-answer",
+     "type": "text",
+     "body": {
+      "zh": "參考解析：誤解在把書寫順序當成思考順序。真正的逆向是思考起點換位置：先想學生最終表現，再想證據，最後想活動；教案最後怎麼排版寫下來都可以。倒著寫一份從教材出發的教案，起點仍然是教材，只是字跡方向不同。改過頭的糾正是要求教案必須照三階段格式逐格填寫——格式是工具，思考順序才是核心。",
+      "en": "Reference analysis: the misunderstanding treats writing order as thinking order. The real reversal moves the starting point of thought: final student performance first, then evidence, then activities; how the plan is finally laid out on paper is flexible. Writing a textbook-first plan backwards still starts from the textbook — only the direction of the handwriting differs. The over-corrected correction demands the plan be filled in a rigid three-stage format — format is a tool; the order of thought is the core."
+     }
+    }
+   ]
+  }
+ ]
+}

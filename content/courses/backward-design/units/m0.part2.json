@@ -1,0 +1,729 @@
+{
+ "id": "m0",
+ "steps": [
+  {
+   "id": "s04",
+   "title": {
+    "zh": "0.4 選擇真實教學單元",
+    "en": "0.4 Choose your real teaching unit"
+   },
+   "minutes": 10,
+   "blocks": [
+    {
+     "id": "m0-choose-unit",
+     "type": "text",
+     "body": {
+      "zh": "選擇適合重新設計的單元，建議符合：能在三至五堂課內完成、曾經教授或近期即將教授、有明確教學對象、可以取得學生學習證據、有值得改善的教學問題、能在課程期間安排實踐。沒有真實授課機會時，可選平台提供的模擬案例，系統會標示為模擬實踐，不與真實課堂證據混用。\n\n概念講解：選單元是在選一個「練得完、看得到證據」的改造場地，不是在選您最拿手或最頭痛的單元。範圍太小，看不出設計問題；範圍太大，八週走不完，作品會停在半成品。好例子：選一個三至五堂課、近期要教、手邊有學生作品或能蒐集作品的單元——每改一版，都有真實證據回來對照。壞例子：選一整學期的課程，或選一個永遠不會再教的單元，改得再漂亮也驗證不了。示範拆解：拿候選單元逐項對上面的條件打勾，缺哪一項就先補哪一項（例如先想好證據怎麼蒐集）；若用模擬案例，記得它只能練設計判斷，不能當真實課堂成效。",
+      "en": "Choose a unit suited to redesign: finishable in three to five lessons, taught before or coming up soon, with a clear group of students, obtainable learning evidence, a teaching problem worth improving, and room to practise during the course. Without a real class, you may use a platform simulation case, labelled as simulated practice and never mixed with real classroom evidence.\n\nConcept: choosing a unit means choosing a redesign site you can finish and gather evidence from — not your strongest or most painful unit. Too small and design problems stay invisible; too large and eight weeks cannot finish it, leaving half-built work. Good example: a three-to-five-lesson unit you will teach soon, with student work on hand or collectable — every revision gets real evidence back. Poor example: a whole semester's course, or a unit you will never teach again, which can be polished but never verified. Worked breakdown: check your candidate against each condition above; whatever is missing, fix that first (for example, decide how evidence will be collected). If you use a simulation case, remember it trains design judgement only; it is not real classroom effectiveness."
+     }
+    },
+    {
+     "id": "m0-subject-examples",
+     "type": "compare",
+     "title": {
+      "zh": "不同學科的改造單元範例",
+      "en": "Redesign examples across subjects"
+     },
+     "columns": [
+      {
+       "zh": "適合的改造單元",
+       "en": "A suitable unit"
+      },
+      {
+       "zh": "可能的教學困境",
+       "en": "A possible dilemma"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "英文",
+        "en": "English"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "現在完成式",
+          "en": "Present perfect"
+         }
+        },
+        {
+         "text": {
+          "zh": "會寫文法題，卻不會應用",
+          "en": "Can answer grammar questions but cannot apply it"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "國文",
+        "en": "Chinese language arts"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "議論文寫作",
+          "en": "Argumentative writing"
+         }
+        },
+        {
+         "text": {
+          "zh": "找得到論點，卻無法提出論證",
+          "en": "Can find a claim but cannot build an argument"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "歷史",
+        "en": "History"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "工業革命",
+          "en": "Industrial Revolution"
+         }
+        },
+        {
+         "text": {
+          "zh": "記得事件，卻無法分析影響",
+          "en": "Remembers events but cannot analyse impact"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "地理",
+        "en": "Geography"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "氣候判讀",
+          "en": "Reading climate data"
+         }
+        },
+        {
+         "text": {
+          "zh": "背得出特徵，卻不會判讀圖表",
+          "en": "Recites features but cannot read charts"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "公民",
+        "en": "Civics"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "民主與法治",
+          "en": "Democracy and rule of law"
+         }
+        },
+        {
+         "text": {
+          "zh": "熟悉定義，卻不會分析公共事件",
+          "en": "Knows definitions but cannot analyse public events"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "數學",
+        "en": "Mathematics"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "一元一次方程式",
+          "en": "Linear equations in one variable"
+         }
+        },
+        {
+         "text": {
+          "zh": "會計算，卻不會建立數學模型",
+          "en": "Can calculate but cannot build a mathematical model"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "自然",
+        "en": "Science"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "酸鹼與指示劑",
+          "en": "Acids, bases, and indicators"
+         }
+        },
+        {
+         "text": {
+          "zh": "記得實驗結果，卻無法解釋現象",
+          "en": "Remembers experiment results but cannot explain phenomena"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "華語",
+        "en": "Mandarin"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "餐廳點餐",
+          "en": "Ordering food in a restaurant"
+         }
+        },
+        {
+         "text": {
+          "zh": "會背對話，卻無法應付臨時變化",
+          "en": "Recites dialogues but cannot handle unexpected changes"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s04-scene",
+     "type": "text",
+     "body": {
+      "zh": "示範情境：一位老師想改造「現在完成式」整冊文法，另一位想改造「下週要教的社團介紹課」。前者範圍大到不知從哪下手，後者小到一堂課就結束、看不出設計全貌。這一節要幫您選一個「剛剛好」的真實單元：有真實學生、有明確終點、能在課程期間真的教一次。選對單元，後面每一節的作業都是在改同一份教案，而不是每節重新想一個例子。\n\n本節時間分配（規劃值）：教學講解與專家拆解約佔四成，引導練習與您的個人實作約佔六成；您可以隨時停下，進度會保留。",
+      "en": "Illustrative scenario: one teacher wants to redesign the whole present-perfect grammar unit; another wants to redesign next week's single club-introduction lesson. The first is so large there is no place to start; the second ends in one lesson and shows no design whole. This section helps you choose a “just right” real unit: real students, a clear end point, and something you can actually teach during the course. Choose well, and every later assignment revises the same plan instead of inventing a new example each time.\n\nTime split for this section (planned values): teaching and worked breakdown about 40%, guided practice and your own work about 60%. You may stop at any point; your progress is kept."
+     }
+    },
+    {
+     "id": "s04-core",
+     "type": "text",
+     "body": {
+      "zh": "選單元的原理是「真實、可教、可觀察」。真實，指的是您真的會教這群學生，而不是假想班級——假想案例沒有課時壓力、沒有程度落差，設計再漂亮也驗證不了。可教，指的是範圍在兩到六堂課之間，終點表現到得了。可觀察，指的是學生最後的表現看得見、留得下作品或紀錄。平常選題失效，常是選了最有興趣但下學期才教的單元，課程結束時還沒機會試教，改造停在紙上。\n\n邊界也要說清：如果您目前沒有班級，可以用即將接手的班級或家教學生，但要在檔案裡誠實標示是模擬或預計實踐，證據的推論範圍隨之調整。誠實標示不是扣分，是讓後面的判斷站得住。\n\n再補一個實用判準：選好單元後，先寫一句終點表現，寫不出來就表示範圍還太大或太模糊，先縮小再往下走。終點寫得出來、學生名單想得起來、實踐日期排得進去，這個單元就選對了；三者缺一，後面每一節都會替這個選擇還債。",
+      "en": "The principle for choosing a unit is “real, teachable, observable”. Real means you will actually teach these students, not an imaginary class — imaginary cases have no time pressure and no level spread, so even beautiful designs cannot be tested. Teachable means a scope of roughly two to six lessons with a reachable final performance. Observable means the final student performance can be seen and leaves work or records behind. Choosing usually fails when teachers pick the most interesting unit that is not taught until next term; the course ends before any trial teaching, and the redesign stays on paper.\n\nState the boundary honestly: if you currently have no class, you may use a class you are about to take over or tutoring students, but mark the file honestly as simulated or planned practice, and adjust what the evidence can claim. Honest labelling is not a penalty; it is what makes later judgements stand up.\n\nOne more practical test: after choosing, write the final performance in one sentence. If you cannot, the scope is still too large or too vague — narrow it before going further. If the end point can be written, the student list recalled, and a teaching date scheduled, the unit is well chosen; missing any one, every later section repays that choice."
+     }
+    },
+    {
+     "id": "s04-worked",
+     "type": "text",
+     "body": {
+      "zh": "專家帶著想：看一位老師的候選清單，我逐項問三句。候選一「整冊文法」：終點是什麼？答不出來，範圍太大。候選二「一堂社團介紹課」：學生表現看得見，但只有一堂，練習來不及逐步撤除提示。候選三「兩週的經驗分享單元」：有真實班級、終點是訪談加短文、課時四堂——三問都過。起疑線索通常藏在「我對這個最有熱情」這句話裡：熱情是好事，但不能代替可教與可觀察。\n\n改過頭的反例是：為了完美對齊，選一個從未教過、教材也不熟的新單元——您同時要學新內容又要學新設計，兩頭落空。選熟悉的單元，改造的力氣才花在設計上。選單元時多花十分鐘想清楚，後面八週都省力；選錯了，每一節都在替它補洞，補到最後往往放棄改造。",
+      "en": "Thinking it through: given a teacher's candidate list, I ask three questions of each. Candidate one, “the whole grammar book”: what is the end point? No answer — too large. Candidate two, “one club-introduction lesson”: performance is visible, but a single lesson leaves no room to fade prompts gradually. Candidate three, “a two-week experience-sharing unit”: a real class, an end point of interview plus writing, four lessons — all three questions pass. The suspicious clue often hides in “I am most passionate about this one”: passion is good, but it cannot replace teachable and observable.\n\nThe over-corrected counterexample is choosing, for perfect alignment, a brand-new unit you have never taught with unfamiliar materials — you must learn new content and new design at once, and both suffer. Choose a familiar unit so your energy goes into design.Ten extra minutes choosing well saves effort for eight weeks; choose badly and every section patches holes until the redesign is abandoned."
+     }
+    },
+    {
+     "id": "s04-pair",
+     "type": "compare",
+     "title": {
+      "zh": "單元選得剛剛好，與選過頭",
+      "en": "A just-right unit versus overreaching"
+     },
+     "columns": [
+      {
+       "zh": "剛剛好",
+       "en": "Just right"
+      },
+      {
+       "zh": "容易卡住",
+       "en": "Likely to stall"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "範圍",
+        "en": "Scope"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "兩到六堂課，終點到得了",
+          "en": "Two to six lessons; end point reachable"
+         }
+        },
+        {
+         "text": {
+          "zh": "整冊教材或只有一堂課",
+          "en": "A whole book, or a single lesson"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "學生",
+        "en": "Students"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "真實班級，程度與人數明確",
+          "en": "A real class with known level and size"
+         }
+        },
+        {
+         "text": {
+          "zh": "假想班級，沒有真實限制",
+          "en": "An imaginary class with no real constraints"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "證據",
+        "en": "Evidence"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "終點表現看得見、留得下作品",
+          "en": "Final performance visible, work remains"
+         }
+        },
+        {
+         "text": {
+          "zh": "只能用感覺判斷有沒有效",
+          "en": "Effectiveness judged by feeling only"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s04-judge",
+     "type": "reflection",
+     "prompt": {
+      "zh": "幫別人修半成品：一位老師選了「下學期才教的詩詞單元，因為最有興趣」。請指出這個選擇的風險，並建議一個不放棄興趣、又能真的試教的調整。",
+      "en": "Help repair someone else's draft: a teacher chose “the poetry unit taught next term, because it interests me most”. Name the risk in that choice and suggest an adjustment that keeps the interest but allows real trial teaching."
+     },
+     "hint": {
+      "zh": "先寫您自己的判斷，寫完才會打開參考解析。兩三句即可。",
+      "en": "Write your own judgement first; the reference analysis opens only after you write. Two or three sentences are enough."
+     }
+    },
+    {
+     "id": "s04-answer",
+     "type": "text",
+     "body": {
+      "zh": "參考解析：風險是課程期間教不到，改造無法試教、無法蒐集學生證據，最後只剩紙上設計。調整方式：先選本學期會教、結構相近的單元完成整套改造，把詩詞單元列為下一個遷移目標；或在本學期班級安排一堂詩詞體驗課作為小規模試教，並誠實標示證據範圍。改過頭的建議是叫他放棄興趣、隨便選一個單元——興趣是持續改造的燃料，要保留，只是順序要調整。",
+      "en": "Reference analysis: the risk is that the unit cannot be taught during the course, so the redesign cannot be trialled or gather student evidence; it remains a paper design. Adjustment: first choose a unit taught this term with a similar structure for the full redesign, and list the poetry unit as the next transfer target; or run one poetry taster lesson with this term's class as a small trial, honestly marking the evidence scope. The over-corrected advice is telling the teacher to abandon interest and pick anything — interest is fuel for sustained revision; keep it, and adjust the order."
+     }
+    },
+    {
+     "id": "m0-project-basic",
+     "type": "reflection",
+     "prompt": {
+      "zh": "建立個人教學專案（一）：專案名稱、教學科目、教學對象、學生人數、學生程度。",
+      "en": "Your teaching project (1): project name, subject, students, class size, and student level."
+     },
+     "hint": {
+      "zh": "範例：從文法選擇題到真實英文寫作；英文；國中八年級；12 人；初階程度。",
+      "en": "Example: From grammar questions to real English writing; English; grade 8; 12 students; elementary level."
+     }
+    },
+    {
+     "id": "m0-project-unit",
+     "type": "reflection",
+     "prompt": {
+      "zh": "建立個人教學專案（二）：教學單元、預計堂數、每堂時間、使用教材、教學限制、預計實踐日期。",
+      "en": "Your teaching project (2): unit, number of lessons, minutes per lesson, materials, constraints, and planned practice date."
+     },
+     "hint": {
+      "zh": "範例：現在完成式；3 堂；每堂 90 分鐘；校內課本及自編講義；需要兼顧段考進度；日期自訂。",
+      "en": "Example: present perfect; 3 lessons; 90 minutes each; school textbook and own handouts; must keep up with exam schedule; date of your choice."
+     }
+    },
+    {
+     "id": "m0-project-kind",
+     "type": "choice",
+     "prompt": {
+      "zh": "這個專案是真實授課，還是模擬案例？",
+      "en": "Is this project a real class or a simulation case?"
+     },
+     "options": [
+      {
+       "id": "real",
+       "label": {
+        "zh": "真實授課，我有真實的學生與課堂。",
+        "en": "A real class, with real students."
+       },
+       "feedback": {
+        "zh": "已標示為真實實踐，後續證據來自您的課堂。",
+        "en": "Marked as real practice; later evidence comes from your classroom."
+       }
+      },
+      {
+       "id": "simulated",
+       "label": {
+        "zh": "模擬案例，我目前沒有授課機會。",
+        "en": "A simulation case; I have no class at the moment."
+       },
+       "feedback": {
+        "zh": "已標示為模擬實踐，不會與真實課堂證據混用。",
+        "en": "Marked as simulated practice, never mixed with real classroom evidence."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "title": {
+    "zh": "0.5 建立個人診斷檔案",
+    "en": "0.5 Build your diagnostic file"
+   },
+   "minutes": 15,
+   "blocks": [
+    {
+     "id": "s05-judge",
+     "type": "reflection",
+     "prompt": {
+      "zh": "幫別人修半成品：一位老師的假設寫「學生程度不好，所以學不會」。請指出這句假設為什麼難以檢驗，並改寫成包含現象、原因猜測與待蒐集證據的一句話。",
+      "en": "Help repair someone else's draft: a teacher's hypothesis reads “Students are weak, so they cannot learn it.” Explain why that hypothesis is hard to test, and rewrite it to include the phenomenon, a guessed cause, and evidence still to collect."
+     },
+     "hint": {
+      "zh": "先寫您自己的判斷，寫完才會打開參考解析。兩三句即可。",
+      "en": "Write your own judgement first; the reference analysis opens only after you write. Two or three sentences are enough."
+     }
+    },
+    {
+     "id": "s05-answer",
+     "type": "text",
+     "body": {
+      "zh": "參考解析：「程度不好」是標籤不是原因，無法指出要改哪個設計決定，也無法被證據推翻。合格改寫例如：「無提示寫作時多數學生躲回過去式，我猜是因為練習全帶句型框、從未練習自己決定時態；我需要蒐集學生在判斷題與自由寫作的表現來檢驗。」改過頭的寫法是把假設寫成長篇論文——檔案要的是可檢驗的起點，不是學術論證。",
+      "en": "Reference analysis: “students are weak” is a label, not a cause; it points to no design decision to change and cannot be overturned by evidence. A sound rewrite: “In unprompted writing most students retreat to the past tense; I guess this is because all practice carried sentence frames and students never practised deciding the tense themselves; I need evidence from judgement tasks and free writing to test this.” The over-corrected version turns the hypothesis into a long essay — the file needs a testable starting point, not an academic argument."
+     }
+    },
+    {
+     "id": "m0-original-plan",
+     "type": "reflection",
+     "prompt": {
+      "zh": "提交原始教案：貼上既有教案文字，或依簡易表格逐項寫下。",
+      "en": "Submit your original lesson plan: paste an existing plan, or fill in the simple table item by item."
+     },
+     "hint": {
+      "zh": "教學主題、教學目標、教學內容、教學活動、教學順序、評量方式、成功標準、教學資源。可以寫「尚未規劃」或「不確定」；請保留您原本的設計習慣，先不要改寫。",
+      "en": "Topic, goals, content, activities, sequence, assessment, success criteria, resources. Writing not planned yet or unsure is allowed; keep your original design habits and do not rewrite it yet."
+     }
+    },
+    {
+     "id": "m0-dilemma",
+     "type": "multi",
+     "prompt": {
+      "zh": "在教授這個單元的過程中，您最希望解決什麼問題？（可複選）",
+      "en": "In teaching this unit, which problems do you most want to solve? (Choose any number)"
+     },
+     "options": [
+      {
+       "id": "understand-not-do",
+       "label": {
+        "zh": "學生上課聽得懂，回家卻不會。",
+        "en": "Students understand in class but cannot do it at home."
+       }
+      },
+      {
+       "id": "drill-not-apply",
+       "label": {
+        "zh": "學生會做練習題，卻無法實際應用。",
+        "en": "Students can do exercises but cannot apply them."
+       }
+      },
+      {
+       "id": "forget",
+       "label": {
+        "zh": "學生很快就忘記教過的內容。",
+        "en": "Students quickly forget what was taught."
+       }
+      },
+      {
+       "id": "motivation",
+       "label": {
+        "zh": "學生缺乏參與動機。",
+        "en": "Students lack motivation to take part."
+       }
+      },
+      {
+       "id": "unclear-outcome",
+       "label": {
+        "zh": "教學活動很多，但學習成果不明確。",
+        "en": "Many activities, but learning outcomes are unclear."
+       }
+      },
+      {
+       "id": "assess",
+       "label": {
+        "zh": "我不知道應該如何評量。",
+        "en": "I do not know how to assess."
+       }
+      },
+      {
+       "id": "sequence",
+       "label": {
+        "zh": "我不知道如何安排教學順序。",
+        "en": "I do not know how to sequence teaching."
+       }
+      },
+      {
+       "id": "goals",
+       "label": {
+        "zh": "我不知道如何設定學習目標。",
+        "en": "I do not know how to set learning goals."
+       }
+      },
+      {
+       "id": "judge",
+       "label": {
+        "zh": "我無法判斷學生是否真正理解。",
+        "en": "I cannot tell whether students truly understand."
+       }
+      },
+      {
+       "id": "other",
+       "label": {
+        "zh": "其他。",
+        "en": "Something else."
+       }
+      }
+     ]
+    },
+    {
+     "id": "s05-scene",
+     "type": "text",
+     "body": {
+      "zh": "示範情境：一位老師改造完教案後說「我覺得學生進步很多」，但被問「跟改造前比，證據在哪裡」，他翻不出原始教案，也想不起當初的假設。這一節要建立您的個人診斷檔案：原始教案快照、初始假設、個人學習目標，三件東西先存好，課程結束時才有辦法誠實對照「我到底改變了什麼」。這三個欄位是同一份診斷檔案的不同部分，請一次完成。\n\n本節時間分配（規劃值）：教學講解與專家拆解約佔四成，引導練習與您的個人實作約佔六成；您可以隨時停下，進度會保留。",
+      "en": "Illustrative scenario: after redesigning a plan, a teacher says “I feel students improved a lot”, but asked “compared with before, where is the evidence?”, the original plan cannot be found and the initial hypothesis is forgotten. This section builds your personal diagnostic file: a snapshot of the original plan, an initial hypothesis, and a personal learning goal. Store all three now, so at the end of the course you can honestly compare what actually changed. These three fields are parts of one diagnostic file; complete them together.\n\nTime split for this section (planned values): teaching and worked breakdown about 40%, guided practice and your own work about 60%. You may stop at any point; your progress is kept."
+     }
+    },
+    {
+     "id": "s05-core",
+     "type": "text",
+     "body": {
+      "zh": "診斷檔案的原理是「先留快照，再談改變」。人的記憶會自動美化過去：學完新方法後，我們容易以為自己本來就這樣想，或把原始教案改得比實際好。快照不覆蓋，就是把起點釘住，讓前後對照可信。平常做法失效，是邊學邊改、改完即丟，最後只剩感覺，沒有證據。\n\n初始假設要寫成可檢驗的形式：觀察到什麼現象、猜測原因是什麼、已有哪些證據、還缺什麼資訊。假設寫得越具體，後面越知道要蒐集什麼證據來推翻或支持它。邊界是：檔案是給您自己看的成長紀錄，不是交給別人評分的作業；寫得誠實比寫得漂亮重要，原始教案有缺口正是它存在的理由。",
+      "en": "The principle of the diagnostic file is “snapshot first, change second”. Memory beautifies the past: after learning a new method, we easily believe we always thought this way, or remember the original plan as better than it was. A snapshot that is never overwritten pins the starting point down and makes before-and-after comparison trustworthy. The usual approach fails by revising while learning and discarding as you go, leaving only feelings and no evidence.\n\nWrite the initial hypothesis in testable form: what phenomenon you observed, what cause you guess, what evidence you already have, and what information is still missing. The more specific the hypothesis, the clearer what evidence would support or overturn it. The boundary: this file is a growth record for yourself, not homework for someone else to grade. Honesty matters more than polish; gaps in the original plan are exactly why it exists."
+     }
+    },
+    {
+     "id": "s05-worked",
+     "type": "text",
+     "body": {
+      "zh": "專家帶著想：看一份診斷檔案，我先檢查三個起疑點。第一，原始教案是不是「整理過的版本」——句子太完整、目標太漂亮，多半已事後修飾。第二，假設是不是只有現象沒有原因，例如只寫「學生不會用」，沒寫猜測為什麼。第三，個人目標是不是只有教師端、沒有學生端與判斷方式。逐步改：教案照原樣貼上，哪怕只有條列；假設補上「我猜是因為練習全帶提示」；目標補齊「使學生能夠……，我將透過……判斷」。\n\n改過頭的反例是：把檔案寫成一份給長官看的報告，字字斟酌、只寫好話——那樣快照就失去診斷價值。檔案的第一讀者是未來的您自己。",
+      "en": "Thinking it through: with a diagnostic file, I check three suspicious points. First, is the original plan a “tidied version”? Overly complete sentences and a polished goal usually mean after-the-fact editing. Second, does the hypothesis state only a phenomenon without a cause — “students cannot use it” with no guess why? Third, does the personal goal name only the teacher side, with no student side or way of judging? Revise step by step: paste the plan as it was, even if only bullet points; add “I guess it is because all practice carried prompts” to the hypothesis; complete the goal with “so that students can…, and I will judge by…”. \n\nThe over-corrected counterexample is writing the file as a report for a supervisor, every word weighed and only good news included — the snapshot then loses its diagnostic value. The first reader of this file is your future self."
+     }
+    },
+    {
+     "id": "s05-pair",
+     "type": "compare",
+     "title": {
+      "zh": "診斷檔案，誠實版與美化版",
+      "en": "The diagnostic file: honest versus beautified"
+     },
+     "columns": [
+      {
+       "zh": "誠實快照",
+       "en": "Honest snapshot"
+      },
+      {
+       "zh": "事後美化",
+       "en": "Beautified afterwards"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "原始教案",
+        "en": "Original plan"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "照原樣保存，缺口看得見",
+          "en": "Kept as it was; gaps visible"
+         }
+        },
+        {
+         "text": {
+          "zh": "整理成漂亮版本再存",
+          "en": "Tidied into a polished version first"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "初始假設",
+        "en": "Initial hypothesis"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "現象、猜測原因、證據、缺口齊全",
+          "en": "Phenomenon, guessed cause, evidence, gaps"
+         }
+        },
+        {
+         "text": {
+          "zh": "只寫現象，或只寫結論",
+          "en": "Only the phenomenon, or only a conclusion"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "用途",
+        "en": "Use"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "課程結束時誠實對照改變",
+          "en": "Honest comparison of change at the end"
+         }
+        },
+        {
+         "text": {
+          "zh": "看起來完整，但無法對照",
+          "en": "Looks complete but cannot be compared"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "m0-hypothesis",
+     "type": "reflection",
+     "prompt": {
+      "zh": "建立初始教學假設：目前觀察到什麼現象？可能的原因是什麼？已有哪些證據？尚未掌握哪些資訊？希望改善什麼？",
+      "en": "Your initial teaching hypothesis: What do you observe? What might cause it? What evidence do you already have? What information is still missing? What do you hope to improve?"
+     },
+     "hint": {
+      "zh": "範例：選擇題正確率高但寫作很少用目標句型；可能缺乏獨立造句機會；已有段考成績與作文紀錄；尚不知學生是否知道何時該用；希望學生能自主選擇適當時態。",
+      "en": "Example: high multiple-choice accuracy but the target pattern rarely appears in writing; possibly too little independent sentence-making; exam scores and writing records exist; unclear whether students know when to use it; hoping students choose the tense themselves."
+     }
+    },
+    {
+     "id": "m0-personal-goal",
+     "type": "reflection",
+     "prompt": {
+      "zh": "建立個人學習目標，依句型完成：完成這門課後，我希望自己能夠＿＿，使我的學生能夠＿＿，而我將透過＿＿判斷是否有所改善。",
+      "en": "Your personal learning goal, completing the frame: After this course, I hope I can __, so that my students can __, and I will judge improvement through __."
+     },
+     "hint": {
+      "zh": "這個目標會在最後一個模組再次顯示。",
+      "en": "This goal will be shown again in the final module."
+     }
+    },
+    {
+     "id": "m0-report-preview",
+     "type": "text",
+     "body": {
+      "zh": "完成本模組後，系統會彙整您的個人診斷檔案：最初判斷、備課習慣、自評與情境判斷、改造專案、原始教案、教學困境、假設與個人目標，存在這台裝置並可下載。正式能力等級尚未評定。\n\n概念講解：診斷檔案的用途是「之後對照」，不是「現在定級」。它保存的是您的起點想法，讓課程結束時您能親眼看見自己哪裡變了、哪裡沒變。好例子：檔案裡最初判斷與備課習慣原封不動，結尾您自己寫下新的判斷，兩相對照，改變有憑有據。壞例子：中途回去把最初的回答改漂亮——檔案還在，對照的價值就沒了。示範拆解：下載保存前快速掃一遍，確認每一欄寫的是真實狀況而非應該的答案；正式能力等級尚未評定，所以檔案裡不會有等級，這是誠實標示，不是漏掉。",
+      "en": "When you finish this module, your personal diagnostic file is gathered for you: initial judgement, planning habits, self-ratings and scenario judgements, redesign project, original plan, dilemma, hypothesis, and personal goal, kept on this device and downloadable. No formal ability level has been assessed.\n\nConcept: the diagnostic file exists for later comparison, not for grading you now. It preserves your starting thinking so that at the end you can see with your own eyes what changed and what did not. Good example: your initial judgement and planning habits stay untouched, you write a new judgement at the end, and the change is documented. Poor example: going back midway to prettify your first answers — the file remains, but its comparative value is gone. Worked breakdown: before downloading, scan each field and confirm it holds your real situation, not the answer you think you should give; no formal ability level has been assessed, so none appears in the file — that is honest labelling, not an omission."
+     }
+    },
+    {
+     "id": "m0-snapshot-note",
+     "type": "text",
+     "body": {
+      "zh": "您在這一節保存的原始教案是起點快照：之後的模組會另外寫修訂版，不會覆蓋這份原始版本。第八模組會把兩者放在一起對照。\n\n概念講解：快照的意思是「凍結起點」。原始教案保存的是您學這門課之前的真實設計，之後每一版修訂另外寫，兩者並排才看得出設計思考的移動。好例子：M8 對照時，您能指出「原版目標欄寫的是進度，修訂版寫的是學生能做到的事」——改變具體、可指認。壞例子：直接在原檔上邊學邊改，改完只剩最新版，您再也說不清自己原本卡在哪裡。示範拆解：保存前確認這份教案是未經本課方法修飾的原貌，粗糙沒關係；粗糙正是它作為起點證據的價值。",
+      "en": "The original plan you save here is your starting snapshot: later modules write revisions separately and never overwrite it. Module 8 puts the two side by side.\n\nConcept: a snapshot freezes the starting point. Your original plan preserves your real design from before this course; each revision is written separately, and only side by side can you see your design thinking move. Good example: in M8 you can point and say “the original goal box held pacing; the revised one holds what students can do” — the change is concrete and identifiable. Poor example: editing the original file as you learn, leaving only the latest version and no way to say where you were stuck. Worked breakdown: before saving, confirm this plan is unpolished by this course's methods; roughness is fine — it is exactly what makes it evidence of your starting point."
+     }
+    },
+    {
+     "id": "fix30-rubric-m0",
+     "type": "compare",
+     "title": {
+      "zh": "本模組作品規準與範例對照（以下範例皆為示範，不是真實學員作品）",
+      "en": "Module work rubric and example contrast (all examples below are illustrative, not real learner work)"
+     },
+     "columns": [
+      {
+       "zh": "合格範例（示範）",
+       "en": "Meeting example (illustrative)"
+      },
+      {
+       "zh": "尚未合格範例（示範）",
+       "en": "Not-yet-meeting example (illustrative)"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "判斷有依據",
+        "en": "Judgement is grounded"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "示範：我原先以參與度判斷成功；看見兩週後獨立寫作的證據後，改以無提示表現判斷。",
+          "en": "Example: I first judged by engagement; after seeing unprompted writing two weeks later, I judge by independent performance."
+         }
+        },
+        {
+         "text": {
+          "zh": "示範：這堂課很熱鬧，所以應該有學會。",
+          "en": "Example: The lesson was lively, so they must have learned."
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "改造單元具體",
+        "en": "Redesign unit is concrete"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "示範：選定下個月要教的經驗分享單元，學生程度與可用時間都寫明。",
+          "en": "Example: A named upcoming unit, with learner level and available time stated."
+         }
+        },
+        {
+         "text": {
+          "zh": "示範：選一個有趣的單元，之後再想。",
+          "en": "Example: Pick an interesting unit and decide later."
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "起點可對照",
+        "en": "Starting point can be revisited"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "示範：原始教案與初始假設原封保存，M8 可逐項對照。",
+          "en": "Example: The original plan and initial hypothesis are kept unchanged for M8 comparison."
+         }
+        },
+        {
+         "text": {
+          "zh": "示範：只寫「希望變好」，沒有留下原始教案。",
+          "en": "Example: Only “hope to improve,” with no original plan kept."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

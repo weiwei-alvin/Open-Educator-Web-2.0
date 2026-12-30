@@ -1,0 +1,710 @@
+{
+  "id": "m4",
+  "steps": [
+    {
+      "id": "s45",
+      "title": {
+        "zh": "4.5 傳統測驗與表現評量",
+        "en": "4.5 Traditional Tests and Performance Assessment"
+      },
+      "minutes": 30,
+      "blocks": [
+        {
+          "id": "m4-obj-4-5",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：您能比較傳統測驗與表現評量的適用範圍，並依成果性質搭配兩者。\n\n本節約30分鐘（規劃值）：教學與拆解示範約占四成，引導練習與個人實作約占六成。",
+            "en": "Section goal: You can compare the scope of traditional tests and performance assessment and combine them according to the outcome.\n\nAbout 30 minutes (planned value): instruction and worked demonstration take about forty percent; guided practice and individual work take about sixty percent."
+          }
+        },
+        {
+          "id": "m4-s45-case",
+          "type": "text",
+          "body": {
+            "zh": "先走進這間教室：選擇題全對，訪談卻問不下去\n\n單元測驗的選擇題，學生幾乎全對，老師在檢討時說「這個文法大家都懂了」。下午的訪談練習卻出現另一幅畫面：對方說「I helped at a shelter last Sunday.」，學生愣住，下一句問不出來，或問出一句與剛才內容無關的背誦句。選擇題沒有騙人，它證明的是辨識；訪談也沒有騙人，它暴露的是產出。把兩者混成一個「懂了」，下一步教學就會對錯人下藥。這一節比較傳統測驗與表現評量的適用範圍，練習依成果性質搭配兩者並分開回報。",
+            "en": "Step into this classroom: multiple choice is perfect, but the interview cannot continue\n\nOn the unit test’s multiple-choice section students are almost all correct, and during review the teacher says, “Everyone understands this grammar now.” The afternoon interview practice shows another picture: the partner says “I helped at a shelter last Sunday,” the student freezes, and the next line either does not come or is a memorized sentence unrelated to what was just said. The multiple-choice items did not lie — they prove recognition. The interview did not lie either — it exposes production. Merging the two into one “they understand” aims the next lesson at the wrong problem. This section compares the proper ranges of traditional tests and performance assessment, and practices combining them by outcome type and reporting them separately."
+          }
+        },
+        {
+          "body": {
+            "zh": "4.5 傳統測驗與表現評量\n\n概念講解：選答題（Selected Response，如選擇、配對、是非）與表現評量（Performance Assessment，如訪談、寫作、實作、簡報）是兩種取證工具，各有長短。選答題能快速取樣許多辨識點，評閱快、覆蓋廣，適合定位迷思與檢查先備知識；但它只能看到學生在給定選項中的判斷，看不到學生自行組織與產出的能力。表現評量讓學生自行組合知識、做決定、產出成果，能支持運用與遷移的主張；代價是評閱成本高、取樣點少，且容易混入與目標無關的因素，如版面美感或打字速度。\n選工具的順序是：先界定要推論的能力，再選能讓那種能力現形的工具。辨識與廣度，用選答題；整合、判斷、產出與遷移，用表現評量。兩者混用時要分開回報，避免選答的高分遮蔽應用的困難，或表現的亮眼掩蓋基本辨識的缺口。",
+            "en": "4.5 Traditional Tests and Performance Assessment\n\nConcept: selected-response items (multiple choice, matching, true-false) and performance assessment (interviews, writing, practical work, presentations) are two evidence-gathering tools with different strengths. Selected response samples many points of recognition quickly, marks fast, and covers broadly, suiting misconception location and prerequisite checks; but it only shows judgment among given options, not the ability to organize and produce independently. Performance assessment lets students assemble knowledge, make decisions, and produce outcomes, supporting claims about use and transfer; its costs are heavier marking, fewer sampling points, and a tendency to mix in factors unrelated to the goal, such as layout aesthetics or typing speed.\nThe order for choosing tools is: first define the ability to be inferred, then choose the tool that lets that ability appear. For recognition and breadth, use selected response; for integration, judgment, production, and transfer, use performance assessment. When mixing the two, report them separately, so strong selected-response scores do not mask difficulty in application, and a dazzling performance does not hide gaps in basic recognition."
+          },
+          "id": "m4-pkg-4-5-task",
+          "type": "text"
+        },
+        {
+          "id": "m4-s45-core",
+          "type": "text",
+          "body": {
+            "zh": "好壞對照：弱的設計有兩種——全用選擇題，卻宣稱學生能在真實溝通中運用；或辦了熱鬧的表現任務，最後只評文法正確，浪費了任務能提供的證據。較好的設計先用選答題定位迷思，再用表現任務確認實際使用，兩份結果分開看、互相解釋。\n常見錯誤：把表現任務等同於有趣活動、把傳統測驗等同於落伍、把兩者分數直接平均。平均會把「辨識全對、應用困難」這種最有教學價值的落差抹掉。",
+            "en": "Strong vs. weak: weak designs come in two kinds — using only multiple choice while claiming students can use the language in real communication, or running a lively performance task and then marking only grammatical correctness, wasting the evidence the task could provide. A stronger design first locates misconceptions with selected response, then confirms actual use with a performance task, reading the two results separately so they explain each other.\nCommon mistakes: equating performance tasks with fun activities, traditional tests with being outdated, and averaging the two scores directly. Averaging erases exactly the gap with the most teaching value: perfect recognition alongside difficulty in application."
+          }
+        },
+        {
+          "body": {
+            "en": "Demonstration\n\nFive scenario-based sentence-choice items can locate misconceptions about time clues; then an unscripted interview checks actual use. Report the two separately, so that strong selected-response performance does not mask difficulty in application. Evidence E1 in the running case is just such a sentence-choice item: the partner says, \"I helped at a shelter last Sunday.\" For the next line, choose \"What did you do there?\" or \"Have you ever helped there?\" The former asks directly about that occasion's work; the latter asks about an experience the partner has already revealed. If a student can explain another reasonable intention, check it against the purpose of the conversation.\n\nUnpacking the demonstration: the design point of E1 is the contrast between options — both are grammatically possible, differing only in whether the time perspective fits the purpose of the conversation, so a wrong answer locates the misconception rather than merely registering an error. Yet however good E1 is, it supports only the recognition claim; the unscripted interview adds independent production and building on answers. Reported separately, the two pieces of evidence show whether a student \"recognizes but cannot use\" or \"uses but cannot explain,\" and the next teaching step differs completely. In the judgment below, first distinguish whether the inference is about recognition or production, then allocate tools and time.\n\nA warning about going too far\n\nIn the improved version the teacher can tell “recognizes but cannot produce” from “produces but cannot explain.” The overdone version cancels selected-response items entirely in pursuit of authenticity — the efficiency of locating misconceptions disappears, and the teacher must guess causes from interview errors.",
+            "zh": "示範\n\n五題情境選句可定位時間線索迷思，再用一段無稿訪談檢查實際使用。分開回報，避免選答表現佳遮蔽應用困難。貫穿案例的 E1 即是選句題：對方說 I helped at a shelter last Sunday. 下一句選 What did you do there? 或 Have you ever helped there? 前者直接追問該次工作，後者詢問對方已透露的經驗；若學生能說明其他合理用意，請核對對話目的。\n\n示範拆解：E1 的設計重點在選項的對比——兩個選項文法都成立，差別只在時間視角是否合乎對話目的，所以答錯能定位迷思，而不是只知道「錯了」。但 E1 再好，也只能支持辨識的主張；無稿訪談補上的是自行產出與承接。兩份證據分開回報時，教師能看出學生是「認得出但用不出」還是「用得出但說不清理由」，下一步教學完全不同。下面的判斷，請您先分清要推論的是辨識還是產出，再分配工具與時間。\n\n改過頭的反例提醒\n\n改完的好版本，老師能分清學生是「認得出但用不出」還是「用得出但說不清理由」。改過頭的反例，是為了追求真實而完全取消選答題——定位迷思的效率沒了，教師只能從訪談錯誤裡慢慢猜成因。"
+          },
+          "id": "m4-pkg-4-5-demo",
+          "type": "text"
+        },
+        {
+          "id": "m4-s45-compare",
+          "type": "compare",
+          "title": {
+            "zh": "正反例對照：辨識與產出分開看",
+            "en": "Contrast: recognition and production, reported separately"
+          },
+          "columns": [
+            {
+              "zh": "看似做到，其實還差一步",
+              "en": "Looks done, one step short"
+            },
+            {
+              "zh": "真正往前一步",
+              "en": "A real step further"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "回報",
+                "en": "Reporting"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "選擇題與訪談合成一個成績，選答佳遮蔽應用困難。",
+                    "en": "Multiple choice and interview merge into one mark; strong selection hides weak application."
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "分開回報：辨識穩定、產出待練，下一步只補追問產出。",
+                    "en": "Report separately: recognition is stable, production needs work, so the next step targets follow-up production only."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "選項設計",
+                "en": "Option design"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "選項文法對錯分明，答錯只知道錯了，不知道迷思在哪。",
+                    "en": "Options differ in obvious correctness; a wrong answer reveals nothing about the misconception."
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "兩選項文法都成立，差別在時間視角，答錯能定位迷思。",
+                    "en": "Both options are grammatical and differ in time perspective, so errors locate the misconception."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "hint": {
+            "en": "Please complete your answer first, then read the reference analysis below.",
+            "zh": "請先完成作答，再往下看參考解析。"
+          },
+          "id": "m4-pkg-4-5-judge",
+          "prompt": {
+            "en": "Judge independently first: you have only ten minutes to quickly gauge the whole class's recognition ability and each individual's follow-up questioning ability. How would you allocate the time? Write down your judgment and the clues behind it.",
+            "zh": "請先獨立判斷：只有十分鐘，要快速了解全班的辨識能力及個人追問能力。您會如何分配？請寫下您的判斷與線索。"
+          },
+          "type": "reflection"
+        },
+        {
+          "body": {
+            "en": "Reference analysis (complete the judgment above before reading)\n\nThree minutes for sentence choice, four minutes for pairs to take turns recording a short dialogue, and three minutes for individual supplementary answers. If there is not enough time to mark everything, note it as awaiting assessment; do not substitute group performance for individual evidence.\n\nBefore submitting, check: you have compared which abilities multiple-choice questions and performance tasks can measure, allowing a reasonable mix. Mark where in your work a peer can confirm this requirement, and fill any gaps with another concrete example.",
+            "zh": "參考解析（先完成上方判斷再讀）\n\n三分鐘選句、四分鐘兩人輪流錄製短對話、三分鐘個人補答。若來不及評完，註記待評，不以小組表現替代個人證據。"
+          },
+          "id": "m4-pkg-4-5-answer",
+          "type": "text"
+        },
+        {
+          "id": "m4-check-4-5",
+          "type": "choice",
+          "prompt": {
+            "zh": "成果是「學生能在真實溝通中運用現在完成式」，下列設計何者最合適？",
+            "en": "The outcome is using the present perfect in real communication. Which design fits best?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "只考選擇題",
+                "en": "Multiple choice only"
+              },
+              "feedback": {
+                "zh": "辨識不等於運用，證據不足。",
+                "en": "Recognition is not use; evidence is insufficient."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "選擇題檢核辨識，寫信任務證明運用",
+                "en": "Multiple choice for recognition plus a letter task for use"
+              },
+              "feedback": {
+                "zh": "正確。兩者互補，基礎與遷移都顧到。",
+                "en": "Correct. The two complement each other, covering foundations and transfer."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "只看出席與作業繳交",
+                "en": "Attendance and submission only"
+              },
+              "feedback": {
+                "zh": "這是間接證據，不能證明運用。",
+                "en": "That is indirect evidence and cannot prove use."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "讓學生自評是否會用",
+                "en": "Student self-rating of ability"
+              },
+              "feedback": {
+                "zh": "自評不能取代實際表現。",
+                "en": "Self-ratings cannot replace actual performance."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "依成果性質搭配測驗與表現評量。",
+            "en": "Match tests and performance assessment to the outcome."
+          },
+          "hint": {
+            "zh": "成果要求的是辨識還是運用？",
+            "en": "Does the outcome demand recognition or use?"
+          },
+          "explanation": {
+            "zh": "運用型成果需要表現任務證明遷移，測驗則有效率地守住辨識基礎。",
+            "en": "A use-oriented outcome needs a performance task to prove transfer, while tests efficiently secure recognition."
+          }
+        },
+        {
+          "id": "m4-task-4-5",
+          "type": "reflection",
+          "prompt": {
+            "zh": "請為您的成果各設計一項傳統測驗與一項表現評量，並說明各自證明什麼、不能證明什麼。",
+            "en": "Design one traditional test and one performance assessment for your outcome, stating what each proves and cannot prove."
+          },
+          "hint": {
+            "zh": "寫下每項證據的邊界，避免過度宣稱。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+            "en": "State each piece of evidence's limits to avoid overclaiming. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s46",
+      "title": {
+        "zh": "4.6 目標與評量配對",
+        "en": "4.6 Aligning Outcomes and Assessment"
+      },
+      "minutes": 25,
+      "blocks": [
+        {
+          "id": "m4-obj-4-6",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：您能逐項把評量對應到預期成果編號，找出無人檢核的成果與無目標的評量。\n\n本節約25分鐘（規劃值）：教學與拆解示範約占四成，引導練習與個人實作約占六成。",
+            "en": "Section goal: You can map each assessment to numbered intended outcomes and find unchecked outcomes and orphan assessments.\n\nAbout 25 minutes (planned value): instruction and worked demonstration take about forty percent; guided practice and individual work take about sixty percent."
+          }
+        },
+        {
+          "id": "m4-s46-case",
+          "type": "text",
+          "body": {
+            "zh": "先走進這間教室：評量排得很滿，有一項成果卻沒人檢核\n\n學期末老師整理評量紀錄：選擇題六次、填空四次、背誦兩次，表格填得滿滿的。對照成果表才發現，長期遷移目標——在未預演對話中獨立提問——一次都沒有被檢核過；反倒是詞形辨識被重複測了十次。評量不是太少，而是沒有逐項對準成果：有的成果無人檢核，有的評量找不到自己服務的目標。這一節練習把評量逐項配對到成果，找出盲區與無目標的評量，並檢查深度是否相符。",
+            "en": "Step into this classroom: assessment is plentiful, yet one outcome is never checked\n\nAt term’s end the teacher sorts the assessment records: six multiple-choice sets, four fill-in exercises, two recitations — the table is full. Comparing it with the outcomes list reveals that the long-term transfer goal — asking questions independently in an unrehearsed dialogue — was never checked once, while word-form recognition was measured ten times. Assessment is not scarce; it is simply not matched outcome by outcome: some outcomes have no check, and some assessments cannot name the goal they serve. This section practices matching each assessment to an outcome, finding blind spots and aimless assessments, and checking that depth aligns."
+          }
+        },
+        {
+          "body": {
+            "zh": "4.6 學習目標與評量方式配對\n\n概念講解（成果與評量對應 Assessment Mapping）：配對不是把成果編號寫在評量旁邊就完成，而是逐項核對三件事——動作、條件、品質。動作：評量要求學生做的事，是否與成果寫的動作相同？成果寫「運用」，評量只要求「辨認」，就是深度錯位。條件：提示量、資源、情境是否與成果宣稱的條件一致？成果說獨立完成，評量卻給完整句框，證據就被高估。品質：評量能否判斷做得好不好，而不只是有沒有做？\n配對表的做法：每項成果一列，寫下對應評量、取證時點與深度，再檢查兩種缺口——盲區（有成果、無證據）與孤兒評量（有評量、卻對不到任何成果，通常是評了沒教或沒寫的東西）。兩種缺口都要處理：盲區補證據，孤兒評量刪掉或補寫成果。",
+            "en": "4.6 Matching Learning Goals with Assessment Methods\n\nConcept (Assessment Mapping): matching is not finished by writing an outcome ID beside an assessment; it checks three things item by item — action, conditions, and quality. Action: is what the assessment requires students to do the same action the outcome states? If the outcome says \"use\" and the assessment only requires \"recognize,\" the depth is misaligned. Conditions: do prompting, resources, and situation match the conditions the outcome claims? If the outcome says independent work but the assessment supplies complete sentence frames, the evidence is overestimated. Quality: can the assessment judge how well it was done, not merely whether it was done?\nMaking a mapping table: one row per outcome, listing the matching assessment, timing, and depth, then check two kinds of gaps — blind spots (an outcome with no evidence) and orphan assessments (an assessment matching no outcome, usually assessing something untaught or unwritten). Both gaps need handling: add evidence for blind spots; delete orphan assessments or write the missing outcome."
+          },
+          "id": "m4-pkg-4-6-task",
+          "type": "text"
+        },
+        {
+          "id": "m4-s46-core",
+          "type": "text",
+          "body": {
+            "zh": "好壞對照：弱的配對只對主題——成果與評量都談同一個單元，就以為對齊了。較好的配對對動作與條件：例如成果是「設計實驗並控制變因」，評量就要學生真的設計並說明控制方法；只背出變因定義，深度明顯不足。\n常見錯誤：編號對上了就以為對齊、只檢查成果有沒有評量而不檢查評量有沒有成果、把提示量的差異忽略不計。請記住：同主題不等於同能力，證據不能互換。",
+            "en": "Strong vs. weak: weak matching matches only the topic — outcome and assessment both concern the same unit, so they are assumed aligned. Stronger matching matches action and conditions: if the outcome is \"design an experiment and control variables,\" the assessment must have students actually design one and explain their controls; reciting the definition of a variable is clearly insufficient in depth.\nCommon mistakes: assuming alignment once IDs match, checking only whether outcomes have assessments and not whether assessments have outcomes, and ignoring differences in prompting. Remember: same topic does not mean same ability, and evidence is not interchangeable."
+          }
+        },
+        {
+          "body": {
+            "en": "Demonstration\n\nK1, recognizing time clues, can be evidenced by sentence choice; the long-term transfer goal, interviewing independently, needs dialogue without sentence frames. Both concern tense, but the evidence is not interchangeable. The matching in the running case is: K1 with E1 in the first lesson (comparing two sentences with a spoken reason), S1 with E2 in the second lesson (asking a follow-up immediately after hearing one sentence, using the detail just heard), the long-term transfer goal with E3 in the third lesson (an individual unscripted interview), and the enduring understanding with E4 in the third lesson (a personal summary with reasons).\n\nUnpacking the demonstration: read each row for action, conditions, and quality. K1's action is recognizing, and E1 uses sentence choice plus a reason, so the depth matches; S1's action is forming a follow-up immediately after listening, and E2 requires using the detail just heard, so the conditions match; the transfer goal requires independence and no rehearsal, so E3 is individual and unscripted; the enduring understanding requires explaining a relationship, so E4 asks for a summary with reasons. The timing of the four rows also follows depth: recognition first, then skill, finally integration and explanation. Using an E1 score to claim transfer has been achieved is the classic depth misalignment — same topic, different ability.\n\nThinking with an expert: matching the full assessment table back to outcomes, row by row\n\nThe original version is an assessment list ordered by date, looking substantial. The clue that raises doubt appears when it is set against the outcomes list: the long-term transfer goal row is completely blank. The revision takes three steps: number the outcomes and write each one’s action and conditions; place every assessment beside the outcome it truly checks and verify depth — a recognition assessment cannot testify for transfer; then circle blank rows and aimless assessments and decide what to add or cut. In the improved version, action, conditions, and quality align in every row, and timing follows depth. The overdone version, chasing a symmetrical table, forces three assessments onto every outcome — the teacher cannot mark them all, students tire, and matching becomes form-filling. The purpose of matching is to see blind spots, not to fill the table.",
+            "zh": "示範\n\nK1 辨識時間線索可用選句取證；長期遷移目標 自主訪談需要無句框對話。兩者都談時態，但證據不能互換。貫穿案例的配對為：K1 對第一堂 E1（對照兩句及口頭理由），S1 對第二堂 E2（聽完一句立刻追問，要用到剛聽見的細節），長期遷移目標 對第三堂 E3（個別無稿訪談），核心理解 對第三堂 E4（個人摘要及理由）。\n\n示範拆解：逐列看動作、條件、品質。K1 的動作是辨認，E1 用選句加理由，深度相符；S1 的動作是聽後立即組成追問，E2 要求用到剛聽見的細節，條件相符；遷移目標要求獨立與未預演，E3 因此個別、無稿；核心理解要求說明關係，E4 因此要摘要加理由。四列的時點也依深度排列：先辨認、再技能、最後整合與解釋。若把 E1 的成績拿來宣稱遷移達成，就是典型的深度錯位——主題相同，能力不同。\n\n專家帶著想：把滿滿的評量表逐列對回成果\n\n問題原版是一張按日期排的評量清單，看起來很充實。起疑的線索，是對照成果表時，長期遷移目標那一列完全空白。逐步改分三步：先把成果編號，逐項寫出動作與條件；再把每份評量放到它真正檢核的成果旁邊，檢查深度——辨識的評量不能替遷移作證；最後圈出空白列與無目標的評量，決定補測或刪除。改完的好版本，每一列的動作、條件、品質都相符，時點也依深度排列。改過頭的反例，是為了讓表格對稱，每項成果都硬配三種評量——教師評不完，學生也疲乏，配對變成形式。配對的目的是看見盲區，不是把表格填滿。"
+          },
+          "id": "m4-pkg-4-6-demo",
+          "type": "text"
+        },
+        {
+          "id": "m4-s46-compare",
+          "type": "compare",
+          "title": {
+            "zh": "正反例對照：主題相同，深度不同",
+            "en": "Contrast: same topic, different depth"
+          },
+          "columns": [
+            {
+              "zh": "看似做到，其實還差一步",
+              "en": "Looks done, one step short"
+            },
+            {
+              "zh": "真正往前一步",
+              "en": "A real step further"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "配對",
+                "en": "Matching"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "成果要求溝通運用，評量全是選擇題，只因主題相同就宣稱對齊。",
+                    "en": "The outcome requires communicative use and every assessment is multiple choice, yet alignment is claimed because the topic matches."
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "辨識成果配選句取證，遷移目標配無句框對話，深度逐列相符。",
+                    "en": "The recognition outcome is evidenced by sentence choice and the transfer goal by unframed dialogue, depth matching row by row."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "盲區",
+                "en": "Blind spot"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "詞形測了十次，獨立提問一次都沒有，表格看起來卻很滿。",
+                    "en": "Word forms are tested ten times and independent questioning never, yet the table looks full."
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "逐成果編號對照，圈出無人檢核的成果與無目標的評量。",
+                    "en": "Number the outcomes, match each one, and circle unchecked outcomes and aimless assessments."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "hint": {
+            "en": "Please complete your answer first, then read the reference analysis below.",
+            "zh": "請先完成作答，再往下看參考解析。"
+          },
+          "id": "m4-pkg-4-6-judge",
+          "prompt": {
+            "en": "Judge independently first: the goal is \"cite two historical sources to compare their positions,\" and the assessment is \"list the two authors.\" What needs to be added? Write down your judgment and the clues behind it.",
+            "zh": "請先獨立判斷：目標為「引用兩則史料比較立場」，評量為「列出兩位作者」。應補什麼？請寫下您的判斷與線索。"
+          },
+          "type": "reflection"
+        },
+        {
+          "body": {
+            "en": "Reference analysis (complete the judgment above before reading)\n\nAsk students to point to two passages and explain the difference in position and the reasons for it. Merely increasing the number of authors still leaves out comparison and citation.\n\nBefore submitting, check: you have cited each M2 outcome ID in turn, matched it to evidence, and shown any goals not yet covered. Mark where in your work a peer can confirm this requirement, and fill any gaps with another concrete example.",
+            "zh": "參考解析（先完成上方判斷再讀）\n\n請學生指出兩處文字，解釋立場差異與理由。只增加作者數量，仍漏掉比較和引用。"
+          },
+          "id": "m4-pkg-4-6-answer",
+          "type": "text"
+        },
+        {
+          "id": "m4-check-4-6",
+          "type": "choice",
+          "prompt": {
+            "zh": "成果二要求在溝通中運用現在完成式，但評量全是選擇題，問題出在哪？",
+            "en": "Outcome two requires using the present perfect in communication, but assessment is all multiple choice. What is wrong?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "題目數量太少",
+                "en": "Too few items"
+              },
+              "feedback": {
+                "zh": "數量不是核心，深度才是。",
+                "en": "Quantity is not the core issue; depth is."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "評量深度與成果不對齊",
+                "en": "Assessment depth does not match the outcome"
+              },
+              "feedback": {
+                "zh": "正確。運用型成果需要表現型證據。",
+                "en": "Correct. A use outcome needs performance evidence."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "選擇題一律不能用",
+                "en": "Multiple choice must never be used"
+              },
+              "feedback": {
+                "zh": "選擇題能檢核辨識，只是不能證明運用。",
+                "en": "Multiple choice checks recognition; it just cannot prove use."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "成果編號寫錯了",
+                "en": "The outcome number is wrong"
+              },
+              "feedback": {
+                "zh": "編號不是問題所在。",
+                "en": "Numbering is not the problem."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "配對要同時對齊內容與深度。",
+            "en": "Alignment must match both content and depth."
+          },
+          "hint": {
+            "zh": "比較成果動詞與評量要求。",
+            "en": "Compare the outcome verb with the assessment demand."
+          },
+          "explanation": {
+            "zh": "成果要求運用，選擇題只到辨識，深度不對齊，需加入表現任務。",
+            "en": "The outcome demands use while multiple choice reaches only recognition; add a performance task."
+          }
+        },
+        {
+          "id": "m4-task-4-6",
+          "type": "reflection",
+          "prompt": {
+            "zh": "請把您的成果編號，逐項標明對應評量與深度，圈出盲區與無目標的評量。",
+            "en": "Number your outcomes, map each assessment and its depth, and circle blind spots and orphan assessments."
+          },
+          "hint": {
+            "zh": "用一張對照表呈現，破口會自己浮出來。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+            "en": "Use a mapping table; gaps will surface on their own. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s47",
+      "title": {
+        "zh": "4.7 多元證據與評量藍圖",
+        "en": "4.7 Multiple Evidence and the Assessment Blueprint"
+      },
+      "minutes": 25,
+      "blocks": [
+        {
+          "id": "m4-obj-4-7",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：您能整合多元證據，繪製涵蓋成果、形式、時機與權重的評量藍圖。\n\n概念講解（評量藍圖 Assessment Blueprint）：藍圖是把整個單元的取證安排寫成一張能改變教學的表。每一列寫清：成果編號、取證時點、證據形式、成功規準、未達標時的行動、以及再次取證的安排。少了「未達標行動」這一欄，藍圖就只是考試行事曆。\n多元證據的意思不是多考幾次同型題，而是用不同形式、不同時點、不同情境互相印證同一成果：選答題看辨識、表現任務看運用、觀察看過程、自陳看信心。當證據彼此一致，判斷更可信；當證據衝突，優先查看與目標最接近的表現，並查取證條件，而不是把分數平均掉。\n藍圖也要考慮負擔與權重：每項成果都配三種證據，教師評不完、學生也疲乏；權重應與判斷的後果相稱，期末單一測驗占全部成績，會讓前面的形成性證據失去意義。好的藍圖是覆蓋完整、負擔可行、每筆證據都有下一步。\n\n4.7 建立多元學習證據\n\n本節任務：請您交付評量藍圖，列出時點、證據、成功規準，以及未達標時的行動。\n\n本節約25分鐘（規劃值）：教學與拆解示範約占四成，引導練習與個人實作約占六成。",
+            "en": "Section goal: You can integrate multiple sources of evidence into an assessment blueprint covering outcomes, formats, timing, and weight.\n\nConcept (Assessment Blueprint): a blueprint writes the whole unit's evidence-gathering arrangement as a table that can change teaching. Each row states the outcome ID, timing, form of evidence, criteria for success, the action if the target is not met, and the arrangement for gathering evidence again. Without the \"action if not met\" column, a blueprint is only an exam calendar.\nMultiple evidence does not mean more tests of the same type; it means corroborating one outcome through different forms, timings, and situations: selected response for recognition, performance tasks for use, observation for process, self-report for confidence. When evidence agrees, judgment is more trustworthy; when evidence conflicts, look first at the performance closest to the goal and check the gathering conditions, rather than averaging scores away.\nA blueprint must also weigh burden and weight: three kinds of evidence for every outcome leaves teachers unable to finish marking and students exhausted; weight should match the consequences of the judgment, and a single final exam carrying all marks makes earlier formative evidence meaningless. A good blueprint covers completely, keeps burden feasible, and gives every piece of evidence a next step.\n\n4.7 Building Multiple Sources of Evidence of Learning\n\nYour task in this section: deliver an assessment blueprint listing timing, evidence, criteria for success, and the action to take when the target is not met.\n\nAbout 25 minutes (planned value): instruction and worked demonstration take about forty percent; guided practice and individual work take about sixty percent."
+          }
+        },
+        {
+          "id": "m4-s47-case",
+          "type": "text",
+          "body": {
+            "zh": "先走進這間教室：證據很多，下一步卻不知道教什麼\n\n單元結束，老師手上有選擇題成績、訪談錄音、摘要作業與自評表，資料夾厚厚一疊。開檢討會時同事問：「所以下一課要補什麼？」老師翻了翻資料，答不出來：辨識全對的學生追問不下去，追問切題的學生詞形出錯，兩種表現被平均成一個模糊的「大致達標」。證據蒐集了，卻沒有排成一張能改變教學的藍圖——哪項成果、何時取證、未達標時做什麼、何時再取證，全都沒有寫下來。這一節整合多元證據，繪製涵蓋成果、形式、時機與下一步行動的評量藍圖。",
+            "en": "Step into this classroom: evidence is plentiful, but the next lesson is unclear\n\nAt the end of the unit the teacher holds multiple-choice scores, interview recordings, summary homework, and self-rating forms — a thick folder. At the review meeting a colleague asks, “So what should the next lesson fix?” The teacher flips through the data and cannot answer: students with perfect recognition cannot follow up, students with apt follow-ups make word-form errors, and both patterns have been averaged into a vague “roughly met.” Evidence was collected but never arranged into a blueprint that can change teaching — which outcome, when to gather evidence, what to do when it falls short, and when to gather again are nowhere written down. This section integrates multiple evidence into an assessment blueprint covering outcomes, forms, timing, and next actions."
+          }
+        },
+        {
+          "id": "m4-s47-core",
+          "type": "text",
+          "body": {
+            "zh": "好壞對照：弱的藍圖是「每週小考、期末考占全部」，時點很多，證據卻只有一種形式，也沒有未達標行動。較好的藍圖逐成果安排診斷、形成、總結證據，標明哪種是直接證據、哪種只是輔助，並寫清未達標時做什麼、何時再取證。\n常見錯誤：未達標行動只寫「加強練習」、證據衝突時直接平均、為了多元而重複取證同一能力。寫行動時請寫到可執行：練什麼、怎麼練、何時複測、複測用新題還是舊題。",
+            "en": "Strong vs. weak: a weak blueprint is \"weekly quizzes, final exam carries everything\" — many timings, but only one form of evidence and no action if targets are missed. A stronger blueprint arranges diagnostic, formative, and summative evidence outcome by outcome, marks which is direct and which is only supporting, and states what happens if the target is not met and when evidence is gathered again.\nCommon mistakes: writing only \"more practice\" as the action, averaging directly when evidence conflicts, and gathering the same ability repeatedly in the name of variety. Write actions so they can be carried out: practice what, how, when to retest, and whether the retest uses new or old items."
+          }
+        },
+        {
+          "body": {
+            "en": "Demonstration\n\nWhen recognition is all correct but the student cannot ask follow-up questions, first practise understanding the answer and generating a follow-up, and keep a new item for retesting. If the follow-up is on topic but the word form is wrong, practise word forms instead. The blueprint in the running case writes its next steps this way: for K1, students who look only at time adverbials review the context again; for S1, students whose follow-up goes off topic first paraphrase, then ask again; for the long-term transfer goal, keep the items not yet met and retest with a different partner; for the enduring understanding, when the reason is unclear, compare with another context.\n\nUnpacking the demonstration: two kinds of performance lead to completely different next steps — perfect recognition with no follow-up ability means the gap is in listening and production, where grammar-choice practice cannot help; on-topic follow-ups with wrong word forms mean the gap is in form, where dialogue-strategy practice cannot help either. This is the value of a blueprint: evidence gathered separately and actions written separately, so remediation fits the actual gap. Retesting should use new items or a new partner, or it measures only memory of the previous answer; items not yet met should stay on record so progress remains visible. In the judgment below, first distinguish unstable performance from ability not yet established; their next steps differ.\n\nThinking with an expert: turning the thick folder into a blueprint\n\nThe original version is a folder stacked by date; all the evidence is there, yet it cannot answer what comes next. The clue that raises doubt is the unanswered review-meeting question: “What should the next lesson fix?” The revision takes three steps: lay evidence out outcome by outcome, marking which is direct and which only supporting; write a shortfall action for each row in executable terms — what to practice, how, when to retest, and whether retest items are new; then check the load and cut arrangements that re-measure the same ability. In the improved version, two student patterns lead to entirely different next steps, and remediation hits the right target. The overdone version equips every outcome with three evidence types gathered weekly — the blueprint looks complete, but the teacher cannot mark it all and evidence quality falls. A blueprint is judged by complete coverage, feasible load, and a next step for every piece of evidence.",
+            "zh": "示範\n\n辨識全對但無法追問時，先練聽懂回答與產生追問，保留新題複測。若追問切題但詞形有誤，改練詞形。貫穿案例的藍圖即按此寫下一步：K1 只看時間副詞者重看上下文；S1 追問偏題者先轉述再重問；長期遷移目標 保留未達項目，另換搭檔複測；核心理解 理由不清時對照另一語境。\n\n示範拆解：兩種學生表現導向完全不同的下一步——辨識全對卻無法追問，缺口在聽懂與產出，練文法選題幫不上忙；追問切題但詞形有誤，缺口在形式，練對話策略同樣幫不上忙。這正是藍圖的價值：證據分開取、行動分開寫，補救才能對症。複測時要用新題或新搭檔，否則測到的只是記住上次答案；未達項目要保留紀錄，讓進步看得見。下面的判斷，請您先分清表現不穩定與能力未建立，兩者的下一步不同。\n\n專家帶著想：把厚資料夾改成一張藍圖\n\n問題原版是按日期堆疊的資料夾，證據都在，卻回答不了下一步。起疑的線索，是檢討會上那句「下一課要補什麼」無人能答。逐步改分三步：先逐成果排開證據，標明哪種是直接證據、哪種只是輔助；再為每一列寫未達標行動，寫到可執行——練什麼、怎麼練、何時複測、複測用新題還是舊題；最後檢查負擔，刪掉重複取證同一能力的安排。改完的好版本，兩種學生表現導向完全不同的下一步，補救能對症。改過頭的反例，是每項成果都配齊三種證據、每週都取證——藍圖看起來完整，教師卻評不完，證據品質反而下降。藍圖的標準是覆蓋完整、負擔可行、每筆證據都有下一步。"
+          },
+          "id": "m4-pkg-4-7-demo",
+          "type": "text"
+        },
+        {
+          "id": "m4-s47-compare",
+          "type": "compare",
+          "title": {
+            "zh": "正反例對照：考試行事曆與評量藍圖",
+            "en": "Contrast: exam calendar versus assessment blueprint"
+          },
+          "columns": [
+            {
+              "zh": "看似做到，其實還差一步",
+              "en": "Looks done, one step short"
+            },
+            {
+              "zh": "真正往前一步",
+              "en": "A real step further"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "內容",
+                "en": "Content"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "「每週小考、期末考占全部。」時點很多，證據只有一種形式。",
+                    "en": "“Weekly quizzes; the final counts for everything.” Many time points, one evidence form."
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "逐成果安排診斷、形成、總結證據，寫清未達標行動與再取證時點。",
+                    "en": "Diagnostic, formative, and summative evidence per outcome, with shortfall actions and re-gathering times stated."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "衝突處理",
+                "en": "Conflicting evidence"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "辨識全對但無法追問，平均成「大致達標」就結案。",
+                    "en": "Perfect recognition but no follow-up is averaged into “roughly met” and closed."
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "分開判讀：先練聽懂與追問，換新題複測，保留兩次紀錄。",
+                    "en": "Judge separately: practice listening and follow-ups first, retest with new items, keep both records."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "hint": {
+            "en": "Please complete your answer first, then read the reference analysis below.",
+            "zh": "請先完成作答，再往下看參考解析。"
+          },
+          "id": "m4-pkg-4-7-judge",
+          "prompt": {
+            "en": "Judge independently first: a student succeeds with a follow-up question the first time, then fails the second time when the topic changes. Can you declare that transfer has occurred? Write down your judgment and the clues behind it.",
+            "zh": "請先獨立判斷：學生第一次追問成功，第二次換了話題就失敗。可以宣布已遷移嗎？請寫下您的判斷與線索。"
+          },
+          "type": "reflection"
+        },
+        {
+          "body": {
+            "en": "Reference analysis (complete the judgment above before reading)\n\nRecord the performance as unstable for now. Control the vocabulary difficulty, sample again with a third topic, and keep both records.\n\nBefore submitting, check: you have delivered an assessment blueprint listing timing, evidence, criteria for success, and the action to take when the target is not met. Mark where in your work a peer can confirm this requirement, and fill any gaps with another concrete example.",
+            "zh": "參考解析（先完成上方判斷再讀）\n\n暫記表現不穩定。控制詞彙難度、換第三個話題再取樣，並保留兩次紀錄。"
+          },
+          "id": "m4-pkg-4-7-answer",
+          "type": "text"
+        },
+        {
+          "id": "m4-check-4-7",
+          "type": "choice",
+          "prompt": {
+            "zh": "下列何者最符合多元證據的藍圖精神？",
+            "en": "Which best reflects a multiple-evidence blueprint?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "期末考占全部成績",
+                "en": "The final exam carries all marks"
+              },
+              "feedback": {
+                "zh": "單次表現決定一切，缺乏交叉印證。",
+                "en": "One performance deciding everything lacks corroboration."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "測驗、表現任務與觀察共同檢核同一成果",
+                "en": "Tests, performance tasks, and observation jointly check one outcome"
+              },
+              "feedback": {
+                "zh": "正確。多角度證據互相印證。",
+                "en": "Correct. Evidence from several angles corroborates."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "每週考一次同樣的選擇題",
+                "en": "The same multiple-choice quiz weekly"
+              },
+              "feedback": {
+                "zh": "形式單一，深度沒有增加。",
+                "en": "One format repeated adds no depth."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "只用學生自評結算",
+                "en": "Settling grades by self-ratings only"
+              },
+              "feedback": {
+                "zh": "自評是間接證據，不能單獨結算。",
+                "en": "Self-ratings are indirect and cannot settle grades alone."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "多元證據重在交叉印證。",
+            "en": "Multiple evidence is about corroboration."
+          },
+          "hint": {
+            "zh": "哪個選項從不同角度指向同一結論？",
+            "en": "Which option points to one conclusion from different angles?"
+          },
+          "explanation": {
+            "zh": "測驗、任務與觀察形式不同、角度互補，共同支持判斷最穩固。",
+            "en": "Tests, tasks, and observation differ in format and complement each other, supporting the soundest judgement."
+          }
+        },
+        {
+          "id": "m4-output",
+          "type": "reflection",
+          "prompt": {
+            "zh": "拿上一模組的成果表，逐項配對證據：每項成果寫下診斷、形成、總結各一種證據，標明哪一種是直接證據、哪一種只是輔助，並註明段考形式帶來的限制。這是期末任務「形成性評量」的對照基礎，存在這台裝置。請繪製您的評量藍圖：逐成果列出證據、形式、時機與權重，並檢查是否有成果被遺漏或過度檢核。",
+            "en": "Take your results table and match evidence item by item: for each result, write one diagnostic, one formative and one summative evidence, mark which is direct and which only supports, and note limits from exam formats. This is the matching base for the final task piece “formative assessment”, kept on this device. Draft your assessment blueprint: for each outcome list evidence, format, timing, and weight, and check for missing or over-tested outcomes."
+          },
+          "hint": {
+            "zh": "配不出直接證據的成果，先檢查成果是不是寫得太含糊。 先填成果欄，再填證據欄，最後分配權重。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+            "en": "If a result has no direct evidence, first check whether the result itself is too vague. Fill outcomes first, then evidence, then weights. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+          }
+        },
+        {
+          "id": "fix30-rubric-m4",
+          "type": "compare",
+          "title": {
+            "zh": "本模組作品規準與範例對照（以下範例皆為示範，不是真實學員作品）",
+            "en": "Module work rubric and example contrast (all examples below are illustrative, not real learner work)"
+          },
+          "columns": [
+            {
+              "zh": "合格範例（示範）",
+              "en": "Meeting example (illustrative)"
+            },
+            {
+              "zh": "尚未合格範例（示範）",
+              "en": "Not-yet-meeting example (illustrative)"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "證據對應成果",
+                "en": "Evidence matches outcomes"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "示範：自主訪談的成果，用無稿訪談取證，不用選句題代替。",
+                    "en": "Example: Independent interviewing is evidenced by an unscripted interview, not a sentence-choice item."
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "示範：成果是訪談，評量只考單字拼寫。",
+                    "en": "Example: The outcome is interviewing; the test only checks spelling."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "直接與間接分清",
+                "en": "Direct and indirect evidence distinguished"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "示範：錄音是直接證據，自評信心是間接資料，兩者矛盾時補查錄音。",
+                    "en": "Example: The recording is direct evidence; self-rated confidence is indirect; contradictions trigger a recording check."
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "示範：學生說很有信心，所以追問品質很好。",
+                    "en": "Example: Students feel confident, so follow-up quality is good."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "充分性有交代",
+                "en": "Sufficiency is addressed"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "示範：同一目標有兩種證據，未覆蓋的目標明標待補。",
+                    "en": "Example: Two forms of evidence per goal; uncovered goals are marked as still to be supplied."
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "示範：一題選擇題證明全部目標達成。",
+                    "en": "Example: One multiple-choice item proves every goal."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

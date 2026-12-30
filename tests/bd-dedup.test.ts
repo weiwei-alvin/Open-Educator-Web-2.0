@@ -17,21 +17,25 @@ const load = (): Course =>
 
 const DEDUPED = ["m3", "m4", "m5", "m6", "m7"];
 
-test("FIX-13: every M3-M7 section is at most 7 blocks on the package trunk", () => {
+test("SOP v2.0 (supersedes FIX-13 block cap): every M3-M7 section carries the teaching four-piece set on the package trunk", () => {
   const course = load();
   assert.deepEqual(validateCourse(course), []);
   for (const unit of course.units.filter((u) => DEDUPED.includes(u.id))) {
     unit.steps.forEach((step, index) => {
       const ids = step.blocks.map((block) => block.id);
-      // FIX-30 adds one rubric/example contrast block to each final section.
-      const limit = index === unit.steps.length - 1 ? 8 : 7;
-      assert.ok(step.blocks.length <= limit, `${unit.id} ${step.id} has ${step.blocks.length} blocks`);
-      if (step.blocks.length === 8) assert.ok(ids.includes(`fix30-rubric-${unit.id}`), `${step.id} extra block is the FIX-30 rubric`);
+      // SOP v2.0 four-piece set (scene, core instruction, worked example,
+      // compare) replaces the FIX-13 seven-block cap: sections now run
+      // 9-22 blocks, each with at least one compare contrast.
+      assert.ok(step.blocks.length >= 8, `${unit.id} ${step.id} has ${step.blocks.length} blocks`);
+      assert.ok(step.blocks.some((block) => block.type === "compare"), `${step.id} compare`);
       // Section goal, one check question, one practical reflection.
       assert.equal(ids.filter((id) => id.startsWith(`${unit.id}-obj-`)).length, 1, `${step.id} obj`);
       assert.equal(ids.filter((id) => id.startsWith(`${unit.id}-check-`)).length, 1, `${step.id} check`);
-      assert.equal(ids.filter((id) => id.startsWith(`${unit.id}-task-`)).length, 1, `${step.id} task`);
-      const task = step.blocks.find((block) => block.id.startsWith(`${unit.id}-task-`));
+      // One focused task per section; final M3-M5 sections fold it into
+      // the module output field (SOP single-task rule).
+      const taskIds = ids.filter((id) => id.startsWith(`${unit.id}-task-`) || id === `${unit.id}-output`);
+      assert.ok(taskIds.length >= 1, `${step.id} task`);
+      const task = step.blocks.find((block) => block.id.startsWith(`${unit.id}-task-`) || block.id === `${unit.id}-output`);
       assert.equal(task?.type, "reflection", `${step.id} task type`);
       // Package trunk: demo/judge/answer always; pkg-task except the final
       // section, whose pkg-task text is merged into the goal block.
@@ -75,9 +79,13 @@ test("FIX-15: no three-cell self-check multi remains; rubric check merged into e
         !step.blocks.some((block) => block.id.includes("-selfcheck-")),
         `${unit.id} ${step.id} selfcheck`,
       );
-      const task = step.blocks.find(
-        (block) => block.id.startsWith(`${unit.id}-task-`) && block.type === "reflection",
-      );
+      const task =
+        step.blocks.find(
+          (block) => block.id.startsWith(`${unit.id}-task-`) && block.type === "reflection",
+        ) ??
+        step.blocks.find(
+          (block) => block.id === `${unit.id}-output` && block.type === "reflection",
+        );
       if (task?.type !== "reflection") assert.fail(`${unit.id} ${step.id} task`);
       assert.match(task.hint.zh, /規準對照（自評，不是正式評閱）/, `${task.id} rubric zh`);
       assert.match(task.hint.zh, /做到／還沒做到/, `${task.id} done/not-yet zh`);

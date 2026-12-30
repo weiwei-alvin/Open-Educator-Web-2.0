@@ -160,6 +160,110 @@
      ]
     },
     {
+     "id": "s14-scene",
+     "type": "text",
+     "body": {
+      "zh": "示範情境：白板上三階段——成果、證據、活動。學生問為什麼證據在活動前面：先知道要證明什麼，才知道活動練什麼。用貫穿案例乙檢驗：選擇題 24/28 答對、自由寫作 9/28 位嘗試使用超過一次、嘗試使用的 32% 用對，各屬哪一層證據？\n\n本節時間分配（規劃值）：教學講解與專家拆解約佔四成，引導練習與您的個人實作約佔六成；您可以隨時停下，進度會保留。",
+      "en": "Illustrative scenario: the board shows three stages — outcomes, evidence, activities. A student asks why evidence comes before activities: knowing what must be proven tells you what activities must practise; planning activities first forces evidence to fit them. Test with running Case B: 24/28 correct on multiple choice, 9/28 trying the form more than once in free writing, 32% of attempts correct — which evidence layer does each number belong to?\n\nTime split for this section (planned values): teaching and worked breakdown about 40%, guided practice and your own work about 60%. You may stop at any point; your progress is kept."
+     }
+    },
+    {
+     "id": "s14-core",
+     "type": "text",
+     "body": {
+      "zh": "三階段各回答一問：學生最後要做到什麼、什麼表現足以證明、安排什麼經驗走到那裡。跳過第二階段直接排活動，目標與活動之間就沒有橋。原理是：證據是目標與活動之間的翻譯器——目標太抽象時逼它具體化，活動太發散時把它拉回來。邊界是：這是思考順序，不是施工順序；來回修正正常，僵硬填表反而失去校準價值。",
+      "en": "Each stage answers one question. Stage one: what will students finally do, spanning knowledge, understanding and transfer? Stage two: what performance would prove it? Stage three: what experiences help students get there? The usual failure skips stage two and goes straight to activities, leaving no bridge between activities and goals. The principle: evidence translates between goals and activities — forcing abstract goals concrete and pulling scattered activities back. The boundary: the stages are an order of thought, not of construction; moving back and forth is normal, and rigid form-filling loses the calibration value."
+     }
+    },
+    {
+     "id": "s14-worked",
+     "type": "text",
+     "body": {
+      "zh": "專家帶著想：用貫穿案例乙走一遍。第一階段終點是「分享人生經驗並回答追問」。第二階段證據分層看：選擇題 24/28 答對，證明有提示時認得形式；自由寫作 9/28 位嘗試使用超過一次、嘗試使用的 32% 用對，顯示無提示時多數人不敢用、用不好——卡點不在知識，在獨立選用。第三階段因此不該再加選擇題，而要安排判斷練習與逐步撤除提示的訪談。改過頭的反例是只看 32% 就全部重教——知識層其實站穩了，缺的是遷移層練習。",
+      "en": "Thinking it through with running Case B: stage one's end point is “share life experiences and answer follow-ups”. Stage two evidence is layered: 24/28 correct on multiple choice proves recognition with prompts; 9/28 trying the form more than once in free writing, with 32% of attempts correct, shows most students still hesitate or err without prompts. The clue is the gap: the blockage is not knowledge but independent selection. Stage three should add judgement practice and interviews with fading prompts, not more multiple choice. The over-corrected counterexample reteaches everything based on 32% alone — the knowledge layer is secure; transfer practice is what is missing."
+     }
+    },
+    {
+     "id": "s14-pair",
+     "type": "compare",
+     "title": {
+      "zh": "三階段各回答什麼問題",
+      "en": "What question each stage answers"
+     },
+     "columns": [
+      {
+       "zh": "回答的問題",
+       "en": "Question answered"
+      },
+      {
+       "zh": "常見跳過的後果",
+       "en": "Cost of skipping it"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "第一階段：成果",
+        "en": "Stage one: outcomes"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "學生最後要做到什麼",
+          "en": "What students will finally do"
+         }
+        },
+        {
+         "text": {
+          "zh": "活動沒有方向，教到哪算哪",
+          "en": "Activities directionless; wherever we get to"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "第二階段：證據",
+        "en": "Stage two: evidence"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "什麼表現足以證明",
+          "en": "What performance would prove it"
+         }
+        },
+        {
+         "text": {
+          "zh": "測的不是教的，落差太晚爆開",
+          "en": "Testing what was not taught; gap surfaces late"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "第三階段：活動",
+        "en": "Stage three: activities"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "安排什麼經驗走到終點",
+          "en": "What experiences lead to the end"
+         }
+        },
+        {
+         "text": {
+          "zh": "有目標沒路徑，學生自己摸索",
+          "en": "A goal with no path; students left to grope"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
      "id": "m1-stage1-example",
      "type": "compare",
      "title": {
@@ -1017,6 +1121,26 @@
      "explanation": {
       "zh": "辨識句型無法單獨支持自主訪談的推論，需要補一項無提示的表現任務。",
       "en": "Recognising forms cannot alone support a claim of independent interviewing; an unprompted performance task is needed."
+     }
+    },
+    {
+     "id": "s14-judge",
+     "type": "reflection",
+     "prompt": {
+      "zh": "幫別人修半成品：目標「分析史料」，活動影片與討論，評量年份選擇題。指出跳過哪一階段，先補什麼。",
+      "en": "Help repair someone else's draft: a plan's goal says “students can analyse historical sources”, activities are a video and discussion, and assessment is multiple choice on years. Name the skipped stage and suggest what to add first."
+     },
+     "hint": {
+      "zh": "先寫您自己的判斷，寫完才會打開參考解析。兩三句即可。",
+      "en": "Write your own judgement first; the reference analysis opens only after you write. Two or three sentences are enough."
+     }
+    },
+    {
+     "id": "s14-answer",
+     "type": "text",
+     "body": {
+      "zh": "參考解析：跳過證據階段——評量遷就方便變成年份記憶題，活動無從校準。先補證據：用兩則未見過的史料寫出作者立場與判斷依據，活動再回頭安排。改過頭是把目標改成「記住重要年份」——終點遷就工具，方向反了。",
+      "en": "Reference analysis: stage two, evidence, was skipped — without asking what performance proves source analysis, assessment settles for year-recall items and activities cannot be calibrated. Add evidence first: write the author's stance and judgement basis from two unseen sources, then arrange activities. The over-corrected fix changes the goal to remembering years to fit the test — the end point serving the tool, which reverses the direction."
      }
     },
     {

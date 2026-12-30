@@ -26,8 +26,16 @@
      "id": "m8-obj-8-1",
      "type": "text",
      "body": {
-      "zh": "本節目標：完成本節後，您能把實踐計畫收斂為一個可檢驗的改變與明確假設。",
-      "en": "Section goal: By the end, you can narrow a practice plan to one testable change with a clear hypothesis."
+      "zh": "本節目標：完成本節後，您能把實踐計畫收斂為一個可檢驗的改變與明確假設。\n\n本節建議時間 25 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
+      "en": "Section goal: By the end, you can narrow a practice plan to one testable change with a clear hypothesis.\n\nSuggested time for this section: 25 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
+     }
+    },
+    {
+     "id": "s81-scene",
+     "type": "text",
+     "body": {
+      "zh": "先走進這間教室：試教前一晚，陳老師列了長長的改進清單：換教材、改分組、加句型卡、調整評量、延長練習時間。她覺得每一項都有道理，全部一起上。試教那天課堂確實熱鬧，學生作品也比上次好一些。她開心地想記錄成功經驗，卻寫不下去：到底是哪一項起作用？下次該保留什麼、拿掉什麼？如果下次作品變差，又該怪哪一項？清單越長，她越發現自己什麼都沒學到——改變太多，證據就失去指向，熱鬧過後只剩印象。",
+      "en": "Step into this classroom: the night before trial teaching, Teacher Chen lists her improvements: new materials, regrouping, sentence cards, adjusted assessment, longer practice. Each seems sensible, so all go in together. Trial day is lively and student work is somewhat better. She happily starts recording the success, then stalls: which change did the work? What should stay or go next time? If work worsens next round, which item is to blame? The longer the list, the more she realises she learned nothing; with too many changes, evidence loses its direction and only impressions remain after the liveliness."
      }
     },
     {
@@ -42,17 +50,100 @@
      "id": "m8-concept-8-1",
      "type": "text",
      "body": {
-      "zh": "實踐改進若同時改變教材、分組、評量與時間，結果好壞都無法歸因。只改一件事能讓教師判斷改變是否有效，也降低學生適應新做法的負荷。計畫要寫明改變內容、預期影響、觀察方式與停止或調整的條件。\n\n概念講解：只改一件事，改的是一個設計變量；為了觀察而加的紀錄方式不算第二個改變。計畫請寫成一句可檢驗的假設：若我只改變這一件事，預期哪一項證據會如何變化，我用什麼方式觀察，看到什麼就停止或調整。假設先寫下來，試教後才不會用結果倒推理由，什麼結果都能自圓其說。",
-      "en": "Changing materials, grouping, assessment, and timing at once makes results impossible to attribute. Changing one thing lets teachers judge effectiveness and reduces learner adaptation load. State the change, expected effect, observation method, and conditions for stopping or adjusting.\n\nConcept in depth: changing one thing means changing one design variable; adding a recording method in order to observe does not count as a second change. Write the plan as one testable hypothesis: if I change only this, which evidence do I expect to change and how, how will I observe it, and what will make me stop or adjust. Writing the hypothesis first prevents reasoning backward from the result afterward, where any outcome can be rationalised."
+      "zh": "實踐改進若同時改變教材、分組、評量與時間，結果好壞都無法歸因。只改一件事能讓教師判斷改變是否有效，也降低學生適應新做法的負荷。計畫要寫明改變內容、預期影響、觀察方式與停止或調整的條件。\n\n概念講解：只改一件事，改的是一個設計變量；為了觀察而加的紀錄方式不算第二個改變。計畫請寫成一句可檢驗的假設：若我只改變這一件事，預期哪一項證據會如何變化，我用什麼方式觀察，看到什麼就停止或調整。假設先寫下來，試教後才不會用結果倒推理由，什麼結果都能自圓其說。\n\n只改一件事的原理，是把試教當成一次小型檢驗：改變一個設計變量，其他條件盡量維持，結果的變化才有歸因的可能。假設要事先寫下，包含預期哪項證據如何變、怎麼觀察、看到什麼就調整或停止；先寫假設，事後才不會用結果倒推理由。邊界有兩邊：改變太小、太無關緊要，檢驗不出有價值的結論；改變牽動太多環節，又回到無法歸因。好的那一件事，通常正是您最不確定、又最影響目標表現的那一環。紀錄方式本身不算第二個改變，但紀錄負荷要控制，免得觀察擠掉教學。",
+      "en": "Changing materials, grouping, assessment, and timing at once makes results impossible to attribute. Changing one thing lets teachers judge effectiveness and reduces learner adaptation load. State the change, expected effect, observation method, and conditions for stopping or adjusting.\n\nConcept in depth: changing one thing means changing one design variable; adding a recording method in order to observe does not count as a second change. Write the plan as one testable hypothesis: if I change only this, which evidence do I expect to change and how, how will I observe it, and what will make me stop or adjust. Writing the hypothesis first prevents reasoning backward from the result afterward, where any outcome can be rationalised.\n\nThe principle of changing one thing is treating trial teaching as a small test: vary one design variable, hold other conditions steady, and changes in results become attributable. Write the hypothesis beforehand, including which evidence should move, how you will observe, and what triggers adjustment or stopping; a prior hypothesis stops you reasoning backwards from results. Both boundaries matter: a change too small or irrelevant tests nothing worthwhile, while one touching too many links returns to no attribution. The right one thing is usually the link you are least sure about that most affects the target performance. Recording itself is not a second change, but keep its load controlled so observation does not crowd out teaching."
      }
     },
     {
      "id": "m8-example-8-1",
      "type": "text",
      "body": {
-      "zh": "示範與常見錯誤：正例：本週只加入證據連結句型，其他流程維持不變，並觀察主張品質。常見錯誤：同時換教材、改分組、加測驗，最後不知道哪一項造成進步。對比可見，正例能形成可學習的結論，錯誤做法只留下模糊印象。\n\n好壞對照拆解：正例好在不變項清楚——只加入證據連結句型，教材、分組與流程維持不變，主張品質若變好，句型就是最可能的功臣；若沒變好，也能排除句型這一項。常見錯誤同時換教材、改分組、加測驗，三個變量一起動，結果無論好壞都無法歸因，下一輪不知道保留什麼。\n\n示範拆解：寫計畫時依序四步——先列不變項，再寫唯一改變，接著寫預期證據，最後寫調整條件。四步寫完，計畫才算可檢驗。",
-      "en": "Worked example and common errors: Positive example: add only an evidence-linking sentence frame this week and observe claim quality. Common error: changing materials, grouping, and tests together, leaving the cause of improvement unknown. One change yields learnable conclusions.\n\nGood versus weak, broken down: the good example keeps its constants clear — only an evidence-linking sentence frame is added, while materials, grouping, and flow stay the same, so if claim quality improves, the frame is the likeliest cause, and if it does not, the frame can be ruled out. The common error changes materials, grouping, and testing at once; with three variables moving together, no result can be attributed, and the next round cannot tell what to keep.\n\nDemonstration breakdown: write the plan in four steps — list what stays constant, state the single change, state the expected evidence, then state the adjustment condition. Only then is the plan testable."
+      "zh": "示範與常見錯誤：正例：本週只加入證據連結句型，其他流程維持不變，並觀察主張品質。常見錯誤：同時換教材、改分組、加測驗，最後不知道哪一項造成進步。對比可見，正例能形成可學習的結論，錯誤做法只留下模糊印象。\n\n好壞對照拆解：正例好在不變項清楚——只加入證據連結句型，教材、分組與流程維持不變，主張品質若變好，句型就是最可能的功臣；若沒變好，也能排除句型這一項。常見錯誤同時換教材、改分組、加測驗，三個變量一起動，結果無論好壞都無法歸因，下一輪不知道保留什麼。\n\n示範拆解：寫計畫時依序四步——先列不變項，再寫唯一改變，接著寫預期證據，最後寫調整條件。四步寫完，計畫才算可檢驗。\n\n原版清單五項一起改。我起疑的線索是：試教後老師寫不出成功原因，證據無法指向任何一項。逐步改：先列不變項，教材、分組、評量維持；再選唯一改變，加入證據連結句型；接著寫預期證據，主張與證據的連結句出現比例上升；最後寫調整條件，若多數學生只是照抄句型而內容空洞，就縮短句型支援。改完的好版本一週內可觀察，結論能保留或排除這一項。改過頭的反例是把改變縮到只換簡報字體顏色，檢驗嚴謹卻毫無教學價值，試教機會被浪費在無關緊要的變量上。",
+      "en": "Worked example and common errors: Positive example: add only an evidence-linking sentence frame this week and observe claim quality. Common error: changing materials, grouping, and tests together, leaving the cause of improvement unknown. One change yields learnable conclusions.\n\nGood versus weak, broken down: the good example keeps its constants clear — only an evidence-linking sentence frame is added, while materials, grouping, and flow stay the same, so if claim quality improves, the frame is the likeliest cause, and if it does not, the frame can be ruled out. The common error changes materials, grouping, and testing at once; with three variables moving together, no result can be attributed, and the next round cannot tell what to keep.\n\nDemonstration breakdown: write the plan in four steps — list what stays constant, state the single change, state the expected evidence, then state the adjustment condition. Only then is the plan testable.\n\nThe original list changed five things at once. My clue: afterwards the teacher could not write down why it worked, because evidence pointed at none of them. The revision: list the constants first, materials, grouping, and assessment unchanged; choose the single change, adding evidence-linking sentence frames; state expected evidence, a rising share of claim-evidence linking sentences; and set the adjustment condition, shortening frame support if students merely copy frames with empty content. The improved version is observable within a week and can retain or rule out that one change. The overdone version shrinks the change to slide font colour, rigorous yet worthless, wasting the trial on an irrelevant variable."
      }
+    },
+    {
+     "id": "s81-compare",
+     "type": "compare",
+     "title": {
+      "zh": "實踐計畫對照",
+      "en": "Practice plans compared"
+     },
+     "columns": [
+      {
+       "zh": "看似做到、其實還差一步",
+       "en": "Looks done, actually a step short"
+      },
+      {
+       "zh": "真正對準的做法",
+       "en": "Truly aligned practice"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "改變數量",
+        "en": "Number of changes"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "教材、分組、評量一起換",
+          "en": "Materials, grouping, and assessment all change"
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "只改一個設計變量，其餘維持",
+          "en": "One design variable changes, the rest held steady"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "假設寫法",
+        "en": "Hypothesis"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "試完再看結果解釋",
+          "en": "Explain after seeing results"
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "事先寫預期證據與調整條件",
+          "en": "Expected evidence and adjustment conditions written first"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "結論價值",
+        "en": "Value of conclusions"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "熱鬧但不知哪項有效",
+          "en": "Lively, but which item worked is unknown"
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "能保留或排除這一項改變",
+          "en": "The change can be retained or ruled out"
+         }
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "scene-text",
@@ -122,6 +213,26 @@
      "body": {
       "zh": "實踐計畫先訂三件事：看什麼（觀察指標）、何時看（證據節點）、看到什麼就調整（修正觸發）。例如：互訪時記錄提問句框使用率，草稿收齊時看時態選擇理由，成品完成時對照規準。沒有先訂指標，課堂印象只剩「感覺還不錯」。\n\n三件事請寫成一句話帶進課堂：我在某個節點，用某個指標觀察，看到某個結果就做某個調整。修正觸發要可觀察，例如「多數草稿寫不出時態選擇理由，就回到時間線示範」，而不是「感覺不順就調整」。先訂好觸發，課堂中您才不必憑印象臨時決定。",
       "en": "A practice plan sets three things first: what to watch (observation indicators), when to look (evidence points), and what triggers adjustment. For example: note question-frame use during interviews, check tense-choice reasons when drafts arrive, compare finals against the rubric. Without indicators set in advance, classroom impressions shrink to “it felt fine”.\n\nCarry the three items into class as one sentence: at a certain point, I observe with a certain indicator, and if I see a certain result, I make a certain adjustment. The trigger must be observable — for example, \"if most drafts cannot state a tense-choice reason, return to the timeline modelling\" — not \"adjust if it feels off.\" Setting the trigger in advance frees you from deciding by impression mid-lesson."
+     }
+    },
+    {
+     "id": "s81-judge",
+     "type": "reflection",
+     "prompt": {
+      "zh": "先幫別人修半成品：一位老師的實踐計畫寫著「本週同時換新教材、改分組、加測驗，觀察學生是否進步」。請您指出這份計畫最影響結論的一個問題，並改寫成只改一件事的版本。",
+      "en": "First repair someone else's draft: a practice plan reads, 'This week I will change materials, regroup, and add a test, and observe whether students improve.' Name the one problem that most affects its conclusion, and rewrite it as a one-change plan."
+     },
+     "hint": {
+      "zh": "先寫下您的判斷與線索，寫完再讀下方參考解析。",
+      "en": "Write your judgement and clues first, then read the reference answer below."
+     }
+    },
+    {
+     "id": "s81-answer",
+     "type": "text",
+     "body": {
+      "zh": "參考解析：最大的問題是三個變量同時改變，進步或退步都無法歸因，試教後學不到該保留什麼。合格改法是先列不變項，只留一個改變並寫成假設，例如只加入證據連結句型，預期主張與證據的連結比例上升，用作品抽查觀察，若多數只是照抄句型就調整支援。注意解析裡的改法是示範判斷，不是另一份作業；您自己的計畫在節尾唯一任務完成。",
+      "en": "Reference answer: the biggest problem is three variables changing at once, so improvement or decline cannot be attributed and nothing is learned about what to keep. A sound revision lists constants, keeps one change, and states a hypothesis, for example adding only evidence-linking frames, expecting the share of claim-evidence links to rise, observed by sampling work, with support adjusted if students merely copy frames. This revision demonstrates judgement; it is not a second assignment, since your own plan belongs in the single task at the end of this section."
      }
     },
     {
@@ -284,25 +395,116 @@
      "id": "m8-obj-8-2",
      "type": "text",
      "body": {
-      "zh": "本節目標：完成本節後，您能定義可觀察指標，並以正確分母呈現學生表現比例。",
-      "en": "Section goal: By the end, you can define observable indicators and report learner performance with correct denominators."
+      "zh": "本節目標：完成本節後，您能定義可觀察指標，並以正確分母呈現學生表現比例。\n\n本節建議時間 30 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
+      "en": "Section goal: By the end, you can define observable indicators and report learner performance with correct denominators.\n\nSuggested time for this section: 30 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
+     }
+    },
+    {
+     "id": "s82-scene",
+     "type": "text",
+     "body": {
+      "zh": "先走進這間教室：試教紀錄上寫著「八成學生表現很好」。校長問：「八成是多少人？好是怎麼判斷的？」老師一時答不上來：那天到課二十四人，繳交作品二十一份，她憑印象覺得多數不錯。另一位老師的紀錄寫著：「到課二十四人，繳交二十一份，其中十八份能說明證據與主張的關係，三份只寫主張、沒有證據。」同樣是試教紀錄，後者能被追問、能比較、能決定下一步補什麼；前者只有感覺，連下一次要跟什麼比都不知道。",
+      "en": "Step into this classroom: a trial-teaching record reads, 'Eighty percent of students performed well.' The principal asks, 'Eighty percent of how many? Well by what judgement?' The teacher cannot answer: twenty-four attended, twenty-one submitted work, and she felt most were fine. Another teacher's record reads, 'Twenty-four attended, twenty-one submitted, eighteen of those explain the claim-evidence relation, three state claims without evidence.' Both are trial records, but the second can be questioned, compared, and used to decide next steps; the first is only a feeling, with nothing to compare against next time."
      }
     },
     {
      "id": "m8-concept-8-2",
      "type": "text",
      "body": {
-      "zh": "觀察指標要描述看得見的行為或作品特徵，例如能說明證據與主張的關係，而不是學生很投入這類印象。呈現結果時必須交代分母，說明是全班、繳交者還是被觀察的小組。沒有分母的百分比會誇大或縮小成效，也無法與下一次觀察比較。\n\n概念講解：合格的觀察指標有四個要素：看得見的行為或作品特徵、判斷是否達成的判準、分母是誰、紀錄的時點與方式。分母要在觀察前先定義：全班、繳交者，還是被觀察的小組？缺席與未交算不算進分母，也要先寫明，否則兩次觀察的比例無法比較，進步可能只是分母變了。",
-      "en": "Indicators should describe visible behaviour or work features, such as explaining how evidence supports a claim, not impressions like engagement. Results must state the denominator: whole class, submitters, or observed group. Percentages without denominators distort effects and cannot be compared later.\n\nConcept in depth: a sound observation indicator has four elements — a visible behaviour or feature of work, the criterion for judging attainment, who the denominator is, and when and how recording happens. Define the denominator before observing: the whole class, those who submitted, or the observed group? Whether absences and non-submissions count must also be stated in advance, or proportions from two observations cannot be compared — apparent progress may only be a changed denominator."
+      "zh": "觀察指標要描述看得見的行為或作品特徵，例如能說明證據與主張的關係，而不是學生很投入這類印象。呈現結果時必須交代分母，說明是全班、繳交者還是被觀察的小組。沒有分母的百分比會誇大或縮小成效，也無法與下一次觀察比較。\n\n概念講解：合格的觀察指標有四個要素：看得見的行為或作品特徵、判斷是否達成的判準、分母是誰、紀錄的時點與方式。分母要在觀察前先定義：全班、繳交者，還是被觀察的小組？缺席與未交算不算進分母，也要先寫明，否則兩次觀察的比例無法比較，進步可能只是分母變了。\n\n觀察指標的原理，是把「學會」翻譯成看得見的行為或作品特徵，並在觀察前就定義判準、分母與紀錄方式。分母尤其要先說清：全班、到課者、繳交者，還是被觀察的小組；缺席與未交算不算進去，會直接改變比例的意思。指標也要對準目標，投入、安靜、寫完都看得見，卻證明不了目標能力。邊界是紀錄負荷：指標太多，課堂上記不完，最後又回到印象；守住兩三項關鍵指標，優先寫人數再附比例，讀者才能重算與比較。",
+      "en": "Indicators should describe visible behaviour or work features, such as explaining how evidence supports a claim, not impressions like engagement. Results must state the denominator: whole class, submitters, or observed group. Percentages without denominators distort effects and cannot be compared later.\n\nConcept in depth: a sound observation indicator has four elements — a visible behaviour or feature of work, the criterion for judging attainment, who the denominator is, and when and how recording happens. Define the denominator before observing: the whole class, those who submitted, or the observed group? Whether absences and non-submissions count must also be stated in advance, or proportions from two observations cannot be compared — apparent progress may only be a changed denominator.\n\nThe principle of observation indicators is translating 'learned' into visible behaviour or work features, defining criteria, denominator, and recording method before observing. The denominator especially must be explicit: whole class, attendees, submitters, or the observed group, and whether absence and non-submission count, since that changes what the proportion means. Indicators must also aim at the goal; engagement, quiet, and completion are visible yet prove nothing about the target ability. The boundary is recording load: too many indicators cannot be kept in class and collapse back into impressions. Guard two or three key indicators, write counts before proportions, and readers can recompute and compare."
      }
     },
     {
      "id": "m8-example-8-2",
      "type": "text",
      "body": {
-      "zh": "示範與常見錯誤：正例：二十四名學生中有十八名能說明證據關係，並註明六名未達標的主要困難。常見錯誤：只寫八成學生表現很好，卻不說總人數與判準。對比可見，正例能追蹤與比較，錯誤寫法只能傳達感覺。\n\n好壞對照拆解：正例「二十四名學生中有十八名能說明證據關係」同時交代分子、分母與判準，還註明未達標者的主要困難，下一步補教因此有方向。常見錯誤「八成學生表現很好」三樣都缺：八成的分母是誰、好用什麼判準、剩下的人卡在哪裡，全都不知道。百分比看起來精確，資訊卻比原始人數還少——請您優先寫人數，再附比例。",
-      "en": "Worked example and common errors: Positive example: eighteen of twenty-four learners explain the evidence link, with main difficulties noted for six. Common error: saying eighty percent did well without total or criteria. The positive version can be tracked and compared.\n\nGood versus weak, broken down: the good example, \"eighteen of twenty-four students can explain the evidence relationship,\" gives numerator, denominator, and criterion together, and notes the main difficulty of those not yet there, so the next reteaching has direction. The common error, \"eighty percent performed well,\" lacks all three: eighty percent of whom, judged by what, and where the rest are stuck. A percentage looks precise yet carries less information than raw counts — write the counts first, then add the proportion."
+      "zh": "示範與常見錯誤：正例：二十四名學生中有十八名能說明證據關係，並註明六名未達標的主要困難。常見錯誤：只寫八成學生表現很好，卻不說總人數與判準。對比可見，正例能追蹤與比較，錯誤寫法只能傳達感覺。\n\n好壞對照拆解：正例「二十四名學生中有十八名能說明證據關係」同時交代分子、分母與判準，還註明未達標者的主要困難，下一步補教因此有方向。常見錯誤「八成學生表現很好」三樣都缺：八成的分母是誰、好用什麼判準、剩下的人卡在哪裡，全都不知道。百分比看起來精確，資訊卻比原始人數還少——請您優先寫人數，再附比例。\n\n原版紀錄只有「八成表現很好」。我起疑的線索是：分母、判準、未達標者卡在哪裡，三樣全缺，百分比看起來精確，資訊卻比人數還少。逐步改：先定義指標為「能說明證據與主張的關係」，判準是作品中出現連結句並指向具體證據；分母寫到課與繳交人數；結果寫十八份達成、三份只寫主張。改完的好版本能追蹤、能比較、能決定補教方向。改過頭的反例是設計二十項指標逐人逐項打勾，老師整堂課忙著紀錄，沒時間教學，數據很完整，課卻垮了。",
+      "en": "Worked example and common errors: Positive example: eighteen of twenty-four learners explain the evidence link, with main difficulties noted for six. Common error: saying eighty percent did well without total or criteria. The positive version can be tracked and compared.\n\nGood versus weak, broken down: the good example, \"eighteen of twenty-four students can explain the evidence relationship,\" gives numerator, denominator, and criterion together, and notes the main difficulty of those not yet there, so the next reteaching has direction. The common error, \"eighty percent performed well,\" lacks all three: eighty percent of whom, judged by what, and where the rest are stuck. A percentage looks precise yet carries less information than raw counts — write the counts first, then add the proportion.\n\nThe original record said only 'eighty percent performed well'. My clue: denominator, criteria, and where those short of the mark are stuck were all missing; the percentage looked precise yet carried less information than counts. The revision: define the indicator as explaining the claim-evidence relation, with the criterion of a linking sentence pointing to specific evidence; state attendance and submission as denominators; report eighteen achieved and three claims-only. The improved version can be tracked, compared, and used to aim reteaching. The overdone version designs twenty indicators ticked per student, keeping the teacher recording all lesson with no time to teach; data complete, lesson collapsed."
      }
+    },
+    {
+     "id": "s82-compare",
+     "type": "compare",
+     "title": {
+      "zh": "觀察紀錄對照",
+      "en": "Observation records compared"
+     },
+     "columns": [
+      {
+       "zh": "看似做到、其實還差一步",
+       "en": "Looks done, actually a step short"
+      },
+      {
+       "zh": "真正對準的做法",
+       "en": "Truly aligned practice"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "指標定義",
+        "en": "Indicator definition"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "表現很好、很投入",
+          "en": "Performed well, very engaged"
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "看得見的行為或作品特徵加判準",
+          "en": "Visible behaviour or work feature plus criteria"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "分母交代",
+        "en": "Denominator"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "只寫百分比",
+          "en": "Percentage only"
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "到課、繳交人數先寫清",
+          "en": "Attendance and submission counts stated first"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "未達標資訊",
+        "en": "Those short of the mark"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "剩下的人卡在哪不知道",
+          "en": "Unknown where the rest are stuck"
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "註明主要困難，決定補教方向",
+          "en": "Main difficulty noted, aiming reteaching"
+         }
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "concept-text",
@@ -381,6 +583,26 @@
        "en": "If revision reads as self-blame, rewrite it as design decisions with reasons"
       }
      ]
+    },
+    {
+     "id": "s82-judge",
+     "type": "reflection",
+     "prompt": {
+      "zh": "先幫別人修半成品：一份紀錄寫著「多數學生大致都懂了，少數需要協助」。請您指出這句話缺了哪三樣資訊，並改寫成可核查的紀錄。",
+      "en": "First repair someone else's draft: a record reads, 'Most students basically understood; a few need help.' Name the three kinds of information missing and rewrite it as a checkable record."
+     },
+     "hint": {
+      "zh": "先寫下您的判斷與線索，寫完再讀下方參考解析。",
+      "en": "Write your judgement and clues first, then read the reference answer below."
+     }
+    },
+    {
+     "id": "s82-answer",
+     "type": "text",
+     "body": {
+      "zh": "參考解析：缺的是指標與判準、分母與人數、未達標者的困難。合格改法例如：「到課二十四人，繳交二十一份，十八份能說明證據與主張的關係；三份只寫主張，下一輪先補證據連結。」這樣的紀錄能重算、能比較，也能決定下一步。解析是示範判斷，您自己的指標在節尾唯一任務定義。",
+      "en": "Reference answer: missing are the indicator and criteria, the denominator and counts, and the difficulty of those short of the mark. A sound revision: 'Twenty-four attended, twenty-one submitted, eighteen explain the claim-evidence relation; three state claims only, so next round reteaches evidence linking first.' Such a record can be recomputed, compared, and acted on. This demonstrates judgement; your own indicators belong in the single task at the end of this section."
+     }
     },
     {
      "id": "m8-check-8-2",
@@ -475,25 +697,202 @@
      "id": "m8-obj-8-3",
      "type": "text",
      "body": {
-      "zh": "本節目標：完成本節後，您能區分真實試教、微型試教與模擬演練的證據等級與限制。",
-      "en": "Section goal: By the end, you can distinguish evidence levels and limits of real trial teaching, micro-teaching, and simulation."
+      "zh": "本節目標：完成本節後，您能區分真實試教、微型試教與模擬演練的證據等級與限制。\n\n本節建議時間 30 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
+      "en": "Section goal: By the end, you can distinguish evidence levels and limits of real trial teaching, micro-teaching, and simulation.\n\nSuggested time for this section: 30 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
+     }
+    },
+    {
+     "id": "s83-scene",
+     "type": "text",
+     "body": {
+      "zh": "先走進這間教室：週末在家，林老師把新教案自己演練了一遍，流程順暢、時間剛好。她在紀錄上寫：「試教成功，學生反應良好。」週一真的進教室，學生在第二個活動就卡住，說明聽不懂，分組也亂了。她很錯愕：明明演練過了。問題不在演練沒用，而在結論超過證據：自己演練只能發現流程與說明卡點，教室裡根本沒有學生，「學生反應良好」這句話沒有任何證據支持。證據等級與結論強度不相稱，是試教紀錄最常見的誠實問題。",
+      "en": "Step into this classroom: over the weekend, Teacher Lin rehearses her new plan alone; flow is smooth, timing exact. She writes, 'Trial successful, students responded well.' On Monday in the real classroom, students stall at the second activity, instructions confuse them, and grouping falls apart. She is stunned; she rehearsed. The problem is not that rehearsal is useless but that the conclusion outran the evidence: solo rehearsal finds flow and instruction snags, and with no students present, 'students responded well' has no supporting evidence at all. Mismatched evidence level and conclusion strength is the commonest honesty problem in trial records."
      }
     },
     {
      "id": "m8-concept-8-3",
      "type": "text",
      "body": {
-      "zh": "真實試教在實際班級與完整流程中進行，證據最接近正式教學，但變因也最多。微型試教縮小人數或時間，適合檢查說明是否清楚與活動是否可行。模擬演練由同儕或自己扮演學生，只能發現流程問題，不能宣稱學生已學會。\n\n概念講解：三種試教回答不同的問題。模擬演練回答「流程與說明會不會卡住」，微型試教回答「小規模下活動可不可行、說明清不清楚」，真實試教才回答「學生在完整流程中學到了什麼」。規劃時請先寫您要回答的問題，再選等級；結論的強度不能超過證據的等級，這是本節最重要的紀律。",
-      "en": "Real trial teaching occurs with an actual class and full flow; evidence is closest to formal teaching but variables are many. Micro-teaching reduces group size or time to test clarity and feasibility. Simulation with peers or oneself reveals flow problems but cannot prove learner mastery.\n\nConcept in depth: the three trial levels answer different questions. Simulation answers \"will the flow and instructions jam,\" micro-teaching answers \"is the activity feasible and the explanation clear at small scale,\" and only real trial teaching answers \"what did students learn in the full flow.\" Write the question you need answered first, then choose the level; the strength of the conclusion must not exceed the level of the evidence. That is this section's central discipline."
+      "zh": "真實試教在實際班級與完整流程中進行，證據最接近正式教學，但變因也最多。微型試教縮小人數或時間，適合檢查說明是否清楚與活動是否可行。模擬演練由同儕或自己扮演學生，只能發現流程問題，不能宣稱學生已學會。\n\n概念講解：三種試教回答不同的問題。模擬演練回答「流程與說明會不會卡住」，微型試教回答「小規模下活動可不可行、說明清不清楚」，真實試教才回答「學生在完整流程中學到了什麼」。規劃時請先寫您要回答的問題，再選等級；結論的強度不能超過證據的等級，這是本節最重要的紀律。\n\n試教證據分三級，回答不同問題。模擬演練由自己或同儕扮演學生，回答流程與說明會不會卡；微型試教縮小人數或時間，回答小規模下活動可不可行、說明清不清楚；真實試教在實際班級完整流程中進行，才回答學生學到了什麼。規劃時先寫您要回答的問題，再選等級；寫結論時，每句話默問證據是誰的表現，答不出來就降級寫法。邊界是：等級低不等於沒價值，模擬能便宜地抓出流程問題；真正的錯誤是拿低等級證據宣稱高等級結論。",
+      "en": "Real trial teaching occurs with an actual class and full flow; evidence is closest to formal teaching but variables are many. Micro-teaching reduces group size or time to test clarity and feasibility. Simulation with peers or oneself reveals flow problems but cannot prove learner mastery.\n\nConcept in depth: the three trial levels answer different questions. Simulation answers \"will the flow and instructions jam,\" micro-teaching answers \"is the activity feasible and the explanation clear at small scale,\" and only real trial teaching answers \"what did students learn in the full flow.\" Write the question you need answered first, then choose the level; the strength of the conclusion must not exceed the level of the evidence. That is this section's central discipline.\n\nTrial evidence has three levels answering different questions. Simulation, alone or with peers playing students, answers whether flow and instructions snag. Micro-trial, with fewer students or less time, answers whether activities work and instructions are clear at small scale. Real trial teaching in an actual class with the full sequence alone answers what students learned. Planning, write your question first, then choose the level; writing conclusions, ask of each sentence whose performance evidences it, and downgrade wording you cannot support. The boundary: a lower level is not worthless, since simulation cheaply catches flow problems; the real error is claiming high-level conclusions from low-level evidence."
      }
     },
     {
      "id": "m8-example-8-3",
      "type": "text",
      "body": {
-      "zh": "示範與常見錯誤：正例：教師標明本次為微型試教，只結論說明清楚，學生學習成效尚待真實班級驗證。常見錯誤：自己演練一次後宣稱學生反應良好。對比可見，正例結論不超過證據，錯誤寫法把想像當結果。\n\n好壞對照拆解：正例的教師把結論切成兩半——已證明的「說明清楚」與尚待驗證的「學習成效」，並標明試教等級，讀者因此知道證據邊界。常見錯誤把自己演練的順暢當成學生的反應，證據裡根本沒有學生。請您寫結論時養成習慣：每句結論後面默問「這句話的證據是誰的表現？」答不出來，就降級寫法。",
-      "en": "Worked example and common errors: Positive example: the teacher labels micro-teaching and concludes only that instructions were clear, with learning still to verify in a real class. Common error: rehearsing alone and claiming learners responded well. Conclusions must not exceed evidence.\n\nGood versus weak, broken down: the good example splits the conclusion in two — what is shown, \"the explanation is clear,\" and what awaits verification, \"learning outcomes\" — and labels the trial level, so readers know the evidence boundary. The common error treats the smoothness of one's own rehearsal as student response, when the evidence contains no students at all. Build the habit of asking after each conclusion sentence, \"Whose performance is the evidence for this?\" If you cannot answer, downgrade the wording."
+      "zh": "示範與常見錯誤：正例：教師標明本次為微型試教，只結論說明清楚，學生學習成效尚待真實班級驗證。常見錯誤：自己演練一次後宣稱學生反應良好。對比可見，正例結論不超過證據，錯誤寫法把想像當結果。\n\n好壞對照拆解：正例的教師把結論切成兩半——已證明的「說明清楚」與尚待驗證的「學習成效」，並標明試教等級，讀者因此知道證據邊界。常見錯誤把自己演練的順暢當成學生的反應，證據裡根本沒有學生。請您寫結論時養成習慣：每句結論後面默問「這句話的證據是誰的表現？」答不出來，就降級寫法。\n\n原版紀錄把演練寫成試教成功。我起疑的線索是：結論裡有學生，證據裡沒有學生。逐步改：先標明本次為模擬演練，結論切成兩半，已證明的是流程與時間可行，尚待驗證的是學生理解與學習成效；再規劃微型試教，用一組學生檢查說明清楚程度。改完的好版本，讀者一眼看見證據邊界。改過頭的反例是為了證據等級，每次小改動都要求完整真實試教，老師負荷爆炸，最後乾脆不試教、不紀錄，證據紀律反而殺死了改進循環。",
+      "en": "Worked example and common errors: Positive example: the teacher labels micro-teaching and concludes only that instructions were clear, with learning still to verify in a real class. Common error: rehearsing alone and claiming learners responded well. Conclusions must not exceed evidence.\n\nGood versus weak, broken down: the good example splits the conclusion in two — what is shown, \"the explanation is clear,\" and what awaits verification, \"learning outcomes\" — and labels the trial level, so readers know the evidence boundary. The common error treats the smoothness of one's own rehearsal as student response, when the evidence contains no students at all. Build the habit of asking after each conclusion sentence, \"Whose performance is the evidence for this?\" If you cannot answer, downgrade the wording.\n\nThe original record wrote rehearsal up as trial success. My clue: students appear in the conclusion but nowhere in the evidence. The revision: label this a simulation, split the conclusion in two, flow and timing proven feasible, student understanding and learning still to verify, then plan a micro-trial with one group to check instruction clarity. In the improved version, readers see the evidence boundary at a glance. The overdone version demands a full real trial for every small change in the name of evidence levels; teacher load explodes, trial teaching and recording stop altogether, and evidence discipline kills the improvement cycle."
      }
+    },
+    {
+     "id": "s83-compare",
+     "type": "compare",
+     "title": {
+      "zh": "試教證據對照",
+      "en": "Trial evidence compared"
+     },
+     "columns": [
+      {
+       "zh": "看似做到、其實還差一步",
+       "en": "Looks done, actually a step short"
+      },
+      {
+       "zh": "真正對準的做法",
+       "en": "Truly aligned practice"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "模擬演練",
+        "en": "Simulation"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "宣稱學生反應良好",
+          "en": "Claiming students responded well"
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "只結論流程與說明卡點",
+          "en": "Conclude only about flow and instruction snags"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "微型試教",
+        "en": "Micro-trial"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "小組順利就推論全班成效",
+          "en": "Small-group success generalised to the class"
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "結論限於可行性與說明清楚程度",
+          "en": "Conclusions limited to feasibility and clarity"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "真實試教",
+        "en": "Real trial"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "憑印象寫成效",
+          "en": "Outcomes written from impressions"
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "用學生作品與指標支持結論",
+          "en": "Conclusions supported by student work and indicators"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s83-glossary",
+     "type": "glossary",
+     "title": {
+      "zh": "本模組術語（點開看白話解釋）",
+      "en": "Module terms (open each for a plain explanation)"
+     },
+     "note": {
+      "zh": "這一組是試教與修正的共同語言。",
+      "en": "These are the shared language of trial teaching and revision."
+     },
+     "terms": [
+      {
+       "id": "denominator",
+       "term": "Denominator",
+       "name": {
+        "zh": "分母",
+        "en": "Denominator"
+       },
+       "plain": {
+        "zh": "比例的底數，例如全班、到課者或繳交者，觀察前先定義。",
+        "en": "The base of a proportion, such as whole class, attendees, or submitters, defined before observing."
+       },
+       "example": {
+        "zh": "到課二十四人，繳交二十一份，十八份達成。",
+        "en": "Twenty-four attended, twenty-one submitted, eighteen achieved."
+       },
+       "confusion": {
+        "zh": "只寫百分比不寫分母，無法重算與比較。",
+        "en": "A percentage without a denominator cannot be recomputed or compared."
+       },
+       "later": {
+        "zh": "8.2",
+        "en": "8.2"
+       }
+      },
+      {
+       "id": "evidence-level",
+       "term": "Evidence Level",
+       "name": {
+        "zh": "證據等級",
+        "en": "Evidence level"
+       },
+       "plain": {
+        "zh": "模擬、微型試教、真實試教能支持的結論強度不同。",
+        "en": "Simulation, micro-trial, and real trial support conclusions of different strength."
+       },
+       "example": {
+        "zh": "演練順暢只能結論流程可行。",
+        "en": "Smooth rehearsal concludes only that flow is feasible."
+       },
+       "confusion": {
+        "zh": "等級低不等於沒價值，錯誤在結論超過證據。",
+        "en": "Low level is not worthless; the error is conclusions outrunning evidence."
+       },
+       "later": {
+        "zh": "8.3",
+        "en": "8.3"
+       }
+      },
+      {
+       "id": "transfer-task",
+       "term": "Transfer Task",
+       "name": {
+        "zh": "遷移任務",
+        "en": "Transfer task"
+       },
+       "plain": {
+        "zh": "換新情境、拿掉形式提示，讓學生自己決定用什麼方法。",
+        "en": "A new situation with form prompts removed, so students decide the method themselves."
+       },
+       "example": {
+        "zh": "未見情境訪談，學生自己選時態追問。",
+        "en": "An unseen interview where students choose tenses themselves."
+       },
+       "confusion": {
+        "zh": "換人名留句框只是近似練習。",
+        "en": "Swapping names while keeping frames is near practice."
+       },
+       "later": {
+        "zh": "8.8",
+        "en": "8.8"
+       }
+      }
+     ]
     },
     {
      "id": "model-compare",
@@ -608,6 +1007,26 @@
      }
     },
     {
+     "id": "s83-judge",
+     "type": "reflection",
+     "prompt": {
+      "zh": "先幫別人修半成品：一份紀錄寫著「同儕扮演學生演練順暢，證明差異化已滿足所有學生需求」。請您指出結論超過證據之處，並改寫成相稱的說法。",
+      "en": "First repair someone else's draft: a record reads, 'Peer simulation ran smoothly, proving differentiation meets every student's needs.' Point out where the conclusion outruns the evidence and rewrite it proportionately."
+     },
+     "hint": {
+      "zh": "先寫下您的判斷與線索，寫完再讀下方參考解析。",
+      "en": "Write your judgement and clues first, then read the reference answer below."
+     }
+    },
+    {
+     "id": "s83-answer",
+     "type": "text",
+     "body": {
+      "zh": "參考解析：同儕演練沒有真實學生，只能證明流程順暢，不能證明差異化滿足學生需求。相稱寫法是：「本次為模擬演練，流程與說明未見卡點；差異化是否滿足學生需求，尚待微型或真實試教以學生作品驗證。」解析是示範判斷，您自己的試教規劃在節尾唯一任務完成。",
+      "en": "Reference answer: peer simulation has no real students and proves only smooth flow, not that differentiation meets student needs. A proportionate version: 'This was a simulation; flow and instructions showed no snags. Whether differentiation meets student needs awaits micro or real trial evidence from student work.' This demonstrates judgement; your own trial plan belongs in the single task at the end of this section."
+     }
+    },
+    {
      "id": "m8-check-8-3",
      "type": "choice",
      "prompt": {
@@ -700,24 +1119,135 @@
      "id": "m8-obj-8-4",
      "type": "text",
      "body": {
-      "zh": "本節目標：完成本節後，您能在保護隱私下分析匿名作品，找出共同模式與教學含義。",
-      "en": "Section goal: By the end, you can analyse anonymous learner work while protecting privacy and identifying patterns with teaching implications."
+      "zh": "本節目標：完成本節後，您能在保護隱私下分析匿名作品，找出共同模式與教學含義。\n\n本節建議時間 30 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
+      "en": "Section goal: By the end, you can analyse anonymous learner work while protecting privacy and identifying patterns with teaching implications.\n\nSuggested time for this section: 30 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
+     }
+    },
+    {
+     "id": "s84-scene",
+     "type": "text",
+     "body": {
+      "zh": "先走進這間教室：試教後收回二十八份短文，陳老師逐份批改，越改越灰心：錯誤五花八門，好像每個人卡的地方都不同。她在紀錄上寫「學生程度落差大」，決定下一堂全部重教。隔天她把作品匿名攤開分類，才發現其實只有兩種主要模式：一種是只寫主張、沒有證據連結；另一種是證據有了，卻選了跟主張無關的細節。還有兩份是例外，寫得完整但用詞不精確。逐份批改看見的是個人，分類看見的才是教學要處理的模式。",
+      "en": "Step into this classroom: after trial teaching, twenty-eight short texts come back and Teacher Chen marks them one by one, growing disheartened; errors are everywhere, everyone seemingly stuck somewhere different. She writes 'wide ability gaps' and decides to reteach everything next lesson. The next day she spreads the work out anonymously and sorts it, finding only two main patterns: claims with no evidence linking, and evidence present but irrelevant to the claim, plus two exceptions that are complete yet imprecise in wording. Marking one by one shows individuals; sorting shows the patterns teaching must address."
      }
     },
     {
      "id": "m8-concept-8-4",
      "type": "text",
      "body": {
-      "zh": "作品分析應先移除姓名與可識別資訊，再依判準分類強項、常見錯誤與少數但重要的例外。分析重點是模式而非評價個別學生，結論要回到教學設計哪裡需要調整。引用作品片段時也要避免能反推出身分的細節。\n\n概念講解：作品分析依序五步：先匿名移除可識別資訊，再依判準逐份分類，接著數跨作品的共同模式，特別留意少數但重要的例外，最後把模式翻譯成教學調整。例外不能丟掉——它可能顯示判準有漏洞，或某類學生需要不同的支援。引用作品片段時，細節要改寫到無法反推身分。",
-      "en": "Remove names and identifying details before sorting work by strengths, common errors, and important exceptions against criteria. Focus on patterns rather than judging individuals, and connect conclusions to design adjustments. Quoted excerpts must not reveal identity.\n\nConcept in depth: work analysis proceeds in five steps — anonymise by removing identifying information, classify each piece against the criteria, count patterns across pieces, attend to the few but important exceptions, and finally translate patterns into teaching adjustments. Exceptions must not be discarded: they may reveal a hole in the criteria or a group of students needing different support. When quoting excerpts, alter details so identity cannot be inferred."
+      "zh": "作品分析應先移除姓名與可識別資訊，再依判準分類強項、常見錯誤與少數但重要的例外。分析重點是模式而非評價個別學生，結論要回到教學設計哪裡需要調整。引用作品片段時也要避免能反推出身分的細節。\n\n概念講解：作品分析依序五步：先匿名移除可識別資訊，再依判準逐份分類，接著數跨作品的共同模式，特別留意少數但重要的例外，最後把模式翻譯成教學調整。例外不能丟掉——它可能顯示判準有漏洞，或某類學生需要不同的支援。引用作品片段時，細節要改寫到無法反推身分。\n\n匿名作品分析的原理，是先保護隱私、再找模式。去掉姓名與可辨識資訊，分析時對事不對人，也避免您被對學生的既有印象牽著走。分類時看三件事：做到什麼、卡在哪裡、卡點對應哪個先備能力；模式要附份數與分母，例外也要保留，例外常常提醒您模式的邊界。邊界是：匿名不是把作品當無主物隨意公開，分享與展示仍要遵守學校與家長的規範；分析結論也要回到教學調整，分類分得再漂亮，沒有對應調整就只是整理。",
+      "en": "Remove names and identifying details before sorting work by strengths, common errors, and important exceptions against criteria. Focus on patterns rather than judging individuals, and connect conclusions to design adjustments. Quoted excerpts must not reveal identity.\n\nConcept in depth: work analysis proceeds in five steps — anonymise by removing identifying information, classify each piece against the criteria, count patterns across pieces, attend to the few but important exceptions, and finally translate patterns into teaching adjustments. Exceptions must not be discarded: they may reveal a hole in the criteria or a group of students needing different support. When quoting excerpts, alter details so identity cannot be inferred.\n\nThe principle of anonymous work analysis is privacy first, patterns second. Removing names and identifying details keeps analysis on the work, not the person, and stops prior impressions of students steering you. Sort by three things: what was achieved, where it stalled, and which prerequisite the stall maps to; report patterns with counts and denominators, and keep exceptions, which often mark a pattern's boundary. The boundary: anonymity does not make work ownerless for public display, and sharing still follows school and parent norms; conclusions must also return to teaching adjustments, since beautiful sorting without adjustment is mere tidying."
      }
     },
     {
      "id": "m8-example-8-4",
      "type": "text",
      "body": {
-      "zh": "示範與常見錯誤：正例：教師匿名整理二十份作品，發現多數能選證據但不會說明關係，決定補上連結示範。常見錯誤：公開點名最弱作品並逐句批評，學生只記得羞辱而非判準。對比可見，正例用模式改進教學，錯誤做法傷害信任。\n\n好壞對照拆解：正例從二十份匿名作品讀出模式——多數能選證據、不能說明關係——修正因此對準「連結示範」這一個環節。常見錯誤公開點名最弱作品逐句批評，學生記住的是羞辱與防衛，下次作品只會更保守，您也讀不到真實模式。分析的對象是設計，不是學生本人；這條界線守住，證據才會誠實。",
-      "en": "Worked example and common errors: Positive example: twenty anonymous pieces show most learners select evidence but cannot explain links, so the teacher adds modelling. Common error: publicly naming and criticising the weakest work, damaging trust. Pattern analysis improves teaching safely.\n\nGood versus weak, broken down: the good example reads a pattern from twenty anonymised pieces — most students can select evidence but cannot explain the relationship — so the revision targets exactly one link, the linking demonstration. The common error publicly names the weakest work and criticises it sentence by sentence; students remember shame and defensiveness, write more cautiously next time, and you can no longer read real patterns. The object of analysis is the design, not the student; hold that line and the evidence stays honest."
+      "zh": "示範與常見錯誤：正例：教師匿名整理二十份作品，發現多數能選證據但不會說明關係，決定補上連結示範。常見錯誤：公開點名最弱作品並逐句批評，學生只記得羞辱而非判準。對比可見，正例用模式改進教學，錯誤做法傷害信任。\n\n好壞對照拆解：正例從二十份匿名作品讀出模式——多數能選證據、不能說明關係——修正因此對準「連結示範」這一個環節。常見錯誤公開點名最弱作品逐句批評，學生記住的是羞辱與防衛，下次作品只會更保守，您也讀不到真實模式。分析的對象是設計，不是學生本人；這條界線守住，證據才會誠實。\n\n原版分析只有「程度落差大」。我起疑的線索是：這句話無法決定下一堂教什麼，而且逐份批改的印象被少數醒目錯誤放大。逐步改：先匿名分類至少十份，寫出兩種模式與份數，再留一種例外，最後替每種模式對應一個教學調整，例如主張無證據的先補連結句型，證據無關的先練挑細節。改完的好版本，下一堂的補教有明確對象。改過頭的反例是把作品切成二十個細分類別，每類只有一兩份，模式消失，調整也無從下手，分析變成編目。",
+      "en": "Worked example and common errors: Positive example: twenty anonymous pieces show most learners select evidence but cannot explain links, so the teacher adds modelling. Common error: publicly naming and criticising the weakest work, damaging trust. Pattern analysis improves teaching safely.\n\nGood versus weak, broken down: the good example reads a pattern from twenty anonymised pieces — most students can select evidence but cannot explain the relationship — so the revision targets exactly one link, the linking demonstration. The common error publicly names the weakest work and criticises it sentence by sentence; students remember shame and defensiveness, write more cautiously next time, and you can no longer read real patterns. The object of analysis is the design, not the student; hold that line and the evidence stays honest.\n\nThe original analysis said only 'wide ability gaps'. My clue: that sentence cannot decide what to teach next, and one-by-one marking let a few striking errors inflate the impression. The revision: sort at least ten anonymous pieces, name two patterns with counts, keep one exception, and match each pattern to a teaching adjustment, linking frames for claims without evidence, detail-picking practice for irrelevant evidence. In the improved version, next lesson's reteaching has clear targets. The overdone version slices work into twenty fine categories of one or two pieces each; patterns vanish, adjustments have nowhere to start, and analysis becomes cataloguing."
+     }
+    },
+    {
+     "id": "s84-compare",
+     "type": "compare",
+     "title": {
+      "zh": "作品分析對照",
+      "en": "Work analysis compared"
+     },
+     "columns": [
+      {
+       "zh": "看似做到、其實還差一步",
+       "en": "Looks done, actually a step short"
+      },
+      {
+       "zh": "真正對準的做法",
+       "en": "Truly aligned practice"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "分析單位",
+        "en": "Unit of analysis"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "逐份批改看個人",
+          "en": "Marking individuals one by one"
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "匿名分類看模式與份數",
+          "en": "Anonymous sorting for patterns and counts"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "結論寫法",
+        "en": "Conclusions"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "程度落差大",
+          "en": "Wide ability gaps"
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "兩種模式、一種例外、對應調整",
+          "en": "Two patterns, one exception, matched adjustments"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "隱私處理",
+        "en": "Privacy"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "帶姓名公開討論錯誤",
+          "en": "Discussing errors publicly with names"
+         },
+         "mismatch": true
+        },
+        {
+         "text": {
+          "zh": "去識別後分析，分享守規範",
+          "en": "De-identified analysis, sharing within norms"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s84-judge",
+     "type": "reflection",
+     "prompt": {
+      "zh": "先幫別人修半成品：一份分析寫著「這班學生寫作很弱，需要加強練習」，附了三份具名作品照片。請您指出兩個問題，並改寫分析的開頭。",
+      "en": "First repair someone else's draft: an analysis reads, 'This class writes weakly and needs more practice', with photos of three named students' work. Name two problems and rewrite its opening."
+     },
+     "hint": {
+      "zh": "先寫下您的判斷與線索，寫完再讀下方參考解析。",
+      "en": "Write your judgement and clues first, then read the reference answer below."
+     }
+    },
+    {
+     "id": "s84-answer",
+     "type": "text",
+     "body": {
+      "zh": "參考解析：問題一是結論沒有模式與份數，無法決定加強什麼；問題二是具名展示作品，違反匿名與隱私。合格開頭例如：「匿名分類二十一份作品，九份只寫主張無證據連結，七份證據與主張無關，兩份完整但用詞不精確；下一輪先補連結與挑細節。」解析是示範判斷，您自己的分類在節尾唯一任務完成。",
+      "en": "Reference answer: first, the conclusion has no patterns or counts, so what to strengthen is undecidable; second, named work is displayed, violating anonymity and privacy. A sound opening: 'Sorting twenty-one anonymous pieces, nine state claims without evidence linking, seven use evidence irrelevant to the claim, and two are complete but imprecise; next round reteaches linking and detail-picking first.' This demonstrates judgement; your own sorting belongs in the single task at the end of this section."
      }
     },
     {
@@ -764,7 +1294,7 @@
       {
        "id": "d",
        "label": {
-        "zh": "作品長度排名",
+        "zh": "作品長度排序",
         "en": "Ranking by length"
        },
        "feedback": {
