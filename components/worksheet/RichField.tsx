@@ -15,6 +15,7 @@ type Props = {
   value: string;
   readOnly: boolean;
   describedBy: string;
+  labelledBy: string;
   labels: { bold: string; list: string };
   onChange: (value: string) => void;
 };
@@ -28,14 +29,14 @@ const toHtml = (text: string) =>
     .map((paragraph) => `<p>${escapeHtml(paragraph).replace(/\n/g, "<br>")}</p>`)
     .join("");
 
-export function RichField({ id, value, readOnly, describedBy, labels, onChange }: Props) {
+export function RichField({ id, value, readOnly, describedBy, labelledBy, labels, onChange }: Props) {
   const editor = useEditor({
     extensions: [StarterKit],
     content: toHtml(value),
     editable: !readOnly,
     immediatelyRender: false,
     editorProps: {
-      attributes: { id, "aria-describedby": describedBy, class: styles.richEditor },
+      attributes: { id, role: "textbox", "aria-multiline": "true", "aria-labelledby": labelledBy, "aria-describedby": describedBy, class: styles.richEditor },
     },
     onUpdate: ({ editor: current }) => onChange(current.getText({ blockSeparator: "\n" })),
   });

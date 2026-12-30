@@ -5,7 +5,7 @@
 依據；真機（Chrome + 鍵盤、螢幕閱讀器）驗證仍待辦，驗完請在本檔補日期與結果。
 
 範圍：`components/course/UnitPlayer.tsx`、`BlockView.tsx`、`Check.tsx`、
-`SurveyChoice.tsx`、`primitives.tsx`、`Restart.tsx`、`StepTimer.tsx`。
+`primitives.tsx`、`Restart.tsx`、`StepTimer.tsx`。
 
 ## 原則
 
@@ -21,7 +21,7 @@ Enter／Space 啟動、方向鍵在 radio 群組內移動，皆為瀏覽器原�
 | Tab / Shift+Tab | 依序經過：步驟抽屜開關 → 各節按鈕 → 本節區塊（選項、文字框、展開按鈕）→ 上一步／下一步 → 專注模式、計時器、重新開始。無 tabindex > 0，不跳序。 | `UnitPlayer.tsx` nav 與 actions；區塊 `tabIndex={-1}` 只供程式聚焦（`BlockView.tsx`、`Check.tsx`），不進 Tab 序 |
 | Enter / Space（按鈕） | 啟動聚焦中的按鈕：換節、上下一步、完成、展開／收合參考解析、確認答案、看解析、計時、專注模式。 | 全部為 `<button type="button" onClick>`；參考解析 `primitives.tsx` GatedReveal，含 `aria-expanded`／`aria-controls` |
 | Space / 方向鍵（radio、checkbox） | 一般選擇、量表、分類、規準對照（做到／還沒做到）以方向鍵移動、Space 選定，選定即存檔。 | `BlockView.tsx` Choice／Scale／Sort／Multi／reflection 規準 radio，皆原生 input + onChange 存 progress |
-| 檢核題選項 | 方向鍵只「挑選」不交卷；Tab 到「確認答案」按 Enter 才送出，避免方向鍵移動誤計作答次數。 | `Check.tsx` picked 狀態與 submit 按鈕；選項由 SurveyJS radiogroup 渲染（`SurveyChoice.tsx`），其鍵盤行為為 SurveyJS 原生，**未真機驗證** |
+| 檢核題選項 | 方向鍵只「挑選」不交卷；Tab 到「確認答案」按 Enter 才送出，避免方向鍵移動誤計作答次數。 | `Check.tsx` picked 狀態與 submit 按鈕；選項為原生 radio（name 以題目 id 區分，A11Y-01/FIX-28 移除 SurveyJS），方向鍵移動即挑選，**未真機驗證** |
 | 文字框 | Tab 進入反思 textarea 直接打字，自動存檔；Enter 換行，不送出。 | `primitives.tsx` ArtifactField 原生 textarea，`aria-describedby` 連 hint |
 | 詞彙卡 | Tab 到 summary，Enter／Space 展開／收合。 | `BlockView.tsx` Glossary 原生 `<details>/<summary>` |
 | 換節後焦點 | 按下一步／點節次後，焦點移到新節標題（h2），螢幕閱讀器從標題讀起；首次載入不搶焦點。 | `UnitPlayer.tsx` moved ref + heading.focus()，h2 `tabIndex={-1}` |
@@ -35,6 +35,6 @@ Enter／Space 啟動、方向鍵在 radio 群組內移動，皆為瀏覽器原�
 ## 未驗證清單
 
 - 真機 Tab 序與可見焦點框（focus outline 是否被 CSS 蓋掉）。
-- SurveyJS radiogroup 的方向鍵／Space 行為與螢幕閱讀器標籤。
+- 檢核題原生 radio 的方向鍵／Space 行為與螢幕閱讀器標籤（多題同頁 name 不互指）。
 - Escape 關抽屜後焦點確實回到開關（程式碼已寫，未實測）。
 - NVDA／VoiceOver 播報 role="status" 回饋的實際情形。

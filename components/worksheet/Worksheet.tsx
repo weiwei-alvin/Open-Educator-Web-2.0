@@ -179,7 +179,7 @@ export function Worksheet({ locale, courseId, units, block, closing, messages: m
                 return (
                   <div key={field} className={styles.field}>
                     <div className={styles.labelRow}>
-                      <label htmlFor={`field-${field}`}>{label(field)}</label>
+                      <label id={`label-${field}`} htmlFor={`field-${field}`}>{label(field)}</label>
                       {plan.from_example.includes(field) && (
                         <span className={styles.mark}>
                           {sheet.example === fromDifficulty ? m.fromDifficulty : m.fromExample}
@@ -195,6 +195,7 @@ export function Worksheet({ locale, courseId, units, block, closing, messages: m
                         id={`field-${field}`}
                         readOnly={locked}
                         describedBy={`hint-${field}`}
+                        labelledBy={`label-${field}`}
                         labels={m.editor}
                         value={plan.fields[field]}
                         onChange={(value) =>

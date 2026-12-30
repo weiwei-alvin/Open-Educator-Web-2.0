@@ -3,12 +3,11 @@ import type { Messages } from "../i18n.ts";
 /**
  * Only the course messages the unit player itself shows. The rest of
  * Messages["course"] (syllabus links, the diagnostic / analysis / capstone
- * reports, the H5P demo) is used by other components, and sending all of it
+ * reports) is used by other components, and sending all of it
  * to the browser on every module page is payload nobody reads (FIX-21).
  */
 export type PlayerMessages = Omit<
   Messages["course"],
-  | "h5p"
   | "reviewStatus"
   | "backToAcademy"
   | "startFirst"

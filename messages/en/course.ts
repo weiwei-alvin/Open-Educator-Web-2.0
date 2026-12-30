@@ -2,10 +2,6 @@ import type { Translation } from "@/lib/fallback";
 import type { course as source } from "../zh/course";
 
 export const course: Translation<typeof source> = {
-  h5p: {
-    title: "Interactive material demo",
-    note: "This is a demo interactive question with pre-written content. Real course interactives will replace it over time.",
-  },
   reviewStatus: {
     "draft-pilot": "Draft pilot, not reviewed by experts",
     community: "Community version, not reviewed by experts",

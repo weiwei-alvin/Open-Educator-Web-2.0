@@ -4,10 +4,8 @@ import { useState } from "react";
 import { checkState, type Progress } from "@/lib/course/progress";
 import type { CheckBlock } from "@/lib/course/types";
 import type { Messages } from "@/lib/i18n";
-import dynamic from "next/dynamic";
 import styles from "./BlockView.module.css";
 
-const SurveyChoice = dynamic(() => import("./SurveyChoice").then((m) => m.SurveyChoice), { ssr: false });
 import buttons from "./UnitPlayer.module.css";
 
 type Props = {
@@ -20,7 +18,7 @@ type Props = {
 };
 
 /** A check question with the tutor beside it: hints first, the explanation after that. */
-export function Check({ locale, block, progress, messages: m, onTry, onReveal }: Props) {
+export function Check({ block, progress, messages: m, onTry, onReveal }: Props) {
   const { tries, solved, revealed, canReveal } = checkState(block, progress);
   // Picking is not answering: arrow keys move through radios, and each move would count as a try.
   const [picked, setPicked] = useState<string>();
@@ -41,23 +39,29 @@ export function Check({ locale, block, progress, messages: m, onTry, onReveal }:
 
   return (
     <fieldset id={`block-${block.id}`} tabIndex={-1} className={styles.choice}>
-      <legend className="sr-only">{block.prompt}</legend>
-      <SurveyChoice
-        locale={locale}
-        id={block.id}
-        prompt={block.prompt}
-        options={block.options.map(({ id, label }) => ({
-          id,
-          label,
-          note: over && id === block.answer ? m.isAnswer : tries.includes(id) ? m.tried : undefined,
-        }))}
-        value={shown}
-        disabled={over}
-        onPick={(id) => {
-          setAsked(false);
-          setPicked(id);
-        }}
-      />
+      <legend>{block.prompt}</legend>
+      {block.options.map(({ id, label }) => {
+        const note = over && id === block.answer ? m.isAnswer : tries.includes(id) ? m.tried : undefined;
+        return (
+          <label key={id}>
+            <input
+              type="radio"
+              name={`check-${block.id}`}
+              value={id}
+              checked={shown === id}
+              disabled={over}
+              onChange={() => {
+                setAsked(false);
+                setPicked(id);
+              }}
+            />
+            <span>
+              {label}
+              {note && <span className={styles.tried}>{note}</span>}
+            </span>
+          </label>
+        );
+      })}
       {!over && (
         <div className={`${buttons.actions} ${styles.submit}`}>
           <button type="button" className={buttons.main} onClick={submit}>

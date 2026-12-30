@@ -104,7 +104,6 @@ test("storedProgress keeps writing for the capstone and drops junk shapes", () =
 test("playerMessages carries every player key and nothing else", () => {
   const picked = playerMessages(courseMessages);
   const omitted = [
-    "h5p",
     "reviewStatus",
     "backToAcademy",
     "startFirst",

@@ -5,7 +5,6 @@ import { Icon } from "@/components/Icon";
 import { ContextHint } from "@/components/navigation/ContextHint";
 import { PageIntro } from "@/components/PageIntro";
 import { StatusTag } from "@/components/StatusTag";
-import { H5pDemo } from "@/components/course/H5pDemo";
 import { ResumeCard } from "@/components/portfolio/ResumeCard";
 import { courses, firstCoursePart } from "@/lib/course/catalog";
 import {
@@ -96,11 +95,6 @@ export default async function CoursePage({ params }: Props) {
           ))}
         </ol>
         <p className="muted small">{m.privacy}</p>
-      </section>
-      <section className="stack" aria-labelledby="h5p-demo">
-        <h2 id="h5p-demo">{m.h5p.title}</h2>
-        <p className="muted small">{m.h5p.note}</p>
-        <H5pDemo />
       </section>
     </div>
   );
