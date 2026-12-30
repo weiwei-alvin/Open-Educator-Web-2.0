@@ -1,5 +1,24 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
+最後更新：2026-12-31（agy：三分支合併進 `main` 與完整本機驗證）
+## 2026-12-31 agy：合併三分支進 `main`（三層學科架構＋新科目 SOP＋課程設計 SOP v2.0）
+
+- **做了什麼**：依戴良維 2026-12-30 指示直接合併，先將本機 `main` fast-forward 至 `origin/main`（`fee5871`，小卡：全課 62 節補教學），再依序以 `--no-ff` 合併：
+  1. `feat/three-tier-academy-architecture`（`4a18ab6`）→ merge commit `a93dcf7`（無衝突）。
+  2. `docs/new-subject-sop`（`6845027`）→ merge commit `12aae77`（解 `PROGRESS.md` 頂端衝突，保留小卡與 agy 全部既有紀錄）。
+  3. `docs/course-design-sop`（`eedf0d4`）→ merge commit `8d0f06b`（無衝突）。
+  三條工作分支皆保留未刪除。
+- **驗證到哪一層（本機，基於合併後 `8d0f06b`）**：
+  - 跨文件連結檢查（`docs/oew-new-subject-sop.md`、`docs/oew-course-design-sop.md`、`docs/backward-design/m3-3-1-before-after-demo.md`，含 URL decoding）：45 個相對連結全數解析（`missing_rel=[]`）、0 筆 `file://`、0 筆 `/home/antigravity`。
+  - `npm run check:content`：通過（`backward-design` 含 `fee5871` 拆檔後 JSON、`teaching-present-perfect`、`stories.json`）。
+  - `npm test`：213/213 通過（0 fail）。
+  - `npm run lint`：0 errors（5 個既有 warnings）。
+  - `npx next typegen && npx tsc --noEmit`：通過（0 errors）。
+  - `npm run build:agent`：通過（輸出檔皆為最新）。
+  - `npm run build`：通過（Turbopack、88/88 靜態頁面）。
+- **未完成／未驗證**：CI（GitHub Actions）實跑結果、正式站部署驗證、真瀏覽器／手機 `390×844` 畫面走查、專家審查與真人試用；`PROGRESS.md` 內既有分支狀態備註反映各分支合併前之寫作當下狀態。
+- **下一步**：確認是否刪除已合併的三條遠端／本機分支；後續可視優先順序進行線上部署與手機 `390×844` 實機走查、依 `docs/oew-new-subject-sop.md` 試跑新科目（如歷史／數學），或依 `docs/oew-course-design-sop.md` 深度重構 M3–M7（補齊 `method-card`、術語卡、對比案例）。
+
 最後更新：2026-12-30（agy：新增自建課程設計 SOP v2.0 與 M3 3.1 標竿示範，分支 `docs/course-design-sop` 基於 `origin/main` `fee5871`）
 ## 2026-12-30 agy：收錄 `docs/oew-course-design-sop.md`（v2.0）與 `docs/backward-design/m3-3-1-before-after-demo.md`
 
