@@ -261,16 +261,16 @@
           "id": "m0-journey",
           "type": "text",
           "body": {
-            "zh": "八週的作品會逐步累積：M0 原始教案與診斷紀錄、M1 教案問題分析、M2 學習成果表、M3 核心理解與遷移目標、M4 評量藍圖、M5 表現任務與評量規準、M6 完整教學流程、M7 教學對齊檢核、M8 試教與修正後的完整教案。",
-            "en": "Your work builds up over eight weeks: M0 original plan and diagnostic record, M1 plan problem analysis, M2 learning outcomes table, M3 core understanding and transfer goals, M4 assessment blueprint, M5 performance task and rubric, M6 full teaching sequence, M7 alignment check, M8 the complete plan after teaching and revision."
+            "zh": "八週的作品會逐步累積：M0 原始教案與診斷紀錄、M1 教案問題分析、M2 學習成果表、M3 核心理解與遷移目標、M4 評量藍圖、M5 表現任務與評量規準、M6 完整教學流程、M7 教學對齊檢核、M8 試教與修正後的完整教案。\n\n概念講解：這門課不是讀完觀念就結束，而是每一模組交出一件能接著用的作品；前一模組的產出就是下一模組的原料，所以跳過任何一站，後面就得憑空補。好例子：您在 M0 留下原始教案，M1 才能指著真實句子分析問題，M2 再把分析改寫成成果。壞例子：先把九個模組快速滑完、最後才回頭寫教案——那時您寫的已經是「學完之後的版本」，看不見自己原本的想法，整門課的對照就失效了。示範拆解：看上表每一列，問自己三件事——這一站交出什麼、它用到上一站的什麼、它餵給下一站什麼；答得出來，您就知道為什麼順序不能亂。",
+            "en": "Your work builds up over eight weeks: M0 original plan and diagnostic record, M1 plan problem analysis, M2 learning outcomes table, M3 core understanding and transfer goals, M4 assessment blueprint, M5 performance task and rubric, M6 full teaching sequence, M7 alignment check, M8 the complete plan after teaching and revision.\n\nConcept: this course is not finished by reading ideas; each module produces a piece of work the next one uses as raw material, so skipping a stop means inventing replacements later. Good example: you keep your original plan in M0, so in M1 you can point at real sentences to analyse problems, and in M2 rewrite that analysis as outcomes. Poor example: skimming all nine modules first and writing the plan at the end — by then it is your post-course version, your original thinking is invisible, and the whole before-and-after comparison collapses. Worked breakdown: for each row above ask three things — what this stop produces, what it uses from the previous stop, and what it feeds to the next; if you can answer, you know why the order matters."
           }
         },
         {
           "id": "m0-how-to-learn",
           "type": "text",
           "body": {
-            "zh": "學習方式：用課程播放器一步一步走，互動練習直接在頁面上作答，進度自動存在這台裝置，離開後回來接著做。成長夥伴是可選的協助，沒有它也能完成整門課。作品可匯出備份。完成這門課的要求是走完九個模組並交出期末任務；本模組是課前診斷，必須完成，但不計成績。",
-            "en": "How learning works: move step by step in the course player, answer interactive exercises on the page, and your progress is saved on this device so you can resume later. The growth companion is optional help; the whole course can be finished without it. Your work can be exported as a backup. Completing this course means finishing all nine modules and the final task; this module is a pre-course diagnostic that must be completed but carries no grade."
+            "zh": "學習方式：用課程播放器一步一步走，互動練習直接在頁面上作答，進度自動存在這台裝置，離開後回來接著做。成長夥伴是可選的協助，沒有它也能完成整門課。作品可匯出備份。完成這門課的要求是走完九個模組並交出期末任務；本模組是課前診斷，必須完成，但不計成績。\n\n概念講解：先分清三種東西——進度（您走到哪）、作品（您寫下什麼）、成績（別人怎麼評您）；本模組只管前兩種，不評第三種。好例子：您中途離開、隔天回來接著做，之前的判斷與教案都還在，這就是進度與作品被保存的樣子。壞例子：把「做完這一節」當成「學會了」——點完頁面只證明您走過，不證明您能判斷；真正的證據是您寫下的理由與作品。示範拆解：遇到互動題先自己作答再看回饋，遇到反思題寫真實狀況而非漂亮話；成長夥伴是可選的第二雙眼睛，沒有它，靠頁面上的示範與規準也能走完整門課。",
+            "en": "How learning works: move step by step in the course player, answer interactive exercises on the page, and your progress is saved on this device so you can resume later. The growth companion is optional help; the whole course can be finished without it. Your work can be exported as a backup. Completing this course means finishing all nine modules and the final task; this module is a pre-course diagnostic that must be completed but carries no grade.\n\nConcept: separate three things first — progress (where you are), work (what you have written), and grades (how others judge you); this module handles only the first two. Good example: you leave midway, return the next day, and your earlier judgements and plan are still there — that is progress and work being kept. Poor example: treating “finished this section” as “learned it” — clicking through only proves you passed by; the real evidence is the reasons and work you wrote. Worked breakdown: answer interactive items yourself before reading feedback, and write real situations rather than polished phrases in reflections; the growth companion is an optional second pair of eyes — without it, the on-page examples and rubrics still carry you through."
           }
         },
         {
@@ -765,8 +765,8 @@
           "id": "m0-situations-intro",
           "type": "text",
           "body": {
-            "zh": "接著是六題情境判斷，每個面向一題。答錯沒有關係，答錯越多，代表後續有更多值得探索的學習需求，不需要反覆作答直到滿分。",
-            "en": "Next are six scenario questions, one per area. Wrong answers are fine: more of them simply means more worth exploring later. There is no need to retry until perfect."
+            "zh": "接著是六題情境判斷，每個面向一題。答錯沒有關係，答錯越多，代表後續有更多值得探索的學習需求，不需要反覆作答直到滿分。\n\n概念講解：情境判斷測的不是記憶，而是您在具體教案面前先看什麼——先看進度、活動熱不熱鬧，還是先看學生最後能做到什麼、拿什麼證明。好作答方式：先在心裡說出「這題的目標是什麼、證據是什麼」，再選最貼近的選項。壞作答方式：挑看起來最用心、最熱鬧或最像標準答案的選項，卻說不出它證明了什麼。示範拆解：讀題時圈三個詞——主詞是誰（教師還是學生）、動詞看不看得見、情境是練習中還是在新情境獨立完成；三個詞圈完，選項之間的差別通常就浮出來了。答錯正是診斷要的資料，不必重答到滿分。",
+            "en": "Next are six scenario questions, one per area. Wrong answers are fine: more of them simply means more worth exploring later. There is no need to retry until perfect.\n\nConcept: scenario questions test not memory but what you look at first in a concrete plan — pacing, how lively the activity is, or what students will finally do and how that will be proven. Good approach: say to yourself “what is the goal here, and what is the evidence?” before choosing. Poor approach: picking the option that looks most diligent, liveliest, or most like a model answer, without being able to say what it proves. Worked breakdown: circle three things as you read — who the subject is (teacher or students), whether the verb is visible, and whether the situation is guided practice or independent work in a new situation; once those are marked, the differences between options usually surface. Wrong answers are exactly the data the diagnostic wants; there is no need to retry to full marks."
           }
         },
         {
@@ -1175,8 +1175,8 @@
           "id": "m0-diagnostic-note",
           "type": "text",
           "body": {
-            "zh": "您的自評與情境判斷會彙整成本模組最後的個人診斷檔案，並依較弱的面向建議重點模組。自評是您對自己的看法，情境判斷是實際展現的判斷，兩者分開看，不合成一個分數。",
-            "en": "Your self-ratings and scenario judgements are gathered into your personal diagnostic file at the end of this module, with suggested focus modules from the weaker areas. Self-ratings are your view of yourself; scenario judgements show judgement in action. They are read separately, never combined into one score."
+            "zh": "您的自評與情境判斷會彙整成本模組最後的個人診斷檔案，並依較弱的面向建議重點模組。自評是您對自己的看法，情境判斷是實際展現的判斷，兩者分開看，不合成一個分數。\n\n概念講解：自評與情境判斷是兩種不同的證據。自評回答「我覺得自己多熟」，情境判斷回答「面對具體教案時我實際怎麼判」；兩者不一致不是誰錯了，而是最值得看的地方。好例子：您自評評量設計很高、情境題卻常選到只測記憶的選項——這個落差正好指出後續要練的是分辨證據，而不是再讀一次定義。壞例子：把兩者平均成一個分數，或只挑高的那個相信，落差就被藏起來了。示範拆解：看診斷檔案時逐面向問——我以為我會的，和我實際判的，一致嗎？不一致的面向，就是建議您重點走的模組。",
+            "en": "Your self-ratings and scenario judgements are gathered into your personal diagnostic file at the end of this module, with suggested focus modules from the weaker areas. Self-ratings are your view of yourself; scenario judgements show judgement in action. They are read separately, never combined into one score.\n\nConcept: self-ratings and scenario judgements are two different kinds of evidence. Self-ratings answer “how familiar do I feel?”, scenarios answer “how do I actually judge a concrete plan?”; disagreement between them is not an error — it is the most useful part. Good example: you rate your assessment design highly, yet in scenarios you keep choosing options that only test memory — that gap says what to practise is distinguishing evidence, not re-reading definitions. Poor example: averaging the two into one score, or believing only the higher one, hides the gap. Worked breakdown: in your diagnostic file, ask area by area — does what I thought I could do match how I actually judged? The mismatched areas are the modules suggested for your focus."
           }
         }
       ]
@@ -1391,8 +1391,8 @@
           "id": "m0-reveal",
           "type": "text",
           "body": {
-            "zh": "揭露後續結果：兩週後全班 30 人，只有 4 人能在沒有提示的情況下正確且適切地使用現在完成式。但請注意，僅憑一次寫作結果不能斷定教學失敗：學生的詞彙量、寫作能力、題目設計與應用機會，都可能影響表現。",
-            "en": "The later result: two weeks on, only 4 of 30 students could use the present perfect correctly and appropriately with no prompts. Note, though, that one writing result alone cannot prove the teaching failed: vocabulary, writing ability, task design, and chances to apply it may all have played a part."
+            "zh": "揭露後續結果：兩週後全班 30 人，只有 4 人能在沒有提示的情況下正確且適切地使用現在完成式。但請注意，僅憑一次寫作結果不能斷定教學失敗：學生的詞彙量、寫作能力、題目設計與應用機會，都可能影響表現。\n\n概念講解：這裡要學的是「證據能支持多大的推論」。課堂練習正確率高，支持的是「有提示、有剛教完的記憶時，學生選得出正確形式」；兩週後無提示寫作，測的是「自己想起來、自己決定用不用、還用得對」。兩者是不同的能力，數字落差不奇怪。好判讀：先問這份證據讓學生做了什麼、拿掉了什麼支持，再決定能下什麼結論。壞判讀：看到落差就斷定「這堂課失敗」或「學生沒認真」——詞彙、寫作負荷、題目是否給了使用機會，都還沒排除。示範拆解：把兩個數字各寫成一句話——「在什麼條件下，多少人做到什麼」；條件寫清楚，落差就從情緒變成設計問題：中間少了哪一段練習，讓學生從選得出走到自己用？",
+            "en": "The later result: two weeks on, only 4 of 30 students could use the present perfect correctly and appropriately with no prompts. Note, though, that one writing result alone cannot prove the teaching failed: vocabulary, writing ability, task design, and chances to apply it may all have played a part.\n\nConcept: what you are learning here is how large a claim evidence can support. High accuracy in class practice supports “with prompts and fresh memory, students can pick the correct form”; unprompted writing two weeks later tests “recalling it themselves, deciding to use it, and using it correctly”. These are different abilities, so a gap is unsurprising. Good reading: ask what the evidence asked students to do and what support was removed, then decide what conclusion is allowed. Poor reading: seeing the gap and declaring “the lesson failed” or “students did not try” — vocabulary, writing load, and whether the task even invited use have not been ruled out. Worked breakdown: write each figure as one sentence — “under what conditions, how many students did what”; once conditions are explicit, the gap turns from emotion into a design question: what practice in between would move students from choosing correctly to using it themselves?"
           }
         },
         {
@@ -1454,8 +1454,8 @@
           "id": "m0-case-summary",
           "type": "text",
           "body": {
-            "zh": "本節小結：學生參與度與學習成果需要分別觀察；不同類型的評量提供不同的學習證據；教師需要確認蒐集到的證據能回答原本的教學問題。如何建立有效的教學設計，下一模組正式展開。",
-            "en": "Summary: engagement and learning outcomes need separate observation; different assessments provide different kinds of evidence; and teachers need to check that the evidence collected answers the original teaching question. How to build effective teaching design begins in the next module."
+            "zh": "本節小結：學生參與度與學習成果需要分別觀察；不同類型的評量提供不同的學習證據；教師需要確認蒐集到的證據能回答原本的教學問題。如何建立有效的教學設計，下一模組正式展開。\n\n概念講解：參與、練習表現、獨立應用是三層不同的事，要分開看。參與回答「學生有沒有投入」，練習表現回答「有支持時做不做得到」，獨立應用回答「拿掉支持、換了情境還做不做得到」。好例子：一位教師記錄時分三欄——今天誰投入了、練習誰答對了、無提示任務誰自己用出來了——三欄對照，問題出在哪一層一目了然。壞例子：只記「今天氣氛很好、學生很開心」，下週寫作不理想時，手邊沒有任何資料能解釋為什麼。示範拆解：回想您最近一堂自認成功的課，試著把證據分進三層；哪一層是空的，就是您下一模組要先補的設計。",
+            "en": "Summary: engagement and learning outcomes need separate observation; different assessments provide different kinds of evidence; and teachers need to check that the evidence collected answers the original teaching question. How to build effective teaching design begins in the next module.\n\nConcept: engagement, practice performance, and independent application are three different layers, to be observed separately. Engagement answers “were students involved?”, practice answers “can they do it with support?”, independent application answers “can they still do it without support, in a new situation?”. Good example: a teacher records three columns — who was engaged today, who answered practice correctly, who used it unprompted — and the comparison shows exactly which layer has the problem. Poor example: recording only “great atmosphere, students were happy”, leaving no data to explain weak writing the next week. Worked breakdown: recall a recent lesson you judged successful and sort its evidence into the three layers; whichever layer is empty is the design gap to fill first in the next module."
           }
         }
       ]
@@ -1472,8 +1472,8 @@
           "id": "m0-choose-unit",
           "type": "text",
           "body": {
-            "zh": "選擇適合重新設計的單元，建議符合：能在三至五堂課內完成、曾經教授或近期即將教授、有明確教學對象、可以取得學生學習證據、有值得改善的教學問題、能在課程期間安排實踐。沒有真實授課機會時，可選平台提供的模擬案例，系統會標示為模擬實踐，不與真實課堂證據混用。",
-            "en": "Choose a unit suited to redesign: finishable in three to five lessons, taught before or coming up soon, with a clear group of students, obtainable learning evidence, a teaching problem worth improving, and room to practise during the course. Without a real class, you may use a platform simulation case, labelled as simulated practice and never mixed with real classroom evidence."
+            "zh": "選擇適合重新設計的單元，建議符合：能在三至五堂課內完成、曾經教授或近期即將教授、有明確教學對象、可以取得學生學習證據、有值得改善的教學問題、能在課程期間安排實踐。沒有真實授課機會時，可選平台提供的模擬案例，系統會標示為模擬實踐，不與真實課堂證據混用。\n\n概念講解：選單元是在選一個「練得完、看得到證據」的改造場地，不是在選您最拿手或最頭痛的單元。範圍太小，看不出設計問題；範圍太大，八週走不完，作品會停在半成品。好例子：選一個三至五堂課、近期要教、手邊有學生作品或能蒐集作品的單元——每改一版，都有真實證據回來對照。壞例子：選一整學期的課程，或選一個永遠不會再教的單元，改得再漂亮也驗證不了。示範拆解：拿候選單元逐項對上面的條件打勾，缺哪一項就先補哪一項（例如先想好證據怎麼蒐集）；若用模擬案例，記得它只能練設計判斷，不能當真實課堂成效。",
+            "en": "Choose a unit suited to redesign: finishable in three to five lessons, taught before or coming up soon, with a clear group of students, obtainable learning evidence, a teaching problem worth improving, and room to practise during the course. Without a real class, you may use a platform simulation case, labelled as simulated practice and never mixed with real classroom evidence.\n\nConcept: choosing a unit means choosing a redesign site you can finish and gather evidence from — not your strongest or most painful unit. Too small and design problems stay invisible; too large and eight weeks cannot finish it, leaving half-built work. Good example: a three-to-five-lesson unit you will teach soon, with student work on hand or collectable — every revision gets real evidence back. Poor example: a whole semester's course, or a unit you will never teach again, which can be polished but never verified. Worked breakdown: check your candidate against each condition above; whatever is missing, fix that first (for example, decide how evidence will be collected). If you use a simulation case, remember it trains design judgement only; it is not real classroom effectiveness."
           }
         },
         {
@@ -1842,16 +1842,16 @@
           "id": "m0-report-preview",
           "type": "text",
           "body": {
-            "zh": "完成本模組後，系統會彙整您的個人診斷檔案：最初判斷、備課習慣、自評與情境判斷、改造專案、原始教案、教學困境、假設與個人目標，存在這台裝置並可下載。正式能力等級尚未評定。",
-            "en": "When you finish this module, your personal diagnostic file is gathered for you: initial judgement, planning habits, self-ratings and scenario judgements, redesign project, original plan, dilemma, hypothesis, and personal goal, kept on this device and downloadable. No formal ability level has been assessed."
+            "zh": "完成本模組後，系統會彙整您的個人診斷檔案：最初判斷、備課習慣、自評與情境判斷、改造專案、原始教案、教學困境、假設與個人目標，存在這台裝置並可下載。正式能力等級尚未評定。\n\n概念講解：診斷檔案的用途是「之後對照」，不是「現在定級」。它保存的是您的起點想法，讓課程結束時您能親眼看見自己哪裡變了、哪裡沒變。好例子：檔案裡最初判斷與備課習慣原封不動，結尾您自己寫下新的判斷，兩相對照，改變有憑有據。壞例子：中途回去把最初的回答改漂亮——檔案還在，對照的價值就沒了。示範拆解：下載保存前快速掃一遍，確認每一欄寫的是真實狀況而非應該的答案；正式能力等級尚未評定，所以檔案裡不會有等級，這是誠實標示，不是漏掉。",
+            "en": "When you finish this module, your personal diagnostic file is gathered for you: initial judgement, planning habits, self-ratings and scenario judgements, redesign project, original plan, dilemma, hypothesis, and personal goal, kept on this device and downloadable. No formal ability level has been assessed.\n\nConcept: the diagnostic file exists for later comparison, not for grading you now. It preserves your starting thinking so that at the end you can see with your own eyes what changed and what did not. Good example: your initial judgement and planning habits stay untouched, you write a new judgement at the end, and the change is documented. Poor example: going back midway to prettify your first answers — the file remains, but its comparative value is gone. Worked breakdown: before downloading, scan each field and confirm it holds your real situation, not the answer you think you should give; no formal ability level has been assessed, so none appears in the file — that is honest labelling, not an omission."
           }
         },
         {
           "id": "m0-snapshot-note",
           "type": "text",
           "body": {
-            "zh": "您在這一節保存的原始教案是起點快照：之後的模組會另外寫修訂版，不會覆蓋這份原始版本。第八模組會把兩者放在一起對照。",
-            "en": "The original plan you save here is your starting snapshot: later modules write revisions separately and never overwrite it. Module 8 puts the two side by side."
+            "zh": "您在這一節保存的原始教案是起點快照：之後的模組會另外寫修訂版，不會覆蓋這份原始版本。第八模組會把兩者放在一起對照。\n\n概念講解：快照的意思是「凍結起點」。原始教案保存的是您學這門課之前的真實設計，之後每一版修訂另外寫，兩者並排才看得出設計思考的移動。好例子：M8 對照時，您能指出「原版目標欄寫的是進度，修訂版寫的是學生能做到的事」——改變具體、可指認。壞例子：直接在原檔上邊學邊改，改完只剩最新版，您再也說不清自己原本卡在哪裡。示範拆解：保存前確認這份教案是未經本課方法修飾的原貌，粗糙沒關係；粗糙正是它作為起點證據的價值。",
+            "en": "The original plan you save here is your starting snapshot: later modules write revisions separately and never overwrite it. Module 8 puts the two side by side.\n\nConcept: a snapshot freezes the starting point. Your original plan preserves your real design from before this course; each revision is written separately, and only side by side can you see your design thinking move. Good example: in M8 you can point and say “the original goal box held pacing; the revised one holds what students can do” — the change is concrete and identifiable. Poor example: editing the original file as you learn, leaving only the latest version and no way to say where you were stuck. Worked breakdown: before saving, confirm this plan is unpolished by this course's methods; roughness is fine — it is exactly what makes it evidence of your starting point."
           }
         },
         {

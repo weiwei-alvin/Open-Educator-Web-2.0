@@ -1,4 +1,8 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
+## 2026-12-31 小卡：全課62節補教學教材（分支 `fix-53-teaching`，未推送）
+
+使用者指出 5.3 GRASPS 只有任務無教學，確認全課同病。M0–M8 共62節逐節擴寫既有 text 區塊：概念講解、好壞例子對照、常見錯誤、示範拆解，教學在任務之前；5.3 六要素逐欄（是什麼／好例／壞例／常見錯誤）＋完整示範拆解。中英同步、中文您稱呼、id／答案／案例數據未動、區塊數不變。教學變長使 m1.part2/m2/m3/m5/m6/m8 超100KB，依 FIX-29 拆 part2/part3 檔並更新 course.json unitFiles 與 catalog 接線，組裝後內容不變。驗證：lint 0 錯誤（5既有警告）、check:content 通過、npm test 211/211。未驗證：真瀏覽器閱讀體驗、各節建議時間未隨教學長度調整（待裁示）、試學。未推送，待核准。
+
 
 > 更正註（2026-12-29，FIX-10）：以下 12-28～12-29 各條「未推送／未部署／待核准」是寫作當下狀態；這些改動多數已推送 main 並部署公開站（見 git log）。D2 README 已改 IndexedDB、D5 課綱形式移除不存在的工作坊、D6 tour 文案改兩個入口、D7 藍圖已入 repo `docs/backward-design/blueprint.md`。
 

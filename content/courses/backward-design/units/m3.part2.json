@@ -1,0 +1,621 @@
+{
+ "id": "m3",
+ "steps": [
+  {
+   "id": "s34",
+   "title": {
+    "en": "3.4 Enduring understandings",
+    "zh": "3.4 核心理解"
+   },
+   "minutes": 25,
+   "blocks": [
+    {
+     "id": "m3-obj-3-4",
+     "type": "text",
+     "body": {
+      "zh": "本節目標：您能寫出以學生將理解開頭、可辯論且能引導評量的核心理解敘述。",
+      "en": "Section goal: You can write enduring understanding statements that begin with what students will understand, are debatable, and can guide assessment."
+     }
+    },
+    {
+     "body": {
+      "en": "3.4 | Building Enduring Understandings\n\nConcept (Enduring Understanding): an enduring understanding expands a big idea into one complete, testable claim, written as \"Students will understand that …\" It has four features: it is a complete claim (stating a relationship, not just a topic), it is debatable (it needs evidence and can be revised by a counterexample; debatable does not mean there is no right or wrong), it transfers (it holds in other situations), and it guides assessment (you can imagine what student performance would test it).\nWriting steps: start with the concept; turn it into a relationship sentence stating what affects what and under what conditions; deliberately look for a counterexample or boundary case; if the counterexample stands, revise by adding a qualifier (often, when …, in cases where …); finally ask: what would a student have to do for me to believe they understand this sentence?\nQualifiers are not weakness but accuracy. A claim without conditions is easily toppled by one counterexample, and it misleads students into over-applying a rule.\n\nStrong vs. weak: weak versions come in three kinds — topic only (\"Students will understand the present perfect\"), activity only (\"Students will complete the interview worksheet\"), and slogan only (\"Students will understand that honesty matters,\" which cannot be assessed). A stronger version states a relationship and its conditions, for example: \"What a map keeps and leaves out shapes how readers judge a place, and the mapmaker's purpose decides what stays and what goes\" — debatable, open to counterexamples, and testable through a task.\nCommon mistakes: absolutizing (\"whenever …, always …\"), writing the teaching activity into the claim, and writing so broadly that no counterexample can be found. A claim with no possible counterexample usually cannot guide assessment either.\n\nYour task in this section: write the concept as a complete, debatable statement, and use supporting and contrary cases to check its range of applicability.\n\nSuggested time: 25 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 14 minutes on your own design, and 3 minutes comparing and revising.",
+      "zh": "3.4｜建立核心理解（Enduring Understandings）\n\n概念講解（核心理解 Enduring Understanding）：核心理解是把核心概念展開成一句完整、可檢驗的主張，寫法是「學生將理解：……」。它有四個特徵：是完整主張（說出關係，不只是主題）、可辯論（需要證據支持，也可能被反例修正；可辯論不等於沒有對錯）、可遷移（換情境還成立）、能引導評量（想得出什麼學生表現可以檢驗它）。\n寫作步驟：先寫概念；再把概念寫成關係句，說清什麼影響什麼、在什麼條件下；接著主動找一個反例或邊界案例；若反例成立，就加上限定條件（往往、當……時、在……情況下）修訂；最後問自己：學生做到什麼，我才相信他理解了這句話？\n限定詞不是軟弱，而是準確。沒有條件的主張很容易被一個反例推翻，也會誤導學生把規則用過頭。\n\n好壞對照：弱的寫法有三種——只有主題（「學生將理解現在完成式」）、只有活動（「學生將完成訪談學習單」）、只有口號（「學生將理解誠實很重要」，無法評量）。較好的寫法說出關係與條件，例如「地圖的取捨會影響讀者對一個地方的判斷，製圖者的目的決定了留下什麼、刪去什麼」——可以辯論、可以找反例、也可以設計任務檢驗。\n常見錯誤：絕對化（「只要……就一定……」）、把教學活動寫進主張、寫得太寬泛以至於找不到反例。找不到反例的主張，通常也無法引導評量。\n\n本節任務：請您將概念寫成可討論的完整陳述，用正反案例檢查適用範圍。\n\n建議 25 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 14 分鐘、比對修訂 3 分鐘。"
+     },
+     "id": "m3-pkg-3-4-task",
+     "type": "text"
+    },
+    {
+     "id": "m3-pkg-3-4-demo",
+     "type": "text",
+     "body": {
+      "zh": "示範：從標籤到完整主張\n「了解現在完成式」沒有說明要懂的關係。改為「談截至目前的經驗與回述某次已結束的事件，說話者往往會改變時間視角，時態也會跟著調整。」\n\n示範拆解：逐段看改寫做了什麼——「談截至目前的經驗與回述某次已結束的事件」給出兩個要比較的條件；「說話者往往會改變時間視角」說出關係，並用「往往」保留例外空間；「時態也會跟著調整」把關係落到可觀察的語言選擇。原句「了解現在完成式」三者皆無，所以無法設計檢驗任務。檢驗這句主張的方法，是找兩段對話：一句問經驗、一句追問事件，看學生能否說明時態為何不同；若學生能舉出不切換也成立的例子，正好用來修訂主張的條件。",
+      "en": "Demonstration: From a Label to a Complete Claim\n\"Understand the present perfect\" does not state the relationship to be understood. Revise it to: \"When talking about experience up to now versus recounting a finished event, speakers often shift their time perspective, and the tense adjusts accordingly.\"\n\nUnpacking the demonstration: look at what the revision does, part by part — \"experience up to now versus recounting a finished event\" sets up the two conditions to compare; \"speakers often shift their time perspective\" states the relationship, with \"often\" leaving room for exceptions; \"the tense adjusts accordingly\" lands the relationship on an observable language choice. The original, \"understand the present perfect,\" has none of the three, so no testing task can be designed from it. To test this claim, take two lines of dialogue — one asking about experience, one following up on an event — and see whether students can explain why the tense differs; if a student finds a case where not switching also works, that is exactly the material for revising the claim's conditions."
+     }
+    },
+    {
+     "hint": {
+      "en": "Write down your judgment and the clues behind it before reading the reference analysis below.",
+      "zh": "請先寫下您的判斷與線索，再閱讀下方參考解析。"
+     },
+     "id": "m3-pkg-3-4-judge",
+     "prompt": {
+      "en": "Revise the statement \"Whenever no time is mentioned, the present perfect must be used,\" and test your revision with two English sentences.",
+      "zh": "請您修正「只要沒有說時間，就一定要用現在完成式」，並用兩句英文驗證。"
+     },
+     "type": "reflection"
+    },
+    {
+     "body": {
+      "en": "Reference analysis (read only after completing the judgment above)\n\n\"Have you ever volunteered?\" asks about experience up to now. \"How did it go?\" follows up on a known event and uses the past tense even though no time is stated explicitly. The shared background of the conversation must be taken into account.\n\nBring it back to your lesson plan (workbook task): write one complete claim, one supporting example, and one boundary case, then revise the claim once in light of the counterexample. In the workbook, record your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: write the concept as a complete, debatable statement, and use supporting and contrary cases to check its range of applicability. Mark where in your work a peer can verify this requirement, and fill any gaps with another concrete example.",
+      "zh": "參考解析（先完成上方判斷再讀）\n\nHave you ever volunteered? 問截至現在的經驗。How did it go? 承接已知事件，雖無明寫時間仍用過去式。要考慮對話共同背景。\n\n帶回您的教案（工作表任務）：寫一個完整主張、一個支持例、一個邊界案例，依據反例再改寫一次。請在工作表填寫初稿或回答、支持判斷的材料，以及比對範例後保留或改動的地方。\n\n交件前核對：將概念寫成可討論的完整陳述，用正反案例檢查適用範圍。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。"
+     },
+     "id": "m3-pkg-3-4-answer",
+     "type": "text"
+    },
+    {
+     "id": "m3-check-3-4",
+     "type": "choice",
+     "prompt": {
+      "en": "Which sentence best fits the form of an enduring understanding?",
+      "zh": "下列哪一句最符合核心理解的寫法？"
+     },
+     "options": [
+      {
+       "feedback": {
+        "en": "The specific content of the understanding is missing.",
+        "zh": "未說出理解的具體內容。"
+       },
+       "id": "a",
+       "label": {
+        "en": "Students will understand talking about experiences",
+        "zh": "學生將理解經驗談話"
+       }
+      },
+      {
+       "feedback": {
+        "en": "This is a memory goal, not an insight.",
+        "zh": "這是記憶目標，不是洞見。"
+       },
+       "id": "b",
+       "label": {
+        "en": "Students will recite ten verb forms",
+        "zh": "學生將背出十個動詞變化"
+       }
+      },
+      {
+       "feedback": {
+        "en": "This is an activity, not an understanding.",
+        "zh": "這是活動，不是理解。"
+       },
+       "id": "c",
+       "label": {
+        "en": "Students will complete an interview worksheet",
+        "zh": "學生將完成訪談學習單"
+       }
+      },
+      {
+       "feedback": {
+        "en": "Correct. This is a complete, discussable judgment.",
+        "zh": "正確，這是可討論的完整判斷。"
+       },
+       "id": "d",
+       "label": {
+        "en": "Students will understand that how experience is stated affects listeners' judgment of the present state",
+        "zh": "學生將理解，經驗的說法會影響聽者對現在狀態的判斷"
+       }
+      }
+     ],
+     "answer": "d",
+     "concept": {
+      "en": "Form and quality of enduring understandings",
+      "zh": "核心理解的句式與品質"
+     },
+     "hint": {
+      "en": "Look for a sentence stating an insight that can be debated.",
+      "zh": "請找說出洞見內容、且能被辯論的句子。"
+     },
+     "explanation": {
+      "en": "The sentence states a relation between language choice and listener judgment and can guide explanation-based assessment.",
+      "zh": "該句指出語言選擇與聽者判斷的關係，能引導解釋型評量。"
+     }
+    },
+    {
+     "id": "m3-task-3-4",
+     "type": "reflection",
+     "prompt": {
+      "en": "Write two enduring understandings for your unit, attach one student task that could test each, and delete any version that is only a topic name.",
+      "zh": "請為您的單元寫兩句核心理解，每句後附一個能檢驗它的學生任務，並刪去只剩主題名稱的版本。"
+     },
+     "hint": {
+      "en": "After writing, ask whether students could support or challenge the sentence with examples. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on.",
+      "zh": "寫完後自問學生能否用例子支持或反駁這句話。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s35",
+   "title": {
+    "en": "3.5 Essential questions",
+    "zh": "3.5 核心問題"
+   },
+   "minutes": 25,
+   "blocks": [
+    {
+     "id": "m3-obj-3-5",
+     "type": "text",
+     "body": {
+      "zh": "本節目標：您能提出開放、反覆出現且能引發探究的核心問題，並與一般提問區分。",
+      "en": "Section goal: You can pose essential questions that are open, recurring, and inquiry-provoking, and distinguish them from ordinary questions."
+     }
+    },
+    {
+     "body": {
+      "en": "3.5 | Designing Essential Questions\n\nConcept (Essential Question): an essential question organizes inquiry across a whole unit. It has four features: it is open (several answers can be supported with evidence), recurring (it can be revisited across texts, cases, or units, and the second answer goes deeper than the first), inquiry-provoking (it forces students to cite evidence, compare answers, and revise judgments), and connected to the enduring understanding (its answers lead toward the claim you want students to grasp). Open does not mean boundless — an essential question still needs a disciplinary focus.\nEssential questions and ordinary questions divide the labor rather than replacing each other: closed questions check recall and basic understanding and suit quick-fire use; essential questions organize inquiry and suit repeated discussion. A unit needs both.\nRewriting steps: find the big-idea relationship behind a closed question; re-ask it as \"when, why, or how do we decide\"; check that two reasonable positions can be taken; then plan a second occasion for revisiting it, confirming there is room for the answer to deepen.\n\nStrong vs. weak: weak questions come in two kinds — so closed that only one answer exists (\"In what year was the author born?\"), or so open that there is no focus (\"Do you like this poem?\" invites only a stance, with no evidence to advance it). A stronger question is \"Why is the same event told differently to different listeners?\" — several positions are possible, each must cite the wording and the listener for support, and the question can be asked again of another text.\nCommon mistakes: writing the essential question as a yes-or-no question, as an activity instruction (\"complete exercise three\" is not a question), or so large that it disconnects from the unit (\"What is happiness?\" is only a chat topic if it does not connect to this unit's concept).\n\nYour task in this section: turn a closed question into one that can be inquired into repeatedly, and describe the different viewpoints it may invite.\n\nSuggested time: 25 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 14 minutes on your own design, and 3 minutes comparing and revising.",
+      "zh": "3.5｜設計核心問題（Essential Questions）\n\n概念講解（核心問題 Essential Question）：核心問題是能組織整個單元探究的問題。它有四個特徵：開放（有多個能用證據支持的答案）、反覆（能在不同文本、案例或單元中重訪，而且第二次回答會比第一次更深）、引發探究（迫使學生引用證據、比較答案、修正判斷）、連結核心理解（問題的答案正好通往您要學生理解的主張）。開放不等於漫無邊際——核心問題仍要有學科焦點。\n核心問題與一般提問是分工關係，不是取代關係：封閉題查記憶與基本理解，適合快問快答；核心問題組織探究，適合反覆討論。一個單元兩者都需要。\n改寫步驟：先找封閉題背後的核心概念關係；再改問「何時、為何、如何決定」；接著檢查能否提出兩個都有道理的立場；最後安排第二次重訪的時機，確認答案有變深的空間。\n\n好壞對照：弱的問題有兩種——封閉到只有一個答案（「作者生於哪一年？」），或開放到沒有焦點（「您喜歡這首詩嗎？」只能表態，無法用證據推進）。較好的問題如「同一件事，為何對不同聽者要說得不同？」——可以提出多種立場，每種立場都要引用說法與聽者來支持，換一篇文章還能再問一次。\n常見錯誤：把核心問題寫成是非題、寫成活動指令（「請完成第三題」不是問題）、寫得太大而與單元脫節（「什麼是幸福？」若與本單元概念無連結，就只是聊天題）。\n\n本節任務：請您將封閉題改為能反覆探究的問題，說明可能的不同觀點。\n\n建議 25 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 14 分鐘、比對修訂 3 分鐘。"
+     },
+     "id": "m3-pkg-3-5-task",
+     "type": "text"
+    },
+    {
+     "id": "m3-pkg-3-5-demo",
+     "type": "text",
+     "body": {
+      "zh": "示範：快問快答與核心問題\n「go 的過去分詞是什麼？」適合快問快答。「同一段經驗，為何在履歷和日記裡會說得不同？」能帶出目的與時間視角。\n\n示範拆解：兩題問的是同一課，功能卻不同。第一題只有一個正確答案，測的是記憶，答完就結束；它的價值在快速確認先備知識，不在探究。第二題沒有唯一答案：學生可以主張履歷要呈現與現在有關的能力，也可以主張日記保留事件本身的完整，兩種立場都要引用寫法與讀者來支持；而且換一段經驗、換一種文體，還能再問一次，答案會隨著新證據修正。判斷一個問題是不是核心問題，就看三件事：能否有兩個有據的立場、能否重訪、答案是否通往核心理解。",
+      "en": "Demonstration: Quick Recall Versus an Essential Question\n\"What is the past participle of go?\" suits quick-fire recall. \"Why is the same experience told differently in a résumé and in a diary?\" brings out purpose and time perspective.\n\nUnpacking the demonstration: the two questions come from the same lesson but serve different functions. The first has one correct answer and measures recall; once answered, it is finished. Its value is quickly confirming prerequisite knowledge, not inquiry. The second has no single answer: students may argue that a résumé presents ability relevant to the present, or that a diary preserves the event itself in full, and either position must cite the writing and its reader for support; with a different experience or genre, the question can be asked again, and answers can be revised as new evidence arrives. To judge whether a question is essential, check three things: can two evidence-based positions be taken, can it be revisited, and do its answers lead toward the enduring understanding?"
+     }
+    },
+    {
+     "hint": {
+      "en": "Write down your judgment and the clues behind it before reading the reference analysis below.",
+      "zh": "請先寫下您的判斷與線索，再閱讀下方參考解析。"
+     },
+     "id": "m3-pkg-3-5-judge",
+     "prompt": {
+      "en": "Turn \"How many rhetorical questions did the author use?\" into a question that can be revisited across two texts, and propose two possible positions.",
+      "zh": "請您把「作者用了幾個反問句？」改成能在兩篇文章中重訪的問題，並提出兩個可能立場。"
+     },
+     "type": "reflection"
+    },
+    {
+     "body": {
+      "en": "Reference analysis (read only after completing the judgment above)\n\nFor example: \"When do rhetorical questions persuade readers, and when do they put readers off?\" One position holds that they provoke thought; another, that they create a sense of pressure. Both must point to specific wording and audience.\n\nBring it back to your lesson plan (workbook task): rewrite one closed question, attaching two reasonable responses, the evidence required, and a second occasion for revisiting it. In the workbook, record your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: turn a closed question into one that can be inquired into repeatedly, and describe the different viewpoints it may invite. Mark where in your work a peer can verify this requirement, and fill any gaps with another concrete example.",
+      "zh": "參考解析（先完成上方判斷再讀）\n\n例如「反問何時能說服讀者，何時會讓人反感？」可主張促進思考，也可主張造成壓迫；兩者都要指出語句和受眾。\n\n帶回您的教案（工作表任務）：改寫一個封閉題，附兩種合理回應、所需證據和第二次重訪時機。請在工作表填寫初稿或回答、支持判斷的材料，以及比對範例後保留或改動的地方。\n\n交件前核對：將封閉題改為能反覆探究的問題，說明可能的不同觀點。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。"
+     },
+     "id": "m3-pkg-3-5-answer",
+     "type": "text"
+    },
+    {
+     "id": "m3-check-3-5",
+     "type": "choice",
+     "prompt": {
+      "en": "Which of the following is most like an essential question?",
+      "zh": "下列哪一個最像核心問題？"
+     },
+     "options": [
+      {
+       "feedback": {
+        "en": "Correct. It is open and supports recurring inquiry.",
+        "zh": "正確，它開放且能反覆探究。"
+       },
+       "id": "a",
+       "label": {
+        "en": "How do we decide whether a piece of the past still relates to the present?",
+        "zh": "我們如何決定一段過去是否還與現在有關？"
+       }
+      },
+      {
+       "feedback": {
+        "en": "This is a recall check with a single answer.",
+        "zh": "這是記憶檢查，有單一答案。"
+       },
+       "id": "b",
+       "label": {
+        "en": "What is the past participle of this verb?",
+        "zh": "這個動詞的過去分詞是什麼？"
+       }
+      },
+      {
+       "feedback": {
+        "en": "This is a task instruction, not a question.",
+        "zh": "這是任務指令，不是問題。"
+       },
+       "id": "c",
+       "label": {
+        "en": "Please complete exercise three in the textbook",
+        "zh": "請完成課本第三題"
+       }
+      },
+      {
+       "feedback": {
+        "en": "This is a classification check with limited inquiry space.",
+        "zh": "這是分類檢查，探究空間有限。"
+       },
+       "id": "d",
+       "label": {
+        "en": "Is this sentence affirmative or negative?",
+        "zh": "這句話是肯定句還是否定句？"
+       }
+      }
+     ],
+     "answer": "a",
+     "concept": {
+      "en": "Criteria for essential questions",
+      "zh": "核心問題的判準"
+     },
+     "hint": {
+      "en": "Look for a question with no single answer that is worth returning to.",
+      "zh": "請找沒有單一答案、且值得反覆回來的問題。"
+     },
+     "explanation": {
+      "en": "The question requires judging the relation between past and present and can deepen across the whole unit.",
+      "zh": "該問題要求判斷過去與現在的關係，能在整個單元中反覆深化。"
+     }
+    },
+    {
+     "id": "m3-task-3-5",
+     "type": "reflection",
+     "prompt": {
+      "en": "Write three candidate essential questions for your unit, screen them by openness, recurrence, and connection to the enduring understanding, and keep the best one with your reasons.",
+      "zh": "請為您的單元寫三個候選核心問題，依開放性、反覆性與連結核心理解三項標準篩選，保留最佳一個並說明理由。"
+     },
+     "hint": {
+      "en": "If a question can be answered with one definition, it is probably not essential. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on.",
+      "zh": "若問題能用一句定義答完，它多半不是核心問題。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s36",
+   "title": {
+    "en": "3.6 Long-term transfer goals",
+    "zh": "3.6 長期遷移目標"
+   },
+   "minutes": 25,
+   "blocks": [
+    {
+     "id": "m3-obj-3-6",
+     "type": "text",
+     "body": {
+      "zh": "本節目標：您能寫出單元結束數月後仍期望學生獨立運用的長期遷移目標與其證據。",
+      "en": "Section goal: You can write a long-term transfer goal describing independent use expected months after the unit, together with its evidence."
+     }
+    },
+    {
+     "body": {
+      "en": "3.6 | Setting Long-Term Transfer Goals\n\nConcept (Transfer Goal): a long-term transfer goal describes performance students can still carry out independently months after the unit, away from classroom practice conditions. It differs from a unit goal in its conditions: a unit goal is met with classroom prompting, while a transfer goal must be met through the student's own judgment, with a new audience, purpose, or situation.\nA complete transfer goal has five components: the new situation (where, facing whom), the independent decisions (what the student must judge alone), the prompts withdrawn (which scaffolds that made judgments for the student are removed), the resources kept (tools normally available in real life, such as looking up nouns or checking notes), and the criteria and evidence of success (what counts as success, and where it will be visible later). A useful frame is: \"Faced with …, even without …, still able to …; as shown by …\"\nKeeping resources is not lowering the bar. Real use permits looking things up; what must be withdrawn is prompting that hands over the key judgment, such as complete question sentences, answer order, or step-by-step instructions.\n\nStrong vs. weak: weak versions come in three kinds — memory plus time only (\"still remembers ten words after three months\"), slogan only (\"uses English in daily life,\" with no situation and no evidence), and difficulty only (reciting a longer dialogue, where no decision becomes new). A stronger version: \"Later, when recruiting for a club and facing an unrehearsed answer, even without question prompts, still able to ask about experience and follow up on details; as shown by whether experience and specific events stay distinct in the conversation record.\"\nCommon mistakes: treating difficulty as transfer, withdrawing every tool until the task becomes a memory test, and making the situation look new while the task has already made the key decisions. After writing, check: does this goal reach beyond what this unit's test can prove? If the test alone can prove it completely, it is probably not yet a transfer goal.\n\nYour task in this section: specify the new situation, the student's independent actions, and the prompts to be withdrawn, and write a long-term transfer goal.\n\nSuggested time: 30 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 19 minutes on your own design, and 3 minutes comparing and revising.",
+      "zh": "3.6｜建立長期遷移目標\n\n概念講解（遷移目標 Transfer Goal）：長期遷移目標描述單元結束數月後、離開課堂練習條件時，學生仍能獨立運用的表現。它與單元目標的差別在條件：單元目標在課堂提示下達成，遷移目標要在新對象、新目的或新情境中，靠學生自己的判斷達成。\n一句完整的遷移目標包含五個成分：新情境（在哪裡、面對誰）、自主決策（學生自己要判斷什麼）、撤除的提示（哪些替學生做判斷的鷹架拿掉了）、保留的資源（正常生活裡本來就能用的工具，如查名詞、看筆記）、成功判準與證據（做到什麼樣子算成功、日後從哪裡看得出來）。可用句型：「面對……，即使沒有……，仍能……；從……看出。」\n保留資源不是放水。真實運用本來就允許查資料；要撤除的，是直接給出關鍵判斷的提示，例如完整問句、答案順序、逐步指令。\n\n好壞對照：弱的寫法有三種——只有記憶加時間（「三個月後還記得十個單字」）、只有口號（「在生活中運用英文」，無情境也無證據）、只有難度（背更長的對話，決策並沒有變新）。較好的寫法如「日後在社團招募時，面對沒預演過的回答，即使沒有問句提示，仍能詢問經驗並承接細節追問；從對話紀錄中經驗與事件是否分清看出」。\n常見錯誤：把難度當遷移、撤除所有工具變成記憶測驗、情境看似新但關鍵決策已被題目做完。寫完後請檢查：這個目標是否超出本單元測驗的範圍？若測驗就能完全證明，它大概還不是遷移目標。\n\n本節任務：請您指定新情境、學生自主動作與撤除的提示，寫出長期遷移目標。\n\n建議 30 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 19 分鐘、比對修訂 3 分鐘。"
+     },
+     "id": "m3-pkg-3-6-task",
+     "type": "text"
+    },
+    {
+     "id": "m3-pkg-3-6-demo",
+     "type": "text",
+     "body": {
+      "zh": "示範：從旅行對話到招募志工\n課堂示範旅行對話。日後學生在招募志工時，能自己詢問經驗、根據回答追問一件事，並讓聽者分辨一般經驗和具體事件。可以帶關鍵名詞表。\n\n示範拆解：先看什麼變了——對象從課堂搭檔變成來應徵的同學，目的從練習句型變成了解對方是否適合，資訊從事先排練變成事前未知，所以學生必須自己決定問什麼、追問哪一件事。再看什麼保留——關鍵名詞表可以帶，因為查名詞不替學生做時態與追問的判斷。最後看成功判準：不是句子全對，而是聽者能分辨一般經驗與具體事件。課堂的旅行對話是鷹架，招募志工才是目標；兩者用的語言相近，決策的歸屬完全不同。",
+      "en": "Demonstration: From a Travel Dialogue to Recruiting Volunteers\nThe class demonstrates a travel dialogue. Later, when recruiting volunteers, the student can ask about experience independently, follow up on one point based on the answer, and let the listener distinguish general experience from a specific event. A list of key nouns may be brought along.\n\nUnpacking the demonstration: first, what changed — the audience shifts from a classroom partner to a classmate applying to volunteer, the purpose from practicing patterns to finding out whether the person is suitable, and the information from rehearsed to unknown in advance, so the student must decide what to ask and what to follow up on. Next, what is kept — the key-noun list may be brought, because looking up nouns does not make the tense and follow-up judgments for the student. Finally, the criterion of success: not error-free sentences, but whether the listener can distinguish general experience from a specific event. The classroom travel dialogue is the scaffold; recruiting volunteers is the goal. The language is similar, but who owns the decisions is entirely different."
+     }
+    },
+    {
+     "hint": {
+      "en": "Write down your judgment and the clues behind it before reading the reference analysis below.",
+      "zh": "請先寫下您的判斷與線索，再閱讀下方參考解析。"
+     },
+     "id": "m3-pkg-3-6-judge",
+     "prompt": {
+      "en": "Turn \"Without any tools, recite ten example sentences from memory\" into a task in which transfer can be observed.",
+      "zh": "請您把「不給任何工具，背出十句例句」改成能觀察遷移的任務。"
+     },
+     "type": "reflection"
+    },
+    {
+     "body": {
+      "en": "Reference analysis (read only after completing the judgment above)\n\nChange it to choosing an activity partner for a club, with the partner offering an experience on the spot; looking up nouns is allowed, but no question sentences are provided. Making recitation harder does not necessarily produce new decisions.\n\nBring it back to your lesson plan (workbook task): use the frame \"Faced with…, even without…, still able to…; as shown by…\" to write one cross-context goal, labeled as the long-term transfer goal. In the workbook, record your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: specify the new situation, the student's independent actions, and the prompts to be withdrawn, and write a long-term transfer goal. Mark where in your work a peer can verify this requirement, and fill any gaps with another concrete example.",
+      "zh": "參考解析（先完成上方判斷再讀）\n\n換成為社團選擇活動搭檔，讓對方臨時提供一段經驗；允許查名詞但不給問句。背誦難度增加也未必產生新的決策。\n\n帶回您的教案（工作表任務）：用「面對…，即使沒有…，仍能…；從…看出」寫一個跨情境目標，標為長期遷移目標。請在工作表填寫初稿或回答、支持判斷的材料，以及比對範例後保留或改動的地方。\n\n交件前核對：指定新情境、學生自主動作與撤除的提示，寫出長期遷移目標。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。"
+     },
+     "id": "m3-pkg-3-6-answer",
+     "type": "text"
+    },
+    {
+     "id": "m3-check-3-6",
+     "type": "choice",
+     "prompt": {
+      "en": "Which of the following best fits a long-term transfer goal?",
+      "zh": "下列哪一項最符合長期遷移目標？"
+     },
+     "options": [
+      {
+       "feedback": {
+        "en": "This is a short-term test result.",
+        "zh": "這是短期測驗結果。"
+       },
+       "id": "a",
+       "label": {
+        "en": "Score ninety on this week's quiz",
+        "zh": "本週小考達到九十分"
+       }
+      },
+      {
+       "feedback": {
+        "en": "This still depends on prompting and does not show independent use.",
+        "zh": "仍依賴提示，未展現獨立運用。"
+       },
+       "id": "b",
+       "label": {
+        "en": "Complete dialogue practice with teacher prompting",
+        "zh": "在教師提示下完成對話練習"
+       }
+      },
+      {
+       "feedback": {
+        "en": "Correct. The situation is real and the performance independent.",
+        "zh": "正確，情境真實且表現獨立。"
+       },
+       "id": "c",
+       "label": {
+        "en": "Later, in real conversation, independently talk about experiences and respond to follow-up questions",
+        "zh": "日後在真實交談中自行談論經驗並回應追問"
+       }
+      },
+      {
+       "feedback": {
+        "en": "Recitation is not transfer use.",
+        "zh": "背誦不等於遷移運用。"
+       },
+       "id": "d",
+       "label": {
+        "en": "Recite the textbook dialogue in full",
+        "zh": "背誦課本對話全文"
+       }
+      }
+     ],
+     "answer": "c",
+     "concept": {
+      "en": "Long-term, independent, real situations",
+      "zh": "長期、獨立與真實情境"
+     },
+     "hint": {
+      "en": "Look for performance over a longer time span without prompting.",
+      "zh": "請找時間拉長且無人提示的表現。"
+     },
+     "explanation": {
+      "en": "Long-term transfer requires delay, independence, and a real situation together.",
+      "zh": "長期遷移強調延遲、獨立與真實情境三者同時成立。"
+     }
+    },
+    {
+     "id": "m3-task-3-6",
+     "type": "reflection",
+     "prompt": {
+      "en": "Write one long-term transfer goal, noting the expected situation, degree of independence, and evidence collectable months later, and check that it goes beyond the unit test.",
+      "zh": "請寫一項長期遷移目標，註明預期情境、獨立程度與數月後可蒐集的證據，並檢查它是否超出本單元測驗範圍。"
+     },
+     "hint": {
+      "en": "Imagine the moment students genuinely need this ability outside school. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on.",
+      "zh": "試著想像學生在校外真正需要這項能力的時刻。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s37",
+   "title": {
+    "en": "3.7 Misconceptions and the Stage 1 table",
+    "zh": "3.7 迷思概念與第一階段表"
+   },
+   "minutes": 25,
+   "blocks": [
+    {
+     "id": "m3-obj-3-7",
+     "type": "text",
+     "body": {
+      "zh": "本節目標：您能預測學生的迷思概念，並把成果、核心理解、核心問題與遷移目標彙整為第一階段表。\n\n概念講解（迷思 Misconception・辨識性提問）：迷思是學生腦中一套自洽但錯誤的規則，它會系統性地產生同類錯誤。迷思與粗心、遺忘、詞彙不足不同：粗心是偶然的，遺忘是提取不出來，迷思則是學生真心相信一條錯誤規則，給再多同型練習也只會更熟練地用錯。\n迷思常來自四個來源：母語的遷移、把舊規則過度類推、教材為了好教而簡化的說法、生活經驗的直覺。預判迷思時，請把它寫成學生會相信的一句話，例如「只要……就……」，而不是「學生不懂」——前者能設計探題，後者不能。\n辨識性提問的設計原則：一次只改一個條件，讓迷思與正確理解給出不同答案，並要求學生說明理由。只看答案對錯，分不出是規則誤解、詞形記不住，還是時間壓力；加上理由，才能決定下一步教什麼。\n第一階段表是把 M2 成果、核心概念、核心理解、核心問題、遷移目標與迷思放在一起檢查一致性：每項成果是否通往遷移目標？核心問題的答案是否就是核心理解？迷思是否正好擋在成果的路上？對不上的項目，不是刪掉就是補齊，不要留孤兒。\n\n好壞對照：弱的迷思描述是「學生分數概念不好」——無法探測，也無法教學。較好的描述是「學生認為分母越大分數越大，因為整數時數字大就代表多」；探題只要比較兩個分數的大小並請學生說明理由，迷思與正確理解立刻給出不同答案，下一步教學也隨之確定。\n常見錯誤：把態度問題寫成迷思（「學習態度不佳」不是概念錯誤）、探題同時改多個條件導致無法判讀、第一階段表只是把各節產出貼在一起而沒有檢查彼此是否對得上。\n\n3.7｜分析學生常見迷思與錯誤理解\n\n本節任務：請您預測一個迷思，設計辨識問題並整合 階段 1 表。\n\n建議 30 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 19 分鐘、比對修訂 3 分鐘。",
+      "en": "Section goal: You can anticipate student misconceptions and assemble outcomes, enduring understandings, essential questions, and transfer goals into a Stage 1 table.\n\nConcept (Misconception and Diagnostic Questioning): a misconception is a coherent but wrong rule in the student's mind, and it systematically produces errors of the same kind. It differs from carelessness, forgetting, and limited vocabulary: carelessness is occasional, forgetting is failure to retrieve, but a misconception means the student genuinely believes a wrong rule, so more practice of the same type only makes the wrong use more fluent.\nMisconceptions commonly come from four sources: transfer from the first language, over-generalizing an old rule, simplifications the textbook made for teachability, and intuitions from everyday experience. When anticipating one, write it as a sentence the student would believe, such as \"whenever …, then …,\" rather than \"students do not understand\" — the first can be probed, the second cannot.\nDesign principle for diagnostic questioning: change only one condition at a time, so that the misconception and correct understanding give different answers, and require students to explain their reasoning. Looking only at right or wrong cannot distinguish a misunderstood rule, a forgotten word form, or time pressure; adding the reasoning is what lets you decide what to teach next.\nThe Stage 1 table places the M2 outcomes, big idea, enduring understanding, essential question, transfer goal, and misconceptions side by side to check consistency: does each outcome lead toward the transfer goal? Is the answer to the essential question exactly the enduring understanding? Does the misconception sit squarely in the path of an outcome? Items that do not connect should be deleted or completed — leave no orphans.\n\nStrong vs. weak: a weak misconception description is \"students have a poor grasp of fractions\" — it cannot be probed or taught. A stronger one is \"students think a larger denominator means a larger fraction, because with whole numbers a bigger numeral means more\"; the probe merely compares two fractions and asks for reasoning, and the misconception and correct understanding immediately give different answers, which also settles the next teaching step.\nCommon mistakes: writing an attitude problem as a misconception (\"poor learning attitude\" is not a conceptual error), changing several conditions at once in a probe so the result cannot be interpreted, and assembling the Stage 1 table by pasting section outputs together without checking whether they connect.\n\n3.7 | Analyzing Common Student Misconceptions\n\nYour task in this section: predict one misconception, design diagnostic questions, and integrate the Stage 1 table.\n\nSuggested time: 30 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 19 minutes on your own design, and 3 minutes comparing and revising."
+     }
+    },
+    {
+     "id": "m3-pkg-3-7-demo",
+     "type": "text",
+     "body": {
+      "zh": "示範：只改一個條件\n比較 I have visited Kyoto. 與 I visited Kyoto last year. 先給動詞形式選項；再撤掉選項，觀察錯誤是否只在自行造句出現。貫穿案例的第一階段成品可供對照：K1 能辨認截至目前的經驗與有明確過去時間的事件；S1 能聽出一個具體細節並組成追問；核心概念為時間視角與表達目的；核心理解為同一段經歷可以作為目前的經驗，也可被當成一次特定事件來回述，說話目的會影響時態選擇；Q1 為「為何問經驗和追問那一次，常會換用不同的時態？」；長期遷移目標為面對未預演的回答，能獨立問及經驗、承接細節並分清經驗與特定事件。\n\n示範拆解：探題部分只改一個條件——先給選項、再撤選項，其餘不變。若給選項時選對、自行造句時出錯，問題較可能在提取或詞形；若兩種情況都錯且理由相同，才指向規則層次的迷思。第一階段成品請逐項對照檢查：K1 與 S1 是通往遷移目標的知識與技能，核心概念串起兩者，核心理解是 Q1 的答案方向，遷移目標則把整張表放到未預演的真實對話裡檢驗。拿掉任何一項，其他項目就會出現缺口——這正是「整合」與「貼在一起」的差別。",
+      "en": "Demonstration: Changing Only One Condition\nCompare \"I have visited Kyoto.\" with \"I visited Kyoto last year.\" First provide verb-form options; then withdraw the options and observe whether errors appear only when students construct sentences on their own. The Stage 1 product from the running case offers a reference: K1, distinguishing experience up to now from events at a definite past time; S1, picking out one concrete detail from listening and forming a follow-up question; the big idea, time perspective and communicative purpose; the enduring understanding, the same experience can be presented as experience up to now or recounted as one specific event, and the speaker's purpose affects tense choice; Q1, \"Why do asking about experience and following up on that one occasion often call for different tenses?\"; and the long-term transfer goal, faced with an unrehearsed answer, independently asking about experience, following up on details, and distinguishing experience from a specific event.\n\nUnpacking the demonstration: the probe changes only one condition — options given, then options withdrawn, everything else held constant. If the student chooses correctly with options but errs when constructing sentences, the problem is more likely retrieval or word form; if both fail with the same reasoning, that points to a rule-level misconception. Check the Stage 1 product item by item: K1 and S1 are the knowledge and skill leading toward the transfer goal, the big idea connects them, the enduring understanding is the direction of Q1's answer, and the transfer goal tests the whole table in an unrehearsed real conversation. Remove any one item and a gap appears in the others — that is the difference between integration and mere pasting together."
+     }
+    },
+    {
+     "hint": {
+      "en": "Write down your judgment and the clues behind it before reading the reference analysis below.",
+      "zh": "請先寫下您的判斷與線索，再閱讀下方參考解析。"
+     },
+     "id": "m3-pkg-3-7-judge",
+     "prompt": {
+      "en": "A student writes \"I have visited Kyoto last year.\" List two possible causes and one follow-up question that can distinguish between them.",
+      "zh": "學生寫 I have visited Kyoto last year. 請您列兩個成因與一個能區分成因的追問。"
+     },
+     "type": "reflection"
+    },
+    {
+     "body": {
+      "en": "Reference analysis (read only after completing the judgment above)\n\nThe student may be overlooking the finished time, or may simply be copying a pattern just practiced. Ask the student to choose sentences in two contexts and explain the reasoning; if the student chooses correctly but errs when constructing sentences, investigate retrieval or word-form difficulty next. The misconception in the running case is \"Without yesterday, the present perfect must be used\"; a diagnostic follow-up asks which sentence establishes the time in \"What did you learn there?\" If the student only looks for time adverbs, ask the student to draw a timeline across sentences.\n\nBring it back to your lesson plan (workbook task): connect the M2 outcome, the big idea, understanding the enduring understanding, question Q1, the long-term transfer goal, knowledge, skills, and the misconception probe, and submit Stage 1. In the workbook, complete the module product (M2 outcome ID and performance; the big idea and two extension contexts; the enduring understanding claim, counterexample, and revision; the Q1 essential question and revisiting occasion; the long-term transfer goal new situation, independent decisions, and constraints; K1 knowledge and S1 skill; and the misconception, probe, and next step), together with your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: predict one misconception, design diagnostic questions, and integrate the Stage 1 table. Mark where in your work a peer can verify this requirement, and fill any gaps with another concrete example.",
+      "zh": "參考解析（先完成上方判斷再讀）\n\n可能忽略已結束時間，也可能只是照搬剛練過的句型。請該學生在兩段上下文中選句並說理由；能選對但造句錯時，再查提取或詞形困難。貫穿案例的迷思為「沒有 yesterday 就一定用現在完成式」，可追問 What did you learn there? 的時間由哪句話建立；若學生只找時間副詞，請該學生畫出跨句時間線。\n\n帶回您的教案（工作表任務）：串起 M2 成果、核心概念、核心理解、問題 Q1、長期遷移目標、知識、技能與迷思探題，提交 階段 1。請在工作表填寫模組成果（M2 成果 編號／表現、核心概念和兩個延伸情境、核心理解主張／反例／修訂、Q1 核心問題／重訪時機、長期遷移目標 新情境／自主決策／限制、K1 知識與 S1 技能、迷思／探題／下一步），以及初稿或回答、支持判斷的材料、比對範例後保留或改動的地方。\n\n交件前核對：預測一個迷思，設計辨識問題並整合 階段 1 表。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。"
+     },
+     "id": "m3-pkg-3-7-answer",
+     "type": "text"
+    },
+    {
+     "id": "m3-check-3-7",
+     "type": "choice",
+     "prompt": {
+      "en": "Which of the following is a usable misconception description?",
+      "zh": "下列哪一項是可用的迷思概念描述？"
+     },
+     "options": [
+      {
+       "feedback": {
+        "en": "This is a judgment, not a specific incorrect understanding.",
+        "zh": "這是評價，不是具體錯誤理解。"
+       },
+       "id": "a",
+       "label": {
+        "en": "Students have a poor learning attitude",
+        "zh": "學生學習態度不佳"
+       }
+      },
+      {
+       "feedback": {
+        "en": "Correct. This names a diagnosable incorrect rule.",
+        "zh": "正確，這指出了可診斷的錯誤規則。"
+       },
+       "id": "b",
+       "label": {
+        "en": "Students think any talk about the past always takes the present perfect",
+        "zh": "學生認為只要談過去就一律用現在完成式"
+       }
+      },
+      {
+       "feedback": {
+        "en": "This is a knowledge gap, not an incorrect understanding.",
+        "zh": "這是知識缺口，未說明錯誤理解。"
+       },
+       "id": "c",
+       "label": {
+        "en": "Students lack vocabulary",
+        "zh": "學生單字量不足"
+       }
+      },
+      {
+       "feedback": {
+        "en": "This is a guessed cause, not the content of a misconception.",
+        "zh": "這是原因猜測，不是迷思內容。"
+       },
+       "id": "d",
+       "label": {
+        "en": "Students practice too little",
+        "zh": "學生練習太少"
+       }
+      }
+     ],
+     "answer": "b",
+     "concept": {
+      "en": "Specific description of misconceptions",
+      "zh": "迷思的具體描述"
+     },
+     "hint": {
+      "en": "Look for the incorrect but seemingly reasonable rule in students' minds.",
+      "zh": "請找學生心中那條錯誤但看似合理的規則。"
+     },
+     "explanation": {
+      "en": "A specific incorrect rule can be elicited by diagnostic items and addressed through contrast teaching.",
+      "zh": "具體錯誤規則能被診斷題目引出，也能據此設計對比教學。"
+     }
+    },
+    {
+     "id": "m3-output",
+     "type": "reflection",
+     "prompt": {
+      "zh": "為您選定的單元寫：長期遷移目標、核心理解一至三句、核心問題一至三個、預判學生迷思一至三個。合併 M2 的學習成果表，就是期末任務「長期遷移目標」與「核心理解與核心問題」的正式版本，存在這台裝置。",
+      "en": "For your unit, write: long-term transfer goals, one to three enduring understandings, one to three essential questions, and one to three anticipated misconceptions. Together with the M2 results table, this is the formal version of the final-task pieces “long-term transfer goals” and “enduring understandings and essential questions”, kept on this device."
+     },
+     "hint": {
+      "zh": "核心理解寫完整句子；寫不出「不是什麼」，通常還停在主題名稱。",
+      "en": "Write understandings as full sentences; if you cannot say what it is not, it is probably still a topic label."
+     }
+    },
+    {
+     "id": "m3-task-3-7",
+     "type": "reflection",
+     "prompt": {
+      "en": "Complete your Stage 1 table with outcomes, enduring understandings, essential questions, the long-term transfer goal, and at least three misconceptions, then circle and fix any inconsistencies.",
+      "zh": "請完成您的第一階段表，彙整成果、核心理解、核心問題、長期遷移目標與至少三項迷思，並圈出彼此不一致之處加以修正。"
+     },
+     "hint": {
+      "en": "Check whether the essential question truly points to the enduring understanding rather than standing apart. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on.",
+      "zh": "檢查核心問題是否真的指向核心理解，而非各寫各的。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。"
+     }
+    },
+    {
+     "id": "fix30-rubric-m3",
+     "type": "compare",
+     "title": {
+      "zh": "本模組作品規準與範例對照（以下範例皆為示範，不是真實學員作品）",
+      "en": "Module work rubric and example contrast (all examples below are illustrative, not real learner work)"
+     },
+     "columns": [
+      {
+       "zh": "合格範例（示範）",
+       "en": "Meeting example (illustrative)"
+      },
+      {
+       "zh": "尚未合格範例（示範）",
+       "en": "Not-yet-meeting example (illustrative)"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "核心理解可遷移",
+        "en": "Enduring understanding transfers"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "示範：同一段經歷可作目前經驗或特定事件回述，目的影響時態選擇；換到寫信情境仍成立。",
+          "en": "Example: The same experience can be present experience or a specific past event; purpose drives tense choice, including in a letter."
+         }
+        },
+        {
+         "text": {
+          "zh": "示範：現在完成式由 have 加過去分詞構成。",
+          "en": "Example: The present perfect is have plus past participle."
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "核心問題可重訪",
+        "en": "Essential question can be revisited"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "示範：為何問經驗與追問那一次，常換用不同時態？每課回來再答一次。",
+          "en": "Example: Why do asking about experience and following up on one occasion use different tenses? Revisited each lesson."
+         }
+        },
+        {
+         "text": {
+          "zh": "示範：現在完成式的規則是什麼？",
+          "en": "Example: What is the rule for the present perfect?"
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "遷移目標無提示",
+        "en": "Transfer goal is unprompted"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "示範：面對未預演的回答，能獨立追問並分清經驗與特定事件。",
+          "en": "Example: Faced with an unrehearsed answer, the student independently follows up and distinguishes experience from a specific event."
+         }
+        },
+        {
+         "text": {
+          "zh": "示範：照範例對話念完就算遷移。",
+          "en": "Example: Reading the model dialogue aloud counts as transfer."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

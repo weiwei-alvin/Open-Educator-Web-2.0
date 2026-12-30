@@ -1,0 +1,663 @@
+{
+ "id": "m2",
+ "steps": [
+  {
+   "id": "s24",
+   "title": {
+    "en": "2.4 The two dimensions of the revised Bloom taxonomy",
+    "zh": "2.4 修訂版布魯姆的兩向度"
+   },
+   "minutes": 30,
+   "blocks": [
+    {
+     "id": "m2-obj-2-4",
+     "type": "text",
+     "body": {
+      "zh": "本節目標：您能用知識向度與認知歷程向度定位目標，並據此檢查目標層次是否過度集中。\n\n概念講解：這一節給目標一張地圖：橫軸是認知歷程、縱軸是知識類型，目標放進格子後，擁擠與空白一目了然。好例子：您發現六個目標全擠在記憶事實那一格，立刻知道單元太偏記憶。壞例子：只憑動詞感覺分級，說不出每個目標的知識對象是什麼。示範拆解：定位時先圈知識對象、再圈動詞，兩者交叉才是位置；完成標準是六項目標都有位置與一句理由，並指出最擁擠與最空白的區域。",
+      "en": "Section goal: You can locate goals using the knowledge and cognitive process dimensions and check whether goal levels are overly concentrated.\n\nConcept: this section gives goals a map: cognitive process across, knowledge type down; once goals sit in cells, crowding and emptiness are obvious. Good example: discovering all six goals crowded into remembering facts tells you at once the unit leans too far towards memory. Poor example: grading by verb feel alone, unable to name each goal's knowledge object. Worked breakdown: circle the knowledge object first, then the verb; their crossing is the cell. Done means six goals placed, each with a one-sentence justification, plus the most crowded and emptiest regions named."
+     }
+    },
+    {
+     "id": "m2-concept-2-4",
+     "type": "text",
+     "body": {
+      "zh": "修訂版布魯姆把目標放在兩個向度上，知識向度分為事實、概念、程序與後設認知，認知歷程則由記憶、理解、應用、分析、評鑑到創造。同一動詞可能落在不同位置，必須連同知識對象一起判斷。把目標放入表格後，教師能看見課程是否只停留在記憶事實。提醒：修訂版把「創造」放在「評鑑」之後；同一個動詞（如「說明」）依知識對象不同可落在不同位置，分類有爭議時，請寫下您的定位理由，不要只交一個標籤。\n\n概念講解：兩向度的價值在「交叉」：同一個動詞配上不同知識對象，位置完全不同。「說明」定義是理解事實知識，「說明」自己的學習策略則靠近後設認知；只看動詞，必然分錯。好例子：教師把目標放進表格後發現評鑑與創造整排空白，決定在單元末加一個判斷任務。壞例子：為了讓表格好看，硬把目標往高階格子塞，實際練習還是背誦。示範拆解：定位三步驟——先問知識對象是事實、概念、程序還是自身學習，再問歷程是記憶到創造的哪一段，最後寫一句理由；分類有爭議時，理由比標籤重要，寫下理由即可往下走。",
+      "en": "The revised Bloom taxonomy places goals on two dimensions: knowledge, divided into factual, conceptual, procedural, and metacognitive, and cognitive process, from remember and understand through apply, analyze, and evaluate to create. The same verb can fall in different cells, so it must be judged together with its knowledge object. Mapping goals into the table reveals whether a course stops at remembering facts. Note: the revised taxonomy places create after evaluate; the same verb (e.g., “explain”) can fall in different cells depending on the knowledge object, so when classification is disputed, record your reasoning rather than only a label.\n\nConcept: the value of two dimensions is the crossing: the same verb with different knowledge objects lands in entirely different cells. “Explain” a definition is understanding factual knowledge; “explain” your own learning strategy approaches metacognition. Judging by verb alone guarantees errors. Good example: mapping goals reveals the evaluate and create rows empty, so the teacher adds a judgement task at the unit's end. Poor example: forcing goals into higher cells to make the table look good while practice remains recitation. Worked breakdown: three steps — is the knowledge object fact, concept, procedure, or one's own learning; which process from remember to create; then one sentence of justification. When classification is disputed, the reasoning matters more than the label; write it and move on."
+     }
+    },
+    {
+     "id": "m2-example-2-4",
+     "type": "text",
+     "body": {
+      "zh": "示範與常見錯誤：正例：「列出不規則動詞」是記憶事實知識，「判斷兩種時態何者較合適並說明理由」則涉及分析概念知識。常見錯誤：看到「說明」就一律歸為理解，卻不看說明的是定義、原理還是自己的學習策略。理科目標同樣要同時看知識類型與歷程。\n\n概念講解：正例的兩個目標動詞不同、對象也不同，位置自然分開；錯誤例只盯著「說明」這個動詞，不看說明的是什麼。好例子：理科目標同樣兩向度定位——背公式是記憶事實，判斷實驗設計是否公平是評鑑程序。壞例子：看到「分析」就自動歸高階，卻沒發現學生只是在照表填空。示範拆解：檢查每個目標時把動詞遮住，先判知識對象；再把對象遮住，判歷程；兩判交叉，位置就穩了。動詞表只能參考，不能代替判斷。",
+      "en": "Worked example and common errors: Positive example: 'list irregular verbs' is remembering factual knowledge, while 'judge which of two tenses fits better and justify the choice' involves analyzing conceptual knowledge. Common error: classifying every use of 'explain' as understanding without checking whether students explain a definition, a principle, or their own learning strategy. Science goals likewise require both dimensions.\n\nConcept: in the positive example the two goals differ in both verb and object, so their cells separate naturally; the error fixates on the verb “explain” without asking what is explained. Good example: science goals located the same way — recalling a formula is remembering facts, judging whether an experiment is fair is evaluating procedure. Poor example: seeing “analyse” and auto-assigning a high level, missing that students merely fill a table. Worked breakdown: cover the verb and judge the knowledge object; cover the object and judge the process; cross the two judgements and the cell is stable. Verb lists are reference only, never a substitute for judgement."
+     }
+    },
+    {
+     "id": "m2-check-2-4",
+     "type": "choice",
+     "prompt": {
+      "zh": "學生不使用新工具，只檢視自己的造句策略，找出最常出錯的步驟並說明要如何調整。這最接近哪個位置？",
+      "en": "Without using a new tool, a student examines their own sentence-building strategy, finds the step where errors most often occur, and explains how to adjust it. Which cell fits best?"
+     },
+     "options": [
+      {
+       "feedback": {
+        "en": "This is not recalling facts.",
+        "zh": "這不是回憶事實。"
+       },
+       "id": "a",
+       "label": {
+        "en": "Remembering factual knowledge",
+        "zh": "記憶事實知識"
+       }
+      },
+      {
+       "feedback": {
+        "zh": "若是照步驟產出句子才是應用程序知識；本題的核心是檢視並分析自己的策略。",
+        "en": "Following steps to produce sentences would be applying procedural knowledge; here the core work is examining and analysing one’s own strategy."
+       },
+       "id": "b",
+       "label": {
+        "en": "Applying procedural knowledge",
+        "zh": "應用程序知識"
+       }
+      },
+      {
+       "feedback": {
+        "en": "No new concept or product is being created.",
+        "zh": "尚未產出新的概念或作品。"
+       },
+       "id": "c",
+       "label": {
+        "en": "Creating conceptual knowledge",
+        "zh": "創造概念知識"
+       }
+      },
+      {
+       "feedback": {
+        "en": "Correct. Students analyze their own cognitive process.",
+        "zh": "正確，學生在分析自己的認知歷程。"
+       },
+       "id": "d",
+       "label": {
+        "en": "Analyzing metacognitive knowledge",
+        "zh": "分析後設認知知識"
+       }
+      }
+     ],
+     "answer": "d",
+     "concept": {
+      "en": "Locating goals at the intersection of two dimensions",
+      "zh": "兩向度交叉定位"
+     },
+     "hint": {
+      "en": "First decide whether the knowledge object is facts, concepts, procedures, or one's own learning.",
+      "zh": "先判斷知識對象是事實、概念、程序，還是自身學習。"
+     },
+     "explanation": {
+      "zh": "知識對象是自己的學習策略（後設認知），歷程是找出錯誤步驟並分析原因（分析），所以是分析後設認知知識；若只是照步驟造句，才是應用程序知識。",
+      "en": "The knowledge object is the student’s own learning strategy (metacognitive) and the process is locating and analysing the error step (analyse), so this is analysing metacognitive knowledge; merely following steps to build sentences would be applying procedural knowledge."
+     }
+    },
+    {
+     "id": "m2-task-2-4",
+     "type": "reflection",
+     "prompt": {
+      "en": "Place six goals from your unit into the two-dimension table, write one sentence justifying each placement, and identify the most crowded and emptiest regions.",
+      "zh": "請把您單元的六項目標放入兩向度表格，每項目標旁寫一句定位理由，並指出最擁擠與最空白的區域。"
+     },
+     "hint": {
+      "en": "Circle both the verb and the knowledge object; do not judge by the verb alone. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on.",
+      "zh": "定位時同時圈出動詞與知識對象，不要只看動詞。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "title": {
+    "en": "2.5 Rewriting observable objectives",
+    "zh": "2.5 可觀察目標的改寫"
+   },
+   "minutes": 30,
+   "blocks": [
+    {
+     "id": "m2-obj-2-5",
+     "type": "text",
+     "body": {
+      "zh": "本節目標：您能把模糊目標改寫為含可觀察動詞、表現條件與達成標準的敘述，共完成五個。\n\n概念講解：這一節把「看不見的目標」改寫成「兩位教師看了會得到相同判斷」的敘述，靠三件東西：可觀察動詞、表現條件、達成標準。好例子：改寫後同儕只看文字就知道要蒐集什麼證據。壞例子：換了一個高階動詞，條件與標準還是空白，看起來升級、實際沒變。示範拆解：完成標準是五個改寫都標出動詞、條件、標準，並經同儕檢驗；同儕追問「要看什麼證據」，就表示還沒改到位。",
+      "en": "Section goal: You can rewrite vague objectives into statements with an observable verb, performance conditions, and a criterion, completing five of them.\n\nConcept: this section rewrites invisible goals into statements two teachers would judge the same way, using three things: an observable verb, performance conditions, and a criterion. Good example: after rewriting, a peer reading only the text knows what evidence to collect. Poor example: swapping in a higher-order verb while conditions and criterion stay blank — looks upgraded, unchanged in fact. Worked breakdown: done means five rewrites with verb, conditions and criterion marked, peer-checked; if your peer asks “what evidence should I look for?”, the rewrite is not there yet."
+     }
+    },
+    {
+     "id": "m2-concept-2-5",
+     "type": "text",
+     "body": {
+      "zh": "可觀察目標通常包含學生表現、表現條件與達成標準，讓不同教師看了都能判斷是否達成。「了解」「熟悉」「培養」等詞本身無法直接觀察，必須轉換為說明、辨識、造出或修正等行為。標準不宜只寫正確率，也可包含品質要求，例如理由是否切合情境。\n\n概念講解：三要素各管一件事：動詞管看不看得見，條件管在什麼支持下做，標準管做到什麼程度算達成。缺條件，無法分辨是獨立完成還是有提示；缺標準，每位教師的判斷都不同。好例子：「給定五個情境，選出合適時態並說明理由，至少四題理由切合時間意義」——動作、條件、數量與品質標準齊全。壞例子：「學生能了解並熟悉現在完成式」，三要素全缺。示範拆解：改寫時依序補齊——先把模糊詞換成看得見的動作，再寫情境與支持程度，最後寫數量或品質標準；標準不只正確率，理由是否切合情境這類品質要求同樣重要。",
+      "en": "An observable objective usually includes student performance, conditions, and a criterion, so different teachers can judge attainment consistently. Words such as understand, be familiar with, or develop cannot be observed directly and must become behaviors such as explain, identify, produce, or revise. A criterion need not be only a percentage correct; it can include quality, such as whether a reason fits the situation.\n\nConcept: the three elements each govern one thing: the verb governs visibility, conditions govern under what support, the criterion governs how well counts as attained. Without conditions you cannot tell independent work from prompted work; without a criterion every teacher judges differently. Good example: “given five situations, choose the appropriate tense and explain why, with reasons fitting the time meaning in at least four” — action, conditions, quantity and quality criteria complete. Poor example: “students understand and are familiar with the present perfect”, missing all three. Worked breakdown: fill them in order — replace the vague word with a visible action, add situation and support level, then quantity or quality criterion. A criterion is not only percentage correct; quality, such as whether reasons fit the situation, counts equally."
+     }
+    },
+    {
+     "id": "m2-example-2-5",
+     "type": "text",
+     "body": {
+      "zh": "示範與常見錯誤：正例：「給定五個生活情境，學生能選出合適時態並說明理由，至少四題理由切合時間意義。」常見錯誤：「學生能了解現在完成式」，因為無人知道要看什麼證據。國文課的「欣賞詩歌」也可改為指出意象並說明其效果。\n\n概念講解：正例好在標準包含品質而不只是數量：「理由切合時間意義」逼學生真的理解選擇，而不是猜對。錯誤例「了解現在完成式」沒有給任何證據線索，教師只能憑感覺。好例子：國文「欣賞詩歌」改成「指出意象並說明其效果」，感受變成看得見的分析。壞例子：把「欣賞」換成「評鑑」卻不加條件與標準，只是換了標籤。示範拆解：改寫模糊目標時追問三句：學生要做什麼動作？在什麼情境、多少支持下？做到什麼程度算數？三句都有答案，目標就可觀察了。",
+      "en": "Worked example and common errors: Positive example: 'Given five everyday situations, students choose the appropriate tense and explain why, with reasons fitting the time meaning in at least four.' Common error: 'Students understand the present perfect,' because nobody knows what evidence to look for. In literature, 'appreciate poetry' can likewise become identifying imagery and explaining its effect.\n\nConcept: the positive example is strong because its criterion includes quality, not only quantity: “reasons fitting the time meaning” forces real understanding of the choice rather than lucky guessing. The error, “understand the present perfect”, offers no evidence clue at all, leaving judgement to feeling. Good example: literature's “appreciate poetry” becomes “identify imagery and explain its effect”, turning feeling into visible analysis. Poor example: swapping “appreciate” for “evaluate” with no conditions or criterion — a label change only. Worked breakdown: ask three questions of any vague goal: what action will students perform, in what situation with how much support, and how well counts as attained? Answer all three and the goal is observable."
+     }
+    },
+    {
+     "id": "guided-text",
+     "type": "text",
+     "body": {
+      "zh": "給您半成品：原目標是「讓學生熟悉現在完成式」。下面哪一個改寫最接近可驗證成果？\n\n概念講解：改寫的判準先講清楚，您再選：主詞要是學生，動詞要看得見，最好帶情境與程度。「熟悉」這類詞的問題是看不見——學生熟悉了沒有，外人無從判斷。好改寫的樣子：學生在某個情境下做某個動作，做到某個程度。壞改寫的樣子：主詞換成學生了，動詞還是感覺詞，或主詞又滑回教師。示範拆解：逐個選項檢查四件事——主詞、動作、情境、程度；四件最齊全的那個，就是最接近可驗證成果的改寫。選完再對照回饋，看您的判準和課程的判準是否一致。",
+      "en": "Here is a half-finished goal: “Help students become familiar with the present perfect.” Which rewrite comes closest to a checkable result?\n\nConcept: the rewriting criteria first, then you choose: students as subject, a visible verb, ideally situation and standard. Words like “familiar” fail because they are invisible — nobody can judge whether familiarity has arrived. A good rewrite looks like: students perform an action in a situation, to a standard. A poor rewrite swaps in students as subject but keeps a feeling verb, or lets the subject slip back to the teacher. Worked breakdown: check each option for four things — subject, action, situation, standard; the most complete is closest to a checkable result. Then compare with the feedback to see whether your criteria match the course's."
+     }
+    },
+    {
+     "id": "guided-choice",
+     "type": "choice",
+     "prompt": {
+      "zh": "選一個改寫",
+      "en": "Choose a rewrite"
+     },
+     "options": [
+      {
+       "id": "familiar",
+       "label": {
+        "zh": "學生熟悉現在完成式的規則",
+        "en": "Students are familiar with the rules"
+       },
+       "feedback": {
+        "zh": "「熟悉」還是看不見，和原句差別不大。",
+        "en": "“Familiar” is still invisible, barely different from the original."
+       }
+      },
+      {
+       "id": "choose",
+       "label": {
+        "zh": "學生能依表達目的選擇時態，並說出理由",
+        "en": "Students choose tense according to purpose and explain why"
+       },
+       "feedback": {
+        "zh": "對。主詞、動作、情境、程度都有了。",
+        "en": "Yes. Subject, action, situation and standard are all present."
+       }
+      },
+      {
+       "id": "finish",
+       "label": {
+        "zh": "老師講完規則並帶完練習",
+        "en": "The teacher finishes the rules and exercises"
+       },
+       "feedback": {
+        "zh": "主詞又回到老師了。",
+        "en": "The subject slipped back to the teacher."
+       }
+      },
+      {
+       "id": "interest",
+       "label": {
+        "zh": "學生對分享經驗產生興趣",
+        "en": "Students become interested in sharing experiences"
+       },
+       "feedback": {
+        "zh": "這是目的，值得寫，但不是成果。",
+        "en": "That is a purpose: worth writing, but not a result."
+       }
+      }
+     ]
+    },
+    {
+     "id": "m2-check-2-5",
+     "type": "choice",
+     "prompt": {
+      "en": "Which objective is most observable and judgeable?",
+      "zh": "下列哪個目標最可觀察且可判斷？"
+     },
+     "options": [
+      {
+       "feedback": {
+        "en": "Familiarity is not directly observable and has no criterion.",
+        "zh": "熟悉無法直接觀察，也沒有標準。"
+       },
+       "id": "a",
+       "label": {
+        "en": "Students become familiar with talking about experiences",
+        "zh": "學生能熟悉經驗談話"
+       }
+      },
+      {
+       "feedback": {
+        "en": "Correct. The behavior, condition, and quantity criterion are clear.",
+        "zh": "正確，行為、條件與數量標準都清楚。"
+       },
+       "id": "b",
+       "label": {
+        "en": "In a two-minute interview, students state three experiences and answer follow-up questions",
+        "zh": "學生能在兩分鐘訪談中說出三件經驗並回答追問"
+       }
+      },
+      {
+       "feedback": {
+        "en": "Appreciation is hard to turn into a shared criterion.",
+        "zh": "感受難以形成共同判準。"
+       },
+       "id": "c",
+       "label": {
+        "en": "Students appreciate the beauty of tense",
+        "zh": "學生能感受時態之美"
+       }
+      },
+      {
+       "feedback": {
+        "en": "Valuing is an attitude claim, not an observable performance.",
+        "zh": "重視是態度宣稱，不是可觀察表現。"
+       },
+       "id": "d",
+       "label": {
+        "en": "Students value correct grammar",
+        "zh": "學生能重視正確文法"
+       }
+      }
+     ],
+     "answer": "b",
+     "concept": {
+      "en": "Verb, conditions, and criterion",
+      "zh": "動詞、條件與標準"
+     },
+     "hint": {
+      "en": "Look for the statement that would lead two teachers to the same judgment.",
+      "zh": "請找能讓兩位教師得到相同判斷的敘述。"
+     },
+     "explanation": {
+      "en": "The interview setting, stating experiences, and answering questions are directly observable, and three items in two minutes provides a criterion.",
+      "zh": "訪談情境、說出經驗與回答追問都可直接觀察，三件與兩分鐘提供了判準。"
+     }
+    },
+    {
+     "id": "m2-task-2-5",
+     "type": "reflection",
+     "prompt": {
+      "en": "Select five vague objectives of yours and rewrite each one, marking the verb, conditions, and criterion, then ask a peer to judge from the wording alone whether it can be assessed.",
+      "zh": "請挑選您原有的五個模糊目標逐一改寫，每個都標出動詞、條件與標準，並請一位同儕只看文字判斷能否評量。"
+     },
+     "hint": {
+      "en": "If your peer asks what evidence to look for, the rewrite is still not specific enough. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on.",
+      "zh": "若同儕追問要看什麼證據，表示改寫仍不夠具體。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "title": {
+    "en": "2.6 Prioritization and trimming",
+    "zh": "2.6 優先順序與刪減"
+   },
+   "minutes": 25,
+   "blocks": [
+    {
+     "id": "m2-obj-2-6",
+     "type": "text",
+     "body": {
+      "zh": "本節目標：您能依核心程度、先備關係與可用時間排序目標，並做出有理由的刪減決定。\n\n概念講解：這一節練的是取捨：時間有限時，目標要分核心、先備與錦上添花，並為刪減寫下理由。好例子：您能說出保留什麼、刪什麼、為什麼，刪掉的何時可能補回。壞例子：全部都說重要，結果每項都只教一點、練不到位。示範拆解：完成標準是排序有依據、刪減有紀錄；只排順序不做刪減，表示還沒真正取捨。",
+      "en": "Section goal: You can rank objectives by centrality, prerequisite relations, and available time, and make justified trimming decisions.\n\nConcept: this section practises trade-offs: with limited time, goals divide into core, prerequisite and enrichment, with reasons recorded for every cut. Good example: you can say what stays, what goes, why, and when cut items might return. Poor example: calling everything important, so each item gets a little teaching and no adequate practice. Worked breakdown: done means ranking with grounds and cuts on record; ranking without cutting means no real trade-off has happened yet."
+     }
+    },
+    {
+     "id": "m2-concept-2-6",
+     "type": "text",
+     "body": {
+      "zh": "時間有限時，應先保留支撐核心理解與遷移的目標，其次是必要先備知識，最後才是錦上添花的內容。刪減不是放棄品質，而是保護學生真正練習與回饋的時間。被刪項目應記錄理由與可能的補回時機，避免日後無意識地全部加回。\n\n概念講解：排序的依據有三：離核心理解與遷移多近、是不是後續學習的先備、可用時間裝不裝得下。刪減保護的是練習與回饋的時間——目標少而練透，比目標多而全是講解更接近學習。好例子：保留經驗談話與時間意義辨析，刪罕用詞彙長清單，省下的時間拿來無提示練習。壞例子：捨不得刪任何細節，學生整堂聽講、沒有開口。示範拆解：逐項目標問：刪掉它，核心成果還成立嗎？成立且非先備，就先放進刪減清單並寫理由與補回時機；不成立的，排進核心並保護它的練習時間。",
+      "en": "When time is limited, keep first the goals that support core understanding and transfer, then necessary prerequisites, and only then enrichment content. Trimming is not abandoning quality; it protects time for genuine practice and feedback. Record the reason for each cut and when it might return, so items are not all added back unthinkingly.\n\nConcept: ranking rests on three grounds: closeness to core understanding and transfer, whether later learning depends on it, and whether available time can hold it. Trimming protects practice and feedback time — fewer goals practised thoroughly beat many goals covered by lecture. Good example: keeping experience talk and time-meaning distinctions, cutting the long rare-vocabulary list, and spending the saved time on unprompted practice. Poor example: refusing to cut any detail, so students listen all lesson and never speak. Worked breakdown: ask of each goal — if cut, does the core outcome still stand? If yes and it is not a prerequisite, list it for trimming with reason and possible return time; if no, place it in the core and protect its practice time."
+     }
+    },
+    {
+     "id": "m2-example-2-6",
+     "type": "text",
+     "body": {
+      "zh": "示範與常見錯誤：正例：現在完成式單元保留經驗談話與時間意義辨析，刪減罕用不規則動詞的長清單，只教高頻詞。常見錯誤：每個文法細節都捨不得刪，結果學生只聽講解、沒有開口練習。社會科刪減瑣碎年代、保留因果推理，也是同樣原則。\n\n概念講解：正例刪的是「罕用」而不是「困難」：高頻詞保留、長清單刪減，核心能力不受影響，時間回到練習。錯誤例的問題不是教得多，而是教的排擠了練的。好例子：社會科刪瑣碎年代、保留因果推理，考試考推理時學生練過。壞例子：年代全背、推理沒練，數字好看、能力空白。示範拆解：檢查刪減決定時問：刪掉的東西，學生之後自己查得到嗎？保留的東西，是不是非在課堂練不可？前者可刪、後者必留，這就是取捨的判準。",
+      "en": "Worked example and common errors: Positive example: in a present perfect unit, keep talking about experience and distinguishing time meanings, and trim the long list of rare irregular verbs to high-frequency ones. Common error: refusing to cut any grammar detail, so students only listen and never practice speaking. In social studies, trimming trivial dates to keep causal reasoning follows the same principle.\n\nConcept: the positive example cuts the rare, not the difficult: high-frequency words stay, the long list goes, core ability is untouched and time returns to practice. The error's problem is not teaching much, but teaching crowding out practising. Good example: social studies trims trivial dates and keeps causal reasoning, so when the exam tests reasoning, students have practised it. Poor example: every date memorised, reasoning unpractised — fine figures, empty ability. Worked breakdown: check each cut by asking whether students could look the cut item up later themselves, and whether what stays truly requires classroom practice; the former can go, the latter must stay. That is the trade-off test."
+     }
+    },
+    {
+     "id": "m2-check-2-6",
+     "type": "choice",
+     "prompt": {
+      "en": "When class time is cut by one period, what is the most reasonable trimming principle?",
+      "zh": "課時被壓縮一節時，最合理的刪減原則是什麼？"
+     },
+     "options": [
+      {
+       "feedback": {
+        "en": "Correct. Trimming should serve the core outcomes.",
+        "zh": "正確，刪減應服務核心成果。"
+       },
+       "id": "a",
+       "label": {
+        "en": "Keep core and prerequisite goals, cut secondary content, and record reasons",
+        "zh": "保留核心與先備，刪減次要內容並記錄理由"
+       }
+      },
+      {
+       "feedback": {
+        "en": "That sacrifices opportunities for evidence and feedback.",
+        "zh": "這樣犧牲了形成證據與回饋的機會。"
+       },
+       "id": "b",
+       "label": {
+        "en": "Cut all practice and keep the lecture",
+        "zh": "刪掉所有練習，保留講解"
+       }
+      },
+      {
+       "feedback": {
+        "en": "Even shortening often weakens core practice too.",
+        "zh": "平均縮短常使核心練習也被削弱。"
+       },
+       "id": "c",
+       "label": {
+        "en": "Shorten every objective a little",
+        "zh": "每項目標平均縮短一點"
+       }
+      },
+      {
+       "feedback": {
+        "en": "That merely shifts the burden without prioritizing.",
+        "zh": "這只是轉移負擔，未做優先判斷。"
+       },
+       "id": "d",
+       "label": {
+        "en": "Turn everything cut into homework",
+        "zh": "把刪掉的內容全改成回家作業"
+       }
+      }
+     ],
+     "answer": "a",
+     "concept": {
+      "en": "Core-first trimming",
+      "zh": "核心優先的刪減"
+     },
+     "hint": {
+      "en": "Consider which option protects practice time needed for transfer.",
+      "zh": "想想哪個選項保護了遷移所需的練習時間。"
+     },
+     "explanation": {
+      "en": "Protect core understanding and necessary prerequisites first; secondary content can be postponed or cut, with the decision recorded.",
+      "zh": "先保核心理解與必要先備，次要內容可延後或刪除，並留下決策紀錄。"
+     }
+    },
+    {
+     "id": "m2-task-2-6",
+     "type": "reflection",
+     "prompt": {
+      "en": "Rank your objectives as core, prerequisite, or secondary, actually trim about twenty percent of the content, and write the reason and condition for restoring each cut item.",
+      "zh": "請把您的目標依核心、先備與次要排序，實際刪減約兩成內容，逐項寫下刪減理由與補回條件。"
+     },
+     "hint": {
+      "en": "After trimming, check whether the saved time truly returns to practice and feedback. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on.",
+      "zh": "刪減後檢查省下的時間是否真的回到練習與回饋。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "title": {
+    "en": "2.7 Common errors and stable numbering of the outcome table",
+    "zh": "2.7 常見錯誤與成果表的穩定編號"
+   },
+   "minutes": 20,
+   "blocks": [
+    {
+     "id": "m2-obj-2-7",
+     "type": "text",
+     "body": {
+      "zh": "本節目標：您能檢核成果表的常見錯誤，並為每項成果建立不隨修訂而漂移的穩定編號。\n\n概念講解：這一節做兩件事：用常見錯誤清單檢核成果表，並給每項成果穩定編號，讓後續模組引用時不錯位。好例子：成果表每項都有編號、出處、可觀察動詞，數量精簡。壞例子：編號每次修訂就重排，舊評量表引用的號碼指向別的目標。示範拆解：完成標準是檢核逐項過、編號定版；之後新增用新號、刪除留註記，不再重排。",
+      "en": "Section goal: You can check an outcome table for common errors and give each outcome a stable number that does not drift across revisions.\n\nConcept: this section does two things: checking the outcomes table against common errors, and giving each outcome a stable number so later modules can cite it without misalignment. Good example: every item numbered, sourced, with an observable verb, and the set kept lean. Poor example: renumbering at every revision, so old assessment references point at different goals. Worked breakdown: done means the checklist passed item by item and numbering fixed; afterwards, new items take new numbers and deletions keep notes — no more rearrangement."
+     }
+    },
+    {
+     "id": "m2-concept-2-7",
+     "type": "text",
+     "body": {
+      "zh": "成果表常見錯誤包括把活動寫成成果、目標過多、動詞不可觀察、缺少出處，以及編號每次修訂就重新排列。穩定編號一經發布便不重排，新增成果使用新號，刪除者保留註記，以免評量與教材引用錯位。編號是追蹤工具，不是重要性排名。\n\n概念講解：五種常見錯誤其實是前面六節的總複習：活動冒充成果（2.1）、缺少出處（2.2）、層次不清（2.3–2.4）、動詞不可觀察（2.5）、目標過多（2.6），加上本節的編號漂移。好例子：檢核時逐項對照，錯哪項回哪節修。壞例子：只檢查格式整不整齊，內容錯誤全數放行。示範拆解：編號的原則是「發布後不重排」：它只是追蹤工具，不是重要性排名；新增用新號、刪除留註記，引用永遠對得上。",
+      "en": "Common outcome-table errors include writing activities as outcomes, having too many goals, using unobservable verbs, lacking sources, and renumbering at every revision. A stable number, once issued, is not rearranged; new outcomes take new numbers and deleted ones keep a note, so assessment and material references do not misalign. Numbering is a tracking tool, not a ranking of importance.\n\nConcept: the five common errors are really a review of the previous six sections: activities impersonating outcomes (2.1), missing sources (2.2), unclear levels (2.3–2.4), unobservable verbs (2.5), too many goals (2.6), plus this section's drifting numbers. Good example: checking item by item and returning to the relevant section for each fix. Poor example: checking only whether the format is tidy while every content error passes. Worked breakdown: the numbering principle is “no rearrangement after issue”: numbers are tracking tools, not importance rankings; new items take new numbers, deletions keep notes, and references always match."
+     }
+    },
+    {
+     "id": "m2-example-2-7",
+     "type": "text",
+     "body": {
+      "zh": "示範與常見錯誤：正例：成果二之三在修訂後仍指同一項經驗談話成果，新增的修正錯誤成果編為二之八。常見錯誤：插入一項後把後面全部改號，導致舊評量表引用的編號指向不同目標。跨學科共編教材時，穩定編號更能避免混亂。\n\n概念講解：正例的重點是「同號同義」：修訂前後，成果二之三永遠指同一項經驗談話成果，新增的拿新號。錯誤例插入一項就全體改號，文件看起來整齊，引用卻全錯位。好例子：跨學科共編教材時穩定編號，各科引用同一號碼指同一成果。壞例子：每次開會就重編一次，會議紀錄與評量表對不上。示範拆解：定版前最後檢查：每個號碼只指一項成果嗎？刪除的留註記了嗎？新增的用新號了嗎？三問皆是，成果表就可以交出去了。",
+      "en": "Worked example and common errors: Positive example: outcome two-three still refers to the same experience-talk outcome after revision, and a newly added error-correction outcome becomes two-eight. Common error: inserting one item and renumbering everything after it, so old assessment references point to different goals. Stable numbering prevents even more confusion in cross-disciplinary materials.\n\nConcept: the positive example's point is “same number, same meaning”: before and after revision, outcome two-three always means the same experience-talk outcome, and new items take new numbers. The error inserts one item and renumbers everything — tidy-looking, with every reference misaligned. Good example: cross-disciplinary materials with stable numbering, every subject citing the same number for the same outcome. Poor example: renumbering after every meeting until minutes and assessment tables no longer match. Worked breakdown: final check before issuing — does each number mean exactly one outcome, do deletions keep notes, do additions take new numbers? Three yeses and the table is ready to hand in."
+     }
+    },
+    {
+     "id": "m2-output",
+     "type": "reflection",
+     "prompt": {
+      "zh": "用您選定的改造單元，寫學習成果表：知識、技能、理解、遷移各寫一到兩項，每項用四要素寫完整（誰、情境、動作、程度），並標出哪一項最優先、哪一項可以先放下。這是期末任務「預期學習成果」的正式版本，存在這台裝置。",
+      "en": "For your chosen unit, write the results table: one or two items each for knowledge, skills, understanding and transfer, each with the four elements (who, situation, action, standard). Mark which item comes first and which can wait. This is the formal version of the final task piece “desired results”, kept on this device."
+     },
+     "hint": {
+      "zh": "寫不出來的層次先留空並註明原因，不要硬湊。優先順序比數量重要。",
+      "en": "Leave a layer blank with a note rather than forcing it. Priority matters more than quantity."
+     }
+    },
+    {
+     "id": "feedback-text",
+     "type": "text",
+     "body": {
+      "zh": "三個誤解：一，動詞表不是萬靈丹，選了高階動詞不等於成果清楚，情境與程度才是關鍵。二，目標不是越多越好，一個單元三到五項核心成果就夠，多了無法對準證據。三，課綱條文不能直接抄進目標欄，要改寫成您學生的動作。段考約束寫在成果表旁邊當註記，不要讓它取代成果。\n\n概念講解：三個誤解的共同點是「用表面代替實質」：高階動詞代替清楚成果、目標數量代替對準證據、課綱原文代替學生動作。好例子：三到五項核心成果，每項有情境與程度，段考約束註記在旁邊，證據逐項對準。壞例子：十幾項目標全用高階動詞，證據卻只有一張選擇題卷。示範拆解：檢核成果表時逐項問：情境寫了嗎、程度寫了嗎、證據對得上嗎？動詞再高階，這三問答不出來，成果就不清楚；段考是約束，寫在旁邊當註記，不要讓它坐進目標欄。",
+      "en": "Three misconceptions. One: verb lists are not magic; a higher-order verb does not make a result clear — situation and standard do. Two: more goals are not better; three to five core results per unit is enough, or evidence cannot align. Three: curriculum statements cannot be copied into the goal box; rewrite them as your students' actions. Note exam constraints beside the table; do not let them replace the results.\n\nConcept: the three misconceptions share one root — surface replacing substance: higher-order verbs replacing clear outcomes, goal quantity replacing aligned evidence, standards text replacing student action. Good example: three to five core outcomes, each with situation and standard, exam constraints noted beside the table, evidence aligned item by item. Poor example: a dozen goals in higher-order verbs with one multiple-choice paper as the only evidence. Worked breakdown: check each item — is the situation written, the standard written, the evidence matched? However advanced the verb, unanswered questions mean an unclear outcome. The exam is a constraint: note it beside the table; do not let it sit in the goal box."
+     }
+    },
+    {
+     "id": "m2-revise",
+     "type": "reflection",
+     "prompt": {
+      "zh": "回頭改您的成果表：哪一項要修正、刪除或補上情境與程度？把修正寫在這裡。",
+      "en": "Revise your results table: which item needs correcting, deleting, or a situation and standard added? Write the revision here."
+     },
+     "hint": {
+      "zh": "例如：「我把『理解句型』改成『給新例句時能判斷該用哪個時態並說明』。」",
+      "en": "For example: “I changed ‘understand the structure’ to ‘given a new sentence, judge which tense fits and explain’.”"
+     }
+    },
+    {
+     "id": "transfer-text",
+     "type": "text",
+     "body": {
+      "zh": "國文的成果可以是「學生能用文本證據支持自己的解讀」；社會的成果可以是「學生能判斷一份史料可不可信並說明依據」；華語的成果可以是「學生能在真實情境中正確使用『了』並分辨兩種用法」。科目不同，四要素相同。\n\n概念講解：跨科遷移靠的是同一套四要素：誰、在什麼情境、做什麼、做到什麼程度。科目換了，材料與情境換，四要素不換。好例子：國文用文本證據支持解讀、社會判斷史料可信度、華語在真實情境分辨「了」的用法——主詞都是學生，動作都看得見。壞例子：換到新科目就回到「教完課文」「培養素養」的寫法，方法只留在英文課。示範拆解：拿您另一科的一個單元，用四要素寫一項成果，再檢查證據能不能直接從這句話設計出來；能，方法就遷移成功了。",
+      "en": "A Chinese result might be “students support an interpretation with textual evidence”; a social-studies result, “students judge whether a source is trustworthy and explain why”; a Mandarin result, “students use the particle correctly in real situations and tell its two uses apart”. Subjects differ; the four elements stay.\n\nConcept: cross-subject transfer rests on the same four elements: who, in what situation, doing what, to what standard. Subjects change materials and situations; the four elements stay. Good example: Chinese supporting interpretation with textual evidence, social studies judging source credibility, Mandarin distinguishing uses of the particle in real situations — students as subject, visible actions throughout. Poor example: returning to “finish the text” and “cultivate literacy” in a new subject, leaving the method behind in English class. Worked breakdown: take a unit from another subject you teach, write one outcome with the four elements, and check whether evidence can be designed directly from the sentence; if yes, the method has transferred."
+     }
+    },
+    {
+     "id": "m2-transfer",
+     "type": "reflection",
+     "prompt": {
+      "zh": "用一句話寫：您的科目裡，最優先的那一項成果是什麼？",
+      "en": "In one sentence: in your subject, what is the highest-priority result?"
+     },
+     "hint": {
+      "zh": "格式：「學生能＿＿，在＿＿情境下，做到＿＿程度。」",
+      "en": "Format: “Students can ___, in ___ situations, to ___ standard.”"
+     }
+    },
+    {
+     "id": "m2-reflect",
+     "type": "reflection",
+     "prompt": {
+      "zh": "這一模組結束時，您下一次寫目標欄會先做哪一件事？",
+      "en": "At the end of this module, what will you do first next time you write the goal box?"
+     },
+     "hint": {
+      "zh": "寫成具體動作，例如「先問學生最後能做什麼，再翻課本」。",
+      "en": "Write a concrete action, for example “ask what students will finally do before opening the textbook”."
+     }
+    },
+    {
+     "id": "m2-check-2-7",
+     "type": "choice",
+     "prompt": {
+      "en": "When a new outcome is added to the table, how should numbering be handled?",
+      "zh": "成果表新增一項成果時，編號應如何處理？"
+     },
+     "options": [
+      {
+       "feedback": {
+        "en": "Existing references would then misalign.",
+        "zh": "舊引用會因此錯位。"
+       },
+       "id": "a",
+       "label": {
+        "en": "Renumber everything by position",
+        "zh": "依位置重新編排全部編號"
+       }
+      },
+      {
+       "feedback": {
+        "en": "A shared number cannot distinguish two outcomes.",
+        "zh": "共用編號無法區分兩項成果。"
+       },
+       "id": "b",
+       "label": {
+        "en": "Share a number with the most similar outcome",
+        "zh": "與最相似的成果共用編號"
+       }
+      },
+      {
+       "feedback": {
+        "en": "Revised titles would still make referencing difficult.",
+        "zh": "標題修訂後仍會造成引用困難。"
+       },
+       "id": "c",
+       "label": {
+        "en": "Drop numbers and use titles only",
+        "zh": "取消編號，只用標題"
+       }
+      },
+      {
+       "feedback": {
+        "en": "Correct. This preserves tracking stability.",
+        "zh": "正確，這維護了追蹤穩定性。"
+       },
+       "id": "d",
+       "label": {
+        "en": "Give the new outcome the next unused number and leave old numbers unchanged",
+        "zh": "給新成果下一個未用過的編號，舊號不動"
+       }
+      }
+     ],
+     "answer": "d",
+     "concept": {
+      "en": "Stable numbering principle",
+      "zh": "穩定編號原則"
+     },
+     "hint": {
+      "en": "Think about what protection old assessment references need.",
+      "zh": "想想舊評量表引用編號時需要什麼保障。"
+     },
+     "explanation": {
+      "en": "A number is valuable because it points to the same outcome over time, so numbers are added, never rearranged.",
+      "zh": "編號的價值在於長期指向同一成果，因此只能新增，不能重排。"
+     }
+    },
+    {
+     "id": "m2-task-2-7",
+     "type": "reflection",
+     "prompt": {
+      "en": "Assemble your outcome table, check each item for activities posing as outcomes, unobservable verbs, and missing sources, and assign stable numbers with a revision-note column.",
+      "zh": "請彙整您的成果表，逐項檢查活動冒充成果、不可觀察動詞與缺出處三種錯誤，並為每項成果定下穩定編號與修訂註記欄。"
+     },
+     "hint": {
+      "en": "Check as if you, six months later, must find the same outcome by its number. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on.",
+      "zh": "檢查時假設半年後的您要靠編號找回同一項成果。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。"
+     }
+    },
+    {
+     "id": "fix30-rubric-m2",
+     "type": "compare",
+     "title": {
+      "zh": "本模組作品規準與範例對照（以下範例皆為示範，不是真實學員作品）",
+      "en": "Module work rubric and example contrast (all examples below are illustrative, not real learner work)"
+     },
+     "columns": [
+      {
+       "zh": "合格範例（示範）",
+       "en": "Meeting example (illustrative)"
+      },
+      {
+       "zh": "尚未合格範例（示範）",
+       "en": "Not-yet-meeting example (illustrative)"
+      }
+     ],
+     "rows": [
+      {
+       "label": {
+        "zh": "成果可觀察",
+        "en": "Outcomes are observable"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "示範：學生能口頭說出三件做過的事並回答追問，沒有句型提示。",
+          "en": "Example: Students can orally share three things they have done and answer follow-ups, without sentence frames."
+         }
+        },
+        {
+         "text": {
+          "zh": "示範：學生了解現在完成式的重要性。",
+          "en": "Example: Students understand the importance of the present perfect."
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "四類分得開",
+        "en": "Four kinds are distinguished"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "示範：知識、技能、核心理解、長期遷移目標各寫一項且不重複。",
+          "en": "Example: Knowledge, skill, enduring understanding, and transfer goal are each stated without duplication."
+         }
+        },
+        {
+         "text": {
+          "zh": "示範：四欄都寫同一句目標。",
+          "en": "Example: All four columns repeat the same goal."
+         }
+        }
+       ]
+      },
+      {
+       "label": {
+        "zh": "優先序有取捨",
+        "en": "Priorities involve trade-offs"
+       },
+       "cells": [
+        {
+         "text": {
+          "zh": "示範：刪去低優先字彙表，理由是它不支撐最終表現。",
+          "en": "Example: A low-priority word list is cut because it does not support the final performance."
+         }
+        },
+        {
+         "text": {
+          "zh": "示範：全部都重要，所以全部保留。",
+          "en": "Example: Everything is important, so everything stays."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

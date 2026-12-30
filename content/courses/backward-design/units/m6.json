@@ -1,1170 +1,554 @@
 {
-  "id": "m6",
-  "label": {
-    "zh": "模組 M6",
-    "en": "Module M6"
-  },
-  "title": {
-    "zh": "規劃學生如何走向成功",
-    "en": "Planning how students reach success"
-  },
-  "summary": {
-    "zh": "約 3 小時。完成後您能：從表現任務反推先備能力、排鷹架由引導到獨立、把形成性回饋與差異化寫進流程。產出是期末任務「完整學習活動與教學流程」，即完整第三階段設計表，存在這台裝置。",
-    "en": "About 3 hours. Afterwards you can work backwards from the performance task to prerequisite abilities, sequence scaffolding from guided to independent, and build formative feedback and differentiation into the flow. The output is the final-task piece “full learning activities and teaching flow”, the complete stage-three design table, kept on this device."
-  },
-  "status": "open",
-  "steps": [
+ "id": "m6",
+ "label": {
+  "zh": "模組 M6",
+  "en": "Module M6"
+ },
+ "title": {
+  "zh": "規劃學生如何走向成功",
+  "en": "Planning how students reach success"
+ },
+ "summary": {
+  "zh": "約 3 小時。完成後您能：從表現任務反推先備能力、排鷹架由引導到獨立、把形成性回饋與差異化寫進流程。產出是期末任務「完整學習活動與教學流程」，即完整第三階段設計表，存在這台裝置。",
+  "en": "About 3 hours. Afterwards you can work backwards from the performance task to prerequisite abilities, sequence scaffolding from guided to independent, and build formative feedback and differentiation into the flow. The output is the final-task piece “full learning activities and teaching flow”, the complete stage-three design table, kept on this device."
+ },
+ "status": "open",
+ "steps": [
+  {
+   "id": "s61",
+   "title": {
+    "zh": "6.1 從表現反推先備條件",
+    "en": "6.1 Working Backward to Prerequisites"
+   },
+   "minutes": 20,
+   "blocks": [
     {
-      "id": "s61",
-      "title": {
-        "zh": "6.1 從表現反推先備條件",
-        "en": "6.1 Working Backward to Prerequisites"
-      },
-      "minutes": 20,
-      "blocks": [
-        {
-          "id": "m6-obj-6-1",
-          "type": "text",
-          "body": {
-            "zh": "本節目標：完成本節後，您能從期末表現反推學生需要的先備知識、技能與常見誤解。\n\n本模組貫穿案例的數字（自由寫作 9/28 位嘗試使用超過一次、嘗試使用的 32% 用對）為示範彙總資料，不是真實班級紀錄。",
-            "en": "Section goal: By the end, you can work backward from the final performance to required prior knowledge, skills, and likely misconceptions.\n\nThe figures in this module's running case (9 of 28 trying the form more than once in free writing, 32% of attempts correct) are illustrative aggregate data, not records of a real class."
-          }
-        },
-        {
-          "body": {
-            "en": "6.1 | Working Back from the Final Task to Prerequisite Abilities\n\nYour task in this section: break the M5 task down into prerequisite abilities and plan a starting-point check. Suggested time: 20 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 9 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: Task Analysis. Work backward from the final performance. First write down the decisions a successful performer makes, then distinguish whether students are missing a prerequisite concept, expressive resources, or integrated practice.",
-            "zh": "6.1｜從最終任務反推先備能力\n\n本節任務：請您從 M5 任務拆出先備能力，安排起點檢查。建議 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n\n概念：任務分析（Task Analysis）。從最後表現往回推。先寫成功者做了哪些決策，再辨別學生缺的是先備概念、表達資源或整合練習。"
-          },
-          "id": "m6-pkg-6-1-task",
-          "type": "text"
-        },
-        {
-          "body": {
-            "en": "Demonstration: before asking a follow-up question, a student must understand what the other person said, choose a detail worth asking about, decide on a time perspective, and form the question. If a student can say the follow-up in Chinese but not in English, supply expressive resources first.\n\nThe first lesson in the case timetable can serve as starting-point sampling: task preview 5 minutes, comparing two dialogues 8 minutes, teacher think-aloud 7 minutes, timeline group practice 12 minutes, independently choosing a sentence and explaining it 8 minutes, feedback 5 minutes. Collect the original judgment before correction, so the evidence shows where the student was actually stuck.",
-            "zh": "示範：追問前須聽懂對方說了什麼、選擇值得問的細節、決定時間視角、組成問句。用中文說得出追問但英文說不出，可先補表達資源。\n\n案例課表第一堂可作起點取樣：任務預覽 5 分鐘、比較兩段對話 8 分鐘、教師口述思考 7 分鐘、時間線小組練習 12 分鐘、獨立選句並解釋 8 分鐘、回饋 5 分鐘；先收原判再訂正，留下的證據才看得出學生原本卡在哪裡。"
-          },
-          "id": "m6-pkg-6-1-demo",
-          "type": "text"
-        },
-        {
-          "hint": {
-            "en": "Record your judgment and the clues behind it before opening the analysis for this section. Consider: what one-minute check separates \"understood what was said\" from \"can think of a follow-up\"?",
-            "zh": "先記下您的判斷與線索，再開啟本節解析。想一想：哪一個一分鐘檢查能把「聽懂」和「想得到追問」分開？"
-          },
-          "id": "m6-pkg-6-1-judge",
-          "prompt": {
-            "en": "Judge independently first: a student can only ask the fixed next question. How can you quickly tell whether the student did not understand what was said, or simply cannot think of a follow-up question?",
-            "zh": "請先獨立判斷：學生只會問固定下一題。怎樣快速分辨是沒聽懂，還是想不到追問？"
-          },
-          "type": "reflection"
-        },
-        {
-          "body": {
-            "en": "Reference analysis (complete the judgment above before reading): first have the student paraphrase the previous sentence, then think of a follow-up question in a familiar language. If the paraphrase is accurate but the student cannot produce a follow-up, teach how to spot an information gap.\n\nWorkbook task (take this back to your lesson plan): list three prerequisite abilities, each with a one-minute check and a corresponding remedial activity. Fill in Workbook 6.1: your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: prerequisite abilities broken down from the M5 task, with a starting-point check arranged. Mark where in your work a peer can confirm this requirement, and fill any gap with another concrete example.",
-            "zh": "參考解析（先完成上方判斷再讀）：先讓學生轉述上一句，再用熟悉語言想一個追問。轉述正確但無法追問時，補如何抓資訊缺口。\n\n工作表任務（帶回您的教案）：列三項先備能力，各設一分鐘檢查和對應的補救活動。填入工作表 6.1：初稿或回答、支持判斷的材料、比對範例後保留或改動的地方。\n\n交件前核對：從 M5 任務拆出先備能力，安排起點檢查。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。"
-          },
-          "id": "m6-pkg-6-1-answer",
-          "type": "text"
-        },
-        {
-          "id": "m6-check-6-1",
-          "type": "choice",
-          "prompt": {
-            "zh": "哪一項最能作為可診斷的先備條件？",
-            "en": "Which item works best as a diagnosable prerequisite?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": {
-                "zh": "學生態度積極",
-                "en": "Students have a positive attitude"
-              },
-              "feedback": {
-                "zh": "態度重要，但無法指出要診斷的具體能力。",
-                "en": "Attitude matters, but it does not name a diagnosable ability."
-              }
-            },
-            {
-              "id": "b",
-              "label": {
-                "zh": "能區分證據與意見",
-                "en": "Can distinguish evidence from opinion"
-              },
-              "feedback": {
-                "zh": "正確，這項能力可直接觀察，也與期末表現相連。",
-                "en": "Correct. It is observable and directly linked to the final performance."
-              }
-            },
-            {
-              "id": "c",
-              "label": {
-                "zh": "已讀完整本課本",
-                "en": "Has finished the whole textbook"
-              },
-              "feedback": {
-                "zh": "讀完不等於掌握關鍵能力，範圍也過大。",
-                "en": "Finishing a book does not prove mastery and is too broad."
-              }
-            },
-            {
-              "id": "d",
-              "label": {
-                "zh": "喜歡這個主題",
-                "en": "Likes the topic"
-              },
-              "feedback": {
-                "zh": "喜好不能替代完成表現所需的知識與技能。",
-                "en": "Interest cannot replace required knowledge and skill."
-              }
-            }
-          ],
-          "answer": "b",
-          "concept": {
-            "zh": "先備條件必須具體、可觀察且與表現有關。",
-            "en": "A prerequisite must be specific, observable, and linked to performance."
-          },
-          "hint": {
-            "zh": "請您想一想，哪一項能用一道短題檢查。",
-            "en": "Ask which item a short task could check."
-          },
-          "explanation": {
-            "zh": "能區分證據與意見可被直接檢查，缺失時也會影響主張寫作，因此是有效的先備條件。",
-            "en": "Distinguishing evidence from opinion can be checked directly and affects claim writing, so it is a useful prerequisite."
-          }
-        },
-        {
-          "id": "m6-task-6-1",
-          "type": "reflection",
-          "prompt": {
-            "zh": "請您選定一項期末表現，列出三類先備條件各一項，並為最關鍵的一項寫一道診斷題。",
-            "en": "Choose one final performance, list one prerequisite of each type, and write a diagnostic item for the most critical one."
-          },
-          "hint": {
-            "zh": "先問學生在表現當下必須同時做什麼，再往回拆。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
-            "en": "Ask what learners must do simultaneously during performance, then work backward. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
-          }
-        }
-      ]
+     "id": "m6-obj-6-1",
+     "type": "text",
+     "body": {
+      "zh": "本節目標：完成本節後，您能從期末表現反推學生需要的先備知識、技能與常見誤解。\n\n本模組貫穿案例的數字（自由寫作 9/28 位嘗試使用超過一次、嘗試使用的 32% 用對）為示範彙總資料，不是真實班級紀錄。",
+      "en": "Section goal: By the end, you can work backward from the final performance to required prior knowledge, skills, and likely misconceptions.\n\nThe figures in this module's running case (9 of 28 trying the form more than once in free writing, 32% of attempts correct) are illustrative aggregate data, not records of a real class."
+     }
     },
     {
-      "id": "s62",
-      "title": {
-        "zh": "6.2 拆解學習順序",
-        "en": "6.2 Sequencing the Learning Journey"
-      },
-      "minutes": 25,
-      "blocks": [
-        {
-          "id": "m6-obj-6-2",
-          "type": "text",
-          "body": {
-            "zh": "本節目標：完成本節後，您能依依賴關係與複雜度安排學習順序，而非照課本頁次推進。",
-            "en": "Section goal: By the end, you can sequence learning by dependency and complexity rather than textbook page order."
-          }
-        },
-        {
-          "body": {
-            "en": "6.2 | Breaking Down the Learning Task and Sequencing Learning\n\nYour task in this section: build a sequence of three to five lessons and mark the dependency of each step. Suggested time: 20 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 9 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: Sequencing. Order the dependencies. Let learners see the whole task first, then isolate the difficult points, and finally recombine them. Abilities that need repeated practice can be revisited across lessons.",
-            "zh": "6.2｜拆解學習任務與安排學習順序\n\n本節任務：請您建立三至五堂課順序，為每個步驟標出依賴關係。建議 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n\n概念：學習順序（Sequencing）。排序依賴關係。先讓學員看到完整任務，再隔離難點，最後重組。需要反覆練習的能力可跨堂重訪。"
-          },
-          "id": "m6-pkg-6-2-task",
-          "type": "text"
-        },
-        {
-          "body": {
-            "en": "Demonstration: in the first lesson, compare time perspectives and identify clues; in the second, generate follow-up questions from keywords; in the third, complete a full interview in an unseen situation.\n\nThe case timetable is likewise divided into three lessons. Lesson one: task preview, dialogue comparison, teacher think-aloud, timeline practice, independently choosing a sentence and explaining it, and feedback, leaving evidence collected before correction. Lesson two: reviewing errors, demonstrating how to pick up a conversation, card-supported turn-taking questions, removing the card and swapping roles, peer feedback and retry, and an individual exit question, with the level of support noted. Lesson three: briefing and drawing roles, six pairs interviewing in turn, a group-change buffer, summary with reasons, self-assessment, and submission, with the teacher recording each student. Each lesson's product becomes material the next lesson uses.",
-            "zh": "示範：第一堂比較時間視角及辨認線索，第二堂從關鍵詞產生追問，第三堂完成未見情境的完整訪談。\n\n案例課表同樣分三堂：第一堂預覽任務、比較對話、教師口述思考、時間線練習、獨立選句並解釋、回饋，留下先收原判再訂正的證據；第二堂回看錯例、示範如何接話、持卡輪流問答、撤卡換角、同儕回饋與重試、個人出口題，並註明支持程度；第三堂說明與抽角色、六對輪流訪談、換組緩衝、摘要與理由、自評、交件，教師逐人記錄。每堂的成果都是下一堂要用的材料。"
-          },
-          "id": "m6-pkg-6-2-demo",
-          "type": "text"
-        },
-        {
-          "hint": {
-            "en": "Record your judgment and the clues behind it before opening the analysis for this section. Consider: how much practice does an ability students already have still need, and which dependent step should receive the time saved?",
-            "zh": "先記下您的判斷與線索，再開啟本節解析。想一想：已具備的能力還需要多少練習？省下的時間該轉給哪個依賴步驟？"
-          },
-          "id": "m6-pkg-6-2-judge",
-          "prompt": {
-            "en": "Judge independently first: if the starting-point check shows students can already choose the tense but cannot continue from an answer, where can the original plan be shortened?",
-            "zh": "請先獨立判斷：若學生起點檢查已能選時態，卻無法接續回答，原計畫哪裡可縮短？"
-          },
-          "type": "reflection"
-        },
-        {
-          "body": {
-            "en": "Reference analysis (complete the judgment above before reading): shorten the identification practice and give the time to listening and follow-up questioning; keep one sampling in a new situation to avoid judging mastery too early.\n\nWorkbook task (take this back to your lesson plan): divide the teaching into three to five lessons, each leaving an intermediate product the next lesson will use. Fill in Workbook 6.2: your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example; in the module product fields, also record the lesson numbers and minutes, and the activity IDs and product IDs.\n\nCheck before submitting: a sequence of three to five lessons, with the dependency of each step marked. Mark where in your work a peer can confirm this requirement, and fill any gap with another concrete example.",
-            "zh": "參考解析（先完成上方判斷再讀）：縮短辨識練習，將時間轉給聆聽與追問；保留一次新情境取樣避免過早判定掌握。\n\n工作表任務（帶回您的教案）：把教學拆成三至五堂，每堂留下下一堂要用的中間成果。填入工作表 6.2：初稿或回答、支持判斷的材料、比對範例後保留或改動的地方；模組成果欄也記下堂次及分鐘、活動 編號 與成果 編號。\n\n交件前核對：建立三至五堂課順序，為每個步驟標出依賴關係。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。"
-          },
-          "id": "m6-pkg-6-2-answer",
-          "type": "text"
-        },
-        {
-          "id": "m6-check-6-2",
-          "type": "choice",
-          "prompt": {
-            "zh": "安排順序時最優先的依據是什麼？",
-            "en": "What should primarily determine the sequence?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": {
-                "zh": "課本頁次",
-                "en": "Textbook page order"
-              },
-              "feedback": {
-                "zh": "頁次是出版安排，不保證符合學習依賴。",
-                "en": "Page order is a publishing choice, not a learning dependency."
-              }
-            },
-            {
-              "id": "b",
-              "label": {
-                "zh": "活動是否熱鬧",
-                "en": "How lively activities feel"
-              },
-              "feedback": {
-                "zh": "熱鬧不能證明學生逐步接近表現。",
-                "en": "Liveliness does not prove progress toward performance."
-              }
-            },
-            {
-              "id": "c",
-              "label": {
-                "zh": "後續任務對先前能力的依賴",
-                "en": "How later tasks depend on earlier abilities"
-              },
-              "feedback": {
-                "zh": "正確，依賴關係決定什麼必須先學會。",
-                "en": "Correct. Dependencies decide what must be learned first."
-              }
-            },
-            {
-              "id": "d",
-              "label": {
-                "zh": "教師最熟悉的內容",
-                "en": "Content most familiar to the teacher"
-              },
-              "feedback": {
-                "zh": "教師熟悉度不是學生的學習順序。",
-                "en": "Teacher familiarity is not a learner sequence."
-              }
-            }
-          ],
-          "answer": "c",
-          "concept": {
-            "zh": "順序由依賴關係與逐步增加的複雜度決定。",
-            "en": "Sequence follows dependencies and increasing complexity."
-          },
-          "hint": {
-            "zh": "請您想想下一步任務需要學生先會什麼。",
-            "en": "Consider what the next task requires learners to already do."
-          },
-          "explanation": {
-            "zh": "依賴關係能說明為何某一步必須在前，也能避免過早要求整合表現。",
-            "en": "Dependencies explain why a step comes first and prevent premature demands for integrated performance."
-          }
-        },
-        {
-          "id": "m6-task-6-2",
-          "type": "reflection",
-          "prompt": {
-            "zh": "請您把單元拆成四個階段，寫明每階段產出與進入下一階段的證據。",
-            "en": "Break your unit into four stages, naming each output and the evidence for moving on."
-          },
-          "hint": {
-            "zh": "每階段只新增一層主要困難。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
-            "en": "Add only one main layer of difficulty per stage. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
-          }
-        }
-      ]
+     "body": {
+      "en": "6.1 | Working Back from the Final Task to Prerequisite Abilities\n\nYour task in this section: break the M5 task down into prerequisite abilities and plan a starting-point check. Suggested time: 20 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 9 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: Task Analysis. Work backward from the final performance. First write down the decisions a successful performer makes, then distinguish whether students are missing a prerequisite concept, expressive resources, or integrated practice.\n\nConcept in depth: prerequisites come in three kinds. Knowledge is what students must already know, skills are the small moves they must already be able to make, and common misconceptions are ideas students bring in that can pull new learning off course. All three must be written as visible performance before they can be diagnosed: a useful prerequisite is one you can check in a minute and, from the result, decide what to reteach.\n\nGood versus weak: a good version is \"can pick one detail worth asking about from the other person's answer\" — one short answer checks it, and a miss tells you to teach detail-spotting. A weak version is \"has a solid English foundation\" or \"has a positive attitude\" — it locates nothing and decides no remedy. The difference is not effort; it is whether the item can become evidence and action.",
+      "zh": "6.1｜從最終任務反推先備能力\n\n本節任務：請您從 M5 任務拆出先備能力，安排起點檢查。建議 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n\n概念：任務分析（Task Analysis）。從最後表現往回推。先寫成功者做了哪些決策，再辨別學生缺的是先備概念、表達資源或整合練習。\n\n概念講解：先備條件分三類。知識是學生要先知道的事實與概念，技能是學生要先做得到的小動作，常見誤解是學生帶著進教室、會把新學習帶偏的想法。三類都要寫成看得見的表現，才診斷得了：您能設計一道一分鐘檢查，看完結果就知道下一步補什麼，這樣的先備條件才有用。\n\n好壞對照：好的寫法是「能從對方回答中挑出一個值得追問的細節」——給一段短回答就能檢查，檢查不過也知道要補抓細節。不夠好的寫法是「英文基礎要好」或「態度積極」——無法定位卡在哪裡，也決定不了補救活動。差別不在認真程度，而在能不能變成證據與行動。"
+     },
+     "id": "m6-pkg-6-1-task",
+     "type": "text"
     },
     {
-      "id": "s63",
-      "title": {
-        "zh": "6.3 七要素逐項檢查",
-        "en": "6.3 Checking the Seven Design Elements"
-      },
-      "minutes": 25,
-      "blocks": [
-        {
-          "id": "m6-obj-6-3",
-          "type": "text",
-          "body": {
-            "zh": "本節目標：完成本節後，您能逐項檢查七要素，並清楚區分體驗與裝備兩個面向。",
-            "en": "Section goal: By the end, you can check all seven elements and distinguish the experience and equipment aspects."
-          }
-        },
-        {
-          "body": {
-            "en": "6.3 | The WHERETO Design Elements\n\nYour task in this section: explain each of the seven WHERETO elements, distinguish the two E's, check your lesson plan against them to find gaps, and avoid forcing them into seven segments. Suggested time: 25 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 14 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: WHERETO as a review of the learning journey. W sets out direction, rationale, and starting point; H hooks and sustains engagement; E₁ provides experience and tools; R is rethinking and revising; E₂ is self-assessment and review; T tailors support; O organizes the sequence. Elements can appear more than once, and one activity can serve several functions.",
-            "zh": "6.3｜WHERETO 設計要素\n\n本節任務：請您逐項解釋 WHERETO 七要素，區分兩個 E，對照教案找缺口，避免硬排成七節。建議 25 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 14 分鐘、比對修訂 3 分鐘。\n\n概念：七要素 學習歷程檢視。W 交代方向、理由和起點；H 引起並維持投入；E₁ 提供經驗與工具；R 重想和修訂；E₂ 自評與檢視；T 調整支持；O 組織順序。可多次出現，同一活動也能承擔多種功能。"
-          },
-          "id": "m6-pkg-6-3-task",
-          "type": "text"
-        },
-        {
-          "body": {
-            "en": "Demonstration: first listen to two interviews with different effects (H) and explain the submission goal (W); demonstrate how to find clues (E₁) and give groups different word cards (T); re-record (R) and self-assess against the criteria (E₂). The whole sequence is organized by difficulty and dependency (O).\n\nAgainst the case timetable: the task preview and dialogue comparison in lesson one carry both W and H; peer feedback and retry in lesson two are R; the summary with reasons and self-assessment in lesson three are E₂. Several elements interleave within one lesson; there is no need for one element per segment.",
-            "zh": "示範：先聽兩段效果不同的訪談（H），說明交件目標（W）；示範如何找線索（E₁），分組用不同詞卡（T）；重錄（R），對照規準自評（E₂）。全程依難度與依賴關係安排（O）。\n\n對照案例課表：第一堂任務預覽與比較兩段對話同時承擔 W 與 H；第二堂同儕回饋與重試是 R；第三堂摘要與理由、自評是 E₂。同一堂裡多個要素交錯出現，不必一要素一節。"
-          },
-          "id": "m6-pkg-6-3-demo",
-          "type": "text"
-        },
-        {
-          "hint": {
-            "en": "Record your judgment and the clues behind it before opening the analysis for this section. Consider: E₁ provides experience and tools, while E₂ is self-assessment and review. Did students get a chance to examine their own performance against the criteria?",
-            "zh": "先記下您的判斷與線索，再開啟本節解析。想一想：E₁ 是提供經驗與工具，E₂ 是自評與檢視；學生有沒有機會對照規準看自己的表現？"
-          },
-          "id": "m6-pkg-6-3-judge",
-          "prompt": {
-            "en": "Judge independently first: the teacher demonstrates, then moves straight to the formal recording, and students only receive a result. Which of the two E's has evidence, and what should be added?",
-            "zh": "請先獨立判斷：教師做完示範就安排正式錄音，學生只收到結果。兩個 E 哪一個有證據？該補什麼？"
-          },
-          "type": "reflection"
-        },
-        {
-          "body": {
-            "en": "Reference analysis (complete the judgment above before reading): the demonstration provides E₁; merely receiving a result shows no E₂. Have students circle their strongest and weakest follow-up questions, cite the criteria, choose one place to re-record, and explain the change.\n\nWorkbook task (take this back to your lesson plan): mark where each of the seven elements falls beside your lesson plan, choose one gap to strengthen, and explain why it belongs there. Fill in Workbook 6.3 and the WHERETO check fields (W, H, E₁, R, E₂, T, O), and record your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: each of the seven WHERETO elements explained, the two E's distinguished, gaps found against the lesson plan, and no forcing into seven segments. Mark where in your work a peer can confirm this requirement, and fill any gap with another concrete example.",
-            "zh": "參考解析（先完成上方判斷再讀）：示範提供 E₁，單純收到結果看不到 E₂。請學生圈出自己最佳和最弱的追問，引用規準，選一處重錄並說明改動。\n\n工作表任務（帶回您的教案）：在教案旁標七個要素的落點，選一個缺口補強，說明為何放在那裡。填入工作表 6.3 與 七要素 檢核欄（W、H、E₁、R、E₂、T、O），並記下初稿或回答、支持判斷的材料、比對範例後保留或改動的地方。\n\n交件前核對：逐項解釋 WHERETO 七要素，區分兩個 E，對照教案找缺口，避免硬排成七節。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。"
-          },
-          "id": "m6-pkg-6-3-answer",
-          "type": "text"
-        },
-        {
-          "id": "m6-check-6-3",
-          "type": "choice",
-          "prompt": {
-            "zh": "學生運用判準挑選資料並說明理由，主要屬於哪個面向？",
-            "en": "Learners apply criteria to select data and justify choices. Which aspect is this mainly?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": {
-                "zh": "裝備面向",
-                "en": "Equipment aspect"
-              },
-              "feedback": {
-                "zh": "裝備是提供工具，此處學生已在運用工具。",
-                "en": "Equipping provides tools; here learners are using them."
-              }
-            },
-            {
-              "id": "b",
-              "label": {
-                "zh": "體驗面向",
-                "en": "Experience aspect"
-              },
-              "feedback": {
-                "zh": "正確，學生正在情境中實際運用所學。",
-                "en": "Correct. Learners are applying learning in context."
-              }
-            },
-            {
-              "id": "c",
-              "label": {
-                "zh": "方向說明",
-                "en": "Direction setting"
-              },
-              "feedback": {
-                "zh": "方向說明交代目標與理由，不是實際運用。",
-                "en": "Direction explains goals and reasons, not application."
-              }
-            },
-            {
-              "id": "d",
-              "label": {
-                "zh": "組織安排",
-                "en": "Organization"
-              },
-              "feedback": {
-                "zh": "組織安排處理流程順序，不是運用本身。",
-                "en": "Organization concerns flow, not the application itself."
-              }
-            }
-          ],
-          "answer": "b",
-          "concept": {
-            "zh": "裝備提供工具，體驗要求學生實際運用工具。",
-            "en": "Equipping provides tools; experience requires learners to use them."
-          },
-          "hint": {
-            "zh": "請您看學生是接收工具，還是正在使用工具。",
-            "en": "Notice whether learners receive tools or use them."
-          },
-          "explanation": {
-            "zh": "挑選資料並說明理由是實際運用，因此屬於體驗面向。",
-            "en": "Selecting data with justification is application, so it belongs to experience."
-          }
-        },
-        {
-          "id": "m6-task-6-3",
-          "type": "reflection",
-          "prompt": {
-            "zh": "請您用七要素表逐項標記現有設計，特別分開寫出裝備與體驗的證據。",
-            "en": "Mark your current design against all seven elements, separating evidence for equipping and experience."
-          },
-          "hint": {
-            "zh": "每一格都寫學生實際做了什麼。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
-            "en": "In each cell, write what learners actually do. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
-          }
-        }
-      ]
+     "body": {
+      "en": "Demonstration: before asking a follow-up question, a student must understand what the other person said, choose a detail worth asking about, decide on a time perspective, and form the question. If a student can say the follow-up in Chinese but not in English, supply expressive resources first.\n\nThe first lesson in the case timetable can serve as starting-point sampling: task preview 5 minutes, comparing two dialogues 8 minutes, teacher think-aloud 7 minutes, timeline group practice 12 minutes, independently choosing a sentence and explaining it 8 minutes, feedback 5 minutes. Collect the original judgment before correction, so the evidence shows where the student was actually stuck.\n\nDemonstration breakdown: a follow-up question looks like one move but is four decisions. First, understanding what was said (input); second, choosing a detail worth asking about (judgment); third, deciding the time perspective (a conceptual decision); fourth, forming the question (expression). Each step fails differently: weak listening gives off-topic replies, weak judgment gives fixed questions in order, unclear time perspective gives the wrong tense, and thin expression resources mean the student has the idea but cannot say it.\n\nThat is why \"can say the follow-up in Chinese but not in English\" is the key clue: the judgment is intact and expression resources are missing, so the remedy is vocabulary and sentence resources, not reteaching how to follow up. When you break down your own task, write the failure shape of each step first, so the starting-point check knows what to look for.",
+      "zh": "示範：追問前須聽懂對方說了什麼、選擇值得問的細節、決定時間視角、組成問句。用中文說得出追問但英文說不出，可先補表達資源。\n\n案例課表第一堂可作起點取樣：任務預覽 5 分鐘、比較兩段對話 8 分鐘、教師口述思考 7 分鐘、時間線小組練習 12 分鐘、獨立選句並解釋 8 分鐘、回饋 5 分鐘；先收原判再訂正，留下的證據才看得出學生原本卡在哪裡。\n\n示範拆解：追問看似一個動作，其實是四步決策。第一步聽懂對方說了什麼，是輸入；第二步選擇值得問的細節，是判斷；第三步決定時間視角，是概念決策；第四步組成問句，才是表達。每一步卡住的樣貌不同：聽不懂的人會答非所問，判斷弱的人會照順序問固定題，時間視角不清的人會選錯時態，表達資源不足的人想得到卻說不出來。\n\n所以示範裡「用中文說得出追問但英文說不出」是關鍵線索：判斷還在，缺的是表達資源，補法是給詞彙與句型資源，而不是重教如何追問。您拆自己的任務時，也請把每一步的失敗樣貌先寫下來，起點檢查才知道要看什麼。"
+     },
+     "id": "m6-pkg-6-1-demo",
+     "type": "text"
     },
     {
-      "id": "s64",
-      "title": {
-        "zh": "6.4 示範與鷹架撤除",
-        "en": "6.4 Modelling and Fading Scaffolds"
-      },
-      "minutes": 25,
-      "blocks": [
-        {
-          "id": "m6-obj-6-4",
-          "type": "text",
-          "body": {
-            "zh": "本節目標：完成本節後，您能設計由教師示範、共同完成到學生獨立完成的鷹架撤除歷程。",
-            "en": "Section goal: By the end, you can design a path from teacher modelling through shared work to independent performance as scaffolds fade."
-          }
-        },
-        {
-          "body": {
-            "en": "6.4 | Teaching Demonstration and Scaffolding Design\n\nYour task in this section: demonstrate an expert's thinking process and design temporary support together with its withdrawal conditions. Suggested time: 25 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 14 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: Modeling and Scaffolding. A demonstration should make the judgment process visible. First say which signal you noticed, then what options you had and why you set one aside. Scaffolding needs withdrawal conditions.",
-            "zh": "6.4｜教學示範與鷹架設計\n\n本節任務：請您示範專家思考歷程，設計暫時支援及撤除條件。建議 25 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 14 分鐘、比對修訂 3 分鐘。\n\n概念：示範（Modeling）與鷹架（Scaffolding）。示範要讓判斷過程可見。先說注意到哪個訊息，再說有哪些選擇、為何捨棄其中一個。鷹架需有撤除條件。"
-          },
-          "id": "m6-pkg-6-4-task",
-          "type": "text"
-        },
-        {
-          "body": {
-            "en": "Demonstration: \"I heard 'last Saturday,' so I know he is talking about one particular occasion. I was going to ask whether he has ever done it, but now I will ask, 'What did you do there?'\" Give a timeline first, then leave only one keyword.\n\nIn the case timetable, the teacher's 7-minute think-aloud in lesson one speaks the judgment out loud; in lesson two, students first ask and answer in turn holding a card, then the card is removed and roles swap. Support decreases step by step, and each step leaves observable performance.",
-            "zh": "示範：「我聽見 last Saturday，知道他說的是某一次。我本來想再問有沒有做過，現在改問 What did you do there?」先給時間線，再只留一個關鍵詞。\n\n案例課表中，第一堂教師口述思考 7 分鐘把判斷說出來；第二堂先持卡輪流問答，再撤卡換角，支持量逐步減少，每一步都留下可觀察的表現。"
-          },
-          "id": "m6-pkg-6-4-demo",
-          "type": "text"
-        },
-        {
-          "hint": {
-            "en": "Record your judgment and the clues behind it before opening the analysis for this section. Consider: which decisions do the complete sentences make for the student, and what observable performance should you see before withdrawing them?",
-            "zh": "先記下您的判斷與線索，再開啟本節解析。想一想：完整問句替學生做了哪些決策？撤除前要看到什麼可觀察表現？"
-          },
-          "id": "m6-pkg-6-4-judge",
-          "prompt": {
-            "en": "Judge independently first: a student succeeds repeatedly while holding complete question sentences. Can that be recorded directly as independent attainment?",
-            "zh": "請先獨立判斷：學生拿著完整問句連續成功，能否直接記為獨立達標？"
-          },
-          "type": "reflection"
-        },
-        {
-          "body": {
-            "en": "Reference analysis (complete the judgment above before reading): sentence frames are still assisting. Next time use keywords instead; if the student stays on topic in two different situations, then remove the keywords. This is an example condition and can be revised for your class.\n\nWorkbook task (take this back to your lesson plan): write one teacher think-aloud demonstration and three stages of support, each withdrawal with an observable condition. Fill in Workbook 6.4 and the module product fields for the teacher demonstration wording and the support and withdrawal conditions, and record your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: an expert thinking process demonstrated, with temporary support and withdrawal conditions designed. Mark where in your work a peer can confirm this requirement, and fill any gap with another concrete example.",
-            "zh": "參考解析（先完成上方判斷再讀）：仍有句框協助。下一次改用關鍵詞，若兩個不同情境都能切題，再撤掉關鍵詞。這是示例條件，可依班級修訂。\n\n工作表任務（帶回您的教案）：寫一段教師思考示範與三階段支持量，每次撤除都有可觀察條件。填入工作表 6.4 與模組成果欄的教師示範語、支援及撤除條件，並記下初稿或回答、支持判斷的材料、比對範例後保留或改動的地方。\n\n交件前核對：示範專家思考歷程，設計暫時支援及撤除條件。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。"
-          },
-          "id": "m6-pkg-6-4-answer",
-          "type": "text"
-        },
-        {
-          "id": "m6-check-6-4",
-          "type": "choice",
-          "prompt": {
-            "zh": "鷹架撤除的最佳時機依據是什麼？",
-            "en": "What best determines when to fade a scaffold?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": {
-                "zh": "課程表日期到了",
-                "en": "The calendar date arrives"
-              },
-              "feedback": {
-                "zh": "日期不能證明學生已能獨立判斷。",
-                "en": "A date does not prove independent judgment."
-              }
-            },
-            {
-              "id": "b",
-              "label": {
-                "zh": "學生已能說明並運用判準",
-                "en": "Learners can explain and use the criteria"
-              },
-              "feedback": {
-                "zh": "正確，能力證據顯示支援可以減少。",
-                "en": "Correct. Evidence of capability shows support can decrease."
-              }
-            },
-            {
-              "id": "c",
-              "label": {
-                "zh": "教材頁數用完",
-                "en": "The worksheet pages run out"
-              },
-              "feedback": {
-                "zh": "頁數與學生掌握程度無關。",
-                "en": "Page count is unrelated to mastery."
-              }
-            },
-            {
-              "id": "d",
-              "label": {
-                "zh": "活動時間太長",
-                "en": "The activity feels long"
-              },
-              "feedback": {
-                "zh": "時間感受不能取代學習證據。",
-                "en": "Elapsed time cannot replace learning evidence."
-              }
-            }
-          ],
-          "answer": "b",
-          "concept": {
-            "zh": "鷹架依學生能力證據逐步撤除。",
-            "en": "Scaffolds fade according to evidence of learner capability."
-          },
-          "hint": {
-            "zh": "請您找能證明學生已接手思考的表現。",
-            "en": "Look for evidence that learners have taken over the thinking."
-          },
-          "explanation": {
-            "zh": "當學生能說明並運用判準，減少支援能促進獨立表現。",
-            "en": "When learners explain and use criteria, reducing support promotes independence."
-          }
-        },
-        {
-          "id": "m6-task-6-4",
-          "type": "reflection",
-          "prompt": {
-            "zh": "請您為一項技能寫出三層鷹架，並註明每層撤除前要看到的證據。",
-            "en": "Write three scaffold levels for one skill and the evidence needed before fading each."
-          },
-          "hint": {
-            "zh": "先寫學生責任如何增加，再寫教師支援如何減少。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
-            "en": "First state how learner responsibility grows, then how support decreases. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
-          }
-        }
-      ]
+     "hint": {
+      "en": "Record your judgment and the clues behind it before opening the analysis for this section. Consider: what one-minute check separates \"understood what was said\" from \"can think of a follow-up\"?",
+      "zh": "先記下您的判斷與線索，再開啟本節解析。想一想：哪一個一分鐘檢查能把「聽懂」和「想得到追問」分開？"
+     },
+     "id": "m6-pkg-6-1-judge",
+     "prompt": {
+      "en": "Judge independently first: a student can only ask the fixed next question. How can you quickly tell whether the student did not understand what was said, or simply cannot think of a follow-up question?",
+      "zh": "請先獨立判斷：學生只會問固定下一題。怎樣快速分辨是沒聽懂，還是想不到追問？"
+     },
+     "type": "reflection"
     },
     {
-      "id": "s65",
-      "title": {
-        "zh": "6.5 引導練習到獨立練習",
-        "en": "6.5 From Guided to Independent Practice"
-      },
-      "minutes": 20,
-      "blocks": [
-        {
-          "id": "m6-obj-6-5",
-          "type": "text",
-          "body": {
-            "zh": "本節目標：完成本節後，您能安排有回饋的引導練習，並逐步轉為獨立且分散的練習。",
-            "en": "Section goal: By the end, you can plan guided practice with feedback that gradually becomes independent and spaced practice."
-          }
-        },
-        {
-          "body": {
-            "en": "6.5 | Guided Practice and Independent Practice\n\nYour task in this section: divide the same exercise into a prompted version and an unprompted version, and mark the basis for moving between them. Suggested time: 20 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 9 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: Guided Practice and Independent Practice. Practice can reduce cues step by step. To judge whether support is still needed, first keep task difficulty similar, then change the situation.",
-            "zh": "6.5｜引導練習與獨立練習\n\n本節任務：請您將同一練習分為有提示與無提示兩版，標示轉換依據。建議 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n\n概念：引導練習（Guided Practice）與獨立練習（Independent Practice）。練習可逐步減少線索。為判斷支持是否必要，先保持任務難度近似，再替換情境。"
-          },
-          "id": "m6-pkg-6-5-task",
-          "type": "text"
-        },
-        {
-          "body": {
-            "en": "Demonstration: the guided version provides a flow card, \"experience → which occasion → detail\"; the independent version provides only the interview purpose, switches to a topic of similar difficulty, and lets students decide the questions.\n\nThe practice card in lesson two of the case: the interviewee first chooses a situation — A: \"helped at a school fair, and it rained that day\"; B: \"never attended a school fair, but has worked for a sports team.\" The interviewer sees only the interview purpose. Students first use \"catch a detail → find the gap → ask on,\" and the card is removed in the second round.",
-            "zh": "示範：引導版給「經驗 → 哪一次 → 細節」流程卡；獨立版只提供採訪目的，換同難度題材，學生決定問題。\n\n案例第二堂練習卡：受訪者先選一個情境，甲「曾協助園遊會，當天下雨」；乙「從未參加園遊會，但替球隊工作過」。採訪者只看到採訪目的。先用「抓細節 → 找空白 → 問下去」，第二輪撤卡。"
-          },
-          "id": "m6-pkg-6-5-demo",
-          "type": "text"
-        },
-        {
-          "hint": {
-            "en": "Record your judgment and the clues behind it before opening the analysis for this section. Consider: how many variables changed at once this time, which explanation must be ruled out, and what should be rechecked first?",
-            "zh": "先記下您的判斷與線索，再開啟本節解析。想一想：這次同時改變了幾個變項？要排除哪個解釋，先複查什麼？"
-          },
-          "id": "m6-pkg-6-5-judge",
-          "prompt": {
-            "en": "Judge independently first: when the sentence frames are removed, the task also switches to a large amount of unfamiliar vocabulary, and performance drops. Can you conclude that the student depends on the sentence frames?",
-            "zh": "請先獨立判斷：撤去句框時也換成大量陌生詞彙，表現變差。可否判定學生依賴句框？"
-          },
-          "type": "reflection"
-        },
-        {
-          "body": {
-            "en": "Reference analysis (complete the judgment above before reading): vocabulary load cannot be ruled out. Recheck first at the same vocabulary difficulty, then decide what kind of help is needed.\n\nWorkbook task (take this back to your lesson plan): design prompted and unprompted versions of the same ability, and note the resources retained and how independence will be judged. Fill in Workbook 6.5, and record your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: the same exercise divided into prompted and unprompted versions, with the basis for the transition marked. Mark where in your work a peer can confirm this requirement, and fill any gap with another concrete example.",
-            "zh": "參考解析（先完成上方判斷再讀）：不能排除詞彙負荷。先用相同詞彙難度複查，再決定需要哪類協助。\n\n工作表任務（帶回您的教案）：設計同一能力的有提示與無提示版本，記下保留資源及獨立判定方式。填入工作表 6.5，並記下初稿或回答、支持判斷的材料、比對範例後保留或改動的地方。\n\n交件前核對：將同一練習分為有提示與無提示兩版，標示轉換依據。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。"
-          },
-          "id": "m6-pkg-6-5-answer",
-          "type": "text"
-        },
-        {
-          "id": "m6-check-6-5",
-          "type": "choice",
-          "prompt": {
-            "zh": "哪一項最能證明學生已能獨立運用？",
-            "en": "Which best proves independent application?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": {
-                "zh": "抄寫範例無誤",
-                "en": "Copies the example accurately"
-              },
-              "feedback": {
-                "zh": "抄寫正確不代表能處理新情境。",
-                "en": "Accurate copying does not prove transfer."
-              }
-            },
-            {
-              "id": "b",
-              "label": {
-                "zh": "在新情境中自行完成並說明理由",
-                "en": "Completes a new context alone and explains reasoning"
-              },
-              "feedback": {
-                "zh": "正確，新情境與理由顯示真正遷移。",
-                "en": "Correct. A new context plus reasoning shows transfer."
-              }
-            },
-            {
-              "id": "c",
-              "label": {
-                "zh": "完成題數最多",
-                "en": "Completes the most items"
-              },
-              "feedback": {
-                "zh": "題數多可能只是重複熟練步驟。",
-                "en": "Volume may only repeat familiar steps."
-              }
-            },
-            {
-              "id": "d",
-              "label": {
-                "zh": "作答速度最快",
-                "en": "Answers fastest"
-              },
-              "feedback": {
-                "zh": "速度不能證明判斷品質。",
-                "en": "Speed does not prove quality of judgment."
-              }
-            }
-          ],
-          "answer": "b",
-          "concept": {
-            "zh": "獨立運用要在新情境中呈現，並能說明理由。",
-            "en": "Independent application appears in new contexts with reasoning."
-          },
-          "hint": {
-            "zh": "請您分辨熟練重複與遷移運用。",
-            "en": "Distinguish fluent repetition from transfer."
-          },
-          "explanation": {
-            "zh": "新情境排除了背誦步驟的可能，說明理由則呈現判斷歷程。",
-            "en": "A new context rules out memorised steps, and explanation reveals judgment."
-          }
-        },
-        {
-          "id": "m6-task-6-5",
-          "type": "reflection",
-          "prompt": {
-            "zh": "請您設計兩題引導練習與一題隔日獨立遷移題，並寫明回饋重點。",
-            "en": "Design two guided items and one next-day independent transfer item, noting feedback priorities."
-          },
-          "hint": {
-            "zh": "獨立題要換情境，不要只換數字或人名。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
-            "en": "Change the context, not only numbers or names. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
-          }
-        }
-      ]
+     "body": {
+      "en": "Reference analysis (complete the judgment above before reading): first have the student paraphrase the previous sentence, then think of a follow-up question in a familiar language. If the paraphrase is accurate but the student cannot produce a follow-up, teach how to spot an information gap.\n\nWorkbook task (take this back to your lesson plan): list three prerequisite abilities, each with a one-minute check and a corresponding remedial activity. Fill in Workbook 6.1: your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: prerequisite abilities broken down from the M5 task, with a starting-point check arranged. Mark where in your work a peer can confirm this requirement, and fill any gap with another concrete example.\n\nApplying this to your task: write the decision verbs in the final performance, then ask three times, \"What must students already be able to do before this step?\" Keep one prerequisite of each kind. Turn the most critical one into a diagnostic item and pre-write the remedy for each of two possible results — a diagnostic item earns its keep by sorting next steps, not by sorting students.",
+      "zh": "參考解析（先完成上方判斷再讀）：先讓學生轉述上一句，再用熟悉語言想一個追問。轉述正確但無法追問時，補如何抓資訊缺口。\n\n工作表任務（帶回您的教案）：列三項先備能力，各設一分鐘檢查和對應的補救活動。填入工作表 6.1：初稿或回答、支持判斷的材料、比對範例後保留或改動的地方。\n\n交件前核對：從 M5 任務拆出先備能力，安排起點檢查。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。\n\n套用到您的任務：先寫下期末表現裡學生要做的決策動詞，再往回連問三次「做這一步之前，先要會什麼」，三類先備條件各留一項。最關鍵的一項寫成診斷題，並預先寫好兩種結果各接什麼補救活動——診斷題的價值不在分出高低，而在分出下一步。"
+     },
+     "id": "m6-pkg-6-1-answer",
+     "type": "text"
     },
     {
-      "id": "s66",
-      "title": {
-        "zh": "6.6 形成性評量與回饋分支",
-        "en": "6.6 Formative Assessment and Feedback Branches"
+     "id": "m6-check-6-1",
+     "type": "choice",
+     "prompt": {
+      "zh": "哪一項最能作為可診斷的先備條件？",
+      "en": "Which item works best as a diagnosable prerequisite?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "label": {
+        "zh": "學生態度積極",
+        "en": "Students have a positive attitude"
+       },
+       "feedback": {
+        "zh": "態度重要，但無法指出要診斷的具體能力。",
+        "en": "Attitude matters, but it does not name a diagnosable ability."
+       }
       },
-      "minutes": 25,
-      "blocks": [
-        {
-          "id": "m6-obj-6-6",
-          "type": "text",
-          "body": {
-            "zh": "本節目標：完成本節後，您能設計關鍵檢查題，並依結果安排補教、練習或延伸分支。",
-            "en": "Section goal: By the end, you can design hinge checks and branch into reteaching, practice, or extension based on results."
-          }
-        },
-        {
-          "body": {
-            "en": "6.6 | Formative Assessment and Feedback Mechanisms\n\nYour task in this section: set up checkpoints and two branches that adjust according to student performance. Suggested time: 20 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 9 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: Formative Feedback. Effective feedback lets students see the goal, their current gap, and a next step they can try immediately, and it leaves time to perform again.",
-            "zh": "6.6｜形成性評量與回饋機制\n\n本節任務：請您建立檢查點及兩條依學生表現調整的分支。建議 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n\n概念：形成性回饋（Formative Feedback）。有效回饋讓學生看出目標、目前差距和能立即嘗試的下一步，還要留時間再次表現。"
-          },
-          "id": "m6-pkg-6-6-task",
-          "type": "text"
-        },
-        {
-          "body": {
-            "en": "Demonstration: \"You caught that he has been to a camp, but your next question switched to food. Use the camp activity he just mentioned to ask one more thing, then try again.\"\n\nThe case shows how to write branches: if a student only repeats the original question, first paraphrase one sentence; if the question is on topic but the verb is wrong, draw a timeline and try again. In lesson two, peer feedback and retry take 8 minutes and the individual exit question 5 minutes, so feedback is genuinely followed by another chance to perform.",
-            "zh": "示範：「您抓到他去過營隊，但下一題換成飲食。用他剛說的營隊活動補問一件事，再試一次。」\n\n案例的分支寫法可參考：若學生只重複原問，先轉述一句；若切題但動詞有誤，畫時間線再試。第二堂同儕回饋與重試 8 分鐘、個人出口題 5 分鐘，讓回饋後真的有再次表現的機會。"
-          },
-          "id": "m6-pkg-6-6-demo",
-          "type": "text"
-        },
-        {
-          "hint": {
-            "en": "Record your judgment and the clues behind it before opening the analysis for this section. Consider: the two students' gaps differ, so what single thing should each practice next, and how will you confirm it?",
-            "zh": "先記下您的判斷與線索，再開啟本節解析。想一想：兩人的差距不同，下一輪各該只練一件事，並用什麼確認？"
-          },
-          "id": "m6-pkg-6-6-judge",
-          "prompt": {
-            "en": "Judge independently first: Student A's follow-up is on topic but the verb is wrong; Student B's sentence pattern is correct but B does not listen to the answer. Design the next round for each.",
-            "zh": "請先獨立判斷：甲追問切題卻動詞錯，乙句型正確卻不聽回答。各設計下一輪。"
-          },
-          "type": "reflection"
-        },
-        {
-          "body": {
-            "en": "Reference analysis (complete the judgment above before reading): Student A corrects the verb once against the timeline and says it again; Student B first circles one new piece of information from the partner, then asks a follow-up. Retest with a different answer.\n\nWorkbook task (take this back to your lesson plan): build at least two feedback branches in the form \"if you see…, then…, and confirm again with…\". Fill in Workbook 6.6 and the module product fields for feedback branches A and B, and record your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: checkpoints set up, with two branches that adjust according to student performance. Mark where in your work a peer can confirm this requirement, and fill any gap with another concrete example.",
-            "zh": "參考解析（先完成上方判斷再讀）：甲對照時間線修正一次動詞再重說；乙先圈出對方一個新訊息再補問。用不同回答複測。\n\n工作表任務（帶回您的教案）：建立至少兩條「若看到…就…再用…確認」的回饋分支。填入工作表 6.6 與模組成果欄的回饋分支甲／乙，並記下初稿或回答、支持判斷的材料、比對範例後保留或改動的地方。\n\n交件前核對：建立檢查點及兩條依學生表現調整的分支。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。"
-          },
-          "id": "m6-pkg-6-6-answer",
-          "type": "text"
-        },
-        {
-          "id": "m6-check-6-6",
-          "type": "choice",
-          "prompt": {
-            "zh": "形成性評量最關鍵的特徵是什麼？",
-            "en": "What is the key feature of formative assessment?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": {
-                "zh": "題目數量很多",
-                "en": "Many questions"
-              },
-              "feedback": {
-                "zh": "題量多不保證結果被用來調整教學。",
-                "en": "Volume does not ensure results adjust teaching."
-              }
-            },
-            {
-              "id": "b",
-              "label": {
-                "zh": "結果能決定下一步教學分支",
-                "en": "Results determine the next teaching branch"
-              },
-              "feedback": {
-                "zh": "正確，證據必須引導補教、練習或延伸。",
-                "en": "Correct. Evidence must guide reteaching, practice, or extension."
-              }
-            },
-            {
-              "id": "c",
-              "label": {
-                "zh": "一定要計入成績",
-                "en": "It must count toward grades"
-              },
-              "feedback": {
-                "zh": "計分與否不是形成性評量的核心。",
-                "en": "Grading is not its defining feature."
-              }
-            },
-            {
-              "id": "d",
-              "label": {
-                "zh": "只能在單元結束時進行",
-                "en": "It occurs only at unit end"
-              },
-              "feedback": {
-                "zh": "結束後才檢查已失去即時調整機會。",
-                "en": "End-only checks lose the chance to adjust."
-              }
-            }
-          ],
-          "answer": "b",
-          "concept": {
-            "zh": "形成性評量的價值在於改變下一步教學。",
-            "en": "Formative assessment is valuable when it changes next steps."
-          },
-          "hint": {
-            "zh": "請您問檢查結果會讓您做什麼不同決定。",
-            "en": "Ask what different decision the result would cause."
-          },
-          "explanation": {
-            "zh": "能引導分支的證據才真正形成回饋迴路。",
-            "en": "Evidence that guides branching creates a real feedback loop."
-          }
-        },
-        {
-          "id": "m6-task-6-6",
-          "type": "reflection",
-          "prompt": {
-            "zh": "請您寫一題關鍵檢查題，為每個錯誤選項標註誤解與對應分支。",
-            "en": "Write one hinge question, labelling each wrong option with its misconception and branch."
-          },
-          "hint": {
-            "zh": "錯誤選項要來自學生真實可能的想法。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
-            "en": "Base distractors on plausible learner thinking. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
-          }
-        }
-      ]
+      {
+       "id": "b",
+       "label": {
+        "zh": "能區分證據與意見",
+        "en": "Can distinguish evidence from opinion"
+       },
+       "feedback": {
+        "zh": "正確，這項能力可直接觀察，也與期末表現相連。",
+        "en": "Correct. It is observable and directly linked to the final performance."
+       }
+      },
+      {
+       "id": "c",
+       "label": {
+        "zh": "已讀完整本課本",
+        "en": "Has finished the whole textbook"
+       },
+       "feedback": {
+        "zh": "讀完不等於掌握關鍵能力，範圍也過大。",
+        "en": "Finishing a book does not prove mastery and is too broad."
+       }
+      },
+      {
+       "id": "d",
+       "label": {
+        "zh": "喜歡這個主題",
+        "en": "Likes the topic"
+       },
+       "feedback": {
+        "zh": "喜好不能替代完成表現所需的知識與技能。",
+        "en": "Interest cannot replace required knowledge and skill."
+       }
+      }
+     ],
+     "answer": "b",
+     "concept": {
+      "zh": "先備條件必須具體、可觀察且與表現有關。",
+      "en": "A prerequisite must be specific, observable, and linked to performance."
+     },
+     "hint": {
+      "zh": "請您想一想，哪一項能用一道短題檢查。",
+      "en": "Ask which item a short task could check."
+     },
+     "explanation": {
+      "zh": "能區分證據與意見可被直接檢查，缺失時也會影響主張寫作，因此是有效的先備條件。",
+      "en": "Distinguishing evidence from opinion can be checked directly and affects claim writing, so it is a useful prerequisite."
+     }
     },
     {
-      "id": "s67",
-      "title": {
-        "zh": "6.7 差異化而不降低目標",
-        "en": "6.7 Differentiation Without Lowering the Goal"
-      },
-      "minutes": 20,
-      "blocks": [
-        {
-          "id": "m6-obj-6-7",
-          "type": "text",
-          "body": {
-            "zh": "本節目標：完成本節後，您能在維持共同目標下，依準備度、興趣與學習方式調整路徑。",
-            "en": "Section goal: By the end, you can adjust pathways by readiness, interest, and learning profile while keeping a common goal."
-          }
-        },
-        {
-          "body": {
-            "en": "6.7 | Differentiated Teaching and Learning Support\n\nYour task in this section: provide alternative support for different levels of readiness and explain how the common goal is maintained. Suggested time: 20 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 9 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: Differentiation. Keep the common goal and adjust input, practice resources, or preparation time. If support in a formal assessment replaces a key decision, record the evidence conditions separately.",
-            "zh": "6.7｜差異化教學與學習支持\n\n本節任務：請您對不同準備度提供替代支援，說明如何維持共同目標。建議 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n\n概念：差異化教學（Differentiation）。保持共同目標，調整輸入、練習資源或準備時間。若正式評量的支援代替了關鍵決策，就要另記證據條件。"
-          },
-          "id": "m6-pkg-6-7-task",
-          "type": "text"
-        },
-        {
-          "body": {
-            "en": "Demonstration: students with lower readiness preview key nouns; advanced students additionally handle an ambiguous answer. Both groups must independently continue from an unknown message.\n\nThe approach in lesson two of the case: after card-supported practice, the card is removed and roles swap, and the level of support is noted beside the evidence. Support may differ, but the record should let others see under what conditions each piece of evidence was produced.",
-            "zh": "示範：準備度較低者預習關鍵名詞；進階者多處理一段含糊回答。兩組都要獨立接續一則未知訊息。\n\n案例第二堂的做法：持卡練習後撤卡換角，證據旁註明支持程度。支援可以不同，但記錄時要讓人看得出每份證據是在什麼條件下產生的。"
-          },
-          "id": "m6-pkg-6-7-demo",
-          "type": "text"
-        },
-        {
-          "hint": {
-            "en": "Record your judgment and the clues behind it before opening the analysis for this section. Consider: which key decision does reading from a script make for the student, and what common conditions does fair evidence-gathering require?",
-            "zh": "先記下您的判斷與線索，再開啟本節解析。想一想：照讀替學生做了哪個關鍵決策？公平取證需要什麼共同條件？"
-          },
-          "id": "m6-pkg-6-7-judge",
-          "prompt": {
-            "en": "Judge independently first: one group reads questions aloud from a script while another interviews freely. Can the two groups' performances be compared directly?",
-            "zh": "請先獨立判斷：讓一組照讀問句、另一組自由訪談，兩組表現能直接比較嗎？"
-          },
-          "type": "reflection"
-        },
-        {
-          "body": {
-            "en": "Reference analysis (complete the judgment above before reading): reading from a script can serve as practice. Before formal evidence-gathering, arrange a common short task without provided questions, and record the support still in use.\n\nWorkbook task (take this back to your lesson plan): design two kinds of support, one common goal, and one fair evidence point for the same class. Fill in Workbook 6.7, and record your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: alternative support provided for different levels of readiness, with an explanation of how the common goal is maintained. Mark where in your work a peer can confirm this requirement, and fill any gap with another concrete example.",
-            "zh": "參考解析（先完成上方判斷再讀）：照讀可作練習。正式取證前安排共同、未給問句的短任務，並記錄仍使用的支持。\n\n工作表任務（帶回您的教案）：為同一班設計兩種支持、一個共同目標和一個公平取證點。填入工作表 6.7，並記下初稿或回答、支持判斷的材料、比對範例後保留或改動的地方。\n\n交件前核對：對不同準備度提供替代支援，說明如何維持共同目標。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。"
-          },
-          "id": "m6-pkg-6-7-answer",
-          "type": "text"
-        },
-        {
-          "id": "m6-check-6-7",
-          "type": "choice",
-          "prompt": {
-            "zh": "哪一項屬於不降低目標的差異化？",
-            "en": "Which is differentiation without lowering the goal?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": {
-                "zh": "弱勢學生只背定義",
-                "en": "Struggling learners only memorise definitions"
-              },
-              "feedback": {
-                "zh": "這把目標降為記憶，失去核心表現。",
-                "en": "This lowers the goal to recall."
-              }
-            },
-            {
-              "id": "b",
-              "label": {
-                "zh": "提供不同複雜度資料但判準相同",
-                "en": "Vary data complexity while keeping criteria the same"
-              },
-              "feedback": {
-                "zh": "正確，路徑不同但目標與判準一致。",
-                "en": "Correct. Pathways vary while goal and criteria stay constant."
-              }
-            },
-            {
-              "id": "c",
-              "label": {
-                "zh": "取消所有截止時間",
-                "en": "Remove all deadlines"
-              },
-              "feedback": {
-                "zh": "取消時限未必提供適切支援。",
-                "en": "Removing deadlines is not necessarily useful support."
-              }
-            },
-            {
-              "id": "d",
-              "label": {
-                "zh": "讓學生自由選擇是否學習",
-                "en": "Let learners choose whether to learn"
-              },
-              "feedback": {
-                "zh": "放棄目標不是差異化。",
-                "en": "Abandoning the goal is not differentiation."
-              }
-            }
-          ],
-          "answer": "b",
-          "concept": {
-            "zh": "差異化改變路徑與支援，不改變核心目標。",
-            "en": "Differentiation changes pathways and support, not the core goal."
-          },
-          "hint": {
-            "zh": "請您檢查每組是否仍朝同一判準前進。",
-            "en": "Check whether every group still aims at the same criteria."
-          },
-          "explanation": {
-            "zh": "資料複雜度不同能調整負荷，相同判準則維持學習方向。",
-            "en": "Varied data adjusts load while shared criteria preserve direction."
-          }
-        },
-        {
-          "id": "m6-task-6-7",
-          "type": "reflection",
-          "prompt": {
-            "zh": "請您為同一目標設計三種入口支援，並寫明共同判準與流動分組依據。",
-            "en": "Design three entry supports for one goal, naming shared criteria and evidence for fluid grouping."
-          },
-          "hint": {
-            "zh": "先固定目標，再調整資料、支援或呈現方式。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
-            "en": "Fix the goal first, then vary data, support, or product. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
-          }
-        }
-      ]
-    },
-    {
-      "id": "s68",
-      "title": {
-        "zh": "6.8 遷移、反思與第三階段表",
-        "en": "6.8 Transfer, Reflection, and the Stage 3 Plan"
-      },
-      "minutes": 20,
-      "blocks": [
-        {
-          "id": "m6-obj-6-8",
-          "type": "text",
-          "body": {
-            "zh": "本節目標：完成本節後，您能完成第三階段學習計畫表，並安排遷移任務與反思修正。\n\n6.8｜安排獨立遷移與反思活動\n\n本節任務：請您排入無提示新任務與反思，提交含時間與回饋的 階段 3 表。建議 30 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 19 分鐘、比對修訂 3 分鐘。\n\n概念：獨立遷移與反思（Independent Transfer）。變換情境並保留核心能力。先記錄學生未受提示的表現，再給規準和反思問題，避免提示替學生做決策。",
-            "en": "Section goal: By the end, you can complete the Stage 3 learning plan with transfer tasks and reflective revision.\n\n6.8 | Arranging Independent Transfer and Reflection Activities\n\nYour task in this section: schedule an unprompted new task and reflection, and submit a Stage 3 table that includes timing and feedback. Suggested time: 30 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 19 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: Independent Transfer and reflection. Change the situation while keeping the core ability. Record students' unprompted performance first, then give the criteria and reflection questions, so prompts do not make decisions for students."
-          }
-        },
-        {
-          "body": {
-            "en": "Demonstration: practice a club interview first, then change the final task to finding an activity partner. After submission, ask students to explain which answer made them change their next question.\n\nLesson three of the case is transfer evidence-gathering: briefing and drawing roles 4 minutes, six pairs interviewing in turn 18 minutes, group-change buffer 5 minutes, summary with reasons 10 minutes, self-assessment 5 minutes, submission 3 minutes, with the teacher recording each student. The situation changes to unseen volunteering experience, and during the task no AI, provided questions, or tense labels are given.",
-            "zh": "示範：先練社團訪談，最後改為找活動搭檔。交件後請學生說明哪一句回答讓自己改變了下一個問題。\n\n案例第三堂即遷移取證：說明與抽角色 4 分鐘、六對輪流訪談 18 分鐘、換組緩衝 5 分鐘、摘要與理由 10 分鐘、自評 5 分鐘、交件 3 分鐘，教師逐人記錄。情境改用未見的志工經驗，任務期間不提供 人工智慧、問句或時態標籤。"
-          },
-          "id": "m6-pkg-6-8-demo",
-          "type": "text"
-        },
-        {
-          "hint": {
-            "en": "Record your judgment and the clues behind it before opening the analysis for this section. Consider: which decision do the tense labels make for the student, and what is left for the student to decide?",
-            "zh": "先記下您的判斷與線索，再開啟本節解析。想一想：時態標籤替學生做了哪個決策？還剩下什麼是學生自己決定的？"
-          },
-          "id": "m6-pkg-6-8-judge",
-          "prompt": {
-            "en": "Judge independently first: the teacher writes beside the transfer task, \"Question 1: present perfect; Question 2: past tense.\" What can this verify?",
-            "zh": "請先獨立判斷：教師在遷移題旁寫上「第一題現在完成式，第二題過去式」。這能驗證什麼？"
-          },
-          "type": "reflection"
-        },
-        {
-          "body": {
-            "en": "Reference analysis (complete the judgment above before reading): it can show sentence-pattern execution, but it cannot support an inference about independent choice. Remove the tense labels and let students explain their decisions after answering.\n\nWorkbook task (take this back to your lesson plan): integrate the three-to-five-lesson plan, the time for each lesson, support withdrawal, the two branches, and a new task without AI, and deliver Stage 3. Fill in Workbook 6.8 and the module product fields (lesson numbers and minutes, activity IDs and product IDs, prerequisite-ability check, teacher demonstration wording, student actions, support and withdrawal conditions, feedback branches A and B, unprompted retest and evidence), and record your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: an unprompted new task and reflection scheduled, and a Stage 3 table including timing and feedback submitted. Mark where in your work a peer can confirm this requirement, and fill any gap with another concrete example.",
-            "zh": "參考解析（先完成上方判斷再讀）：可看句型執行，卻無法推論自主選擇。移除時態標籤，讓學生回答後再解釋決策。\n\n工作表任務（帶回您的教案）：整合三至五堂教案、每堂時間、支援撤除、兩條分支與無 人工智慧 新任務，交付 階段 3。填入工作表 6.8 與模組成果欄（堂次及分鐘、活動 編號 與成果 編號、先備能力檢查、教師示範語、學生行動、支援及撤除條件、回饋分支甲／乙、無提示複測及證據），並記下初稿或回答、支持判斷的材料、比對範例後保留或改動的地方。\n\n交件前核對：排入無提示新任務與反思，提交含時間與回饋的 階段 3 表。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。"
-          },
-          "id": "m6-pkg-6-8-answer",
-          "type": "text"
-        },
-        {
-          "id": "m6-check-6-8",
-          "type": "choice",
-          "prompt": {
-            "zh": "第三階段表最不可缺少的是什麼？",
-            "en": "What is indispensable in a Stage 3 plan?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": {
-                "zh": "活動名稱越新奇越好",
-                "en": "Novel activity names"
-              },
-              "feedback": {
-                "zh": "新奇不能證明活動服務目標。",
-                "en": "Novelty does not prove alignment."
-              }
-            },
-            {
-              "id": "b",
-              "label": {
-                "zh": "活動、證據與調整點的連結",
-                "en": "Links among activities, evidence, and adjustment points"
-              },
-              "feedback": {
-                "zh": "正確，這使計畫能追蹤並改進學習。",
-                "en": "Correct. This makes learning traceable and improvable."
-              }
-            },
-            {
-              "id": "c",
-              "label": {
-                "zh": "每節課都安排測驗",
-                "en": "A test every lesson"
-              },
-              "feedback": {
-                "zh": "頻繁測驗不等於有效回饋。",
-                "en": "Frequent testing is not effective feedback."
-              }
-            },
-            {
-              "id": "d",
-              "label": {
-                "zh": "教師講述時間最長",
-                "en": "Longest teacher talk time"
-              },
-              "feedback": {
-                "zh": "講述長度不能保證學生學會。",
-                "en": "Talk time does not guarantee learning."
-              }
-            }
-          ],
-          "answer": "b",
-          "concept": {
-            "zh": "計畫要連結活動、學習證據與調整決策。",
-            "en": "A plan links activities, evidence, and adjustment decisions."
-          },
-          "hint": {
-            "zh": "請您追蹤每個活動產生的證據流向哪裡。",
-            "en": "Trace where evidence from each activity goes."
-          },
-          "explanation": {
-            "zh": "連結完整時，教師才能依證據修正後續教學。",
-            "en": "With links intact, teaching can be revised from evidence."
-          }
-        },
-        {
-          "id": "m6-output",
-          "type": "reflection",
-          "prompt": {
-            "zh": "為您選定的單元寫完整學習活動與教學流程：先備能力清單、每項對應的學習經驗、鷹架與撤除時點、形成性回饋點、差異化路徑。這是期末任務「完整學習活動與教學流程」的正式版本，存在這台裝置。",
-            "en": "Write the full learning activities and teaching flow for your unit: prerequisite list, matching learning experience for each, scaffolding and when it fades, formative feedback points, and differentiation paths. This is the formal version of the final-task piece “full learning activities and teaching flow”, kept on this device."
-          },
-          "hint": {
-            "zh": "每個活動旁邊寫它補哪個先備能力；寫不出來的活動先刪。",
-            "en": "Beside each activity, write which prerequisite it builds; cut activities you cannot justify."
-          }
-        },
-        {
-          "id": "m6-task-6-8",
-          "type": "reflection",
-          "prompt": {
-            "zh": "請您完成第三階段表，逐列寫出活動、證據、判準與可能的調整分支。",
-            "en": "Complete the Stage 3 table with activity, evidence, criteria, and possible adjustment branches for each row."
-          },
-          "hint": {
-            "zh": "每一列都回答學生做什麼、您看見什麼、接著怎麼辦。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
-            "en": "Each row answers what learners do, what you see, and what happens next. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
-          }
-        },
-        {
-          "id": "fix30-rubric-m6",
-          "type": "compare",
-          "title": {
-            "zh": "本模組作品規準與範例對照（以下範例皆為示範，不是真實學員作品）",
-            "en": "Module work rubric and example contrast (all examples below are illustrative, not real learner work)"
-          },
-          "columns": [
-            {
-              "zh": "合格範例（示範）",
-              "en": "Meeting example (illustrative)"
-            },
-            {
-              "zh": "尚未合格範例（示範）",
-              "en": "Not-yet-meeting example (illustrative)"
-            }
-          ],
-          "rows": [
-            {
-              "label": {
-                "zh": "先備條件齊全",
-                "en": "Prerequisites are complete"
-              },
-              "cells": [
-                {
-                  "text": {
-                    "zh": "示範：從期末訪談反推聽懂回答、組成追問、選時態三項先備。",
-                    "en": "Example: Working back from the final interview to understanding answers, forming follow-ups, and choosing tense."
-                  }
-                },
-                {
-                  "text": {
-                    "zh": "示範：直接排活動，沒有檢查學生缺什麼。",
-                    "en": "Example: Activities are sequenced with no prerequisite check."
-                  }
-                }
-              ]
-            },
-            {
-              "label": {
-                "zh": "鷹架會撤除",
-                "en": "Scaffolds fade"
-              },
-              "cells": [
-                {
-                  "text": {
-                    "zh": "示範：先給句框、再只給開頭詞、最後無提示訪談。",
-                    "en": "Example: Sentence frames first, then opening words only, then an unprompted interview."
-                  }
-                },
-                {
-                  "text": {
-                    "zh": "示範：全程提供完整範本填空。",
-                    "en": "Example: A full template is provided throughout."
-                  }
-                }
-              ]
-            },
-            {
-              "label": {
-                "zh": "回饋有分支",
-                "en": "Feedback branches"
-              },
-              "cells": [
-                {
-                  "text": {
-                    "zh": "示範：追問偏題者先轉述再重問；詞形錯者改練詞形。",
-                    "en": "Example: Off-topic follow-ups paraphrase then re-ask; word-form errors practise word forms."
-                  }
-                },
-                {
-                  "text": {
-                    "zh": "示範：答錯就把講解再講一次。",
-                    "en": "Example: Wrong answers get the same explanation again."
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ]
+     "id": "m6-task-6-1",
+     "type": "reflection",
+     "prompt": {
+      "zh": "請您選定一項期末表現，列出三類先備條件各一項，並為最關鍵的一項寫一道診斷題。",
+      "en": "Choose one final performance, list one prerequisite of each type, and write a diagnostic item for the most critical one."
+     },
+     "hint": {
+      "zh": "先問學生在表現當下必須同時做什麼，再往回拆。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+      "en": "Ask what learners must do simultaneously during performance, then work backward. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+     }
     }
-  ],
-  "closing": {
-    "zh": "完整第三階段設計表已經存在這台裝置。下一模組，我們把整份教案攤開檢查對齊。",
-    "en": "Your full stage-three design table is saved on this device. In the next module, we lay the whole plan out and check alignment."
+   ]
+  },
+  {
+   "id": "s62",
+   "title": {
+    "zh": "6.2 拆解學習順序",
+    "en": "6.2 Sequencing the Learning Journey"
+   },
+   "minutes": 25,
+   "blocks": [
+    {
+     "id": "m6-obj-6-2",
+     "type": "text",
+     "body": {
+      "zh": "本節目標：完成本節後，您能依依賴關係與複雜度安排學習順序，而非照課本頁次推進。",
+      "en": "Section goal: By the end, you can sequence learning by dependency and complexity rather than textbook page order."
+     }
+    },
+    {
+     "body": {
+      "en": "6.2 | Breaking Down the Learning Task and Sequencing Learning\n\nYour task in this section: build a sequence of three to five lessons and mark the dependency of each step. Suggested time: 20 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 9 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: Sequencing. Order the dependencies. Let learners see the whole task first, then isolate the difficult points, and finally recombine them. Abilities that need repeated practice can be revisited across lessons.\n\nConcept in depth: sequencing turns on two things. Dependency means a later step needs an earlier step's output — students must spot time clues before they have material for choosing a follow-up tense. Complexity is how many variables students handle at once; the more variables, the later the step, or the more you isolate one difficulty first. Textbook page order is only an arrangement; it guarantees neither, so it cannot justify a sequence.\n\nGood versus weak: in a good sequence, each lesson's output becomes material for the next, and students can see themselves moving toward the full task. In a weak sequence the activities are lively but each output is discarded, and the final lesson suddenly demands the complete performance — the first time students must combine every decision. The difference is whether outputs are picked up and reused.",
+      "zh": "6.2｜拆解學習任務與安排學習順序\n\n本節任務：請您建立三至五堂課順序，為每個步驟標出依賴關係。建議 20 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 9 分鐘、比對修訂 3 分鐘。\n\n概念：學習順序（Sequencing）。排序依賴關係。先讓學員看到完整任務，再隔離難點，最後重組。需要反覆練習的能力可跨堂重訪。\n\n概念講解：排序看兩件事。依賴關係是後一步需要前一步的產出，例如要先辨認時間線索，才有材料決定追問的時態；複雜度是同時要處理的變量多少，變量越多越要往後放，或先隔離單一難點練。課本頁次只是編排順序，不保證符合這兩件事，所以不能當排序依據。\n\n好壞對照：好的順序裡，每堂課的產出都是下一堂要用的材料，學生看得出自己在往完整任務走。不夠好的順序活動很熱鬧，但每堂產出用完就丟，最後一堂突然要求完整表現，學生等於第一次把所有決策湊在一起。差別在產出有沒有被接住再用。"
+     },
+     "id": "m6-pkg-6-2-task",
+     "type": "text"
+    },
+    {
+     "body": {
+      "en": "Demonstration: in the first lesson, compare time perspectives and identify clues; in the second, generate follow-up questions from keywords; in the third, complete a full interview in an unseen situation.\n\nThe case timetable is likewise divided into three lessons. Lesson one: task preview, dialogue comparison, teacher think-aloud, timeline practice, independently choosing a sentence and explaining it, and feedback, leaving evidence collected before correction. Lesson two: reviewing errors, demonstrating how to pick up a conversation, card-supported turn-taking questions, removing the card and swapping roles, peer feedback and retry, and an individual exit question, with the level of support noted. Lesson three: briefing and drawing roles, six pairs interviewing in turn, a group-change buffer, summary with reasons, self-assessment, and submission, with the teacher recording each student. Each lesson's product becomes material the next lesson uses.\n\nDemonstration breakdown: the three lessons are three states of one capability. Lesson one compares and identifies — students only need to see it. Lesson two generates follow-ups from keywords — students produce a part. Lesson three is a full interview in an unseen context — students integrate on answers they have never met. The order cannot be skipped: jumping straight to the full interview hides which step failed, while staying at identification forever never practises production.\n\nNote that lesson three uses an unseen context: changing the context checks that students carry away a decision method, not memorised answers. In your own sequence, mark two things per stage: which earlier output it depends on, and which output it hands to the next stage.",
+      "zh": "示範：第一堂比較時間視角及辨認線索，第二堂從關鍵詞產生追問，第三堂完成未見情境的完整訪談。\n\n案例課表同樣分三堂：第一堂預覽任務、比較對話、教師口述思考、時間線練習、獨立選句並解釋、回饋，留下先收原判再訂正的證據；第二堂回看錯例、示範如何接話、持卡輪流問答、撤卡換角、同儕回饋與重試、個人出口題，並註明支持程度；第三堂說明與抽角色、六對輪流訪談、換組緩衝、摘要與理由、自評、交件，教師逐人記錄。每堂的成果都是下一堂要用的材料。\n\n示範拆解：三堂課是同一能力的三種狀態。第一堂比較與辨認，學生只要看得出；第二堂從關鍵詞產生追問，學生做得出局部；第三堂未見情境的完整訪談，學生要在沒看過的回答上自己整合。順序不能跳：直接完整訪談，卡住時分不清是哪一步出問題；一直停在辨認，學生永遠沒練過產生。\n\n請注意第三堂用的是未見情境——換情境是為了確認學生帶走的是決策方法，不是背下前兩堂的答案。您排自己的順序時，每階段請標兩件事：依賴前一階段的什麼產出、交給下一階段什麼產出。"
+     },
+     "id": "m6-pkg-6-2-demo",
+     "type": "text"
+    },
+    {
+     "hint": {
+      "en": "Record your judgment and the clues behind it before opening the analysis for this section. Consider: how much practice does an ability students already have still need, and which dependent step should receive the time saved?",
+      "zh": "先記下您的判斷與線索，再開啟本節解析。想一想：已具備的能力還需要多少練習？省下的時間該轉給哪個依賴步驟？"
+     },
+     "id": "m6-pkg-6-2-judge",
+     "prompt": {
+      "en": "Judge independently first: if the starting-point check shows students can already choose the tense but cannot continue from an answer, where can the original plan be shortened?",
+      "zh": "請先獨立判斷：若學生起點檢查已能選時態，卻無法接續回答，原計畫哪裡可縮短？"
+     },
+     "type": "reflection"
+    },
+    {
+     "body": {
+      "en": "Reference analysis (complete the judgment above before reading): shorten the identification practice and give the time to listening and follow-up questioning; keep one sampling in a new situation to avoid judging mastery too early.\n\nWorkbook task (take this back to your lesson plan): divide the teaching into three to five lessons, each leaving an intermediate product the next lesson will use. Fill in Workbook 6.2: your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example; in the module product fields, also record the lesson numbers and minutes, and the activity IDs and product IDs.\n\nCheck before submitting: a sequence of three to five lessons, with the dependency of each step marked. Mark where in your work a peer can confirm this requirement, and fill any gap with another concrete example.\n\nApplying this to your task: after splitting your unit into stages, write for each stage the evidence for moving on — what students must show before you proceed. If the starting-point check shows a step is already secure, shorten it and give the time to the real gap; still keep one new-context sample so familiar material does not fool you into judging mastery too early.",
+      "zh": "參考解析（先完成上方判斷再讀）：縮短辨識練習，將時間轉給聆聽與追問；保留一次新情境取樣避免過早判定掌握。\n\n工作表任務（帶回您的教案）：把教學拆成三至五堂，每堂留下下一堂要用的中間成果。填入工作表 6.2：初稿或回答、支持判斷的材料、比對範例後保留或改動的地方；模組成果欄也記下堂次及分鐘、活動 編號 與成果 編號。\n\n交件前核對：建立三至五堂課順序，為每個步驟標出依賴關係。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。\n\n套用到您的任務：把單元拆成階段後，逐階段寫「進入下一階段的證據」——學生做到什麼，您才放心往下。起點檢查若顯示某一步已會，就縮短那一步，把時間轉給真正的缺口；但保留一次新情境取樣，避免在熟悉題材上誤判掌握。"
+     },
+     "id": "m6-pkg-6-2-answer",
+     "type": "text"
+    },
+    {
+     "id": "m6-check-6-2",
+     "type": "choice",
+     "prompt": {
+      "zh": "安排順序時最優先的依據是什麼？",
+      "en": "What should primarily determine the sequence?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "label": {
+        "zh": "課本頁次",
+        "en": "Textbook page order"
+       },
+       "feedback": {
+        "zh": "頁次是出版安排，不保證符合學習依賴。",
+        "en": "Page order is a publishing choice, not a learning dependency."
+       }
+      },
+      {
+       "id": "b",
+       "label": {
+        "zh": "活動是否熱鬧",
+        "en": "How lively activities feel"
+       },
+       "feedback": {
+        "zh": "熱鬧不能證明學生逐步接近表現。",
+        "en": "Liveliness does not prove progress toward performance."
+       }
+      },
+      {
+       "id": "c",
+       "label": {
+        "zh": "後續任務對先前能力的依賴",
+        "en": "How later tasks depend on earlier abilities"
+       },
+       "feedback": {
+        "zh": "正確，依賴關係決定什麼必須先學會。",
+        "en": "Correct. Dependencies decide what must be learned first."
+       }
+      },
+      {
+       "id": "d",
+       "label": {
+        "zh": "教師最熟悉的內容",
+        "en": "Content most familiar to the teacher"
+       },
+       "feedback": {
+        "zh": "教師熟悉度不是學生的學習順序。",
+        "en": "Teacher familiarity is not a learner sequence."
+       }
+      }
+     ],
+     "answer": "c",
+     "concept": {
+      "zh": "順序由依賴關係與逐步增加的複雜度決定。",
+      "en": "Sequence follows dependencies and increasing complexity."
+     },
+     "hint": {
+      "zh": "請您想想下一步任務需要學生先會什麼。",
+      "en": "Consider what the next task requires learners to already do."
+     },
+     "explanation": {
+      "zh": "依賴關係能說明為何某一步必須在前，也能避免過早要求整合表現。",
+      "en": "Dependencies explain why a step comes first and prevent premature demands for integrated performance."
+     }
+    },
+    {
+     "id": "m6-task-6-2",
+     "type": "reflection",
+     "prompt": {
+      "zh": "請您把單元拆成四個階段，寫明每階段產出與進入下一階段的證據。",
+      "en": "Break your unit into four stages, naming each output and the evidence for moving on."
+     },
+     "hint": {
+      "zh": "每階段只新增一層主要困難。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+      "en": "Add only one main layer of difficulty per stage. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s63",
+   "title": {
+    "zh": "6.3 七要素逐項檢查",
+    "en": "6.3 Checking the Seven Design Elements"
+   },
+   "minutes": 25,
+   "blocks": [
+    {
+     "id": "m6-obj-6-3",
+     "type": "text",
+     "body": {
+      "zh": "本節目標：完成本節後，您能逐項檢查七要素，並清楚區分體驗與裝備兩個面向。",
+      "en": "Section goal: By the end, you can check all seven elements and distinguish the experience and equipment aspects."
+     }
+    },
+    {
+     "body": {
+      "en": "6.3 | The WHERETO Design Elements\n\nYour task in this section: explain each of the seven WHERETO elements, distinguish the two E's, check your lesson plan against them to find gaps, and avoid forcing them into seven segments. Suggested time: 25 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 14 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: WHERETO as a review of the learning journey. W sets out direction, rationale, and starting point; H hooks and sustains engagement; E₁ provides experience and tools; R is rethinking and revising; E₂ is self-assessment and review; T tailors support; O organizes the sequence. Elements can appear more than once, and one activity can serve several functions.\n\nConcept in depth: WHERETO is an inspection lens, not a timetable. The seven elements can interleave within one lesson, and one activity can serve several functions; forcing them into seven separate lessons fragments the learning journey. The two E's are the easiest to confuse: E₁ is the equipment aspect — the teacher gives experience, tools, and practice so students can do the work; E₂ is the experience aspect of evaluation — students themselves judge their performance against criteria and decide what to change. The first asks what the teacher provided; the second asks what students judged for themselves.\n\nGood versus weak: a good check writes student evidence beside each element, for example beside E₂, \"students circle their weakest follow-up and explain it by citing the criteria.\" A weak check ticks all seven boxes with teacher activities as evidence — \"I modelled it\" does not mean students experienced judging and revising.",
+      "zh": "6.3｜WHERETO 設計要素\n\n本節任務：請您逐項解釋 WHERETO 七要素，區分兩個 E，對照教案找缺口，避免硬排成七節。建議 25 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 14 分鐘、比對修訂 3 分鐘。\n\n概念：七要素 學習歷程檢視。W 交代方向、理由和起點；H 引起並維持投入；E₁ 提供經驗與工具；R 重想和修訂；E₂ 自評與檢視；T 調整支持；O 組織順序。可多次出現，同一活動也能承擔多種功能。\n\n概念講解：WHERETO 是檢視鏡，不是課表。七個要素可以在同一堂交錯出現，同一活動也能同時承擔多種功能，硬排成七節反而把學習歷程切碎。兩個 E 最容易混：E₁ 是裝備面向，教師給學生經驗、工具與練習機會，讓學生做得到；E₂ 是體驗面向的檢視，學生親自對照規準評估自己的表現、決定改哪裡。前者看教師給了什麼，後者看學生自己判斷了什麼。\n\n好壞對照：好的檢核在每個要素旁寫學生證據，例如 E₂ 旁寫「學生圈出最弱追問並引用規準說明」。不夠好的檢核七格都打勾，證據卻全是教師活動——「我示範過了」不等於學生體驗過判斷與修訂。"
+     },
+     "id": "m6-pkg-6-3-task",
+     "type": "text"
+    },
+    {
+     "body": {
+      "en": "Demonstration: first listen to two interviews with different effects (H) and explain the submission goal (W); demonstrate how to find clues (E₁) and give groups different word cards (T); re-record (R) and self-assess against the criteria (E₂). The whole sequence is organized by difficulty and dependency (O).\n\nAgainst the case timetable: the task preview and dialogue comparison in lesson one carry both W and H; peer feedback and retry in lesson two are R; the summary with reasons and self-assessment in lesson three are E₂. Several elements interleave within one lesson; there is no need for one element per segment.\n\nDemonstration breakdown: the order itself teaches. Hearing two interviews of different quality first (H) lets students feel the gap, giving them a reason to learn; stating the submission goal next (W) lands better after that engagement; modelling how to find clues (E₁) supplies the tool, and different word cards per group (T) adjust support; re-recording (R) lets students use the feedback, and self-assessment against criteria (E₂) returns judgment to students. O is not a final box but the principle of ordering everything by dependency.\n\nWhen you check your own plan, do not count how often elements appear. Ask where the student evidence for each element is, and which box has only the teacher acting.",
+      "zh": "示範：先聽兩段效果不同的訪談（H），說明交件目標（W）；示範如何找線索（E₁），分組用不同詞卡（T）；重錄（R），對照規準自評（E₂）。全程依難度與依賴關係安排（O）。\n\n對照案例課表：第一堂任務預覽與比較兩段對話同時承擔 W 與 H；第二堂同儕回饋與重試是 R；第三堂摘要與理由、自評是 E₂。同一堂裡多個要素交錯出現，不必一要素一節。\n\n示範拆解：順序本身有教學理由。先聽兩段效果不同的訪談（H），學生先感受到差距，才有理由想學；接著說明交件目標（W），方向在投入之後交代，學生聽得進去；示範找線索（E₁）給工具，分組用不同詞卡（T）調整支持量；重錄（R）讓學生把回饋用回去，最後對照規準自評（E₂），判斷交回學生手上。O 不是最後一格，而是全程依依賴關係排順序的原則。\n\n請您對照自己的教案時，不要數要素出現幾次，要問：每個要素的學生證據在哪裡？哪一格只有教師在做事？"
+     },
+     "id": "m6-pkg-6-3-demo",
+     "type": "text"
+    },
+    {
+     "hint": {
+      "en": "Record your judgment and the clues behind it before opening the analysis for this section. Consider: E₁ provides experience and tools, while E₂ is self-assessment and review. Did students get a chance to examine their own performance against the criteria?",
+      "zh": "先記下您的判斷與線索，再開啟本節解析。想一想：E₁ 是提供經驗與工具，E₂ 是自評與檢視；學生有沒有機會對照規準看自己的表現？"
+     },
+     "id": "m6-pkg-6-3-judge",
+     "prompt": {
+      "en": "Judge independently first: the teacher demonstrates, then moves straight to the formal recording, and students only receive a result. Which of the two E's has evidence, and what should be added?",
+      "zh": "請先獨立判斷：教師做完示範就安排正式錄音，學生只收到結果。兩個 E 哪一個有證據？該補什麼？"
+     },
+     "type": "reflection"
+    },
+    {
+     "body": {
+      "en": "Reference analysis (complete the judgment above before reading): the demonstration provides E₁; merely receiving a result shows no E₂. Have students circle their strongest and weakest follow-up questions, cite the criteria, choose one place to re-record, and explain the change.\n\nWorkbook task (take this back to your lesson plan): mark where each of the seven elements falls beside your lesson plan, choose one gap to strengthen, and explain why it belongs there. Fill in Workbook 6.3 and the WHERETO check fields (W, H, E₁, R, E₂, T, O), and record your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: each of the seven WHERETO elements explained, the two E's distinguished, gaps found against the lesson plan, and no forcing into seven segments. Mark where in your work a peer can confirm this requirement, and fill any gap with another concrete example.\n\nApplying this to your task: when you mark each element, write equipment and experience evidence separately. Equipment evidence names tools students received and used; experience evidence names judgments, revisions, and self-assessments students made themselves. When you find a gap, strengthen one first and say why it belongs at that point — the repair must connect to the journey before and after it.",
+      "zh": "參考解析（先完成上方判斷再讀）：示範提供 E₁，單純收到結果看不到 E₂。請學生圈出自己最佳和最弱的追問，引用規準，選一處重錄並說明改動。\n\n工作表任務（帶回您的教案）：在教案旁標七個要素的落點，選一個缺口補強，說明為何放在那裡。填入工作表 6.3 與 七要素 檢核欄（W、H、E₁、R、E₂、T、O），並記下初稿或回答、支持判斷的材料、比對範例後保留或改動的地方。\n\n交件前核對：逐項解釋 WHERETO 七要素，區分兩個 E，對照教案找缺口，避免硬排成七節。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。\n\n套用到您的任務：逐項標記時，裝備與體驗分開寫證據。裝備證據寫學生拿到並用上的工具，體驗證據寫學生親自做的判斷、修訂與自評。找到缺口後只先補一個，說明為何放在那個位置——補強的位置要接得上前後的學習歷程。"
+     },
+     "id": "m6-pkg-6-3-answer",
+     "type": "text"
+    },
+    {
+     "id": "m6-check-6-3",
+     "type": "choice",
+     "prompt": {
+      "zh": "學生運用判準挑選資料並說明理由，主要屬於哪個面向？",
+      "en": "Learners apply criteria to select data and justify choices. Which aspect is this mainly?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "label": {
+        "zh": "裝備面向",
+        "en": "Equipment aspect"
+       },
+       "feedback": {
+        "zh": "裝備是提供工具，此處學生已在運用工具。",
+        "en": "Equipping provides tools; here learners are using them."
+       }
+      },
+      {
+       "id": "b",
+       "label": {
+        "zh": "體驗面向",
+        "en": "Experience aspect"
+       },
+       "feedback": {
+        "zh": "正確，學生正在情境中實際運用所學。",
+        "en": "Correct. Learners are applying learning in context."
+       }
+      },
+      {
+       "id": "c",
+       "label": {
+        "zh": "方向說明",
+        "en": "Direction setting"
+       },
+       "feedback": {
+        "zh": "方向說明交代目標與理由，不是實際運用。",
+        "en": "Direction explains goals and reasons, not application."
+       }
+      },
+      {
+       "id": "d",
+       "label": {
+        "zh": "組織安排",
+        "en": "Organization"
+       },
+       "feedback": {
+        "zh": "組織安排處理流程順序，不是運用本身。",
+        "en": "Organization concerns flow, not the application itself."
+       }
+      }
+     ],
+     "answer": "b",
+     "concept": {
+      "zh": "裝備提供工具，體驗要求學生實際運用工具。",
+      "en": "Equipping provides tools; experience requires learners to use them."
+     },
+     "hint": {
+      "zh": "請您看學生是接收工具，還是正在使用工具。",
+      "en": "Notice whether learners receive tools or use them."
+     },
+     "explanation": {
+      "zh": "挑選資料並說明理由是實際運用，因此屬於體驗面向。",
+      "en": "Selecting data with justification is application, so it belongs to experience."
+     }
+    },
+    {
+     "id": "m6-task-6-3",
+     "type": "reflection",
+     "prompt": {
+      "zh": "請您用七要素表逐項標記現有設計，特別分開寫出裝備與體驗的證據。",
+      "en": "Mark your current design against all seven elements, separating evidence for equipping and experience."
+     },
+     "hint": {
+      "zh": "每一格都寫學生實際做了什麼。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+      "en": "In each cell, write what learners actually do. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+     }
+    }
+   ]
+  },
+  {
+   "id": "s64",
+   "title": {
+    "zh": "6.4 示範與鷹架撤除",
+    "en": "6.4 Modelling and Fading Scaffolds"
+   },
+   "minutes": 25,
+   "blocks": [
+    {
+     "id": "m6-obj-6-4",
+     "type": "text",
+     "body": {
+      "zh": "本節目標：完成本節後，您能設計由教師示範、共同完成到學生獨立完成的鷹架撤除歷程。",
+      "en": "Section goal: By the end, you can design a path from teacher modelling through shared work to independent performance as scaffolds fade."
+     }
+    },
+    {
+     "body": {
+      "en": "6.4 | Teaching Demonstration and Scaffolding Design\n\nYour task in this section: demonstrate an expert's thinking process and design temporary support together with its withdrawal conditions. Suggested time: 25 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 14 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: Modeling and Scaffolding. A demonstration should make the judgment process visible. First say which signal you noticed, then what options you had and why you set one aside. Scaffolding needs withdrawal conditions.\n\nConcept in depth: modelling is not performing a perfect product; it is saying the expert's inner judgment out loud — what signal I noticed, what options I had, why I discarded one, and how I checked my choice. Those invisible decisions are exactly what students must learn. A scaffold is temporary support, and its removal condition is written when it is designed: what evidence will make you lower the support one level. Support without a removal condition becomes a crutch — students cannot leave it, and you cannot tell what they can actually do.\n\nGood versus weak: good modelling says, \"I was going to ask this, but that clue made me ask that instead.\" Weak modelling only reads out the model answer; students imitate surface sentences that break in a new context.",
+      "zh": "6.4｜教學示範與鷹架設計\n\n本節任務：請您示範專家思考歷程，設計暫時支援及撤除條件。建議 25 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 14 分鐘、比對修訂 3 分鐘。\n\n概念：示範（Modeling）與鷹架（Scaffolding）。示範要讓判斷過程可見。先說注意到哪個訊息，再說有哪些選擇、為何捨棄其中一個。鷹架需有撤除條件。\n\n概念講解：示範不是表演完美成品，而是把專家的內在判斷說出來：我注意到哪個訊息、我有哪些選擇、我為什麼捨棄其中一個、我怎麼檢查自己選對了。學生要學的正是這些平常看不見的決策。鷹架則是暫時支援，設計時就要同時寫撤除條件——看到什麼證據，就把支援降一級。沒有撤除條件的支援會變成拐杖，學生離不開，教師也看不出他到底會不會。\n\n好壞對照：好的示範說出「我本來想這樣問，聽到這個線索後改成那樣問」。不夠好的示範只朗讀標準答案，學生模仿的是表面句型，換個情境就失效。"
+     },
+     "id": "m6-pkg-6-4-task",
+     "type": "text"
+    },
+    {
+     "body": {
+      "en": "Demonstration: \"I heard 'last Saturday,' so I know he is talking about one particular occasion. I was going to ask whether he has ever done it, but now I will ask, 'What did you do there?'\" Give a timeline first, then leave only one keyword.\n\nIn the case timetable, the teacher's 7-minute think-aloud in lesson one speaks the judgment out loud; in lesson two, students first ask and answer in turn holding a card, then the card is removed and roles swap. Support decreases step by step, and each step leaves observable performance.\n\nDemonstration breakdown: the modelling talk makes three moves. It names the signal, \"last Saturday\"; states the inference, \"he means one specific occasion\"; then publicly changes its mind: \"I was going to ask whether he has ever done it; now I will ask, What did you do there?\" Changing its mind matters most — it models judgment being revised by evidence, not getting it right first time.\n\nSupport also comes off in layers: first a timeline makes the time perspective visible as a picture; then only one keyword remains — the picture goes, the cue stays. Removing one thing at a time means that if performance drops, you know which support was doing the work.",
+      "zh": "示範：「我聽見 last Saturday，知道他說的是某一次。我本來想再問有沒有做過，現在改問 What did you do there?」先給時間線，再只留一個關鍵詞。\n\n案例課表中，第一堂教師口述思考 7 分鐘把判斷說出來；第二堂先持卡輪流問答，再撤卡換角，支持量逐步減少，每一步都留下可觀察的表現。\n\n示範拆解：這段示範語有三個動作。先指出訊息「last Saturday」，再說出推論「他說的是某一次」，最後公開改主意「本來想再問有沒有做過，現在改問 What did you do there?」。改主意這一步最重要，它示範的是判斷如何被證據修正，而不是一次就答對。\n\n支持的撤除也分層：先給時間線，把時間視角外顯成看得見的圖；再只留一個關鍵詞，圖拿掉、提示還在。每一層拿掉一樣東西，學生表現若掉下來，您就知道是哪一樣支援在起作用。"
+     },
+     "id": "m6-pkg-6-4-demo",
+     "type": "text"
+    },
+    {
+     "hint": {
+      "en": "Record your judgment and the clues behind it before opening the analysis for this section. Consider: which decisions do the complete sentences make for the student, and what observable performance should you see before withdrawing them?",
+      "zh": "先記下您的判斷與線索，再開啟本節解析。想一想：完整問句替學生做了哪些決策？撤除前要看到什麼可觀察表現？"
+     },
+     "id": "m6-pkg-6-4-judge",
+     "prompt": {
+      "en": "Judge independently first: a student succeeds repeatedly while holding complete question sentences. Can that be recorded directly as independent attainment?",
+      "zh": "請先獨立判斷：學生拿著完整問句連續成功，能否直接記為獨立達標？"
+     },
+     "type": "reflection"
+    },
+    {
+     "body": {
+      "en": "Reference analysis (complete the judgment above before reading): sentence frames are still assisting. Next time use keywords instead; if the student stays on topic in two different situations, then remove the keywords. This is an example condition and can be revised for your class.\n\nWorkbook task (take this back to your lesson plan): write one teacher think-aloud demonstration and three stages of support, each withdrawal with an observable condition. Fill in Workbook 6.4 and the module product fields for the teacher demonstration wording and the support and withdrawal conditions, and record your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nCheck before submitting: an expert thinking process demonstrated, with temporary support and withdrawal conditions designed. Mark where in your work a peer can confirm this requirement, and fill any gap with another concrete example.\n\nApplying this to your task: write three scaffold levels for one skill, each with the evidence you must see before removing it, and require that evidence in different contexts — repeated success in one context may only mean remembering that item. When you record performance, record the support still in use alongside it, so later judgments have a basis.",
+      "zh": "參考解析（先完成上方判斷再讀）：仍有句框協助。下一次改用關鍵詞，若兩個不同情境都能切題，再撤掉關鍵詞。這是示例條件，可依班級修訂。\n\n工作表任務（帶回您的教案）：寫一段教師思考示範與三階段支持量，每次撤除都有可觀察條件。填入工作表 6.4 與模組成果欄的教師示範語、支援及撤除條件，並記下初稿或回答、支持判斷的材料、比對範例後保留或改動的地方。\n\n交件前核對：示範專家思考歷程，設計暫時支援及撤除條件。請標出作品中能讓同儕確認這項要求的位置，缺漏處用另一個具體例子補足。\n\n套用到您的任務：為一項技能寫三層鷹架，每層註明撤除前要看到的證據，而且證據要在不同情境出現——同一情境連續成功，可能只是記住這一題。記錄學生表現時，把當時仍在使用的支持一起記下，之後的判斷才有依據。"
+     },
+     "id": "m6-pkg-6-4-answer",
+     "type": "text"
+    },
+    {
+     "id": "m6-check-6-4",
+     "type": "choice",
+     "prompt": {
+      "zh": "鷹架撤除的最佳時機依據是什麼？",
+      "en": "What best determines when to fade a scaffold?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "label": {
+        "zh": "課程表日期到了",
+        "en": "The calendar date arrives"
+       },
+       "feedback": {
+        "zh": "日期不能證明學生已能獨立判斷。",
+        "en": "A date does not prove independent judgment."
+       }
+      },
+      {
+       "id": "b",
+       "label": {
+        "zh": "學生已能說明並運用判準",
+        "en": "Learners can explain and use the criteria"
+       },
+       "feedback": {
+        "zh": "正確，能力證據顯示支援可以減少。",
+        "en": "Correct. Evidence of capability shows support can decrease."
+       }
+      },
+      {
+       "id": "c",
+       "label": {
+        "zh": "教材頁數用完",
+        "en": "The worksheet pages run out"
+       },
+       "feedback": {
+        "zh": "頁數與學生掌握程度無關。",
+        "en": "Page count is unrelated to mastery."
+       }
+      },
+      {
+       "id": "d",
+       "label": {
+        "zh": "活動時間太長",
+        "en": "The activity feels long"
+       },
+       "feedback": {
+        "zh": "時間感受不能取代學習證據。",
+        "en": "Elapsed time cannot replace learning evidence."
+       }
+      }
+     ],
+     "answer": "b",
+     "concept": {
+      "zh": "鷹架依學生能力證據逐步撤除。",
+      "en": "Scaffolds fade according to evidence of learner capability."
+     },
+     "hint": {
+      "zh": "請您找能證明學生已接手思考的表現。",
+      "en": "Look for evidence that learners have taken over the thinking."
+     },
+     "explanation": {
+      "zh": "當學生能說明並運用判準，減少支援能促進獨立表現。",
+      "en": "When learners explain and use criteria, reducing support promotes independence."
+     }
+    },
+    {
+     "id": "m6-task-6-4",
+     "type": "reflection",
+     "prompt": {
+      "zh": "請您為一項技能寫出三層鷹架，並註明每層撤除前要看到的證據。",
+      "en": "Write three scaffold levels for one skill and the evidence needed before fading each."
+     },
+     "hint": {
+      "zh": "先寫學生責任如何增加，再寫教師支援如何減少。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+      "en": "First state how learner responsibility grows, then how support decreases. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+     }
+    }
+   ]
   }
+ ],
+ "closing": {
+  "zh": "完整第三階段設計表已經存在這台裝置。下一模組，我們把整份教案攤開檢查對齊。",
+  "en": "Your full stage-three design table is saved on this device. In the next module, we lay the whole plan out and check alignment."
+ }
 }
