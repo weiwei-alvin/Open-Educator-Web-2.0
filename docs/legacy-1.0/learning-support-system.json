@@ -1,0 +1,741 @@
+{
+  "doctrine": "高品質教材本身無法解決自主學習者最常遇到的問題：不知道從哪裡開始、不知道自己是否理解、不知道如何應用，也不知道成果是否達到專業標準。學習支援是平台的核心功能，而不是附加功能。",
+  "id": "oew-learning-support-system",
+  "learnerProblems": [
+    "不知道從哪裡開始",
+    "不知道自己是否理解",
+    "不知道如何應用於真實教學",
+    "不知道成果是否達到專業標準"
+  ],
+  "mechanisms": [
+    {
+      "existingAssets": [
+        {
+          "asset": "challenge_diagnoser agent",
+          "role": "由基線證據形成診斷假設"
+        },
+        {
+          "asset": "guided-demo.js / workspace 診斷流程",
+          "role": "假設逐項接受／修改／拒絕與優先能力選擇"
+        },
+        {
+          "asset": "competency-framework.json（D01–D15）",
+          "role": "診斷對應的能力架構"
+        },
+        {
+          "asset": "diagnosis-validation.js",
+          "role": "結構化診斷輸出驗證，拒絕不存在的能力 ID 與百分比信心"
+        },
+        {
+          "asset": "assessment/ P0 評量包",
+          "role": "案例決策診斷與短板／進步量測"
+        }
+      ],
+      "functions": [
+        "辨識先備知識與現有能力狀態",
+        "由去識別化基線證據形成 2–3 個可推翻的診斷假設",
+        "對應十五能力領域 D01–D15，指出維度短板",
+        "區分觀察與詮釋，列出支持／反對證據與缺少資訊"
+      ],
+      "guardrails": [
+        "診斷是假設不是判決；教師確認後才進入學習地圖",
+        "無基線證據不診斷，先給最小證據蒐集任務",
+        "不輸出單一教師總分、排名或百分比信心",
+        "只接受去識別化彙總證據"
+      ],
+      "id": "diagnostic-system",
+      "inputs": [
+        "真實教學挑戰描述",
+        "去識別化彙總基線證據",
+        "教師背景與任教脈絡"
+      ],
+      "learnerProblem": "不知道自己的先備知識、現有能力與研修缺口在哪裡，也不知道該從哪裡開始。",
+      "order": 1,
+      "outputs": [
+        "診斷假設清單",
+        "優先能力（至多四項）",
+        "短板視圖",
+        "最小證據蒐集任務（證據不足時）"
+      ],
+      "status": "implemented",
+      "statusNote": "guided demo 與結構化驗證已運作；真實 BYOK 診斷尚未以真實 key 驗證，能力架構未經專家驗證。",
+      "successIndicators": [
+        "教師能指出自己的優先假設與短板維度",
+        "診斷假設附可推翻的檢驗方式",
+        "第二次證據能回頭檢驗假設而非回填支持證據"
+      ],
+      "titleEn": "Diagnostic System",
+      "titleZh": "專業能力診斷"
+    },
+    {
+      "existingAssets": [
+        {
+          "asset": "learning_path_designer agent",
+          "role": "設計短學習路徑與一堂課實驗"
+        },
+        {
+          "asset": "curriculum-map.json / core-disciplines.json",
+          "role": "課程地圖與 21 學科骨架"
+        },
+        {
+          "asset": "knowledge-graph.json + get_knowledge_graph",
+          "role": "能力→節點→課程遍歷"
+        },
+        {
+          "asset": "learning-system.json（System 02）",
+          "role": "六種學習模式與路徑邏輯"
+        }
+      ],
+      "functions": [
+        "依診斷結果、背景與需求建議學習路徑",
+        "支援六種學習模式的入口與切換",
+        "以知識圖譜遍歷能力→知識節點→課程",
+        "呈現先備關係與下一步，而非固定修課順序"
+      ],
+      "guardrails": [
+        "路徑是建議不是規定；教師可改、可跳、可切換模式",
+        "只推薦已核准課程；pending 內容標示 review-only",
+        "不以完成率排名教師"
+      ],
+      "id": "learning-navigator",
+      "inputs": [
+        "診斷優先能力",
+        "教師背景與學習模式選擇",
+        "可用時間"
+      ],
+      "learnerProblem": "面對 21 學科與大量課程，不知道依自己的背景、需求與能力該走哪條路。",
+      "order": 2,
+      "outputs": [
+        "個人化學習路徑",
+        "下一步課程建議",
+        "先備缺口提示"
+      ],
+      "status": "partial",
+      "statusNote": "路徑設計 agent、課程地圖與圖譜遍歷已存在；依背景自動導航的介面與模式切換尚未完整整合，微模組待核准才能正式推薦。",
+      "successIndicators": [
+        "教師能在一次工作階段內選定下一步學習行動",
+        "路徑建議能追溯到診斷能力與知識節點",
+        "切換學習模式不需重做教材"
+      ],
+      "titleEn": "Learning Navigator",
+      "titleZh": "學習導航"
+    },
+    {
+      "existingAssets": [
+        {
+          "asset": "micro-modules.json（14 個原創微模組）",
+          "role": "站內可讀的原創學習內容，外部連結 reference-only"
+        },
+        {
+          "asset": "resources.json",
+          "role": "14 項候選外部資源與核准狀態"
+        },
+        {
+          "asset": "peer/public-catalog.json",
+          "role": "公開 catalog，含 source 與 license 欄位"
+        },
+        {
+          "asset": "resource-library.js",
+          "role": "核准門檻與覆蓋缺口計算"
+        }
+      ],
+      "functions": [
+        "整合核心文獻、開放課程、研究與延伸閱讀",
+        "標示來源、授權狀態與核准狀態",
+        "依能力與知識節點檢索資源",
+        "區分站內原創內容與外部參考連結"
+      ],
+      "guardrails": [
+        "未核准資源不得正式推薦",
+        "免費可讀不等於可再利用；授權未確認須明示",
+        "Agent 不得捏造或自行新增資源與連結",
+        "未授權框架 descriptor 不進公開層"
+      ],
+      "id": "resource-navigator",
+      "inputs": [
+        "能力領域或知識節點",
+        "學習問題",
+        "閱讀層次需求（Quick Understanding 至 Academic Inquiry）"
+      ],
+      "learnerProblem": "不知道哪些文獻、開放課程與研究值得讀，也分不清來源品質與授權狀態。",
+      "order": 3,
+      "outputs": [
+        "分層資源清單",
+        "來源與授權標示",
+        "延伸閱讀路徑"
+      ],
+      "status": "partial",
+      "statusNote": "catalog 與核准門檻已運作；14 微模組與外部資源皆待人工核准，D03/D04/D06/D09/D13 無候選資源，文獻層（Academic Inquiry）尚未系統建置。",
+      "successIndicators": [
+        "每項推薦資源可追溯來源與授權狀態",
+        "教師能依閱讀層次找到合適深度",
+        "失效連結定期檢查並標示"
+      ],
+      "titleEn": "Resource Navigator",
+      "titleZh": "資源導航"
+    },
+    {
+      "existingAssets": [
+        {
+          "asset": "growth_companion front agent",
+          "role": "對話入口與專家委派"
+        },
+        {
+          "asset": "challenge_diagnoser / learning_path_designer / reflection_partner",
+          "role": "診斷、路徑、反思專門支援"
+        },
+        {
+          "asset": "BYOK runtime（Otari 預設，可換 router）",
+          "role": "教師以自己的 key 使用，session-only 保存"
+        }
+      ],
+      "functions": [
+        "蘇格拉底式提問引導思考而非直接給答案",
+        "概念解說與多層次知識呈現",
+        "練習生成與理解診斷",
+        "陪伴完成成長循環各階段"
+      ],
+      "guardrails": [
+        "不捏造能力 ID、資源或研究；事實來自工具結果",
+        "教師可拒絕或修正 AI 建議；AI 不作績效判斷",
+        "不索取學生／學校識別資訊或 API key 以外的憑證",
+        "揭露不確定性與來源"
+      ],
+      "id": "ai-learning-tutor",
+      "inputs": [
+        "教師問題與學習脈絡",
+        "目前課程／知識節點",
+        "練習作答"
+      ],
+      "learnerProblem": "自學時沒人提問、解說與檢查理解，容易以為懂了其實沒有。",
+      "order": 4,
+      "outputs": [
+        "提問序列",
+        "概念解說",
+        "理解落差提示",
+        "下一步練習建議"
+      ],
+      "status": "partial",
+      "statusNote": "四 agent 網路與 BYOK 已部署；真實 provider 行為、CORS 與蘇格拉底式提問品質尚未以真實 key 驗證，free-text 回覆不經結構化驗證器。",
+      "successIndicators": [
+        "教師能以自己的話解釋概念並指出仍不懂之處",
+        "提問能暴露理解落差而非只給答案",
+        "無效模型輸出被拒絕且草稿保留"
+      ],
+      "titleEn": "AI Learning Tutor",
+      "titleZh": "AI 個人導師"
+    },
+    {
+      "existingAssets": [
+        {
+          "asset": "backward-design-module.json（MOD-C01）",
+          "role": "逆向設計完整 pilot 課程與實踐任務"
+        },
+        {
+          "asset": "workspace 成長循環工作區",
+          "role": "草稿、實驗計畫與證據紀錄"
+        },
+        {
+          "asset": "micro-modules authentic task",
+          "role": "每模組一堂課真實教學任務"
+        },
+        {
+          "asset": "instructional-system.json（System 03）",
+          "role": "課程設計標準與品質門檻"
+        }
+      ],
+      "functions": [
+        "逆向設計工作流程（Stage 1–3）",
+        "教案、教材與評量設計工具",
+        "一堂課小型實驗設計（單一變因、準備 ≤15 分鐘）",
+        "設計成果與能力架構對應"
+      ],
+      "guardrails": [
+        "設計成果屬教師所有，可匯出與刪除",
+        "實驗只改一項主要變因並預定停止／調整條件",
+        "不收集可識別學生作品"
+      ],
+      "id": "teaching-design-studio",
+      "inputs": [
+        "學習目標與學習者脈絡",
+        "診斷優先能力",
+        "既有教案或教材草稿"
+      ],
+      "learnerProblem": "知道理論卻不知道如何落到自己的課程、教案、教材與評量設計。",
+      "order": 5,
+      "outputs": [
+        "課程／教案設計稿",
+        "評量規準",
+        "小型實驗計畫",
+        "設計決策紀錄"
+      ],
+      "status": "partial",
+      "statusNote": "逆向設計模組與工作區草稿已存在；教案／教材編輯工具、範本庫與版本比較尚未建置。",
+      "successIndicators": [
+        "教師完成一份目標—證據—活動對齊的設計稿",
+        "實驗計畫含觀察指標與停止條件",
+        "設計決策能追溯到能力與知識節點"
+      ],
+      "titleEn": "Teaching Design Studio",
+      "titleZh": "教學設計工作室"
+    },
+    {
+      "existingAssets": [
+        {
+          "asset": "assessment/decision-rubric.md + assessment.js",
+          "role": "六維度 rubric、DQG／ITG 進步量測"
+        },
+        {
+          "asset": "reflection_partner agent",
+          "role": "基線與實驗後證據比較"
+        },
+        {
+          "asset": "workspace 短板／進步視圖",
+          "role": "baseline→revised 與 transfer 呈現"
+        },
+        {
+          "asset": "MOD-C01 四維 rubric",
+          "role": "模組層級形成性回饋"
+        }
+      ],
+      "functions": [
+        "依明確規準提供維度回饋",
+        "指出短板與下一步修正建議",
+        "修正後再次驗收（re-verification）",
+        "比較基線、修訂與獨立遷移的進步量"
+      ],
+      "guardrails": [
+        "回饋是形成性的，不排名、不認證、不作績效判斷",
+        "不以單一總分判定教師好壞",
+        "AI 評分須以人工樣本校準後才可擴大使用",
+        "數字上升不自動宣稱實驗成功，須列干擾因素"
+      ],
+      "id": "assessment-and-feedback",
+      "inputs": [
+        "教師設計稿或案例決策",
+        "基線與第二次證據",
+        "評量規準"
+      ],
+      "learnerProblem": "不知道自己的成果是否達到專業標準，也不知道如何修正後再次驗收。",
+      "order": 6,
+      "outputs": [
+        "維度回饋",
+        "短板與進步視圖",
+        "修正建議",
+        "keep／adjust／stop 決策支援"
+      ],
+      "status": "partial",
+      "statusNote": "rubric 與進步量測已實作；專家內容審查、人工評分校準與 AI／人工一致性尚未完成，DQG/ITG 只能描述案例決策變化。",
+      "successIndicators": [
+        "教師能依回饋完成一次修正並再次驗收",
+        "進步以維度變化呈現而非名次",
+        "回饋具體可執行且對應規準"
+      ],
+      "titleEn": "Assessment and Feedback",
+      "titleZh": "評量與回饋中心"
+    },
+    {
+      "existingAssets": [
+        {
+          "asset": "persistence.js",
+          "role": "瀏覽器本機保存、匯出與刪除，sanitization 移除識別資訊"
+        },
+        {
+          "asset": "workspace 已儲存循環與 boot reload",
+          "role": "歷程檢視與續作"
+        },
+        {
+          "asset": "Markdown／JSON export",
+          "role": "含 schema 與架構版本的攜帶格式"
+        }
+      ],
+      "functions": [
+        "保存學習成果、教案、評量與反思",
+        "以能力架構組織證據",
+        "呈現短板變化與進步軌跡",
+        "匯出、攜帶與刪除全部本機資料"
+      ],
+      "guardrails": [
+        "資料保存在教師瀏覽器，不上雲、不設帳號",
+        "API key 不進入歷程或匯出",
+        "一鍵刪除全部本機資料",
+        "歷程不用於聘用、懲處或排名"
+      ],
+      "id": "professional-portfolio",
+      "inputs": [
+        "成長循環紀錄",
+        "設計稿與實踐證據",
+        "反思與回饋"
+      ],
+      "learnerProblem": "學習成果、教案與反思散落各處，無法累積成能力證據與成長軌跡。",
+      "order": 7,
+      "outputs": [
+        "個人專業歷程",
+        "能力證據索引",
+        "Markdown／JSON 匯出"
+      ],
+      "status": "partial",
+      "statusNote": "本機保存與匯出已運作；跨裝置同步、作品集策展介面與分享權限尚未建置，MVP 明確不設帳號不上雲。",
+      "successIndicators": [
+        "教師能回顧任一成長循環的證據鏈",
+        "匯出檔不含識別資訊與憑證",
+        "進步軌跡跨循環可見"
+      ],
+      "titleEn": "Professional Portfolio",
+      "titleZh": "專業歷程檔案"
+    },
+    {
+      "existingAssets": [
+        {
+          "asset": "open-stack.pages.dev 教材庫網站",
+          "role": "獨立 origin 同儕觀點 agent，逐次同意、去識別化摘要"
+        },
+        {
+          "asset": "peer-consent.js",
+          "role": "payload allowlist 與逐次同意機制"
+        },
+        {
+          "asset": "Master Plan PLC 四階段規劃",
+          "role": "Structured Peer Feedback → PLC → Collaborative Research → Distributed Network"
+        }
+      ],
+      "functions": [
+        "共同備課與教案互評",
+        "同儕觀點與不同脈絡實踐經驗",
+        "教學研究與資源共享",
+        "結構化同儕回饋（PLC 四階段）"
+      ],
+      "guardrails": [
+        "每次跨站呼叫逐次同意並預覽完整摘要",
+        "不傳 API key、原始證據、教師或學生身分",
+        "同儕回應是另一種觀點，可接受、修改或忽略",
+        "社群不作教師排名或績效比較"
+      ],
+      "id": "professional-learning-community",
+      "inputs": [
+        "去識別化問題摘要",
+        "教案或設計稿",
+        "實踐經驗分享"
+      ],
+      "learnerProblem": "獨自學習缺乏同儕觀點、共同備課與經驗分享，成長容易停滯。",
+      "order": 8,
+      "outputs": [
+        "同儕觀點",
+        "互評回饋",
+        "共享資源與案例"
+      ],
+      "status": "partial",
+      "statusNote": "peer 跨站觀點已部署並通過雙向 partner check；真人社群、共同備課與互評流程尚未建置，MVP 明確排除社群動態。",
+      "successIndicators": [
+        "教師取得至少一種不同脈絡的實踐觀點",
+        "分享內容去識別化且經同意",
+        "互評回饋能進入下一輪成長循環"
+      ],
+      "titleEn": "Professional Learning Community",
+      "titleZh": "教師專業學習社群"
+    }
+  ],
+  "principles": [
+    "學習支援是核心功能，不是教材的附加服務。",
+    "教師自主：診斷是可推翻的假設，教師逐項接受、修改或拒絕；支援不取代教師判斷。",
+    "不排名、不認證、不作績效或聘用判斷；只呈現維度短板與個人進步。",
+    "證據導向：支援的產出必須能回到課堂證據與第二次證據檢驗。",
+    "隱私最小化：只接受去識別化彙總證據；不收集學生姓名、錄音、影像、成績或學校／班級識別資訊。",
+    "API key 只保存在瀏覽器工作階段，不進入紀錄、匯出或跨站請求。",
+    "AI 是學習夥伴、導師與反思協作者，不是教師的替代者；重要建議須附來源與不確定性。",
+    "核心支援免費或低成本，不把基本診斷與學習地圖鎖進付費牆。"
+  ],
+  "question": "我們怎麼幫助老師學？",
+  "schemaVersion": "1.0.0",
+  "sequencing": {
+    "mvp": [
+      "診斷→導航→微模組→實踐→回饋→歷程的單人成長循環完整可走",
+      "AI 導師 BYOK 真實驗證與 peer 逐次同意跨站觀點",
+      "資源與模組人工核准後正式推薦"
+    ],
+    "postMvp": [
+      "教案／教材設計工具與範本庫",
+      "歷程策展與跨裝置攜帶",
+      "真人 PLC：共同備課、互評、協作研究",
+      "文獻層資源與專家校準評量"
+    ]
+  },
+  "status": "doctrine-pending-creator-review",
+  "statusSummary": {
+    "implemented": [
+      "diagnostic-system"
+    ],
+    "partial": [
+      "learning-navigator",
+      "resource-navigator",
+      "ai-learning-tutor",
+      "teaching-design-studio",
+      "assessment-and-feedback",
+      "professional-portfolio",
+      "professional-learning-community"
+    ],
+    "planned": []
+  },
+  "system": "System 04",
+  "titleEn": "Learning Support System",
+  "titleZh": "學習支援系統",
+  "version": "0.1.0",
+  "aiPositioning": {
+    "doctrine": "AI chatbot 不是 OEW 的核心產品；AI 是貫穿學習歷程的支援層。核心是能力架構、知識系統與證據導向的成長循環。",
+    "coreProductIsNot": "AI chatbot",
+    "supportLayerAcross": [
+      "Diagnose",
+      "Explore",
+      "Understand",
+      "Practice",
+      "Apply",
+      "Assess",
+      "Reflect",
+      "Share"
+    ],
+    "guardrails": [
+      "AI 可以解說、陪練與回饋，但 AI 高分不證明專業能力（does not certify professional competence）。",
+      "重要實作能力需要真實教學證據，加上同儕或合格觀察者（peer/qualified observation）的檢視。",
+      "AI 評量只是初步（preliminary），須以人工樣本校準，不得用於排名、認證、聘用或績效判斷。",
+      "教師可拒絕或修正 AI 建議；AI 揭露來源與不確定性，不捏造資源或研究。",
+      "只接受去識別化證據；API key 不進入紀錄、匯出或跨站請求。"
+    ],
+    "scaffoldFading": {
+      "goal": "隨著教師能力成長，AI 依賴逐漸降低；支援設計以淡出（fading）為目標，而非黏著。",
+      "independenceMetric": "獨立遷移證據（independent transfer）：教師在無 AI 協助的新情境中完成案例決策或教學設計的維度表現，與有 AI 協助時的落差即依賴指標；落差縮小代表獨立性成長。",
+      "fadingStages": [
+        "AI 示範與引導提問",
+        "AI 只提問不給答案",
+        "教師先作答，AI 後回饋",
+        "教師獨立完成，AI 僅在教師要求時檢視",
+        "教師成為同儕的支援者（知識貢獻者）"
+      ],
+      "existingAssets": [
+        "assessment Case A baseline → revised → Case B independent transfer",
+        "DQG/ITG 進步量測",
+        "短板／進步視圖"
+      ]
+    },
+    "roles": [
+      {
+        "id": "ai-researcher",
+        "titleZh": "AI 研究員",
+        "titleEn": "AI Researcher",
+        "functions": [
+          "文獻探索",
+          "理論比較",
+          "來源整理"
+        ],
+        "journeyStages": [
+          "Explore",
+          "Understand"
+        ],
+        "existingAgents": [],
+        "gap": "尚無專門 research agent；目前靠資源導航與 catalog，文獻層未建。",
+        "status": "planned"
+      },
+      {
+        "id": "ai-tutor",
+        "titleZh": "AI 導師",
+        "titleEn": "AI Tutor",
+        "functions": [
+          "循序教學",
+          "提問",
+          "理解診斷"
+        ],
+        "journeyStages": [
+          "Understand",
+          "Practice"
+        ],
+        "existingAgents": [
+          "growth_companion"
+        ],
+        "gap": "蘇格拉底式提問品質未以真實 key 驗證。",
+        "status": "partial"
+      },
+      {
+        "id": "ai-learning-coach",
+        "titleZh": "AI 學習教練",
+        "titleEn": "AI Learning Coach",
+        "functions": [
+          "學習規劃",
+          "自我調節支援",
+          "進度反思"
+        ],
+        "journeyStages": [
+          "Diagnose",
+          "Reflect"
+        ],
+        "existingAgents": [
+          "growth_companion",
+          "learning_path_designer",
+          "reflection_partner"
+        ],
+        "gap": "長期自我調節追蹤與提醒機制未建。",
+        "status": "partial"
+      },
+      {
+        "id": "ai-teaching-coach",
+        "titleZh": "AI 教學教練",
+        "titleEn": "AI Teaching Coach",
+        "functions": [
+          "教案分析",
+          "教學決策討論"
+        ],
+        "journeyStages": [
+          "Practice",
+          "Apply"
+        ],
+        "existingAgents": [
+          "challenge_diagnoser"
+        ],
+        "gap": "教案上傳／分析工具未建；目前以挑戰與證據討論為主。",
+        "status": "partial"
+      },
+      {
+        "id": "ai-practice-partner",
+        "titleZh": "AI 練習夥伴",
+        "titleEn": "AI Practice Partner",
+        "functions": [
+          "案例模擬",
+          "情境練習"
+        ],
+        "journeyStages": [
+          "Practice"
+        ],
+        "existingAgents": [],
+        "gap": "尚無模擬練習 agent；案例來自 assessment 與微模組靜態內容。",
+        "status": "planned"
+      },
+      {
+        "id": "ai-assessor",
+        "titleZh": "AI 評量員",
+        "titleEn": "AI Assessor",
+        "functions": [
+          "依規準的初步評量",
+          "維度回饋"
+        ],
+        "journeyStages": [
+          "Assess"
+        ],
+        "existingAgents": [
+          "reflection_partner"
+        ],
+        "gap": "rubric 與 DQG/ITG 已有；AI 評分未經人工校準，只能初步使用。",
+        "status": "partial"
+      },
+      {
+        "id": "ai-knowledge-assistant",
+        "titleZh": "AI 知識助理",
+        "titleEn": "AI Knowledge Assistant",
+        "functions": [
+          "知識連結",
+          "概念整理",
+          "檢索"
+        ],
+        "journeyStages": [
+          "Explore",
+          "Understand",
+          "Share"
+        ],
+        "existingAgents": [
+          "growth_companion"
+        ],
+        "gap": "知識圖譜與 catalog 檢索已有；跨節點概念整理介面未完整。",
+        "status": "partial"
+      }
+    ]
+  },
+  "navigationAndEvidenceContract": {
+    "navigation": {
+      "inputs": [
+        "teacher-selected challenge",
+        "optional de-identified context",
+        "teacher-confirmed priority competency IDs",
+        "creator-approved curriculum, knowledge graph, and learning resources"
+      ],
+      "sharedNonAiCapabilities": [
+        "browse curriculum and knowledge nodes",
+        "inspect prerequisite relations",
+        "search approved materials",
+        "choose, reorder, skip, or stop suggested steps"
+      ],
+      "aiStepRequirements": [
+        "observable objective",
+        "small practice task",
+        "baseline-comparable success evidence",
+        "traceable competency/course/node source"
+      ],
+      "aiLimits": [
+        "use tool-returned IDs and approval states only",
+        "unknown information stays explicitly unknown",
+        "no inferred prerequisites, resources, or competency IDs"
+      ],
+      "fallback": "If AI is unavailable, invalid, or fails validation, preserve the draft and confirmed inputs; return to manual search and path selection without automatic retry or saving invalid diagnosis.",
+      "pendingResourcePolicy": "Pending or unapproved resources are never formal recommendations; state the gap and offer an offline practice or no recommendation."
+    },
+    "diagnosis": {
+      "minimumEvidence": "At least one teacher-provided, de-identified baseline evidence summary; otherwise offer one minimal evidence-collection task and no competence inference.",
+      "maxHypotheses": 3,
+      "requiredPerHypothesis": [
+        "observation separated from interpretation",
+        "supporting evidence",
+        "opposing evidence",
+        "missing information",
+        "falsifiable test method",
+        "valid competency IDs"
+      ],
+      "teacherDecision": [
+        "accept",
+        "edit",
+        "reject"
+      ],
+      "limits": [
+        "No causal conclusion from association or one observation.",
+        "No single teacher score, percentage confidence, ranking, certification, hiring, or performance decision.",
+        "Post-experiment evidence tests hypotheses; it never becomes evidence for the original diagnosis.",
+        "Report plausible confounders; one observed change does not establish causality or learning impact."
+      ]
+    },
+    "feedback": {
+      "aiAssessment": "Preliminary formative feedback only until calibrated against human-scored samples.",
+      "professionalPractice": "Important applied competence requires authentic teaching evidence and peer or qualified-observer review.",
+      "peerResponse": "Alternative viewpoint; teacher chooses to accept, edit, ignore, or manually copy it. Never silently writes to portfolio or alters diagnosis.",
+      "comparison": "Keep baseline, revision, and independent transfer evidence distinct; report dimension-level changes and uncertainty, never a rank."
+    },
+    "privacyAndPermissions": {
+      "localData": "Drafts, cycles, and portfolio data remain in the teacher browser; export and deletion remain available.",
+      "aiCall": "A BYOK request is sent only after the teacher explicitly invokes the AI action; key is session-only and excluded from records, exports, and peer payloads.",
+      "peerCall": "Off by default. Before every external call, show destination, purpose, and the complete editable de-identified payload; require fresh consent bound to that exact payload.",
+      "peerPayloadAllowlist": [
+        "teacher-reviewed de-identified summary",
+        "minimum learning question or design excerpt needed for viewpoint"
+      ],
+      "peerPayloadDenylist": [
+        "names or contact details",
+        "student raw work, audio, images, or grades",
+        "school or class identifiers",
+        "cookies or credentials",
+        "API keys",
+        "full chat history",
+        "portfolio records"
+      ],
+      "cancellation": "Decline, cancellation or validation failure before dispatch results in no transmission and no automatic retry. After dispatch, a timeout or error leaves delivery uncertain. Never retry automatically. Preserve local reflection and require fresh consent for a new attempt.",
+      "permissions": {
+        "read": "local or public data access only",
+        "draftWrite": "explicit teacher request",
+        "saveCycle": "explicit teacher request plus browser confirmation",
+        "peerTransfer": "fresh per-call consent for the exact preview"
+      }
+    },
+    "acceptance": [
+      "Without baseline, no competence judgement is generated.",
+      "AI and non-AI routes can use the same approved data; manual navigation remains usable without an API key.",
+      "Unapproved materials never appear as formal recommendations and each path step is traceable.",
+      "Baseline and post-experiment evidence remain distinct and reflections state uncertainty and inference limits.",
+      "Each attempt requires new consent. Block transmission on pre-dispatch failure, decline or cancellation. A missing response does not prove non-delivery. Never retry automatically.",
+      "Records and exports contain no credentials, direct identifiers, or student raw data.",
+      "Peer responses do not enter portfolio or rewrite hypotheses without teacher action; feedback is formative and unranked."
+    ]
+  }
+}

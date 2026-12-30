@@ -1,0 +1,1686 @@
+{
+  "schemaVersion": "oew-public-catalog.v1",
+  "generatedAt": "2026-12-11T07:20:00.952Z",
+  "discovery": {
+    "manifest": "./agent-manifest.json",
+    "network": "./open_educator_peer.network.json",
+    "bridgeReads": [
+      "get_peer_contract",
+      "get_public_catalog",
+      "search_public_catalog"
+    ],
+    "moduleHook": "When module content files land, rebuild with peer/build-catalog.mjs; module entries keep id/title/domains/prerequisites/status plus source and licence fields."
+  },
+  "counts": {
+    "frameworks": 1,
+    "modules": 12,
+    "resources": 14,
+    "approvedResources": 0,
+    "pendingResources": 14,
+    "microModules": 14,
+    "approvedMicroModules": 14,
+    "pendingMicroModules": 0,
+    "systems": 2
+  },
+  "entries": [
+    {
+      "kind": "competency-framework",
+      "id": "oew-language-teacher-competency-framework",
+      "title": "Open Educator Web 語言教師能力架構",
+      "version": "0.2.0",
+      "domainCount": 15,
+      "competencyCount": 45,
+      "domains": [
+        {
+          "code": "D01",
+          "id": "d01-linguistic-knowledge",
+          "name": "語言學知識",
+          "nameEn": "Linguistic Knowledge",
+          "competencyIds": [
+            "d01-linguistic-knowledge.grammar",
+            "d01-linguistic-knowledge.phonology",
+            "d01-linguistic-knowledge.discourse"
+          ]
+        },
+        {
+          "code": "D02",
+          "id": "d02-second-language-acquisition",
+          "name": "第二語言習得",
+          "nameEn": "Second Language Acquisition",
+          "competencyIds": [
+            "d02-second-language-acquisition.declarative-procedural-knowledge",
+            "d02-second-language-acquisition.input-interaction-output",
+            "d02-second-language-acquisition.learner-development"
+          ]
+        },
+        {
+          "code": "D03",
+          "id": "d03-learning-sciences",
+          "name": "教育心理與學習科學",
+          "nameEn": "Learning Sciences",
+          "competencyIds": [
+            "d03-learning-sciences.motivation-affect",
+            "d03-learning-sciences.cognitive-load",
+            "d03-learning-sciences.memory-retrieval"
+          ]
+        },
+        {
+          "code": "D04",
+          "id": "d04-teacher-language-proficiency",
+          "name": "教師語言能力",
+          "nameEn": "Teacher Language Proficiency",
+          "competencyIds": [
+            "d04-teacher-language-proficiency.target-language-proficiency",
+            "d04-teacher-language-proficiency.classroom-language",
+            "d04-teacher-language-proficiency.academic-language"
+          ]
+        },
+        {
+          "code": "D05",
+          "id": "d05-curriculum-design",
+          "name": "課程設計",
+          "nameEn": "Curriculum Design",
+          "competencyIds": [
+            "d05-curriculum-design.curriculum-alignment",
+            "d05-curriculum-design.backward-design",
+            "d05-curriculum-design.sequencing"
+          ]
+        },
+        {
+          "code": "D06",
+          "id": "d06-instructional-design",
+          "name": "教學設計",
+          "nameEn": "Instructional Design",
+          "competencyIds": [
+            "d06-instructional-design.task-design",
+            "d06-instructional-design.scaffolding",
+            "d06-instructional-design.lesson-structure"
+          ]
+        },
+        {
+          "code": "D07",
+          "id": "d07-language-teaching-methodology",
+          "name": "語言教學法",
+          "nameEn": "Language Teaching Methodology",
+          "competencyIds": [
+            "d07-language-teaching-methodology.practice-design",
+            "d07-language-teaching-methodology.questioning",
+            "d07-language-teaching-methodology.explanation-modeling"
+          ]
+        },
+        {
+          "code": "D08",
+          "id": "d08-language-skills-pedagogy",
+          "name": "語言技能教學",
+          "nameEn": "Language Skills Pedagogy",
+          "competencyIds": [
+            "d08-language-skills-pedagogy.writing-pedagogy",
+            "d08-language-skills-pedagogy.speaking-pedagogy",
+            "d08-language-skills-pedagogy.pronunciation-pedagogy"
+          ]
+        },
+        {
+          "code": "D09",
+          "id": "d09-materials-and-resources",
+          "name": "教材設計與資源運用",
+          "nameEn": "Materials and Resources",
+          "competencyIds": [
+            "d09-materials-and-resources.materials-selection",
+            "d09-materials-and-resources.materials-adaptation",
+            "d09-materials-and-resources.resource-evaluation"
+          ]
+        },
+        {
+          "code": "D10",
+          "id": "d10-assessment-and-feedback",
+          "name": "評量與回饋",
+          "nameEn": "Assessment and Feedback",
+          "competencyIds": [
+            "d10-assessment-and-feedback.assessment-alignment",
+            "d10-assessment-and-feedback.formative-assessment",
+            "d10-assessment-and-feedback.feedback"
+          ]
+        },
+        {
+          "code": "D11",
+          "id": "d11-classroom-management",
+          "name": "課堂管理",
+          "nameEn": "Classroom Management",
+          "competencyIds": [
+            "d11-classroom-management.classroom-management",
+            "d11-classroom-management.participation-structures",
+            "d11-classroom-management.pacing"
+          ]
+        },
+        {
+          "code": "D12",
+          "id": "d12-differentiation-and-inclusion",
+          "name": "差異化與融合教育",
+          "nameEn": "Differentiation and Inclusion",
+          "competencyIds": [
+            "d12-differentiation-and-inclusion.learner-variability",
+            "d12-differentiation-and-inclusion.differentiation",
+            "d12-differentiation-and-inclusion.inclusion"
+          ]
+        },
+        {
+          "code": "D13",
+          "id": "d13-intercultural-and-multilingual-education",
+          "name": "跨文化與多語教育",
+          "nameEn": "Intercultural and Multilingual Education",
+          "competencyIds": [
+            "d13-intercultural-and-multilingual-education.intercultural-communication",
+            "d13-intercultural-and-multilingual-education.multilingual-resources",
+            "d13-intercultural-and-multilingual-education.sociocultural-context"
+          ]
+        },
+        {
+          "code": "D14",
+          "id": "d14-digital-and-ai-pedagogy",
+          "name": "數位科技與 AI 教學",
+          "nameEn": "Digital and AI Pedagogy",
+          "competencyIds": [
+            "d14-digital-and-ai-pedagogy.ai-output-evaluation",
+            "d14-digital-and-ai-pedagogy.digital-resources",
+            "d14-digital-and-ai-pedagogy.privacy-safety"
+          ]
+        },
+        {
+          "code": "D15",
+          "id": "d15-professional-development",
+          "name": "教師專業發展",
+          "nameEn": "Professional Development",
+          "competencyIds": [
+            "d15-professional-development.reflection",
+            "d15-professional-development.teacher-inquiry",
+            "d15-professional-development.professional-growth"
+          ]
+        }
+      ],
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/competency-framework.json",
+        "provenance": "RS-001 fifteen-domain working framework; Tier 1 source and licence review still in progress. Public descriptors are original OEW wording, not copied framework text."
+      },
+      "license": {
+        "status": "oew-original",
+        "name": "CC BY 4.0",
+        "note": "Public descriptors are original OEW wording; unlicensed external framework descriptors are excluded."
+      }
+    },
+    {
+      "kind": "oew-system",
+      "id": "oew-learning-system",
+      "system": "System 02",
+      "titleZh": "自主學習系統",
+      "titleEn": "Learning System",
+      "question": "老師們怎麼學？",
+      "status": "doctrine-pending-creator-review",
+      "version": "0.1.0",
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/learning-system.json",
+        "provenance": "Original OEW doctrine and data; external resources reference-only."
+      },
+      "license": {
+        "status": "oew-original-pending-approval",
+        "name": "CC BY 4.0 (proposed, pending human approval)",
+        "note": "System doctrine is original OEW writing; creator-approved courses may be recommended, future pending courses remain review-only."
+      }
+    },
+    {
+      "kind": "oew-system",
+      "id": "oew-instructional-system",
+      "system": "System 03",
+      "titleZh": "教學設計系統",
+      "titleEn": "Instructional System",
+      "question": "我們怎麼教？",
+      "status": "draft-pending-creator-review",
+      "version": "0.1.0",
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/instructional-system.json",
+        "provenance": "本標準為 OEW 原創文件；逆向設計僅作方法引用（Wiggins & McTighe 書目引用），未複製原文。"
+      },
+      "license": {
+        "status": "oew-original-pending-approval",
+        "name": "CC BY 4.0 (proposed, pending human approval)",
+        "note": "System doctrine is original OEW writing; creator-approved courses may be recommended, future pending courses remain review-only."
+      }
+    },
+    {
+      "kind": "learning-module",
+      "id": "MOD-F01",
+      "title": "How language learning develops",
+      "layer": "foundation",
+      "domainCodes": [
+        "D01",
+        "D02",
+        "D03"
+      ],
+      "prerequisites": [],
+      "status": "planned",
+      "p0": false,
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/curriculum-map.json",
+        "provenance": "OEW-authored curriculum structure. Third-party resources retain their own licenses and pending-human-approval status in resources.json."
+      },
+      "license": {
+        "status": "oew-original-structure",
+        "name": "CC BY 4.0",
+        "note": "Module structure is OEW-authored; linked third-party resources retain their own licences and approval status."
+      }
+    },
+    {
+      "kind": "learning-module",
+      "id": "MOD-F02",
+      "title": "Teacher language for learning",
+      "layer": "foundation",
+      "domainCodes": [
+        "D04",
+        "D01"
+      ],
+      "prerequisites": [
+        "MOD-F01"
+      ],
+      "status": "planned",
+      "p0": false,
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/curriculum-map.json",
+        "provenance": "OEW-authored curriculum structure. Third-party resources retain their own licenses and pending-human-approval status in resources.json."
+      },
+      "license": {
+        "status": "oew-original-structure",
+        "name": "CC BY 4.0",
+        "note": "Module structure is OEW-authored; linked third-party resources retain their own licences and approval status."
+      }
+    },
+    {
+      "kind": "learning-module",
+      "id": "MOD-C01",
+      "title": "Backward Design for Language Teachers",
+      "layer": "core",
+      "domainCodes": [
+        "D05",
+        "D06",
+        "D10"
+      ],
+      "prerequisites": [
+        "MOD-F01"
+      ],
+      "status": "approved",
+      "p0": true,
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/backward-design-module.json",
+        "provenance": "Module text is OEW-authored and creator-approved 2026-12-11 for formal publication. Third-party references are cited reference-only, not reproduced; linked external resources retain their own licenses and pending-human-approval status for reuse."
+      },
+      "license": {
+        "status": "oew-original-approved",
+        "name": "CC BY 4.0 (proposed)",
+        "note": "Module text is OEW-authored and creator-approved 2026-12-11 for formal publication. Third-party references are cited reference-only, not reproduced; linked external resources retain their own licenses and pending-human-approval status for reuse."
+      },
+      "approvalStatus": "approved",
+      "estimatedMinutes": 40,
+      "targetCompetencies": [
+        "d05-curriculum-design.backward-design",
+        "d05-curriculum-design.curriculum-alignment",
+        "d06-instructional-design.task-design",
+        "d06-instructional-design.scaffolding",
+        "d10-assessment-and-feedback.assessment-alignment",
+        "d10-assessment-and-feedback.formative-assessment"
+      ],
+      "learningOutcomes": [
+        "Rewrite a grammar goal as observable free-writing performance, not only selected-response accuracy",
+        "Define acceptable evidence before choosing activities: attempt rate, accurate-use rate, and revision quality",
+        "Design one lesson sequence that moves from guided production to independent free writing with a removable scaffold",
+        "Predefine a parallel-task check and keep/adjust/stop conditions without claiming causal proof from one comparison"
+      ]
+    },
+    {
+      "kind": "learning-module",
+      "id": "MOD-C02",
+      "title": "From recognition to usable grammar",
+      "layer": "core",
+      "domainCodes": [
+        "D02",
+        "D07",
+        "D08"
+      ],
+      "prerequisites": [
+        "MOD-C01"
+      ],
+      "status": "planned",
+      "p0": false,
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/curriculum-map.json",
+        "provenance": "OEW-authored curriculum structure. Third-party resources retain their own licenses and pending-human-approval status in resources.json."
+      },
+      "license": {
+        "status": "oew-original-structure",
+        "name": "CC BY 4.0",
+        "note": "Module structure is OEW-authored; linked third-party resources retain their own licences and approval status."
+      }
+    },
+    {
+      "kind": "learning-module",
+      "id": "MOD-C03",
+      "title": "Formative assessment and feedback that changes teaching",
+      "layer": "core",
+      "domainCodes": [
+        "D10",
+        "D12"
+      ],
+      "prerequisites": [
+        "MOD-C01"
+      ],
+      "status": "planned",
+      "p0": false,
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/curriculum-map.json",
+        "provenance": "OEW-authored curriculum structure. Third-party resources retain their own licenses and pending-human-approval status in resources.json."
+      },
+      "license": {
+        "status": "oew-original-structure",
+        "name": "CC BY 4.0",
+        "note": "Module structure is OEW-authored; linked third-party resources retain their own licences and approval status."
+      }
+    },
+    {
+      "kind": "learning-module",
+      "id": "MOD-A01",
+      "title": "Designing participation and classroom routines",
+      "layer": "applied",
+      "domainCodes": [
+        "D11",
+        "D06",
+        "D12"
+      ],
+      "prerequisites": [
+        "MOD-C01"
+      ],
+      "status": "planned",
+      "p0": false,
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/curriculum-map.json",
+        "provenance": "OEW-authored curriculum structure. Third-party resources retain their own licenses and pending-human-approval status in resources.json."
+      },
+      "license": {
+        "status": "oew-original-structure",
+        "name": "CC BY 4.0",
+        "note": "Module structure is OEW-authored; linked third-party resources retain their own licences and approval status."
+      }
+    },
+    {
+      "kind": "learning-module",
+      "id": "MOD-A02",
+      "title": "Materials, digital resources, and AI with evidence",
+      "layer": "applied",
+      "domainCodes": [
+        "D09",
+        "D14"
+      ],
+      "prerequisites": [
+        "MOD-C03"
+      ],
+      "status": "planned",
+      "p0": false,
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/curriculum-map.json",
+        "provenance": "OEW-authored curriculum structure. Third-party resources retain their own licenses and pending-human-approval status in resources.json."
+      },
+      "license": {
+        "status": "oew-original-structure",
+        "name": "CC BY 4.0",
+        "note": "Module structure is OEW-authored; linked third-party resources retain their own licences and approval status."
+      }
+    },
+    {
+      "kind": "learning-module",
+      "id": "MOD-A03",
+      "title": "Inclusive multilingual classrooms",
+      "layer": "applied",
+      "domainCodes": [
+        "D12",
+        "D13"
+      ],
+      "prerequisites": [
+        "MOD-A01"
+      ],
+      "status": "planned",
+      "p0": false,
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/curriculum-map.json",
+        "provenance": "OEW-authored curriculum structure. Third-party resources retain their own licenses and pending-human-approval status in resources.json."
+      },
+      "license": {
+        "status": "oew-original-structure",
+        "name": "CC BY 4.0",
+        "note": "Module structure is OEW-authored; linked third-party resources retain their own licences and approval status."
+      }
+    },
+    {
+      "kind": "learning-module",
+      "id": "MOD-S01",
+      "title": "Writing pedagogy specialization",
+      "layer": "specialization",
+      "domainCodes": [
+        "D08",
+        "D10"
+      ],
+      "prerequisites": [
+        "MOD-C02",
+        "MOD-C03"
+      ],
+      "status": "planned",
+      "p0": false,
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/curriculum-map.json",
+        "provenance": "OEW-authored curriculum structure. Third-party resources retain their own licenses and pending-human-approval status in resources.json."
+      },
+      "license": {
+        "status": "oew-original-structure",
+        "name": "CC BY 4.0",
+        "note": "Module structure is OEW-authored; linked third-party resources retain their own licences and approval status."
+      }
+    },
+    {
+      "kind": "learning-module",
+      "id": "MOD-S02",
+      "title": "Speaking and pronunciation specialization",
+      "layer": "specialization",
+      "domainCodes": [
+        "D08",
+        "D04"
+      ],
+      "prerequisites": [
+        "MOD-F02"
+      ],
+      "status": "planned",
+      "p0": false,
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/curriculum-map.json",
+        "provenance": "OEW-authored curriculum structure. Third-party resources retain their own licenses and pending-human-approval status in resources.json."
+      },
+      "license": {
+        "status": "oew-original-structure",
+        "name": "CC BY 4.0",
+        "note": "Module structure is OEW-authored; linked third-party resources retain their own licences and approval status."
+      }
+    },
+    {
+      "kind": "learning-module",
+      "id": "MOD-AD01",
+      "title": "Classroom inquiry and professional portfolio",
+      "layer": "advanced",
+      "domainCodes": [
+        "D15",
+        "D10"
+      ],
+      "prerequisites": [
+        "MOD-C03"
+      ],
+      "status": "planned",
+      "p0": false,
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/curriculum-map.json",
+        "provenance": "OEW-authored curriculum structure. Third-party resources retain their own licenses and pending-human-approval status in resources.json."
+      },
+      "license": {
+        "status": "oew-original-structure",
+        "name": "CC BY 4.0",
+        "note": "Module structure is OEW-authored; linked third-party resources retain their own licences and approval status."
+      }
+    },
+    {
+      "kind": "learning-module",
+      "id": "MOD-AD02",
+      "title": "Mentoring and leading professional learning",
+      "layer": "advanced",
+      "domainCodes": [
+        "D15",
+        "D14"
+      ],
+      "prerequisites": [
+        "MOD-AD01"
+      ],
+      "status": "planned",
+      "p0": false,
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/curriculum-map.json",
+        "provenance": "OEW-authored curriculum structure. Third-party resources retain their own licenses and pending-human-approval status in resources.json."
+      },
+      "license": {
+        "status": "oew-original-structure",
+        "name": "CC BY 4.0",
+        "note": "Module structure is OEW-authored; linked third-party resources retain their own licences and approval status."
+      }
+    },
+    {
+      "kind": "micro-module",
+      "id": "micro-learner-context-mixed-ability-needs-analysis",
+      "resourceId": "learner-context-mixed-ability-needs-analysis",
+      "title": "One Lesson, Many Entry Points: Planning for Mixed-Ability Language Classes",
+      "domainId": "d12-differentiation-and-inclusion",
+      "competencyIds": [
+        "d12-differentiation-and-inclusion.learner-variability",
+        "d12-differentiation-and-inclusion.differentiation"
+      ],
+      "estimatedMinutes": 30,
+      "status": "approved",
+      "approvalStatus": "approved",
+      "learningOutcomes": [
+        "Describe learner variability in a class using observable evidence rather than fixed ability labels.",
+        "Design one shared lesson goal with at least three entry routes that differ in support, not in dignity or expectation.",
+        "Plan a low-risk participation route for learners who rarely speak, and define how its use will be observed."
+      ],
+      "knowledgeNodeIds": [
+        "KN-LEARNER-VARIABILITY",
+        "KN-EDUCATIONAL-EQUITY",
+        "KN-TIERED-SUPPORT",
+        "KN-UNIVERSAL-DESIGN"
+      ],
+      "presentationLevels": {
+        "entryLevel": "L2-conceptual-learning",
+        "serves": [
+          "L1-quick-understanding",
+          "L2-conceptual-learning",
+          "L3-professional-application"
+        ],
+        "academicInquiry": "L4 references are reference-only pointers; primary-literature inquiry is an extension, not an entry threshold.",
+        "note": "Quick understanding orients but cannot replace the full learning cycle of this course."
+      },
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/micro-modules.json",
+        "provenance": "Module content is original OEW wording, creator-approved 2026-12-11; proposed CC BY 4.0. Linked references are reference-only and retain their own licences."
+      },
+      "license": {
+        "status": "oew-original-approved",
+        "name": "CC BY 4.0 (proposed)",
+        "note": "Original OEW module content, creator-approved 2026-12-11 and eligible for recommendation. External references are reference-only; external reuse is not approved."
+      },
+      "references": [
+        {
+          "licenseStatus": "unverified",
+          "publisher": "British Council TeachingEnglish",
+          "role": "reference-only",
+          "title": "Teaching mixed ability classes 1",
+          "url": "https://www.teachingenglish.org.uk/professional-development/teachers/planning-lessons-and-courses/teaching-mixed-ability-classes-1"
+        }
+      ]
+    },
+    {
+      "kind": "micro-module",
+      "id": "micro-learner-context-cambridge-learning-and-learner",
+      "resourceId": "learner-context-cambridge-learning-and-learner",
+      "title": "Seeing the Learner Behind the Silence: How Language Learning Actually Progresses",
+      "domainId": "d02-second-language-acquisition",
+      "competencyIds": [
+        "d02-second-language-acquisition.learner-development",
+        "d02-second-language-acquisition.input-interaction-output"
+      ],
+      "estimatedMinutes": 25,
+      "status": "approved",
+      "approvalStatus": "approved",
+      "learningOutcomes": [
+        "Explain, in plain language, why comprehension usually runs ahead of production in language learning.",
+        "Distinguish input, interaction, and output in a lesson plan and check that all three are present.",
+        "Adjust support for a quiet learner based on a learning concept rather than on pressure to speak."
+      ],
+      "knowledgeNodeIds": [
+        "KN-DECLARATIVE-PROCEDURAL",
+        "KN-COMPREHENSIBLE-INPUT",
+        "KN-INTERLANGUAGE",
+        "KN-LEARNER-MOTIVATION"
+      ],
+      "presentationLevels": {
+        "entryLevel": "L2-conceptual-learning",
+        "serves": [
+          "L1-quick-understanding",
+          "L2-conceptual-learning",
+          "L3-professional-application"
+        ],
+        "academicInquiry": "L4 references are reference-only pointers; primary-literature inquiry is an extension, not an entry threshold.",
+        "note": "Quick understanding orients but cannot replace the full learning cycle of this course."
+      },
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/micro-modules.json",
+        "provenance": "Module content is original OEW wording, creator-approved 2026-12-11; proposed CC BY 4.0. Linked references are reference-only and retain their own licences."
+      },
+      "license": {
+        "status": "oew-original-approved",
+        "name": "CC BY 4.0 (proposed)",
+        "note": "Original OEW module content, creator-approved 2026-12-11 and eligible for recommendation. External references are reference-only; external reuse is not approved."
+      },
+      "references": [
+        {
+          "licenseStatus": "unverified",
+          "publisher": "Cambridge English",
+          "role": "reference-only",
+          "title": "Learning and the learner",
+          "url": "https://www.cambridgeenglish.org/educators-organisations/professional-development/teaching-framework/learning/"
+        }
+      ]
+    },
+    {
+      "kind": "micro-module",
+      "id": "micro-language-expertise-jazzing-up-grammar",
+      "resourceId": "language-expertise-jazzing-up-grammar",
+      "title": "Grammar as a Choice, Not a Rule List: Teaching Form, Meaning, and Use Together",
+      "domainId": "d01-linguistic-knowledge",
+      "competencyIds": [
+        "d01-linguistic-knowledge.grammar",
+        "d01-linguistic-knowledge.discourse"
+      ],
+      "estimatedMinutes": 30,
+      "status": "approved",
+      "approvalStatus": "approved",
+      "learningOutcomes": [
+        "Analyse one grammar point into form, meaning, and use, with level-appropriate original examples.",
+        "Predict the most likely learner error for that point and explain why it happens.",
+        "Design a short activity where learners choose between forms to express different meanings."
+      ],
+      "knowledgeNodeIds": [
+        "KN-FORM-MEANING-USE",
+        "KN-DISCOURSE-STRUCTURE",
+        "KN-ERROR-TREATMENT",
+        "KN-DECLARATIVE-PROCEDURAL"
+      ],
+      "presentationLevels": {
+        "entryLevel": "L2-conceptual-learning",
+        "serves": [
+          "L1-quick-understanding",
+          "L2-conceptual-learning",
+          "L3-professional-application"
+        ],
+        "academicInquiry": "L4 references are reference-only pointers; primary-literature inquiry is an extension, not an entry threshold.",
+        "note": "Quick understanding orients but cannot replace the full learning cycle of this course."
+      },
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/micro-modules.json",
+        "provenance": "Module content is original OEW wording, creator-approved 2026-12-11; proposed CC BY 4.0. Linked references are reference-only and retain their own licences."
+      },
+      "license": {
+        "status": "oew-original-approved",
+        "name": "CC BY 4.0 (proposed)",
+        "note": "Original OEW module content, creator-approved 2026-12-11 and eligible for recommendation. External references are reference-only; external reuse is not approved."
+      },
+      "references": [
+        {
+          "licenseStatus": "unverified",
+          "publisher": "British Council TeachingEnglish",
+          "role": "reference-only",
+          "title": "Jazzing up grammar",
+          "url": "https://www.teachingenglish.org.uk/professional-development/teachers/planning-lessons-and-courses/jazzing-grammar"
+        }
+      ]
+    },
+    {
+      "kind": "micro-module",
+      "id": "micro-language-expertise-phonemic-chart-activities",
+      "resourceId": "language-expertise-phonemic-chart-activities",
+      "title": "Hearing the Difference First: Pronunciation Teaching Built on Sound Contrasts",
+      "domainId": "d08-language-skills-pedagogy",
+      "competencyIds": [
+        "d08-language-skills-pedagogy.pronunciation-pedagogy"
+      ],
+      "estimatedMinutes": 30,
+      "status": "approved",
+      "approvalStatus": "approved",
+      "learningOutcomes": [
+        "Select one sound contrast that affects intelligibility for your learners and justify the choice.",
+        "Sequence a short pronunciation routine from listening discrimination to controlled and then freer production.",
+        "Use a phonemic chart as a reference tool learners can consult independently."
+      ],
+      "knowledgeNodeIds": [
+        "KN-PHONOLOGY-CONTRAST",
+        "KN-TEACHER-LANGUAGE",
+        "KN-RETRIEVAL-PRACTICE"
+      ],
+      "presentationLevels": {
+        "entryLevel": "L2-conceptual-learning",
+        "serves": [
+          "L1-quick-understanding",
+          "L2-conceptual-learning",
+          "L3-professional-application"
+        ],
+        "academicInquiry": "L4 references are reference-only pointers; primary-literature inquiry is an extension, not an entry threshold.",
+        "note": "Quick understanding orients but cannot replace the full learning cycle of this course."
+      },
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/micro-modules.json",
+        "provenance": "Module content is original OEW wording, creator-approved 2026-12-11; proposed CC BY 4.0. Linked references are reference-only and retain their own licences."
+      },
+      "license": {
+        "status": "oew-original-approved",
+        "name": "CC BY 4.0 (proposed)",
+        "note": "Original OEW module content, creator-approved 2026-12-11 and eligible for recommendation. External references are reference-only; external reuse is not approved."
+      },
+      "references": [
+        {
+          "licenseStatus": "unverified",
+          "publisher": "British Council TeachingEnglish",
+          "role": "reference-only",
+          "title": "Core pronunciation activities using the phonemic chart",
+          "url": "https://www.teachingenglish.org.uk/comment/212872"
+        }
+      ]
+    },
+    {
+      "kind": "micro-module",
+      "id": "micro-instructional-design-ucsd-course-design",
+      "resourceId": "instructional-design-ucsd-course-design",
+      "title": "Start from the Evidence: Aligning Goals, Assessment, and Activities",
+      "domainId": "d05-curriculum-design",
+      "competencyIds": [
+        "d05-curriculum-design.backward-design",
+        "d05-curriculum-design.curriculum-alignment"
+      ],
+      "estimatedMinutes": 35,
+      "status": "approved",
+      "approvalStatus": "approved",
+      "learningOutcomes": [
+        "State a lesson goal as observable learner performance rather than topic coverage.",
+        "Define acceptable evidence of that goal before selecting activities.",
+        "Audit a lesson plan for alignment and remove or revise activities that do not serve the evidence."
+      ],
+      "knowledgeNodeIds": [
+        "KN-BACKWARD-DESIGN",
+        "KN-CURRICULUM-ALIGNMENT",
+        "KN-TRANSFER",
+        "KN-LEARNING-PROGRESSION"
+      ],
+      "presentationLevels": {
+        "entryLevel": "L2-conceptual-learning",
+        "serves": [
+          "L1-quick-understanding",
+          "L2-conceptual-learning",
+          "L3-professional-application"
+        ],
+        "academicInquiry": "L4 references are reference-only pointers; primary-literature inquiry is an extension, not an entry threshold.",
+        "note": "Quick understanding orients but cannot replace the full learning cycle of this course."
+      },
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/micro-modules.json",
+        "provenance": "Module content is original OEW wording, creator-approved 2026-12-11; proposed CC BY 4.0. Linked references are reference-only and retain their own licences."
+      },
+      "license": {
+        "status": "oew-original-approved",
+        "name": "CC BY 4.0 (proposed)",
+        "note": "Original OEW module content, creator-approved 2026-12-11 and eligible for recommendation. External references are reference-only; external reuse is not approved."
+      },
+      "references": [
+        {
+          "licenseStatus": "unverified",
+          "publisher": "UC San Diego Digital Learning",
+          "role": "reference-only",
+          "title": "Course Design Resources",
+          "url": "https://digitallearning.ucsd.edu/instructors/resources/course-design.html"
+        }
+      ]
+    },
+    {
+      "kind": "micro-module",
+      "id": "micro-instructional-design-cast-udl-guidelines",
+      "resourceId": "instructional-design-cast-udl-guidelines",
+      "title": "Designing More Than One Door into a Language Task",
+      "domainId": "d12-differentiation-and-inclusion",
+      "competencyIds": [
+        "d12-differentiation-and-inclusion.inclusion",
+        "d12-differentiation-and-inclusion.differentiation"
+      ],
+      "estimatedMinutes": 35,
+      "status": "approved",
+      "approvalStatus": "approved",
+      "learningOutcomes": [
+        "Identify where a familiar language task unintentionally blocks participation.",
+        "Add an alternative participation route without lowering the learning goal.",
+        "Design a removable scaffold and decide when to withdraw it."
+      ],
+      "knowledgeNodeIds": [
+        "KN-UNIVERSAL-DESIGN",
+        "KN-ACCESSIBILITY",
+        "KN-LEARNER-VARIABILITY",
+        "KN-SCAFFOLDING"
+      ],
+      "presentationLevels": {
+        "entryLevel": "L2-conceptual-learning",
+        "serves": [
+          "L1-quick-understanding",
+          "L2-conceptual-learning",
+          "L3-professional-application"
+        ],
+        "academicInquiry": "L4 references are reference-only pointers; primary-literature inquiry is an extension, not an entry threshold.",
+        "note": "Quick understanding orients but cannot replace the full learning cycle of this course."
+      },
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/micro-modules.json",
+        "provenance": "Module content is original OEW wording, creator-approved 2026-12-11; proposed CC BY 4.0. Linked references are reference-only and retain their own licences."
+      },
+      "license": {
+        "status": "oew-original-approved",
+        "name": "CC BY 4.0 (proposed)",
+        "note": "Original OEW module content, creator-approved 2026-12-11 and eligible for recommendation. External references are reference-only; external reuse is not approved."
+      },
+      "references": [
+        {
+          "title": "CAST Universal Design for Learning Guidelines",
+          "publisher": "CAST",
+          "url": "https://udlguidelines.cast.org/",
+          "role": "reference-only",
+          "licenseStatus": "unverified; link for reference only, no text reproduced"
+        }
+      ]
+    },
+    {
+      "kind": "micro-module",
+      "id": "micro-classroom-interaction-asking-questions",
+      "resourceId": "classroom-interaction-asking-questions",
+      "title": "Questions That Give Thinking Room to Happen",
+      "domainId": "d07-language-teaching-methodology",
+      "competencyIds": [
+        "d07-language-teaching-methodology.questioning"
+      ],
+      "estimatedMinutes": 30,
+      "status": "approved",
+      "approvalStatus": "approved",
+      "learningOutcomes": [
+        "Distinguish display questions from questions that genuinely invite thinking.",
+        "Build deliberate wait time into questioning routines.",
+        "Use follow-up moves that extend rather than close learner answers."
+      ],
+      "knowledgeNodeIds": [
+        "KN-QUESTIONING",
+        "KN-PSYCHOLOGICAL-SAFETY",
+        "KN-COGNITIVE-LOAD"
+      ],
+      "presentationLevels": {
+        "entryLevel": "L2-conceptual-learning",
+        "serves": [
+          "L1-quick-understanding",
+          "L2-conceptual-learning",
+          "L3-professional-application"
+        ],
+        "academicInquiry": "L4 references are reference-only pointers; primary-literature inquiry is an extension, not an entry threshold.",
+        "note": "Quick understanding orients but cannot replace the full learning cycle of this course."
+      },
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/micro-modules.json",
+        "provenance": "Module content is original OEW wording, creator-approved 2026-12-11; proposed CC BY 4.0. Linked references are reference-only and retain their own licences."
+      },
+      "license": {
+        "status": "oew-original-approved",
+        "name": "CC BY 4.0 (proposed)",
+        "note": "Original OEW module content, creator-approved 2026-12-11 and eligible for recommendation. External references are reference-only; external reuse is not approved."
+      },
+      "references": [
+        {
+          "title": "Asking questions",
+          "publisher": "British Council TeachingEnglish",
+          "url": "https://www.teachingenglish.org.uk/comment/214707",
+          "role": "reference-only",
+          "licenseStatus": "unverified; link for reference only, no text reproduced"
+        }
+      ]
+    },
+    {
+      "kind": "micro-module",
+      "id": "micro-classroom-interaction-collaborative-classroom",
+      "resourceId": "classroom-interaction-collaborative-classroom",
+      "title": "Structuring Pair and Group Work So Everyone Speaks",
+      "domainId": "d11-classroom-management",
+      "competencyIds": [
+        "d11-classroom-management.participation-structures",
+        "d11-classroom-management.classroom-management"
+      ],
+      "estimatedMinutes": 30,
+      "status": "approved",
+      "approvalStatus": "approved",
+      "learningOutcomes": [
+        "Design pair tasks with roles that distribute speaking turns.",
+        "Provide language support that makes collaboration possible at learners' level.",
+        "Create a low-risk bridge from pair talk to whole-class sharing."
+      ],
+      "knowledgeNodeIds": [
+        "KN-PARTICIPATION-STRUCTURES",
+        "KN-PSYCHOLOGICAL-SAFETY",
+        "KN-TASK-BASED-LEARNING",
+        "KN-CLASSROOM-ROUTINES"
+      ],
+      "presentationLevels": {
+        "entryLevel": "L2-conceptual-learning",
+        "serves": [
+          "L1-quick-understanding",
+          "L2-conceptual-learning",
+          "L3-professional-application"
+        ],
+        "academicInquiry": "L4 references are reference-only pointers; primary-literature inquiry is an extension, not an entry threshold.",
+        "note": "Quick understanding orients but cannot replace the full learning cycle of this course."
+      },
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/micro-modules.json",
+        "provenance": "Module content is original OEW wording, creator-approved 2026-12-11; proposed CC BY 4.0. Linked references are reference-only and retain their own licences."
+      },
+      "license": {
+        "status": "oew-original-approved",
+        "name": "CC BY 4.0 (proposed)",
+        "note": "Original OEW module content, creator-approved 2026-12-11 and eligible for recommendation. External references are reference-only; external reuse is not approved."
+      },
+      "references": [
+        {
+          "title": "How can I make my classroom more collaborative?",
+          "publisher": "British Council TeachingEnglish",
+          "url": "https://www.teachingenglish.org.uk/community/magazine/how-can-i-make-my-classroom-more-collaborative",
+          "role": "reference-only",
+          "licenseStatus": "unverified; link for reference only, no text reproduced"
+        }
+      ]
+    },
+    {
+      "kind": "micro-module",
+      "id": "micro-assessment-evidence-cambridge-formative-assessment-kit",
+      "resourceId": "assessment-evidence-cambridge-formative-assessment-kit",
+      "title": "Small Evidence, Timely Decisions: Formative Assessment in Language Lessons",
+      "domainId": "d10-assessment-and-feedback",
+      "competencyIds": [
+        "d10-assessment-and-feedback.formative-assessment",
+        "d10-assessment-and-feedback.assessment-alignment"
+      ],
+      "estimatedMinutes": 35,
+      "status": "approved",
+      "approvalStatus": "approved",
+      "learningOutcomes": [
+        "Choose a low-burden formative check matched to a specific learning goal.",
+        "Decide in advance what result would change the next teaching move.",
+        "Interpret aggregate evidence without over-claiming what it proves."
+      ],
+      "knowledgeNodeIds": [
+        "KN-FORMATIVE-ASSESSMENT",
+        "KN-CHECKPOINTS",
+        "KN-VALIDITY",
+        "KN-EVIDENCE-QUALITY"
+      ],
+      "presentationLevels": {
+        "entryLevel": "L2-conceptual-learning",
+        "serves": [
+          "L1-quick-understanding",
+          "L2-conceptual-learning",
+          "L3-professional-application"
+        ],
+        "academicInquiry": "L4 references are reference-only pointers; primary-literature inquiry is an extension, not an entry threshold.",
+        "note": "Quick understanding orients but cannot replace the full learning cycle of this course."
+      },
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/micro-modules.json",
+        "provenance": "Module content is original OEW wording, creator-approved 2026-12-11; proposed CC BY 4.0. Linked references are reference-only and retain their own licences."
+      },
+      "license": {
+        "status": "oew-original-approved",
+        "name": "CC BY 4.0 (proposed)",
+        "note": "Original OEW module content, creator-approved 2026-12-11 and eligible for recommendation. External references are reference-only; external reuse is not approved."
+      },
+      "references": [
+        {
+          "title": "Formative assessment kit",
+          "publisher": "Cambridge University Press & Assessment",
+          "url": "https://www.cambridgeenglish.org/latinamerica/images/637019-end-of-year-celebration-and-formative-assessment-kit-2021.pdf",
+          "role": "reference-only",
+          "licenseStatus": "unverified; link for reference only, no text reproduced"
+        }
+      ]
+    },
+    {
+      "kind": "micro-module",
+      "id": "micro-assessment-evidence-feedback-that-works",
+      "resourceId": "assessment-evidence-feedback-that-works",
+      "title": "Feedback Learners Can Act On",
+      "domainId": "d10-assessment-and-feedback",
+      "competencyIds": [
+        "d10-assessment-and-feedback.feedback"
+      ],
+      "estimatedMinutes": 30,
+      "status": "approved",
+      "approvalStatus": "approved",
+      "learningOutcomes": [
+        "Turn vague evaluative comments into specific, actionable feedback.",
+        "Balance correction load so learners can prioritise.",
+        "Build in time and a task for learners to use the feedback."
+      ],
+      "knowledgeNodeIds": [
+        "KN-ACTIONABLE-FEEDBACK",
+        "KN-FORMATIVE-ASSESSMENT",
+        "KN-LEARNER-DIGNITY"
+      ],
+      "presentationLevels": {
+        "entryLevel": "L2-conceptual-learning",
+        "serves": [
+          "L1-quick-understanding",
+          "L2-conceptual-learning",
+          "L3-professional-application"
+        ],
+        "academicInquiry": "L4 references are reference-only pointers; primary-literature inquiry is an extension, not an entry threshold.",
+        "note": "Quick understanding orients but cannot replace the full learning cycle of this course."
+      },
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/micro-modules.json",
+        "provenance": "Module content is original OEW wording, creator-approved 2026-12-11; proposed CC BY 4.0. Linked references are reference-only and retain their own licences."
+      },
+      "license": {
+        "status": "oew-original-approved",
+        "name": "CC BY 4.0 (proposed)",
+        "note": "Original OEW module content, creator-approved 2026-12-11 and eligible for recommendation. External references are reference-only; external reuse is not approved."
+      },
+      "references": [
+        {
+          "title": "Feedback that works: Turning assessment into growth",
+          "publisher": "British Council TeachingEnglish",
+          "url": "https://www.teachingenglish.org.uk/sites/teacheng/files/media/documents/HANDOUT_WEBINAR_Zarina_Zhakhanova_August2026.pdf",
+          "role": "reference-only",
+          "licenseStatus": "unverified; link for reference only, no text reproduced"
+        }
+      ]
+    },
+    {
+      "kind": "micro-module",
+      "id": "micro-technology-ai-unesco-teacher-framework",
+      "resourceId": "technology-ai-unesco-teacher-framework",
+      "title": "Decide Before You Delegate: Auditing AI Output in the Language Classroom",
+      "domainId": "d14-digital-and-ai-pedagogy",
+      "competencyIds": [
+        "d14-digital-and-ai-pedagogy.ai-output-evaluation",
+        "d14-digital-and-ai-pedagogy.privacy-safety"
+      ],
+      "estimatedMinutes": 35,
+      "status": "approved",
+      "approvalStatus": "approved",
+      "learningOutcomes": [
+        "Audit one AI-generated language activity for factual and linguistic accuracy before classroom use.",
+        "Identify where an AI activity removes learner thinking, choice, or productive struggle, and restore that agency.",
+        "Apply a privacy check that keeps student identities, work, and school information out of prompts and tools.",
+        "Prepare a low-technology alternative that teaches the same objective if the tool is unavailable or inappropriate."
+      ],
+      "knowledgeNodeIds": [
+        "KN-AI-OUTPUT-AUDIT",
+        "KN-TEACHER-AGENCY",
+        "KN-MATERIALS-ADAPTATION"
+      ],
+      "presentationLevels": {
+        "entryLevel": "L2-conceptual-learning",
+        "serves": [
+          "L1-quick-understanding",
+          "L2-conceptual-learning",
+          "L3-professional-application"
+        ],
+        "academicInquiry": "L4 references are reference-only pointers; primary-literature inquiry is an extension, not an entry threshold.",
+        "note": "Quick understanding orients but cannot replace the full learning cycle of this course."
+      },
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/micro-modules.json",
+        "provenance": "Module content is original OEW wording, creator-approved 2026-12-11; proposed CC BY 4.0. Linked references are reference-only and retain their own licences."
+      },
+      "license": {
+        "status": "oew-original-approved",
+        "name": "CC BY 4.0 (proposed)",
+        "note": "Original OEW module content, creator-approved 2026-12-11 and eligible for recommendation. External references are reference-only; external reuse is not approved."
+      },
+      "references": [
+        {
+          "licenseStatus": "CC BY-SA 3.0 IGO (framework publication); no descriptors reproduced in this module",
+          "publisher": "UNESCO",
+          "role": "reference-only",
+          "title": "AI competency framework for teachers",
+          "url": "https://www.unesco.org/en/articles/ai-competency-framework-teachers"
+        }
+      ]
+    },
+    {
+      "kind": "micro-module",
+      "id": "micro-technology-ai-digcompedu-framework",
+      "resourceId": "technology-ai-digcompedu-framework",
+      "title": "Choose the Tool After the Purpose: A Digital Resource Decision Routine",
+      "domainId": "d14-digital-and-ai-pedagogy",
+      "competencyIds": [
+        "d14-digital-and-ai-pedagogy.digital-resources",
+        "d14-digital-and-ai-pedagogy.privacy-safety"
+      ],
+      "estimatedMinutes": 35,
+      "status": "approved",
+      "approvalStatus": "approved",
+      "learningOutcomes": [
+        "State the learning purpose of a digital resource in one observable sentence before evaluating its features.",
+        "Screen a resource for accessibility barriers, account and data requirements, and copyright status.",
+        "Compare a digital option with a non-digital option for the same objective and justify the choice.",
+        "Write a fallback plan so the objective survives a technology failure."
+      ],
+      "knowledgeNodeIds": [
+        "KN-MATERIALS-ADAPTATION",
+        "KN-ACCESSIBILITY",
+        "KN-TEACHER-AGENCY"
+      ],
+      "presentationLevels": {
+        "entryLevel": "L2-conceptual-learning",
+        "serves": [
+          "L1-quick-understanding",
+          "L2-conceptual-learning",
+          "L3-professional-application"
+        ],
+        "academicInquiry": "L4 references are reference-only pointers; primary-literature inquiry is an extension, not an entry threshold.",
+        "note": "Quick understanding orients but cannot replace the full learning cycle of this course."
+      },
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/micro-modules.json",
+        "provenance": "Module content is original OEW wording, creator-approved 2026-12-11; proposed CC BY 4.0. Linked references are reference-only and retain their own licences."
+      },
+      "license": {
+        "status": "oew-original-approved",
+        "name": "CC BY 4.0 (proposed)",
+        "note": "Original OEW module content, creator-approved 2026-12-11 and eligible for recommendation. External references are reference-only; external reuse is not approved."
+      },
+      "references": [
+        {
+          "licenseStatus": "unverified — linked for reference only; no descriptors reproduced in this module",
+          "publisher": "European Commission Joint Research Centre",
+          "role": "reference-only",
+          "title": "DigCompEdu framework",
+          "url": "https://joint-research-centre.ec.europa.eu/scientific-activities/key-competences-lifelong-learning/digcompedu/digcompedu-framework_en"
+        }
+      ]
+    },
+    {
+      "kind": "micro-module",
+      "id": "micro-ethics-reflection-taking-responsibility-pd",
+      "resourceId": "ethics-reflection-taking-responsibility-pd",
+      "title": "Own One Small Step: A Four-Week Professional Growth Plan",
+      "domainId": "d15-professional-development",
+      "competencyIds": [
+        "d15-professional-development.reflection",
+        "d15-professional-development.professional-growth"
+      ],
+      "estimatedMinutes": 40,
+      "status": "approved",
+      "approvalStatus": "approved",
+      "learningOutcomes": [
+        "Turn a vague development wish into one classroom problem stated with observable evidence.",
+        "Choose a single learning action small enough to complete inside a normal teaching week.",
+        "Schedule practice, evidence collection, and a review date before starting.",
+        "Judge progress by changed classroom evidence, not by hours consumed or materials collected."
+      ],
+      "knowledgeNodeIds": [
+        "KN-GROWTH-PLAN",
+        "KN-REFLECTIVE-CYCLE",
+        "KN-TEACHER-AGENCY",
+        "KN-SELF-EFFICACY"
+      ],
+      "presentationLevels": {
+        "entryLevel": "L2-conceptual-learning",
+        "serves": [
+          "L1-quick-understanding",
+          "L2-conceptual-learning",
+          "L3-professional-application"
+        ],
+        "academicInquiry": "L4 references are reference-only pointers; primary-literature inquiry is an extension, not an entry threshold.",
+        "note": "Quick understanding orients but cannot replace the full learning cycle of this course."
+      },
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/micro-modules.json",
+        "provenance": "Module content is original OEW wording, creator-approved 2026-12-11; proposed CC BY 4.0. Linked references are reference-only and retain their own licences."
+      },
+      "license": {
+        "status": "oew-original-approved",
+        "name": "CC BY 4.0 (proposed)",
+        "note": "Original OEW module content, creator-approved 2026-12-11 and eligible for recommendation. External references are reference-only; external reuse is not approved."
+      },
+      "references": [
+        {
+          "licenseStatus": "unverified — linked for reference only; no text or structure reproduced in this module",
+          "publisher": "British Council TeachingEnglish",
+          "role": "reference-only",
+          "title": "Taking responsibility for professional development",
+          "url": "https://www.teachingenglish.org.uk/sites/teacheng/files/J105_09_Taking_responsibility_professional%20development_web.pdf"
+        }
+      ]
+    },
+    {
+      "kind": "micro-module",
+      "id": "micro-ethics-reflection-classroom-action-research",
+      "resourceId": "ethics-reflection-classroom-action-research",
+      "title": "One Puzzle, One Lesson, One Decision: Micro-Inquiry for Language Teachers",
+      "domainId": "d15-professional-development",
+      "competencyIds": [
+        "d15-professional-development.teacher-inquiry",
+        "d15-professional-development.reflection"
+      ],
+      "estimatedMinutes": 30,
+      "status": "approved",
+      "approvalStatus": "approved",
+      "learningOutcomes": [
+        "Convert a teaching puzzle into an answerable question about your own classroom.",
+        "Choose one de-identified evidence source you can collect without disrupting teaching.",
+        "Change one variable in one lesson and compare evidence collected the same way before and after.",
+        "Close the cycle with an explicit keep, adjust, or stop decision and its limits."
+      ],
+      "knowledgeNodeIds": [
+        "KN-ACTION-RESEARCH",
+        "KN-EVIDENCE-QUALITY",
+        "KN-CORRELATION-CAUSATION",
+        "KN-REFLECTIVE-CYCLE"
+      ],
+      "presentationLevels": {
+        "entryLevel": "L2-conceptual-learning",
+        "serves": [
+          "L1-quick-understanding",
+          "L2-conceptual-learning",
+          "L3-professional-application"
+        ],
+        "academicInquiry": "L4 references are reference-only pointers; primary-literature inquiry is an extension, not an entry threshold.",
+        "note": "Quick understanding orients but cannot replace the full learning cycle of this course."
+      },
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/micro-modules.json",
+        "provenance": "Module content is original OEW wording, creator-approved 2026-12-11; proposed CC BY 4.0. Linked references are reference-only and retain their own licences."
+      },
+      "license": {
+        "status": "oew-original-approved",
+        "name": "CC BY 4.0 (proposed)",
+        "note": "Original OEW module content, creator-approved 2026-12-11 and eligible for recommendation. External references are reference-only; external reuse is not approved."
+      },
+      "references": [
+        {
+          "licenseStatus": "unverified — linked for reference only; no text or structure reproduced in this module",
+          "publisher": "British Council TeachingEnglish",
+          "role": "reference-only",
+          "title": "Classroom action research",
+          "url": "https://www.teachingenglish.org.uk/professional-development/teacher-educators/teaching-teachers/classroom-action-research"
+        }
+      ]
+    },
+    {
+      "kind": "learning-resource",
+      "id": "learner-context-mixed-ability-needs-analysis",
+      "title": "Teaching mixed ability classes 1",
+      "domainId": "d12-differentiation-and-inclusion",
+      "competencyIds": [
+        "d12-differentiation-and-inclusion.learner-variability",
+        "d12-differentiation-and-inclusion.differentiation"
+      ],
+      "estimatedMinutes": 30,
+      "costStatus": "free",
+      "approvalStatus": "pending-human-approval",
+      "practiceTask": "Draft five de-identified needs-analysis questions and identify one low-risk participation route for learners who rarely speak.",
+      "source": {
+        "publisher": "British Council TeachingEnglish",
+        "url": "https://www.teachingenglish.org.uk/professional-development/teachers/planning-lessons-and-courses/teaching-mixed-ability-classes-1",
+        "verifiedAt": "2026-12-11",
+        "verificationBasis": "Official TeachingEnglish page indexed with needs-analysis content; direct HEAD request timed out during verification."
+      },
+      "license": {
+        "status": "unverified",
+        "name": null,
+        "note": "Free to access does not imply reuse rights. Pending resources are discoverable for review only and must not be recommended until human approval and licence review."
+      }
+    },
+    {
+      "kind": "learning-resource",
+      "id": "learner-context-cambridge-learning-and-learner",
+      "title": "Learning and the learner",
+      "domainId": "d02-second-language-acquisition",
+      "competencyIds": [
+        "d02-second-language-acquisition.learner-development",
+        "d02-second-language-acquisition.input-interaction-output"
+      ],
+      "estimatedMinutes": 25,
+      "costStatus": "free",
+      "approvalStatus": "pending-human-approval",
+      "practiceTask": "Choose one language-learning concept and write how it changes the support offered to a silent learner.",
+      "source": {
+        "publisher": "Cambridge English",
+        "url": "https://www.cambridgeenglish.org/educators-organisations/professional-development/teaching-framework/learning/",
+        "verifiedAt": "2026-12-11",
+        "verificationBasis": "Official Cambridge English page returned HTTP 200 and describes language-learning concepts and learner awareness."
+      },
+      "license": {
+        "status": "unverified",
+        "name": null,
+        "note": "Free to access does not imply reuse rights. Pending resources are discoverable for review only and must not be recommended until human approval and licence review."
+      }
+    },
+    {
+      "kind": "learning-resource",
+      "id": "language-expertise-jazzing-up-grammar",
+      "title": "Jazzing up grammar",
+      "domainId": "d01-linguistic-knowledge",
+      "competencyIds": [
+        "d01-linguistic-knowledge.grammar",
+        "d01-linguistic-knowledge.discourse"
+      ],
+      "estimatedMinutes": 30,
+      "costStatus": "free",
+      "approvalStatus": "pending-human-approval",
+      "practiceTask": "For one grammar point, write its form, meaning, real use, likely learner error, and three level-appropriate examples.",
+      "source": {
+        "publisher": "British Council TeachingEnglish",
+        "url": "https://www.teachingenglish.org.uk/professional-development/teachers/planning-lessons-and-courses/jazzing-grammar",
+        "verifiedAt": "2026-12-11",
+        "verificationBasis": "Official TeachingEnglish article indexed with grammar-teaching content; direct HEAD request timed out during verification."
+      },
+      "license": {
+        "status": "unverified",
+        "name": null,
+        "note": "Free to access does not imply reuse rights. Pending resources are discoverable for review only and must not be recommended until human approval and licence review."
+      }
+    },
+    {
+      "kind": "learning-resource",
+      "id": "language-expertise-phonemic-chart-activities",
+      "title": "Core pronunciation activities using the phonemic chart",
+      "domainId": "d08-language-skills-pedagogy",
+      "competencyIds": [
+        "d08-language-skills-pedagogy.pronunciation-pedagogy"
+      ],
+      "estimatedMinutes": 30,
+      "costStatus": "free",
+      "approvalStatus": "pending-human-approval",
+      "practiceTask": "Select one sound contrast learners confuse and plan a five-minute listening-and-production check.",
+      "source": {
+        "publisher": "British Council TeachingEnglish",
+        "url": "https://www.teachingenglish.org.uk/comment/212872",
+        "verifiedAt": "2026-12-11",
+        "verificationBasis": "Official TeachingEnglish article indexed with phonemic-chart pronunciation activities; direct HEAD request timed out during verification."
+      },
+      "license": {
+        "status": "unverified",
+        "name": null,
+        "note": "Free to access does not imply reuse rights. Pending resources are discoverable for review only and must not be recommended until human approval and licence review."
+      }
+    },
+    {
+      "kind": "learning-resource",
+      "id": "instructional-design-ucsd-course-design",
+      "title": "Course Design Resources",
+      "domainId": "d05-curriculum-design",
+      "competencyIds": [
+        "d05-curriculum-design.backward-design",
+        "d05-curriculum-design.curriculum-alignment"
+      ],
+      "estimatedMinutes": 35,
+      "costStatus": "free",
+      "approvalStatus": "pending-human-approval",
+      "practiceTask": "Rewrite one lesson as desired result, acceptable evidence, then learning activities; remove any activity that does not serve the evidence.",
+      "source": {
+        "publisher": "UC San Diego Digital Learning",
+        "url": "https://digitallearning.ucsd.edu/instructors/resources/course-design.html",
+        "verifiedAt": "2026-12-11",
+        "verificationBasis": "University page returned HTTP 200 and is indexed with the three backward-design stages and alignment guidance."
+      },
+      "license": {
+        "status": "unverified",
+        "name": null,
+        "note": "Free to access does not imply reuse rights. Pending resources are discoverable for review only and must not be recommended until human approval and licence review."
+      }
+    },
+    {
+      "kind": "learning-resource",
+      "id": "instructional-design-cast-udl-guidelines",
+      "title": "CAST Universal Design for Learning Guidelines",
+      "domainId": "d12-differentiation-and-inclusion",
+      "competencyIds": [
+        "d12-differentiation-and-inclusion.inclusion",
+        "d12-differentiation-and-inclusion.differentiation"
+      ],
+      "estimatedMinutes": 35,
+      "costStatus": "free",
+      "approvalStatus": "pending-human-approval",
+      "practiceTask": "Add one alternative way to participate and one scaffold that can be gradually removed from an existing speaking task.",
+      "source": {
+        "publisher": "CAST",
+        "url": "https://udlguidelines.cast.org/",
+        "verifiedAt": "2026-12-11",
+        "verificationBasis": "Official CAST UDL Guidelines site returned HTTP 200."
+      },
+      "license": {
+        "status": "unverified",
+        "name": null,
+        "note": "Free to access does not imply reuse rights. Pending resources are discoverable for review only and must not be recommended until human approval and licence review."
+      }
+    },
+    {
+      "kind": "learning-resource",
+      "id": "classroom-interaction-asking-questions",
+      "title": "Asking questions",
+      "domainId": "d07-language-teaching-methodology",
+      "competencyIds": [
+        "d07-language-teaching-methodology.questioning"
+      ],
+      "estimatedMinutes": 30,
+      "costStatus": "free",
+      "approvalStatus": "pending-human-approval",
+      "practiceTask": "Script three open questions and mark a deliberate five-second wait after each before nomination.",
+      "source": {
+        "publisher": "British Council TeachingEnglish",
+        "url": "https://www.teachingenglish.org.uk/comment/214707",
+        "verifiedAt": "2026-12-11",
+        "verificationBasis": "Official TeachingEnglish article indexed with questioning and wait-time guidance; direct HEAD request timed out during verification."
+      },
+      "license": {
+        "status": "unverified",
+        "name": null,
+        "note": "Free to access does not imply reuse rights. Pending resources are discoverable for review only and must not be recommended until human approval and licence review."
+      }
+    },
+    {
+      "kind": "learning-resource",
+      "id": "classroom-interaction-collaborative-classroom",
+      "title": "How can I make my classroom more collaborative?",
+      "domainId": "d11-classroom-management",
+      "competencyIds": [
+        "d11-classroom-management.participation-structures",
+        "d11-classroom-management.classroom-management"
+      ],
+      "estimatedMinutes": 30,
+      "costStatus": "free",
+      "approvalStatus": "pending-human-approval",
+      "practiceTask": "Design a pair task with assigned roles, sentence starters, and a low-risk route into whole-class sharing.",
+      "source": {
+        "publisher": "British Council TeachingEnglish",
+        "url": "https://www.teachingenglish.org.uk/community/magazine/how-can-i-make-my-classroom-more-collaborative",
+        "verifiedAt": "2026-12-11",
+        "verificationBasis": "Official TeachingEnglish article indexed with collaborative group-work guidance; direct HEAD request timed out during verification."
+      },
+      "license": {
+        "status": "unverified",
+        "name": null,
+        "note": "Free to access does not imply reuse rights. Pending resources are discoverable for review only and must not be recommended until human approval and licence review."
+      }
+    },
+    {
+      "kind": "learning-resource",
+      "id": "assessment-evidence-cambridge-formative-assessment-kit",
+      "title": "Formative assessment kit",
+      "domainId": "d10-assessment-and-feedback",
+      "competencyIds": [
+        "d10-assessment-and-feedback.formative-assessment",
+        "d10-assessment-and-feedback.assessment-alignment"
+      ],
+      "estimatedMinutes": 35,
+      "costStatus": "free",
+      "approvalStatus": "pending-human-approval",
+      "practiceTask": "Choose one low-burden formative tool and define what result would change the next lesson.",
+      "source": {
+        "publisher": "Cambridge University Press & Assessment",
+        "url": "https://www.cambridgeenglish.org/latinamerica/images/637019-end-of-year-celebration-and-formative-assessment-kit-2021.pdf",
+        "verifiedAt": "2026-12-11",
+        "verificationBasis": "Official Cambridge PDF returned HTTP 200 and contains practical formative-assessment tools."
+      },
+      "license": {
+        "status": "unverified",
+        "name": null,
+        "note": "Free to access does not imply reuse rights. Pending resources are discoverable for review only and must not be recommended until human approval and licence review."
+      }
+    },
+    {
+      "kind": "learning-resource",
+      "id": "assessment-evidence-feedback-that-works",
+      "title": "Feedback that works: Turning assessment into growth",
+      "domainId": "d10-assessment-and-feedback",
+      "competencyIds": [
+        "d10-assessment-and-feedback.feedback"
+      ],
+      "estimatedMinutes": 30,
+      "costStatus": "free",
+      "approvalStatus": "pending-human-approval",
+      "practiceTask": "Rewrite three vague comments as specific, actionable feedback with a clear next step.",
+      "source": {
+        "publisher": "British Council TeachingEnglish",
+        "url": "https://www.teachingenglish.org.uk/sites/teacheng/files/media/documents/HANDOUT_WEBINAR_Zarina_Zhakhanova_August2026.pdf",
+        "verifiedAt": "2026-12-11",
+        "verificationBasis": "Official TeachingEnglish webinar handout indexed with effective-feedback criteria; direct HEAD request timed out during verification."
+      },
+      "license": {
+        "status": "unverified",
+        "name": null,
+        "note": "Free to access does not imply reuse rights. Pending resources are discoverable for review only and must not be recommended until human approval and licence review."
+      }
+    },
+    {
+      "kind": "learning-resource",
+      "id": "technology-ai-unesco-teacher-framework",
+      "title": "AI competency framework for teachers",
+      "domainId": "d14-digital-and-ai-pedagogy",
+      "competencyIds": [
+        "d14-digital-and-ai-pedagogy.ai-output-evaluation",
+        "d14-digital-and-ai-pedagogy.privacy-safety"
+      ],
+      "estimatedMinutes": 35,
+      "costStatus": "free",
+      "approvalStatus": "pending-human-approval",
+      "practiceTask": "Audit one AI-generated activity for accuracy, learner agency, privacy, bias, and a low-technology alternative.",
+      "source": {
+        "publisher": "UNESCO",
+        "url": "https://www.unesco.org/en/articles/ai-competency-framework-teachers",
+        "verifiedAt": "2026-12-11",
+        "verificationBasis": "Official UNESCO page indexed with the teacher AI competency framework; direct HEAD request was closed by the remote server."
+      },
+      "license": {
+        "status": "unverified",
+        "name": null,
+        "note": "Free to access does not imply reuse rights. Pending resources are discoverable for review only and must not be recommended until human approval and licence review."
+      }
+    },
+    {
+      "kind": "learning-resource",
+      "id": "technology-ai-digcompedu-framework",
+      "title": "DigCompEdu framework",
+      "domainId": "d14-digital-and-ai-pedagogy",
+      "competencyIds": [
+        "d14-digital-and-ai-pedagogy.digital-resources",
+        "d14-digital-and-ai-pedagogy.privacy-safety"
+      ],
+      "estimatedMinutes": 35,
+      "costStatus": "free",
+      "approvalStatus": "pending-human-approval",
+      "practiceTask": "Select one digital resource and record its learning purpose, accessibility barriers, copyright status, and fallback if technology fails.",
+      "source": {
+        "publisher": "European Commission Joint Research Centre",
+        "url": "https://joint-research-centre.ec.europa.eu/scientific-activities/key-competences-lifelong-learning/digcompedu/digcompedu-framework_en",
+        "verifiedAt": "2026-12-11",
+        "verificationBasis": "Official European Commission JRC page indexed with DigCompEdu areas; direct HEAD request returned HTTP 429."
+      },
+      "license": {
+        "status": "unverified",
+        "name": null,
+        "note": "Free to access does not imply reuse rights. Pending resources are discoverable for review only and must not be recommended until human approval and licence review."
+      }
+    },
+    {
+      "kind": "learning-resource",
+      "id": "ethics-reflection-taking-responsibility-pd",
+      "title": "Taking responsibility for professional development",
+      "domainId": "d15-professional-development",
+      "competencyIds": [
+        "d15-professional-development.reflection",
+        "d15-professional-development.professional-growth"
+      ],
+      "estimatedMinutes": 40,
+      "costStatus": "free",
+      "approvalStatus": "pending-human-approval",
+      "practiceTask": "Write a one-page development plan linking one classroom problem, evidence, learning action, and review date.",
+      "source": {
+        "publisher": "British Council TeachingEnglish",
+        "url": "https://www.teachingenglish.org.uk/sites/teacheng/files/J105_09_Taking_responsibility_professional%20development_web.pdf",
+        "verifiedAt": "2026-12-11",
+        "verificationBasis": "Official TeachingEnglish PDF indexed with reflective practice and teacher-research guidance; direct HEAD request timed out during verification."
+      },
+      "license": {
+        "status": "unverified",
+        "name": null,
+        "note": "Free to access does not imply reuse rights. Pending resources are discoverable for review only and must not be recommended until human approval and licence review."
+      }
+    },
+    {
+      "kind": "learning-resource",
+      "id": "ethics-reflection-classroom-action-research",
+      "title": "Classroom action research",
+      "domainId": "d15-professional-development",
+      "competencyIds": [
+        "d15-professional-development.teacher-inquiry",
+        "d15-professional-development.reflection"
+      ],
+      "estimatedMinutes": 30,
+      "costStatus": "free",
+      "approvalStatus": "pending-human-approval",
+      "practiceTask": "Turn one teaching puzzle into a question, one de-identified evidence source, and a keep-adjust-stop review.",
+      "source": {
+        "publisher": "British Council TeachingEnglish",
+        "url": "https://www.teachingenglish.org.uk/professional-development/teacher-educators/teaching-teachers/classroom-action-research",
+        "verifiedAt": "2026-12-11",
+        "verificationBasis": "Official TeachingEnglish article indexed with classroom action-research steps; direct HEAD request timed out during verification."
+      },
+      "license": {
+        "status": "unverified",
+        "name": null,
+        "note": "Free to access does not imply reuse rights. Pending resources are discoverable for review only and must not be recommended until human approval and licence review."
+      }
+    },
+    {
+      "kind": "demo-growth-cycle",
+      "id": "oew-guided-demo",
+      "title": "Example case: grammar selected-response success vs free-writing use",
+      "dataStatus": "Example case with illustrative aggregate data — not measured results and not current student data.",
+      "source": {
+        "publisher": "Open Educator Web",
+        "url": "https://open-educator-web.pages.dev/demo-growth-cycle.json",
+        "provenance": "Example case with illustrative aggregate data; not real student data."
+      },
+      "license": {
+        "status": "oew-original",
+        "name": "CC BY 4.0",
+        "note": "Example case only."
+      }
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "id": "oew-reference-implementation-backward-design",
+  "schemaVersion": "1.0.0",
+  "version": "0.1.0",
+  "status": "prototype-approved",
+  "titleZh": "Backward Design 參考實作",
+  "titleEn": "Backward Design Reference Implementation",
+  "role": "reference-implementation",
+  "doctrine": {
+    "statementZh": "Backward Design 不只是一門課，而是驗證整套平台教育架構是否可行的原型（Reference Implementation）。",
+    "scalingRuleZh": "只有當這門課的知識架構、學習流程、教學設計及支援工具都能有效運作，才將相同架構擴展到其他課程；避免在教育設計尚未成熟之前大量製作 21 門學科教材。",
+    "antiPatternZh": "先量產 21 學科教材、再回頭補教學設計與支援工具。"
+  },
+  "course": {
+    "courseId": "MOD-C01",
+    "title": "Backward Design for Language Teachers",
+    "disciplineId": "DISC-09",
+    "disciplineZh": "課程設計",
+    "knowledgeAreaZh": "課程與教學",
+    "hierarchy": {
+      "L1": "課程與教學",
+      "L2": "DISC-09 課程設計",
+      "L3": "課程設計理論與架構",
+      "L4": "MOD-C01 Backward Design",
+      "L5": [
+        "UbD Stage 1",
+        "UbD Stage 2",
+        "UbD Stage 3"
+      ],
+      "L6": [
+        "Transfer Goals",
+        "Essential Questions",
+        "Understanding"
+      ]
+    },
+    "competencyDomainCodes": [
+      "D05",
+      "D06",
+      "D10"
+    ],
+    "finalCompetencyZh": "能夠獨立運用逆向課程設計，完成一套具備學習目標、評量證據及學習計畫一致性的課程，並說明設計決策。",
+    "finalCompetencyEn": "Independently apply backward design to produce a unit whose goals, assessment evidence, and learning plan are aligned, and explain the design decisions.",
+    "estimatedMinutes": 40,
+    "approvalStatus": "approved",
+    "access": "public-static-json",
+    "approvedAt": "2026-12-11",
+    "approvedBy": "creator"
+  },
+  "journey": [
+    {
+      "stage": 1,
+      "id": "entry-diagnosis",
+      "titleZh": "起點診斷",
+      "titleEn": "Entry Diagnosis",
+      "teacherBehaviorZh": "分析既有教案及課程設計觀念，辨識活動導向或內容覆蓋導向的預設。",
+      "evidenceZh": "一份既有教案的自我分析（目標—證據—活動對齊檢查）。",
+      "supportIds": [
+        "ai-tutor",
+        "rubrics"
+      ],
+      "currentAssets": [
+        "backward-design-module.json: diagnosticEntry, priorKnowledgeCheck"
+      ],
+      "status": "partial",
+      "gapZh": "診斷入口已寫入模組欄位，但尚無教案上傳／分析工具與診斷結果保存。"
+    },
+    {
+      "stage": 2,
+      "id": "theory-foundation",
+      "titleZh": "建立理論基礎",
+      "titleEn": "Theory Foundation",
+      "teacherBehaviorZh": "研讀核心文獻、知識地圖與概念解說，建立逆向設計概念架構。",
+      "evidenceZh": "能以自己的話解釋 Transfer Goals、Essential Questions、Understanding 的區別與關係。",
+      "supportIds": [
+        "core-literature-library",
+        "ai-tutor",
+        "exportable-notes"
+      ],
+      "currentAssets": [
+        "backward-design-module.json: theory, keyConcepts, essentialQuestions, enduringUnderstandings, furtherReading(3)",
+        "knowledge-graph.json: 63 nodes incl. transfer/alignment nodes",
+        "docs/modules/backward-design-for-language-teachers.md"
+      ],
+      "status": "partial",
+      "gapZh": "核心文獻庫僅 3 項 further reading 且授權未確認；知識節點內容待創作者審查。"
+    },
+    {
+      "stage": 3,
+      "id": "case-analysis",
+      "titleZh": "案例分析",
+      "titleEn": "Case Analysis",
+      "teacherBehaviorZh": "比較活動導向設計與逆向課程設計，判斷對齊品質。",
+      "evidenceZh": "案例比較分析，指出兩種設計在目標、證據、活動上的差異。",
+      "supportIds": [
+        "case-example-library",
+        "rubrics",
+        "ai-tutor"
+      ],
+      "currentAssets": [
+        "backward-design-module.json: teachingCase, workedExample"
+      ],
+      "status": "partial",
+      "gapZh": "僅單一教學案例與 worked example；尚無活動導向 vs 逆向設計的對照案例庫。"
+    },
+    {
+      "stage": 4,
+      "id": "staged-practice",
+      "titleZh": "分階段實作",
+      "titleEn": "Staged Practice (UbD Stage 1/2/3)",
+      "teacherBehaviorZh": "依序完成 UbD Stage 1、Stage 2、Stage 3 的引導式實作。",
+      "evidenceZh": "三階段產出：Desired Results、Assessment Evidence、Learning Plan 草稿。",
+      "supportIds": [
+        "ubd-design-tool",
+        "ai-tutor",
+        "rubrics"
+      ],
+      "currentAssets": [
+        "backward-design-module.json: stage1DesiredResults, guidedPractice, independentPractice, retrievalPractice",
+        "guided-demo workspace practice task + feedback rubric"
+      ],
+      "status": "partial",
+      "gapZh": "實作以文字任務呈現；尚無 UbD 設計工具（結構化表單、對齊檢查、草稿保存）。"
+    },
+    {
+      "stage": 5,
+      "id": "integrated-design",
+      "titleZh": "整合設計",
+      "titleEn": "Integrated Design",
+      "teacherBehaviorZh": "完成完整單元，檢查建構性對齊（constructive alignment）。",
+      "evidenceZh": "完整單元設計 + 對齊自我檢查表。",
+      "supportIds": [
+        "ubd-design-tool",
+        "rubrics",
+        "peer-lesson-plan-review"
+      ],
+      "currentAssets": [
+        "backward-design-module.json: authenticTeachingTask, assessmentRubric(4 dimensions)",
+        "assessment/decision-rubric.md"
+      ],
+      "status": "partial",
+      "gapZh": "有 authentic task 與四維 rubric，但無對齊檢查工具與同儕互評流程。"
+    },
+    {
+      "stage": 6,
+      "id": "independent-transfer",
+      "titleZh": "獨立遷移任務",
+      "titleEn": "Independent Transfer Task",
+      "teacherBehaviorZh": "使用陌生教學主題，在無 AI 代作的情況下完成設計。",
+      "evidenceZh": "陌生主題的完整設計與設計決策說明；AI 使用揭露。",
+      "supportIds": [
+        "rubrics",
+        "portfolio"
+      ],
+      "currentAssets": [
+        "backward-design-module.json: transferTask",
+        "assessment/case-a.md, case-b.md (parallel transfer cases)"
+      ],
+      "status": "partial",
+      "gapZh": "遷移任務已定義，但無提交、AI 代作揭露與人工／同儕驗收流程；AI 高分不等於能力證明。"
+    },
+    {
+      "stage": 7,
+      "id": "teaching-practice-reflection",
+      "titleZh": "教學實踐與反思",
+      "titleEn": "Teaching Practice and Reflection",
+      "teacherBehaviorZh": "實際教學，蒐集學生學習證據、修正設計並保存成果。",
+      "evidenceZh": "去識別化學生學習證據、修訂紀錄、反思與下一輪改善計畫。",
+      "supportIds": [
+        "portfolio",
+        "exportable-notes",
+        "peer-lesson-plan-review"
+      ],
+      "currentAssets": [
+        "backward-design-module.json: reflectionQuestions, improvementPlan, shareExit",
+        "persistence.js: local save + Markdown/JSON export"
+      ],
+      "status": "partial",
+      "gapZh": "反思與匯出已具備雛形；專業歷程檔案僅本機成長循環，尚無課程成果檔案與分享機制。"
+    }
+  ],
+  "supports": [
+    {
+      "id": "core-literature-library",
+      "titleZh": "核心文獻庫",
+      "status": "partial",
+      "currentAsset": "furtherReading 3 項（reference-only，授權待確認）",
+      "gapZh": "文獻分級（Quick→Academic Inquiry）與授權查核未完成。"
+    },
+    {
+      "id": "ai-tutor",
+      "titleZh": "AI 個人導師",
+      "status": "partial",
+      "currentAsset": "growth_companion 等 4 agents + BYOK；peer viewpoint",
+      "gapZh": "蘇格拉底式提問流程未專門設計；真實 BYOK provider 未驗證。"
+    },
+    {
+      "id": "ubd-design-tool",
+      "titleZh": "UbD 設計工具",
+      "status": "planned",
+      "currentAsset": "無（僅文字任務與 rubric）",
+      "gapZh": "需結構化 Stage1/2/3 表單、對齊檢查、草稿保存與匯出。"
+    },
+    {
+      "id": "case-example-library",
+      "titleZh": "案例與示範庫",
+      "status": "partial",
+      "currentAsset": "teachingCase + workedExample 各一",
+      "gapZh": "缺對照案例與多層次範例。"
+    },
+    {
+      "id": "rubrics",
+      "titleZh": "評量規準",
+      "status": "implemented",
+      "currentAsset": "四維 rubric（Outcome clarity/Evidence alignment/Activity design/Reflection quality）+ decision-rubric",
+      "gapZh": "形成性用途已明示；人工評分校準未做。"
+    },
+    {
+      "id": "peer-lesson-plan-review",
+      "titleZh": "同儕教案互評",
+      "status": "planned",
+      "currentAsset": "peer agent 觀點（非真人互評）",
+      "gapZh": "真人同儕互評流程、同意與去識別化規範未建。"
+    },
+    {
+      "id": "portfolio",
+      "titleZh": "專業歷程檔案",
+      "status": "partial",
+      "currentAsset": "本機成長循環保存",
+      "gapZh": "課程成果、證據與版本歷程未整合。"
+    },
+    {
+      "id": "exportable-notes",
+      "titleZh": "可匯出學習筆記",
+      "status": "partial",
+      "currentAsset": "成長循環 Markdown/JSON 匯出",
+      "gapZh": "課程筆記匯出與 Obsidian 相容格式未做；CSV 未支援。"
+    }
+  ],
+  "validationGates": [
+    {
+      "id": "G-REF-1",
+      "titleZh": "知識架構可運作",
+      "criterionZh": "L1–L6 分支完整，知識節點可被課程引用且跨學科重用。",
+      "status": "partial",
+      "evidence": "core-disciplines.json + knowledge-graph.json（63 節點/57 邊）；節點內容待審查。"
+    },
+    {
+      "id": "G-REF-2",
+      "titleZh": "學習流程可走完",
+      "criterionZh": "教師能無 AI、無帳號走完七階段旅程並產出證據。",
+      "status": "not-met",
+      "evidence": "旅程階段已定義於模組欄位；UbD 工具與提交流程未建，尚未真人走查。"
+    },
+    {
+      "id": "G-REF-3",
+      "titleZh": "教學設計符合 System 03 標準",
+      "criterionZh": "逆向設計三階段、16 單元元件、四層呈現皆有對應。",
+      "status": "partial",
+      "evidence": "instructional-system.json 稽核：pilot 最接近標準，缺口修補中。"
+    },
+    {
+      "id": "G-REF-4",
+      "titleZh": "支援工具可用",
+      "criterionZh": "八項學習支援至少核心四項（文獻、AI 導師、設計工具、rubric）可用。",
+      "status": "not-met",
+      "evidence": "rubric 已實作；UbD 設計工具 planned；文獻庫與 AI 導師 partial。"
+    },
+    {
+      "id": "G-REF-5",
+      "titleZh": "教師驗證",
+      "criterionZh": "至少 3 位語言教師完成課程並產出獨立遷移證據，1 位完成 BYOK 流程。",
+      "status": "not-met",
+      "evidence": "教師 pilot 未執行（Issue #10）。"
+    },
+    {
+      "id": "G-REF-6",
+      "titleZh": "開放性檢查",
+      "criterionZh": "公開閱讀、無帳號、匯出、無 AI 可完成、授權標示通過 product-architecture.json openness checklist。",
+      "status": "partial",
+      "evidence": "公開靜態站與 Markdown/JSON 匯出已具備；CSV、Obsidian、治理機制未完成。"
+    },
+    {
+      "id": "G-REF-7",
+      "titleZh": "創作者核准",
+      "criterionZh": "pilot module 與微模組經創作者核准後才正式推薦與擴展。",
+      "status": "not-met",
+      "evidence": "approvalStatus 仍為 pending-human-approval。"
+    }
+  ],
+  "scalingDecision": {
+    "ruleZh": "G-REF-1 至 G-REF-7 全部 met 之前，不大量製作其餘 15 學科教材；僅維護骨架、圖譜與既有微模組。",
+    "currentDecision": "hold-scaling",
+    "nextStepsZh": [
+      "創作者核准 pilot 與 14 微模組",
+      "建 UbD 設計工具最小版（表單+對齊檢查+匯出）",
+      "3 位教師 pilot 走完七階段",
+      "補核心文獻授權與分級",
+      "再評估擴展至第二門課（建議 DISC-06 或 DISC-12）"
+    ]
+  },
+  "approvedAt": "2026-12-11",
+  "approvedBy": "creator"
+}

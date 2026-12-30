@@ -1,0 +1,375 @@
+{
+  "id": "oew-product-architecture",
+  "schemaVersion": "1.0.0",
+  "version": "0.1.0",
+  "status": "architecture-defined-implementation-partial",
+  "titleZh": "產品資訊架構與開放性規格",
+  "titleEn": "Product Information Architecture and Openness Specification",
+  "doctrine": {
+    "statementZh": "八個功能區域不是八個獨立產品，而是共享同一套知識、能力、資源與學習證據資料模型；AI Learning Support 是橫跨所有區域的支援層，不是核心產品本身。",
+    "aiRoleZh": "AI 是貫穿學習歷程的支援層（Researcher/Tutor/Coach/Teaching Coach/Practice Partner/Assessor/Knowledge Assistant）；AI 高分不等於專業能力證明，實務能力需真實教學證據與同儕/專業資格者評估；目標是教師能力提升後對 AI 依賴逐步降低。",
+    "retentionZh": "平台因為持續提供價值而留住使用者，而不是因為使用者無法帶走資料。教師離開後仍保有學習筆記、教案、教材與專業歷程。"
+  },
+  "sharedDataModel": {
+    "principleZh": "Competency Framework 為系統核心；知識、能力、資源、證據四類實體被八區共用引用，不重複建置。",
+    "entities": [
+      {
+        "id": "knowledge-node",
+        "titleZh": "知識節點",
+        "source": "knowledge-graph.json",
+        "usedBy": [
+          "academy",
+          "knowledge",
+          "library",
+          "pathways",
+          "studio"
+        ]
+      },
+      {
+        "id": "discipline",
+        "titleZh": "核心學科 L2",
+        "source": "core-disciplines.json",
+        "usedBy": [
+          "academy",
+          "knowledge",
+          "pathways"
+        ]
+      },
+      {
+        "id": "competency",
+        "titleZh": "專業能力 D01–D15",
+        "source": "competency-framework.json",
+        "usedBy": [
+          "academy",
+          "pathways",
+          "studio",
+          "assessment",
+          "portfolio"
+        ]
+      },
+      {
+        "id": "course",
+        "titleZh": "課程 L4",
+        "source": "micro-modules.json / backward-design-module.json",
+        "usedBy": [
+          "academy",
+          "pathways",
+          "assessment"
+        ]
+      },
+      {
+        "id": "resource",
+        "titleZh": "開放資源",
+        "source": "resources.json / peer catalog",
+        "usedBy": [
+          "library",
+          "academy",
+          "pathways"
+        ]
+      },
+      {
+        "id": "evidence",
+        "titleZh": "學習證據",
+        "source": "growth cycle / assessment cases",
+        "usedBy": [
+          "assessment",
+          "portfolio",
+          "community"
+        ]
+      },
+      {
+        "id": "growth-cycle",
+        "titleZh": "成長循環",
+        "source": "persistence.js local storage",
+        "usedBy": [
+          "pathways",
+          "assessment",
+          "portfolio"
+        ]
+      },
+      {
+        "id": "portfolio-artifact",
+        "titleZh": "歷程檔案成果",
+        "source": "planned (export Markdown/JSON)",
+        "usedBy": [
+          "portfolio",
+          "community",
+          "assessment"
+        ]
+      }
+    ]
+  },
+  "areas": [
+    {
+      "id": "academy",
+      "titleEn": "Academy",
+      "titleZh": "專業課程",
+      "scopeZh": "21 門核心學科與專業分流",
+      "status": "partial",
+      "currentAssets": [
+        "core-disciplines.json（21 學科）",
+        "curriculum-map.json",
+        "micro-modules.json（14 微模組）",
+        "backward-design-module.json"
+      ],
+      "gapZh": "網站僅單頁區塊；無學科課程頁、專業分流路徑；14 微模組與 pilot 待核准；DISC-01/04 無模組。"
+    },
+    {
+      "id": "knowledge",
+      "titleEn": "Knowledge",
+      "titleZh": "知識圖譜",
+      "scopeZh": "概念、理論、方法與關聯",
+      "status": "partial",
+      "currentAssets": [
+        "knowledge-graph.json（48 節點/42 邊）",
+        "knowledge-graph-ui.js 搜尋/篩選/詳情",
+        "get_knowledge_graph site action"
+      ],
+      "gapZh": "節點內容 draft 待審查；L3/L5 除範例分支外未逐學科建置。"
+    },
+    {
+      "id": "library",
+      "titleEn": "Library",
+      "titleZh": "開放資源庫",
+      "scopeZh": "文獻、書籍、課程與教材",
+      "status": "partial",
+      "currentAssets": [
+        "resources.json（14 候選資源，reference-only）",
+        "peer/public-catalog.json",
+        "micro-modules references"
+      ],
+      "gapZh": "14 資源全 pending-human-approval；D03/D04/D06/D09/D13 無候選；授權多未確認；無文獻分級庫。"
+    },
+    {
+      "id": "pathways",
+      "titleEn": "Pathways",
+      "titleZh": "學習路徑",
+      "scopeZh": "完整研修與個人化學習",
+      "status": "partial",
+      "currentAssets": [
+        "learning-system.json（六模式+八階段循環）",
+        "curriculum-map p0Path",
+        "knowledge-graph pathway hook（能力→節點→課程）"
+      ],
+      "gapZh": "路徑生成未接 UI；核准門檻使正式推薦目前不可用；模式選擇介面未建。"
+    },
+    {
+      "id": "studio",
+      "titleEn": "Studio",
+      "titleZh": "教學工作室",
+      "scopeZh": "課程、教材、教案與評量",
+      "status": "partial",
+      "currentAssets": [
+        "guided-demo workspace（診斷/實踐/反思）",
+        "learning-support-system: teaching-design-studio partial"
+      ],
+      "gapZh": "UbD 設計工具、教案/教材編輯與對齊檢查未建。"
+    },
+    {
+      "id": "assessment",
+      "titleEn": "Assessment",
+      "titleZh": "能力評量",
+      "scopeZh": "診斷、實作與精熟驗收",
+      "status": "partial",
+      "currentAssets": [
+        "assessment/（Case A/B、decision-rubric、DQG/ITG）",
+        "diagnosis-validation.js",
+        "短板/進步視圖"
+      ],
+      "gapZh": "人工評分校準、精熟驗收流程未建；AI 評分僅初步評估。"
+    },
+    {
+      "id": "portfolio",
+      "titleEn": "Portfolio",
+      "titleZh": "專業歷程",
+      "scopeZh": "個人學習與教學證據",
+      "status": "partial",
+      "currentAssets": [
+        "persistence.js 本機保存",
+        "Markdown/JSON 匯出",
+        "delete-all"
+      ],
+      "gapZh": "僅成長循環；課程成果/教案/證據檔案與版本歷程未整合；CSV 未支援。"
+    },
+    {
+      "id": "community",
+      "titleEn": "Community",
+      "titleZh": "專業社群",
+      "scopeZh": "協作、研究與知識共享",
+      "status": "partial",
+      "currentAssets": [
+        "Open Stack（open-stack.pages.dev）圖書館員教材檢索",
+        "peer-consent 逐次同意"
+      ],
+      "gapZh": "真人社群、同儕互評、共同備課未建；peer 為 agent 觀點非真人社群。"
+    }
+  ],
+  "aiLearningSupportLayer": {
+    "id": "ai-learning-support",
+    "titleZh": "AI 學習支援層",
+    "crossCutting": true,
+    "roles": [
+      {
+        "id": "ai-researcher",
+        "titleEn": "AI Researcher",
+        "functionZh": "文獻探索、理論比較、來源整理",
+        "status": "partial"
+      },
+      {
+        "id": "ai-tutor",
+        "titleEn": "AI Tutor",
+        "functionZh": "循序教學、提問、理解診斷",
+        "status": "partial"
+      },
+      {
+        "id": "ai-learning-coach",
+        "titleEn": "AI Learning Coach",
+        "functionZh": "學習規劃、自我調節、進度反思",
+        "status": "partial"
+      },
+      {
+        "id": "ai-teaching-coach",
+        "titleEn": "AI Teaching Coach",
+        "functionZh": "教案分析、教學決策討論",
+        "status": "partial"
+      },
+      {
+        "id": "ai-practice-partner",
+        "titleEn": "AI Practice Partner",
+        "functionZh": "案例模擬、情境練習",
+        "status": "planned"
+      },
+      {
+        "id": "ai-assessor",
+        "titleEn": "AI Assessor",
+        "functionZh": "依據評量規準提供初步評估",
+        "status": "partial"
+      },
+      {
+        "id": "ai-knowledge-assistant",
+        "titleEn": "AI Knowledge Assistant",
+        "functionZh": "知識連結、概念整理與檢索",
+        "status": "partial"
+      }
+    ],
+    "currentAssets": [
+      "open_educator_web network: growth_companion/challenge_diagnoser/learning_path_designer/reflection_partner",
+      "peer viewpoint network",
+      "BYOK runtime（Otari 預設，可換 router）",
+      "site actions 公開讀取"
+    ],
+    "guardrailsZh": [
+      "AI 評分僅初步評估，不認定專業能力",
+      "診斷為可推翻假設，教師確認才生效",
+      "不排名、不認證、不作績效判斷",
+      "API key session-only，不進匯出/peer 請求",
+      "能力提升後降低 AI 依賴：無 AI 可完成核心課程"
+    ],
+    "gapZh": "七角色目前由 4 agents 兼任，未逐角色設計流程；真實 BYOK provider 行為未驗證。"
+  },
+  "opennessChecklist": [
+    {
+      "id": "open-reading",
+      "areaZh": "知識取得",
+      "requirementZh": "核心知識與課程內容原則上公開閱讀",
+      "status": "met",
+      "evidence": "靜態公開站；framework/curriculum/modules/graph JSON 公開 + CORS。",
+      "gapZh": "微模組/pilot 待核准，正式發布狀態未定。"
+    },
+    {
+      "id": "no-forced-registration",
+      "areaZh": "帳號機制",
+      "requirementZh": "不強迫註冊才能閱讀公開教材",
+      "status": "met",
+      "evidence": "無帳號系統；guided demo 無 key 可走完。",
+      "gapZh": "無。"
+    },
+    {
+      "id": "oer-license-version",
+      "areaZh": "教材授權",
+      "requirementZh": "自製開放教材明確標示授權及版本",
+      "status": "partial",
+      "evidence": "micro-modules 標示 proposed CC BY 4.0 + version；pilot 標示 OEW-authored pending approval。",
+      "gapZh": "授權尚未經創作者核准定案。"
+    },
+    {
+      "id": "resource-source-license",
+      "areaZh": "資源來源",
+      "requirementZh": "每項外部資源保留原始來源與授權資訊",
+      "status": "partial",
+      "evidence": "resources.json 含 publisher/URL/verificationBasis；peer catalog 含 source/license 欄位。",
+      "gapZh": "多數授權 unverified；UNESCO CC BY-SA 相容處理待定。"
+    },
+    {
+      "id": "data-portability",
+      "areaZh": "資料可攜性",
+      "requirementZh": "支援 Markdown、JSON、CSV 等開放格式匯出",
+      "status": "partial",
+      "evidence": "成長循環 Markdown/JSON 匯出 + delete-all。",
+      "gapZh": "CSV 未支援；課程筆記/教案匯出未做。"
+    },
+    {
+      "id": "knowledge-management",
+      "areaZh": "知識管理",
+      "requirementZh": "支援 Obsidian 等外部知識管理工具",
+      "status": "planned",
+      "evidence": "Markdown 匯出為基礎。",
+      "gapZh": "Obsidian 相容格式（frontmatter/wikilinks）與筆記匯出未做。"
+    },
+    {
+      "id": "ai-vendor-choice",
+      "areaZh": "AI 選擇",
+      "requirementZh": "核心學習流程不依賴單一 AI 供應商",
+      "status": "partial",
+      "evidence": "BYOK 可換 router/model；Otari 僅預設。",
+      "gapZh": "真實 provider CORS/行為未逐家驗證。"
+    },
+    {
+      "id": "no-ai-learning",
+      "areaZh": "無 AI 學習",
+      "requirementZh": "即使不使用 AI，也能完成核心課程",
+      "status": "partial",
+      "evidence": "guided demo 與站內微模組閱讀不需 AI。",
+      "gapZh": "完整 Backward Design 七階段無 AI 走查未驗證。"
+    },
+    {
+      "id": "privacy-by-default",
+      "areaZh": "隱私",
+      "requirementZh": "教師及學生個人資料預設不公開",
+      "status": "met",
+      "evidence": "本機保存、去識別化彙總證據、peer 逐次同意、key 不外流（測試覆蓋）。",
+      "gapZh": "自由文字去識別化靠使用者自律，sanitizer 有限。"
+    },
+    {
+      "id": "accessibility",
+      "areaZh": "無障礙",
+      "requirementZh": "以 WCAG 2.2 AA 作為開發目標",
+      "status": "partial",
+      "evidence": "aria 標籤、live region、鍵盤與減少動態為設計目標。",
+      "gapZh": "完整 WCAG 2.2 AA 稽核與真機/螢幕閱讀器實測未做（Issue #8）。"
+    },
+    {
+      "id": "knowledge-governance",
+      "areaZh": "知識治理",
+      "requirementZh": "勘誤、來源查核、版本紀錄及貢獻機制",
+      "status": "partial",
+      "evidence": "versionHistory、verificationBasis、Decision-Log、Status-Matrix。",
+      "gapZh": "公開勘誤/貢獻流程未建。"
+    },
+    {
+      "id": "sustainability",
+      "areaZh": "永續營運",
+      "requirementZh": "區分開放核心資源與具有額外成本的服務",
+      "status": "partial",
+      "evidence": "核心免費/低成本原則已定；BYOK 成本由使用者自付。",
+      "gapZh": "成本服務界線與營運模式未定案。"
+    }
+  ],
+  "currentSiteMapping": {
+    "noteZh": "目前網站為單頁（guided-demo/framework/core-disciplines/knowledge-graph/assistant 區塊），八區尚未成為獨立導覽；本規格為目標 IA，整合工作另行派工。",
+    "publicUrls": [
+      "https://open-educator-web.pages.dev/",
+      "https://open-stack.pages.dev/"
+    ]
+  }
+}

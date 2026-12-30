@@ -1,0 +1,942 @@
+{
+  "id": "oew-curriculum-coverage-matrix",
+  "version": "0.2.0",
+  "status": "planning-only-hold-scaling",
+  "sourceFiles": [
+    "core-disciplines.json",
+    "competency-framework.json",
+    "micro-modules.json",
+    "backward-design-module.json"
+  ],
+  "pilot": {
+    "courseId": "MOD-C01",
+    "parentId": "DISC-09",
+    "competencyIds": [
+      "d05-curriculum-design.backward-design",
+      "d05-curriculum-design.curriculum-alignment",
+      "d06-instructional-design.task-design",
+      "d06-instructional-design.scaffolding",
+      "d10-assessment-and-feedback.assessment-alignment",
+      "d10-assessment-and-feedback.formative-assessment"
+    ]
+  },
+  "untaggedCompetencyIds": [
+    "d01-linguistic-knowledge.phonology",
+    "d02-second-language-acquisition.declarative-procedural-knowledge",
+    "d03-learning-sciences.motivation-affect",
+    "d03-learning-sciences.cognitive-load",
+    "d03-learning-sciences.memory-retrieval",
+    "d04-teacher-language-proficiency.target-language-proficiency",
+    "d04-teacher-language-proficiency.classroom-language",
+    "d04-teacher-language-proficiency.academic-language",
+    "d05-curriculum-design.sequencing",
+    "d06-instructional-design.lesson-structure",
+    "d07-language-teaching-methodology.practice-design",
+    "d07-language-teaching-methodology.explanation-modeling",
+    "d08-language-skills-pedagogy.writing-pedagogy",
+    "d08-language-skills-pedagogy.speaking-pedagogy",
+    "d09-materials-and-resources.materials-selection",
+    "d09-materials-and-resources.materials-adaptation",
+    "d09-materials-and-resources.resource-evaluation",
+    "d11-classroom-management.pacing",
+    "d13-intercultural-and-multilingual-education.intercultural-communication",
+    "d13-intercultural-and-multilingual-education.multilingual-resources",
+    "d13-intercultural-and-multilingual-education.sociocultural-context"
+  ],
+  "dimensions": {
+    "disciplineCount": 21,
+    "siteCompetencyCount": 45,
+    "pairCount": 945
+  },
+  "pairResolution": {
+    "relation": "For each of 21 disciplines × 45 competencies, use discipline.domainCoverage[competency.domainCode], or none if absent.",
+    "domainOnlyStatus": "candidate-domain-aligned; not validated at the specific competency level",
+    "directCompetencyEvidence": "discipline.directCompetencyCourseEvidence lists only exact competencyIds on approved micro-modules owned by that discipline; this is separate from domainCoverage.",
+    "noMappingStatus": "no-direct-domain-crosswalk; do not infer coverage from conceptual similarity"
+  },
+  "competencies": [
+    {
+      "id": "d01-linguistic-knowledge.grammar",
+      "domainCode": "D01",
+      "name": "文法"
+    },
+    {
+      "id": "d01-linguistic-knowledge.phonology",
+      "domainCode": "D01",
+      "name": "語音"
+    },
+    {
+      "id": "d01-linguistic-knowledge.discourse",
+      "domainCode": "D01",
+      "name": "篇章與語用"
+    },
+    {
+      "id": "d02-second-language-acquisition.declarative-procedural-knowledge",
+      "domainCode": "D02",
+      "name": "陳述性與程序性知識"
+    },
+    {
+      "id": "d02-second-language-acquisition.input-interaction-output",
+      "domainCode": "D02",
+      "name": "輸入、互動與產出"
+    },
+    {
+      "id": "d02-second-language-acquisition.learner-development",
+      "domainCode": "D02",
+      "name": "學習者發展"
+    },
+    {
+      "id": "d03-learning-sciences.motivation-affect",
+      "domainCode": "D03",
+      "name": "動機與情意"
+    },
+    {
+      "id": "d03-learning-sciences.cognitive-load",
+      "domainCode": "D03",
+      "name": "認知負荷"
+    },
+    {
+      "id": "d03-learning-sciences.memory-retrieval",
+      "domainCode": "D03",
+      "name": "記憶與提取練習"
+    },
+    {
+      "id": "d04-teacher-language-proficiency.target-language-proficiency",
+      "domainCode": "D04",
+      "name": "目標語言能力"
+    },
+    {
+      "id": "d04-teacher-language-proficiency.classroom-language",
+      "domainCode": "D04",
+      "name": "課堂語言"
+    },
+    {
+      "id": "d04-teacher-language-proficiency.academic-language",
+      "domainCode": "D04",
+      "name": "學術語言"
+    },
+    {
+      "id": "d05-curriculum-design.curriculum-alignment",
+      "domainCode": "D05",
+      "name": "課程對齊"
+    },
+    {
+      "id": "d05-curriculum-design.backward-design",
+      "domainCode": "D05",
+      "name": "逆向設計"
+    },
+    {
+      "id": "d05-curriculum-design.sequencing",
+      "domainCode": "D05",
+      "name": "課程排序"
+    },
+    {
+      "id": "d06-instructional-design.task-design",
+      "domainCode": "D06",
+      "name": "任務設計"
+    },
+    {
+      "id": "d06-instructional-design.scaffolding",
+      "domainCode": "D06",
+      "name": "支架"
+    },
+    {
+      "id": "d06-instructional-design.lesson-structure",
+      "domainCode": "D06",
+      "name": "課堂結構"
+    },
+    {
+      "id": "d07-language-teaching-methodology.practice-design",
+      "domainCode": "D07",
+      "name": "練習設計"
+    },
+    {
+      "id": "d07-language-teaching-methodology.questioning",
+      "domainCode": "D07",
+      "name": "提問"
+    },
+    {
+      "id": "d07-language-teaching-methodology.explanation-modeling",
+      "domainCode": "D07",
+      "name": "說明與示範"
+    },
+    {
+      "id": "d08-language-skills-pedagogy.writing-pedagogy",
+      "domainCode": "D08",
+      "name": "寫作教學"
+    },
+    {
+      "id": "d08-language-skills-pedagogy.speaking-pedagogy",
+      "domainCode": "D08",
+      "name": "口說教學"
+    },
+    {
+      "id": "d08-language-skills-pedagogy.pronunciation-pedagogy",
+      "domainCode": "D08",
+      "name": "發音教學"
+    },
+    {
+      "id": "d09-materials-and-resources.materials-selection",
+      "domainCode": "D09",
+      "name": "教材選擇"
+    },
+    {
+      "id": "d09-materials-and-resources.materials-adaptation",
+      "domainCode": "D09",
+      "name": "教材改編"
+    },
+    {
+      "id": "d09-materials-and-resources.resource-evaluation",
+      "domainCode": "D09",
+      "name": "資源評估"
+    },
+    {
+      "id": "d10-assessment-and-feedback.assessment-alignment",
+      "domainCode": "D10",
+      "name": "評量對齊"
+    },
+    {
+      "id": "d10-assessment-and-feedback.formative-assessment",
+      "domainCode": "D10",
+      "name": "形成性評量"
+    },
+    {
+      "id": "d10-assessment-and-feedback.feedback",
+      "domainCode": "D10",
+      "name": "有效回饋"
+    },
+    {
+      "id": "d11-classroom-management.classroom-management",
+      "domainCode": "D11",
+      "name": "班級經營"
+    },
+    {
+      "id": "d11-classroom-management.participation-structures",
+      "domainCode": "D11",
+      "name": "參與結構"
+    },
+    {
+      "id": "d11-classroom-management.pacing",
+      "domainCode": "D11",
+      "name": "節奏與時間"
+    },
+    {
+      "id": "d12-differentiation-and-inclusion.learner-variability",
+      "domainCode": "D12",
+      "name": "學習者差異"
+    },
+    {
+      "id": "d12-differentiation-and-inclusion.differentiation",
+      "domainCode": "D12",
+      "name": "差異化"
+    },
+    {
+      "id": "d12-differentiation-and-inclusion.inclusion",
+      "domainCode": "D12",
+      "name": "融合與無障礙"
+    },
+    {
+      "id": "d13-intercultural-and-multilingual-education.intercultural-communication",
+      "domainCode": "D13",
+      "name": "跨文化溝通"
+    },
+    {
+      "id": "d13-intercultural-and-multilingual-education.multilingual-resources",
+      "domainCode": "D13",
+      "name": "多語資源"
+    },
+    {
+      "id": "d13-intercultural-and-multilingual-education.sociocultural-context",
+      "domainCode": "D13",
+      "name": "社會文化脈絡"
+    },
+    {
+      "id": "d14-digital-and-ai-pedagogy.ai-output-evaluation",
+      "domainCode": "D14",
+      "name": "AI 輸出判讀"
+    },
+    {
+      "id": "d14-digital-and-ai-pedagogy.digital-resources",
+      "domainCode": "D14",
+      "name": "數位資源"
+    },
+    {
+      "id": "d14-digital-and-ai-pedagogy.privacy-safety",
+      "domainCode": "D14",
+      "name": "隱私與安全"
+    },
+    {
+      "id": "d15-professional-development.reflection",
+      "domainCode": "D15",
+      "name": "反思"
+    },
+    {
+      "id": "d15-professional-development.teacher-inquiry",
+      "domainCode": "D15",
+      "name": "教學探究"
+    },
+    {
+      "id": "d15-professional-development.professional-growth",
+      "domainCode": "D15",
+      "name": "持續專業成長"
+    }
+  ],
+  "batches": [
+    {
+      "order": 1,
+      "disciplineIds": [
+        "DISC-01",
+        "DISC-05"
+      ],
+      "rationale": "先建立無學科先備的教育目的與英語語言知識基礎；DISC-01 無專屬課程，需先確認範圍。"
+    },
+    {
+      "order": 2,
+      "disciplineIds": [
+        "DISC-02"
+      ],
+      "rationale": "承接教育學基礎，處理學習者發展與個別差異的先備概念；不做心理診斷。"
+    },
+    {
+      "order": 3,
+      "disciplineIds": [
+        "DISC-03",
+        "DISC-04",
+        "DISC-17"
+      ],
+      "rationale": "在學習者基礎上梳理學習機制、教育倫理及教師課堂語言；新增 DISC-17 內容待專家審查。"
+    },
+    {
+      "order": 4,
+      "disciplineIds": [
+        "DISC-06",
+        "DISC-09",
+        "DISC-20"
+      ],
+      "rationale": "依已具備的先備關係進入習得、課程設計與政策權益；法規項須逐場域確認。"
+    },
+    {
+      "order": 5,
+      "disciplineIds": [
+        "DISC-07",
+        "DISC-10"
+      ],
+      "rationale": "建立語言教學法及教學設計基礎；DISC-10 支援多個後續學科，MOD-C01 僅為 pilot。"
+    },
+    {
+      "order": 6,
+      "disciplineIds": [
+        "DISC-08",
+        "DISC-11",
+        "DISC-12",
+        "DISC-19"
+      ],
+      "rationale": "銜接英語學科教學、教材、一般評量與數位 AI 範圍；DISC-11 無專屬課程，需先做範圍／授權查核。"
+    },
+    {
+      "order": 7,
+      "disciplineIds": [
+        "DISC-13",
+        "DISC-14",
+        "DISC-15"
+      ],
+      "rationale": "使用先前設計知識處理課室互動、融合支持與研究方法；需審查不同場域適用性。"
+    },
+    {
+      "order": 8,
+      "disciplineIds": [
+        "DISC-18",
+        "DISC-16"
+      ],
+      "rationale": "在設計、研究方法及課室先備後處理教學實踐與語言測驗；新增學科仍待專家審查。"
+    },
+    {
+      "order": 9,
+      "disciplineIds": [
+        "DISC-21"
+      ],
+      "rationale": "最後承接教學實踐，整理專業關係、職涯與福祉；避免將組織性壓力歸咎個人。"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "DISC-01",
+      "displayNumber": 1,
+      "title": "教育學基礎",
+      "batchOrder": 1,
+      "teacherProblem": "教育要培養什麼樣的人？",
+      "prerequisiteDisciplineIds": [],
+      "courseCoverage": "no-dedicated-course-yet",
+      "existingRelatedCourseIds": [],
+      "batchRationale": "先建立無學科先備的教育目的與英語語言知識基礎；DISC-01 無專屬課程，需先確認範圍。",
+      "domainCoverage": {
+        "D15": "primary",
+        "D03": "supporting",
+        "D13": "supporting"
+      },
+      "directCompetencyCourseEvidence": {},
+      "crosswalkReview": "human-review-pending",
+      "recommendationsAllowed": false
+    },
+    {
+      "id": "DISC-02",
+      "displayNumber": 2,
+      "title": "教育心理學",
+      "batchOrder": 2,
+      "teacherProblem": "學習者目前的發展階段需要什麼支持？",
+      "prerequisiteDisciplineIds": [
+        "DISC-01"
+      ],
+      "courseCoverage": "has-related-courses",
+      "existingRelatedCourseIds": [
+        "micro-learner-context-cambridge-learning-and-learner"
+      ],
+      "batchRationale": "承接教育學基礎，處理學習者發展與個別差異的先備概念；不做心理診斷。",
+      "domainCoverage": {
+        "D03": "primary",
+        "D12": "supporting"
+      },
+      "directCompetencyCourseEvidence": {},
+      "crosswalkReview": "human-review-pending",
+      "recommendationsAllowed": false
+    },
+    {
+      "id": "DISC-03",
+      "displayNumber": 3,
+      "title": "學習科學",
+      "batchOrder": 3,
+      "teacherProblem": "什麼樣的練習能形成長期記憶與遷移？",
+      "prerequisiteDisciplineIds": [
+        "DISC-02"
+      ],
+      "courseCoverage": "has-related-courses",
+      "existingRelatedCourseIds": [
+        "micro-learner-context-cambridge-learning-and-learner",
+        "micro-assessment-evidence-feedback-that-works"
+      ],
+      "batchRationale": "在學習者基礎上梳理學習機制、教育倫理及教師課堂語言；新增 DISC-17 內容待專家審查。",
+      "domainCoverage": {
+        "D03": "primary",
+        "D02": "supporting",
+        "D06": "supporting"
+      },
+      "directCompetencyCourseEvidence": {},
+      "crosswalkReview": "human-review-pending",
+      "recommendationsAllowed": false
+    },
+    {
+      "id": "DISC-04",
+      "displayNumber": 4,
+      "title": "教育哲學與倫理",
+      "batchOrder": 3,
+      "teacherProblem": "什麼知識值得教，理由是什麼？",
+      "prerequisiteDisciplineIds": [
+        "DISC-01"
+      ],
+      "courseCoverage": "no-dedicated-course-yet",
+      "existingRelatedCourseIds": [],
+      "batchRationale": "在學習者基礎上梳理學習機制、教育倫理及教師課堂語言；新增 DISC-17 內容待專家審查。",
+      "domainCoverage": {
+        "D15": "primary",
+        "D13": "supporting",
+        "D12": "supporting"
+      },
+      "directCompetencyCourseEvidence": {},
+      "crosswalkReview": "human-review-pending",
+      "recommendationsAllowed": false
+    },
+    {
+      "id": "DISC-05",
+      "displayNumber": 5,
+      "title": "英語語言學",
+      "batchOrder": 1,
+      "teacherProblem": "這個語言形式表達什麼意義、在何種情境使用？",
+      "prerequisiteDisciplineIds": [],
+      "courseCoverage": "has-related-courses",
+      "existingRelatedCourseIds": [
+        "micro-language-expertise-jazzing-up-grammar",
+        "micro-language-expertise-phonemic-chart-activities"
+      ],
+      "batchRationale": "先建立無學科先備的教育目的與英語語言知識基礎；DISC-01 無專屬課程，需先確認範圍。",
+      "domainCoverage": {
+        "D01": "primary",
+        "D04": "supporting"
+      },
+      "directCompetencyCourseEvidence": {
+        "d01-linguistic-knowledge.grammar": [
+          "micro-language-expertise-jazzing-up-grammar"
+        ],
+        "d01-linguistic-knowledge.discourse": [
+          "micro-language-expertise-jazzing-up-grammar"
+        ]
+      },
+      "crosswalkReview": "human-review-pending",
+      "recommendationsAllowed": false
+    },
+    {
+      "id": "DISC-06",
+      "displayNumber": 6,
+      "title": "第二語言習得",
+      "batchOrder": 4,
+      "teacherProblem": "為什麼懂規則卻無法在真實使用中正確產出？",
+      "prerequisiteDisciplineIds": [
+        "DISC-03",
+        "DISC-05"
+      ],
+      "courseCoverage": "has-related-courses",
+      "existingRelatedCourseIds": [
+        "micro-learner-context-cambridge-learning-and-learner",
+        "micro-language-expertise-jazzing-up-grammar"
+      ],
+      "batchRationale": "依已具備的先備關係進入習得、課程設計與政策權益；法規項須逐場域確認。",
+      "domainCoverage": {
+        "D02": "primary",
+        "D03": "supporting",
+        "D08": "supporting"
+      },
+      "directCompetencyCourseEvidence": {
+        "d02-second-language-acquisition.learner-development": [
+          "micro-learner-context-cambridge-learning-and-learner"
+        ],
+        "d02-second-language-acquisition.input-interaction-output": [
+          "micro-learner-context-cambridge-learning-and-learner"
+        ]
+      },
+      "crosswalkReview": "human-review-pending",
+      "recommendationsAllowed": false
+    },
+    {
+      "id": "DISC-07",
+      "displayNumber": 7,
+      "title": "語言教學法",
+      "batchOrder": 5,
+      "teacherProblem": "這個學習問題適合哪種教學取向？",
+      "prerequisiteDisciplineIds": [
+        "DISC-06"
+      ],
+      "courseCoverage": "has-related-courses",
+      "existingRelatedCourseIds": [
+        "micro-classroom-interaction-asking-questions",
+        "micro-classroom-interaction-collaborative-classroom",
+        "micro-language-expertise-jazzing-up-grammar"
+      ],
+      "batchRationale": "建立語言教學法及教學設計基礎；DISC-10 支援多個後續學科，MOD-C01 僅為 pilot。",
+      "domainCoverage": {
+        "D07": "primary",
+        "D08": "supporting",
+        "D06": "supporting"
+      },
+      "directCompetencyCourseEvidence": {
+        "d07-language-teaching-methodology.questioning": [
+          "micro-classroom-interaction-asking-questions"
+        ]
+      },
+      "crosswalkReview": "human-review-pending",
+      "recommendationsAllowed": false
+    },
+    {
+      "id": "DISC-08",
+      "displayNumber": 8,
+      "title": "英語學科教學專業",
+      "batchOrder": 6,
+      "teacherProblem": "聽說讀寫各技能的教學重點有何不同？",
+      "prerequisiteDisciplineIds": [
+        "DISC-05",
+        "DISC-07"
+      ],
+      "courseCoverage": "has-related-courses",
+      "existingRelatedCourseIds": [
+        "micro-language-expertise-phonemic-chart-activities",
+        "micro-language-expertise-jazzing-up-grammar",
+        "micro-classroom-interaction-asking-questions"
+      ],
+      "batchRationale": "銜接英語學科教學、教材、一般評量與數位 AI 範圍；DISC-11 無專屬課程，需先做範圍／授權查核。",
+      "domainCoverage": {
+        "D08": "primary",
+        "D04": "supporting",
+        "D07": "supporting",
+        "D01": "supporting"
+      },
+      "directCompetencyCourseEvidence": {
+        "d08-language-skills-pedagogy.pronunciation-pedagogy": [
+          "micro-language-expertise-phonemic-chart-activities"
+        ]
+      },
+      "crosswalkReview": "human-review-pending",
+      "recommendationsAllowed": false
+    },
+    {
+      "id": "DISC-17",
+      "displayNumber": 9,
+      "title": "教師語言能力與課堂語言",
+      "batchOrder": 3,
+      "teacherProblem": "教師需要多高、多廣的目標語言能力才能有效教學？",
+      "prerequisiteDisciplineIds": [
+        "DISC-05"
+      ],
+      "courseCoverage": "no-dedicated-course-yet",
+      "existingRelatedCourseIds": [],
+      "batchRationale": "在學習者基礎上梳理學習機制、教育倫理及教師課堂語言；新增 DISC-17 內容待專家審查。",
+      "domainCoverage": {
+        "D04": "primary",
+        "D01": "supporting",
+        "D08": "supporting"
+      },
+      "directCompetencyCourseEvidence": {},
+      "crosswalkReview": "human-review-pending",
+      "recommendationsAllowed": false
+    },
+    {
+      "id": "DISC-18",
+      "displayNumber": 10,
+      "title": "語言測驗與評量",
+      "batchOrder": 8,
+      "teacherProblem": "一份語言測驗測到的真的是想測的能力嗎？",
+      "prerequisiteDisciplineIds": [
+        "DISC-05",
+        "DISC-06"
+      ],
+      "courseCoverage": "no-dedicated-course-yet",
+      "existingRelatedCourseIds": [],
+      "batchRationale": "在設計、研究方法及課室先備後處理教學實踐與語言測驗；新增學科仍待專家審查。",
+      "domainCoverage": {
+        "D10": "primary",
+        "D01": "supporting",
+        "D02": "supporting"
+      },
+      "directCompetencyCourseEvidence": {},
+      "crosswalkReview": "human-review-pending",
+      "recommendationsAllowed": false
+    },
+    {
+      "id": "DISC-09",
+      "displayNumber": 11,
+      "title": "課程設計",
+      "batchOrder": 4,
+      "teacherProblem": "這門課最終要學習者能做什麼？",
+      "prerequisiteDisciplineIds": [
+        "DISC-01",
+        "DISC-03"
+      ],
+      "courseCoverage": "has-related-courses",
+      "existingRelatedCourseIds": [
+        "MOD-C01",
+        "micro-instructional-design-ucsd-course-design"
+      ],
+      "batchRationale": "依已具備的先備關係進入習得、課程設計與政策權益；法規項須逐場域確認。",
+      "domainCoverage": {
+        "D05": "primary",
+        "D06": "supporting",
+        "D10": "supporting"
+      },
+      "directCompetencyCourseEvidence": {
+        "d05-curriculum-design.backward-design": [
+          "micro-instructional-design-ucsd-course-design"
+        ],
+        "d05-curriculum-design.curriculum-alignment": [
+          "micro-instructional-design-ucsd-course-design"
+        ]
+      },
+      "crosswalkReview": "human-review-pending",
+      "recommendationsAllowed": false
+    },
+    {
+      "id": "DISC-10",
+      "displayNumber": 12,
+      "title": "教學設計",
+      "batchOrder": 5,
+      "teacherProblem": "一堂課的學習路徑如何逐步推進？",
+      "prerequisiteDisciplineIds": [
+        "DISC-03",
+        "DISC-09"
+      ],
+      "courseCoverage": "has-related-courses",
+      "existingRelatedCourseIds": [
+        "MOD-C01",
+        "micro-instructional-design-ucsd-course-design",
+        "micro-instructional-design-cast-udl-guidelines"
+      ],
+      "batchRationale": "建立語言教學法及教學設計基礎；DISC-10 支援多個後續學科，MOD-C01 僅為 pilot。",
+      "domainCoverage": {
+        "D06": "primary",
+        "D05": "supporting",
+        "D03": "supporting"
+      },
+      "directCompetencyCourseEvidence": {},
+      "crosswalkReview": "human-review-pending",
+      "recommendationsAllowed": false
+    },
+    {
+      "id": "DISC-11",
+      "displayNumber": 13,
+      "title": "教材設計與資源發展",
+      "batchOrder": 6,
+      "teacherProblem": "這份教材或工具服務哪個學習目標？",
+      "prerequisiteDisciplineIds": [
+        "DISC-10"
+      ],
+      "courseCoverage": "no-dedicated-course-yet",
+      "existingRelatedCourseIds": [],
+      "batchRationale": "銜接英語學科教學、教材、一般評量與數位 AI 範圍；DISC-11 無專屬課程，需先做範圍／授權查核。",
+      "domainCoverage": {
+        "D09": "primary",
+        "D06": "supporting",
+        "D12": "supporting"
+      },
+      "directCompetencyCourseEvidence": {},
+      "crosswalkReview": "human-review-pending",
+      "recommendationsAllowed": false
+    },
+    {
+      "id": "DISC-12",
+      "displayNumber": 14,
+      "title": "教育評量",
+      "batchOrder": 6,
+      "teacherProblem": "這個任務測到的是目標能力還是作答技巧？",
+      "prerequisiteDisciplineIds": [
+        "DISC-09",
+        "DISC-10"
+      ],
+      "courseCoverage": "has-related-courses",
+      "existingRelatedCourseIds": [
+        "micro-assessment-evidence-cambridge-formative-assessment-kit",
+        "micro-assessment-evidence-feedback-that-works",
+        "MOD-C01"
+      ],
+      "batchRationale": "銜接英語學科教學、教材、一般評量與數位 AI 範圍；DISC-11 無專屬課程，需先做範圍／授權查核。",
+      "domainCoverage": {
+        "D10": "primary",
+        "D05": "supporting"
+      },
+      "directCompetencyCourseEvidence": {
+        "d10-assessment-and-feedback.formative-assessment": [
+          "micro-assessment-evidence-cambridge-formative-assessment-kit"
+        ],
+        "d10-assessment-and-feedback.assessment-alignment": [
+          "micro-assessment-evidence-cambridge-formative-assessment-kit"
+        ],
+        "d10-assessment-and-feedback.feedback": [
+          "micro-assessment-evidence-feedback-that-works"
+        ]
+      },
+      "crosswalkReview": "human-review-pending",
+      "recommendationsAllowed": false
+    },
+    {
+      "id": "DISC-19",
+      "displayNumber": 15,
+      "title": "數位教育與人工智慧",
+      "batchOrder": 6,
+      "teacherProblem": "什麼教學問題值得用數位工具或 AI 解決？",
+      "prerequisiteDisciplineIds": [
+        "DISC-10"
+      ],
+      "courseCoverage": "no-dedicated-course-yet",
+      "existingRelatedCourseIds": [
+        "micro-technology-ai-unesco-teacher-framework",
+        "micro-technology-ai-digcompedu-framework"
+      ],
+      "batchRationale": "銜接英語學科教學、教材、一般評量與數位 AI 範圍；DISC-11 無專屬課程，需先做範圍／授權查核。",
+      "domainCoverage": {
+        "D14": "primary",
+        "D09": "supporting",
+        "D15": "supporting"
+      },
+      "directCompetencyCourseEvidence": {
+        "d14-digital-and-ai-pedagogy.ai-output-evaluation": [
+          "micro-technology-ai-unesco-teacher-framework"
+        ],
+        "d14-digital-and-ai-pedagogy.privacy-safety": [
+          "micro-technology-ai-unesco-teacher-framework",
+          "micro-technology-ai-digcompedu-framework"
+        ],
+        "d14-digital-and-ai-pedagogy.digital-resources": [
+          "micro-technology-ai-digcompedu-framework"
+        ]
+      },
+      "crosswalkReview": "human-review-pending",
+      "recommendationsAllowed": false
+    },
+    {
+      "id": "DISC-13",
+      "displayNumber": 16,
+      "title": "班級經營與課室互動",
+      "batchOrder": 7,
+      "teacherProblem": "常規如何減少管理成本並增加學習時間？",
+      "prerequisiteDisciplineIds": [
+        "DISC-02",
+        "DISC-07"
+      ],
+      "courseCoverage": "has-related-courses",
+      "existingRelatedCourseIds": [
+        "micro-classroom-interaction-collaborative-classroom",
+        "micro-classroom-interaction-asking-questions"
+      ],
+      "batchRationale": "使用先前設計知識處理課室互動、融合支持與研究方法；需審查不同場域適用性。",
+      "domainCoverage": {
+        "D11": "primary",
+        "D07": "supporting",
+        "D12": "supporting"
+      },
+      "directCompetencyCourseEvidence": {
+        "d11-classroom-management.participation-structures": [
+          "micro-classroom-interaction-collaborative-classroom"
+        ],
+        "d11-classroom-management.classroom-management": [
+          "micro-classroom-interaction-collaborative-classroom"
+        ]
+      },
+      "crosswalkReview": "human-review-pending",
+      "recommendationsAllowed": false
+    },
+    {
+      "id": "DISC-14",
+      "displayNumber": 17,
+      "title": "差異化與融合教育",
+      "batchOrder": 7,
+      "teacherProblem": "同一目標可以有哪些進入路徑？",
+      "prerequisiteDisciplineIds": [
+        "DISC-02",
+        "DISC-10"
+      ],
+      "courseCoverage": "has-related-courses",
+      "existingRelatedCourseIds": [
+        "micro-learner-context-mixed-ability-needs-analysis",
+        "micro-instructional-design-cast-udl-guidelines"
+      ],
+      "batchRationale": "使用先前設計知識處理課室互動、融合支持與研究方法；需審查不同場域適用性。",
+      "domainCoverage": {
+        "D12": "primary",
+        "D03": "supporting",
+        "D09": "supporting"
+      },
+      "directCompetencyCourseEvidence": {
+        "d12-differentiation-and-inclusion.learner-variability": [
+          "micro-learner-context-mixed-ability-needs-analysis"
+        ],
+        "d12-differentiation-and-inclusion.differentiation": [
+          "micro-learner-context-mixed-ability-needs-analysis",
+          "micro-instructional-design-cast-udl-guidelines"
+        ],
+        "d12-differentiation-and-inclusion.inclusion": [
+          "micro-instructional-design-cast-udl-guidelines"
+        ]
+      },
+      "crosswalkReview": "human-review-pending",
+      "recommendationsAllowed": false
+    },
+    {
+      "id": "DISC-16",
+      "displayNumber": 18,
+      "title": "教學實習與反思實踐",
+      "batchOrder": 8,
+      "teacherProblem": "這次教學的證據告訴我什麼？",
+      "prerequisiteDisciplineIds": [
+        "DISC-07",
+        "DISC-13",
+        "DISC-15"
+      ],
+      "courseCoverage": "has-related-courses",
+      "existingRelatedCourseIds": [
+        "micro-ethics-reflection-taking-responsibility-pd",
+        "micro-ethics-reflection-classroom-action-research"
+      ],
+      "batchRationale": "在設計、研究方法及課室先備後處理教學實踐與語言測驗；新增學科仍待專家審查。",
+      "domainCoverage": {
+        "D15": "primary",
+        "D11": "supporting",
+        "D10": "supporting",
+        "D07": "supporting"
+      },
+      "directCompetencyCourseEvidence": {
+        "d15-professional-development.reflection": [
+          "micro-ethics-reflection-taking-responsibility-pd"
+        ],
+        "d15-professional-development.professional-growth": [
+          "micro-ethics-reflection-taking-responsibility-pd"
+        ]
+      },
+      "crosswalkReview": "human-review-pending",
+      "recommendationsAllowed": false
+    },
+    {
+      "id": "DISC-15",
+      "displayNumber": 19,
+      "title": "教育研究方法",
+      "batchOrder": 7,
+      "teacherProblem": "這個問題能用什麼證據回答？",
+      "prerequisiteDisciplineIds": [
+        "DISC-03",
+        "DISC-12"
+      ],
+      "courseCoverage": "has-related-courses",
+      "existingRelatedCourseIds": [
+        "micro-ethics-reflection-classroom-action-research"
+      ],
+      "batchRationale": "使用先前設計知識處理課室互動、融合支持與研究方法；需審查不同場域適用性。",
+      "domainCoverage": {
+        "D15": "primary",
+        "D10": "supporting",
+        "D03": "supporting"
+      },
+      "directCompetencyCourseEvidence": {
+        "d15-professional-development.teacher-inquiry": [
+          "micro-ethics-reflection-classroom-action-research"
+        ],
+        "d15-professional-development.reflection": [
+          "micro-ethics-reflection-classroom-action-research"
+        ]
+      },
+      "crosswalkReview": "human-review-pending",
+      "recommendationsAllowed": false
+    },
+    {
+      "id": "DISC-20",
+      "displayNumber": 20,
+      "title": "教育政策、法規與學生權益",
+      "batchOrder": 4,
+      "teacherProblem": "教師的權利、義務與責任邊界在哪裡？",
+      "prerequisiteDisciplineIds": [
+        "DISC-01",
+        "DISC-04"
+      ],
+      "courseCoverage": "no-dedicated-course-yet",
+      "existingRelatedCourseIds": [],
+      "batchRationale": "依已具備的先備關係進入習得、課程設計與政策權益；法規項須逐場域確認。",
+      "domainCoverage": {
+        "D15": "primary",
+        "D13": "supporting",
+        "D12": "supporting"
+      },
+      "directCompetencyCourseEvidence": {},
+      "crosswalkReview": "human-review-pending",
+      "recommendationsAllowed": false
+    },
+    {
+      "id": "DISC-21",
+      "displayNumber": 21,
+      "title": "教師專業關係、職涯與福祉",
+      "batchOrder": 9,
+      "teacherProblem": "如何與家長建立以學習證據為基礎的溝通？",
+      "prerequisiteDisciplineIds": [
+        "DISC-16"
+      ],
+      "courseCoverage": "no-dedicated-course-yet",
+      "existingRelatedCourseIds": [],
+      "batchRationale": "最後承接教學實踐，整理專業關係、職涯與福祉；避免將組織性壓力歸咎個人。",
+      "domainCoverage": {
+        "D15": "primary",
+        "D11": "supporting",
+        "D13": "supporting"
+      },
+      "directCompetencyCourseEvidence": {},
+      "crosswalkReview": "human-review-pending",
+      "recommendationsAllowed": false
+    }
+  ],
+  "productionPolicy": {
+    "courseProductionAllowed": false,
+    "recommendationsAllowed": false,
+    "decisionGate": "Backward Design reference implementation expansion gate; human crosswalk review required"
+  }
+}

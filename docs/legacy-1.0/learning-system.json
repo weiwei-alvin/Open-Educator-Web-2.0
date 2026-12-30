@@ -1,0 +1,525 @@
+{
+  "id": "oew-learning-system",
+  "schemaVersion": "1.0.0",
+  "version": "0.1.0",
+  "status": "doctrine-pending-creator-review",
+  "system": "System 02",
+  "titleZh": "自主學習系統",
+  "titleEn": "Learning System",
+  "question": "老師們怎麼學？",
+  "principles": [
+    "不假設每一位老師都需要從教育學導論開始。",
+    "不要求所有老師依照相同順序完成 21 門學科；21 學科是知識骨架，不是固定修課順序。",
+    "同一套知識系統支援不同學習模式，不必為每一種模式重新製作教材。",
+    "能力架構為核心，學習路徑依診斷、情境與教師選擇生成。",
+    "教師自主：模式由教師選擇且可切換；不排名、不認證、不作績效判斷。",
+    "證據導向：每種模式都產出可檢視的學習證據與短板／進步視圖。"
+  ],
+  "sharedMaterialsPrinciple": "六種模式共用同一套 L1–L6 知識系統、能力架構、原創微模組與知識圖譜；差異只在入口、路徑邏輯、節奏與協作方式，不重製教材。外部連結僅作參考來源。",
+  "modes": [
+    {
+      "id": "structured-learning",
+      "titleZh": "系統化研修",
+      "titleEn": "Structured Learning",
+      "suitableFor": [
+        "沒有師培背景、希望完整建立專業知識的教師",
+        "轉換跑道或長期自學、需要知識地圖全貌者"
+      ],
+      "entryPoint": "能力與先備知識診斷後，從建議的 L2 學科入口進入；不強制從 DISC-01 開始，已具備者可跳過。",
+      "pathwayLogic": "沿 L1→L2→L3→L4→L5→L6 逐層展開，以先備關係排序學科；每完成一門 L4 課程即回到能力架構檢視短板變化，再決定下一學科。",
+      "typicalCycle": "以學期或 8–16 週為一輪：診斷→依序研修 2–4 門學科→課堂實踐→證據檢視→下一輪。",
+      "evidenceProduced": [
+        "學科學習紀錄",
+        "課堂實踐證據（去識別化彙總）",
+        "能力短板與進步視圖"
+      ],
+      "agentSupport": "學習地圖導航、先備缺口提醒、階段反思提問；不排名、不催促固定進度。",
+      "peerSupport": "同儕讀書會、共備與觀課；peer agent 提供另一種觀點。",
+      "exampleJourney": [
+        "診斷顯示課程設計與評量為短板",
+        "進入 DISC-09 課程設計，修 MOD-C01 Backward Design",
+        "接 DISC-12 教育評量，修形成性評量微模組",
+        "以一堂課實驗收集第二次證據並反思"
+      ],
+      "references": {
+        "disciplineIds": [
+          "DISC-09",
+          "DISC-12"
+        ],
+        "competencyDomainIds": [
+          "d05-curriculum-design",
+          "d10-assessment-and-feedback"
+        ],
+        "courseIds": [
+          "MOD-C01",
+          "micro-assessment-evidence-cambridge-formative-assessment-kit"
+        ],
+        "knowledgeNodeIds": [
+          "KN-BACKWARD-DESIGN",
+          "KN-FORMATIVE-ASSESSMENT"
+        ]
+      }
+    },
+    {
+      "id": "competency-based-learning",
+      "titleZh": "能力本位研修",
+      "titleEn": "Competency-based Learning",
+      "suitableFor": [
+        "已有教學經驗、想補足特定專業能力的教師",
+        "收到回饋指出明確短板者"
+      ],
+      "entryPoint": "從成長循環的診斷假設與優先能力進入，不從學科目錄進入。",
+      "pathwayLogic": "以能力架構為核心：優先能力→對應知識節點（L6）→引用該節點的 L4 課程→實踐任務；只走與短板相關的圖譜分支。",
+      "typicalCycle": "2–4 週一輪：基線證據→診斷→微學習→一堂課實驗→第二次證據→反思。",
+      "evidenceProduced": [
+        "基線與第二次證據",
+        "短板維度變化量",
+        "保留／調整／停止決策"
+      ],
+      "agentSupport": "診斷假設生成、能力對應課程推薦（僅核准模組）、進步視圖整理。",
+      "peerSupport": "peer 觀點挑戰診斷假設；同儕檢視實驗設計。",
+      "exampleJourney": [
+        "文法選擇題正確但自由寫作無法運用",
+        "診斷指向 D05/D10，選 MOD-C01 與回饋微模組",
+        "設計一堂課實驗並比較自由寫作正確使用率"
+      ],
+      "references": {
+        "disciplineIds": [
+          "DISC-09",
+          "DISC-12"
+        ],
+        "competencyDomainIds": [
+          "d05-curriculum-design",
+          "d10-assessment-and-feedback"
+        ],
+        "courseIds": [
+          "MOD-C01",
+          "micro-assessment-evidence-feedback-that-works"
+        ],
+        "knowledgeNodeIds": [
+          "KN-DECLARATIVE-PROCEDURAL",
+          "KN-ACTIONABLE-FEEDBACK",
+          "KN-TRANSFER"
+        ]
+      }
+    },
+    {
+      "id": "just-in-time-learning",
+      "titleZh": "即時需求學習",
+      "titleEn": "Just-in-time Learning",
+      "suitableFor": [
+        "面對當前真實教學問題、需要立即解法的教師",
+        "備課時間有限者"
+      ],
+      "entryPoint": "從問題描述與去識別化課堂證據進入，先定位知識節點再找課程。",
+      "pathwayLogic": "問題→知識節點（L6）→相關學科與微模組（L4）→最小實踐；跳過完整學科順序，事後可回補理論。",
+      "typicalCycle": "單次 20–40 分鐘微學習＋下一堂課實踐＋快速反思。",
+      "evidenceProduced": [
+        "問題解決紀錄",
+        "下一堂課觀察指標結果"
+      ],
+      "agentSupport": "快速診斷、最小可行實驗設計、證據模板提供。",
+      "peerSupport": "peer 提供不同脈絡的一項實踐經驗。",
+      "exampleJourney": [
+        "學生不開口回答",
+        "修提問微模組，調整等待時間與提問結構",
+        "下一堂課記錄發言人數變化"
+      ],
+      "references": {
+        "disciplineIds": [
+          "DISC-13",
+          "DISC-07"
+        ],
+        "competencyDomainIds": [
+          "d11-classroom-management",
+          "d07-language-teaching-methodology"
+        ],
+        "courseIds": [
+          "micro-classroom-interaction-asking-questions"
+        ],
+        "knowledgeNodeIds": [
+          "KN-QUESTIONING",
+          "KN-PSYCHOLOGICAL-SAFETY"
+        ]
+      }
+    },
+    {
+      "id": "project-based-learning",
+      "titleZh": "專案導向學習",
+      "titleEn": "Project-based Learning",
+      "suitableFor": [
+        "想設計完整課程、教材或評量的教師",
+        "需要整合多門學科產出作品者"
+      ],
+      "entryPoint": "從專案目標（課程／教材／評量產出）進入，逆向盤點所需學科。",
+      "pathwayLogic": "專案產出→所需知識節點集合→跨學科引用同一節點→分段完成 L4 課程與實踐；能力架構檢視整合度。",
+      "typicalCycle": "4–8 週：定義產出→盤點缺口→分段研修與製作→試教→修訂→分享。",
+      "evidenceProduced": [
+        "課程／教材／評量作品",
+        "試教證據與修訂紀錄"
+      ],
+      "agentSupport": "專案拆解、缺口診斷、rubric 回饋、里程碑反思。",
+      "peerSupport": "同儕互評教案、共同備課、觀課回饋。",
+      "exampleJourney": [
+        "設計一單元英語課程",
+        "以 MOD-C01 定義目標與證據",
+        "修教材設計與差異化微模組完成教材",
+        "試教後依證據修訂"
+      ],
+      "references": {
+        "disciplineIds": [
+          "DISC-09",
+          "DISC-11",
+          "DISC-14"
+        ],
+        "competencyDomainIds": [
+          "d05-curriculum-design",
+          "d09-materials-and-resources",
+          "d12-differentiation-and-inclusion"
+        ],
+        "courseIds": [
+          "MOD-C01",
+          "micro-instructional-design-cast-udl-guidelines"
+        ],
+        "knowledgeNodeIds": [
+          "KN-CURRICULUM-ALIGNMENT",
+          "KN-UNIVERSAL-DESIGN",
+          "KN-MATERIALS-ADAPTATION"
+        ]
+      }
+    },
+    {
+      "id": "self-directed-inquiry",
+      "titleZh": "自主探究學習",
+      "titleEn": "Self-directed Inquiry",
+      "suitableFor": [
+        "想自行選擇教育議題深入研究者",
+        "準備進修、寫作或建立個人知識體系者"
+      ],
+      "entryPoint": "從自選議題與探究問題進入，系統協助定位相關學科與文獻方向。",
+      "pathwayLogic": "議題→知識節點與學科定位→核心文獻與原創模組→小型探究（行動研究）→知識產出；路徑由教師主導。",
+      "typicalCycle": "4–12 週：提問→閱讀→探究設計→課堂資料→分析→分享。",
+      "evidenceProduced": [
+        "探究報告或知識整理",
+        "課堂資料分析（去識別化）"
+      ],
+      "agentSupport": "文獻方向建議、探究問題 sharpening、證據品質提醒；不捏造引用。",
+      "peerSupport": "同儕討論、研究社群回饋。",
+      "exampleJourney": [
+        "探究自由寫作錯誤型態",
+        "修行動研究微模組",
+        "收集三週錯誤彙總並分析",
+        "分享改善策略"
+      ],
+      "references": {
+        "disciplineIds": [
+          "DISC-15",
+          "DISC-06"
+        ],
+        "competencyDomainIds": [
+          "d15-professional-development",
+          "d02-second-language-acquisition"
+        ],
+        "courseIds": [
+          "micro-ethics-reflection-classroom-action-research"
+        ],
+        "knowledgeNodeIds": [
+          "KN-ACTION-RESEARCH",
+          "KN-EVIDENCE-QUALITY",
+          "KN-INTERLANGUAGE"
+        ]
+      }
+    },
+    {
+      "id": "collaborative-learning",
+      "titleZh": "協作學習",
+      "titleEn": "Collaborative Learning",
+      "suitableFor": [
+        "希望透過同儕深化能力的教師",
+        "學校社群、共備團體或線上學習圈"
+      ],
+      "entryPoint": "從共同議題或觀課／互評活動進入，個人路徑與團體節奏並行。",
+      "pathwayLogic": "共同議題→共享知識節點→各自選修相關課程→互評與觀課證據→共同反思；同一教材支援不同成員進度。",
+      "typicalCycle": "以月為單位循環：共備→實踐→觀課／互評→反思→下一議題。",
+      "evidenceProduced": [
+        "互評紀錄",
+        "觀課彙總證據",
+        "共同修訂的教案"
+      ],
+      "agentSupport": "討論整理、觀點對照、peer agent 跨站觀點（逐次同意、去識別化）。",
+      "peerSupport": "同儕討論、觀課、教案互評、共同備課為核心。",
+      "exampleJourney": [
+        "學習圈共備文法單元",
+        "各自修文法與合作學習微模組",
+        "互評教案並觀課",
+        "共同檢視學生自由寫作證據"
+      ],
+      "references": {
+        "disciplineIds": [
+          "DISC-07",
+          "DISC-13",
+          "DISC-16"
+        ],
+        "competencyDomainIds": [
+          "d07-language-teaching-methodology",
+          "d11-classroom-management",
+          "d15-professional-development"
+        ],
+        "courseIds": [
+          "micro-language-expertise-jazzing-up-grammar",
+          "micro-classroom-interaction-collaborative-classroom"
+        ],
+        "knowledgeNodeIds": [
+          "KN-FORM-MEANING-USE",
+          "KN-PARTICIPATION-STRUCTURES",
+          "KN-PEER-FEEDBACK"
+        ]
+      }
+    }
+  ],
+  "modeSelectionRules": [
+    {
+      "rule": "diagnosis-first",
+      "description": "有明確短板證據時，優先建議能力本位或即時需求學習。"
+    },
+    {
+      "rule": "background",
+      "description": "無師培背景且目標為完整知識體系時，建議系統化研修，但入口由診斷決定。"
+    },
+    {
+      "rule": "urgency",
+      "description": "有迫切課堂問題時，建議即時需求學習，事後可回補理論。"
+    },
+    {
+      "rule": "output",
+      "description": "有明確產出目標（課程／教材／評量）時，建議專案導向學習。"
+    },
+    {
+      "rule": "interest",
+      "description": "有自選議題與研究意願時，建議自主探究學習。"
+    },
+    {
+      "rule": "community",
+      "description": "有同儕社群或共備需求時，建議協作學習，可與其他模式並行。"
+    },
+    {
+      "rule": "teacher-choice",
+      "description": "系統只建議，教師最終選擇；模式可隨時切換，已產出證據與進度保留。"
+    }
+  ],
+  "professionalLearningCycle": {
+    "titleZh": "教師專業學習循環",
+    "titleEn": "Teacher Professional Learning Cycle",
+    "principle": "每門課程都設計為可重複的八階段循環；教師在不同課程與模式中反覆經歷，逐步由知識消費者成為知識實踐者，再成為知識貢獻者。",
+    "stages": [
+      {
+        "id": "diagnose",
+        "titleEn": "Diagnose",
+        "titleZh": "診斷",
+        "purpose": "診斷先備知識與能力缺口",
+        "teacherBehavior": "提供去識別化證據、確認或修正診斷假設、選優先能力",
+        "systemAgentSupport": "診斷假設生成、短板視圖、證據模板",
+        "evidence": "基線證據與教師確認的優先能力",
+        "exitCriteria": "教師確認至少一個可檢驗假設與優先能力",
+        "growthCycleMapping": "Observe + Diagnose",
+        "microModuleMapping": "guided-demo baseline evidence + diagnosis review"
+      },
+      {
+        "id": "explore",
+        "titleEn": "Explore",
+        "titleZh": "探究",
+        "purpose": "探究問題、閱讀核心文獻",
+        "teacherBehavior": "提出探究問題、閱讀核心概念與參考來源、標記疑問",
+        "systemAgentSupport": "文獻方向與知識節點定位；不捏造引用",
+        "evidence": "探究問題與閱讀筆記",
+        "exitCriteria": "能說出問題與相關知識節點",
+        "growthCycleMapping": "Learn",
+        "microModuleMapping": "essential question + references (reference-only)"
+      },
+      {
+        "id": "understand",
+        "titleEn": "Understand",
+        "titleZh": "理解",
+        "purpose": "建立概念架構、解釋理論",
+        "teacherBehavior": "用自己的話解釋理論、連結既有經驗與課堂案例",
+        "systemAgentSupport": "概念對照、反例提問、架構整理",
+        "evidence": "概念架構圖或解釋文字",
+        "exitCriteria": "能解釋理論並預測課堂現象",
+        "growthCycleMapping": "Learn",
+        "microModuleMapping": "core concepts"
+      },
+      {
+        "id": "practice",
+        "titleEn": "Practice",
+        "titleZh": "練習",
+        "purpose": "案例分析與引導式練習",
+        "teacherBehavior": "分析教學案例、完成引導與獨立練習",
+        "systemAgentSupport": "案例回饋、rubric 對照",
+        "evidence": "練習成果與回饋紀錄",
+        "exitCriteria": "練習達到模組評量指標",
+        "growthCycleMapping": "Decide",
+        "microModuleMapping": "teaching case + guided/independent practice"
+      },
+      {
+        "id": "apply",
+        "titleEn": "Apply",
+        "titleZh": "應用",
+        "purpose": "應用於真實教學場域",
+        "teacherBehavior": "設計並執行一堂課小型實驗，只改一項變因",
+        "systemAgentSupport": "實驗設計檢核（準備≤15分鐘、指標預定）",
+        "evidence": "實驗計畫與課堂執行紀錄",
+        "exitCriteria": "完成實驗並收集可比較證據",
+        "growthCycleMapping": "Act",
+        "microModuleMapping": "authentic task"
+      },
+      {
+        "id": "assess",
+        "titleEn": "Assess",
+        "titleZh": "評量",
+        "purpose": "提供證明能力的學習證據",
+        "teacherBehavior": "提交第二次證據、與基線同法比較",
+        "systemAgentSupport": "證據整理、短板與進步視圖；不排名",
+        "evidence": "基線→第二次證據比較",
+        "exitCriteria": "證據齊全且方法可比較",
+        "growthCycleMapping": "Evaluate",
+        "microModuleMapping": "assessment indicators + second evidence"
+      },
+      {
+        "id": "reflect",
+        "titleEn": "Reflect",
+        "titleZh": "反思",
+        "purpose": "分析成果、錯誤與改善方向",
+        "teacherBehavior": "分析干擾因素、決定保留／調整／停止、訂下一步",
+        "systemAgentSupport": "反思提問、假設修正協助",
+        "evidence": "反思紀錄與下一輪目標",
+        "exitCriteria": "形成明確決策與下一問題",
+        "growthCycleMapping": "Evaluate",
+        "microModuleMapping": "reflection questions"
+      },
+      {
+        "id": "share",
+        "titleEn": "Share",
+        "titleZh": "分享",
+        "purpose": "分享經驗、教材與專業知識",
+        "teacherBehavior": "整理經驗與教材、回饋同儕、貢獻知識節點案例",
+        "systemAgentSupport": "分享格式整理、去識別化檢核",
+        "evidence": "分享作品或同儕回饋紀錄",
+        "exitCriteria": "產出可被他人引用的經驗或教材",
+        "growthCycleMapping": "(extends growth cycle)",
+        "microModuleMapping": "peer viewpoint / community contribution"
+      }
+    ],
+    "progression": [
+      {
+        "id": "knowledge-consumer",
+        "titleZh": "知識消費者",
+        "titleEn": "Knowledge Consumer",
+        "description": "閱讀、理解並接收專業知識；主要經歷 Explore 與 Understand。",
+        "evidence": "閱讀筆記、概念解釋"
+      },
+      {
+        "id": "knowledge-practitioner",
+        "titleZh": "知識實踐者",
+        "titleEn": "Knowledge Practitioner",
+        "description": "把知識應用於真實教學並以證據檢驗；主要經歷 Practice、Apply、Assess、Reflect。",
+        "evidence": "課堂實驗與第二次證據"
+      },
+      {
+        "id": "knowledge-contributor",
+        "titleZh": "知識貢獻者",
+        "titleEn": "Knowledge Contributor",
+        "description": "分享經驗、教材與專業知識，豐富共同知識圖譜；主要經歷 Share 並回饋同儕。",
+        "evidence": "分享作品、同儕回饋、知識節點案例"
+      }
+    ],
+    "modeTraversal": {
+      "structured-learning": {
+        "entryStage": "diagnose",
+        "speed": "steady, semester pace",
+        "collaboration": "optional study group",
+        "note": "完整走八階段，逐學科重複。"
+      },
+      "competency-based-learning": {
+        "entryStage": "diagnose",
+        "speed": "focused 2-4 weeks",
+        "collaboration": "peer challenges diagnosis",
+        "note": "由短板進入，Explore/Understand 只取相關節點。"
+      },
+      "just-in-time-learning": {
+        "entryStage": "explore",
+        "speed": "fast, single session + next lesson",
+        "collaboration": "peer practice tip",
+        "note": "先解問題，Diagnose 簡化，Share 可省略或延後。"
+      },
+      "project-based-learning": {
+        "entryStage": "diagnose",
+        "speed": "4-8 weeks, milestone based",
+        "collaboration": "co-planning and review",
+        "note": "Apply/Assess 以專案產出與試教為準，Share 為發表作品。"
+      },
+      "self-directed-inquiry": {
+        "entryStage": "explore",
+        "speed": "self-paced 4-12 weeks",
+        "collaboration": "research community",
+        "note": "Explore/Understand 最重，Assess 為探究證據品質。"
+      },
+      "collaborative-learning": {
+        "entryStage": "practice",
+        "speed": "monthly group rhythm",
+        "collaboration": "core: observation, review, co-planning",
+        "note": "Practice/Reflect/Share 由同儕共同完成，個人 Diagnose 並行。"
+      }
+    },
+    "growthCycleMapping": "Observe→Diagnose 對應 Diagnose；Learn 對應 Explore+Understand；Decide 對應 Practice 的實驗決策；Act 對應 Apply；Evaluate 對應 Assess+Reflect；Share 延伸成長循環至社群貢獻。",
+    "microModuleMapping": "微模組 essential question=Explore，core concepts=Understand，teaching case 與 practice=Practice，authentic task=Apply，assessment indicators=Assess，reflection questions=Reflect；Diagnose 由成長循環提供，Share 由 peer／社群提供。"
+  },
+  "licensing": "Original OEW doctrine and data; external resources reference-only.",
+  "pathwayContract": {
+    "version": "1.0",
+    "steps": [
+      "teacher-selects-or-declines-recommendation",
+      "confirm-goal-and-mode",
+      "diagnose-prerequisites",
+      "choose-node-or-short-remediation",
+      "produce-evidence",
+      "teacher-decides-next-step"
+    ],
+    "recommendationPolicy": "Recommendations explain their signals; teacher may accept, modify, decline, or switch modes at any time.",
+    "prerequisitePolicy": {
+      "types": [
+        "required",
+        "recommended"
+      ],
+      "requiredMissing": [
+        "offer-shortest-remediation",
+        "accept-teacher-confirmed-equivalent-evidence",
+        "allow-defer"
+      ],
+      "rule": "Never require a full prerequisite course by default; show time, outcome and alternatives for every node."
+    },
+    "switchPolicy": "Retain completed nodes, artifacts and consented aggregate evidence; recompute only unfinished steps. Switching is not failure.",
+    "longitudinalEvidence": {
+      "minimum": [
+        "method",
+        "baseline",
+        "followUpSameMethod",
+        "timepoint",
+        "confounders",
+        "teacherDecision"
+      ],
+      "decisions": [
+        "keep",
+        "adjust",
+        "stop",
+        "revise-hypothesis"
+      ],
+      "privacy": "De-identified aggregates only; sharing is optional; a single pre/post difference is not causal evidence."
+    },
+    "acceptanceCases": [
+      "structured-with-prior-competence",
+      "grammar-recognition-production-gap",
+      "self-directed-inquiry-source-quality",
+      "just-in-time-to-collaborative-with-consent"
+    ]
+  }
+}

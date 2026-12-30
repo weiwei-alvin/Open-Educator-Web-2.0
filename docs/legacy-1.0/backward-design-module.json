@@ -1,0 +1,412 @@
+{
+  "access": "public-static-json",
+  "approvalStatus": "approved",
+  "assessmentRubric": {
+    "dimensions": [
+      {
+        "id": "outcome-clarity",
+        "levels": [
+          "Goal names a topic only",
+          "Goal names observable performance",
+          "Goal includes conditions and criteria",
+          "Goal distinguishes recognition from independent use with criteria"
+        ],
+        "name": "Outcome clarity"
+      },
+      {
+        "id": "evidence-alignment",
+        "levels": [
+          "Evidence is a test score only",
+          "Evidence includes production",
+          "Evidence predefines attempt and accuracy measures",
+          "Evidence includes a parallel task and limits on causal claims"
+        ],
+        "name": "Evidence alignment"
+      },
+      {
+        "id": "activity-design",
+        "levels": [
+          "Activities rehearse recognition",
+          "Activities include guided production",
+          "Scaffold is planned and removable",
+          "Sequence fades support toward independent writing with revision"
+        ],
+        "name": "Activity design"
+      },
+      {
+        "id": "reflection-quality",
+        "levels": [
+          "Reflection reports success/failure only",
+          "Reflection cites aggregate evidence",
+          "Reflection compares baseline and parallel evidence",
+          "Reflection states keep/adjust/stop and the next testable change"
+        ],
+        "name": "Reflection quality"
+      }
+    ],
+    "notice": "Formative, dimension-level feedback only. Not a teacher ranking, certification, performance evaluation, or single teacher score."
+  },
+  "authenticTeachingTask": {
+    "instructions": "Teach one lesson: state the free-writing outcome, collect a two-minute baseline attempt, run guided sentence-combining with a removable scaffold, give focused feedback, require immediate revision, then collect a parallel free-writing sample. Record only de-identified aggregates: attempt rate, accurate-use rate, and common error patterns.",
+    "preparationMinutes": 15,
+    "stopAdjustConditions": [
+      "Stop and reteach if learners cannot attempt the structure even with the scaffold",
+      "Adjust scaffold removal if accuracy collapses only in longer sentences"
+    ],
+    "successEvidence": [
+      "Attempt rate compared with baseline",
+      "Accurate-use rate compared with baseline",
+      "Revision improves at least one target-structure error"
+    ],
+    "title": "One-lesson backward-design experiment"
+  },
+  "domainCodes": [
+    "D05",
+    "D06",
+    "D10"
+  ],
+  "essentialQuestions": [
+    "What would count as evidence that learners can use this grammar, not merely recognise it?",
+    "Which activity actually produces that evidence, and which activity only rehearses recognition?",
+    "What scaffold helps learners attempt the structure, and when should it be removed?"
+  ],
+  "estimatedMinutes": 40,
+  "furtherReading": [
+    {
+      "approvalStatus": "pending-human-approval",
+      "resourceId": "instructional-design-ucsd-course-design"
+    },
+    {
+      "approvalStatus": "pending-human-approval",
+      "resourceId": "assessment-evidence-cambridge-formative-assessment-kit"
+    },
+    {
+      "approvalStatus": "pending-human-approval",
+      "resourceId": "assessment-evidence-feedback-that-works"
+    }
+  ],
+  "guidedPractice": [
+    "Sort six evidence types into recognition evidence vs usable-grammar evidence.",
+    "Rewrite 'students understand the grammar' as an observable free-writing outcome with attempt and accuracy criteria.",
+    "Remove one planned activity that does not produce the defined evidence; replace it with guided production."
+  ],
+  "id": "MOD-C01",
+  "improvementPlan": "Choose one dimension with the clearest shortfall, redesign only that element for the next lesson, and compare the same aggregate measures on a parallel task.",
+  "independentPractice": [
+    "Apply the three-stage planner to one grammar point you will teach next week.",
+    "Write the parallel-task check before teaching, including what result would make you keep, adjust, or stop."
+  ],
+  "keyConcepts": [
+    "desired results",
+    "acceptable evidence",
+    "assessment alignment",
+    "scaffold removal",
+    "parallel task",
+    "attempt rate",
+    "accurate-use rate"
+  ],
+  "layer": "core",
+  "learningOutcomes": [
+    "Rewrite a grammar goal as observable free-writing performance, not only selected-response accuracy",
+    "Define acceptable evidence before choosing activities: attempt rate, accurate-use rate, and revision quality",
+    "Design one lesson sequence that moves from guided production to independent free writing with a removable scaffold",
+    "Predefine a parallel-task check and keep/adjust/stop conditions without claiming causal proof from one comparison"
+  ],
+  "licensing": "Module text is OEW-authored and creator-approved 2026-12-11 for formal publication. Third-party references are cited reference-only, not reproduced; linked external resources retain their own licenses and pending-human-approval status for reuse.",
+  "prerequisiteKnowledge": [
+    "Can state one language-learning goal in observable terms",
+    "Has de-identified aggregate baseline evidence from one class or learner"
+  ],
+  "prerequisites": [
+    "MOD-F01"
+  ],
+  "references": [
+    {
+      "citation": "Wiggins, G., & McTighe, J. (2005). Understanding by Design (2nd ed.). ASCD.",
+      "id": "wiggins-mctighe-2005",
+      "license": "All rights reserved by publisher; citation only.",
+      "type": "book",
+      "use": "Bibliographic reference for backward-design sequence only; no text copied."
+    },
+    {
+      "citation": "UC San Diego Digital Learning. Course Design Resources.",
+      "id": "instructional-design-ucsd-course-design",
+      "license": "See source site; pending-human-approval in resources.json.",
+      "type": "open-resource",
+      "url": "https://digitallearning.ucsd.edu/instructors/resources/course-design.html"
+    },
+    {
+      "citation": "Cambridge University Press & Assessment. Formative assessment kit.",
+      "id": "assessment-evidence-cambridge-formative-assessment-kit",
+      "license": "See source document; pending-human-approval in resources.json.",
+      "type": "open-resource",
+      "url": "https://www.cambridgeenglish.org/latinamerica/images/637019-end-of-year-celebration-and-formative-assessment-kit-2021.pdf"
+    }
+  ],
+  "reflectionQuestions": [
+    "Which evidence changed your mind about what learners can actually do?",
+    "Where did the scaffold help attempts, and where did it hide dependence?",
+    "What will you keep, adjust, or stop in the next lesson, and what evidence will you collect?"
+  ],
+  "researchEvidence": [
+    {
+      "claim": "Planning from desired results and acceptable evidence before activities is the core backward-design sequence used here.",
+      "evidenceType": "framework-book",
+      "limitation": "A design framework, not causal evidence that this module improves learner outcomes.",
+      "sourceId": "wiggins-mctighe-2005"
+    },
+    {
+      "claim": "Course-design guidance can support rewriting a lesson as desired result, acceptable evidence, then activities.",
+      "evidenceType": "open-resource-pending-human-approval",
+      "limitation": "Resource is pending creator approval and must not be recommended until approved.",
+      "sourceId": "instructional-design-ucsd-course-design"
+    },
+    {
+      "claim": "Formative assessment tools should be chosen by whether the result changes the next lesson.",
+      "evidenceType": "open-resource-pending-human-approval",
+      "limitation": "Resource is pending creator approval; applicability to this class must be checked by the teacher.",
+      "sourceId": "assessment-evidence-cambridge-formative-assessment-kit"
+    }
+  ],
+  "status": "approved",
+  "targetCompetencies": [
+    "d05-curriculum-design.backward-design",
+    "d05-curriculum-design.curriculum-alignment",
+    "d06-instructional-design.task-design",
+    "d06-instructional-design.scaffolding",
+    "d10-assessment-and-feedback.assessment-alignment",
+    "d10-assessment-and-feedback.formative-assessment"
+  ],
+  "teachingCase": {
+    "baseline": "24 of 28 learners answered target-grammar multiple-choice items correctly; accurate free-writing use was 32% of attempted target structures; only 9 of 28 attempted the structure more than once.",
+    "context": "Taiwan junior-high English, ages 13–15, CEFR A2, 28 students. Example case with illustrative aggregate data.",
+    "designMove": "Define free-writing evidence first, then plan guided sentence-combining, removable sentence frames, focused feedback, immediate revision, and a parallel free-writing check.",
+    "diagnosisShortfall": "Goal, evidence, and practice are misaligned: recognition is measured and rehearsed, while independent written use is the stated goal."
+  },
+  "theory": "Backward design starts from desired results, then determines acceptable evidence, then plans learning experiences. In this module the desired result is accurate, independent use of target grammar in free writing; selected-response accuracy is treated as partial evidence only. The design therefore aligns goal, evidence, scaffolded production, feedback, revision, and a parallel free-writing check.",
+  "title": "Backward Design for Language Teachers",
+  "version": "0.1.0",
+  "versionHistory": [
+    {
+      "change": "Pilot module created for Master Plan P0 curriculum gap; pending human approval.",
+      "date": "2026-12-11",
+      "version": "0.1.0"
+    }
+  ],
+  "stage1DesiredResults": {
+    "independentPerformance": "Rewrite a grammar goal as observable free-writing performance, not only selected-response accuracy",
+    "competencyIds": [
+      "d05-curriculum-design.backward-design",
+      "d05-curriculum-design.curriculum-alignment",
+      "d06-instructional-design.task-design",
+      "d06-instructional-design.scaffolding",
+      "d10-assessment-and-feedback.assessment-alignment",
+      "d10-assessment-and-feedback.formative-assessment"
+    ],
+    "transferGoals": [
+      "Apply the three-stage planner to a different skill (e.g. speaking or writing beyond grammar) starting from independent performance evidence.",
+      "Audit an existing textbook unit for recognition-only evidence and redesign one parallel task."
+    ],
+    "enduringUnderstandings": [
+      "Evidence of recognition is not evidence of usable knowledge; the assessment must match the claimed performance.",
+      "A scaffold helps only if its removal is planned and independence is then tested."
+    ],
+    "essentialQuestions": [
+      "What would count as evidence that learners can use this grammar, not merely recognise it?",
+      "Which activity actually produces that evidence, and which activity only rehearses recognition?",
+      "What scaffold helps learners attempt the structure, and when should it be removed?"
+    ],
+    "knowledgeNodeIds": [
+      "KN-BACKWARD-DESIGN",
+      "KN-CURRICULUM-ALIGNMENT",
+      "KN-TRANSFER",
+      "KN-SCAFFOLDING",
+      "KN-DECLARATIVE-PROCEDURAL"
+    ]
+  },
+  "transferGoals": [
+    "Apply the three-stage planner to a different skill (e.g. speaking or writing beyond grammar) starting from independent performance evidence.",
+    "Audit an existing textbook unit for recognition-only evidence and redesign one parallel task."
+  ],
+  "enduringUnderstandings": [
+    "Evidence of recognition is not evidence of usable knowledge; the assessment must match the claimed performance.",
+    "A scaffold helps only if its removal is planned and independence is then tested."
+  ],
+  "knowledgeNodeIds": [
+    "KN-BACKWARD-DESIGN",
+    "KN-CURRICULUM-ALIGNMENT",
+    "KN-TRANSFER",
+    "KN-SCAFFOLDING",
+    "KN-DECLARATIVE-PROCEDURAL"
+  ],
+  "diagnosticEntry": {
+    "prompt": "Before starting, answer honestly: What would count as evidence that learners can use this grammar, not merely recognise it?",
+    "evidenceToBring": "One de-identified aggregate baseline from your own teaching (counts, rates, or patterns; no student, school, or class identifiers).",
+    "routing": "If you cannot yet state the baseline, begin with the guided practice and collect it in the authentic task; if you already have baseline evidence, start from the performance task and use the concepts to interpret it."
+  },
+  "priorKnowledgeCheck": {
+    "questions": [
+      "In your own words, what does “desired results” mean in your classroom?",
+      "What de-identified evidence from your teaching shows the current state of this problem?",
+      "Which part of the essential question can you already answer, and which part is genuinely open?"
+    ],
+    "routing": "Record answers before reading the core concepts; revisit them at Reflection to see what changed. No score is computed."
+  },
+  "workedExample": {
+    "title": "Worked example (lightweight, pending creator review)",
+    "scenario": "{'baseline': '24 of 28 learners answered target-grammar multiple-choice items correctly; accurate free-writing use was 32% of attempted target structures; only 9 of 28 attempted the structure more than once.', 'context': 'Taiwan junior-high English, ages 13–15, CEFR A2, 28 students. Example case with illustrative aggregate data.', 'designMove': 'Define free-writing evidence first, then plan guided sentence-combining, removable sentence frames, focused feedback, immediate revision, and a parallel free-writing check.', 'diagnosisShortfall': 'Goal, evidence, and practice are misaligned: recognition is me",
+    "steps": [
+      "Start from the outcome: Rewrite a grammar goal as observable free-writing performance, not only selected-response accuracy",
+      "Name the concept doing the work: desired results.",
+      "Decide in advance what evidence would count, then teach, collect it the same way as the baseline, and choose keep, adjust, or stop."
+    ],
+    "annotation": "Expert-thinking annotation is intentionally lightweight in this repair pass; creator review should expand or replace it before approval."
+  },
+  "retrievalPractice": {
+    "timing": "Close the module, answer from memory, then check against the core concepts. Repeat after the authentic task.",
+    "prompts": [
+      "Without looking: explain “desired results” and give one classroom example.",
+      "Without looking: explain “acceptable evidence” and give one classroom example.",
+      "Without looking: explain “assessment alignment” and give one classroom example.",
+      "Answer the essential question in two sentences: What would count as evidence that learners can use this grammar, not merely recognise it?"
+    ]
+  },
+  "transferTask": {
+    "description": "Apply the three-stage planner to a different skill (e.g. speaking or writing beyond grammar) starting from independent performance evidence.",
+    "distinctFromAuthenticTask": "A new context (different class, skill, or material) without the module scaffold; the authentic task is the first, supported application.",
+    "evidence": "Same-method aggregate evidence as the authentic task, plus one sentence on what did not transfer."
+  },
+  "feedbackLoop": {
+    "source": "Self-assessment against the dimension rubric, plus peer or agent feedback on the artefact if available.",
+    "revisionOpportunity": "Revise the plan or artefact once after feedback, before the transfer task.",
+    "notice": "Formative only; no ranking, certification, or single score."
+  },
+  "shareExit": {
+    "artifact": "A one-page de-identified summary: problem, change made, aggregate evidence, keep/adjust/stop decision, and one reusable material or routine.",
+    "audience": "Peer teachers in a professional learning group, or the OEW knowledge commons after creator review.",
+    "contribution": "Moves the teacher from knowledge practitioner toward knowledge contributor; sharing is invitational, never a performance requirement."
+  },
+  "presentationLevels": {
+    "entryLevel": "L2-conceptual-learning",
+    "serves": [
+      "L1-quick-understanding",
+      "L2-conceptual-learning",
+      "L3-professional-application"
+    ],
+    "academicInquiry": "L4 references are reference-only pointers; primary-literature inquiry is an extension, not an entry threshold.",
+    "note": "Quick understanding orients but cannot replace the full learning cycle of this course."
+  },
+  "unitComponentCoverage": {
+    "learning-outcomes": {
+      "status": "present",
+      "field": "learningOutcomes"
+    },
+    "essential-questions": {
+      "status": "present",
+      "field": "essentialQuestion(s)"
+    },
+    "prior-knowledge-check": {
+      "status": "present",
+      "field": "priorKnowledgeCheck"
+    },
+    "conceptual-overview": {
+      "status": "present",
+      "field": "coreConcepts/keyConcepts"
+    },
+    "core-readings": {
+      "status": "partial-reference-only",
+      "field": "references (reference-only)"
+    },
+    "explicit-explanation": {
+      "status": "present",
+      "field": "coreConcepts explanations / theory"
+    },
+    "worked-examples": {
+      "status": "partial-lightweight",
+      "field": "workedExample"
+    },
+    "case-studies": {
+      "status": "present",
+      "field": "teachingCase"
+    },
+    "guided-practice": {
+      "status": "present",
+      "field": "guidedPractice"
+    },
+    "independent-practice": {
+      "status": "present",
+      "field": "independentPractice"
+    },
+    "retrieval-practice": {
+      "status": "present",
+      "field": "retrievalPractice"
+    },
+    "performance-task": {
+      "status": "present",
+      "field": "authenticTask / authenticTeachingTask"
+    },
+    "feedback": {
+      "status": "present",
+      "field": "rubric + feedbackLoop"
+    },
+    "reflection": {
+      "status": "present",
+      "field": "reflectionQuestions"
+    },
+    "transfer-task": {
+      "status": "present",
+      "field": "transferTask"
+    },
+    "references": {
+      "status": "present",
+      "field": "references"
+    }
+  },
+  "rubric": {
+    "dimensions": [
+      {
+        "id": "outcome-clarity",
+        "levels": [
+          "Goal names a topic only",
+          "Goal names observable performance",
+          "Goal includes conditions and criteria",
+          "Goal distinguishes recognition from independent use with criteria"
+        ],
+        "name": "Outcome clarity"
+      },
+      {
+        "id": "evidence-alignment",
+        "levels": [
+          "Evidence is a test score only",
+          "Evidence includes production",
+          "Evidence predefines attempt and accuracy measures",
+          "Evidence includes a parallel task and limits on causal claims"
+        ],
+        "name": "Evidence alignment"
+      },
+      {
+        "id": "activity-design",
+        "levels": [
+          "Activities rehearse recognition",
+          "Activities include guided production",
+          "Scaffold is planned and removable",
+          "Sequence fades support toward independent writing with revision"
+        ],
+        "name": "Activity design"
+      },
+      {
+        "id": "reflection-quality",
+        "levels": [
+          "Reflection reports success/failure only",
+          "Reflection cites aggregate evidence",
+          "Reflection compares baseline and parallel evidence",
+          "Reflection states keep/adjust/stop and the next testable change"
+        ],
+        "name": "Reflection quality"
+      }
+    ],
+    "notice": "Formative, dimension-level feedback only. Not a teacher ranking, certification, performance evaluation, or single teacher score."
+  },
+  "approvedAt": "2026-12-11",
+  "approvedBy": "creator"
+}

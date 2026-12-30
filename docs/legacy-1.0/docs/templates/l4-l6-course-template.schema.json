@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://open-educator-web.example/schemas/l4-l6-course-template.schema.json",
+  "title": "OEW L4–L6 learning design package",
+  "description": "Machine-checkable design template. A valid instance is not course approval, evidence of a teacher pilot, or a release decision.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "course", "units", "knowledgeNodes"],
+  "properties": {
+    "schemaVersion": {"const": "1.0.0"},
+    "course": {"$ref": "#/$defs/course"},
+    "units": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/unit"}},
+    "knowledgeNodes": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/knowledgeNode"}}
+  },
+  "$defs": {
+    "nonEmpty": {"type": "string", "minLength": 1},
+    "idList": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/nonEmpty"}},
+    "status": {"enum": ["draft", "draft-pending-creator-review", "approved-for-draft-pilot", "approved", "hold", "retired"]},
+    "course": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "title", "version", "humanStatus", "disciplineIds", "competencyIds", "prerequisites", "diagnosticEntry", "learningOutcomes", "transferGoals", "enduringUnderstandings", "essentialQuestions", "concepts", "literature", "activities", "practice", "evidence", "rubric", "transferTask", "accessibility", "licensing"],
+      "properties": {
+        "id": {"$ref": "#/$defs/nonEmpty"}, "title": {"$ref": "#/$defs/nonEmpty"}, "version": {"$ref": "#/$defs/nonEmpty"}, "humanStatus": {"$ref": "#/$defs/status"},
+        "disciplineIds": {"$ref": "#/$defs/idList"}, "competencyIds": {"$ref": "#/$defs/idList"}, "unitIds": {"$ref": "#/$defs/idList"}, "knowledgeNodeIds": {"$ref": "#/$defs/idList"},
+        "diagnosticEntry": {"type": "object", "additionalProperties": false, "required": ["prompts", "responseMode", "remediation"], "properties": {"prompts": {"$ref": "#/$defs/idList"}, "responseMode": {"$ref": "#/$defs/nonEmpty"}, "remediation": {"$ref": "#/$defs/nonEmpty"}}},
+        "prerequisites": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["id", "kind", "alternatives"], "properties": {"id": {"$ref": "#/$defs/nonEmpty"}, "kind": {"enum": ["required", "recommended"]}, "alternatives": {"type": "array", "items": {"$ref": "#/$defs/nonEmpty"}}}}},
+        "learningOutcomes": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["id", "statement", "condition", "criteria"], "properties": {"id": {"$ref": "#/$defs/nonEmpty"}, "statement": {"$ref": "#/$defs/nonEmpty"}, "condition": {"$ref": "#/$defs/nonEmpty"}, "criteria": {"$ref": "#/$defs/nonEmpty"}}}}, "transferGoals": {"$ref": "#/$defs/idList"}, "enduringUnderstandings": {"$ref": "#/$defs/idList"}, "essentialQuestions": {"$ref": "#/$defs/idList"},
+        "concepts": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["nodeId", "definition"], "properties": {"nodeId": {"$ref": "#/$defs/nonEmpty"}, "definition": {"$ref": "#/$defs/nonEmpty"}}}},
+        "literature": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["sourceId", "citation", "humanStatus", "use", "license"], "properties": {"sourceId": {"$ref": "#/$defs/nonEmpty"}, "citation": {"$ref": "#/$defs/nonEmpty"}, "humanStatus": {"$ref": "#/$defs/status"}, "use": {"$ref": "#/$defs/nonEmpty"}, "license": {"$ref": "#/$defs/nonEmpty"}, "url": {"type": "string", "format": "uri"}}}},
+        "activities": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["id", "stage", "description", "outcomeIds", "evidence"], "properties": {"id": {"$ref": "#/$defs/nonEmpty"}, "stage": {"enum": ["diagnose", "explore", "understand", "model", "guided-practice", "independent-practice", "apply", "feedback", "revision", "transfer", "reflect", "share"]}, "description": {"$ref": "#/$defs/nonEmpty"}, "outcomeIds": {"$ref": "#/$defs/idList"}, "evidence": {"$ref": "#/$defs/nonEmpty"}}}},
+        "practice": {"type": "object", "additionalProperties": false, "required": ["guided", "independent", "scaffoldFade"], "properties": {"guided": {"$ref": "#/$defs/idList"}, "independent": {"$ref": "#/$defs/idList"}, "scaffoldFade": {"$ref": "#/$defs/nonEmpty"}}},
+        "evidence": {"type": "object", "additionalProperties": false, "required": ["baseline", "performanceTask", "followUp", "privacy", "decisionRules"], "properties": {"baseline": {"$ref": "#/$defs/nonEmpty"}, "performanceTask": {"$ref": "#/$defs/nonEmpty"}, "followUp": {"$ref": "#/$defs/nonEmpty"}, "privacy": {"$ref": "#/$defs/nonEmpty"}, "decisionRules": {"$ref": "#/$defs/idList"}}},
+        "rubric": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["dimension", "levels", "formativeOnly"], "properties": {"dimension": {"$ref": "#/$defs/nonEmpty"}, "levels": {"type": "array", "minItems": 2, "items": {"$ref": "#/$defs/nonEmpty"}}, "formativeOnly": {"const": true}}}},
+        "transferTask": {"type": "object", "additionalProperties": false, "required": ["prompt", "unfamiliarContext", "independent", "successEvidence"], "properties": {"prompt": {"$ref": "#/$defs/nonEmpty"}, "unfamiliarContext": {"$ref": "#/$defs/nonEmpty"}, "independent": {"const": true}, "successEvidence": {"$ref": "#/$defs/idList"}}},
+        "accessibility": {"type": "object", "additionalProperties": false, "required": ["formats", "supports", "alternatives"], "properties": {"formats": {"$ref": "#/$defs/idList"}, "supports": {"$ref": "#/$defs/idList"}, "alternatives": {"$ref": "#/$defs/idList"}}},
+        "licensing": {"type": "object", "additionalProperties": false, "required": ["authorship", "thirdPartyUse", "releaseStatus"], "properties": {"authorship": {"$ref": "#/$defs/nonEmpty"}, "thirdPartyUse": {"$ref": "#/$defs/nonEmpty"}, "releaseStatus": {"$ref": "#/$defs/nonEmpty"}}}
+      }
+    },
+    "unit": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "parentCourseId", "title", "objectiveIds", "prerequisiteNodeIds", "conceptNodeIds", "activityIds", "evidenceIds", "humanStatus"],
+      "properties": {"id": {"$ref": "#/$defs/nonEmpty"}, "parentCourseId": {"$ref": "#/$defs/nonEmpty"}, "title": {"$ref": "#/$defs/nonEmpty"}, "objectiveIds": {"$ref": "#/$defs/idList"}, "prerequisiteNodeIds": {"type": "array", "items": {"$ref": "#/$defs/nonEmpty"}}, "conceptNodeIds": {"$ref": "#/$defs/idList"}, "activityIds": {"$ref": "#/$defs/idList"}, "evidenceIds": {"$ref": "#/$defs/idList"}, "humanStatus": {"$ref": "#/$defs/status"}}
+    },
+    "knowledgeNode": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "parentUnitId", "title", "definition", "prerequisiteIds", "sourceIds", "humanStatus"],
+      "properties": {"id": {"$ref": "#/$defs/nonEmpty"}, "parentUnitId": {"$ref": "#/$defs/nonEmpty"}, "title": {"$ref": "#/$defs/nonEmpty"}, "definition": {"$ref": "#/$defs/nonEmpty"}, "prerequisiteIds": {"type": "array", "items": {"$ref": "#/$defs/nonEmpty"}}, "sourceIds": {"$ref": "#/$defs/idList"}, "humanStatus": {"$ref": "#/$defs/status"}}
+    }
+  }
+}

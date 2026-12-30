@@ -1,0 +1,18 @@
+{
+  "exports": [
+    {
+      "aliases": [
+        "open_educator_peer",
+        "peer_companion"
+      ],
+      "front_man": "peer_companion",
+      "network": "open_educator_peer",
+      "url": "open_educator_peer"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  },
+  "protocol": "nsdeploy-link/v1"
+}

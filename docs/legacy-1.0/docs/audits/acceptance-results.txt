@@ -1,0 +1,770 @@
+OEW 2026-12-13 · 5461b8c6ade82396400a68d587f82aca577e11d2
+Node 24.24.0 / Chromium 158.0.8127.0
+suite = node --test tests/*.test.mjs. tN = issue N Node command in acceptance-matrix.csv.
+atest/btest/ctest = independent branch reruns. Public targets = all-live / web / peer.
+Wrong revision guard (expected exit 1), diagnostic excerpt:
+Error: Wrong build tool revision. Expected ddbb57adcf576c3ab1563766ee2adc59b8a990a3
+Before BYOK correction, diagnostic excerpt: playwright._impl._errors.Error: Page.evaluate: Error: persistent setup
+
+=== suite ===
+✔ agent-facing contracts use the current discipline and graph counts (48.378039ms)
+✔ agent summaries preserve area membership, display order and content approval by stable ID (10.6098ms)
+✔ agent contracts keep pending learning assets out of recommendations (19.365705ms)
+✔ web exact roster, local action ceiling and closed peer policy (10.615529ms)
+✔ growth_companion actual tool table, delegation, presentation and dispatch (13.717397ms)
+✔ challenge_diagnoser actual tool table, delegation, presentation and dispatch (3.921865ms)
+✔ learning_path_designer actual tool table, delegation, presentation and dispatch (9.173705ms)
+✔ reflection_partner actual tool table, delegation, presentation and dispatch (2.717739ms)
+✔ peer exact roster, local action ceiling and closed peer policy (0.678543ms)
+✔ peer_companion actual tool table, delegation, presentation and dispatch (2.325287ms)
+✔ viewpoint_specialist actual tool table, delegation, presentation and dispatch (4.659167ms)
+✔ identical policies on both origins and unknown roles denied (8.140566ms)
+✔ network is valid, has no demo mode and keeps its grounding and partner rules (23.180809ms)
+✔ agentTools are local-only page actions or shared bridge actions, with no TODO left (23.05593ms)
+✔ a shared write lists exact callers, never "*" (1.091406ms)
+✔ front agent reads page state through a website tool (20.070318ms)
+ℹ Each model call sends 6514 characters of system prompt and 8825 of tool definitions.
+✔ the write tool changes the state and refuses an unknown ID (30.743874ms)
+✔ irreversible action needs confirmation and a decline changes nothing (15.732115ms)
+✔ each irreversible action has its own dialog words (1.349856ms)
+✔ the page has no template text left (3.474751ms)
+✔ the dialog shows the real call and changes nothing (3.460919ms)
+✔ only the dialog's confirm button confirms (2.90414ms)
+✔ a call the site would refuse opens no dialog (23.921065ms)
+✔ a partner's action with the same name gets the runtime's dialog (2.308192ms)
+✔ a chat form that bundles the irreversible action runs nothing (4.580458ms)
+✔ other chat forms with several actions get the runtime's dialog (0.21233ms)
+✔ the consent card gets focus, and focus then returns to the chat (0.744783ms)
+✔ a visitor typing in the page's form keeps focus when a consent card appears (0.189676ms)
+✔ an approved irreversible call stores the record (16.104196ms)
+✔ the chat asks for a key only when the site needs one from the visitor (0.315215ms)
+✔ peer consent displays full summary, refuses unapproved shapes and never returns always (2.043873ms)
+✔ rubric dimensions use the provisional RS-001 weights totalling 100 (6.224257ms)
+✔ scoreCaseDecision reports dimension scores, shortfalls, and next focus (1.123654ms)
+✔ compareCaseDecisions calculates DQG, ITG, and dimension-level progress (18.74591ms)
+✔ identifyShortfalls can limit the number of focus dimensions (0.412572ms)
+✔ validation rejects missing, unknown, fractional, and out-of-range levels (1.168843ms)
+✔ outputs contain no ranking, certification, or performance fields (4.21712ms)
+✔ runtime refuses a missing BYOK key before making a provider request and preserves draft (2.122801ms)
+✔ runtime classifies an invalid BYOK key without losing synthetic draft (14.301187ms)
+✔ connection loss and malformed diagnosis both retain the draft and reject output (3.888834ms)
+✔ offline BYOK smoke runs blank→delegated diagnosis→validated draft, while save/peer remain denied (137.672903ms)
+✔ BYOK smoke rejects non-HTTPS providers before any fetch (2.264295ms)
+✔ core disciplines: 5 knowledge areas (L1) and 21 disciplines (L2), stable ids (27.202483ms)
+✔ discipline competency mapping uses valid D01-D15 ids; prerequisites acyclic (25.806809ms)
+✔ six-level hierarchy: levels, parents, Backward Design branch, asset classification (15.91474ms)
+✔ site action data and curriculum-map cross-reference (10.487456ms)
+✔ DISC-17–DISC-21 content remains review-pending and has graph references (4.514137ms)
+✔ shared approved catalog has the exact canonical ID set (35.888102ms)
+✔ finder filters by query, discipline, skill, and time (0.783752ms)
+✔ every quiz option maps to a real course and known skill area (0.39746ms)
+✔ recommendations follow answers, carry rationale, and never rank (0.999407ms)
+✔ featured learning: four homepage courses, full finder and quiz in Academy (4.012271ms)
+✔ coverage matrix enumerates all 21 × 45 pairs without claiming detailed validation (59.509145ms)
+✔ gap list uses exact approved tags from all 14 modules and MOD-C01 (21.847027ms)
+✔ L3 index has exactly one stable pending outline per discipline (15.37687ms)
+✔ L3 validator rejects dangling courses and recommendation leakage (5.000161ms)
+✔ curriculum map covers five layers and D01-D15 with valid prerequisites (17.855467ms)
+✔ pilot module is complete, traceable, and creator-approved; external reading pending (6.931002ms)
+✔ site actions expose curriculum and pilot module structured data (0.68299ms)
+✔ example case narrative flows shortfall -> module -> practice -> reflection -> progress (2.693622ms)
+✔ accepts a structured diagnosis with approved IDs and qualitative confidence (11.67733ms)
+✔ accepts JSON text from a model but rejects malformed JSON (0.488496ms)
+✔ rejects more than three hypotheses and missing required fields (0.410158ms)
+✔ rejects unknown competency, resource, and citation IDs (0.229497ms)
+✔ rejects percentage or numeric confidence and unapproved citation fields (2.264716ms)
+✔ extracts competency IDs from the public framework shape (0.31838ms)
+✔ live BYOK state starts blank and distinct from guided demo (0.251489ms)
+✔ failure states preserve the draft and explain the next step (0.333223ms)
+✔ classifies common BYOK failures without exposing credentials (0.28525ms)
+✔ sanitizes API keys from records, exports, URLs, logs, and peer payloads (0.85493ms)
+✔ example case is labelled as illustrative aggregate data with the agreed context (18.949828ms)
+✔ baseline evidence separates aggregate observations from interpretations (0.438201ms)
+✔ diagnosis has at most three complete falsifiable hypotheses and no scoring fields (0.327865ms)
+✔ teacher reviews every hypothesis before learning-path generation is unlocked (5.445903ms)
+✔ a rejected hypothesis cannot become the primary hypothesis (0.6103ms)
+✔ workspace renders the diagnosis review and blocks learning path until confirmation (15.477382ms)
+✔ teacher progress view shows shortfalls and dimension-level change without ranking (14.36919ms)
+✔ homepage is seven sections; workspaces separated into workspace view (22.73732ms)
+✔ 06 continue your journey: real local records only, hidden for new visitors (13.346899ms)
+✔ 07 philosophy manifesto replaces why-this-exists (10.578704ms)
+✔ reconfiguration: quiz standalone, JSON advanced, AI settings collapsible (3.803416ms)
+✔ palette harmonised to creator proposal, AA pairs recorded (2.973855ms)
+✔ home and workspace views mount once and router exposes only the selected view (18.027988ms)
+✔ manual inquiry requires evidence on both occasions and teacher decision (9.722883ms)
+✔ inquiry accepts the complete approved catalog and rejects withheld or unknown IDs (0.550941ms)
+✔ manual evidence survives export but stays out of assistant persistence (5.390469ms)
+✔ design order is competency -> assessment -> materials, never content-first (1.172628ms)
+✔ three backward-design stages carry the required fields (0.198008ms)
+✔ quality gates and audit checklist have pass criteria (0.114793ms)
+✔ eight-stage learning cycle is fully mapped (0.100722ms)
+✔ audit covers all 14 micro-modules plus the pilot with gaps (4.251603ms)
+✔ MOD-C01 reference contract aligns evidence, scaffold fading, feedback, and transfer (0.326372ms)
+✔ knowledge graph: >=60 unique L6 nodes across 21 disciplines, stored once (64.2334ms)
+✔ edges are typed with existing endpoints and rationale (13.131293ms)
+✔ transfer node is referenced across DISC-03/09/12/06 (15.543781ms)
+✔ competency codes valid D01-D15; course ids exist; doctrine present (64.064024ms)
+✔ pathway hook traverses competency -> nodes -> courses; site action reads graph (1.182283ms)
+✔ L4-L6 schema is valid JSON Schema and accepts its complete example (341.641807ms)
+✔ example references resolve across course, unit, knowledge nodes, activities and sources (0.442338ms)
+✔ schema requires the complete course-design and human-review contract (0.171188ms)
+✔ System 04 defines exactly the eight support mechanisms in order (5.215526ms)
+✔ each mechanism has complete fields and honest status (0.653105ms)
+✔ status summary matches mechanism statuses (0.176727ms)
+✔ AI is a support layer with seven roles, not the core product (0.222496ms)
+✔ doctrine and guardrails hold OEW理念 (0.19893ms)
+✔ System 04 navigation, evidence, consent, privacy, and fallback are explicit (0.304699ms)
+✔ six learning modes with required fields (1.121962ms)
+✔ referenced discipline/competency/course/node ids exist (0.416548ms)
+✔ mode selection is diagnosis-based and teacher chooses (0.151558ms)
+✔ professional learning cycle has eight stages with evidence and exit criteria (1.328884ms)
+✔ progression consumer to practitioner to contributor (0.167642ms)
+✔ each mode traverses cycle differently (0.200432ms)
+✔ pathway contract protects teacher choice, prerequisite alternatives, and longitudinal evidence (0.286943ms)
+✔ MAP-004 audit traces every untagged competency to approved text and its cited source (27.125698ms)
+✔ canonical micro-modules: 14 original modules match resources, creator-approved (12.194761ms)
+✔ approval gate: approved modules recommended; synthetic pending never recommended (7.247319ms)
+✔ site integration: get_micro_modules metadata and full content (3.447999ms)
+✔ peer catalog includes approved micro-module metadata; external resources pending (2.48595ms)
+✔ payload preview shows the exact allowlisted de-identified payload, destination, and purpose (4.625306ms)
+✔ payload builder rejects sensitive fields instead of silently forwarding them (0.675559ms)
+✔ payload builder rejects identifier-like text in otherwise allowed fields (0.266962ms)
+✔ peer call requires fresh consent and consumes it after one attempt (1.393481ms)
+✔ consent is bound to the exact preview and cannot be reused for a changed payload (1.008141ms)
+✔ unavailable peer preserves the draft and returns an actionable next step (1.481164ms)
+✔ peer response is labelled as an alternative viewpoint with one contextual practice (0.249446ms)
+✔ peer response cannot modify the teacher record or replace the confirmed diagnosis (0.388786ms)
+✔ teacher can accept, edit, or ignore the peer viewpoint without changing the confirmed diagnosis (1.291007ms)
+✔ public catalog exposes framework, modules, resources with source and licence (28.139216ms)
+✔ peer bridge shares only public reads to any caller (2.455873ms)
+✔ peer manifest and network are discovery-ready and read-only (9.998779ms)
+✔ consented payload contains no key or private context; response stays bounded (2.684669ms)
+✔ saving requires explicit confirmation (1.814847ms)
+✔ confirmed save reloads the sanitized cycle (2.900464ms)
+✔ saving the same cycle replaces it and delete-all removes saved cycles (2.888696ms)
+✔ Markdown export is human-readable and excludes sensitive fields (0.96123ms)
+✔ JSON export includes schema and framework versions without sensitive fields (0.351921ms)
+✔ sanitizer strips identifier and credential fields recursively (0.167753ms)
+✔ P0-1 wizard: five steps, validation gates, resume draft (16.791673ms)
+✔ P0-2 needs entry routes to finder preset, quiz, or cycle in plain language (2.266288ms)
+✔ P1-1 course reader normalises all 15 real courses with neighbours and progress (95.243796ms)
+✔ P1-2 studio alignment check, save, and export (4.935954ms)
+✔ P1-3 dashboard from local records only, honest empty state, no ranking (48.293967ms)
+✔ priority build is wired into the page without internal language (3.035088ms)
+✔ reference implementation is MOD-C01 under DISC-09 with final competency (1.265438ms)
+✔ journey has seven ordered stages with evidence, supports, honest status (0.251299ms)
+✔ eight supports and seven validation gates gate scaling (0.145389ms)
+✔ product IA defines eight areas sharing one data model plus AI layer (0.231369ms)
+✔ openness checklist covers twelve requirements with honest status (0.193702ms)
+✔ bridge exposes exactly nine public reads and no private cycle state (22.050114ms)
+✔ published configuration contains no credential literals or local filesystem paths (13.313127ms)
+✔ documented public reads match both registries and exclude private local actions (7.781946ms)
+✔ workspace delete clears shared records, current diagnosis and both export formats immediately (7.300289ms)
+✔ dashboard delete clears shared records, current diagnosis and both export formats immediately (0.457861ms)
+✔ cancel preserves saved data and diagnosis (0.801098ms)
+✔ failure to remove one key is reported and does not skip other keys (0.276788ms)
+✔ Modern Academic shell: tokens, fonts, grouped nav, editorial hero (8.661323ms)
+✔ assistant rethemed to brand pine, no default blue remains (1.269014ms)
+✔ existing functionality anchors preserved (2.080397ms)
+✔ hero: editorial photo, exactly two primary actions, mission small (0.747388ms)
+✔ choose your starting point: four purposes, pain cards one layer down (2.643927ms)
+✔ growth cycle: branded eight-stage diagram after featured learning (1.275343ms)
+✔ case of the week: data-driven, honest metrics, after growth cycle (4.672727ms)
+✔ resource library honestly reports fifteen-domain coverage gaps (6.025107ms)
+✔ recommendations accept only known approved resource IDs (2.76497ms)
+✔ learning path contains one approved micro-module and constrained experiment (0.491921ms)
+✔ experiment validation rejects scope and preparation violations (0.362286ms)
+✔ all 15 courses meet System 03 Stage 1/2 repair fields, creator-approved (8.729434ms)
+✔ unit component standard has 16 components and explicit coverage (0.511852ms)
+✔ four presentation levels on nodes and courses, with guardrails (5.215806ms)
+✔ site actions expose learning and instructional systems (1.682717ms)
+✔ peer catalog carries system metadata and approved courses (0.390899ms)
+✔ reader formats featured course citations without object or undefined placeholders (10.790774ms)
+✔ returning homepage ignores untouched wizard and tolerates malformed deep links (2.555354ms)
+✔ MOD-C01 reader exposes the complete learner journey and preserves source status (7.750419ms)
+✔ course deep links cannot load withheld or unregistered material (5.917805ms)
+✔ #6 save requires confirmation, reload restores guided state, export/delete exclude secrets (11.710491ms)
+✔ #5 external resources stay pending; approved micro-module learning path succeeds (27.366381ms)
+✔ #4 invalid live diagnosis is rejected at workspace and site-action seams, draft preserved (1.535606ms)
+✔ #7 peer preview/consent is per-attempt, local, and decision does not replace diagnosis (3.368109ms)
+✔ workspace UI renders approval, validation, and peer-preview labels (9.732318ms)
+ℹ tests 180
+ℹ suites 0
+ℹ pass 180
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1701.450925
+exit 0
+
+=== schema ===
+PASS curriculum-module-index.json
+PASS docs/templates/l4-l6-course-template.example.json
+exit 0
+
+=== index ===
+Validated 21 L3 outline records against disciplines, knowledge nodes, prerequisites, and existing courses.
+exit 0
+
+=== coverage ===
+Wrote compact 21 × 45 implicit coverage matrix (945 pairs).
+exit 0
+
+=== syntax ===
+exit 0
+
+=== pinned ===
+Pinned build ddbb57adcf576c3ab1563766ee2adc59b8a990a3
+web PASS 0 errors
+peer PASS 0 errors
+exit 0
+
+=== candidate ===
+Compatibility probe only c664b0f2a7b8bb9a7d2a82468dfe474c4725001a
+web FAIL 28 errors
+ERROR: actions.agentTools lists get_growth_cycle_state, but no agent lists website_get_growth_cycle_state in its tools, so no agent can call it. List website_get_growth_cycle_state in the tools of each agent that uses it.
+ERROR: actions.agentTools lists get_competency_framework, but no agent lists website_get_competency_framework in its tools, so no agent can call it. List website_get_competency_framework in the tools of each agent that uses it.
+ERROR: actions.agentTools lists get_demo_growth_cycle, but no agent lists website_get_demo_growth_cycle in its tools, so no agent can call it. List website_get_demo_growth_cycle in the tools of each agent that uses it.
+ERROR: actions.agentTools lists get_curriculum_map, but no agent lists website_get_curriculum_map in its tools, so no agent can call it. List website_get_curriculum_map in the tools of each agent that uses it.
+ERROR: actions.agentTools lists get_core_disciplines, but no agent lists website_get_core_disciplines in its tools, so no agent can call it. List website_get_core_disciplines in the tools of each agent that uses it.
+ERROR: actions.agentTools lists get_knowledge_graph, but no agent lists website_get_knowledge_graph in its tools, so no agent can call it. List website_get_knowledge_graph in the tools of each agent that uses it.
+ERROR: actions.agentTools lists get_learning_system, but no agent lists website_get_learning_system in its tools, so no agent can call it. List website_get_learning_system in the tools of each agent that uses it.
+ERROR: actions.agentTools lists get_instructional_system, but no agent lists website_get_instructional_system in its tools, so no agent can call it. List website_get_instructional_system in the tools of each agent that uses it.
+ERROR: actions.agentTools lists get_pilot_module, but no agent lists website_get_pilot_module in its tools, so no agent can call it. List website_get_pilot_module in the tools of each agent that uses it.
+ERROR: actions.agentTools lists get_micro_modules, but no agent lists website_get_micro_modules in its tools, so no agent can call it. List website_get_micro_modules in the tools of each agent that uses it.
+ERROR: actions.agentTools lists set_growth_cycle_draft, but no agent lists website_set_growth_cycle_draft in its tools, so no agent can call it. List website_set_growth_cycle_draft in the tools of each agent that uses it.
+ERROR: actions.agentTools lists save_growth_cycle, but no agent lists website_save_growth_cycle in its tools, so no agent can call it. List website_save_growth_cycle in the tools of each agent that uses it.
+ERROR: growth_companion: instructions mention website_get_competency_framework, but its tools do not list website_get_competency_framework. An agent can call only the website tools it lists.
+ERROR: growth_companion: instructions mention website_get_demo_growth_cycle, but its tools do not list website_get_demo_growth_cycle. An agent can call only the website tools it lists.
+ERROR: growth_companion: instructions mention website_get_curriculum_map, but its tools do not list website_get_curriculum_map. An agent can call only the website tools it lists.
+ERROR: growth_companion: instructions mention website_get_core_disciplines, but its tools do not list website_get_core_disciplines. An agent can call only the website tools it lists.
+ERROR: growth_companion: instructions mention website_get_pilot_module, but its tools do not list website_get_pilot_module. An agent can call only the website tools it lists.
+ERROR: growth_companion: instructions mention website_get_micro_modules, but its tools do not list website_get_micro_modules. An agent can call only the website tools it lists.
+ERROR: growth_companion: instructions mention website_get_knowledge_graph, but its tools do not list website_get_knowledge_graph. An agent can call only the website tools it lists.
+ERROR: growth_companion: instructions mention website_get_learning_system, but its tools do not list website_get_learning_system. An agent can call only the website tools it lists.
+ERROR: growth_companion: instructions mention website_get_instructional_system, but its tools do not list website_get_instructional_system. An agent can call only the website tools it lists.
+ERROR: growth_companion: instructions mention website_set_growth_cycle_draft, but its tools do not list website_set_growth_cycle_draft. An agent can call only the website tools it lists.
+ERROR: growth_companion: instructions mention website_save_growth_cycle, but its tools do not list website_save_growth_cycle. An agent can call only the website tools it lists.
+ERROR: challenge_diagnoser: instructions mention website_get_competency_framework, but its tools do not list website_get_competency_framework. An agent can call only the website tools it lists.
+ERROR: learning_path_designer: instructions mention website_get_competency_framework, but its tools do not list website_get_competency_framework. An agent can call only the website tools it lists.
+ERROR: learning_path_designer: instructions mention website_get_curriculum_map, but its tools do not list website_get_curriculum_map. An agent can call only the website tools it lists.
+ERROR: learning_path_designer: instructions mention website_get_pilot_module, but its tools do not list website_get_pilot_module. An agent can call only the website tools it lists.
+ERROR: reflection_partner: instructions mention website_get_competency_framework, but its tools do not list website_get_competency_framework. An agent can call only the website tools it lists.
+peer FAIL 7 errors
+ERROR: actions.agentTools lists get_peer_contract, but no agent lists website_get_peer_contract in its tools, so no agent can call it. List website_get_peer_contract in the tools of each agent that uses it.
+ERROR: actions.agentTools lists get_public_catalog, but no agent lists website_get_public_catalog in its tools, so no agent can call it. List website_get_public_catalog in the tools of each agent that uses it.
+ERROR: actions.agentTools lists search_public_catalog, but no agent lists website_search_public_catalog in its tools, so no agent can call it. List website_search_public_catalog in the tools of each agent that uses it.
+ERROR: peer_companion: instructions mention website_get_peer_contract, but its tools do not list website_get_peer_contract. An agent can call only the website tools it lists.
+ERROR: peer_companion: instructions mention website_search_public_catalog, but its tools do not list website_search_public_catalog. An agent can call only the website tools it lists.
+ERROR: peer_companion: instructions mention website_get_public_catalog, but its tools do not list website_get_public_catalog. An agent can call only the website tools it lists.
+ERROR: viewpoint_specialist: instructions mention website_get_peer_contract, but its tools do not list website_get_peer_contract. An agent can call only the website tools it lists.
+exit 1
+
+=== inquiry ===
+390 backward-design-for-language-teachers
+390 micro-learner-context-mixed-ability-needs-analysis
+390 micro-learner-context-cambridge-learning-and-learner
+390 micro-language-expertise-jazzing-up-grammar
+390 micro-language-expertise-phonemic-chart-activities
+390 micro-instructional-design-ucsd-course-design
+390 micro-instructional-design-cast-udl-guidelines
+390 micro-classroom-interaction-asking-questions
+390 micro-classroom-interaction-collaborative-classroom
+390 micro-assessment-evidence-cambridge-formative-assessment-kit
+390 micro-assessment-evidence-feedback-that-works
+390 micro-technology-ai-unesco-teacher-framework
+390 micro-technology-ai-digcompedu-framework
+390 micro-ethics-reflection-taking-responsibility-pd
+390 micro-ethics-reflection-classroom-action-research
+390 PASS: consent, resume, keyboard, labels, course, evidence, JSON, deletion, malformed link
+1280 backward-design-for-language-teachers
+1280 micro-learner-context-mixed-ability-needs-analysis
+1280 micro-learner-context-cambridge-learning-and-learner
+1280 micro-language-expertise-jazzing-up-grammar
+1280 micro-language-expertise-phonemic-chart-activities
+1280 micro-instructional-design-ucsd-course-design
+1280 micro-instructional-design-cast-udl-guidelines
+1280 micro-classroom-interaction-asking-questions
+1280 micro-classroom-interaction-collaborative-classroom
+1280 micro-assessment-evidence-cambridge-formative-assessment-kit
+1280 micro-assessment-evidence-feedback-that-works
+1280 micro-technology-ai-unesco-teacher-framework
+1280 micro-technology-ai-digcompedu-framework
+1280 micro-ethics-reflection-taking-responsibility-pd
+1280 micro-ethics-reflection-classroom-action-research
+1280 PASS: consent, resume, keyboard, labels, course, evidence, JSON, deletion, malformed link
+exit 0
+exit 0
+
+=== lifecycle ===
+PASS #portfolio-tools same page, other tab, no exports, reload, unrelated storage kept
+PASS #portfolio-dashboard same page, other tab, no exports, reload, unrelated storage kept
+exit 0
+
+=== byok-session ===
+PASS main session, reload, new independent tab, removal, no persistent key
+PASS peer/ session, reload, new independent tab, removal, no persistent key
+exit 0
+
+=== c01 ===
+PASS Chromium 158.0.8127.0 390px MOD-C01 9/9 stages, 4 rubric dimensions, version and citations
+PASS Chromium 158.0.8127.0 1280px backward-design-for-language-teachers 9/9 stages, 4 rubric dimensions, version and citations
+exit 0
+
+=== bridge-local ===
+http://127.0.0.1:44179 200 Open Educator Web — Empowering every educator to become a better educator
+PASS synthetic data isolation and denial of three private actions
+PASS open_educator_peer executed ['get_peer_contract', 'get_public_catalog', 'search_public_catalog']
+http://127.0.0.1:40387 200 Open Educator Peer Viewpoint
+PASS synthetic data isolation and denial of three private actions
+PASS open_educator_web executed ['get_competency_framework', 'get_demo_growth_cycle', 'get_curriculum_map', 'get_core_disciplines', 'get_knowledge_graph', 'get_learning_system', 'get_instructional_system', 'get_pilot_module', 'get_micro_modules']
+exit 0
+
+=== peer-local ===
+PASS simulated consent, exact payload, one attempt, ignore, offline fallback
+exit 0
+
+=== all-live ===
+https://open-educator-web.pages.dev 200 Open Educator Web — Empowering every educator to become a better educator
+CORS agent-manifest.json ['actions', 'agent_mcp', 'allowed_peers', 'brand', 'deployment']
+CORS open_educator_peer.network.json ['metadata', 'llm_config', 'max_steps', 'cruse', 'commondefs']
+CORS public-catalog.json ['schemaVersion', 'generatedAt', 'discovery', 'counts', 'entries']
+CORS links.json ['version', 'networks']
+CORS .well-known/nsdeploy.json ['exports', 'imports', 'link_updates', 'protocol']
+PASS open_educator_peer executed ['get_peer_contract', 'get_public_catalog', 'search_public_catalog']
+https://open-educator-peer.pages.dev 200 Open Educator Peer Viewpoint
+CORS agent-manifest.json ['brand', 'networks', 'llm_router', 'allowed_peers', 'peer_policy']
+CORS open_educator_web.network.json ['metadata', 'llm_config', 'max_steps', 'cruse', 'link_labels']
+CORS core-disciplines.json ['id', 'schemaVersion', 'version', 'status', 'titleZh']
+CORS links.json ['version', 'networks']
+CORS .well-known/nsdeploy.json ['protocol', 'exports', 'imports', 'link_updates']
+PASS open_educator_web executed ['get_competency_framework', 'get_demo_growth_cycle', 'get_curriculum_map', 'get_core_disciplines', 'get_knowledge_graph', 'get_learning_system', 'get_instructional_system', 'get_pilot_module', 'get_micro_modules']
+0
+
+=== web ===
+Partner network: https://open-educator-web.pages.dev/open_educator_web
+Caller origin: https://open-educator-peer.pages.dev
+Read: https://open-educator-web.pages.dev/agent-manifest.json (200)
+Read: https://open-educator-web.pages.dev/open_educator_web.network.json (200)
+Read: https://open-educator-web.pages.dev/links.json (200)
+Read: https://open-educator-web.pages.dev/bridge/action-bridge (200)
+Read: https://open-educator-web.pages.dev/runtime/action-bridge.js (200)
+Read: https://open-educator-web.pages.dev/bridge/agent-manifest.json (200)
+Read: https://open-educator-web.pages.dev/bridge/bridge-actions.js (200)
+
+What the partner's network can reach. It runs in this site's visitor's browser, on the visitor's key, and its instructions read every request.
+Its bridge loads https://open-educator-web.pages.dev/bridge/bridge-actions.js. The partner's agents get the reads in it that list this site's origin or "*" in callerOrigins and are in the partner's actions.agentTools. Each runs in a hidden frame on the partner's origin.
+Its front agent's instructions start: "You are the Open Educator Web growth companion for language teachers. Reply in the teacher's language, including Traditional Chinese when they use it."
+It runs on the visitor's model, or else this site's front-agent model, within this site's step limit. Below are the models it names:
+  - growth_companion (front agent): model alibaba/qwen3.8-flash, max_steps 12
+      partner network https://open-educator-peer.pages.dev/open_educator_peer (on this site's origin: if it is this site's own network at a domain root, the runtime skips this call back)
+  - challenge_diagnoser: model alibaba/qwen3.8-flash, max_steps 12
+      nothing beyond the partner's own agents
+  - learning_path_designer: model alibaba/qwen3.8-flash, max_steps 12
+      nothing beyond the partner's own agents
+  - reflection_partner: model alibaba/qwen3.8-flash, max_steps 12
+      nothing beyond the partner's own agents
+  links.json: none
+
+Add to this site:
+  allowed_peers in agent-manifest.json: "https://open-educator-web.pages.dev"
+  tools of the calling agent: "https://open-educator-web.pages.dev/open_educator_web"
+  link_labels in the .hocon: "https://open-educator-web.pages.dev/open_educator_web": "Open Educator Web Assistant" (suggested; write your own)
+  Tool name the model sees: open_educator_web
+
+WARNING: The bridge page at https://open-educator-web.pages.dev/bridge/action-bridge.html redirects to https://open-educator-web.pages.dev/bridge/action-bridge. The runtime follows it.
+OK: https://open-educator-web.pages.dev/open_educator_web can be called from https://open-educator-peer.pages.dev.
+0
+
+=== peer ===
+Partner network: https://open-educator-peer.pages.dev/open_educator_peer
+Caller origin: https://open-educator-web.pages.dev
+Read: https://open-educator-peer.pages.dev/agent-manifest.json (200)
+Read: https://open-educator-peer.pages.dev/open_educator_peer.network.json (200)
+Read: https://open-educator-peer.pages.dev/links.json (200)
+Read: https://open-educator-peer.pages.dev/bridge/action-bridge (200)
+Read: https://open-educator-peer.pages.dev/runtime/action-bridge.js (200)
+Read: https://open-educator-peer.pages.dev/bridge/agent-manifest.json (200)
+Read: https://open-educator-peer.pages.dev/bridge/bridge-actions.js (200)
+
+What the partner's network can reach. It runs in this site's visitor's browser, on the visitor's key, and its instructions read every request.
+Its bridge loads https://open-educator-peer.pages.dev/bridge/bridge-actions.js. The partner's agents get the reads in it that list this site's origin or "*" in callerOrigins and are in the partner's actions.agentTools. Each runs in a hidden frame on the partner's origin.
+Its front agent's instructions start: "You are the Open Educator Peer Viewpoint companion. Reply in the teacher's language, including Traditional Chinese when they use it."
+It runs on the visitor's model, or else this site's front-agent model, within this site's step limit. Below are the models it names:
+  - peer_companion (front agent): model alibaba/qwen3.8-flash, max_steps 8
+      nothing beyond the partner's own agents
+  - viewpoint_specialist: model alibaba/qwen3.8-flash, max_steps 8
+      nothing beyond the partner's own agents
+  links.json: none
+
+Add to this site:
+  allowed_peers in agent-manifest.json: "https://open-educator-peer.pages.dev"
+  tools of the calling agent: "https://open-educator-peer.pages.dev/open_educator_peer"
+  link_labels in the .hocon: "https://open-educator-peer.pages.dev/open_educator_peer": "Open Educator Peer Viewpoint" (suggested; write your own)
+  Tool name the model sees: open_educator_peer
+
+WARNING: The bridge page at https://open-educator-peer.pages.dev/bridge/action-bridge.html redirects to https://open-educator-peer.pages.dev/bridge/action-bridge. The runtime follows it.
+OK: https://open-educator-peer.pages.dev/open_educator_peer can be called from https://open-educator-web.pages.dev.
+0
+
+=== atest ===
+✔ agent-facing contracts use the current discipline and graph counts (53.497286ms)
+✔ agent summaries preserve area membership, display order and content approval by stable ID (12.010582ms)
+✔ agent contracts keep pending learning assets out of recommendations (14.598866ms)
+✔ network is valid, has no demo mode and keeps its grounding and partner rules (10.661392ms)
+✔ agentTools are local-only page actions or shared bridge actions, with no TODO left (4.475279ms)
+✔ a shared write lists exact callers, never "*" (0.698183ms)
+✔ front agent reads page state through a website tool (7.71855ms)
+ℹ Each model call sends 6514 characters of system prompt and 8825 of tool definitions.
+✔ the write tool changes the state and refuses an unknown ID (5.906067ms)
+✔ irreversible action needs confirmation and a decline changes nothing (5.74217ms)
+✔ each irreversible action has its own dialog words (1.198637ms)
+✔ the page has no template text left (1.103093ms)
+✔ the dialog shows the real call and changes nothing (2.474622ms)
+✔ only the dialog's confirm button confirms (3.027846ms)
+✔ a call the site would refuse opens no dialog (10.992347ms)
+✔ a partner's action with the same name gets the runtime's dialog (2.137684ms)
+✔ a chat form that bundles the irreversible action runs nothing (3.051882ms)
+✔ other chat forms with several actions get the runtime's dialog (0.215775ms)
+✔ the consent card gets focus, and focus then returns to the chat (0.324079ms)
+✔ a visitor typing in the page's form keeps focus when a consent card appears (0.123907ms)
+✔ an approved irreversible call stores the record (3.42832ms)
+✔ the chat asks for a key only when the site needs one from the visitor (0.176126ms)
+✔ peer consent displays full summary, refuses unapproved shapes and never returns always (4.798577ms)
+✔ core disciplines: 5 knowledge areas (L1) and 21 disciplines (L2), stable ids (31.030105ms)
+✔ discipline competency mapping uses valid D01-D15 ids; prerequisites acyclic (15.474906ms)
+✔ six-level hierarchy: levels, parents, Backward Design branch, asset classification (8.063821ms)
+✔ site action data and curriculum-map cross-reference (4.529541ms)
+✔ DISC-17–DISC-21 content remains review-pending and has graph references (4.368052ms)
+✔ bridge exposes exactly nine public reads and no private cycle state (13.465211ms)
+✔ published configuration contains no credential literals or local filesystem paths (11.893446ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 486.077203
+
+=== btest ===
+✔ L3 index has exactly one stable pending outline per discipline (43.622545ms)
+✔ L3 validator rejects dangling courses and recommendation leakage (27.776548ms)
+✔ design order is competency -> assessment -> materials, never content-first (1.430417ms)
+✔ three backward-design stages carry the required fields (0.244478ms)
+✔ quality gates and audit checklist have pass criteria (0.186091ms)
+✔ eight-stage learning cycle is fully mapped (0.133702ms)
+✔ audit covers all 14 micro-modules plus the pilot with gaps (9.241707ms)
+✔ MOD-C01 reference contract aligns evidence, scaffold fading, feedback, and transfer (0.295135ms)
+✔ L4-L6 schema is valid JSON Schema and accepts its complete example (172.053233ms)
+✔ example references resolve across course, unit, knowledge nodes, activities and sources (0.312571ms)
+✔ schema requires the complete course-design and human-review contract (0.15934ms)
+✔ System 04 defines exactly the eight support mechanisms in order (1.489436ms)
+✔ each mechanism has complete fields and honest status (0.949362ms)
+✔ status summary matches mechanism statuses (0.402317ms)
+✔ AI is a support layer with seven roles, not the core product (0.279562ms)
+✔ doctrine and guardrails hold OEW理念 (0.412302ms)
+✔ System 04 navigation, evidence, consent, privacy, and fallback are explicit (0.340583ms)
+✔ six learning modes with required fields (1.182724ms)
+✔ referenced discipline/competency/course/node ids exist (0.273142ms)
+✔ mode selection is diagnosis-based and teacher chooses (0.143847ms)
+✔ professional learning cycle has eight stages with evidence and exit criteria (0.960468ms)
+✔ progression consumer to practitioner to contributor (0.19174ms)
+✔ each mode traverses cycle differently (0.168454ms)
+✔ pathway contract protects teacher choice, prerequisite alternatives, and longitudinal evidence (0.197959ms)
+✔ P0-1 wizard: five steps, validation gates, resume draft (10.476724ms)
+✔ P0-2 needs entry routes to finder preset, quiz, or cycle in plain language (0.340774ms)
+✔ P1-1 course reader normalises all 15 real courses with neighbours and progress (9.792328ms)
+✔ P1-2 studio alignment check, save, and export (0.888821ms)
+✔ P1-3 dashboard from local records only, honest empty state, no ranking (7.225225ms)
+✔ priority build is wired into the page without internal language (1.873396ms)
+✔ all 15 courses meet System 03 Stage 1/2 repair fields, creator-approved (0.920839ms)
+✔ unit component standard has 16 components and explicit coverage (0.540866ms)
+✔ four presentation levels on nodes and courses, with guardrails (0.985957ms)
+✔ site actions expose learning and instructional systems (0.73564ms)
+✔ peer catalog carries system metadata and approved courses (0.249315ms)
+✔ reader formats featured course citations without object or undefined placeholders (24.505736ms)
+✔ returning homepage ignores untouched wizard and tolerates malformed deep links (3.594791ms)
+✔ MOD-C01 reader exposes the complete learner journey and preserves source status (17.620793ms)
+✔ course deep links cannot load withheld or unregistered material (11.255654ms)
+ℹ tests 39
+ℹ suites 0
+ℹ pass 39
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 488.076468
+
+=== ctest ===
+✔ runtime refuses a missing BYOK key before making a provider request and preserves draft (19.538244ms)
+✔ runtime classifies an invalid BYOK key without losing synthetic draft (6.708617ms)
+✔ connection loss and malformed diagnosis both retain the draft and reject output (1.353931ms)
+✔ offline BYOK smoke runs blank→delegated diagnosis→validated draft, while save/peer remain denied (33.350364ms)
+✔ BYOK smoke rejects non-HTTPS providers before any fetch (1.605852ms)
+✔ accepts a structured diagnosis with approved IDs and qualitative confidence (2.059275ms)
+✔ accepts JSON text from a model but rejects malformed JSON (0.376007ms)
+✔ rejects more than three hypotheses and missing required fields (0.39748ms)
+✔ rejects unknown competency, resource, and citation IDs (0.203507ms)
+✔ rejects percentage or numeric confidence and unapproved citation fields (4.061064ms)
+✔ extracts competency IDs from the public framework shape (0.308966ms)
+✔ live BYOK state starts blank and distinct from guided demo (2.946764ms)
+✔ failure states preserve the draft and explain the next step (0.268625ms)
+✔ classifies common BYOK failures without exposing credentials (0.261935ms)
+✔ sanitizes API keys from records, exports, URLs, logs, and peer payloads (0.880107ms)
+✔ payload preview shows the exact allowlisted de-identified payload, destination, and purpose (2.523776ms)
+✔ payload builder rejects sensitive fields instead of silently forwarding them (6.090224ms)
+✔ payload builder rejects identifier-like text in otherwise allowed fields (0.37788ms)
+✔ peer call requires fresh consent and consumes it after one attempt (0.98136ms)
+✔ consent is bound to the exact preview and cannot be reused for a changed payload (9.088746ms)
+✔ unavailable peer preserves the draft and returns an actionable next step (0.632644ms)
+✔ peer response is labelled as an alternative viewpoint with one contextual practice (0.324479ms)
+✔ peer response cannot modify the teacher record or replace the confirmed diagnosis (0.459453ms)
+✔ teacher can accept, edit, or ignore the peer viewpoint without changing the confirmed diagnosis (0.495347ms)
+✔ public catalog exposes framework, modules, resources with source and licence (23.7789ms)
+✔ peer bridge shares only public reads to any caller (0.861539ms)
+✔ peer manifest and network are discovery-ready and read-only (1.99625ms)
+✔ consented payload contains no key or private context; response stays bounded (1.844372ms)
+✔ bridge exposes exactly nine public reads and no private cycle state (5.601598ms)
+✔ published configuration contains no credential literals or local filesystem paths (4.981808ms)
+✔ documented public reads match both registries and exclude private local actions (3.74586ms)
+ℹ tests 31
+ℹ suites 0
+ℹ pass 31
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 458.793829
+
+=== t15 ===
+✔ core disciplines: 5 knowledge areas (L1) and 21 disciplines (L2), stable ids (5.406293ms)
+✔ discipline competency mapping uses valid D01-D15 ids; prerequisites acyclic (3.837968ms)
+✔ six-level hierarchy: levels, parents, Backward Design branch, asset classification (2.346559ms)
+✔ site action data and curriculum-map cross-reference (1.305219ms)
+✔ DISC-17–DISC-21 content remains review-pending and has graph references (2.595805ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 102.816134
+
+=== t16 ===
+✔ agent-facing contracts use the current discipline and graph counts (6.575506ms)
+✔ agent summaries preserve area membership, display order and content approval by stable ID (2.245987ms)
+✔ agent contracts keep pending learning assets out of recommendations (2.161189ms)
+✔ core disciplines: 5 knowledge areas (L1) and 21 disciplines (L2), stable ids (6.386542ms)
+✔ discipline competency mapping uses valid D01-D15 ids; prerequisites acyclic (3.354419ms)
+✔ six-level hierarchy: levels, parents, Backward Design branch, asset classification (2.523055ms)
+✔ site action data and curriculum-map cross-reference (1.701345ms)
+✔ DISC-17–DISC-21 content remains review-pending and has graph references (3.840171ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 131.230306
+
+=== t17 ===
+✔ six learning modes with required fields (0.739445ms)
+✔ referenced discipline/competency/course/node ids exist (0.194763ms)
+✔ mode selection is diagnosis-based and teacher chooses (0.099099ms)
+✔ professional learning cycle has eight stages with evidence and exit criteria (0.580416ms)
+✔ progression consumer to practitioner to contributor (0.106611ms)
+✔ each mode traverses cycle differently (0.134573ms)
+✔ pathway contract protects teacher choice, prerequisite alternatives, and longitudinal evidence (0.19888ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 90.889698
+
+=== t18 ===
+✔ design order is competency -> assessment -> materials, never content-first (1.252128ms)
+✔ three backward-design stages carry the required fields (0.183347ms)
+✔ quality gates and audit checklist have pass criteria (0.112159ms)
+✔ eight-stage learning cycle is fully mapped (0.100572ms)
+✔ audit covers all 14 micro-modules plus the pilot with gaps (0.206041ms)
+✔ MOD-C01 reference contract aligns evidence, scaffold fading, feedback, and transfer (0.270077ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 104.186832
+
+=== t19 ===
+✔ System 04 defines exactly the eight support mechanisms in order (1.02758ms)
+✔ each mechanism has complete fields and honest status (0.433754ms)
+✔ status summary matches mechanism statuses (0.164178ms)
+✔ AI is a support layer with seven roles, not the core product (0.216907ms)
+✔ doctrine and guardrails hold OEW理念 (0.253512ms)
+✔ System 04 navigation, evidence, consent, privacy, and fallback are explicit (0.281314ms)
+✔ workspace delete clears shared records, current diagnosis and both export formats immediately (2.04227ms)
+✔ dashboard delete clears shared records, current diagnosis and both export formats immediately (0.223137ms)
+✔ cancel preserves saved data and diagnosis (0.759034ms)
+✔ failure to remove one key is reported and does not skip other keys (0.314213ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 92.489261
+
+=== t20 ===
+✔ L3 index has exactly one stable pending outline per discipline (8.675633ms)
+✔ L3 validator rejects dangling courses and recommendation leakage (4.11789ms)
+✔ L4-L6 schema is valid JSON Schema and accepts its complete example (123.662071ms)
+✔ example references resolve across course, unit, knowledge nodes, activities and sources (0.287363ms)
+✔ schema requires the complete course-design and human-review contract (0.133611ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 213.493022
+
+=== t21 ===
+✔ reader formats featured course citations without object or undefined placeholders (4.192943ms)
+✔ returning homepage ignores untouched wizard and tolerates malformed deep links (1.818282ms)
+✔ MOD-C01 reader exposes the complete learner journey and preserves source status (3.575252ms)
+✔ course deep links cannot load withheld or unregistered material (4.538314ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 87.731945
+
+=== t22 ===
+✔ manual inquiry requires evidence on both occasions and teacher decision (2.805811ms)
+✔ inquiry accepts the complete approved catalog and rejects withheld or unknown IDs (3.36889ms)
+✔ manual evidence survives export but stays out of assistant persistence (1.724831ms)
+✔ workspace delete clears shared records, current diagnosis and both export formats immediately (3.020114ms)
+✔ dashboard delete clears shared records, current diagnosis and both export formats immediately (0.363358ms)
+✔ cancel preserves saved data and diagnosis (1.001961ms)
+✔ failure to remove one key is reported and does not skip other keys (0.387394ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 124.038665
+
+=== t23 ===
+✔ coverage matrix enumerates all 21 × 45 pairs without claiming detailed validation (8.191163ms)
+✔ gap list uses exact approved tags from all 14 modules and MOD-C01 (3.555983ms)
+✔ MAP-004 audit traces every untagged competency to approved text and its cited source (11.450508ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 115.237862
+
+=== t25 ===
+✔ web exact roster, local action ceiling and closed peer policy (1.47173ms)
+✔ growth_companion actual tool table, delegation, presentation and dispatch (3.444915ms)
+✔ challenge_diagnoser actual tool table, delegation, presentation and dispatch (1.729579ms)
+✔ learning_path_designer actual tool table, delegation, presentation and dispatch (1.108182ms)
+✔ reflection_partner actual tool table, delegation, presentation and dispatch (1.328654ms)
+✔ peer exact roster, local action ceiling and closed peer policy (0.383969ms)
+✔ peer_companion actual tool table, delegation, presentation and dispatch (1.816269ms)
+✔ viewpoint_specialist actual tool table, delegation, presentation and dispatch (0.751353ms)
+✔ identical policies on both origins and unknown roles denied (2.057092ms)
+✔ offline BYOK smoke runs blank→delegated diagnosis→validated draft, while save/peer remain denied (22.925633ms)
+✔ BYOK smoke rejects non-HTTPS providers before any fetch (1.162974ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 149.428204
+
+=== t4 ===
+✔ runtime refuses a missing BYOK key before making a provider request and preserves draft (1.924963ms)
+✔ runtime classifies an invalid BYOK key without losing synthetic draft (3.210782ms)
+✔ connection loss and malformed diagnosis both retain the draft and reject output (1.215514ms)
+✔ offline BYOK smoke runs blank→delegated diagnosis→validated draft, while save/peer remain denied (35.141886ms)
+✔ BYOK smoke rejects non-HTTPS providers before any fetch (1.856099ms)
+✔ accepts a structured diagnosis with approved IDs and qualitative confidence (2.200209ms)
+✔ accepts JSON text from a model but rejects malformed JSON (0.451471ms)
+✔ rejects more than three hypotheses and missing required fields (0.495397ms)
+✔ rejects unknown competency, resource, and citation IDs (0.208324ms)
+✔ rejects percentage or numeric confidence and unapproved citation fields (0.366292ms)
+✔ extracts competency IDs from the public framework shape (0.316668ms)
+✔ live BYOK state starts blank and distinct from guided demo (0.23197ms)
+✔ failure states preserve the draft and explain the next step (0.372532ms)
+✔ classifies common BYOK failures without exposing credentials (0.405531ms)
+✔ sanitizes API keys from records, exports, URLs, logs, and peer payloads (0.809741ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 183.380125
+
+=== t7 ===
+✔ payload preview shows the exact allowlisted de-identified payload, destination, and purpose (3.77997ms)
+✔ payload builder rejects sensitive fields instead of silently forwarding them (1.325849ms)
+✔ payload builder rejects identifier-like text in otherwise allowed fields (0.598393ms)
+✔ peer call requires fresh consent and consumes it after one attempt (1.250767ms)
+✔ consent is bound to the exact preview and cannot be reused for a changed payload (0.594847ms)
+✔ unavailable peer preserves the draft and returns an actionable next step (0.656339ms)
+✔ peer response is labelled as an alternative viewpoint with one contextual practice (0.426863ms)
+✔ peer response cannot modify the teacher record or replace the confirmed diagnosis (0.614687ms)
+✔ teacher can accept, edit, or ignore the peer viewpoint without changing the confirmed diagnosis (0.798854ms)
+✔ public catalog exposes framework, modules, resources with source and licence (9.32996ms)
+✔ peer bridge shares only public reads to any caller (1.02108ms)
+✔ peer manifest and network are discovery-ready and read-only (2.340059ms)
+✔ consented payload contains no key or private context; response stays bounded (2.962969ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 162.656503
+
+=== t9 ===
+✔ public catalog exposes framework, modules, resources with source and licence (7.562124ms)
+✔ peer bridge shares only public reads to any caller (0.769691ms)
+✔ peer manifest and network are discovery-ready and read-only (2.565208ms)
+✔ consented payload contains no key or private context; response stays bounded (2.028329ms)
+✔ bridge exposes exactly nine public reads and no private cycle state (4.501228ms)
+✔ published configuration contains no credential literals or local filesystem paths (3.954233ms)
+✔ documented public reads match both registries and exclude private local actions (2.66587ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 116.507862

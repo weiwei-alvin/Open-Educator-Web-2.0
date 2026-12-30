@@ -1,0 +1,1935 @@
+{
+  "id": "oew-core-disciplines",
+  "schemaVersion": "1.0.0",
+  "version": "0.2.0",
+  "status": "approved",
+  "titleZh": "Open Educator Web 核心學科架構",
+  "titleEn": "Open Educator Web Core Disciplines",
+  "approvedBy": "creator",
+  "hierarchy": {
+    "levels": [
+      {
+        "level": 1,
+        "nameZh": "知識領域",
+        "nameEn": "Domain",
+        "idPattern": "AREA-01..AREA-05",
+        "parentLevel": null,
+        "example": "課程與教學"
+      },
+      {
+        "level": 2,
+        "nameZh": "核心學科",
+        "nameEn": "Discipline",
+        "idPattern": "DISC-01..DISC-21 (stable ids; display number in `number` field)",
+        "parentLevel": 1,
+        "example": "課程設計"
+      },
+      {
+        "level": 3,
+        "nameZh": "課程模組",
+        "nameEn": "Module",
+        "idPattern": "L3-<DISC>-<nn>",
+        "parentLevel": 2,
+        "example": "課程設計理論與架構"
+      },
+      {
+        "level": 4,
+        "nameZh": "課程",
+        "nameEn": "Course",
+        "idPattern": "MOD-* / micro-*",
+        "parentLevel": 3,
+        "example": "Backward Design"
+      },
+      {
+        "level": 5,
+        "nameZh": "學習單元",
+        "nameEn": "Unit",
+        "idPattern": "<course>-U<n>",
+        "parentLevel": 4,
+        "example": "UbD Stage 1"
+      },
+      {
+        "level": 6,
+        "nameZh": "知識節點",
+        "nameEn": "Knowledge Node",
+        "idPattern": "KN-*",
+        "parentLevel": 5,
+        "example": "Transfer Goals, Essential Questions, Understanding"
+      }
+    ],
+    "parentChildRule": "Every node except L1 has exactly one parentId at the level above; L4 micro-module courses record parentDisciplineId (L2) until their L3 module is authored.",
+    "competencyLayer": "D01-D15 competency domains are a cross-cutting competency layer mapped onto disciplines, not a hierarchy level.",
+    "exampleBranch": {
+      "note": "Worked example branch under DISC-09 課程設計 showing L3-L6. Existing Backward Design pilot (MOD-C01) is the L4 course.",
+      "nodes": [
+        {
+          "id": "L3-DISC09-01",
+          "level": 3,
+          "levelName": "Module 課程模組",
+          "parentId": "DISC-09",
+          "titleZh": "課程設計理論與架構",
+          "titleEn": "Curriculum Design Theory and Architecture",
+          "status": "approved-structure-content-pending-review"
+        },
+        {
+          "id": "MOD-C01",
+          "level": 4,
+          "levelName": "Course 課程",
+          "parentId": "L3-DISC09-01",
+          "parentDisciplineId": "DISC-09",
+          "titleZh": "逆向設計",
+          "titleEn": "Backward Design for Language Teachers",
+          "status": "pilot-pending-human-approval",
+          "dataUrl": "backward-design-module.json"
+        },
+        {
+          "id": "MOD-C01-U1",
+          "level": 5,
+          "levelName": "Unit 學習單元",
+          "parentId": "MOD-C01",
+          "titleZh": "階段一：確認期望結果",
+          "titleEn": "UbD Stage 1 — Identify Desired Results",
+          "status": "approved-structure-content-pending-review"
+        },
+        {
+          "id": "MOD-C01-U2",
+          "level": 5,
+          "levelName": "Unit 學習單元",
+          "parentId": "MOD-C01",
+          "titleZh": "階段二：決定可接受證據",
+          "titleEn": "UbD Stage 2 — Determine Acceptable Evidence",
+          "status": "approved-structure-content-pending-review"
+        },
+        {
+          "id": "MOD-C01-U3",
+          "level": 5,
+          "levelName": "Unit 學習單元",
+          "parentId": "MOD-C01",
+          "titleZh": "階段三：規劃學習經驗",
+          "titleEn": "UbD Stage 3 — Plan Learning Experiences",
+          "status": "approved-structure-content-pending-review"
+        },
+        {
+          "id": "KN-MODC01-TRANSFER-GOALS",
+          "level": 6,
+          "levelName": "Knowledge Node 知識節點",
+          "parentId": "MOD-C01-U1",
+          "titleZh": "遷移目標",
+          "titleEn": "Transfer Goals",
+          "status": "approved-structure-content-pending-review"
+        },
+        {
+          "id": "KN-MODC01-ESSENTIAL-QUESTIONS",
+          "level": 6,
+          "levelName": "Knowledge Node 知識節點",
+          "parentId": "MOD-C01-U1",
+          "titleZh": "核心問題",
+          "titleEn": "Essential Questions",
+          "status": "approved-structure-content-pending-review"
+        },
+        {
+          "id": "KN-MODC01-UNDERSTANDING",
+          "level": 6,
+          "levelName": "Knowledge Node 知識節點",
+          "parentId": "MOD-C01-U1",
+          "titleZh": "持久理解",
+          "titleEn": "Understanding",
+          "status": "approved-structure-content-pending-review"
+        },
+        {
+          "id": "KN-MODC01-PERFORMANCE-EVIDENCE",
+          "level": 6,
+          "levelName": "Knowledge Node 知識節點",
+          "parentId": "MOD-C01-U2",
+          "titleZh": "表現證據",
+          "titleEn": "Performance Evidence",
+          "status": "approved-structure-content-pending-review"
+        },
+        {
+          "id": "KN-MODC01-SCAFFOLD-RELEASE",
+          "level": 6,
+          "levelName": "Knowledge Node 知識節點",
+          "parentId": "MOD-C01-U3",
+          "titleZh": "支架撤除",
+          "titleEn": "Scaffold Release",
+          "status": "approved-structure-content-pending-review"
+        }
+      ]
+    }
+  },
+  "knowledgeAreas": [
+    {
+      "id": "AREA-01",
+      "code": "AREA-01",
+      "numeral": "I",
+      "level": 1,
+      "levelName": "Domain 知識領域",
+      "titleZh": "教育基礎",
+      "titleEn": "Foundations of Education",
+      "definition": "理解教育目的、學習者發展與學習如何發生的基礎知識。",
+      "disciplineIds": [
+        "DISC-01",
+        "DISC-02",
+        "DISC-03",
+        "DISC-04"
+      ],
+      "parentId": null
+    },
+    {
+      "id": "AREA-02",
+      "code": "AREA-02",
+      "numeral": "II",
+      "level": 1,
+      "levelName": "Domain 知識領域",
+      "titleZh": "語言教育專精",
+      "titleEn": "Language Education Specialization",
+      "definition": "語言教師的學科專精：語言本身、習得歷程、教學法、教師語言能力與語言測驗。",
+      "disciplineIds": [
+        "DISC-05",
+        "DISC-06",
+        "DISC-07",
+        "DISC-08",
+        "DISC-17",
+        "DISC-18"
+      ],
+      "parentId": null
+    },
+    {
+      "id": "AREA-03",
+      "code": "AREA-03",
+      "numeral": "III",
+      "level": 1,
+      "levelName": "Domain 知識領域",
+      "titleZh": "課程與教學",
+      "titleEn": "Curriculum and Instruction",
+      "definition": "把教育目的轉化為課程、教學設計、教材、評量與數位學習經驗。",
+      "disciplineIds": [
+        "DISC-09",
+        "DISC-10",
+        "DISC-11",
+        "DISC-12",
+        "DISC-19"
+      ],
+      "parentId": null
+    },
+    {
+      "id": "AREA-04",
+      "code": "AREA-04",
+      "numeral": "IV",
+      "level": 1,
+      "levelName": "Domain 知識領域",
+      "titleZh": "課室與教育實踐",
+      "titleEn": "Classroom and Educational Practice",
+      "definition": "在真實課室中經營互動、回應差異，並透過實習與反思累積實踐知識。",
+      "disciplineIds": [
+        "DISC-13",
+        "DISC-14",
+        "DISC-16"
+      ],
+      "parentId": null
+    },
+    {
+      "id": "AREA-05",
+      "code": "AREA-05",
+      "numeral": "V",
+      "level": 1,
+      "levelName": "Domain 知識領域",
+      "titleZh": "教師專業與教育治理",
+      "titleEn": "Teacher Professionalism and Educational Governance",
+      "definition": "以研究、法規權益與專業關係支持教師的自主成長與職業永續。",
+      "disciplineIds": [
+        "DISC-15",
+        "DISC-20",
+        "DISC-21"
+      ],
+      "parentId": null
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "DISC-01",
+      "code": "DISC-01",
+      "level": 2,
+      "levelName": "Discipline 核心學科",
+      "parentId": "AREA-01",
+      "knowledgeAreaId": "AREA-01",
+      "titleZh": "教育學基礎",
+      "titleEn": "Foundations of Education",
+      "definition": "探討教育的目的、學校與社會的關係、教師角色與教育制度如何影響學習機會，作為所有教學判斷的起點。",
+      "coreQuestions": [
+        "教育要培養什麼樣的人？",
+        "學校制度與社會脈絡如何塑造學習機會？",
+        "教師的專業責任邊界在哪裡？"
+      ],
+      "keyConcepts": [
+        "教育目的",
+        "教育公平",
+        "學校文化",
+        "教師專業",
+        "教育制度"
+      ],
+      "observableOutcomes": [
+        "能說明自己的教育目的並連結到課堂決策",
+        "能辨識制度與脈絡因素對學習機會的影響",
+        "能區分教師可控制與不可控制的因素"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D15",
+          "id": "d15-professional-development",
+          "titleZh": "教師專業發展",
+          "relation": "primary"
+        },
+        {
+          "code": "D03",
+          "id": "d03-learning-sciences",
+          "titleZh": "教育心理與學習科學",
+          "relation": "supporting"
+        },
+        {
+          "code": "D13",
+          "id": "d13-intercultural-and-multilingual-education",
+          "titleZh": "跨文化與多語教育",
+          "relation": "supporting"
+        }
+      ],
+      "relatedModuleIds": [],
+      "prerequisiteDisciplineIds": [],
+      "suggestedSequence": 1,
+      "status": "approved",
+      "version": "0.1.0",
+      "knowledgeNodeIds": [
+        "KN-EDUCATION-PURPOSE",
+        "KN-EDUCATIONAL-EQUITY",
+        "KN-TEACHER-AGENCY",
+        "KN-LEARNER-DIGNITY",
+        "KN-GROWTH-PLAN"
+      ],
+      "approvedAt": "2026-12-11",
+      "approvedBy": "creator",
+      "number": 1,
+      "courseCoverage": "no-dedicated-course-yet"
+    },
+    {
+      "id": "DISC-02",
+      "code": "DISC-02",
+      "level": 2,
+      "levelName": "Discipline 核心學科",
+      "parentId": "AREA-01",
+      "knowledgeAreaId": "AREA-01",
+      "titleZh": "教育心理學",
+      "titleEn": "Educational Psychology",
+      "definition": "研究學習者的發展、動機、情緒與個別差異如何影響學習，協助教師理解行為背後的學習需求。",
+      "coreQuestions": [
+        "學習者目前的發展階段需要什麼支持？",
+        "動機與情緒如何影響參與和堅持？",
+        "個別差異應如何被看見而不被標籤化？"
+      ],
+      "keyConcepts": [
+        "發展階段",
+        "學習動機",
+        "自我效能",
+        "情緒與安全感",
+        "個別差異"
+      ],
+      "observableOutcomes": [
+        "能依發展與動機證據調整任務難度與支持",
+        "能辨識焦慮、迴避等行為的可能學習成因",
+        "能以去標籤化語言描述學習者需求"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D03",
+          "id": "d03-learning-sciences",
+          "titleZh": "教育心理與學習科學",
+          "relation": "primary"
+        },
+        {
+          "code": "D12",
+          "id": "d12-differentiation-and-inclusion",
+          "titleZh": "差異化與融合教育",
+          "relation": "supporting"
+        }
+      ],
+      "relatedModuleIds": [
+        "micro-learner-context-cambridge-learning-and-learner"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-01"
+      ],
+      "suggestedSequence": 2,
+      "status": "approved",
+      "version": "0.1.0",
+      "knowledgeNodeIds": [
+        "KN-LEARNER-MOTIVATION",
+        "KN-SELF-EFFICACY",
+        "KN-PSYCHOLOGICAL-SAFETY",
+        "KN-BEHAVIOR-SUPPORT",
+        "KN-LEARNER-VARIABILITY"
+      ],
+      "approvedAt": "2026-12-11",
+      "approvedBy": "creator",
+      "number": 2,
+      "courseCoverage": "has-related-courses"
+    },
+    {
+      "id": "DISC-03",
+      "code": "DISC-03",
+      "level": 2,
+      "levelName": "Discipline 核心學科",
+      "parentId": "AREA-01",
+      "knowledgeAreaId": "AREA-01",
+      "titleZh": "學習科學",
+      "titleEn": "Learning Sciences",
+      "definition": "整合認知科學與教育研究，理解注意力、記憶、提取練習、回饋與遷移如何形成持久學習。",
+      "coreQuestions": [
+        "什麼樣的練習能形成長期記憶與遷移？",
+        "認知負荷如何影響任務設計？",
+        "回饋在什麼條件下最能促進修正？"
+      ],
+      "keyConcepts": [
+        "認知負荷",
+        "提取練習",
+        "間隔與交錯練習",
+        "遷移",
+        "形成性回饋"
+      ],
+      "observableOutcomes": [
+        "能設計低負荷、逐步撤除支架的練習序列",
+        "能安排提取與間隔練習而非只重複講解",
+        "能用證據判斷學習是辨識還是能獨立運用"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D03",
+          "id": "d03-learning-sciences",
+          "titleZh": "教育心理與學習科學",
+          "relation": "primary"
+        },
+        {
+          "code": "D02",
+          "id": "d02-second-language-acquisition",
+          "titleZh": "第二語言習得",
+          "relation": "supporting"
+        },
+        {
+          "code": "D06",
+          "id": "d06-instructional-design",
+          "titleZh": "教學設計",
+          "relation": "supporting"
+        }
+      ],
+      "relatedModuleIds": [
+        "micro-learner-context-cambridge-learning-and-learner",
+        "micro-assessment-evidence-feedback-that-works"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-02"
+      ],
+      "suggestedSequence": 3,
+      "status": "approved",
+      "version": "0.1.0",
+      "knowledgeNodeIds": [
+        "KN-COGNITIVE-LOAD",
+        "KN-RETRIEVAL-PRACTICE",
+        "KN-TRANSFER",
+        "KN-DECLARATIVE-PROCEDURAL",
+        "KN-LEARNING-PROGRESSION",
+        "KN-CHECKPOINTS",
+        "KN-FORMATIVE-ASSESSMENT",
+        "KN-CORRELATION-CAUSATION"
+      ],
+      "approvedAt": "2026-12-11",
+      "approvedBy": "creator",
+      "number": 3,
+      "courseCoverage": "has-related-courses"
+    },
+    {
+      "id": "DISC-04",
+      "code": "DISC-04",
+      "level": 2,
+      "levelName": "Discipline 核心學科",
+      "parentId": "AREA-01",
+      "knowledgeAreaId": "AREA-01",
+      "titleZh": "教育哲學與倫理",
+      "titleEn": "Philosophy and Ethics of Education",
+      "definition": "反思知識、自由、公平與尊嚴等價值如何決定教學選擇，並建立教師面對兩難時的倫理判斷。",
+      "coreQuestions": [
+        "什麼知識值得教，理由是什麼？",
+        "公平是相同對待還是依需求支持？",
+        "教師權力應如何被節制與檢驗？"
+      ],
+      "keyConcepts": [
+        "教育價值",
+        "公平與正義",
+        "學習者尊嚴",
+        "教師權力",
+        "倫理兩難"
+      ],
+      "observableOutcomes": [
+        "能說明教學選擇背後的價值理由",
+        "能在效率與尊嚴衝突時提出可辯護的取捨",
+        "能辨識排名、標籤與懲罰的倫理風險"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D15",
+          "id": "d15-professional-development",
+          "titleZh": "教師專業發展",
+          "relation": "primary"
+        },
+        {
+          "code": "D13",
+          "id": "d13-intercultural-and-multilingual-education",
+          "titleZh": "跨文化與多語教育",
+          "relation": "supporting"
+        },
+        {
+          "code": "D12",
+          "id": "d12-differentiation-and-inclusion",
+          "titleZh": "差異化與融合教育",
+          "relation": "supporting"
+        }
+      ],
+      "relatedModuleIds": [],
+      "prerequisiteDisciplineIds": [
+        "DISC-01"
+      ],
+      "suggestedSequence": 4,
+      "status": "approved",
+      "version": "0.1.0",
+      "knowledgeNodeIds": [
+        "KN-EDUCATION-PURPOSE",
+        "KN-EDUCATIONAL-EQUITY",
+        "KN-TEACHER-AGENCY",
+        "KN-LEARNER-DIGNITY",
+        "KN-TEACHER-POWER",
+        "KN-VALUES-IN-CURRICULUM",
+        "KN-AI-OUTPUT-AUDIT",
+        "KN-BEHAVIOR-SUPPORT",
+        "KN-STUDENT-RIGHTS",
+        "KN-DUE-PROCESS"
+      ],
+      "approvedAt": "2026-12-11",
+      "approvedBy": "creator",
+      "number": 4,
+      "courseCoverage": "no-dedicated-course-yet"
+    },
+    {
+      "id": "DISC-05",
+      "code": "DISC-05",
+      "level": 2,
+      "levelName": "Discipline 核心學科",
+      "parentId": "AREA-02",
+      "knowledgeAreaId": "AREA-02",
+      "titleZh": "英語語言學",
+      "titleEn": "English Linguistics",
+      "definition": "系統理解英語的語音、詞彙、文法、語篇與語用，知道形式、意義與使用情境之間的關係。",
+      "coreQuestions": [
+        "這個語言形式表達什麼意義、在何種情境使用？",
+        "學習者錯誤反映哪一層語言知識缺口？",
+        "如何用學習者能懂的語言解釋語言規律？"
+      ],
+      "keyConcepts": [
+        "語音與音韻",
+        "文法與意義",
+        "詞彙網絡",
+        "語篇結構",
+        "語用與語域"
+      ],
+      "observableOutcomes": [
+        "能分析目標文法的形式、意義與使用條件",
+        "能預測並分類學習者的典型語言錯誤",
+        "能提供準確且分級適當的語言範例"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D01",
+          "id": "d01-linguistic-knowledge",
+          "titleZh": "語言學知識",
+          "relation": "primary"
+        },
+        {
+          "code": "D04",
+          "id": "d04-teacher-language-proficiency",
+          "titleZh": "教師語言能力",
+          "relation": "supporting"
+        }
+      ],
+      "relatedModuleIds": [
+        "micro-language-expertise-jazzing-up-grammar",
+        "micro-language-expertise-phonemic-chart-activities"
+      ],
+      "prerequisiteDisciplineIds": [],
+      "suggestedSequence": 5,
+      "status": "approved",
+      "version": "0.1.0",
+      "knowledgeNodeIds": [
+        "KN-FORM-MEANING-USE",
+        "KN-PHONOLOGY-CONTRAST",
+        "KN-DISCOURSE-STRUCTURE",
+        "KN-PEDAGOGICAL-CONTENT-KNOWLEDGE",
+        "KN-TEACHER-LANGUAGE"
+      ],
+      "approvedAt": "2026-12-11",
+      "approvedBy": "creator",
+      "number": 5,
+      "courseCoverage": "has-related-courses"
+    },
+    {
+      "id": "DISC-06",
+      "code": "DISC-06",
+      "level": 2,
+      "levelName": "Discipline 核心學科",
+      "parentId": "AREA-02",
+      "knowledgeAreaId": "AREA-02",
+      "titleZh": "第二語言習得",
+      "titleEn": "Second Language Acquisition",
+      "definition": "研究第二語言如何從理解、辨識逐步發展為自動化產出，以及輸入、互動與輸出在其中的角色。",
+      "coreQuestions": [
+        "為什麼懂規則卻無法在真實使用中正確產出？",
+        "輸入、互動與輸出各扮演什麼角色？",
+        "錯誤在習得過程中代表什麼訊號？"
+      ],
+      "keyConcepts": [
+        "陳述性與程序性知識",
+        "可理解輸入",
+        "互動與協商",
+        "輸出與自動化",
+        "中介語發展"
+      ],
+      "observableOutcomes": [
+        "能區分辨識成功與獨立產出之間的落差",
+        "能設計從理解到產出的漸進任務",
+        "能把錯誤解讀為發展證據而非單純失敗"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D02",
+          "id": "d02-second-language-acquisition",
+          "titleZh": "第二語言習得",
+          "relation": "primary"
+        },
+        {
+          "code": "D03",
+          "id": "d03-learning-sciences",
+          "titleZh": "教育心理與學習科學",
+          "relation": "supporting"
+        },
+        {
+          "code": "D08",
+          "id": "d08-language-skills-pedagogy",
+          "titleZh": "語言技能教學",
+          "relation": "supporting"
+        }
+      ],
+      "relatedModuleIds": [
+        "micro-learner-context-cambridge-learning-and-learner",
+        "micro-language-expertise-jazzing-up-grammar"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-03",
+        "DISC-05"
+      ],
+      "suggestedSequence": 6,
+      "status": "approved",
+      "version": "0.1.0",
+      "knowledgeNodeIds": [
+        "KN-COGNITIVE-LOAD",
+        "KN-RETRIEVAL-PRACTICE",
+        "KN-TRANSFER",
+        "KN-FORM-MEANING-USE",
+        "KN-DECLARATIVE-PROCEDURAL",
+        "KN-COMPREHENSIBLE-INPUT",
+        "KN-INTERLANGUAGE",
+        "KN-ERROR-TREATMENT",
+        "KN-LEARNING-PROGRESSION"
+      ],
+      "approvedAt": "2026-12-11",
+      "approvedBy": "creator",
+      "number": 6,
+      "courseCoverage": "has-related-courses"
+    },
+    {
+      "id": "DISC-07",
+      "code": "DISC-07",
+      "level": 2,
+      "levelName": "Discipline 核心學科",
+      "parentId": "AREA-02",
+      "knowledgeAreaId": "AREA-02",
+      "titleZh": "語言教學法",
+      "titleEn": "Language Teaching Methodology",
+      "definition": "比較不同語言教學取向的假設與適用條件，依學習問題選擇方法，而非套用單一流派。",
+      "coreQuestions": [
+        "這個學習問題適合哪種教學取向？",
+        "方法背後的學習假設是什麼？",
+        "何時應混合或調整方法？"
+      ],
+      "keyConcepts": [
+        "教學取向",
+        "任務型教學",
+        "支架與漸進釋放",
+        "提問與互動",
+        "方法適配"
+      ],
+      "observableOutcomes": [
+        "能依證據選擇並說明教學方法",
+        "能設計提問與互動促進思考與產出",
+        "能依課堂證據調整方法而非固守教案"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D07",
+          "id": "d07-language-teaching-methodology",
+          "titleZh": "語言教學法",
+          "relation": "primary"
+        },
+        {
+          "code": "D08",
+          "id": "d08-language-skills-pedagogy",
+          "titleZh": "語言技能教學",
+          "relation": "supporting"
+        },
+        {
+          "code": "D06",
+          "id": "d06-instructional-design",
+          "titleZh": "教學設計",
+          "relation": "supporting"
+        }
+      ],
+      "relatedModuleIds": [
+        "micro-classroom-interaction-asking-questions",
+        "micro-classroom-interaction-collaborative-classroom",
+        "micro-language-expertise-jazzing-up-grammar"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-06"
+      ],
+      "suggestedSequence": 7,
+      "status": "approved",
+      "version": "0.1.0",
+      "knowledgeNodeIds": [
+        "KN-LEARNER-MOTIVATION",
+        "KN-COMPREHENSIBLE-INPUT",
+        "KN-TASK-BASED-LEARNING",
+        "KN-SCAFFOLDING",
+        "KN-QUESTIONING",
+        "KN-TASK-DESIGN",
+        "KN-PARTICIPATION-STRUCTURES"
+      ],
+      "approvedAt": "2026-12-11",
+      "approvedBy": "creator",
+      "number": 7,
+      "courseCoverage": "has-related-courses"
+    },
+    {
+      "id": "DISC-08",
+      "code": "DISC-08",
+      "level": 2,
+      "levelName": "Discipline 核心學科",
+      "parentId": "AREA-02",
+      "knowledgeAreaId": "AREA-02",
+      "titleZh": "英語學科教學專業",
+      "titleEn": "English Subject Pedagogy",
+      "definition": "整合英語知識與教學判斷：知道英語各技能如何教、常見困難在哪裡，以及教師自身語言如何成為學習資源。",
+      "coreQuestions": [
+        "聽說讀寫各技能的教學重點有何不同？",
+        "教師課室語言如何同時是輸入與支架？",
+        "如何示範正確、自然且分級適當的英語？"
+      ],
+      "keyConcepts": [
+        "技能教學",
+        "學科教學知識",
+        "教師課室語言",
+        "語言示範",
+        "錯誤處理"
+      ],
+      "observableOutcomes": [
+        "能為不同技能設計適當的支架與練習",
+        "能使用準確、分級適當的課室英語",
+        "能即時判斷錯誤應立即糾正或延後處理"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D08",
+          "id": "d08-language-skills-pedagogy",
+          "titleZh": "語言技能教學",
+          "relation": "primary"
+        },
+        {
+          "code": "D04",
+          "id": "d04-teacher-language-proficiency",
+          "titleZh": "教師語言能力",
+          "relation": "supporting"
+        },
+        {
+          "code": "D07",
+          "id": "d07-language-teaching-methodology",
+          "titleZh": "語言教學法",
+          "relation": "supporting"
+        },
+        {
+          "code": "D01",
+          "id": "d01-linguistic-knowledge",
+          "titleZh": "語言學知識",
+          "relation": "supporting"
+        }
+      ],
+      "relatedModuleIds": [
+        "micro-language-expertise-phonemic-chart-activities",
+        "micro-language-expertise-jazzing-up-grammar",
+        "micro-classroom-interaction-asking-questions"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-05",
+        "DISC-07"
+      ],
+      "suggestedSequence": 8,
+      "status": "approved",
+      "version": "0.1.0",
+      "knowledgeNodeIds": [
+        "KN-FORM-MEANING-USE",
+        "KN-PHONOLOGY-CONTRAST",
+        "KN-DISCOURSE-STRUCTURE",
+        "KN-INTERLANGUAGE",
+        "KN-TASK-BASED-LEARNING",
+        "KN-PEDAGOGICAL-CONTENT-KNOWLEDGE",
+        "KN-ERROR-TREATMENT",
+        "KN-TEACHER-LANGUAGE",
+        "KN-TASK-DESIGN",
+        "KN-ACTIONABLE-FEEDBACK",
+        "KN-CLASSROOM-LANGUAGE"
+      ],
+      "approvedAt": "2026-12-11",
+      "approvedBy": "creator",
+      "number": 8,
+      "courseCoverage": "has-related-courses"
+    },
+    {
+      "id": "DISC-17",
+      "code": "DISC-17",
+      "number": 9,
+      "level": 2,
+      "levelName": "Discipline 核心學科",
+      "parentId": "AREA-02",
+      "knowledgeAreaId": "AREA-02",
+      "titleZh": "教師語言能力與課堂語言",
+      "titleEn": "Teacher Language Proficiency and Classroom Language",
+      "definition": "教師自身的目標語言能力與課堂語言運用：講解、提問、回饋、鷹架與互動管理所需的語言，是語言教師的核心專業工具。",
+      "coreQuestions": [
+        "教師需要多高、多廣的目標語言能力才能有效教學？",
+        "課堂語言如何同時做到可理解與真實溝通？",
+        "教師如何持續維持與提升自己的語言能力？"
+      ],
+      "keyConcepts": [
+        "教師語言能力",
+        "課堂語言",
+        "講解與提問語言",
+        "回饋語言",
+        "語言維持與發展"
+      ],
+      "observableOutcomes": [
+        "能以清楚、適齡的目標語言進行講解、提問與回饋",
+        "能依學習者程度調整課堂語言的複雜度與支架",
+        "能訂定並執行自己的語言能力維持計畫"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D04",
+          "id": "d04-teacher-language-proficiency",
+          "titleZh": "教師語言能力",
+          "relation": "primary"
+        },
+        {
+          "code": "D01",
+          "id": "d01-linguistic-knowledge",
+          "titleZh": "語言學知識",
+          "relation": "supporting"
+        },
+        {
+          "code": "D08",
+          "id": "d08-language-skills-pedagogy",
+          "titleZh": "語言技能教學",
+          "relation": "supporting"
+        }
+      ],
+      "relatedModuleIds": [],
+      "prerequisiteDisciplineIds": [
+        "DISC-05"
+      ],
+      "suggestedSequence": 9,
+      "status": "structure-adopted-content-pending-review",
+      "version": "0.2.0",
+      "knowledgeNodeIds": [
+        "KN-TEACHER-LANGUAGE",
+        "KN-CLASSROOM-LANGUAGE",
+        "KN-TEACHER-LANGUAGE-DEVELOPMENT",
+        "KN-LANGUAGE-PROFICIENCY-SCALES"
+      ],
+      "courseCoverage": "no-dedicated-course-yet",
+      "adoptedAt": "2026-12-12",
+      "adoptedBy": "creator"
+    },
+    {
+      "id": "DISC-18",
+      "code": "DISC-18",
+      "number": 10,
+      "level": 2,
+      "levelName": "Discipline 核心學科",
+      "parentId": "AREA-02",
+      "knowledgeAreaId": "AREA-02",
+      "titleZh": "語言測驗與評量",
+      "titleEn": "Language Testing and Assessment",
+      "definition": "語言能力的測量與判讀：測驗設計、效度、信度、評分規準與測驗對教學的反撥效應，銜接課堂評量與外部檢定。",
+      "coreQuestions": [
+        "一份語言測驗測到的真的是想測的能力嗎？",
+        "評分如何兼顧一致性與對學習的回饋價值？",
+        "測驗結果應如何回饋到教學決策？"
+      ],
+      "keyConcepts": [
+        "構念效度",
+        "信度與評分一致性",
+        "評分規準",
+        "反撥效應",
+        "能力量尺"
+      ],
+      "observableOutcomes": [
+        "能檢視一份語言測驗的構念、效度證據與適用範圍",
+        "能設計含評分規準的語言表現任務",
+        "能把測驗結果轉化為下一步教學決策"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D10",
+          "id": "d10-assessment-and-feedback",
+          "titleZh": "評量與回饋",
+          "relation": "primary"
+        },
+        {
+          "code": "D01",
+          "id": "d01-linguistic-knowledge",
+          "titleZh": "語言學知識",
+          "relation": "supporting"
+        },
+        {
+          "code": "D02",
+          "id": "d02-second-language-acquisition",
+          "titleZh": "第二語言習得",
+          "relation": "supporting"
+        }
+      ],
+      "relatedModuleIds": [],
+      "prerequisiteDisciplineIds": [
+        "DISC-05",
+        "DISC-06"
+      ],
+      "suggestedSequence": 10,
+      "status": "structure-adopted-content-pending-review",
+      "version": "0.2.0",
+      "knowledgeNodeIds": [
+        "KN-VALIDITY",
+        "KN-LANGUAGE-TEST-CONSTRUCT",
+        "KN-WASHBACK",
+        "KN-SCORING-CONSISTENCY"
+      ],
+      "courseCoverage": "no-dedicated-course-yet",
+      "adoptedAt": "2026-12-12",
+      "adoptedBy": "creator"
+    },
+    {
+      "id": "DISC-09",
+      "code": "DISC-09",
+      "level": 2,
+      "levelName": "Discipline 核心學科",
+      "parentId": "AREA-03",
+      "knowledgeAreaId": "AREA-03",
+      "titleZh": "課程設計",
+      "titleEn": "Curriculum Design",
+      "definition": "決定一段學習歷程要達成什麼、證據是什麼、內容如何排序，使目標、評量與活動彼此對齊。",
+      "coreQuestions": [
+        "這門課最終要學習者能做什麼？",
+        "什麼證據能證明目標達成？",
+        "內容順序如何支持累積與遷移？"
+      ],
+      "keyConcepts": [
+        "逆向設計",
+        "課程對齊",
+        "學習進程",
+        "遷移目標",
+        "課程排序"
+      ],
+      "observableOutcomes": [
+        "能把目標寫成可觀察的學習表現",
+        "能在選活動前定義可接受的學習證據",
+        "能排出支持累積與遷移的學習順序"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D05",
+          "id": "d05-curriculum-design",
+          "titleZh": "課程設計",
+          "relation": "primary"
+        },
+        {
+          "code": "D06",
+          "id": "d06-instructional-design",
+          "titleZh": "教學設計",
+          "relation": "supporting"
+        },
+        {
+          "code": "D10",
+          "id": "d10-assessment-and-feedback",
+          "titleZh": "評量與回饋",
+          "relation": "supporting"
+        }
+      ],
+      "relatedModuleIds": [
+        "MOD-C01",
+        "micro-instructional-design-ucsd-course-design"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-01",
+        "DISC-03"
+      ],
+      "suggestedSequence": 11,
+      "status": "approved",
+      "version": "0.1.0",
+      "knowledgeNodeIds": [
+        "KN-EDUCATION-PURPOSE",
+        "KN-TRANSFER",
+        "KN-VALUES-IN-CURRICULUM",
+        "KN-DISCOURSE-STRUCTURE",
+        "KN-BACKWARD-DESIGN",
+        "KN-CURRICULUM-ALIGNMENT",
+        "KN-LEARNING-PROGRESSION",
+        "KN-MATERIALS-ADAPTATION",
+        "KN-VALIDITY"
+      ],
+      "approvedAt": "2026-12-11",
+      "approvedBy": "creator",
+      "number": 11,
+      "courseCoverage": "has-related-courses"
+    },
+    {
+      "id": "DISC-10",
+      "code": "DISC-10",
+      "level": 2,
+      "levelName": "Discipline 核心學科",
+      "parentId": "AREA-03",
+      "knowledgeAreaId": "AREA-03",
+      "titleZh": "教學設計",
+      "titleEn": "Instructional Design",
+      "definition": "把課程目標轉化為單堂課與任務層次的學習路徑，設計支架、練習與檢查點。",
+      "coreQuestions": [
+        "一堂課的學習路徑如何逐步推進？",
+        "支架何時提供、何時撤除？",
+        "檢查點如何即時揭露理解落差？"
+      ],
+      "keyConcepts": [
+        "任務設計",
+        "支架設計",
+        "課堂結構",
+        "檢查點",
+        "認知負荷管理"
+      ],
+      "observableOutcomes": [
+        "能設計目標、任務與檢查點對齊的課堂流程",
+        "能提供可撤除的支架支持獨立產出",
+        "能依檢查點證據即時調整教學"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D06",
+          "id": "d06-instructional-design",
+          "titleZh": "教學設計",
+          "relation": "primary"
+        },
+        {
+          "code": "D05",
+          "id": "d05-curriculum-design",
+          "titleZh": "課程設計",
+          "relation": "supporting"
+        },
+        {
+          "code": "D03",
+          "id": "d03-learning-sciences",
+          "titleZh": "教育心理與學習科學",
+          "relation": "supporting"
+        }
+      ],
+      "relatedModuleIds": [
+        "MOD-C01",
+        "micro-instructional-design-ucsd-course-design",
+        "micro-instructional-design-cast-udl-guidelines"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-03",
+        "DISC-09"
+      ],
+      "suggestedSequence": 12,
+      "status": "approved",
+      "version": "0.1.0",
+      "knowledgeNodeIds": [
+        "KN-COGNITIVE-LOAD",
+        "KN-COMPREHENSIBLE-INPUT",
+        "KN-TASK-BASED-LEARNING",
+        "KN-SCAFFOLDING",
+        "KN-PEDAGOGICAL-CONTENT-KNOWLEDGE",
+        "KN-BACKWARD-DESIGN",
+        "KN-CURRICULUM-ALIGNMENT",
+        "KN-TASK-DESIGN",
+        "KN-CHECKPOINTS",
+        "KN-LESSON-STRUCTURE",
+        "KN-FORMATIVE-ASSESSMENT",
+        "KN-CLASSROOM-ROUTINES",
+        "KN-LEARNER-VARIABILITY",
+        "KN-UNIVERSAL-DESIGN"
+      ],
+      "approvedAt": "2026-12-11",
+      "approvedBy": "creator",
+      "number": 12,
+      "courseCoverage": "has-related-courses"
+    },
+    {
+      "id": "DISC-11",
+      "code": "DISC-11",
+      "level": 2,
+      "levelName": "Discipline 核心學科",
+      "parentId": "AREA-03",
+      "knowledgeAreaId": "AREA-03",
+      "titleZh": "教材設計與資源發展",
+      "titleEn": "Materials Design and Resource Development",
+      "definition": "選擇、改編與發展教材與學習資源，使其對齊學習目標、學習者需求與課室脈絡，並能被檢視與再利用。",
+      "coreQuestions": [
+        "這份教材或工具服務哪個學習目標？",
+        "內容是否正確、適級且可近？",
+        "科技增加了學習機會還是只增加負荷？"
+      ],
+      "keyConcepts": [
+        "教材改編",
+        "數位資源評估",
+        "AI 輸出審核",
+        "授權與引用",
+        "可近性設計"
+      ],
+      "observableOutcomes": [
+        "能依目標與學習者需求改編教材",
+        "能在採用 AI 或數位工具前完成品質與風險審核",
+        "能標示來源、授權狀態與使用邊界"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D09",
+          "id": "d09-materials-and-resources",
+          "titleZh": "教材設計與資源運用",
+          "relation": "primary"
+        },
+        {
+          "code": "D06",
+          "id": "d06-instructional-design",
+          "titleZh": "教學設計",
+          "relation": "supporting"
+        },
+        {
+          "code": "D12",
+          "id": "d12-differentiation-and-inclusion",
+          "titleZh": "差異化與融合教育",
+          "relation": "supporting"
+        }
+      ],
+      "relatedModuleIds": [],
+      "prerequisiteDisciplineIds": [
+        "DISC-10"
+      ],
+      "suggestedSequence": 13,
+      "status": "approved",
+      "version": "0.1.0",
+      "knowledgeNodeIds": [
+        "KN-VALUES-IN-CURRICULUM",
+        "KN-MATERIALS-ADAPTATION",
+        "KN-AI-OUTPUT-AUDIT",
+        "KN-ACCESSIBILITY",
+        "KN-UNIVERSAL-DESIGN",
+        "KN-DIGITAL-TOOL-CHOICE"
+      ],
+      "approvedAt": "2026-12-11",
+      "approvedBy": "creator",
+      "number": 13,
+      "courseCoverage": "no-dedicated-course-yet"
+    },
+    {
+      "id": "DISC-12",
+      "code": "DISC-12",
+      "level": 2,
+      "levelName": "Discipline 核心學科",
+      "parentId": "AREA-03",
+      "knowledgeAreaId": "AREA-03",
+      "titleZh": "教育評量",
+      "titleEn": "Educational Assessment",
+      "definition": "設計與判讀學習證據：形成性評量、回饋、評量規準與效度，使評量服務學習而非只做排名。語言測驗的專門知識見語言測驗與評量。",
+      "coreQuestions": [
+        "這個任務測到的是目標能力還是作答技巧？",
+        "證據足以支持什麼結論？",
+        "回饋如何讓學習者下一步能修正？"
+      ],
+      "keyConcepts": [
+        "效度",
+        "形成性評量",
+        "評分規準",
+        "回饋設計",
+        "測驗公平"
+      ],
+      "observableOutcomes": [
+        "能設計與目標對齊的評量任務與規準",
+        "能區分證據能與不能支持的結論",
+        "能給出具體、可立即行動的回饋"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D10",
+          "id": "d10-assessment-and-feedback",
+          "titleZh": "評量與回饋",
+          "relation": "primary"
+        },
+        {
+          "code": "D05",
+          "id": "d05-curriculum-design",
+          "titleZh": "課程設計",
+          "relation": "supporting"
+        }
+      ],
+      "relatedModuleIds": [
+        "micro-assessment-evidence-cambridge-formative-assessment-kit",
+        "micro-assessment-evidence-feedback-that-works",
+        "MOD-C01"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-09",
+        "DISC-10"
+      ],
+      "suggestedSequence": 14,
+      "status": "approved",
+      "version": "0.1.0",
+      "knowledgeNodeIds": [
+        "KN-SELF-EFFICACY",
+        "KN-RETRIEVAL-PRACTICE",
+        "KN-TRANSFER",
+        "KN-LEARNER-DIGNITY",
+        "KN-TEACHER-POWER",
+        "KN-DECLARATIVE-PROCEDURAL",
+        "KN-INTERLANGUAGE",
+        "KN-QUESTIONING",
+        "KN-ERROR-TREATMENT",
+        "KN-BACKWARD-DESIGN",
+        "KN-CURRICULUM-ALIGNMENT",
+        "KN-CHECKPOINTS",
+        "KN-VALIDITY",
+        "KN-FORMATIVE-ASSESSMENT",
+        "KN-ACTIONABLE-FEEDBACK",
+        "KN-TIERED-SUPPORT",
+        "KN-EVIDENCE-QUALITY",
+        "KN-LANGUAGE-TEST-CONSTRUCT",
+        "KN-WASHBACK"
+      ],
+      "approvedAt": "2026-12-11",
+      "approvedBy": "creator",
+      "number": 14,
+      "courseCoverage": "has-related-courses"
+    },
+    {
+      "id": "DISC-19",
+      "code": "DISC-19",
+      "number": 15,
+      "level": 2,
+      "levelName": "Discipline 核心學科",
+      "parentId": "AREA-03",
+      "knowledgeAreaId": "AREA-03",
+      "titleZh": "數位教育與人工智慧",
+      "titleEn": "Digital Education and Artificial Intelligence",
+      "definition": "數位工具與 AI 在教育中的判斷與運用：先有教學目的，再選工具；審查 AI 產出、保護隱私，並確保科技服務學習而非取代教師判斷。",
+      "coreQuestions": [
+        "什麼教學問題值得用數位工具或 AI 解決？",
+        "如何審查 AI 產出的正確性、偏誤與適用性？",
+        "科技使用如何兼顧公平、隱私與學習者自主？"
+      ],
+      "keyConcepts": [
+        "目的先於工具",
+        "AI 產出審查",
+        "數位公平與無障礙",
+        "學習資料隱私",
+        "人機協作邊界"
+      ],
+      "observableOutcomes": [
+        "能依教學目的評估並選擇數位或 AI 工具",
+        "能審查 AI 生成教材的正確性與適用性後再使用",
+        "能說明科技使用中的隱私與公平風險及因應方式"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D14",
+          "id": "d14-digital-and-ai-pedagogy",
+          "titleZh": "數位科技與 AI 教學",
+          "relation": "primary"
+        },
+        {
+          "code": "D09",
+          "id": "d09-materials-and-resources",
+          "titleZh": "教材設計與資源運用",
+          "relation": "supporting"
+        },
+        {
+          "code": "D15",
+          "id": "d15-professional-development",
+          "titleZh": "教師專業發展",
+          "relation": "supporting"
+        }
+      ],
+      "relatedModuleIds": [
+        "micro-technology-ai-unesco-teacher-framework",
+        "micro-technology-ai-digcompedu-framework"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-10"
+      ],
+      "suggestedSequence": 15,
+      "status": "structure-adopted-content-pending-review",
+      "version": "0.2.0",
+      "knowledgeNodeIds": [
+        "KN-AI-OUTPUT-AUDIT",
+        "KN-DIGITAL-TOOL-CHOICE",
+        "KN-LEARNING-DATA-PRIVACY"
+      ],
+      "courseCoverage": "no-dedicated-course-yet",
+      "adoptedAt": "2026-12-12",
+      "adoptedBy": "creator"
+    },
+    {
+      "id": "DISC-13",
+      "code": "DISC-13",
+      "level": 2,
+      "levelName": "Discipline 核心學科",
+      "parentId": "AREA-04",
+      "knowledgeAreaId": "AREA-04",
+      "titleZh": "班級經營與課室互動",
+      "titleEn": "Classroom Management and Interaction",
+      "definition": "建立常規、參與結構與互動規範，讓課室時間用於學習，並保護每位學習者的參與尊嚴。",
+      "coreQuestions": [
+        "常規如何減少管理成本並增加學習時間？",
+        "誰在參與、誰被排除，證據是什麼？",
+        "衝突與干擾如何以維護尊嚴的方式處理？"
+      ],
+      "keyConcepts": [
+        "課室常規",
+        "參與結構",
+        "互動規範",
+        "行為支持",
+        "課室氛圍"
+      ],
+      "observableOutcomes": [
+        "能建立清楚、可預測的課室常規",
+        "能設計讓多數學習者參與的互動結構",
+        "能以維護尊嚴的方式處理干擾與衝突"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D11",
+          "id": "d11-classroom-management",
+          "titleZh": "課堂管理",
+          "relation": "primary"
+        },
+        {
+          "code": "D07",
+          "id": "d07-language-teaching-methodology",
+          "titleZh": "語言教學法",
+          "relation": "supporting"
+        },
+        {
+          "code": "D12",
+          "id": "d12-differentiation-and-inclusion",
+          "titleZh": "差異化與融合教育",
+          "relation": "supporting"
+        }
+      ],
+      "relatedModuleIds": [
+        "micro-classroom-interaction-collaborative-classroom",
+        "micro-classroom-interaction-asking-questions"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-02",
+        "DISC-07"
+      ],
+      "suggestedSequence": 16,
+      "status": "approved",
+      "version": "0.1.0",
+      "knowledgeNodeIds": [
+        "KN-LEARNER-MOTIVATION",
+        "KN-PSYCHOLOGICAL-SAFETY",
+        "KN-LEARNER-DIGNITY",
+        "KN-QUESTIONING",
+        "KN-TEACHER-LANGUAGE",
+        "KN-LESSON-STRUCTURE",
+        "KN-PARTICIPATION-STRUCTURES",
+        "KN-CLASSROOM-ROUTINES",
+        "KN-BEHAVIOR-SUPPORT",
+        "KN-PEER-FEEDBACK",
+        "KN-PARENT-COMMUNICATION"
+      ],
+      "approvedAt": "2026-12-11",
+      "approvedBy": "creator",
+      "number": 16,
+      "courseCoverage": "has-related-courses"
+    },
+    {
+      "id": "DISC-14",
+      "code": "DISC-14",
+      "level": 2,
+      "levelName": "Discipline 核心學科",
+      "parentId": "AREA-04",
+      "knowledgeAreaId": "AREA-04",
+      "titleZh": "差異化與融合教育",
+      "titleEn": "Differentiation and Inclusive Education",
+      "definition": "依學習者差異提供多重進入路徑與支持，使不同起點的學習者都能參與同一有價值的學習目標。",
+      "coreQuestions": [
+        "同一目標可以有哪些進入路徑？",
+        "支持如何提供而不降低期望？",
+        "哪些障礙來自任務設計而非學習者本身？"
+      ],
+      "keyConcepts": [
+        "學習者差異",
+        "通用學習設計",
+        "分層支持",
+        "融合參與",
+        "無障礙"
+      ],
+      "observableOutcomes": [
+        "能為同一目標設計多重進入路徑",
+        "能在不降低期望下調整支持強度",
+        "能辨識並移除任務中的不必要障礙"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D12",
+          "id": "d12-differentiation-and-inclusion",
+          "titleZh": "差異化與融合教育",
+          "relation": "primary"
+        },
+        {
+          "code": "D03",
+          "id": "d03-learning-sciences",
+          "titleZh": "教育心理與學習科學",
+          "relation": "supporting"
+        },
+        {
+          "code": "D09",
+          "id": "d09-materials-and-resources",
+          "titleZh": "教材設計與資源運用",
+          "relation": "supporting"
+        }
+      ],
+      "relatedModuleIds": [
+        "micro-learner-context-mixed-ability-needs-analysis",
+        "micro-instructional-design-cast-udl-guidelines"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-02",
+        "DISC-10"
+      ],
+      "suggestedSequence": 17,
+      "status": "approved",
+      "version": "0.1.0",
+      "knowledgeNodeIds": [
+        "KN-EDUCATIONAL-EQUITY",
+        "KN-SELF-EFFICACY",
+        "KN-PSYCHOLOGICAL-SAFETY",
+        "KN-SCAFFOLDING",
+        "KN-MATERIALS-ADAPTATION",
+        "KN-ACCESSIBILITY",
+        "KN-PARTICIPATION-STRUCTURES",
+        "KN-LEARNER-VARIABILITY",
+        "KN-UNIVERSAL-DESIGN",
+        "KN-TIERED-SUPPORT"
+      ],
+      "approvedAt": "2026-12-11",
+      "approvedBy": "creator",
+      "number": 17,
+      "courseCoverage": "has-related-courses"
+    },
+    {
+      "id": "DISC-16",
+      "code": "DISC-16",
+      "level": 2,
+      "levelName": "Discipline 核心學科",
+      "parentId": "AREA-04",
+      "knowledgeAreaId": "AREA-04",
+      "titleZh": "教學實習與反思實踐",
+      "titleEn": "Teaching Practicum and Reflective Practice",
+      "definition": "在真實教學中整合所有學科知識，透過觀察、回饋與反思循環，把經驗轉化為專業成長。",
+      "coreQuestions": [
+        "這次教學的證據告訴我什麼？",
+        "我的假設哪裡被支持、哪裡被推翻？",
+        "下一輪只改一件事，會改什麼？"
+      ],
+      "keyConcepts": [
+        "教學觀察",
+        "反思循環",
+        "同儕回饋",
+        "專業成長計畫",
+        "證據導向改進"
+      ],
+      "observableOutcomes": [
+        "能以證據而非印象反思一堂課",
+        "能設定單一變因的小型改進實驗",
+        "能追蹤自己的短板與進步而不自我標籤"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D15",
+          "id": "d15-professional-development",
+          "titleZh": "教師專業發展",
+          "relation": "primary"
+        },
+        {
+          "code": "D11",
+          "id": "d11-classroom-management",
+          "titleZh": "課堂管理",
+          "relation": "supporting"
+        },
+        {
+          "code": "D10",
+          "id": "d10-assessment-and-feedback",
+          "titleZh": "評量與回饋",
+          "relation": "supporting"
+        },
+        {
+          "code": "D07",
+          "id": "d07-language-teaching-methodology",
+          "titleZh": "語言教學法",
+          "relation": "supporting"
+        }
+      ],
+      "relatedModuleIds": [
+        "micro-ethics-reflection-taking-responsibility-pd",
+        "micro-ethics-reflection-classroom-action-research"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-07",
+        "DISC-13",
+        "DISC-15"
+      ],
+      "suggestedSequence": 18,
+      "status": "approved",
+      "version": "0.1.0",
+      "knowledgeNodeIds": [
+        "KN-TEACHER-AGENCY",
+        "KN-ACTIONABLE-FEEDBACK",
+        "KN-EVIDENCE-QUALITY",
+        "KN-ACTION-RESEARCH",
+        "KN-REFLECTIVE-CYCLE",
+        "KN-PEER-FEEDBACK",
+        "KN-GROWTH-PLAN",
+        "KN-PROFESSIONAL-COMMUNITY",
+        "KN-TEACHER-WELLBEING"
+      ],
+      "approvedAt": "2026-12-11",
+      "approvedBy": "creator",
+      "number": 18,
+      "courseCoverage": "has-related-courses"
+    },
+    {
+      "id": "DISC-15",
+      "code": "DISC-15",
+      "level": 2,
+      "levelName": "Discipline 核心學科",
+      "parentId": "AREA-05",
+      "knowledgeAreaId": "AREA-05",
+      "titleZh": "教育研究方法",
+      "titleEn": "Educational Research Methods",
+      "definition": "以系統方法提出問題、收集與判讀證據，區分相關與因果，評估研究結論的適用條件。",
+      "coreQuestions": [
+        "這個問題能用什麼證據回答？",
+        "結論的適用條件與限制是什麼？",
+        "單次前後比較能證明什麼、不能證明什麼？"
+      ],
+      "keyConcepts": [
+        "研究問題",
+        "證據品質",
+        "相關與因果",
+        "行動研究",
+        "研究倫理"
+      ],
+      "observableOutcomes": [
+        "能把教學困惑寫成可檢驗的研究問題",
+        "能評估證據品質與結論限制",
+        "能設計小型、合倫理的課堂探究"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D15",
+          "id": "d15-professional-development",
+          "titleZh": "教師專業發展",
+          "relation": "primary"
+        },
+        {
+          "code": "D10",
+          "id": "d10-assessment-and-feedback",
+          "titleZh": "評量與回饋",
+          "relation": "supporting"
+        },
+        {
+          "code": "D03",
+          "id": "d03-learning-sciences",
+          "titleZh": "教育心理與學習科學",
+          "relation": "supporting"
+        }
+      ],
+      "relatedModuleIds": [
+        "micro-ethics-reflection-classroom-action-research"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-03",
+        "DISC-12"
+      ],
+      "suggestedSequence": 19,
+      "status": "approved",
+      "version": "0.1.0",
+      "knowledgeNodeIds": [
+        "KN-TEACHER-POWER",
+        "KN-AI-OUTPUT-AUDIT",
+        "KN-VALIDITY",
+        "KN-EVIDENCE-QUALITY",
+        "KN-CORRELATION-CAUSATION",
+        "KN-ACTION-RESEARCH",
+        "KN-REFLECTIVE-CYCLE"
+      ],
+      "approvedAt": "2026-12-11",
+      "approvedBy": "creator",
+      "number": 19,
+      "courseCoverage": "has-related-courses"
+    },
+    {
+      "id": "DISC-20",
+      "code": "DISC-20",
+      "number": 20,
+      "level": 2,
+      "levelName": "Discipline 核心學科",
+      "parentId": "AREA-05",
+      "knowledgeAreaId": "AREA-05",
+      "titleZh": "教育政策、法規與學生權益",
+      "titleEn": "Educational Policy, Law, and Student Rights",
+      "definition": "教師工作所處的政策與法規框架：教師權利義務、學生權益、個資與校園安全、申訴與救濟程序，使專業判斷有制度依據。",
+      "coreQuestions": [
+        "教師的權利、義務與責任邊界在哪裡？",
+        "學生權益與個資在課堂中如何被保護？",
+        "遇到爭議或申訴時，正式程序是什麼？"
+      ],
+      "keyConcepts": [
+        "教師權利義務",
+        "學生權益",
+        "個人資料保護",
+        "校園安全",
+        "申訴與救濟"
+      ],
+      "observableOutcomes": [
+        "能說明與自己教學直接相關的法規義務與權益保障",
+        "能在課堂實務中保護學生個資與權益",
+        "能辨識需要依正式程序處理的情境並知道管道"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D15",
+          "id": "d15-professional-development",
+          "titleZh": "教師專業發展",
+          "relation": "primary"
+        },
+        {
+          "code": "D13",
+          "id": "d13-intercultural-and-multilingual-education",
+          "titleZh": "跨文化與多語教育",
+          "relation": "supporting"
+        },
+        {
+          "code": "D12",
+          "id": "d12-differentiation-and-inclusion",
+          "titleZh": "差異化與融合教育",
+          "relation": "supporting"
+        }
+      ],
+      "relatedModuleIds": [],
+      "prerequisiteDisciplineIds": [
+        "DISC-01",
+        "DISC-04"
+      ],
+      "suggestedSequence": 20,
+      "status": "structure-adopted-content-pending-review",
+      "version": "0.2.0",
+      "knowledgeNodeIds": [
+        "KN-STUDENT-RIGHTS",
+        "KN-TEACHER-RIGHTS-DUTIES",
+        "KN-DUE-PROCESS"
+      ],
+      "courseCoverage": "no-dedicated-course-yet",
+      "adoptedAt": "2026-12-12",
+      "adoptedBy": "creator"
+    },
+    {
+      "id": "DISC-21",
+      "code": "DISC-21",
+      "number": 21,
+      "level": 2,
+      "levelName": "Discipline 核心學科",
+      "parentId": "AREA-05",
+      "knowledgeAreaId": "AREA-05",
+      "titleZh": "教師專業關係、職涯與福祉",
+      "titleEn": "Professional Relationships, Career, and Teacher Wellbeing",
+      "definition": "教師與家長、同事、學校與社群的專業關係，以及職涯發展與身心福祉的長期經營，使專業成長可以持續。",
+      "coreQuestions": [
+        "如何與家長建立以學習證據為基礎的溝通？",
+        "同儕協作如何真正提升教學而非增加負擔？",
+        "教師如何規劃職涯並維持身心福祉？"
+      ],
+      "keyConcepts": [
+        "親師溝通",
+        "同儕協作",
+        "專業學習社群",
+        "職涯發展",
+        "教師福祉"
+      ],
+      "observableOutcomes": [
+        "能以學習證據與家長溝通並共同支持學習者",
+        "能參與或建立有效的同儕協作與專業學習社群",
+        "能訂定兼顧職涯發展與福祉的個人成長計畫"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D15",
+          "id": "d15-professional-development",
+          "titleZh": "教師專業發展",
+          "relation": "primary"
+        },
+        {
+          "code": "D11",
+          "id": "d11-classroom-management",
+          "titleZh": "課堂管理",
+          "relation": "supporting"
+        },
+        {
+          "code": "D13",
+          "id": "d13-intercultural-and-multilingual-education",
+          "titleZh": "跨文化與多語教育",
+          "relation": "supporting"
+        }
+      ],
+      "relatedModuleIds": [],
+      "prerequisiteDisciplineIds": [
+        "DISC-16"
+      ],
+      "suggestedSequence": 21,
+      "status": "structure-adopted-content-pending-review",
+      "version": "0.2.0",
+      "knowledgeNodeIds": [
+        "KN-PARENT-COMMUNICATION",
+        "KN-PROFESSIONAL-COMMUNITY",
+        "KN-TEACHER-WELLBEING"
+      ],
+      "courseCoverage": "no-dedicated-course-yet",
+      "adoptedAt": "2026-12-12",
+      "adoptedBy": "creator"
+    }
+  ],
+  "assetClassification": [
+    {
+      "assetId": "micro-learner-context-mixed-ability-needs-analysis",
+      "title": "One Lesson, Many Entry Points: Planning for Mixed-Ability Language Classes",
+      "level": 4,
+      "levelName": "Course 課程",
+      "parentId": "DISC-14",
+      "parentDisciplineId": "DISC-14",
+      "classificationNote": "Original OEW micro-learning module classified as an L4 course under its primary discipline; creator-approved 2026-12-11."
+    },
+    {
+      "assetId": "micro-learner-context-cambridge-learning-and-learner",
+      "title": "Seeing the Learner Behind the Silence: How Language Learning Actually Progresses",
+      "level": 4,
+      "levelName": "Course 課程",
+      "parentId": "DISC-06",
+      "parentDisciplineId": "DISC-06",
+      "classificationNote": "Original OEW micro-learning module classified as an L4 course under its primary discipline; creator-approved 2026-12-11."
+    },
+    {
+      "assetId": "micro-language-expertise-jazzing-up-grammar",
+      "title": "Grammar as a Choice, Not a Rule List: Teaching Form, Meaning, and Use Together",
+      "level": 4,
+      "levelName": "Course 課程",
+      "parentId": "DISC-05",
+      "parentDisciplineId": "DISC-05",
+      "classificationNote": "Original OEW micro-learning module classified as an L4 course under its primary discipline; creator-approved 2026-12-11."
+    },
+    {
+      "assetId": "micro-language-expertise-phonemic-chart-activities",
+      "title": "Hearing the Difference First: Pronunciation Teaching Built on Sound Contrasts",
+      "level": 4,
+      "levelName": "Course 課程",
+      "parentId": "DISC-08",
+      "parentDisciplineId": "DISC-08",
+      "classificationNote": "Original OEW micro-learning module classified as an L4 course under its primary discipline; creator-approved 2026-12-11."
+    },
+    {
+      "assetId": "micro-instructional-design-ucsd-course-design",
+      "title": "Start from the Evidence: Aligning Goals, Assessment, and Activities",
+      "level": 4,
+      "levelName": "Course 課程",
+      "parentId": "DISC-09",
+      "parentDisciplineId": "DISC-09",
+      "classificationNote": "Original OEW micro-learning module classified as an L4 course under its primary discipline; creator-approved 2026-12-11."
+    },
+    {
+      "assetId": "micro-instructional-design-cast-udl-guidelines",
+      "title": "Designing More Than One Door into a Language Task",
+      "level": 4,
+      "levelName": "Course 課程",
+      "parentId": "DISC-14",
+      "parentDisciplineId": "DISC-14",
+      "classificationNote": "Original OEW micro-learning module classified as an L4 course under its primary discipline; creator-approved 2026-12-11."
+    },
+    {
+      "assetId": "micro-classroom-interaction-asking-questions",
+      "title": "Questions That Give Thinking Room to Happen",
+      "level": 4,
+      "levelName": "Course 課程",
+      "parentId": "DISC-07",
+      "parentDisciplineId": "DISC-07",
+      "classificationNote": "Original OEW micro-learning module classified as an L4 course under its primary discipline; creator-approved 2026-12-11."
+    },
+    {
+      "assetId": "micro-classroom-interaction-collaborative-classroom",
+      "title": "Structuring Pair and Group Work So Everyone Speaks",
+      "level": 4,
+      "levelName": "Course 課程",
+      "parentId": "DISC-13",
+      "parentDisciplineId": "DISC-13",
+      "classificationNote": "Original OEW micro-learning module classified as an L4 course under its primary discipline; creator-approved 2026-12-11."
+    },
+    {
+      "assetId": "micro-assessment-evidence-cambridge-formative-assessment-kit",
+      "title": "Small Evidence, Timely Decisions: Formative Assessment in Language Lessons",
+      "level": 4,
+      "levelName": "Course 課程",
+      "parentId": "DISC-12",
+      "parentDisciplineId": "DISC-12",
+      "classificationNote": "Original OEW micro-learning module classified as an L4 course under its primary discipline; creator-approved 2026-12-11."
+    },
+    {
+      "assetId": "micro-assessment-evidence-feedback-that-works",
+      "title": "Feedback Learners Can Act On",
+      "level": 4,
+      "levelName": "Course 課程",
+      "parentId": "DISC-12",
+      "parentDisciplineId": "DISC-12",
+      "classificationNote": "Original OEW micro-learning module classified as an L4 course under its primary discipline; creator-approved 2026-12-11."
+    },
+    {
+      "assetId": "micro-technology-ai-unesco-teacher-framework",
+      "title": "Decide Before You Delegate: Auditing AI Output in the Language Classroom",
+      "level": 4,
+      "levelName": "Course 課程",
+      "parentId": "DISC-19",
+      "parentDisciplineId": "DISC-19",
+      "classificationNote": "Original OEW micro-learning module classified as an L4 course under 數位教育與人工智慧 (DISC-19) after the 2026-12-12 discipline revision; related course, not a dedicated discipline course."
+    },
+    {
+      "assetId": "micro-technology-ai-digcompedu-framework",
+      "title": "Choose the Tool After the Purpose: A Digital Resource Decision Routine",
+      "level": 4,
+      "levelName": "Course 課程",
+      "parentId": "DISC-19",
+      "parentDisciplineId": "DISC-19",
+      "classificationNote": "Original OEW micro-learning module classified as an L4 course under 數位教育與人工智慧 (DISC-19) after the 2026-12-12 discipline revision; related course, not a dedicated discipline course."
+    },
+    {
+      "assetId": "micro-ethics-reflection-taking-responsibility-pd",
+      "title": "Own One Small Step: A Four-Week Professional Growth Plan",
+      "level": 4,
+      "levelName": "Course 課程",
+      "parentId": "DISC-16",
+      "parentDisciplineId": "DISC-16",
+      "classificationNote": "Original OEW micro-learning module classified as an L4 course under its primary discipline; creator-approved 2026-12-11."
+    },
+    {
+      "assetId": "micro-ethics-reflection-classroom-action-research",
+      "title": "One Puzzle, One Lesson, One Decision: Micro-Inquiry for Language Teachers",
+      "level": 4,
+      "levelName": "Course 課程",
+      "parentId": "DISC-15",
+      "parentDisciplineId": "DISC-15",
+      "classificationNote": "Original OEW micro-learning module classified as an L4 course under its primary discipline; creator-approved 2026-12-11."
+    }
+  ],
+  "licensing": "OEW-authored structure and summaries. No third-party framework descriptors copied.",
+  "system01": {
+    "title": "System 01 Curriculum System — 課程知識系統",
+    "question": "老師們該學什麼？",
+    "skeletonNotFixedOrder": "21 門核心學科是知識骨架，不是固定修課順序。",
+    "knowledgeGraph": "knowledge-graph.json",
+    "competencyCore": "專業能力架構是系統核心，而非課程目錄。",
+    "components": [
+      "curriculum-map",
+      "knowledge-graph",
+      "competency-framework",
+      "resource-library",
+      "learning-pathways"
+    ]
+  },
+  "approvedAt": "2026-12-11",
+  "approvalNote": "21-discipline / 5-area structure adopted by creator 2026-12-12 (supersedes 16-discipline structure approved 2026-12-11). Existing discipline content creator-approved 2026-12-11; new discipline outlines are structure-adopted, content pending review.",
+  "renumbering": {
+    "adoptedAt": "2026-12-12",
+    "adoptedBy": "creator",
+    "note": "Creator revised architecture: 5 areas, 21 disciplines. Stable discipline ids are preserved; the creator display number is stored in each discipline `number` field. New disciplines received new ids DISC-17..DISC-21 so existing references (knowledge graph, courses, hierarchy example) do not break.",
+    "displayNumberToStableId": {
+      "1": "DISC-01",
+      "2": "DISC-02",
+      "3": "DISC-03",
+      "4": "DISC-04",
+      "5": "DISC-05",
+      "6": "DISC-06",
+      "7": "DISC-07",
+      "8": "DISC-08",
+      "9": "DISC-17",
+      "10": "DISC-18",
+      "11": "DISC-09",
+      "12": "DISC-10",
+      "13": "DISC-11",
+      "14": "DISC-12",
+      "15": "DISC-19",
+      "16": "DISC-13",
+      "17": "DISC-14",
+      "18": "DISC-16",
+      "19": "DISC-15",
+      "20": "DISC-20",
+      "21": "DISC-21"
+    },
+    "splits": [
+      {
+        "from": "DISC-12 教育評量與語言測驗",
+        "into": [
+          "10 語言測驗與評量 (DISC-18, new)",
+          "14 教育評量 (DISC-12, renamed)"
+        ]
+      },
+      {
+        "from": "DISC-11 教材設計與教育科技",
+        "into": [
+          "13 教材設計與資源發展 (DISC-11, renamed)",
+          "15 數位教育與人工智慧 (DISC-19, new)"
+        ]
+      }
+    ],
+    "newDisciplines": [
+      "09 教師語言能力與課堂語言 (DISC-17)",
+      "15 數位教育與人工智慧 (DISC-19)",
+      "20 教育政策、法規與學生權益 (DISC-20)",
+      "21 教師專業關係、職涯與福祉 (DISC-21)"
+    ],
+    "courseGaps": "New disciplines have no dedicated course yet (courseCoverage: no-dedicated-course-yet). DISC-19 lists two existing related short courses; DISC-01, DISC-04 and renamed DISC-11 also have no dedicated course yet."
+  }
+}

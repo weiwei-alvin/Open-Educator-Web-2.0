@@ -1,0 +1,262 @@
+{
+  "dataStatus": "Example case with illustrative aggregate data — not measured results and not current student data.",
+  "diagnosis": {
+    "createdAt": "2026-12-11T13:20:41+08:00",
+    "cycleId": "cycle-demo-rs001",
+    "frameworkVersion": "0.2.0",
+    "hypotheses": [
+      {
+        "id": "hypothesis-declarative-procedural",
+        "domainId": "d02-second-language-acquisition",
+        "statement": "學習者具備文法辨識知識，但尚未形成能在寫作中提取運用的程序性知識。",
+        "supportingEvidenceIds": [
+          "evidence-before"
+        ],
+        "counterEvidenceIds": [],
+        "missingInformation": [
+          "引導式造句正確率",
+          "學習者能否用自己的話解釋規則"
+        ],
+        "competencyIds": [
+          "d02-second-language-acquisition.declarative-procedural-knowledge",
+          "d10-assessment-and-feedback.assessment-alignment",
+          "d08-language-skills-pedagogy.writing-pedagogy"
+        ],
+        "confidence": "medium"
+      },
+      {
+        "id": "hypothesis-task-support",
+        "domainId": "d06-instructional-design",
+        "statement": "自由寫作移除選擇題線索且缺少規劃與語言支架，認知負荷與迴避抑制了目標文法的正確使用。",
+        "supportingEvidenceIds": [
+          "evidence-before"
+        ],
+        "counterEvidenceIds": [],
+        "missingInformation": [
+          "寫作題目與指令",
+          "規劃時間與可用支架"
+        ],
+        "competencyIds": [
+          "d06-instructional-design.scaffolding",
+          "d06-instructional-design.task-design",
+          "d03-learning-sciences.cognitive-load"
+        ],
+        "confidence": "medium"
+      },
+      {
+        "id": "hypothesis-practice-feedback",
+        "domainId": "d07-language-teaching-methodology",
+        "statement": "練習與回饋主要訓練選擇題辨識，產出型提取、修訂與針對寫作文法正確性的回饋不足。",
+        "supportingEvidenceIds": [
+          "evidence-before"
+        ],
+        "counterEvidenceIds": [],
+        "missingInformation": [
+          "近期練習類型",
+          "回饋重點與修訂機會"
+        ],
+        "competencyIds": [
+          "d07-language-teaching-methodology.practice-design",
+          "d10-assessment-and-feedback.feedback",
+          "d03-learning-sciences.memory-retrieval"
+        ],
+        "confidence": "medium"
+      }
+    ],
+    "id": "diagnosis-demo-rs001",
+    "priorityCompetencyIds": [
+      "d02-second-language-acquisition.declarative-procedural-knowledge",
+      "d10-assessment-and-feedback.assessment-alignment",
+      "d06-instructional-design.scaffolding",
+      "d08-language-skills-pedagogy.writing-pedagogy"
+    ]
+  },
+  "evidence": [
+    {
+      "createdAt": "2026-12-11T13:20:41+08:00",
+      "cycleId": "cycle-demo-rs001",
+      "deidentified": true,
+      "id": "evidence-before",
+      "metrics": [
+        {
+          "name": "selected_response_correct",
+          "unit": "students",
+          "value": 24
+        },
+        {
+          "name": "class_size",
+          "unit": "students",
+          "value": 28
+        },
+        {
+          "name": "free_writing_accurate_use_rate",
+          "unit": "percent",
+          "value": 32
+        },
+        {
+          "name": "attempted_more_than_once",
+          "unit": "students",
+          "value": 9
+        }
+      ],
+      "summary": "28 人中 24 人文法選擇題正確；自由寫作目標文法正確使用率 32%，僅 9 人嘗試使用超過一次。",
+      "title": "實驗前：辨識與產出落差",
+      "type": "metric",
+      "visibility": "deidentified-shareable"
+    },
+    {
+      "createdAt": "2026-12-11T13:20:41+08:00",
+      "cycleId": "cycle-demo-rs001",
+      "deidentified": true,
+      "id": "evidence-after",
+      "metrics": [
+        {
+          "name": "free_writing_accurate_use_rate",
+          "unit": "percent",
+          "value": 51
+        },
+        {
+          "name": "attempted_more_than_once",
+          "unit": "students",
+          "value": 18
+        },
+        {
+          "name": "class_size",
+          "unit": "students",
+          "value": 28
+        }
+      ],
+      "summary": "示範第二次證據：平行自由寫作任務中正確使用率 51%，18 人嘗試使用超過一次；未做平行任務難度校準，不宣稱因果效果。",
+      "title": "實驗後：平行寫作任務",
+      "type": "metric",
+      "visibility": "deidentified-shareable"
+    }
+  ],
+  "growthCycle": {
+    "challenge": "學生能在文法選擇題正確作答，卻無法在自由寫作中正確運用相同目標文法。",
+    "context": "臺灣國中英語團班，13–15 歲，CEFR A2，28 人；重構示範資料。",
+    "createdAt": "2026-12-11T13:20:41+08:00",
+    "diagnosisId": "diagnosis-demo-rs001",
+    "evidenceIds": [
+      "evidence-before",
+      "evidence-after"
+    ],
+    "experiment": {
+      "changes": [
+        "引導式造句／句型合併練習",
+        "可移除的句型支架",
+        "聚焦回饋後立即修訂"
+      ],
+      "hypothesis": "若加入產出型提取練習與可移除支架，自由寫作中的嘗試率與正確使用率將提升。",
+      "metrics": [
+        "目標文法正確使用率",
+        "嘗試使用超過一次的人數",
+        "迴避情形"
+      ]
+    },
+    "frameworkVersion": "0.2.0",
+    "id": "cycle-demo-rs001",
+    "learningPathId": "path-demo-rs001",
+    "reflection": {
+      "keep": [
+        "產出型造句練習",
+        "聚焦回饋後修訂"
+      ],
+      "adjust": [
+        "逐步移除句型支架",
+        "加入平行任務難度檢查"
+      ],
+      "stop": [
+        "只以選擇題分數判斷文法掌握"
+      ],
+      "nextQuestion": "如何在新文法點上獨立判斷辨識—產出落差的成因？",
+      "createdAt": "2026-12-11T13:20:41+08:00"
+    },
+    "status": "reflecting",
+    "teacherId": "teacher-demo",
+    "updatedAt": "2026-12-11T13:20:41+08:00"
+  },
+  "learningPath": {
+    "createdAt": "2026-12-11T13:20:41+08:00",
+    "cycleId": "cycle-demo-rs001",
+    "id": "path-demo-rs001",
+    "steps": [
+      {
+        "competencyId": "d02-second-language-acquisition.declarative-procedural-knowledge",
+        "objective": "能區分辨識知識與程序性運用，並以產出證據檢驗。",
+        "order": 1,
+        "practiceTask": "比較選擇題、引導造句與自由寫作三種證據。",
+        "resourceIds": [],
+        "status": "completed",
+        "successEvidence": [
+          "三種任務正確率對照"
+        ]
+      },
+      {
+        "competencyId": "d08-language-skills-pedagogy.writing-pedagogy",
+        "objective": "能設計從引導造句到自由寫作的支架撤除路徑。",
+        "order": 2,
+        "practiceTask": "設計句型合併、聚焦回饋、修訂與平行寫作驗證。",
+        "resourceIds": [],
+        "status": "completed",
+        "successEvidence": [
+          "嘗試率",
+          "正確使用率"
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-11T13:20:41+08:00"
+  },
+  "teacherProgress": {
+    "notice": "Dimension-level illustrative progress only; not ranking, certification, or performance evaluation.",
+    "dimensions": [
+      {
+        "id": "evidence-interpretation",
+        "name": "Learning evidence interpretation",
+        "baselineLevel": 1,
+        "revisedLevel": 2,
+        "transferLevel": 2,
+        "revisedChange": 1,
+        "transferChange": 1,
+        "shortfall": ""
+      },
+      {
+        "id": "diagnostic-hypotheses",
+        "name": "Diagnostic hypothesis quality",
+        "baselineLevel": 1,
+        "revisedLevel": 2,
+        "transferLevel": 1,
+        "revisedChange": 1,
+        "transferChange": 0,
+        "shortfall": "Transfer case still needs stronger use of opposing evidence."
+      },
+      {
+        "id": "validation-design",
+        "name": "Validation design",
+        "baselineLevel": 0,
+        "revisedLevel": 1,
+        "transferLevel": 1,
+        "revisedChange": 1,
+        "transferChange": 1,
+        "shortfall": "No parallel-task difficulty check yet."
+      }
+    ],
+    "nextLearningFocus": "Strengthen diagnostic transfer with opposing evidence and parallel-task checks."
+  },
+  "teacherProfile": {
+    "createdAt": "2026-12-11T13:20:41+08:00",
+    "credentials": [],
+    "goals": [
+      "診斷辨識與產出落差",
+      "提升自由寫作中的文法正確使用"
+    ],
+    "id": "teacher-demo",
+    "languagesTaught": [
+      "English"
+    ],
+    "teachingContexts": [
+      "group class"
+    ],
+    "updatedAt": "2026-12-11T13:20:41+08:00"
+  }
+}

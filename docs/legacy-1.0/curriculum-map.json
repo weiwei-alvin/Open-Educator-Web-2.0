@@ -1,0 +1,510 @@
+{
+  "id": "oew-curriculum-map",
+  "version": "0.1.0",
+  "status": "approved",
+  "framework": {
+    "id": "oew-language-teacher-competency-framework",
+    "version": "0.2.0",
+    "domainCodes": [
+      "D01",
+      "D02",
+      "D03",
+      "D04",
+      "D05",
+      "D06",
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D11",
+      "D12",
+      "D13",
+      "D14",
+      "D15"
+    ]
+  },
+  "layers": [
+    {
+      "id": "foundation",
+      "name": "Foundation",
+      "purpose": "教育與語言教學基礎知識",
+      "domainCodes": [
+        "D01",
+        "D02",
+        "D03",
+        "D04"
+      ]
+    },
+    {
+      "id": "core",
+      "name": "Core Professional Competencies",
+      "purpose": "語言教師核心專業能力",
+      "domainCodes": [
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D10"
+      ]
+    },
+    {
+      "id": "applied",
+      "name": "Applied Teaching Practice",
+      "purpose": "教學設計、課堂實踐及評量",
+      "domainCodes": [
+        "D09",
+        "D11",
+        "D12",
+        "D13",
+        "D14"
+      ]
+    },
+    {
+      "id": "specialization",
+      "name": "Specialization",
+      "purpose": "依任教語言、學習者族群及教學場域分流",
+      "domainCodes": [
+        "D08",
+        "D12",
+        "D13",
+        "D04"
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Advanced Professional Development",
+      "purpose": "行動研究、教學創新、師培及專業領導",
+      "domainCodes": [
+        "D15",
+        "D14",
+        "D10"
+      ]
+    }
+  ],
+  "domains": [
+    {
+      "code": "D01",
+      "id": "d01-linguistic-knowledge",
+      "name": "語言學知識",
+      "competencyIds": [
+        "d01-linguistic-knowledge.grammar",
+        "d01-linguistic-knowledge.phonology",
+        "d01-linguistic-knowledge.discourse"
+      ],
+      "layers": [
+        "foundation"
+      ]
+    },
+    {
+      "code": "D02",
+      "id": "d02-second-language-acquisition",
+      "name": "第二語言習得",
+      "competencyIds": [
+        "d02-second-language-acquisition.declarative-procedural-knowledge",
+        "d02-second-language-acquisition.input-interaction-output",
+        "d02-second-language-acquisition.learner-development"
+      ],
+      "layers": [
+        "foundation"
+      ]
+    },
+    {
+      "code": "D03",
+      "id": "d03-learning-sciences",
+      "name": "教育心理與學習科學",
+      "competencyIds": [
+        "d03-learning-sciences.motivation-affect",
+        "d03-learning-sciences.cognitive-load",
+        "d03-learning-sciences.memory-retrieval"
+      ],
+      "layers": [
+        "foundation"
+      ]
+    },
+    {
+      "code": "D04",
+      "id": "d04-teacher-language-proficiency",
+      "name": "教師語言能力",
+      "competencyIds": [
+        "d04-teacher-language-proficiency.target-language-proficiency",
+        "d04-teacher-language-proficiency.classroom-language",
+        "d04-teacher-language-proficiency.academic-language"
+      ],
+      "layers": [
+        "foundation",
+        "specialization"
+      ]
+    },
+    {
+      "code": "D05",
+      "id": "d05-curriculum-design",
+      "name": "課程設計",
+      "competencyIds": [
+        "d05-curriculum-design.curriculum-alignment",
+        "d05-curriculum-design.backward-design",
+        "d05-curriculum-design.sequencing"
+      ],
+      "layers": [
+        "core"
+      ]
+    },
+    {
+      "code": "D06",
+      "id": "d06-instructional-design",
+      "name": "教學設計",
+      "competencyIds": [
+        "d06-instructional-design.task-design",
+        "d06-instructional-design.scaffolding",
+        "d06-instructional-design.lesson-structure"
+      ],
+      "layers": [
+        "core"
+      ]
+    },
+    {
+      "code": "D07",
+      "id": "d07-language-teaching-methodology",
+      "name": "語言教學法",
+      "competencyIds": [
+        "d07-language-teaching-methodology.practice-design",
+        "d07-language-teaching-methodology.questioning",
+        "d07-language-teaching-methodology.explanation-modeling"
+      ],
+      "layers": [
+        "core"
+      ]
+    },
+    {
+      "code": "D08",
+      "id": "d08-language-skills-pedagogy",
+      "name": "語言技能教學",
+      "competencyIds": [
+        "d08-language-skills-pedagogy.writing-pedagogy",
+        "d08-language-skills-pedagogy.speaking-pedagogy",
+        "d08-language-skills-pedagogy.pronunciation-pedagogy"
+      ],
+      "layers": [
+        "core",
+        "specialization"
+      ]
+    },
+    {
+      "code": "D09",
+      "id": "d09-materials-and-resources",
+      "name": "教材設計與資源運用",
+      "competencyIds": [
+        "d09-materials-and-resources.materials-selection",
+        "d09-materials-and-resources.materials-adaptation",
+        "d09-materials-and-resources.resource-evaluation"
+      ],
+      "layers": [
+        "applied"
+      ]
+    },
+    {
+      "code": "D10",
+      "id": "d10-assessment-and-feedback",
+      "name": "評量與回饋",
+      "competencyIds": [
+        "d10-assessment-and-feedback.assessment-alignment",
+        "d10-assessment-and-feedback.formative-assessment",
+        "d10-assessment-and-feedback.feedback"
+      ],
+      "layers": [
+        "core",
+        "advanced"
+      ]
+    },
+    {
+      "code": "D11",
+      "id": "d11-classroom-management",
+      "name": "課堂管理",
+      "competencyIds": [
+        "d11-classroom-management.classroom-management",
+        "d11-classroom-management.participation-structures",
+        "d11-classroom-management.pacing"
+      ],
+      "layers": [
+        "applied"
+      ]
+    },
+    {
+      "code": "D12",
+      "id": "d12-differentiation-and-inclusion",
+      "name": "差異化與融合教育",
+      "competencyIds": [
+        "d12-differentiation-and-inclusion.learner-variability",
+        "d12-differentiation-and-inclusion.differentiation",
+        "d12-differentiation-and-inclusion.inclusion"
+      ],
+      "layers": [
+        "applied",
+        "specialization"
+      ]
+    },
+    {
+      "code": "D13",
+      "id": "d13-intercultural-and-multilingual-education",
+      "name": "跨文化與多語教育",
+      "competencyIds": [
+        "d13-intercultural-and-multilingual-education.intercultural-communication",
+        "d13-intercultural-and-multilingual-education.multilingual-resources",
+        "d13-intercultural-and-multilingual-education.sociocultural-context"
+      ],
+      "layers": [
+        "applied",
+        "specialization"
+      ]
+    },
+    {
+      "code": "D14",
+      "id": "d14-digital-and-ai-pedagogy",
+      "name": "數位科技與 AI 教學",
+      "competencyIds": [
+        "d14-digital-and-ai-pedagogy.ai-output-evaluation",
+        "d14-digital-and-ai-pedagogy.digital-resources",
+        "d14-digital-and-ai-pedagogy.privacy-safety"
+      ],
+      "layers": [
+        "applied",
+        "advanced"
+      ]
+    },
+    {
+      "code": "D15",
+      "id": "d15-professional-development",
+      "name": "教師專業發展",
+      "competencyIds": [
+        "d15-professional-development.reflection",
+        "d15-professional-development.teacher-inquiry",
+        "d15-professional-development.professional-growth"
+      ],
+      "layers": [
+        "advanced"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "id": "MOD-F01",
+      "title": "How language learning develops",
+      "layer": "foundation",
+      "domainCodes": [
+        "D01",
+        "D02",
+        "D03"
+      ],
+      "prerequisites": [],
+      "status": "planned",
+      "p0": false
+    },
+    {
+      "id": "MOD-F02",
+      "title": "Teacher language for learning",
+      "layer": "foundation",
+      "domainCodes": [
+        "D04",
+        "D01"
+      ],
+      "prerequisites": [
+        "MOD-F01"
+      ],
+      "status": "planned",
+      "p0": false
+    },
+    {
+      "id": "MOD-C01",
+      "title": "Backward Design for Language Teachers",
+      "layer": "core",
+      "domainCodes": [
+        "D05",
+        "D06",
+        "D10"
+      ],
+      "prerequisites": [
+        "MOD-F01"
+      ],
+      "status": "approved",
+      "p0": true,
+      "approvedAt": "2026-12-11",
+      "approvedBy": "creator"
+    },
+    {
+      "id": "MOD-C02",
+      "title": "From recognition to usable grammar",
+      "layer": "core",
+      "domainCodes": [
+        "D02",
+        "D07",
+        "D08"
+      ],
+      "prerequisites": [
+        "MOD-C01"
+      ],
+      "status": "planned",
+      "p0": false
+    },
+    {
+      "id": "MOD-C03",
+      "title": "Formative assessment and feedback that changes teaching",
+      "layer": "core",
+      "domainCodes": [
+        "D10",
+        "D12"
+      ],
+      "prerequisites": [
+        "MOD-C01"
+      ],
+      "status": "planned",
+      "p0": false
+    },
+    {
+      "id": "MOD-A01",
+      "title": "Designing participation and classroom routines",
+      "layer": "applied",
+      "domainCodes": [
+        "D11",
+        "D06",
+        "D12"
+      ],
+      "prerequisites": [
+        "MOD-C01"
+      ],
+      "status": "planned",
+      "p0": false
+    },
+    {
+      "id": "MOD-A02",
+      "title": "Materials, digital resources, and AI with evidence",
+      "layer": "applied",
+      "domainCodes": [
+        "D09",
+        "D14"
+      ],
+      "prerequisites": [
+        "MOD-C03"
+      ],
+      "status": "planned",
+      "p0": false
+    },
+    {
+      "id": "MOD-A03",
+      "title": "Inclusive multilingual classrooms",
+      "layer": "applied",
+      "domainCodes": [
+        "D12",
+        "D13"
+      ],
+      "prerequisites": [
+        "MOD-A01"
+      ],
+      "status": "planned",
+      "p0": false
+    },
+    {
+      "id": "MOD-S01",
+      "title": "Writing pedagogy specialization",
+      "layer": "specialization",
+      "domainCodes": [
+        "D08",
+        "D10"
+      ],
+      "prerequisites": [
+        "MOD-C02",
+        "MOD-C03"
+      ],
+      "status": "planned",
+      "p0": false
+    },
+    {
+      "id": "MOD-S02",
+      "title": "Speaking and pronunciation specialization",
+      "layer": "specialization",
+      "domainCodes": [
+        "D08",
+        "D04"
+      ],
+      "prerequisites": [
+        "MOD-F02"
+      ],
+      "status": "planned",
+      "p0": false
+    },
+    {
+      "id": "MOD-AD01",
+      "title": "Classroom inquiry and professional portfolio",
+      "layer": "advanced",
+      "domainCodes": [
+        "D15",
+        "D10"
+      ],
+      "prerequisites": [
+        "MOD-C03"
+      ],
+      "status": "planned",
+      "p0": false
+    },
+    {
+      "id": "MOD-AD02",
+      "title": "Mentoring and leading professional learning",
+      "layer": "advanced",
+      "domainCodes": [
+        "D15",
+        "D14"
+      ],
+      "prerequisites": [
+        "MOD-AD01"
+      ],
+      "status": "planned",
+      "p0": false
+    }
+  ],
+  "p0Path": [
+    "MOD-F01",
+    "MOD-C01",
+    "MOD-C02",
+    "MOD-C03"
+  ],
+  "p0Narrative": "Diagnosis shortfall (grammar selected-response vs free-writing gap) -> Backward Design micro-module (MOD-C01) -> authentic practice task -> feedback/reflection -> dimension-level progress view. No teacher ranking.",
+  "approvalStatus": "approved",
+  "licensing": "OEW-authored curriculum structure. Third-party resources retain their own licenses and pending-human-approval status in resources.json.",
+  "coreDisciplines": {
+    "id": "oew-core-disciplines",
+    "dataUrl": "core-disciplines.json",
+    "version": "0.2.0",
+    "role": "Foundation layer: L1 knowledge areas (5) and L2 core disciplines (21, stable ids DISC-01..DISC-21 with display numbers) under the curriculum layers; D01-D15 remain the cross-cutting competency layer.",
+    "hierarchy": "L1 Domain > L2 Discipline > L3 Module > L4 Course > L5 Unit > L6 Knowledge Node",
+    "knowledgeAreaIds": [
+      "AREA-01",
+      "AREA-02",
+      "AREA-03",
+      "AREA-04",
+      "AREA-05"
+    ],
+    "disciplineIds": [
+      "DISC-01",
+      "DISC-02",
+      "DISC-03",
+      "DISC-04",
+      "DISC-05",
+      "DISC-06",
+      "DISC-07",
+      "DISC-08",
+      "DISC-17",
+      "DISC-18",
+      "DISC-09",
+      "DISC-10",
+      "DISC-11",
+      "DISC-12",
+      "DISC-19",
+      "DISC-13",
+      "DISC-14",
+      "DISC-16",
+      "DISC-15",
+      "DISC-20",
+      "DISC-21"
+    ]
+  },
+  "approvedAt": "2026-12-11",
+  "approvedBy": "creator"
+}

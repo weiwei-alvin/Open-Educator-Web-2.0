@@ -1,0 +1,960 @@
+{
+  "$schema": "schemas/curriculum-module-index.schema.json",
+  "id": "oew-l3-curriculum-module-index",
+  "version": "0.1.0",
+  "status": "planning-index-pending-human-review",
+  "description": "L3 planning index with one stable module identifier per L2 discipline. This is an outline and reference index, not a course or recommendation list.",
+  "modules": [
+    {
+      "id": "L3-DISC01-01",
+      "level": 3,
+      "parentId": "DISC-01",
+      "titleZh": "教育學基礎理論與實踐",
+      "titleEn": "Foundations of Education Theory and Practice",
+      "status": "proposed-outline-pending-human-review",
+      "recommendationEligible": false,
+      "teacherProblem": "教育要培養什麼樣的人？",
+      "focus": "教育目的、制度脈絡與教師專業責任",
+      "knowledgeNodeIds": [
+        "KN-EDUCATION-PURPOSE",
+        "KN-EDUCATIONAL-EQUITY",
+        "KN-TEACHER-AGENCY",
+        "KN-LEARNER-DIGNITY",
+        "KN-GROWTH-PLAN"
+      ],
+      "prerequisiteDisciplineIds": [],
+      "competencyDomains": [
+        {
+          "code": "D15",
+          "relation": "primary"
+        },
+        {
+          "code": "D03",
+          "relation": "supporting"
+        },
+        {
+          "code": "D13",
+          "relation": "supporting"
+        }
+      ],
+      "relatedExistingCourseIds": [],
+      "scopeExclusions": [
+        "不預設單一教育目的；不把制度性條件簡化為個人教師責任。"
+      ],
+      "humanReviewRequired": true
+    },
+    {
+      "id": "L3-DISC02-01",
+      "level": 3,
+      "parentId": "DISC-02",
+      "titleZh": "教育心理學理論與實踐",
+      "titleEn": "Educational Psychology Theory and Practice",
+      "status": "proposed-outline-pending-human-review",
+      "recommendationEligible": false,
+      "teacherProblem": "學習者目前的發展階段需要什麼支持？",
+      "focus": "學習者發展、動機、情緒與差異",
+      "knowledgeNodeIds": [
+        "KN-LEARNER-MOTIVATION",
+        "KN-SELF-EFFICACY",
+        "KN-PSYCHOLOGICAL-SAFETY",
+        "KN-BEHAVIOR-SUPPORT",
+        "KN-LEARNER-VARIABILITY"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-01"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D03",
+          "relation": "primary"
+        },
+        {
+          "code": "D12",
+          "relation": "supporting"
+        }
+      ],
+      "relatedExistingCourseIds": [
+        "micro-learner-context-cambridge-learning-and-learner"
+      ],
+      "scopeExclusions": [
+        "不以心理特徵替學習者貼標籤；不將群體差異當個人診斷。"
+      ],
+      "humanReviewRequired": true
+    },
+    {
+      "id": "L3-DISC03-01",
+      "level": 3,
+      "parentId": "DISC-03",
+      "titleZh": "學習科學理論與實踐",
+      "titleEn": "Learning Sciences Theory and Practice",
+      "status": "proposed-outline-pending-human-review",
+      "recommendationEligible": false,
+      "teacherProblem": "什麼樣的練習能形成長期記憶與遷移？",
+      "focus": "記憶、練習、回饋與遷移",
+      "knowledgeNodeIds": [
+        "KN-COGNITIVE-LOAD",
+        "KN-RETRIEVAL-PRACTICE",
+        "KN-TRANSFER",
+        "KN-DECLARATIVE-PROCEDURAL",
+        "KN-LEARNING-PROGRESSION",
+        "KN-CHECKPOINTS",
+        "KN-FORMATIVE-ASSESSMENT",
+        "KN-CORRELATION-CAUSATION"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-02"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D03",
+          "relation": "primary"
+        },
+        {
+          "code": "D02",
+          "relation": "supporting"
+        },
+        {
+          "code": "D06",
+          "relation": "supporting"
+        }
+      ],
+      "relatedExistingCourseIds": [
+        "micro-learner-context-cambridge-learning-and-learner",
+        "micro-assessment-evidence-feedback-that-works"
+      ],
+      "scopeExclusions": [
+        "不將單一學習理論或研究結果直接轉成普遍教法。"
+      ],
+      "humanReviewRequired": true
+    },
+    {
+      "id": "L3-DISC04-01",
+      "level": 3,
+      "parentId": "DISC-04",
+      "titleZh": "教育哲學與倫理理論與實踐",
+      "titleEn": "Philosophy and Ethics of Education Theory and Practice",
+      "status": "proposed-outline-pending-human-review",
+      "recommendationEligible": false,
+      "teacherProblem": "什麼知識值得教，理由是什麼？",
+      "focus": "教育價值、公平、尊嚴與倫理判斷",
+      "knowledgeNodeIds": [
+        "KN-EDUCATION-PURPOSE",
+        "KN-EDUCATIONAL-EQUITY",
+        "KN-TEACHER-AGENCY",
+        "KN-LEARNER-DIGNITY",
+        "KN-TEACHER-POWER",
+        "KN-VALUES-IN-CURRICULUM",
+        "KN-AI-OUTPUT-AUDIT",
+        "KN-BEHAVIOR-SUPPORT",
+        "KN-STUDENT-RIGHTS",
+        "KN-DUE-PROCESS"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-01"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D15",
+          "relation": "primary"
+        },
+        {
+          "code": "D13",
+          "relation": "supporting"
+        },
+        {
+          "code": "D12",
+          "relation": "supporting"
+        }
+      ],
+      "relatedExistingCourseIds": [],
+      "scopeExclusions": [
+        "不把價值爭議偽裝成單一實證結論；不提供個案倫理裁決。"
+      ],
+      "humanReviewRequired": true
+    },
+    {
+      "id": "L3-DISC05-01",
+      "level": 3,
+      "parentId": "DISC-05",
+      "titleZh": "英語語言學理論與實踐",
+      "titleEn": "English Linguistics Theory and Practice",
+      "status": "proposed-outline-pending-human-review",
+      "recommendationEligible": false,
+      "teacherProblem": "這個語言形式表達什麼意義、在何種情境使用？",
+      "focus": "英語語音、詞彙、文法、篇章與語用",
+      "knowledgeNodeIds": [
+        "KN-FORM-MEANING-USE",
+        "KN-PHONOLOGY-CONTRAST",
+        "KN-DISCOURSE-STRUCTURE",
+        "KN-PEDAGOGICAL-CONTENT-KNOWLEDGE",
+        "KN-TEACHER-LANGUAGE"
+      ],
+      "prerequisiteDisciplineIds": [],
+      "competencyDomains": [
+        {
+          "code": "D01",
+          "relation": "primary"
+        },
+        {
+          "code": "D04",
+          "relation": "supporting"
+        }
+      ],
+      "relatedExistingCourseIds": [
+        "micro-language-expertise-jazzing-up-grammar",
+        "micro-language-expertise-phonemic-chart-activities"
+      ],
+      "scopeExclusions": [
+        "不把英語知識內容與教師課堂語言能力混為一談（DISC-17）。"
+      ],
+      "humanReviewRequired": true
+    },
+    {
+      "id": "L3-DISC06-01",
+      "level": 3,
+      "parentId": "DISC-06",
+      "titleZh": "第二語言習得理論與實踐",
+      "titleEn": "Second Language Acquisition Theory and Practice",
+      "status": "proposed-outline-pending-human-review",
+      "recommendationEligible": false,
+      "teacherProblem": "為什麼懂規則卻無法在真實使用中正確產出？",
+      "focus": "第二語言習得、輸入、互動與產出",
+      "knowledgeNodeIds": [
+        "KN-COGNITIVE-LOAD",
+        "KN-RETRIEVAL-PRACTICE",
+        "KN-TRANSFER",
+        "KN-FORM-MEANING-USE",
+        "KN-DECLARATIVE-PROCEDURAL",
+        "KN-COMPREHENSIBLE-INPUT",
+        "KN-INTERLANGUAGE",
+        "KN-ERROR-TREATMENT",
+        "KN-LEARNING-PROGRESSION"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-03",
+        "DISC-05"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D02",
+          "relation": "primary"
+        },
+        {
+          "code": "D03",
+          "relation": "supporting"
+        },
+        {
+          "code": "D08",
+          "relation": "supporting"
+        }
+      ],
+      "relatedExistingCourseIds": [
+        "micro-learner-context-cambridge-learning-and-learner",
+        "micro-language-expertise-jazzing-up-grammar"
+      ],
+      "scopeExclusions": [
+        "不以單一習得理論解釋所有學習者或情境。"
+      ],
+      "humanReviewRequired": true
+    },
+    {
+      "id": "L3-DISC07-01",
+      "level": 3,
+      "parentId": "DISC-07",
+      "titleZh": "語言教學法理論與實踐",
+      "titleEn": "Language Teaching Methodology Theory and Practice",
+      "status": "proposed-outline-pending-human-review",
+      "recommendationEligible": false,
+      "teacherProblem": "這個學習問題適合哪種教學取向？",
+      "focus": "語言教學取向、任務與方法選擇",
+      "knowledgeNodeIds": [
+        "KN-LEARNER-MOTIVATION",
+        "KN-COMPREHENSIBLE-INPUT",
+        "KN-TASK-BASED-LEARNING",
+        "KN-SCAFFOLDING",
+        "KN-QUESTIONING",
+        "KN-TASK-DESIGN",
+        "KN-PARTICIPATION-STRUCTURES"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-06"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D07",
+          "relation": "primary"
+        },
+        {
+          "code": "D08",
+          "relation": "supporting"
+        },
+        {
+          "code": "D06",
+          "relation": "supporting"
+        }
+      ],
+      "relatedExistingCourseIds": [
+        "micro-classroom-interaction-asking-questions",
+        "micro-classroom-interaction-collaborative-classroom",
+        "micro-language-expertise-jazzing-up-grammar"
+      ],
+      "scopeExclusions": [
+        "不將單一教學法定為唯一正確方法。"
+      ],
+      "humanReviewRequired": true
+    },
+    {
+      "id": "L3-DISC08-01",
+      "level": 3,
+      "parentId": "DISC-08",
+      "titleZh": "英語學科教學專業理論與實踐",
+      "titleEn": "English Subject Pedagogy Theory and Practice",
+      "status": "proposed-outline-pending-human-review",
+      "recommendationEligible": false,
+      "teacherProblem": "聽說讀寫各技能的教學重點有何不同？",
+      "focus": "英語學科知識與語言技能教學",
+      "knowledgeNodeIds": [
+        "KN-FORM-MEANING-USE",
+        "KN-PHONOLOGY-CONTRAST",
+        "KN-DISCOURSE-STRUCTURE",
+        "KN-INTERLANGUAGE",
+        "KN-TASK-BASED-LEARNING",
+        "KN-PEDAGOGICAL-CONTENT-KNOWLEDGE",
+        "KN-ERROR-TREATMENT",
+        "KN-TEACHER-LANGUAGE",
+        "KN-TASK-DESIGN",
+        "KN-ACTIONABLE-FEEDBACK",
+        "KN-CLASSROOM-LANGUAGE"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-05",
+        "DISC-07"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D08",
+          "relation": "primary"
+        },
+        {
+          "code": "D04",
+          "relation": "supporting"
+        },
+        {
+          "code": "D07",
+          "relation": "supporting"
+        },
+        {
+          "code": "D01",
+          "relation": "supporting"
+        }
+      ],
+      "relatedExistingCourseIds": [
+        "micro-language-expertise-phonemic-chart-activities",
+        "micro-language-expertise-jazzing-up-grammar",
+        "micro-classroom-interaction-asking-questions"
+      ],
+      "scopeExclusions": [
+        "英語學科教學的專業定位；不取代一般語言教學法（DISC-07）。"
+      ],
+      "humanReviewRequired": true
+    },
+    {
+      "id": "L3-DISC17-01",
+      "level": 3,
+      "parentId": "DISC-17",
+      "titleZh": "教師語言能力與課堂語言理論與實踐",
+      "titleEn": "Teacher Language Proficiency and Classroom Language Theory and Practice",
+      "status": "proposed-outline-pending-human-review",
+      "recommendationEligible": false,
+      "teacherProblem": "教師需要多高、多廣的目標語言能力才能有效教學？",
+      "focus": "教師目標語言能力與課堂溝通實踐",
+      "knowledgeNodeIds": [
+        "KN-TEACHER-LANGUAGE",
+        "KN-CLASSROOM-LANGUAGE",
+        "KN-TEACHER-LANGUAGE-DEVELOPMENT",
+        "KN-LANGUAGE-PROFICIENCY-SCALES"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-05"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D04",
+          "relation": "primary"
+        },
+        {
+          "code": "D01",
+          "relation": "supporting"
+        },
+        {
+          "code": "D08",
+          "relation": "supporting"
+        }
+      ],
+      "relatedExistingCourseIds": [],
+      "scopeExclusions": [
+        "教師語言表現與課堂語言；學生語言能力測驗歸 DISC-18。"
+      ],
+      "humanReviewRequired": true
+    },
+    {
+      "id": "L3-DISC18-01",
+      "level": 3,
+      "parentId": "DISC-18",
+      "titleZh": "語言測驗與評量理論與實踐",
+      "titleEn": "Language Testing and Assessment Theory and Practice",
+      "status": "proposed-outline-pending-human-review",
+      "recommendationEligible": false,
+      "teacherProblem": "一份語言測驗測到的真的是想測的能力嗎？",
+      "focus": "語言測驗構念、設計、評分與結果解釋",
+      "knowledgeNodeIds": [
+        "KN-VALIDITY",
+        "KN-LANGUAGE-TEST-CONSTRUCT",
+        "KN-WASHBACK",
+        "KN-SCORING-CONSISTENCY"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-05",
+        "DISC-06"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D10",
+          "relation": "primary"
+        },
+        {
+          "code": "D01",
+          "relation": "supporting"
+        },
+        {
+          "code": "D02",
+          "relation": "supporting"
+        }
+      ],
+      "relatedExistingCourseIds": [],
+      "scopeExclusions": [
+        "語言測驗專業與分數解釋；一般評量素養歸 DISC-12；量尺不等同教師能力。"
+      ],
+      "humanReviewRequired": true
+    },
+    {
+      "id": "L3-DISC09-01",
+      "level": 3,
+      "parentId": "DISC-09",
+      "titleZh": "課程設計理論與實踐",
+      "titleEn": "Curriculum Design Theory and Practice",
+      "status": "existing-structure-content-pending-review",
+      "recommendationEligible": false,
+      "teacherProblem": "這門課最終要學習者能做什麼？",
+      "focus": "課程目標、證據與學習經驗對齊",
+      "knowledgeNodeIds": [
+        "KN-EDUCATION-PURPOSE",
+        "KN-TRANSFER",
+        "KN-VALUES-IN-CURRICULUM",
+        "KN-DISCOURSE-STRUCTURE",
+        "KN-BACKWARD-DESIGN",
+        "KN-CURRICULUM-ALIGNMENT",
+        "KN-LEARNING-PROGRESSION",
+        "KN-MATERIALS-ADAPTATION",
+        "KN-VALIDITY"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-01",
+        "DISC-03"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D05",
+          "relation": "primary"
+        },
+        {
+          "code": "D06",
+          "relation": "supporting"
+        },
+        {
+          "code": "D10",
+          "relation": "supporting"
+        }
+      ],
+      "relatedExistingCourseIds": [
+        "MOD-C01",
+        "micro-instructional-design-ucsd-course-design"
+      ],
+      "scopeExclusions": [
+        "課程層目標與證據對齊；不等同單堂課流程（DISC-10）。"
+      ],
+      "humanReviewRequired": true
+    },
+    {
+      "id": "L3-DISC10-01",
+      "level": 3,
+      "parentId": "DISC-10",
+      "titleZh": "教學設計理論與實踐",
+      "titleEn": "Instructional Design Theory and Practice",
+      "status": "proposed-outline-pending-human-review",
+      "recommendationEligible": false,
+      "teacherProblem": "一堂課的學習路徑如何逐步推進？",
+      "focus": "課堂任務、支架、練習與檢核設計",
+      "knowledgeNodeIds": [
+        "KN-COGNITIVE-LOAD",
+        "KN-COMPREHENSIBLE-INPUT",
+        "KN-TASK-BASED-LEARNING",
+        "KN-SCAFFOLDING",
+        "KN-PEDAGOGICAL-CONTENT-KNOWLEDGE",
+        "KN-BACKWARD-DESIGN",
+        "KN-CURRICULUM-ALIGNMENT",
+        "KN-TASK-DESIGN",
+        "KN-CHECKPOINTS",
+        "KN-LESSON-STRUCTURE",
+        "KN-FORMATIVE-ASSESSMENT",
+        "KN-CLASSROOM-ROUTINES",
+        "KN-LEARNER-VARIABILITY",
+        "KN-UNIVERSAL-DESIGN"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-03",
+        "DISC-09"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D06",
+          "relation": "primary"
+        },
+        {
+          "code": "D05",
+          "relation": "supporting"
+        },
+        {
+          "code": "D03",
+          "relation": "supporting"
+        }
+      ],
+      "relatedExistingCourseIds": [
+        "MOD-C01",
+        "micro-instructional-design-ucsd-course-design",
+        "micro-instructional-design-cast-udl-guidelines"
+      ],
+      "scopeExclusions": [
+        "教學與任務設計；不取代課程層架構（DISC-09）。"
+      ],
+      "humanReviewRequired": true
+    },
+    {
+      "id": "L3-DISC11-01",
+      "level": 3,
+      "parentId": "DISC-11",
+      "titleZh": "教材設計與資源發展理論與實踐",
+      "titleEn": "Materials Design and Resource Development Theory and Practice",
+      "status": "proposed-outline-pending-human-review",
+      "recommendationEligible": false,
+      "teacherProblem": "這份教材或工具服務哪個學習目標？",
+      "focus": "教材選擇、改編、授權與資源品質",
+      "knowledgeNodeIds": [
+        "KN-VALUES-IN-CURRICULUM",
+        "KN-MATERIALS-ADAPTATION",
+        "KN-AI-OUTPUT-AUDIT",
+        "KN-ACCESSIBILITY",
+        "KN-UNIVERSAL-DESIGN",
+        "KN-DIGITAL-TOOL-CHOICE"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-10"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D09",
+          "relation": "primary"
+        },
+        {
+          "code": "D06",
+          "relation": "supporting"
+        },
+        {
+          "code": "D12",
+          "relation": "supporting"
+        }
+      ],
+      "relatedExistingCourseIds": [],
+      "scopeExclusions": [
+        "教材與資源品質；不預設任何特定平台或 AI 工具。"
+      ],
+      "humanReviewRequired": true
+    },
+    {
+      "id": "L3-DISC12-01",
+      "level": 3,
+      "parentId": "DISC-12",
+      "titleZh": "教育評量理論與實踐",
+      "titleEn": "Educational Assessment Theory and Practice",
+      "status": "proposed-outline-pending-human-review",
+      "recommendationEligible": false,
+      "teacherProblem": "這個任務測到的是目標能力還是作答技巧？",
+      "focus": "學習證據、形成性評量與回饋",
+      "knowledgeNodeIds": [
+        "KN-SELF-EFFICACY",
+        "KN-RETRIEVAL-PRACTICE",
+        "KN-TRANSFER",
+        "KN-LEARNER-DIGNITY",
+        "KN-TEACHER-POWER",
+        "KN-DECLARATIVE-PROCEDURAL",
+        "KN-INTERLANGUAGE",
+        "KN-QUESTIONING",
+        "KN-ERROR-TREATMENT",
+        "KN-BACKWARD-DESIGN",
+        "KN-CURRICULUM-ALIGNMENT",
+        "KN-CHECKPOINTS",
+        "KN-VALIDITY",
+        "KN-FORMATIVE-ASSESSMENT",
+        "KN-ACTIONABLE-FEEDBACK",
+        "KN-TIERED-SUPPORT",
+        "KN-EVIDENCE-QUALITY",
+        "KN-LANGUAGE-TEST-CONSTRUCT",
+        "KN-WASHBACK"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-09",
+        "DISC-10"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D10",
+          "relation": "primary"
+        },
+        {
+          "code": "D05",
+          "relation": "supporting"
+        }
+      ],
+      "relatedExistingCourseIds": [
+        "micro-assessment-evidence-cambridge-formative-assessment-kit",
+        "micro-assessment-evidence-feedback-that-works",
+        "MOD-C01"
+      ],
+      "scopeExclusions": [
+        "一般教育評量；語言測驗構念專門知識歸 DISC-18。"
+      ],
+      "humanReviewRequired": true
+    },
+    {
+      "id": "L3-DISC19-01",
+      "level": 3,
+      "parentId": "DISC-19",
+      "titleZh": "數位教育與人工智慧理論與實踐",
+      "titleEn": "Digital Education and Artificial Intelligence Theory and Practice",
+      "status": "proposed-outline-pending-human-review",
+      "recommendationEligible": false,
+      "teacherProblem": "什麼教學問題值得用數位工具或 AI 解決？",
+      "focus": "數位教育與 AI 的目的導向評估及審查",
+      "knowledgeNodeIds": [
+        "KN-AI-OUTPUT-AUDIT",
+        "KN-DIGITAL-TOOL-CHOICE",
+        "KN-LEARNING-DATA-PRIVACY"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-10"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D14",
+          "relation": "primary"
+        },
+        {
+          "code": "D09",
+          "relation": "supporting"
+        },
+        {
+          "code": "D15",
+          "relation": "supporting"
+        }
+      ],
+      "relatedExistingCourseIds": [
+        "micro-technology-ai-unesco-teacher-framework",
+        "micro-technology-ai-digcompedu-framework"
+      ],
+      "scopeExclusions": [
+        "工具中立，目的先於工具；法律細節及法規適用性交由 DISC-20 專家核對。"
+      ],
+      "humanReviewRequired": true
+    },
+    {
+      "id": "L3-DISC13-01",
+      "level": 3,
+      "parentId": "DISC-13",
+      "titleZh": "班級經營與課室互動理論與實踐",
+      "titleEn": "Classroom Management and Interaction Theory and Practice",
+      "status": "proposed-outline-pending-human-review",
+      "recommendationEligible": false,
+      "teacherProblem": "常規如何減少管理成本並增加學習時間？",
+      "focus": "課室常規、參與結構與互動規範",
+      "knowledgeNodeIds": [
+        "KN-LEARNER-MOTIVATION",
+        "KN-PSYCHOLOGICAL-SAFETY",
+        "KN-LEARNER-DIGNITY",
+        "KN-QUESTIONING",
+        "KN-TEACHER-LANGUAGE",
+        "KN-LESSON-STRUCTURE",
+        "KN-PARTICIPATION-STRUCTURES",
+        "KN-CLASSROOM-ROUTINES",
+        "KN-BEHAVIOR-SUPPORT",
+        "KN-PEER-FEEDBACK",
+        "KN-PARENT-COMMUNICATION"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-02",
+        "DISC-07"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D11",
+          "relation": "primary"
+        },
+        {
+          "code": "D07",
+          "relation": "supporting"
+        },
+        {
+          "code": "D12",
+          "relation": "supporting"
+        }
+      ],
+      "relatedExistingCourseIds": [
+        "micro-classroom-interaction-collaborative-classroom",
+        "micro-classroom-interaction-asking-questions"
+      ],
+      "scopeExclusions": [
+        "管理與互動；不把課室權力或學生差異簡化為行為控制。"
+      ],
+      "humanReviewRequired": true
+    },
+    {
+      "id": "L3-DISC14-01",
+      "level": 3,
+      "parentId": "DISC-14",
+      "titleZh": "差異化與融合教育理論與實踐",
+      "titleEn": "Differentiation and Inclusive Education Theory and Practice",
+      "status": "proposed-outline-pending-human-review",
+      "recommendationEligible": false,
+      "teacherProblem": "同一目標可以有哪些進入路徑？",
+      "focus": "多元進入路徑、融合參與與合理支持",
+      "knowledgeNodeIds": [
+        "KN-EDUCATIONAL-EQUITY",
+        "KN-SELF-EFFICACY",
+        "KN-PSYCHOLOGICAL-SAFETY",
+        "KN-SCAFFOLDING",
+        "KN-MATERIALS-ADAPTATION",
+        "KN-ACCESSIBILITY",
+        "KN-PARTICIPATION-STRUCTURES",
+        "KN-LEARNER-VARIABILITY",
+        "KN-UNIVERSAL-DESIGN",
+        "KN-TIERED-SUPPORT"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-02",
+        "DISC-10"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D12",
+          "relation": "primary"
+        },
+        {
+          "code": "D03",
+          "relation": "supporting"
+        },
+        {
+          "code": "D09",
+          "relation": "supporting"
+        }
+      ],
+      "relatedExistingCourseIds": [
+        "micro-learner-context-mixed-ability-needs-analysis",
+        "micro-instructional-design-cast-udl-guidelines"
+      ],
+      "scopeExclusions": [
+        "支持與設計障礙；不降低學習期待或提供個別診斷。"
+      ],
+      "humanReviewRequired": true
+    },
+    {
+      "id": "L3-DISC16-01",
+      "level": 3,
+      "parentId": "DISC-16",
+      "titleZh": "教學實習與反思實踐理論與實踐",
+      "titleEn": "Teaching Practicum and Reflective Practice Theory and Practice",
+      "status": "proposed-outline-pending-human-review",
+      "recommendationEligible": false,
+      "teacherProblem": "這次教學的證據告訴我什麼？",
+      "focus": "教學實踐、證據反思與持續改進",
+      "knowledgeNodeIds": [
+        "KN-TEACHER-AGENCY",
+        "KN-ACTIONABLE-FEEDBACK",
+        "KN-EVIDENCE-QUALITY",
+        "KN-ACTION-RESEARCH",
+        "KN-REFLECTIVE-CYCLE",
+        "KN-PEER-FEEDBACK",
+        "KN-GROWTH-PLAN",
+        "KN-PROFESSIONAL-COMMUNITY",
+        "KN-TEACHER-WELLBEING"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-07",
+        "DISC-13",
+        "DISC-15"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D15",
+          "relation": "primary"
+        },
+        {
+          "code": "D11",
+          "relation": "supporting"
+        },
+        {
+          "code": "D10",
+          "relation": "supporting"
+        },
+        {
+          "code": "D07",
+          "relation": "supporting"
+        }
+      ],
+      "relatedExistingCourseIds": [
+        "micro-ethics-reflection-taking-responsibility-pd",
+        "micro-ethics-reflection-classroom-action-research"
+      ],
+      "scopeExclusions": [
+        "以真實證據反思教學；不得把未實施案例描述為實證成果。"
+      ],
+      "humanReviewRequired": true
+    },
+    {
+      "id": "L3-DISC15-01",
+      "level": 3,
+      "parentId": "DISC-15",
+      "titleZh": "教育研究方法理論與實踐",
+      "titleEn": "Educational Research Methods Theory and Practice",
+      "status": "proposed-outline-pending-human-review",
+      "recommendationEligible": false,
+      "teacherProblem": "這個問題能用什麼證據回答？",
+      "focus": "教育研究問題、證據品質與研究倫理",
+      "knowledgeNodeIds": [
+        "KN-TEACHER-POWER",
+        "KN-AI-OUTPUT-AUDIT",
+        "KN-VALIDITY",
+        "KN-EVIDENCE-QUALITY",
+        "KN-CORRELATION-CAUSATION",
+        "KN-ACTION-RESEARCH",
+        "KN-REFLECTIVE-CYCLE"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-03",
+        "DISC-12"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D15",
+          "relation": "primary"
+        },
+        {
+          "code": "D10",
+          "relation": "supporting"
+        },
+        {
+          "code": "D03",
+          "relation": "supporting"
+        }
+      ],
+      "relatedExistingCourseIds": [
+        "micro-ethics-reflection-classroom-action-research"
+      ],
+      "scopeExclusions": [
+        "研究方法與證據判讀；不把相關性誤作因果。"
+      ],
+      "humanReviewRequired": true
+    },
+    {
+      "id": "L3-DISC20-01",
+      "level": 3,
+      "parentId": "DISC-20",
+      "titleZh": "教育政策、法規與學生權益理論與實踐",
+      "titleEn": "Educational Policy, Law, and Student Rights Theory and Practice",
+      "status": "proposed-outline-pending-human-review",
+      "recommendationEligible": false,
+      "teacherProblem": "教師的權利、義務與責任邊界在哪裡？",
+      "focus": "教育政策、法規、學生權益及正式程序",
+      "knowledgeNodeIds": [
+        "KN-STUDENT-RIGHTS",
+        "KN-TEACHER-RIGHTS-DUTIES",
+        "KN-DUE-PROCESS"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-01",
+        "DISC-04"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D15",
+          "relation": "primary"
+        },
+        {
+          "code": "D13",
+          "relation": "supporting"
+        },
+        {
+          "code": "D12",
+          "relation": "supporting"
+        }
+      ],
+      "relatedExistingCourseIds": [],
+      "scopeExclusions": [
+        "法源依臺灣及場域分別核查；不提供個案法律意見或跨地區泛化。"
+      ],
+      "humanReviewRequired": true
+    },
+    {
+      "id": "L3-DISC21-01",
+      "level": 3,
+      "parentId": "DISC-21",
+      "titleZh": "教師專業關係、職涯與福祉理論與實踐",
+      "titleEn": "Professional Relationships, Career, and Teacher Wellbeing Theory and Practice",
+      "status": "proposed-outline-pending-human-review",
+      "recommendationEligible": false,
+      "teacherProblem": "如何與家長建立以學習證據為基礎的溝通？",
+      "focus": "專業關係、同儕協作、職涯與教師福祉",
+      "knowledgeNodeIds": [
+        "KN-PARENT-COMMUNICATION",
+        "KN-PROFESSIONAL-COMMUNITY",
+        "KN-TEACHER-WELLBEING"
+      ],
+      "prerequisiteDisciplineIds": [
+        "DISC-16"
+      ],
+      "competencyDomains": [
+        {
+          "code": "D15",
+          "relation": "primary"
+        },
+        {
+          "code": "D11",
+          "relation": "supporting"
+        },
+        {
+          "code": "D13",
+          "relation": "supporting"
+        }
+      ],
+      "relatedExistingCourseIds": [],
+      "scopeExclusions": [
+        "結構性壓力不可歸咎個人；不作心理診斷，法定義務交 DISC-20。"
+      ],
+      "humanReviewRequired": true
+    }
+  ],
+  "policy": {
+    "oneModulePerDiscipline": true,
+    "stableIdRule": "L3-DISC<stable-discipline-id-number>-01; preserve existing L3-DISC09-01",
+    "pendingItemsRecommendationEligible": false,
+    "courseProductionAllowed": false
+  }
+}

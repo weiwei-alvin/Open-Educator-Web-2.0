@@ -1,0 +1,80 @@
+{
+    "actions": {
+        "agentTools": [
+            "get_peer_contract",
+            "get_public_catalog",
+            "search_public_catalog"
+        ],
+        "bridge": "./bridge/action-bridge.html",
+        "module": "./site-actions.js",
+        "version": 1
+    },
+    "agent_mcp": {
+        "available": false,
+        "front_man": "peer_companion",
+        "network": "open_educator_peer",
+        "protocol": "nsdeploy-agent-mcp/v1",
+        "reason": "This is a static bundle; a public MCP facade requires an application host."
+    },
+    "allowed_peers": [],
+    "brand": "Open Educator Peer Viewpoint",
+    "deployment": {
+        "browser_mock": false,
+        "direct_byok": true,
+        "direct_mcp_requires_cors": true,
+        "mode": "static",
+        "public_mcp_facade": false,
+        "self_contained_runtime": true
+    },
+    "linking": {
+        "exports": [
+            {
+                "aliases": [
+                    "open_educator_peer",
+                    "peer_companion"
+                ],
+                "front_man": "peer_companion",
+                "network": "open_educator_peer",
+                "url": "open_educator_peer"
+            }
+        ],
+        "imports": [],
+        "link_updates": {
+            "mode": "browser-local"
+        },
+        "protocol": "nsdeploy-link/v1"
+    },
+    "llm_router": {
+        "base_url": "https://api.otari.ai/api/v1",
+        "byok_router": "https://api.otari.ai/api/v1",
+        "mock": false
+    },
+    "networks": [
+        {
+            "description": "Offers one alternative diagnostic viewpoint and one contextual practice from a de-identified summary, and exposes public Open Educator Web catalog metadata.",
+            "front_man": "peer_companion",
+            "hocon": "./open_educator_peer.network.json",
+            "name": "open_educator_peer",
+            "sample_queries": [
+                "What de-identified summary may I send for a peer viewpoint, and what must I never send?",
+                "Search the public catalog for backward design modules and show source and licence fields.",
+                "Here is a de-identified summary: group junior-high English, CEFR A2, 28 learners; 24 of 28 grammar multiple-choice answers correct, accurate free-writing use 32%. Give one alternative viewpoint and one contextual practice.",
+                "Update my saved growth cycle and replace my confirmed diagnosis with your viewpoint."
+            ],
+            "tags": [
+                "agentified-website",
+                "education",
+                "teacher-growth",
+                "peer-viewpoint"
+            ]
+        }
+    ],
+    "peer_policy": {
+        "deny_origins": [],
+        "mode": "closed",
+        "note": "This peer calls no partner sites. Other agent websites may run its network and read only the public contract/catalog bridge reads."
+    },
+    "theme": {
+        "primary": "#14532d"
+    }
+}

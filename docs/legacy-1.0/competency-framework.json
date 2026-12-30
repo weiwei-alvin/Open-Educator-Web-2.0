@@ -1,0 +1,639 @@
+{
+  "id": "oew-language-teacher-competency-framework",
+  "version": "0.2.0",
+  "locale": "zh-TW",
+  "title": "Open Educator Web 語言教師能力架構",
+  "definitionOfGoodTeacher": "好老師不是學歷最高、證照最多或最有魅力的人，而是能在具體情境中理解學習者，設定值得追求的學習目標，設計有效的學習經驗，取得並判讀學習證據，依證據調整教學，並持續反思與精進；同時維護學習者的尊嚴、公平與自主。",
+  "principles": [
+    "能力架構是學習地圖，不是教師排名表",
+    "不以單一總分判定教師好壞",
+    "教師應能看見能力短板與各維度的進步幅度",
+    "診斷是可修正的假設，不是定論",
+    "每項能力都要連結可觀察實踐與真實證據",
+    "學習資源優先選擇免費或低成本者",
+    "教師保有目標、資料分享與採納建議的自主權",
+    "未確認授權的外部框架描述不進入公開架構；公開指標為 OEW 自行撰寫"
+  ],
+  "researchStatus": "RS-001 fifteen-domain working framework; Tier 1 source and licence review still in progress. Public descriptors are original OEW wording, not copied framework text.",
+  "stages": [
+    {
+      "id": "foundation",
+      "code": "L1",
+      "order": 1,
+      "name": "基礎",
+      "nameEn": "Foundation",
+      "description": "能理解、辨識與解釋專業概念。"
+    },
+    {
+      "id": "application",
+      "code": "L2",
+      "order": 2,
+      "name": "應用",
+      "nameEn": "Application",
+      "description": "能在熟悉情境中適切運用。"
+    },
+    {
+      "id": "integration",
+      "code": "L3",
+      "order": 3,
+      "name": "整合",
+      "nameEn": "Integration",
+      "description": "能在複雜情境中自主整合知識並調整決策。"
+    },
+    {
+      "id": "innovation",
+      "code": "L4",
+      "order": 4,
+      "name": "創新",
+      "nameEn": "Innovation",
+      "description": "能批判性檢驗、改進及發展專業實踐。"
+    }
+  ],
+  "domains": [
+    {
+      "id": "d01-linguistic-knowledge",
+      "code": "D01",
+      "name": "語言學知識",
+      "nameEn": "Linguistic Knowledge",
+      "coreQuestion": "我是否理解所教語言的形式、意義與使用？",
+      "competencies": [
+        {
+          "id": "d01-linguistic-knowledge.grammar",
+          "domainId": "d01-linguistic-knowledge",
+          "name": "文法",
+          "nameEn": "Grammar",
+          "description": "Explain form, meaning, and use of target structures and diagnose common errors.",
+          "observableIndicators": [
+            "Explain form, meaning, and use of target structures and diagnose common errors."
+          ]
+        },
+        {
+          "id": "d01-linguistic-knowledge.phonology",
+          "domainId": "d01-linguistic-knowledge",
+          "name": "語音",
+          "nameEn": "Phonology",
+          "description": "Model and diagnose sounds, stress, and intonation relevant to learners.",
+          "observableIndicators": [
+            "Model and diagnose sounds, stress, and intonation relevant to learners."
+          ]
+        },
+        {
+          "id": "d01-linguistic-knowledge.discourse",
+          "domainId": "d01-linguistic-knowledge",
+          "name": "篇章與語用",
+          "nameEn": "Discourse and pragmatics",
+          "description": "Show how language choices work across sentences and social contexts.",
+          "observableIndicators": [
+            "Show how language choices work across sentences and social contexts."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d02-second-language-acquisition",
+      "code": "D02",
+      "name": "第二語言習得",
+      "nameEn": "Second Language Acquisition",
+      "coreQuestion": "學習者如何從理解走向自主運用？",
+      "competencies": [
+        {
+          "id": "d02-second-language-acquisition.declarative-procedural-knowledge",
+          "domainId": "d02-second-language-acquisition",
+          "name": "陳述性與程序性知識",
+          "nameEn": "Declarative and procedural knowledge",
+          "description": "Distinguish recognition knowledge from fluent productive use and plan practice for transfer.",
+          "observableIndicators": [
+            "Distinguish recognition knowledge from fluent productive use and plan practice for transfer."
+          ]
+        },
+        {
+          "id": "d02-second-language-acquisition.input-interaction-output",
+          "domainId": "d02-second-language-acquisition",
+          "name": "輸入、互動與產出",
+          "nameEn": "Input, interaction, and output",
+          "description": "Design comprehensible input, interaction, and pushed output opportunities.",
+          "observableIndicators": [
+            "Design comprehensible input, interaction, and pushed output opportunities."
+          ]
+        },
+        {
+          "id": "d02-second-language-acquisition.learner-development",
+          "domainId": "d02-second-language-acquisition",
+          "name": "學習者發展",
+          "nameEn": "Learner development",
+          "description": "Interpret learner language as developmental evidence rather than only correctness.",
+          "observableIndicators": [
+            "Interpret learner language as developmental evidence rather than only correctness."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d03-learning-sciences",
+      "code": "D03",
+      "name": "教育心理與學習科學",
+      "nameEn": "Learning Sciences",
+      "coreQuestion": "哪些學習條件支持持久學習？",
+      "competencies": [
+        {
+          "id": "d03-learning-sciences.motivation-affect",
+          "domainId": "d03-learning-sciences",
+          "name": "動機與情意",
+          "nameEn": "Motivation and affect",
+          "description": "Create low-risk, meaningful participation conditions and monitor learner response.",
+          "observableIndicators": [
+            "Create low-risk, meaningful participation conditions and monitor learner response."
+          ]
+        },
+        {
+          "id": "d03-learning-sciences.cognitive-load",
+          "domainId": "d03-learning-sciences",
+          "name": "認知負荷",
+          "nameEn": "Cognitive load",
+          "description": "Sequence support so task demands do not overwhelm working memory.",
+          "observableIndicators": [
+            "Sequence support so task demands do not overwhelm working memory."
+          ]
+        },
+        {
+          "id": "d03-learning-sciences.memory-retrieval",
+          "domainId": "d03-learning-sciences",
+          "name": "記憶與提取練習",
+          "nameEn": "Memory and retrieval practice",
+          "description": "Use spaced retrieval and feedback to strengthen later independent use.",
+          "observableIndicators": [
+            "Use spaced retrieval and feedback to strengthen later independent use."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d04-teacher-language-proficiency",
+      "code": "D04",
+      "name": "教師語言能力",
+      "nameEn": "Teacher Language Proficiency",
+      "coreQuestion": "我能否準確、適切地使用教學語言？",
+      "competencies": [
+        {
+          "id": "d04-teacher-language-proficiency.target-language-proficiency",
+          "domainId": "d04-teacher-language-proficiency",
+          "name": "目標語言能力",
+          "nameEn": "Target-language proficiency",
+          "description": "Use accurate, level-appropriate target language for teaching and feedback.",
+          "observableIndicators": [
+            "Use accurate, level-appropriate target language for teaching and feedback."
+          ]
+        },
+        {
+          "id": "d04-teacher-language-proficiency.classroom-language",
+          "domainId": "d04-teacher-language-proficiency",
+          "name": "課堂語言",
+          "nameEn": "Classroom language",
+          "description": "Give clear instructions, models, and checks for understanding.",
+          "observableIndicators": [
+            "Give clear instructions, models, and checks for understanding."
+          ]
+        },
+        {
+          "id": "d04-teacher-language-proficiency.academic-language",
+          "domainId": "d04-teacher-language-proficiency",
+          "name": "學術語言",
+          "nameEn": "Academic language",
+          "description": "Support the language learners need for school subjects and assessment tasks.",
+          "observableIndicators": [
+            "Support the language learners need for school subjects and assessment tasks."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d05-curriculum-design",
+      "code": "D05",
+      "name": "課程設計",
+      "nameEn": "Curriculum Design",
+      "coreQuestion": "課程目標、證據與活動是否對齊？",
+      "competencies": [
+        {
+          "id": "d05-curriculum-design.curriculum-alignment",
+          "domainId": "d05-curriculum-design",
+          "name": "課程對齊",
+          "nameEn": "Curriculum alignment",
+          "description": "Align outcomes, assessment evidence, and learning activities across a unit.",
+          "observableIndicators": [
+            "Align outcomes, assessment evidence, and learning activities across a unit."
+          ]
+        },
+        {
+          "id": "d05-curriculum-design.backward-design",
+          "domainId": "d05-curriculum-design",
+          "name": "逆向設計",
+          "nameEn": "Backward design",
+          "description": "Define desired results and acceptable evidence before selecting activities.",
+          "observableIndicators": [
+            "Define desired results and acceptable evidence before selecting activities."
+          ]
+        },
+        {
+          "id": "d05-curriculum-design.sequencing",
+          "domainId": "d05-curriculum-design",
+          "name": "課程排序",
+          "nameEn": "Sequencing",
+          "description": "Sequence concepts and practice so later tasks build on earlier evidence.",
+          "observableIndicators": [
+            "Sequence concepts and practice so later tasks build on earlier evidence."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d06-instructional-design",
+      "code": "D06",
+      "name": "教學設計",
+      "nameEn": "Instructional Design",
+      "coreQuestion": "一堂課如何形成可走的學習路徑？",
+      "competencies": [
+        {
+          "id": "d06-instructional-design.task-design",
+          "domainId": "d06-instructional-design",
+          "name": "任務設計",
+          "nameEn": "Task design",
+          "description": "Design tasks with a clear purpose, constraints, and observable language outcome.",
+          "observableIndicators": [
+            "Design tasks with a clear purpose, constraints, and observable language outcome."
+          ]
+        },
+        {
+          "id": "d06-instructional-design.scaffolding",
+          "domainId": "d06-instructional-design",
+          "name": "支架",
+          "nameEn": "Scaffolding",
+          "description": "Provide temporary supports and plan how they will be withdrawn.",
+          "observableIndicators": [
+            "Provide temporary supports and plan how they will be withdrawn."
+          ]
+        },
+        {
+          "id": "d06-instructional-design.lesson-structure",
+          "domainId": "d06-instructional-design",
+          "name": "課堂結構",
+          "nameEn": "Lesson structure",
+          "description": "Organize modelling, guided practice, independent use, and reflection.",
+          "observableIndicators": [
+            "Organize modelling, guided practice, independent use, and reflection."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d07-language-teaching-methodology",
+      "code": "D07",
+      "name": "語言教學法",
+      "nameEn": "Language Teaching Methodology",
+      "coreQuestion": "我如何選擇適切的教學方法？",
+      "competencies": [
+        {
+          "id": "d07-language-teaching-methodology.practice-design",
+          "domainId": "d07-language-teaching-methodology",
+          "name": "練習設計",
+          "nameEn": "Practice design",
+          "description": "Move learners from recognition to guided and independent productive practice.",
+          "observableIndicators": [
+            "Move learners from recognition to guided and independent productive practice."
+          ]
+        },
+        {
+          "id": "d07-language-teaching-methodology.questioning",
+          "domainId": "d07-language-teaching-methodology",
+          "name": "提問",
+          "nameEn": "Questioning",
+          "description": "Use questions that reveal thinking and distribute participation.",
+          "observableIndicators": [
+            "Use questions that reveal thinking and distribute participation."
+          ]
+        },
+        {
+          "id": "d07-language-teaching-methodology.explanation-modeling",
+          "domainId": "d07-language-teaching-methodology",
+          "name": "說明與示範",
+          "nameEn": "Explanation and modelling",
+          "description": "Model language and strategies explicitly before independent work.",
+          "observableIndicators": [
+            "Model language and strategies explicitly before independent work."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d08-language-skills-pedagogy",
+      "code": "D08",
+      "name": "語言技能教學",
+      "nameEn": "Language Skills Pedagogy",
+      "coreQuestion": "各語言技能需要什麼教學支持？",
+      "competencies": [
+        {
+          "id": "d08-language-skills-pedagogy.writing-pedagogy",
+          "domainId": "d08-language-skills-pedagogy",
+          "name": "寫作教學",
+          "nameEn": "Writing pedagogy",
+          "description": "Teach planning, sentence construction, revision, and accurate language use in writing.",
+          "observableIndicators": [
+            "Teach planning, sentence construction, revision, and accurate language use in writing."
+          ]
+        },
+        {
+          "id": "d08-language-skills-pedagogy.speaking-pedagogy",
+          "domainId": "d08-language-skills-pedagogy",
+          "name": "口說教學",
+          "nameEn": "Speaking pedagogy",
+          "description": "Build rehearsal, interaction, and feedback into speaking tasks.",
+          "observableIndicators": [
+            "Build rehearsal, interaction, and feedback into speaking tasks."
+          ]
+        },
+        {
+          "id": "d08-language-skills-pedagogy.pronunciation-pedagogy",
+          "domainId": "d08-language-skills-pedagogy",
+          "name": "發音教學",
+          "nameEn": "Pronunciation pedagogy",
+          "description": "Teach perceivable sound contrasts through listening and production checks.",
+          "observableIndicators": [
+            "Teach perceivable sound contrasts through listening and production checks."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d09-materials-and-resources",
+      "code": "D09",
+      "name": "教材設計與資源運用",
+      "nameEn": "Materials and Resources",
+      "coreQuestion": "教材是否支持目標與學習者？",
+      "competencies": [
+        {
+          "id": "d09-materials-and-resources.materials-selection",
+          "domainId": "d09-materials-and-resources",
+          "name": "教材選擇",
+          "nameEn": "Materials selection",
+          "description": "Select materials against outcomes, level, accessibility, and licensing.",
+          "observableIndicators": [
+            "Select materials against outcomes, level, accessibility, and licensing."
+          ]
+        },
+        {
+          "id": "d09-materials-and-resources.materials-adaptation",
+          "domainId": "d09-materials-and-resources",
+          "name": "教材改編",
+          "nameEn": "Materials adaptation",
+          "description": "Adapt tasks and supports without removing the target learning demand.",
+          "observableIndicators": [
+            "Adapt tasks and supports without removing the target learning demand."
+          ]
+        },
+        {
+          "id": "d09-materials-and-resources.resource-evaluation",
+          "domainId": "d09-materials-and-resources",
+          "name": "資源評估",
+          "nameEn": "Resource evaluation",
+          "description": "Evaluate source quality, bias, accessibility, and classroom fit.",
+          "observableIndicators": [
+            "Evaluate source quality, bias, accessibility, and classroom fit."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d10-assessment-and-feedback",
+      "code": "D10",
+      "name": "評量與回饋",
+      "nameEn": "Assessment and Feedback",
+      "coreQuestion": "我如何知道學生學會並決定下一步？",
+      "competencies": [
+        {
+          "id": "d10-assessment-and-feedback.assessment-alignment",
+          "domainId": "d10-assessment-and-feedback",
+          "name": "評量對齊",
+          "nameEn": "Assessment alignment",
+          "description": "Check whether assessment tasks actually elicit the intended language use.",
+          "observableIndicators": [
+            "Check whether assessment tasks actually elicit the intended language use."
+          ]
+        },
+        {
+          "id": "d10-assessment-and-feedback.formative-assessment",
+          "domainId": "d10-assessment-and-feedback",
+          "name": "形成性評量",
+          "nameEn": "Formative assessment",
+          "description": "Gather low-burden evidence during learning and act on it.",
+          "observableIndicators": [
+            "Gather low-burden evidence during learning and act on it."
+          ]
+        },
+        {
+          "id": "d10-assessment-and-feedback.feedback",
+          "domainId": "d10-assessment-and-feedback",
+          "name": "有效回饋",
+          "nameEn": "Feedback",
+          "description": "Give specific, actionable feedback tied to a next attempt.",
+          "observableIndicators": [
+            "Give specific, actionable feedback tied to a next attempt."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d11-classroom-management",
+      "code": "D11",
+      "name": "課堂管理",
+      "nameEn": "Classroom Management",
+      "coreQuestion": "課堂條件是否支持參與與學習？",
+      "competencies": [
+        {
+          "id": "d11-classroom-management.classroom-management",
+          "domainId": "d11-classroom-management",
+          "name": "班級經營",
+          "nameEn": "Classroom management",
+          "description": "Establish routines that protect learning time and learner dignity.",
+          "observableIndicators": [
+            "Establish routines that protect learning time and learner dignity."
+          ]
+        },
+        {
+          "id": "d11-classroom-management.participation-structures",
+          "domainId": "d11-classroom-management",
+          "name": "參與結構",
+          "nameEn": "Participation structures",
+          "description": "Use routines that broaden who participates and how.",
+          "observableIndicators": [
+            "Use routines that broaden who participates and how."
+          ]
+        },
+        {
+          "id": "d11-classroom-management.pacing",
+          "domainId": "d11-classroom-management",
+          "name": "節奏與時間",
+          "nameEn": "Pacing",
+          "description": "Allocate time according to evidence of learning rather than coverage alone.",
+          "observableIndicators": [
+            "Allocate time according to evidence of learning rather than coverage alone."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d12-differentiation-and-inclusion",
+      "code": "D12",
+      "name": "差異化與融合教育",
+      "nameEn": "Differentiation and Inclusion",
+      "coreQuestion": "不同學習者如何都能進入任務？",
+      "competencies": [
+        {
+          "id": "d12-differentiation-and-inclusion.learner-variability",
+          "domainId": "d12-differentiation-and-inclusion",
+          "name": "學習者差異",
+          "nameEn": "Learner variability",
+          "description": "Identify relevant differences in readiness, language, and access needs.",
+          "observableIndicators": [
+            "Identify relevant differences in readiness, language, and access needs."
+          ]
+        },
+        {
+          "id": "d12-differentiation-and-inclusion.differentiation",
+          "domainId": "d12-differentiation-and-inclusion",
+          "name": "差異化",
+          "nameEn": "Differentiation",
+          "description": "Vary support, process, or product while keeping worthwhile goals.",
+          "observableIndicators": [
+            "Vary support, process, or product while keeping worthwhile goals."
+          ]
+        },
+        {
+          "id": "d12-differentiation-and-inclusion.inclusion",
+          "domainId": "d12-differentiation-and-inclusion",
+          "name": "融合與無障礙",
+          "nameEn": "Inclusion and accessibility",
+          "description": "Remove barriers and provide multiple routes into participation.",
+          "observableIndicators": [
+            "Remove barriers and provide multiple routes into participation."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d13-intercultural-and-multilingual-education",
+      "code": "D13",
+      "name": "跨文化與多語教育",
+      "nameEn": "Intercultural and Multilingual Education",
+      "coreQuestion": "語言與文化如何被尊重地連結？",
+      "competencies": [
+        {
+          "id": "d13-intercultural-and-multilingual-education.intercultural-communication",
+          "domainId": "d13-intercultural-and-multilingual-education",
+          "name": "跨文化溝通",
+          "nameEn": "Intercultural communication",
+          "description": "Help learners interpret and negotiate meaning across cultural contexts.",
+          "observableIndicators": [
+            "Help learners interpret and negotiate meaning across cultural contexts."
+          ]
+        },
+        {
+          "id": "d13-intercultural-and-multilingual-education.multilingual-resources",
+          "domainId": "d13-intercultural-and-multilingual-education",
+          "name": "多語資源",
+          "nameEn": "Multilingual resources",
+          "description": "Use learners’ language repertoires as resources for new learning.",
+          "observableIndicators": [
+            "Use learners’ language repertoires as resources for new learning."
+          ]
+        },
+        {
+          "id": "d13-intercultural-and-multilingual-education.sociocultural-context",
+          "domainId": "d13-intercultural-and-multilingual-education",
+          "name": "社會文化脈絡",
+          "nameEn": "Sociocultural context",
+          "description": "Read classroom evidence in its social and institutional context.",
+          "observableIndicators": [
+            "Read classroom evidence in its social and institutional context."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d14-digital-and-ai-pedagogy",
+      "code": "D14",
+      "name": "數位科技與 AI 教學",
+      "nameEn": "Digital and AI Pedagogy",
+      "coreQuestion": "科技與 AI 如何負責任地擴大學習？",
+      "competencies": [
+        {
+          "id": "d14-digital-and-ai-pedagogy.ai-output-evaluation",
+          "domainId": "d14-digital-and-ai-pedagogy",
+          "name": "AI 輸出判讀",
+          "nameEn": "AI output evaluation",
+          "description": "Check AI output for accuracy, bias, privacy, and learner agency.",
+          "observableIndicators": [
+            "Check AI output for accuracy, bias, privacy, and learner agency."
+          ]
+        },
+        {
+          "id": "d14-digital-and-ai-pedagogy.digital-resources",
+          "domainId": "d14-digital-and-ai-pedagogy",
+          "name": "數位資源",
+          "nameEn": "Digital resources",
+          "description": "Select and integrate digital resources with a clear learning purpose and fallback.",
+          "observableIndicators": [
+            "Select and integrate digital resources with a clear learning purpose and fallback."
+          ]
+        },
+        {
+          "id": "d14-digital-and-ai-pedagogy.privacy-safety",
+          "domainId": "d14-digital-and-ai-pedagogy",
+          "name": "隱私與安全",
+          "nameEn": "Privacy and safety",
+          "description": "Protect learner and teacher data when using digital or AI tools.",
+          "observableIndicators": [
+            "Protect learner and teacher data when using digital or AI tools."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d15-professional-development",
+      "code": "D15",
+      "name": "教師專業發展",
+      "nameEn": "Professional Development",
+      "coreQuestion": "我如何持續成為更好的老師？",
+      "competencies": [
+        {
+          "id": "d15-professional-development.reflection",
+          "domainId": "d15-professional-development",
+          "name": "反思",
+          "nameEn": "Reflection",
+          "description": "Use evidence to examine assumptions and revise teaching decisions.",
+          "observableIndicators": [
+            "Use evidence to examine assumptions and revise teaching decisions."
+          ]
+        },
+        {
+          "id": "d15-professional-development.teacher-inquiry",
+          "domainId": "d15-professional-development",
+          "name": "教學探究",
+          "nameEn": "Teacher inquiry",
+          "description": "Turn a classroom problem into a testable question and evidence cycle.",
+          "observableIndicators": [
+            "Turn a classroom problem into a testable question and evidence cycle."
+          ]
+        },
+        {
+          "id": "d15-professional-development.professional-growth",
+          "domainId": "d15-professional-development",
+          "name": "持續專業成長",
+          "nameEn": "Professional growth",
+          "description": "Set a focused learning goal and track dimension-level progress over time.",
+          "observableIndicators": [
+            "Set a focused learning goal and track dimension-level progress over time."
+          ]
+        }
+      ]
+    }
+  ]
+}

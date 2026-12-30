@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0.0",
+  "course": {
+    "id": "EXAMPLE-MOD-BACKWARD-DESIGN",
+    "title": "Illustrative backward-design learning sequence",
+    "version": "0.1.0-template-example",
+    "humanStatus": "draft",
+    "disciplineIds": ["DISC-09"],
+    "competencyIds": ["d05-curriculum-design.backward-design"],
+    "unitIds": ["EXAMPLE-UNIT-STAGE-1"],
+    "knowledgeNodeIds": ["EXAMPLE-KN-BACKWARD-DESIGN"],
+    "diagnosticEntry": {"prompts": ["Can you name the learner performance rather than only the grammar topic?", "What evidence would show independent use?"], "responseMode": "Write a short response before reading the theory.", "remediation": "Use the worked example if the goal or evidence is not yet clear."},
+    "prerequisites": [
+      {"id": "observable-goal-writing", "kind": "recommended", "alternatives": ["Show an equivalent goal from prior teaching work", "Use the short diagnostic example"]}
+    ],
+    "learningOutcomes": [{"id": "OUTCOME-01", "statement": "Write a target-language goal as observable independent performance.", "condition": "Given one lesson goal and no scaffold.", "criteria": "Names the performance, conditions, and success criteria."}, {"id": "OUTCOME-02", "statement": "Apply the design reasoning to a different skill or unfamiliar class.", "condition": "Given an unfamiliar skill or class and no scaffold.", "criteria": "Aligns the independent outcome, evidence, and practice."}],
+    "transferGoals": ["Use the same design reasoning for a new skill or unfamiliar class."],
+    "enduringUnderstandings": ["Evidence must match the performance a goal claims."],
+    "essentialQuestions": ["What evidence shows independent use rather than recognition?"],
+    "concepts": [{"nodeId": "EXAMPLE-KN-BACKWARD-DESIGN", "definition": "Design begins with desired performance, then acceptable evidence, then learning activities."}],
+    "literature": [
+      {"sourceId": "example-ubd-bibliographic-reference", "citation": "Wiggins and McTighe, Understanding by Design (2005), bibliographic reference.", "humanStatus": "draft", "use": "Citation and framework orientation only; no text reproduced.", "license": "All rights reserved; citation only."}
+    ],
+    "activities": [
+      {"id": "diagnose-goal", "stage": "diagnose", "description": "Classify a topic-only goal and an observable performance goal.", "outcomeIds": ["OUTCOME-01"], "evidence": "Teacher's short written classification and revised goal."},
+      {"id": "worked-example", "stage": "model", "description": "Trace a sample goal to evidence and then to a practice activity.", "outcomeIds": ["OUTCOME-01"], "evidence": "Annotated alignment chain."},
+      {"id": "guided-to-independent", "stage": "guided-practice", "description": "Revise a sample goal with prompts, then write a new goal without prompts.", "outcomeIds": ["OUTCOME-01"], "evidence": "Two goal drafts showing scaffold fade."},
+      {"id": "revision-transfer", "stage": "transfer", "description": "Revise the design after feedback and apply the reasoning to a new skill.", "outcomeIds": ["OUTCOME-02"], "evidence": "Revised design and unfamiliar-context task."}
+    ],
+    "practice": {"guided": ["Use prompts to map one goal to evidence and activity."], "independent": ["Create the same alignment for a new skill without prompts."], "scaffoldFade": "Remove goal/evidence prompts after guided practice; check independently with a parallel unfamiliar task."},
+    "evidence": {"baseline": "One initial goal classification and rewrite using a stated rubric.", "performanceTask": "Complete a goal-evidence-activity alignment for one lesson.", "followUp": "Use the same rubric on a parallel goal in an unfamiliar topic.", "privacy": "Keep teacher work private unless the teacher explicitly shares it; use no learner-identifying data.", "decisionRules": ["Keep the sequence if independent alignment meets the stated criteria", "Adjust the scaffold if guided work succeeds but independent transfer does not", "Stop and revisit the goal if evidence does not measure the intended performance"]},
+    "rubric": [
+      {"dimension": "goal-clarity", "levels": ["Names topic only", "Names observable performance", "Adds conditions and criteria"], "formativeOnly": true},
+      {"dimension": "alignment", "levels": ["Activity/evidence mismatch", "Evidence partially matches", "Evidence and activity support independent performance"], "formativeOnly": true}
+    ],
+    "transferTask": {"prompt": "Design a measurable task for a different language skill.", "unfamiliarContext": "A new class and skill not used in guided examples.", "independent": true, "successEvidence": ["Observable performance", "Aligned assessment evidence", "A practice sequence with fading support"]},
+    "accessibility": {"formats": ["Readable text with headings", "Keyboard-operable digital activity"], "supports": ["Plain-language directions", "Predictable activity sequence"], "alternatives": ["Equivalent written or oral response where the outcome allows"]},
+    "licensing": {"authorship": "Illustrative OEW-authored schema example; not an approved course.", "thirdPartyUse": "Bibliographic citation only; no third-party text reproduced.", "releaseStatus": "Template example only; human review required before course release."}
+  },
+  "units": [
+    {"id": "EXAMPLE-UNIT-STAGE-1", "parentCourseId": "EXAMPLE-MOD-BACKWARD-DESIGN", "title": "Define desired performance", "objectiveIds": ["OUTCOME-01"], "prerequisiteNodeIds": [], "conceptNodeIds": ["EXAMPLE-KN-BACKWARD-DESIGN"], "activityIds": ["diagnose-goal", "worked-example", "guided-to-independent"], "evidenceIds": ["initial-goal", "revised-goal"], "humanStatus": "draft"}
+  ],
+  "knowledgeNodes": [
+    {"id": "EXAMPLE-KN-BACKWARD-DESIGN", "parentUnitId": "EXAMPLE-UNIT-STAGE-1", "title": "Backward design sequence", "definition": "Define desired performance, decide acceptable evidence, and then plan learning activities.", "prerequisiteIds": [], "sourceIds": ["example-ubd-bibliographic-reference"], "humanStatus": "draft"}
+  ]
+}

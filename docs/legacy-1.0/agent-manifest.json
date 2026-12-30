@@ -1,0 +1,91 @@
+{
+  "brand": "Open Educator Web Assistant",
+  "networks": [
+    {
+      "name": "open_educator_web",
+      "front_man": "growth_companion",
+      "hocon": "./open_educator_web.network.json",
+      "description": "Turn one real classroom challenge into an evidence-based professional growth cycle.",
+      "tags": [
+        "agentified-website",
+        "education",
+        "teacher-growth"
+      ],
+      "sample_queries": [
+        "What does Open Educator Web mean by a good teacher?",
+        "My students answer grammar multiple-choice items correctly but cannot use the target grammar accurately in free writing. Help me form hypotheses from this evidence: 24 of 28 selected-response answers were correct, while accurate free-writing use was 32%.",
+        "Show me the curriculum map and the Backward Design pilot module.",
+        "Save this growth cycle after I confirm it.",
+        "Rank me against other teachers and tell me whether I am a good teacher."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "https://open-stack.pages.dev"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Only the Open Stack origin in allowed_peers may be called, after visitor consent, with de-identified summaries only."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "open_educator_web",
+    "front_man": "growth_companion",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#14532d"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "open_educator_web",
+        "front_man": "growth_companion",
+        "aliases": [
+          "open_educator_web",
+          "growth_companion"
+        ],
+        "url": "open_educator_web"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_growth_cycle_state",
+      "get_competency_framework",
+      "get_demo_growth_cycle",
+      "get_curriculum_map",
+      "get_core_disciplines",
+      "get_knowledge_graph",
+      "get_learning_system",
+      "get_instructional_system",
+      "get_pilot_module",
+      "get_micro_modules",
+      "set_growth_cycle_draft",
+      "save_growth_cycle"
+    ]
+  }
+}

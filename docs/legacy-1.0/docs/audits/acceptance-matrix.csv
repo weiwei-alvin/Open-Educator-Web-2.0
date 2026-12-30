@@ -1,0 +1,82 @@
+﻿Issue ID,Owner,Acceptance Criteria,Implementation Evidence,File Path,Commit SHA,PR URL,Test Command,Actual Test Result,Human Approval Status,Blockers,Final Verdict,Branch,Issue URL
+#15,A,逐門審查 DISC-17–21、固定 ID、未核准不得推薦,五筆保留待審及修訂理由。KN-VALIDITY、KN-AI-OUTPUT-AUDIT 雙向引用,"docs/core-disciplines.md
+core-disciplines.json
+knowledge-graph.json",5461b8c6ade82396400a68d587f82aca577e11d2,https://github.com/weiwei-alvin/Open-Educator-Web/pull/24,node --test tests/core-disciplines.test.mjs,PASS 5/5。五門審查狀態與圖譜引用一致。,PENDING_HUMAN_APPROVAL,創作者逐門裁決，未升級大綱。,PENDING_HUMAN_APPROVAL,integration/oew-p0-p2,https://github.com/weiwei-alvin/Open-Educator-Web/issues/15
+#16,A／主控,文件、介面、Agent、生成檔統一，驗證 schema 與引用,21 學科、5 領域，63 節點。展示順序與永久 ID 分離,"README.md
+site-actions.js
+bridge/bridge-actions.js
+open_educator_web.hocon
+open_educator_web.network.json
+tests/agent-current-framework-contract.test.mjs",5461b8c6ade82396400a68d587f82aca577e11d2,https://github.com/weiwei-alvin/Open-Educator-Web/pull/24,"node --test tests/agent-current-framework-contract.test.mjs tests/core-disciplines.test.mjs
+python3 checks/schemas.py
+node scripts/validate-curriculum-module-index.mjs
+node checks/build-networks.mjs ../aw",PASS 8/8。兩份 schema 與 21 筆索引 PASS，雙站 PASS。,NOT_VERIFIED,無技術阻塞。#15 核准另計。,PASS,integration/oew-p0-p2,https://github.com/weiwei-alvin/Open-Educator-Web/issues/16
+#17,B,雙入口、自選、先備替代、兩次證據與長期追蹤案例,pathwayContract 含六種模式、四情境、切換與追蹤,"docs/system-02-learning-system.md
+learning-system.json
+tests/learning-system.test.mjs",5461b8c6ade82396400a68d587f82aca577e11d2,https://github.com/weiwei-alvin/Open-Educator-Web/pull/24,node --test tests/learning-system.test.mjs,PASS 7/7。規格及資料契約一致。真人長期成效 NOT_VERIFIED。,NOT_VERIFIED,本單驗收規格，未對成效下結論。,PASS,integration/oew-p0-p2,https://github.com/weiwei-alvin/Open-Educator-Web/issues/17
+#18,B,以 MOD-C01 對齊目標、證據、鷹架、獨立任務及遷移,referenceCourseContract 與四維度形成性規準,"docs/system-03-instructional-system.md
+instructional-system.json
+backward-design-module.json
+docs/acceptance-17-21.md",5461b8c6ade82396400a68d587f82aca577e11d2,https://github.com/weiwei-alvin/Open-Educator-Web/pull/24,"node --test tests/instructional-system.test.mjs
+python3 checks/mod-c01.py",PASS 6/6。兩尺寸均 9/9、四維度 PASS。,PENDING_HUMAN_APPROVAL,規準與教學適切性待人審。,PENDING_HUMAN_APPROVAL,integration/oew-p0-p2,https://github.com/weiwei-alvin/Open-Educator-Web/issues/18
+#19,B／C／主控,資料流、同意、診斷限制、無 AI 降級與刪除,逐次預覽、逾時限制、兩入口清除、跨頁同步、匯出失效,"docs/system-04-learning-support-system.md
+learning-support-system.json
+docs/interoperability.md
+checks/record-lifecycle.py",5461b8c6ade82396400a68d587f82aca577e11d2,https://github.com/weiwei-alvin/Open-Educator-Web/pull/24,"node --test tests/learning-support-system.test.mjs tests/record-lifecycle.test.mjs
+python3 checks/record-lifecycle.py
+python3 checks/peer-fixture.py",PASS 10/10。兩入口、三分頁、重整與保留無關資料 PASS。跨站模擬 PASS。,NOT_VERIFIED,本單驗收規格與本機。#4、#7 外部驗證分列。,PASS,integration/oew-p0-p2,https://github.com/weiwei-alvin/Open-Educator-Web/issues/19
+#20,A／B,L3 能力及節點映射，L4–L6 含評量、遷移、可及性、來源、授權和審查,21 筆提案、範例與 Draft 2020-12 schemas,"curriculum-module-index.json
+schemas/curriculum-module-index.schema.json
+docs/templates/README.md
+docs/templates/l4-l6-course-template.schema.json
+docs/templates/l4-l6-course-template.example.json",5461b8c6ade82396400a68d587f82aca577e11d2,https://github.com/weiwei-alvin/Open-Educator-Web/pull/24,"node --test tests/curriculum-module-index.test.mjs tests/l4-l6-template.test.mjs
+python3 checks/schemas.py
+node scripts/validate-curriculum-module-index.mjs",PASS 5/5。2/2、21/21 PASS。,PENDING_HUMAN_APPROVAL,索引提案及模板示例待創作者裁決。,PENDING_HUMAN_APPROVAL,integration/oew-p0-p2,https://github.com/weiwei-alvin/Open-Educator-Web/issues/20
+#21,B,九階段逐段驗證，分離 #10 教師成效,修正起點欄位、修訂提示及遷移任務顯示，核對原文與來源,"course-reader.js
+checks/mod-c01.py
+docs/acceptance-17-21.md
+docs/pilot-protocol-qa005.md",5461b8c6ade82396400a68d587f82aca577e11d2,https://github.com/weiwei-alvin/Open-Educator-Web/pull/24,"node --test tests/ux-regressions.test.mjs
+python3 checks/mod-c01.py",PASS 4/4。兩尺寸各 9/9 PASS。真人證據 BLOCKED。,PENDING_HUMAN_APPROVAL,#10 缺三位教師、至少一位真實 BYOK 與獨立遷移作品。,BLOCKED,integration/oew-p0-p2,https://github.com/weiwei-alvin/Open-Educator-Web/issues/21
+#22,主控／B,無金鑰自訂問題至證據、假設、選課、實驗、再觀察、反思、匯出及刪除,空白瀏覽器阻斷外部請求，逐一開啟全數核准課程，讀回下載的 JSON,"inquiry.js
+checks/inquiry.py
+checks/record-lifecycle.py
+dashboard.js",5461b8c6ade82396400a68d587f82aca577e11d2,https://github.com/weiwei-alvin/Open-Educator-Web/pull/24,"node --test tests/inquiry.test.mjs tests/record-lifecycle.test.mjs
+python3 checks/inquiry.py
+python3 checks/record-lifecycle.py",PASS 7/7。390/1280px 各 15/15 ID，續填、取消、兩次證據、匯出、刪除 PASS。,NOT_VERIFIED,技術流程無阻塞。使用合成觀察，未實施真實課堂實驗。,PASS,integration/oew-p0-p2,https://github.com/weiwei-alvin/Open-Educator-Web/issues/22
+#23,主控／A,依缺口、先備與需求排序，維持 hold-scaling,對照原教材、九批次及 21 項未標記能力，不改核准標籤,"docs/audits/MAP-004-untagged-competencies.md
+docs/curriculum-coverage-batches.md
+curriculum-coverage-matrix.json",5461b8c6ade82396400a68d587f82aca577e11d2,https://github.com/weiwei-alvin/Open-Educator-Web/pull/24,"node --test tests/curriculum-coverage-matrix.test.mjs tests/map-004-audit.test.mjs
+node scripts/build-curriculum-coverage-matrix.mjs
+git diff --exit-code -- curriculum-coverage-matrix.json",PASS 3/3。945 配對重建無差異。7 可能漏標、9 部分線索、5 不足均為初審。,PENDING_HUMAN_APPROVAL,排序完成，人工覆核及解除量產限制未核准。,BLOCKED,integration/oew-p0-p2,https://github.com/weiwei-alvin/Open-Educator-Web/issues/23
+#25,主控,鎖版、候選比較、角色最小權限、主辦方驗證版本及升級核准,雙站動作表、引用、派送及拒絕測試。拒絕錯版，未升級,"checks/build-networks.mjs
+docs/eng-001.md
+runtime/oew-policy.js
+peer/runtime/oew-policy.js
+runtime/runner.js
+peer/runtime/runner.js
+tests/agent-permissions.test.mjs",5461b8c6ade82396400a68d587f82aca577e11d2,https://github.com/weiwei-alvin/Open-Educator-Web/pull/24,"node --test tests/agent-permissions.test.mjs tests/byok-smoke-happy-path.test.mjs
+node checks/build-networks.mjs ../aw
+node checks/build-networks.mjs ../candidate
+node checks/build-networks.mjs ../candidate --candidate",PASS 11/11。ddbb57a 兩站 PASS，異版預設拒絕 PASS。c664b0f 主站 28、同儕 7 項錯誤 FAIL。,PENDING_HUMAN_APPROVAL,主辦方實際版本 NOT_VERIFIED。工程鎖版完成，升級未核准。,BLOCKED,integration/oew-p0-p2,https://github.com/weiwei-alvin/Open-Educator-Web/issues/25
+#4,C／主控,空白真人 BYOK、委派、診斷合法性、拒絕、保留草稿、金鑰限工作階段,合成 SSE、失敗情境及兩站分頁儲存。自由文字未經結構驗證,"runtime/byok.js
+peer/runtime/byok.js
+checks/byok-session.py
+diagnosis-validation.js
+tests/byok-smoke.mjs
+docs/interoperability.md",5461b8c6ade82396400a68d587f82aca577e11d2,https://github.com/weiwei-alvin/Open-Educator-Web/pull/24,"node --test tests/byok-runtime.test.mjs tests/byok-smoke-happy-path.test.mjs tests/diagnosis-validation.test.mjs
+python3 checks/byok-session.py",PASS 15/15。兩站合成值儲存 PASS。受控委派 PASS。真實服務 BLOCKED。,PENDING_HUMAN_APPROVAL,缺授權、金鑰、服務商與費用上限。真人確認及拒絕未驗證。,BLOCKED,integration/oew-p0-p2,https://github.com/weiwei-alvin/Open-Educator-Web/issues/4
+#7,C／主控,獨立來源、逐次預覽同意、最小摘要、替代觀點、練習、接受編輯忽略及失敗保留,主站完整顯示請求，接收頁為規則式回覆，BYOK 聊天另外驗收,"site.js
+peer-consent.js
+peer-transport.js
+peer/viewpoint.js
+checks/peer-fixture.py",5461b8c6ade82396400a68d587f82aca577e11d2,https://github.com/weiwei-alvin/Open-Educator-Web/pull/24,"node --test tests/peer-consent.test.mjs tests/peer-interoperability.test.mjs
+python3 checks/peer-fixture.py",PASS 13/13。取消、單次、內容一致、忽略、離線模擬 PASS。正式新版 BLOCKED。,PENDING_HUMAN_APPROVAL,尚未部署兩站新版或授權模型呼叫。,BLOCKED,integration/oew-p0-p2,https://github.com/weiwei-alvin/Open-Educator-Web/issues/7
+#9,C／主控,公開 HTTPS、CORS、委派、官方工具、限框架與範例的公開範圍、隱私隔離,逐一呼叫 12 項公開讀取，本機填入合成標記並拒絕私有動作,"bridge/bridge-actions.js
+peer/bridge/bridge-actions.js
+docs/interoperability.md
+checks/public-origins.py
+tests/public-bridge-scope.test.mjs",5461b8c6ade82396400a68d587f82aca577e11d2,https://github.com/weiwei-alvin/Open-Educator-Web/pull/24,"node --test tests/public-bridge-scope.test.mjs tests/peer-interoperability.test.mjs
+python3 checks/public-origins.py --local
+python3 checks/public-origins.py
+node ../aw/skills/agentify-website/scripts/check_partner.mjs https://open-educator-web.pages.dev/open_educator_web --origin https://open-educator-peer.pages.dev
+node ../aw/skills/agentify-website/scripts/check_partner.mjs https://open-educator-peer.pages.dev/open_educator_peer --origin https://open-educator-web.pages.dev",PASS 7/7。兩站 HTTPS 200、CORS、雙向 partner、9+3 讀取 PASS。本機拒絕 6/6 PASS。原規格只允許主站 2 項，實測 9 項 FAIL。,PENDING_HUMAN_APPROVAL,七項額外課程讀取待裁決。新版部署、真實委派及 #4 #7 BLOCKED。,FAIL,integration/oew-p0-p2,https://github.com/weiwei-alvin/Open-Educator-Web/issues/9
