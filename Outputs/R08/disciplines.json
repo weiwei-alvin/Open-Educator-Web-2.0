@@ -1,0 +1,1099 @@
+{
+  "schema_version": "OEW-R08-v1.0",
+  "generated_date": "2026-12-30",
+  "governance_notice": "正式 78 項五級能力原表未附，細碼一律留 null；D01–D15 均屬暫定映射（provisional）。",
+  "summary_counts": {
+    "total_l1_domains": 5,
+    "total_l2_disciplines_deduplicated": 33,
+    "layer_1_shared_core_count": 12,
+    "layer_2a_english_specific_count": 2,
+    "layer_2a_shared_framework_track_split_count": 7,
+    "layer_2b_mandarin_specific_count": 12,
+    "english_track_discipline_count": 21,
+    "mandarin_track_discipline_count": 24,
+    "mandarin_shared_framework_reference_count": 7,
+    "total_active_courses": 118,
+    "total_research_pending_courses": 5
+  },
+  "l1_domains": [
+    {
+      "id": "L1-01",
+      "name_zh": "教育學基礎與學習科學",
+      "name_en": "Foundations of Education & Learning Sciences",
+      "disciplines": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ]
+    },
+    {
+      "id": "L1-02",
+      "name_zh": "語言學、二語習得與語言教學專業",
+      "name_en": "Linguistics, SLA & Language Teaching Specialization",
+      "disciplines": [
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08"
+      ]
+    },
+    {
+      "id": "L1-03",
+      "name_zh": "課程、教學、教材與評量設計",
+      "name_en": "Curriculum, Instruction, Materials & Assessment Design",
+      "disciplines": [
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "C09",
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "id": "L1-04",
+      "name_zh": "班級經營、差異化與融合教育",
+      "name_en": "Classroom Management, Differentiation & Inclusive Education",
+      "disciplines": [
+        "16",
+        "17",
+        "C12"
+      ]
+    },
+    {
+      "id": "L1-05",
+      "name_zh": "實務驗證、研究方法、法規與專業發展",
+      "name_en": "Practicum Verification, Research Methods, Law & Professional Growth",
+      "disciplines": [
+        "18",
+        "19",
+        "20",
+        "21"
+      ]
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "01",
+      "name_zh": "教育學基礎",
+      "name_en": "Foundations of Education",
+      "domain_l1_id": "L1-01",
+      "domain_l1_zh": "教育學基礎與學習科學",
+      "domain_l1_en": "Foundations of Education & Learning Sciences",
+      "track_layer": "Layer-1-Shared-Core",
+      "in_english_track": true,
+      "in_mandarin_track": true,
+      "mandarin_references_shared_framework": false,
+      "source_batch": "R02+R08",
+      "primary_competencies_provisional": [
+        "D15",
+        "D12"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-01-A",
+        "L3-01-B"
+      ],
+      "course_ids": [
+        "OEW-01-01",
+        "OEW-01-02",
+        "OEW-01-03"
+      ],
+      "active_course_count": 3,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "涵蓋教育史與公校／影子教育制度演化、教育社會學（文化資本、社會流動與再製）、教育目的張力（Labaree / Biesta）、台灣補教與線上市場比較及教師角色隱性期望檢視。",
+      "key_revisions_in_r08": "強制補正#3 新增 OEW-01-01 補回教育史、教育社會學與制度公平，修正 R02 過度精簡；整合原 01.1–01.6 為 3 門分層課程。"
+    },
+    {
+      "id": "02",
+      "name_zh": "教育心理學",
+      "name_en": "Educational Psychology",
+      "domain_l1_id": "L1-01",
+      "domain_l1_zh": "教育學基礎與學習科學",
+      "domain_l1_en": "Foundations of Education & Learning Sciences",
+      "track_layer": "Layer-1-Shared-Core",
+      "in_english_track": true,
+      "in_mandarin_track": true,
+      "mandarin_references_shared_framework": false,
+      "source_batch": "R02+R08",
+      "primary_competencies_provisional": [
+        "D03",
+        "D12"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-02-A",
+        "L3-02-B"
+      ],
+      "course_ids": [
+        "OEW-02-01",
+        "OEW-02-02",
+        "OEW-02-03"
+      ],
+      "active_course_count": 3,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "涵蓋跨齡（兒少至成人）認知與社會情緒發展差異、去標籤化（破除單一階段論與年齡決定論）、動機整合模型（SDT×SEVT×CVT）及後設認知與自我調節學習（SRL）。",
+      "key_revisions_in_r08": "保留專業基礎、實踐與進階三層結構，整合原 02.1–02.6 為 3 門具明確年齡層與動機實證邊界之課程。"
+    },
+    {
+      "id": "03",
+      "name_zh": "學習科學",
+      "name_en": "Learning Sciences",
+      "domain_l1_id": "L1-01",
+      "domain_l1_zh": "教育學基礎與學習科學",
+      "domain_l1_en": "Foundations of Education & Learning Sciences",
+      "track_layer": "Layer-1-Shared-Core",
+      "in_english_track": true,
+      "in_mandarin_track": true,
+      "mandarin_references_shared_framework": false,
+      "source_batch": "R02+R08",
+      "primary_competencies_provisional": [
+        "D03",
+        "D06"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-03-A",
+        "L3-03-B"
+      ],
+      "course_ids": [
+        "OEW-03-01",
+        "OEW-03-02",
+        "OEW-03-03",
+        "OEW-03-04"
+      ],
+      "active_course_count": 4,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "兼具認知科學（工作記憶、認知負荷、提取練習、間隔與交錯邊界、近遷移與破除神經迷思）與社會文化／情境學習取向（ZPD、合法邊緣參與、實踐社群）。",
+      "key_revisions_in_r08": "強制補正#3 新增 OEW-03-04 情境學習與社會文化理論，平衡 R02 過度偏重認知心理取向之缺口。"
+    },
+    {
+      "id": "04",
+      "name_zh": "教育哲學與倫理",
+      "name_en": "Philosophy & Ethics of Education",
+      "domain_l1_id": "L1-01",
+      "domain_l1_zh": "教育學基礎與學習科學",
+      "domain_l1_en": "Foundations of Education & Learning Sciences",
+      "track_layer": "Layer-1-Shared-Core",
+      "in_english_track": true,
+      "in_mandarin_track": true,
+      "mandarin_references_shared_framework": false,
+      "source_batch": "R02+R08",
+      "primary_competencies_provisional": [
+        "D15",
+        "D14"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-04-A",
+        "L3-04-B"
+      ],
+      "course_ids": [
+        "OEW-04-01",
+        "OEW-04-02",
+        "OEW-04-03"
+      ],
+      "active_course_count": 3,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "涵蓋教育哲學傳統（實用主義、批判教育學、照顧倫理、測量時代批判）、師生權力界線與商業場域倫理思辨、價值判斷×法律底線×AI 倫理三元決策。",
+      "key_revisions_in_r08": "強制補正#3 新增 OEW-04-03 補回教育哲學傳統與認識論脈絡；04-02 明確對接 20-02 台灣現行法規底線。"
+    },
+    {
+      "id": "05",
+      "name_zh": "英語語言學",
+      "name_en": "English Linguistics",
+      "domain_l1_id": "L1-02",
+      "domain_l1_zh": "語言學、二語習得與語言教學專業",
+      "domain_l1_en": "Linguistics, SLA & Language Teaching Specialization",
+      "track_layer": "Layer-2A-English-Specific",
+      "in_english_track": true,
+      "in_mandarin_track": false,
+      "mandarin_references_shared_framework": false,
+      "source_batch": "R03+R08",
+      "primary_competencies_provisional": [
+        "D01"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-05-A",
+        "L3-05-B"
+      ],
+      "course_ids": [
+        "OEW-05-01",
+        "OEW-05-02",
+        "OEW-05-03",
+        "OEW-05-04",
+        "OEW-05-05",
+        "OEW-05-06"
+      ],
+      "active_course_count": 6,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "系統覆蓋英語語音音韻與韻律、形態學與構詞結構、句法形義用、語意搭配與語用禮貌、篇章體裁與社會語言學變體，以及語料庫資料驅動學習（DDL）。",
+      "key_revisions_in_r08": "強制補正#3 將 R03 過粗之 4 門拆分回 6 門平衡粒度（新增 OEW-05-02 形態構詞與 OEW-05-05 篇章與變體），避免犧牲語言學必備知識。"
+    },
+    {
+      "id": "06",
+      "name_zh": "第二語言習得",
+      "name_en": "Second Language Acquisition (SLA)",
+      "domain_l1_id": "L1-02",
+      "domain_l1_zh": "語言學、二語習得與語言教學專業",
+      "domain_l1_en": "Linguistics, SLA & Language Teaching Specialization",
+      "track_layer": "Layer-1-Shared-Core",
+      "in_english_track": true,
+      "in_mandarin_track": true,
+      "mandarin_references_shared_framework": false,
+      "source_batch": "R03+R08",
+      "primary_competencies_provisional": [
+        "D02"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-06-A",
+        "L3-06-B"
+      ],
+      "course_ids": [
+        "OEW-06-01",
+        "OEW-06-02",
+        "OEW-06-03",
+        "OEW-06-04"
+      ],
+      "active_course_count": 4,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "雙軌完全共用之語言習得科學底盤：中介語與跨語言影響（CLI）、輸入互動輸出與矯正回饋、技能程序化與四階診斷、學習者個體差異（性向、工作記憶、年齡、外語焦慮）。",
+      "key_revisions_in_r08": "維持雙軌完全共用，原 CAT-061 保留英（OEW-05-03）／華（OEW-C01-02）雙軌建議先備差異；原 CAT-066 誠實標記 RESEARCH。"
+    },
+    {
+      "id": "07",
+      "name_zh": "語言教學法",
+      "name_en": "Language Teaching Methodology",
+      "domain_l1_id": "L1-02",
+      "domain_l1_zh": "語言學、二語習得與語言教學專業",
+      "domain_l1_en": "Linguistics, SLA & Language Teaching Specialization",
+      "track_layer": "Layer-2A-Shared-Framework-Track-Split",
+      "in_english_track": true,
+      "in_mandarin_track": false,
+      "mandarin_references_shared_framework": true,
+      "source_batch": "R03+R08",
+      "primary_competencies_provisional": [
+        "D07",
+        "D13"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-07-A",
+        "L3-07-B"
+      ],
+      "course_ids": [
+        "OEW-07-01",
+        "OEW-07-02",
+        "OEW-07-03",
+        "OEW-07-04"
+      ],
+      "active_course_count": 4,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "涵蓋 CLT／TBLT、形式聚焦（FonF）與 PPP／TTT 選用矩陣、多語與跨語言實踐（Translanguaging）退場機制，及台灣補教應試與線上一對一折衷工作坊。",
+      "key_revisions_in_r08": "定位為通用框架＋英華案例分流；華語軌直接承接本學科框架並於 C02–C06 落地應用，避免重複建置兩套通論。"
+    },
+    {
+      "id": "08",
+      "name_zh": "英語學科教學專業",
+      "name_en": "English Pedagogical Content Knowledge (PCK)",
+      "domain_l1_id": "L1-02",
+      "domain_l1_zh": "語言學、二語習得與語言教學專業",
+      "domain_l1_en": "Linguistics, SLA & Language Teaching Specialization",
+      "track_layer": "Layer-2A-English-Specific",
+      "in_english_track": true,
+      "in_mandarin_track": false,
+      "mandarin_references_shared_framework": false,
+      "source_batch": "R03+R08",
+      "primary_competencies_provisional": [
+        "D08",
+        "D13"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-08-A",
+        "L3-08-B",
+        "L3-08-C"
+      ],
+      "course_ids": [
+        "OEW-08-01",
+        "OEW-08-02",
+        "OEW-08-03",
+        "OEW-08-04",
+        "OEW-08-05",
+        "OEW-08-06",
+        "OEW-08-07",
+        "OEW-08-08",
+        "OEW-08-09"
+      ],
+      "active_course_count": 9,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "完整涵蓋英語發音／Phonics、詞彙語塊、動態文法（Grammaring）、聽力解碼、閱讀推論、口說可理解度與互動、寫作與 WCF、整合技能與 ESP／升學策略，及全球英語與 CEFR 中介。",
+      "key_revisions_in_r08": "強制補正#3 拆分新增 OEW-08-09（Global Englishes 與 CEFR 中介），補齊英語軌原 D13 覆蓋空白。"
+    },
+    {
+      "id": "09",
+      "name_zh": "教師語言能力與課堂語言",
+      "name_en": "Teacher Language Proficiency & Classroom Discourse",
+      "domain_l1_id": "L1-02",
+      "domain_l1_zh": "語言學、二語習得與語言教學專業",
+      "domain_l1_en": "Linguistics, SLA & Language Teaching Specialization",
+      "track_layer": "Layer-2A-Shared-Framework-Track-Split",
+      "in_english_track": true,
+      "in_mandarin_track": false,
+      "mandarin_references_shared_framework": true,
+      "source_batch": "R03+R08",
+      "primary_competencies_provisional": [
+        "D04"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-09-A",
+        "L3-09-B"
+      ],
+      "course_ids": [
+        "OEW-09-01",
+        "OEW-09-02",
+        "OEW-09-03",
+        "OEW-09-04"
+      ],
+      "active_course_count": 4,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "嚴格區分教師自身英語能力門檻自檢（09-01，英語獨立微學習）與雙軌通用課室話語框架（ICQ、CCQ、等待與追問、即席改述與 SETT 分析）。",
+      "key_revisions_in_r08": "強制補正#4 明確切分教師語言本體門檻與通用課室話語，並刪除偏離核心客群之 CAT-096（EMI 由 OEW-08-08 承接）。"
+    },
+    {
+      "id": "10",
+      "name_zh": "語言測驗與評量",
+      "name_en": "Language Testing & Assessment",
+      "domain_l1_id": "L1-02",
+      "domain_l1_zh": "語言學、二語習得與語言教學專業",
+      "domain_l1_en": "Linguistics, SLA & Language Teaching Specialization",
+      "track_layer": "Layer-2A-Shared-Framework-Track-Split",
+      "in_english_track": true,
+      "in_mandarin_track": false,
+      "mandarin_references_shared_framework": true,
+      "source_batch": "R03+R08",
+      "primary_competencies_provisional": [
+        "D10"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-10-A",
+        "L3-10-B"
+      ],
+      "course_ids": [
+        "OEW-10-01",
+        "OEW-10-02",
+        "OEW-10-03",
+        "OEW-10-04"
+      ],
+      "active_course_count": 4,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "單向承接 14 教育評量底盤，涵蓋語言測驗構念與效度論證、分項命題與干擾選項設計、口寫評分規準校準，以及 CEFR／GEPT／IELTS／TOEIC 對標（10-04 英語獨立）。",
+      "key_revisions_in_r08": "確立 14→10 單向依賴打破跨批雙向循環；華語專精評量由 C10 單向承接 14 與 10-01/03 核心框架。"
+    },
+    {
+      "id": "11",
+      "name_zh": "課程設計",
+      "name_en": "Curriculum Design",
+      "domain_l1_id": "L1-03",
+      "domain_l1_zh": "課程、教學、教材與評量設計",
+      "domain_l1_en": "Curriculum, Instruction, Materials & Assessment Design",
+      "track_layer": "Layer-1-Shared-Core",
+      "in_english_track": true,
+      "in_mandarin_track": true,
+      "mandarin_references_shared_framework": false,
+      "source_batch": "R04+R08",
+      "primary_competencies_provisional": [
+        "D05"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-11-A",
+        "L3-11-B"
+      ],
+      "course_ids": [
+        "MOD-C01",
+        "OEW-11-02",
+        "OEW-11-03"
+      ],
+      "active_course_count": 3,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "以既有開發之逆向設計（MOD-C01，11.2，M0–M8 24h）為核心，補齊零散約課微課程規劃（11-02）及學期螺旋課程地圖與 CIPP 評鑑修訂（11-03）。",
+      "key_revisions_in_r08": "保留 repo 既有 MOD-C01（11.2，誠實標示 Developed-Draft-Pilot 未經專家審查，24/28、32%、9/28 數據不動）；CAT-115 標記 RESEARCH；保留 CAT-116 雙軌必要先備差異。"
+    },
+    {
+      "id": "12",
+      "name_zh": "教學設計",
+      "name_en": "Instructional Design",
+      "domain_l1_id": "L1-03",
+      "domain_l1_zh": "課程、教學、教材與評量設計",
+      "domain_l1_en": "Curriculum, Instruction, Materials & Assessment Design",
+      "track_layer": "Layer-1-Shared-Core",
+      "in_english_track": true,
+      "in_mandarin_track": true,
+      "mandarin_references_shared_framework": false,
+      "source_batch": "R04+R08",
+      "primary_competencies_provisional": [
+        "D06"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-12-A",
+        "L3-12-B"
+      ],
+      "course_ids": [
+        "OEW-12-01",
+        "OEW-12-02",
+        "OEW-12-03",
+        "OEW-12-04"
+      ],
+      "active_course_count": 4,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "涵蓋任務分析與單課尺度設計、思考出聲與認知學徒、權變鷹架與漸進撤除（van de Pol），以及課中鉸鏈問題即時診斷與適應性教學調適（SRR）。",
+      "key_revisions_in_r08": "依強制補正#2，IGTP 改為依課程目的選用之設計參考而非每課強制四機制；CAT-125 雙軌先備統一對接 OEW-14-01。"
+    },
+    {
+      "id": "13",
+      "name_zh": "教材設計與資源發展",
+      "name_en": "Materials Design & Resource Development",
+      "domain_l1_id": "L1-03",
+      "domain_l1_zh": "課程、教學、教材與評量設計",
+      "domain_l1_en": "Curriculum, Instruction, Materials & Assessment Design",
+      "track_layer": "Layer-2A-Shared-Framework-Track-Split",
+      "in_english_track": true,
+      "in_mandarin_track": false,
+      "mandarin_references_shared_framework": true,
+      "source_batch": "R04+R08",
+      "primary_competencies_provisional": [
+        "D09"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-13-A",
+        "L3-13-B"
+      ],
+      "course_ids": [
+        "OEW-13-01",
+        "OEW-13-02",
+        "OEW-13-03",
+        "OEW-13-04"
+      ],
+      "active_course_count": 4,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "涵蓋實證教材評估與文化偏見審查（併入原 CAT-044）、文本分級與多媒體設計邊界、CC 開放授權微學習，及 WCAG 2.2 × UDL 3.0 無障礙數位教材改造。",
+      "key_revisions_in_r08": "確立通用教材框架由 13 建立，台灣主流華語教材評估與 TBCL 2026 改編由 C09 專精落地，避免重複。"
+    },
+    {
+      "id": "14",
+      "name_zh": "教育評量",
+      "name_en": "Educational Assessment",
+      "domain_l1_id": "L1-03",
+      "domain_l1_zh": "課程、教學、教材與評量設計",
+      "domain_l1_en": "Curriculum, Instruction, Materials & Assessment Design",
+      "track_layer": "Layer-2A-Shared-Framework-Track-Split",
+      "in_english_track": true,
+      "in_mandarin_track": false,
+      "mandarin_references_shared_framework": true,
+      "source_batch": "R04+R08",
+      "primary_competencies_provisional": [
+        "D10"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-14-A",
+        "L3-14-B"
+      ],
+      "course_ids": [
+        "OEW-14-01",
+        "OEW-14-02",
+        "OEW-14-03"
+      ],
+      "active_course_count": 3,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "全院雙軌共用之評量理論底盤：形成性評量循環與可行動回饋（修正效果量至 d≈0.20–0.30）、防範標準遵從之表現任務規準，以及取樣藍圖與教師判斷偏差校正。",
+      "key_revisions_in_r08": "確立 14 為雙軌共同評量底盤（移除華語重複項 C10.5），單向輸出給英語 10 與華語 C10。"
+    },
+    {
+      "id": "15",
+      "name_zh": "數位教育與人工智慧",
+      "name_en": "Digital Education & Artificial Intelligence",
+      "domain_l1_id": "L1-03",
+      "domain_l1_zh": "課程、教學、教材與評量設計",
+      "domain_l1_en": "Curriculum, Instruction, Materials & Assessment Design",
+      "track_layer": "Layer-2A-Shared-Framework-Track-Split",
+      "in_english_track": true,
+      "in_mandarin_track": false,
+      "mandarin_references_shared_framework": true,
+      "source_batch": "R04+R08",
+      "primary_competencies_provisional": [
+        "D14"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-15-A"
+      ],
+      "course_ids": [
+        "OEW-15-01",
+        "OEW-15-02",
+        "OEW-15-03"
+      ],
+      "active_course_count": 3,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "堅持教學法優先（PICRAT×DigCompEdu）與紙本替代比較、同步／非同步／混成與斷線備案、生成式 AI 幻覺偏見查核與強制無 AI 遷移任務設計（防認知卸載）。",
+      "key_revisions_in_r08": "移除易滑向工具教學之 CAT-154；R04-15-C04 法遵微課併入全院唯一閘門 OEW-20-02，消除四重法遵重工。"
+    },
+    {
+      "id": "16",
+      "name_zh": "班級經營與課室互動",
+      "name_en": "Classroom Management & Interaction",
+      "domain_l1_id": "L1-04",
+      "domain_l1_zh": "班級經營、差異化與融合教育",
+      "domain_l1_en": "Classroom Management, Differentiation & Inclusive Education",
+      "track_layer": "Layer-1-Shared-Core",
+      "in_english_track": true,
+      "in_mandarin_track": true,
+      "mandarin_references_shared_framework": false,
+      "source_batch": "R05+R08",
+      "primary_competencies_provisional": [
+        "D11"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-16-A",
+        "L3-16-B"
+      ],
+      "course_ids": [
+        "OEW-16-01",
+        "OEW-16-02",
+        "OEW-16-03"
+      ],
+      "active_course_count": 3,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "涵蓋實體班級常規、公平參與與心理安全、正向行為引導與低衝突降溫關係修復，以及線上小班與一對一節奏、冷場破冰與突發中斷調控。",
+      "key_revisions_in_r08": "強制補正#4 正式升格為雙軌完全共用共同核心（共同核心 11→12 科，華語軌 23→24 科），消除華語軌班經結構斷裂。"
+    },
+    {
+      "id": "17",
+      "name_zh": "差異化與融合教育",
+      "name_en": "Differentiation & Inclusive Education",
+      "domain_l1_id": "L1-04",
+      "domain_l1_zh": "班級經營、差異化與融合教育",
+      "domain_l1_en": "Classroom Management, Differentiation & Inclusive Education",
+      "track_layer": "Layer-2A-Shared-Framework-Track-Split",
+      "in_english_track": true,
+      "in_mandarin_track": false,
+      "mandarin_references_shared_framework": true,
+      "source_batch": "R05+R08",
+      "primary_competencies_provisional": [
+        "D12",
+        "D13"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-17-A"
+      ],
+      "course_ids": [
+        "OEW-17-01",
+        "OEW-17-02",
+        "OEW-17-03"
+      ],
+      "active_course_count": 3,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "涵蓋 UDL 3.0 差異化與「任務障礙 vs. 能力差異」診斷、非臨床 SEND 覺察與合理調整紅線（禁越界診斷），以及異質多語課室跨語言鷹架與個別支持退場。",
+      "key_revisions_in_r08": "作為全院 UDL 與非臨床 SEND 通用底盤，由華語 C12 延伸承接多國籍、混齡與華裔口強識弱專精議題。"
+    },
+    {
+      "id": "18",
+      "name_zh": "教學實習與反思實踐",
+      "name_en": "Teaching Practicum & Reflective Practice",
+      "domain_l1_id": "L1-05",
+      "domain_l1_zh": "實務驗證、研究方法、法規與專業發展",
+      "domain_l1_en": "Practicum Verification, Research Methods, Law & Professional Growth",
+      "track_layer": "Layer-1-Shared-Core",
+      "in_english_track": true,
+      "in_mandarin_track": true,
+      "mandarin_references_shared_framework": false,
+      "source_batch": "R05+R08",
+      "primary_competencies_provisional": [
+        "D15"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-18-A",
+        "L3-18-B"
+      ],
+      "course_ids": [
+        "OEW-18-01",
+        "OEW-18-02",
+        "OEW-18-03",
+        "OEW-18-04"
+      ],
+      "active_course_count": 4,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "全院統一實務證據驗收中樞：低推論觀課議課（含非錄影替代）、微型試教與 AI 模擬演練（附生態效度警語）、受督導真實課堂實習與小實驗、證據導向整合專題與答辯。",
+      "key_revisions_in_r08": "強制補正#4 確立四階實作與督導分級（Tier 1–4），18-01 為實作課起點、18-03/18-04 嚴格限制僅能以完整真實課堂證據審查且不得自動抵免。"
+    },
+    {
+      "id": "19",
+      "name_zh": "教育研究方法",
+      "name_en": "Educational Research Methods",
+      "domain_l1_id": "L1-05",
+      "domain_l1_zh": "實務驗證、研究方法、法規與專業發展",
+      "domain_l1_en": "Practicum Verification, Research Methods, Law & Professional Growth",
+      "track_layer": "Layer-1-Shared-Core",
+      "in_english_track": true,
+      "in_mandarin_track": true,
+      "mandarin_references_shared_framework": false,
+      "source_batch": "R05+R08",
+      "primary_competencies_provisional": [
+        "D15"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-19-A",
+        "L3-19-B"
+      ],
+      "course_ids": [
+        "OEW-19-01",
+        "OEW-19-02",
+        "OEW-19-03",
+        "OEW-19-04"
+      ],
+      "active_course_count": 4,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "三層次完整架構：研究提問與實證判讀素養（19-01）、小樣本課堂行動研究與研究倫理（19-02）、進階教育量化準實驗與數據分析（19-03）及質性話語觀察與混合方法（19-04）。",
+      "key_revisions_in_r08": "強制補正#3 新增 OEW-19-03（量化）與 OEW-19-04（質性／混合）進階選修，修補 R05 過度精簡為兩門之知識斷裂。"
+    },
+    {
+      "id": "20",
+      "name_zh": "教育政策、法規與學生權益",
+      "name_en": "Education Policy, Law & Student Rights",
+      "domain_l1_id": "L1-05",
+      "domain_l1_zh": "實務驗證、研究方法、法規與專業發展",
+      "domain_l1_en": "Practicum Verification, Research Methods, Law & Professional Growth",
+      "track_layer": "Layer-1-Shared-Core",
+      "in_english_track": true,
+      "in_mandarin_track": true,
+      "mandarin_references_shared_framework": false,
+      "source_batch": "R05+R08",
+      "primary_competencies_provisional": [
+        "D15"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-20-A"
+      ],
+      "course_ids": [
+        "OEW-20-01",
+        "OEW-20-02",
+        "OEW-20-03"
+      ],
+      "active_course_count": 3,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "全院唯一台灣法規底線與安全閘門：兒少保護與性平三法分流（20-01）、線上錄影／個資最小化／AI 隱私／著作權§46 避險（20-02）、補教契約與承攬僱傭界線（20-03）。",
+      "key_revisions_in_r08": "完成 TW-L01–L12 逐條一手複核：更正 TW-L05 PCode 為 H0080097、標明 TW-L04 115年修法 116-01-01 施行（尚未生效）與 TW-L08 114年修法未施行。"
+    },
+    {
+      "id": "21",
+      "name_zh": "教師專業關係、職涯與福祉",
+      "name_en": "Teacher Relationships, Career & Wellbeing",
+      "domain_l1_id": "L1-05",
+      "domain_l1_zh": "實務驗證、研究方法、法規與專業發展",
+      "domain_l1_en": "Practicum Verification, Research Methods, Law & Professional Growth",
+      "track_layer": "Layer-1-Shared-Core",
+      "in_english_track": true,
+      "in_mandarin_track": true,
+      "mandarin_references_shared_framework": false,
+      "source_batch": "R05+R08",
+      "primary_competencies_provisional": [
+        "D15"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-21-A"
+      ],
+      "course_ids": [
+        "OEW-21-01",
+        "OEW-21-02",
+        "OEW-21-03"
+      ],
+      "active_course_count": 3,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "涵蓋跨文化與顧客化親師證據溝通、教師身分與反形式主義同儕社群、非典型（補教／接案）職涯規劃，及情緒勞動與工作量界線之耗竭預防工作坊。",
+      "key_revisions_in_r08": "完整保留 R05 針對台灣非典型語言教師市場之核心設計，並修正 21-01 雙軌評量對接與 21-03 證據對接。"
+    },
+    {
+      "id": "C01",
+      "name_zh": "漢語語言學與跨語言對比",
+      "name_en": "Chinese Linguistics & Cross-Linguistic Contrast",
+      "domain_l1_id": "L1-02",
+      "domain_l1_zh": "語言學、二語習得與語言教學專業",
+      "domain_l1_en": "Linguistics, SLA & Language Teaching Specialization",
+      "track_layer": "Layer-2B-Mandarin-Specific",
+      "in_english_track": false,
+      "in_mandarin_track": true,
+      "mandarin_references_shared_framework": false,
+      "source_batch": "R06+R08",
+      "primary_competencies_provisional": [
+        "D01"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-C01-A",
+        "L3-C01-B"
+      ],
+      "course_ids": [
+        "OEW-C01-01",
+        "OEW-C01-02",
+        "OEW-C01-03",
+        "OEW-C01-04"
+      ],
+      "active_course_count": 4,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "提供非本科快速診斷補修（C01-01）、完整現代漢語語言學系統基礎（C01-02）、COCT／CEC 語料庫實作（C01-03）及反國籍刻板印象之跨語言偏誤診斷（C01-04）。",
+      "key_revisions_in_r08": "強制補正#3 新增 OEW-C01-02 補齊完整現代漢語語言學核心系統基礎，避免僅靠 6 小時速成補修造成專業缺口。"
+    },
+    {
+      "id": "C02",
+      "name_zh": "華語語音、聲調與正音教學",
+      "name_en": "Mandarin Phonetics, Tones & Pronunciation Teaching",
+      "domain_l1_id": "L1-02",
+      "domain_l1_zh": "語言學、二語習得與語言教學專業",
+      "domain_l1_en": "Linguistics, SLA & Language Teaching Specialization",
+      "track_layer": "Layer-2B-Mandarin-Specific",
+      "in_english_track": false,
+      "in_mandarin_track": true,
+      "mandarin_references_shared_framework": false,
+      "source_batch": "R06+R08",
+      "primary_competencies_provisional": [
+        "D08",
+        "D01"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-C02-A"
+      ],
+      "course_ids": [
+        "OEW-C02-01",
+        "OEW-C02-02",
+        "OEW-C02-03"
+      ],
+      "active_course_count": 3,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "涵蓋注音與漢語拼音雙軌轉換及台灣華語語音特徵、聲韻調／變調／輕聲正音演練，及以可理解度為核心（非強制母語腔）之句調正音診斷與優先序設計。",
+      "key_revisions_in_r08": "確立 C02→C07 單向依賴，打破 R06↔R07 跨批潛在雙向先備循環。"
+    },
+    {
+      "id": "C03",
+      "name_zh": "漢字結構、認知與識寫教學",
+      "name_en": "Chinese Character Structure, Cognition & Literacy",
+      "domain_l1_id": "L1-02",
+      "domain_l1_zh": "語言學、二語習得與語言教學專業",
+      "domain_l1_en": "Linguistics, SLA & Language Teaching Specialization",
+      "track_layer": "Layer-2B-Mandarin-Specific",
+      "in_english_track": false,
+      "in_mandarin_track": true,
+      "mandarin_references_shared_framework": false,
+      "source_batch": "R06+R08",
+      "primary_competencies_provisional": [
+        "D08"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-C03-A"
+      ],
+      "course_ids": [
+        "OEW-C03-01",
+        "OEW-C03-02",
+        "OEW-C03-03"
+      ],
+      "active_course_count": 3,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "涵蓋繁體構形部件與形聲字識讀、認讀優先／識寫分流與正簡體對照策略，以及注音／拼音輸入法導入與數位錯字診斷；原 C03.6 漢字數位遊戲標記 RESEARCH。",
+      "key_revisions_in_r08": "確立 C03→C11 單向依賴打破雙向循環；將原 C03.5 精準拆分為 C03-02（策略）與 C03-03（輸入法工作坊）。"
+    },
+    {
+      "id": "C04",
+      "name_zh": "華語教學語法與偏誤分析",
+      "name_en": "Mandarin Pedagogical Grammar & Error Analysis",
+      "domain_l1_id": "L1-02",
+      "domain_l1_zh": "語言學、二語習得與語言教學專業",
+      "domain_l1_en": "Linguistics, SLA & Language Teaching Specialization",
+      "track_layer": "Layer-2B-Mandarin-Specific",
+      "in_english_track": false,
+      "in_mandarin_track": true,
+      "mandarin_references_shared_framework": false,
+      "source_batch": "R06+R08",
+      "primary_competencies_provisional": [
+        "D08",
+        "D01"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-C04-A"
+      ],
+      "course_ids": [
+        "OEW-C04-01",
+        "OEW-C04-02",
+        "OEW-C04-03"
+      ],
+      "active_course_count": 3,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "涵蓋華語教學語法三維轉化（形義用）、核心句式（把／被／補語）與 TBCL 分級排序、中介語偏誤分析與「了」字句全閉環，以及互動式矯正回饋與即時再教。",
+      "key_revisions_in_r08": "對接共同核心 OEW-06-01/02 與 OEW-C01-02，強化教學語法與理論語法之系統轉化。"
+    },
+    {
+      "id": "C05",
+      "name_zh": "華語詞彙學與 TBCL 分級教學",
+      "name_en": "Mandarin Lexicology & TBCL Graded Vocabulary",
+      "domain_l1_id": "L1-02",
+      "domain_l1_zh": "語言學、二語習得與語言教學專業",
+      "domain_l1_en": "Linguistics, SLA & Language Teaching Specialization",
+      "track_layer": "Layer-2B-Mandarin-Specific",
+      "in_english_track": false,
+      "in_mandarin_track": true,
+      "mandarin_references_shared_framework": false,
+      "source_batch": "R06+R08",
+      "primary_competencies_provisional": [
+        "D08",
+        "D01"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-C05-A"
+      ],
+      "course_ids": [
+        "OEW-C05-01",
+        "OEW-C05-02",
+        "OEW-C05-03"
+      ],
+      "active_course_count": 3,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "以一手核實之 TBCL 2026 修訂版（13,290 詞、減少 1,162 詞，舊 8,000 詞表停更）為基準，涵蓋分級控詞、構詞／近義詞／量詞／離合詞教學，及間隔提取與跨情境遷移。",
+      "key_revisions_in_r08": "完成國教院 TBCL 2026-11-30 正式發布版本一手複核，強制全院切換至 2026 修訂基準並保留舊表比對提示。"
+    },
+    {
+      "id": "C06",
+      "name_zh": "華語聽說讀寫分項技能教學",
+      "name_en": "Mandarin Four-Skills Teaching",
+      "domain_l1_id": "L1-02",
+      "domain_l1_zh": "語言學、二語習得與語言教學專業",
+      "domain_l1_en": "Linguistics, SLA & Language Teaching Specialization",
+      "track_layer": "Layer-2B-Mandarin-Specific",
+      "in_english_track": false,
+      "in_mandarin_track": true,
+      "mandarin_references_shared_framework": false,
+      "source_batch": "R06+R08",
+      "primary_competencies_provisional": [
+        "D08"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-C06-A",
+        "L3-C06-B"
+      ],
+      "course_ids": [
+        "OEW-C06-01",
+        "OEW-C06-02",
+        "OEW-C06-03",
+        "OEW-C06-04",
+        "OEW-C06-05"
+      ],
+      "active_course_count": 5,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "完整獨立覆蓋華語聽力解碼（C06-01）、獨立華語口說流利度與互動教學（C06-02）、無空格閱讀斷詞與篇章策略（C06-03）、口書面語體與寫作（C06-04）及整合專題（C06-05）。",
+      "key_revisions_in_r08": "強制補正#3 恢復獨立華語口說完整課 OEW-C06-02，修正 R06 併入口語示範與聽力之嚴重結構缺口。"
+    },
+    {
+      "id": "C07",
+      "name_zh": "華語課室語言與標準口語示範",
+      "name_en": "Mandarin Classroom Language & Standard Oral Modeling",
+      "domain_l1_id": "L1-02",
+      "domain_l1_zh": "語言學、二語習得與語言教學專業",
+      "domain_l1_en": "Linguistics, SLA & Language Teaching Specialization",
+      "track_layer": "Layer-2B-Mandarin-Specific",
+      "in_english_track": false,
+      "in_mandarin_track": true,
+      "mandarin_references_shared_framework": false,
+      "source_batch": "R07+R08",
+      "primary_competencies_provisional": [
+        "D04"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-C07-A"
+      ],
+      "course_ids": [
+        "OEW-C07-01",
+        "OEW-C07-02",
+        "OEW-C07-03"
+      ],
+      "active_course_count": 3,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "區分教師標準口語示範與 TBCL 動態控詞（C07-01）、零起點精簡指令與不用翻譯釋義演練（C07-02），以及以 SETT 與話輪分析診斷華語課室互動偏差（C07-03）。",
+      "key_revisions_in_r08": "承接 09-02 通用話語底盤與 C02-01 語音基礎，單向設計避免與 C02 形成先備循環。"
+    },
+    {
+      "id": "C08",
+      "name_zh": "華人社會文化、台灣語境與跨文化中介",
+      "name_en": "Sinophone Culture, Taiwan Context & Intercultural Mediation",
+      "domain_l1_id": "L1-02",
+      "domain_l1_zh": "語言學、二語習得與語言教學專業",
+      "domain_l1_en": "Linguistics, SLA & Language Teaching Specialization",
+      "track_layer": "Layer-2B-Mandarin-Specific",
+      "in_english_track": false,
+      "in_mandarin_track": true,
+      "mandarin_references_shared_framework": false,
+      "source_batch": "R07+R08",
+      "primary_competencies_provisional": [
+        "D13"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-C08-A"
+      ],
+      "course_ids": [
+        "OEW-C08-01",
+        "OEW-C08-02"
+      ],
+      "active_course_count": 2,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "聚焦台灣多語語境、跨地區華語變體與日常禮貌語用（C08-01），以及跨文化中介任務與反刻板印象五項審查（C08-02）；原 C08.6（中華文化專題教學）標記 RESEARCH。",
+      "key_revisions_in_r08": "保留 R07 去單一國族本質化與防刻板印象之學術定位，並誠實將缺實證支撐之 C08.6 留待研究。"
+    },
+    {
+      "id": "C09",
+      "name_zh": "台灣華語教材評估、改編與課程設計",
+      "name_en": "Taiwan TCSL Materials Evaluation, Adaptation & Design",
+      "domain_l1_id": "L1-03",
+      "domain_l1_zh": "課程、教學、教材與評量設計",
+      "domain_l1_en": "Curriculum, Instruction, Materials & Assessment Design",
+      "track_layer": "Layer-2B-Mandarin-Specific",
+      "in_english_track": false,
+      "in_mandarin_track": true,
+      "mandarin_references_shared_framework": false,
+      "source_batch": "R07+R08",
+      "primary_competencies_provisional": [
+        "D09",
+        "D05"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-C09-A"
+      ],
+      "course_ids": [
+        "OEW-C09-01",
+        "OEW-C09-02",
+        "OEW-C09-03"
+      ],
+      "active_course_count": 3,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "承接 13 通用教材框架與 MOD-C01 逆向設計，專精台灣主流華語教材評估與著作權紅線（C09-01）、教材授權微快查（C09-02）及 TBCL 2026 分級改編單元設計（C09-03）；C09.6 標記 RESEARCH。",
+      "key_revisions_in_r08": "強制 C09-01/03 全面更新對齊 TBCL 2026 修訂版與 20-02 台灣著作權§46排除規則。"
+    },
+    {
+      "id": "C10",
+      "name_zh": "TBCL 基準、TOCFL 測驗與課室評量",
+      "name_en": "TBCL Standards, TOCFL Assessment & Classroom Evaluation",
+      "domain_l1_id": "L1-03",
+      "domain_l1_zh": "課程、教學、教材與評量設計",
+      "domain_l1_en": "Curriculum, Instruction, Materials & Assessment Design",
+      "track_layer": "Layer-2B-Mandarin-Specific",
+      "in_english_track": false,
+      "in_mandarin_track": true,
+      "mandarin_references_shared_framework": false,
+      "source_batch": "R07+R08",
+      "primary_competencies_provisional": [
+        "D10"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-C10-A"
+      ],
+      "course_ids": [
+        "OEW-C10-01",
+        "OEW-C10-02"
+      ],
+      "active_course_count": 2,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "承接 14 評量底盤與 10-01/03 語言測驗構念，專精 TBCL 2026 三等七級、TOCFL 2.0（含準備級 CAT）／CCCC 判讀與不換算紅線（C10-01），及華語分班測驗與口寫雙評校準（C10-02）。",
+      "key_revisions_in_r08": "正式移除與 OEW-14-01 重複之 C10.5，完成 2027 TOCFL 採用 TBCL 2026 官方改制之一手複核。"
+    },
+    {
+      "id": "C11",
+      "name_zh": "數位華語、線上同步教學與 AI 工具應用",
+      "name_en": "Digital TCSL, Synchronous Online Teaching & AI",
+      "domain_l1_id": "L1-03",
+      "domain_l1_zh": "課程、教學、教材與評量設計",
+      "domain_l1_en": "Curriculum, Instruction, Materials & Assessment Design",
+      "track_layer": "Layer-2B-Mandarin-Specific",
+      "in_english_track": false,
+      "in_mandarin_track": true,
+      "mandarin_references_shared_framework": false,
+      "source_batch": "R07+R08",
+      "primary_competencies_provisional": [
+        "D14"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-C11-A"
+      ],
+      "course_ids": [
+        "OEW-C11-01",
+        "OEW-C11-02",
+        "OEW-C11-03"
+      ],
+      "active_course_count": 3,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "單向承接 15 數位 AI 決策與 C03 漢字輸入認知，涵蓋繁體輸入法與線上白板混成課室（C11-01）、GenAI 華語例句與台灣用法查核（C11-02）及無 AI 獨立口說與斷網備案（C11-03）。",
+      "key_revisions_in_r08": "打破與 C03 的雙向循環（單向 C03→C11），強化繁體／台灣詞彙與用語在地化查核。"
+    },
+    {
+      "id": "C12",
+      "name_zh": "多國籍、混齡與華裔／非華裔差異化教學",
+      "name_en": "Multinational, Multi-Age & Heritage/Non-Heritage Differentiation",
+      "domain_l1_id": "L1-04",
+      "domain_l1_zh": "班級經營、差異化與融合教育",
+      "domain_l1_en": "Classroom Management, Differentiation & Inclusive Education",
+      "track_layer": "Layer-2B-Mandarin-Specific",
+      "in_english_track": false,
+      "in_mandarin_track": true,
+      "mandarin_references_shared_framework": false,
+      "source_batch": "R07+R08",
+      "primary_competencies_provisional": [
+        "D12",
+        "D15"
+      ],
+      "fine_78_competency_codes": null,
+      "module_ids": [
+        "L3-C12-A",
+        "L3-C12-B"
+      ],
+      "course_ids": [
+        "OEW-C12-01",
+        "OEW-C12-02",
+        "OEW-C12-03"
+      ],
+      "active_course_count": 3,
+      "research_pending_ids": [],
+      "knowledge_system_summary": "承接 16 共同核心班經與 17 通用 UDL／SEND 底盤，專精華裔口強識弱六維診斷（C12-01）、混齡多語分層與跨文化班經（C12-02），及華語實務整合專題答辯（C12-03）。",
+      "key_revisions_in_r08": "解決 R07-D08 華語班經孤立缺口（對接已升格為共同核心之 16），並以 C12-03 與 18-04 統一全院整合專題雙評督導標準。"
+    }
+  ]
+}

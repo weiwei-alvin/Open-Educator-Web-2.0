@@ -1,0 +1,79 @@
+﻿ResolutionID,Category,SourceBatch,SourceCourseID,OriginalRefField,OriginalTBDOrConflictText,ResolvedTargetIDs,EdgeType,CycleRiskCheck,ResolutionRationale,TrackApplicability
+CBR-ARCH-01,架構裁決,R01/R05/R07,16 / C12,TrackMode,SPEC §4.1 規劃華語軌由 C12 承接 16+17，但 R07-D08 發現 16 班級經營在華語軌無直接對應科,16 升格為雙軌完全共用（共同核心 11→12 科）；C12 繼承 16 並專攻多國籍／混齡／HL差異化,Architectural-Decision,No-Cycle,消除華語軌班級經營結構缺口且避免在 C12 重複開課；全院維持 33 個 L2 學科（英文軌 21 科視圖、華語軌 24 科＝12 共同＋12 華語專精）。,Both
+CBR-ARCH-02,架構裁決,R03/R07,09 / C07,Boundary,09 混合英語自身能力與通用課室話語；C07 需共用話語框架同時強化華語口語示範,09-01=英語能力門檻（EN）；09-02/03/04=通用課室話語底盤（Shared-Framework）；C07-01=華語口語示範與TBCL控詞（ZH）；C07-02/03=華語應用演練,Architectural-Decision,No-Cycle,嚴格區分「教師自身語言能力」與「通用課室話語技巧」，杜絕雙軌重工並符合強制補正 #4。,Both
+CBR-ARCH-03,架構裁決,R04/Repo,11 / M0-M8,Existing-Course-Alignment,既有 repo 已開發 COURSE-11-BD（M0–M8，24h）及 teaching-present-perfect（MOD-C01），與 R04-11-C01 重疊,COURSE-11-BD (M0–M8) 保留為 11 科已開發試行草稿；R04-11-C01 併入其修訂建議（補多元模式與華語雙軌例）；保留 R04-11-C02/C03 獨立成課,Architectural-Decision,No-Cycle,直接核實 repo 實作原檔（R08-S024），區分「已開發試行草稿」與「新提案」，保留 11.2 MOD-C01（24/28、32%、9/28 數據不動）。,Both
+CBR-ARCH-04,架構裁決,R04/R05/R07,13-C03 / 15-C04 / 20-C02 / C09-02,Overlap,四門台灣法規與資料治理微學習高度重疊（個資法、兒少法、著作權§46）,R05-20-C01/C02 為全院唯一法規底線硬閘門；R04-13-C03 聚焦 CC 開放授權操作；R04-15-C04 整併進 R05-20-C02 並於 15-C03 檢核；R07-C09-02 專攻華語僑委會／國教院授權快查,Architectural-Decision,No-Cycle,避免學員重複閱讀相同法條，同時確保實習、行動研究與 AI 教學均有單一合規閘門。,Both
+CBR-ARCH-05,架構裁決,R01/R02-R07,IGTP / 18,Pedagogy-And-Verification,R01 原稿強制每課 IGTP 四機制；各批督導課共 29 門但驗收標準不一,IGTP 改為依課程目的選用框架；由 18 科建立全院四階證據統一驗收協議（知識／模擬／真實課堂含非錄影替代／受督導實作）,Architectural-Decision,No-Cycle,遵守 R01-Reviewed 與強制補正 #2、#4，避免將模擬表現或微學習等同真實課堂遷移。,Both
+CBR-ARCH-06,防循環裁決,R04/R03,R04-14-C02/C03 <-> R03-L4-10-01,Bidirectional-Prereq,R04-14-C02/C03 建議先備 10，而 R03-L4-10-01 建議先備 14，形成雙向依賴風險,強制單向分層：14（通用學習證據與形成性評量）為上游 → 10（英語測驗與評量）與 C10（TBCL/TOCFL）為下游；移除 14 對 10 之反向先備,Cycle-Break,Prevented-Cycle (14 <-> 10),符合「通用理論（14）→ 語言專精應用（10/C10）」分層原則，確保全院圖無環。,Both
+CBR-ARCH-07,防循環裁決,R06/R07,R06-C02-02 <-> R07-C07-01,Bidirectional-Prereq,R06-C02-02 建議先備 C07，而 R07-C07-01 建議先備 C02，形成雙向依賴風險,強制單向分層：C02（華語語音聲調正音）為上游 → C07（華語課室語言與口語示範）為下游；移除 C02-02 對 C07 之反向先備,Cycle-Break,Prevented-Cycle (C02 <-> C07),教師須先掌握語音聲調與台灣語音特徵（C02），再進階課室口語示範與動態控詞（C07）。,Mandarin
+CBR-ARCH-08,防循環裁決,R06/R07,R06-C03-02/03 <-> R07-C11-01,Bidirectional-Prereq,R06-C03-02/03 建議先備 C11，而 R07-C11-01 建議先備 C03，形成雙向依賴風險,強制單向分層：C03-01/02（漢字結構與認寫分流）為上游 → C11-01（數位輸入與同步白板）為下游；C03-03（輸入法工作坊）與 C11-01 設為互補／C03-03 聚焦認知錯字診斷並於 C11-01 之前或併修，不設反向硬先備,Cycle-Break,Prevented-Cycle (C03 <-> C11),漢字認知結構應先於數位排版工具，消除跨批循環依賴。,Mandarin
+CBR-01,跨批先備解析,R03,R03-L4-05-04,Corequisites,[待接 R04-13 教材評估與開放授權基礎],R04-13-C03,corequisite,No-Cycle,DDL 語料庫改編學習單須同步遵守著作權與 CC 授權邊界。,English
+CBR-02,跨批先備解析,R03,R03-L4-06-03,RecommendedPrereqs,[待接 R02-03 學習科學：工作記憶與提取練習基礎],R02-03-C01|R02-03-C02,recommended,No-Cycle,程序化與提取困難診斷建立於工作記憶與提取練習原理之上。,Both
+CBR-03,跨批先備解析,R03,R03-L4-06-04,RecommendedPrereqs,[待接 R02-02 教育心理：動機與情緒焦慮基礎],R02-02-C02,recommended,No-Cycle,外語焦慮與學習者個體差異銜接 SDT/CVT 情緒安全基礎。,Both
+CBR-04,跨批先備解析,R03,R03-L4-06-04,NextRecommended,[待接 R05-17 差異化與融合教育],R05-17-C01,next_recommended,No-Cycle,個體差異延伸至課室分層任務設計。,Both
+CBR-05,跨批先備解析,R03,R03-L4-07-03,NextRecommended,[待接 R07-C12 多國籍混齡與華裔差異化],R07-C12-01|R07-C12-02,next_recommended,No-Cycle,跨語言實踐（Translanguaging）直接支援華語多國籍與 HL 班級。,Both
+CBR-06,跨批先備解析,R03,R03-L4-07-04,RecommendedPrereqs,[待接 R04-12 教學設計：單堂節奏與時間控管],R04-12-C01,recommended,No-Cycle,補教 50 分鐘折衷教案須建基於單課任務分析與時間配比。,Both
+CBR-07,跨批先備解析,R03,R03-L4-07-04,NextRecommended,[待接 R05-18 教學實習與反思實踐],R05-18-C02|R05-18-C03,next_recommended,No-Cycle,折衷工作坊微試教銜接實習督導協議。,Both
+CBR-08,跨批先備解析,R03,R03-L4-08-02,RecommendedPrereqs,[待接 R02-03 學習科學：間隔效應與提取練習],R02-03-C02,recommended,No-Cycle,英語詞彙與語塊複習設計應遵守字詞表交錯負效應邊界與間隔原則。,English
+CBR-09,跨批先備解析,R03,R03-L4-08-07,RecommendedPrereqs,[待接 R04-15 數位教育與 AI 幻覺查核],R04-15-C03,recommended,No-Cycle,英語寫作書面回饋（WCF）與 LLM 批改審查需先備 AI 幻覺查核。,English
+CBR-10,跨批先備解析,R03,R03-L4-08-08,RecommendedPrereqs,[待接 R04-11 課程設計逆向大綱],COURSE-11-BD,recommended,No-Cycle,ESP／應試整合課程規劃銜接逆向設計基礎。,English
+CBR-11,跨批先備解析,R03,R03-L4-08-08,NextRecommended,[待接 R05-18 教學實習與反思實踐],R05-18-C03|R05-18-C04,next_recommended,No-Cycle,英語專精總結實作銜接真實課堂實習。,English
+CBR-12,跨批先備解析,R03,R03-L4-09-04,NextRecommended,[待接 R05-18 教學實習與反思實踐]|[待接 R07-C07 華語課室語言示範],R05-18-C01|R07-C07-03,next_recommended,No-Cycle,SETT 話語分析可直接接軌觀課議課或華語軌話輪診斷。,Both
+CBR-13,跨批先備解析,R03,R03-L4-10-01,RecommendedPrereqs,[待接 R04-14 教育評量：通用形成性評量與證據循環],R04-14-C01|R04-14-C03,recommended,No-Cycle,確認 14→10 單向分層，避免重複講解形成性評量與效度基礎。,Both
+CBR-14,跨批先備解析,R03,R03-L4-10-02,NextRecommended,[待接 R07-C10 TBCL/TOCFL 評量],R07-C10-02,next_recommended,No-Cycle,通用命題藍圖延伸至華語 TOCFL 與分班命題。,Both
+CBR-15,跨批先備解析,R03,R03-L4-10-03,NextRecommended,[待接 R07-C10 TBCL/TOCFL 評量],R07-C10-02,next_recommended,No-Cycle,口說／寫作規準與雙評校準延伸至華語評量。,Both
+CBR-16,跨批先備解析,R03,R03-L4-10-04,RecommendedPrereqs,[待接 R05-20 補教法規與廣告倫理紅線],R05-20-C03,recommended,No-Cycle,檢定對標分數判讀與家長溝通須防範誇大保證高分違規廣告。,English
+CBR-17,跨批先備解析,R03,R03-L4-10-04,NextRecommended,[待接 R04-11 課程設計逆向大綱],R04-11-C03,next_recommended,No-Cycle,外部測驗結果回饋至宏觀課程地圖修訂。,English
+CBR-18,跨批先備解析,R04,COURSE-11-BD (R04-11-C01),RecommendedPrereqs,待接（03 學習科學：工作記憶與認知負荷）,R02-03-C01,recommended,No-Cycle,逆向設計活動序列與鷹架規劃受益於認知負荷原理。,Both
+CBR-19,跨批先備解析,R04,R04-11-C03,RecommendedPrereqs,待接（19 教育研究方法：簡易證據判讀）,R05-19-C01,recommended,No-Cycle,CIPP 課程歷程評鑑需具備基礎研究證據判讀素養。,Both
+CBR-20,跨批先備解析,R04,R04-12-C01,RecommendedPrereqs,待接（03 學習科學：記憶與提取練習）,R02-03-C01|R02-03-C02,recommended,No-Cycle,單堂任務分析與教學序列對接認知負荷與提取原則。,Both
+CBR-21,跨批先備解析,R04,R04-12-C02,RecommendedPrereqs,待接（09/C07 教師課室語言）,R03-L4-09-02|R07-C07-01,recommended,No-Cycle,示範與放聲思考需清晰課室指令與語速控管（依軌擇一）。,Both
+CBR-22,跨批先備解析,R04,R04-12-C03,RecommendedPrereqs,待接（18 教學實習與反思實踐：錄影反思協議）,R05-18-C01,recommended,No-Cycle,權變鷹架微演練使用全院統一觀課與反思協議（移除 18-C01 對 12-C03 的反向路徑以保無環）。,Both
+CBR-23,跨批先備解析,R04,R04-12-C04,RecommendedPrereqs,待接（17 差異化與融合教育：UDL 與混齡原則）,R05-17-C01,recommended,No-Cycle,課中即時適應性調適（SRR）銜接差異化任務設計（註：17-C01 依賴 12-C01 而非 12-C04，無循環）。,Both
+CBR-24,跨批先備解析,R04,R04-13-C02,RecommendedPrereqs,待接（05/C01 語言結構基礎）,R03-L4-05-02|R08-ADD-C01-01,recommended,No-Cycle,文本分級與句法難度評估須具目標語結構基礎（英／華擇一）。,Both
+CBR-25,跨批先備解析,R04,R04-13-C04,RecommendedPrereqs,待接（17 差異化與融合教育：UDL 與 SEND 基礎）,R05-17-C01|R05-17-C02,recommended,No-Cycle,WCAG 2.2 × UDL 3.0 無障礙教材對接通用差異化與 SEND 原則。,Both
+CBR-26,跨批先備解析,R04,R04-14-C01,RecommendedPrereqs,待接（03 學習科學：提取練習與回饋機制）,R02-03-C02,recommended,No-Cycle,低利害形成性評量與回饋建立於提取練習實證邊界之上。,Both
+CBR-27,跨批先備解析,R04,R04-14-C03,RecommendedPrereqs,待接（19 教育研究方法：證據判讀）,R05-19-C01,recommended,No-Cycle,評量取樣充分性與效度論證銜接證據判讀基礎（已移除對 10 之反向先備）。,Both
+CBR-28,跨批先備解析,R04,R04-15-C02,RecommendedPrereqs,待接（16 班級經營與課室互動：線上冷場與分心管理）,R05-16-C03,recommended,No-Cycle,混成／同步環境設計銜接線上互動節奏管理（R05-16-C03 僅建議先備 15-C01 而非 15-C02，確保無環！）。,Both
+CBR-29,跨批先備解析,R04,R04-15-C03,RecommendedPrereqs,待接（04 教育哲學與倫理：AI 倫理兩難）,R02-04-C02,recommended,No-Cycle,生成式 AI 教學應用與無 AI 遷移任務銜接 AI 倫理決策框架。,Both
+CBR-30,跨批先備解析,R04,R04-15-C03,RequiredPrereqs,R04-15-C04（資料治理閘門，與 20-C02 整併）,R05-20-C02,required,No-Cycle,統一以 R05-20-C02 為全院資料治理、兒少個資與 AI 上傳安全硬先備。,Both
+CBR-31,跨批先備解析,R04,R04-15-C04,Corequisites,待接（20 教育政策、法規與學生權益：兒少與性平規範）,R05-20-C01|R05-20-C02（整併吸收）,merged_into,No-Cycle,避免與 20-C02 重複開課，將 R04-15-C04 核心 AI 隱私檢核表納入 R05-20-C02 並於 15-C03 驗證。,Both
+CBR-32,跨批先備解析,R05,R05-16-C01,RecommendedPrereqs,[待接-R02: 02 動機與學習焦慮]|[待接-R03: 09 ICQ/CCQ精簡指令],R02-02-C02|R03-L4-09-02,recommended,No-Cycle,實體班級心理安全與公平參與銜接動機情緒安全與清晰指令。,Both
+CBR-33,跨批先備解析,R05,R05-16-C02,RecommendedPrereqs,[待接-R02: 02 情緒調節與動機],R02-02-C02,recommended,No-Cycle,低衝突行為降溫建立於活動情緒控制-價值認知之上。,Both
+CBR-34,跨批先備解析,R05,R05-16-C03,RecommendedPrereqs,[待接-R04: 15 同步數位平台基礎操作],R04-15-C01,recommended,No-Cycle,鎖定建議先備為 15-C01（數位決策基礎）而非 15-C02，避免與 CBR-28 產生循環。,Both
+CBR-35,跨批先備解析,R05,R05-17-C01,RecommendedPrereqs,[待接-R04: 12 單堂教學設計]|[待接-R02: 03 認知負荷與學習風格迷思],R04-12-C01|R02-03-C01|R02-03-C03,recommended,No-Cycle,區分「任務障礙 vs 能力差異」須先破除學習風格迷思並具單堂設計能力（僅依賴 12-C01，與 12-C04 無環）。,Both
+CBR-36,跨批先備解析,R05,R05-17-C03,RecommendedPrereqs,[待接-R03: 06 SLA輸入與遷移],R03-L4-06-01|R03-L4-07-03,recommended,No-Cycle,跨語言鷹架實作銜接 SLA 跨語影響與 Translanguaging 邊界。,Both
+CBR-37,跨批先備解析,R05,R05-18-C01,RecommendedPrereqs,[待接-R04: 12 教學設計],R04-12-C01,recommended,No-Cycle,結構化觀課須能辨識單課目標與活動對齊（僅依賴 12-C01，不依賴 12-C03，避免循環）。,Both
+CBR-38,跨批先備解析,R05,R05-18-C02,RecommendedPrereqs,[待接-R03: 09 ICQ/CCQ],R03-L4-09-02,recommended,No-Cycle,微型試教檢核以清晰指令為基本門檻。,Both
+CBR-39,跨批先備解析,R05,R05-18-C03,RecommendedPrereqs,[待接-R04: 12 教學設計],R04-12-C01|R04-12-C03,recommended,No-Cycle,真實課堂受督導實習建立於單課設計與權變鷹架之上。,Both
+CBR-40,跨批先備解析,R05,R05-19-C02,RecommendedPrereqs,[待接-R04: 14 形成性評量證據],R04-14-C01,recommended,No-Cycle,課堂行動探究證據蒐集與日常形成性評量工具高度相通。,Both
+CBR-41,跨批先備解析,R06,R06-C01-01,RecommendedPrereqs,[待接-R03: 06 SLA基礎概念],R03-L4-06-01,recommended,No-Cycle,漢語基礎補修與 SLA 中介語概念互補。,Mandarin
+CBR-42,跨批先備解析,R06,R06-C01-02,RecommendedPrereqs,[待接-R04: 13 教材資源與著作權基礎],R05-20-C02|R04-13-C03,recommended,No-Cycle,語料庫例句選用與改寫須遵守著作權與開放授權規則。,Mandarin
+CBR-43,跨批先備解析,R06,R06-C01-03,RecommendedPrereqs,[待接-R03: 06 第二語言習得（CLI與中介語）],R03-L4-06-01,recommended,No-Cycle,反國籍刻板偏誤診斷直接承接 06 共同核心 CLI 理論。,Mandarin
+CBR-44,跨批先備解析,R06,R06-C02-03,RecommendedPrereqs,[待接-R03: 06 SLA]｜[待接-R03: 09/R07: C07],R03-L4-06-02,recommended,No-Cycle,保留 06-02 互動回饋為建議先備；依 CBR-ARCH-07 移除對 C07 之反向先備以防止循環。,Mandarin
+CBR-45,跨批先備解析,R06,R06-C03-01,RecommendedPrereqs,[待接-R02: 03 學習科學（工作記憶/組塊）],R02-03-C01,recommended,No-Cycle,漢字部件組塊教學承接工作記憶與認知負荷理論。,Mandarin
+CBR-46,跨批先備解析,R06,R06-C04-01,RecommendedPrereqs,[待接-R03: 06 SLA]｜[待接-R03: 07 教學法（Focus on Form）],R03-L4-06-02|R03-L4-07-02,recommended,No-Cycle,華語教學語法三維轉化承接通用 SLA 與 FonF 原則。,Mandarin
+CBR-47,跨批先備解析,R06,R06-C04-02,RecommendedPrereqs,[待接-R03: 06 SLA]｜[待接-R04: 14 形成性回饋],R03-L4-06-01|R03-L4-06-03|R04-14-C01,recommended,No-Cycle,「了」字句教學全閉環承接四階診斷與形成性回饋循環。,Mandarin
+CBR-48,跨批先備解析,R06,R06-C04-03,RecommendedPrereqs,[待接-R03: 09/R07: C07 課室語言回饋],R03-L4-09-03|R07-C07-02,recommended,No-Cycle,即時語法矯正回饋工作坊可承接通用 CCQ 或華語課室糾錯演練（C07-02 不反向依賴 C04-03，無環）。,Mandarin
+CBR-49,跨批先備解析,R06,R06-C05-01,Corequisites,[待接-R07: C09 台灣華語教材評估改編],R07-C09-01,corequisite,No-Cycle,TBCL 2026 分級控詞與教材評估適合併修互參。,Mandarin
+CBR-50,跨批先備解析,R06,R06-C05-02,Corequisites,[待接-R03: 06 SLA],R03-L4-06-01,recommended,No-Cycle,漢語構詞與近義詞辨析參考跨語詞彙遷移概念。,Mandarin
+CBR-51,跨批先備解析,R06,R06-C05-03,RecommendedPrereqs,[待接-R02: 03 學習科學（間隔/提取）],R02-03-C02,recommended,No-Cycle,詞彙間隔主動提取排程直接承接 03 學習科學實證邊界。,Mandarin
+CBR-52,跨批先備解析,R06,R06-C06-01,RecommendedPrereqs,[待接-R03: 07 教學法]｜[待接-R04: 14 形成性證據],R03-L4-07-01|R04-14-C01,recommended,No-Cycle,聽說分離診斷承接溝通任務與形成性證據蒐集。,Mandarin
+CBR-53,跨批先備解析,R06,R06-C06-02,RecommendedPrereqs,[待接-R03: 06 SLA]｜[待接-R07: C09 教材改編],R03-L4-06-02,recommended,No-Cycle,保留 06-02 為建議先備；C09-03 應在 C06-02 之後或併修，不設反向先備。,Mandarin
+CBR-54,跨批先備解析,R06,R06-C06-03,RecommendedPrereqs,[待接-R04: 14 形成性回饋]｜[待接-R07: C10 TOCFL評量],R04-14-C01|R04-14-C02,recommended,No-Cycle,寫作回饋與規準承接 14 形成性回饋與規準設計；C10-02 為後續推薦。,Mandarin
+CBR-55,跨批先備解析,R06,R06-C06-04,RecommendedPrereqs,[待接-R04: 12 教學設計]｜[待接-R05: 18 實習督導協議]｜[待接-R05: 20 錄影個資同意],R05-20-C02(required)|R04-12-C01|R05-18-C01,required+recommended,No-Cycle,整合專題涉及真實課堂錄影與學生證據，將 R05-20-C02 升格為安全硬先備，並納 R08-ADD-C06-01（華語口說）為硬先備之一。,Mandarin
+CBR-56,跨批先備解析,R07,R07-C07-01,HardPrerequisites+Recommended,09 通用課室話語框架（TBD-R03）；C02 語音、C05 TBCL（TBD-R06）,R03-L4-09-02(recommended)|R06-C02-01|R06-C05-01,recommended,No-Cycle,C07-01 聚焦台灣標準口語示範與動態控詞，建議先修 C02-01 與 C05-01；通用 ICQ 則由 C07-02 銜接 09-02。,Mandarin
+CBR-57,跨批先備解析,R07,R07-C07-02,RecommendedPrereqs,06 SLA互動與回饋（TBD-R03）；09 ICQ/CCQ通用框架（TBD-R03）,R03-L4-06-02|R03-L4-09-02|R03-L4-09-03,recommended,No-Cycle,華語指令與即時糾錯直接承接 06 回饋與 09 ICQ/CCQ 框架。,Mandarin
+CBR-58,跨批先備解析,R07,R07-C07-03,RecommendedPrereqs,18 錄影反思協議（TBD-R05）,R05-18-C01|R03-L4-09-04,recommended,No-Cycle,SETT 話輪診斷承接全院觀課協議與 09-04 SETT 概念。,Mandarin
+CBR-59,跨批先備解析,R07,R07-C08-01,RecommendedPrereqs,C01 漢語語言學基礎（TBD-R06）,R08-ADD-C01-01|R06-C01-01,recommended,No-Cycle,台灣多語與華語變體辨識銜接漢語語言學基礎。,Mandarin
+CBR-60,跨批先備解析,R07,R07-C08-02,RecommendedPrereqs,17 文化回應原則（TBD-R05）,R05-17-C03,recommended,No-Cycle,跨文化中介與反刻板審查銜接多元文化課室原則。,Mandarin
+CBR-61,跨批先備解析,R07,R07-C09-01,RecommendedPrereqs,13 通用教材評估與CC授權框架（TBD-R04）,R04-13-C01|R05-20-C02,recommended,No-Cycle,台灣市售華語教材評估承接 13-C01 通用評估框架與 20-C02 著作權紅線。,Mandarin
+CBR-62,跨批先備解析,R07,R07-C09-03,HardPrerequisites+Recommended,11 逆向設計基礎（TBD-R04）；13 教材改編流程（TBD-R04）；12 單堂鷹架；C05 詞彙辨析,COURSE-11-BD(required)|R04-13-C01(required)|R06-C05-01(required)|R04-12-C01(rec)|R06-C05-02(rec),required+recommended,No-Cycle,落實 R04→R07 防重工契約：C09-03 必須硬依賴 11 逆向設計、13 教材改編與 C05-01 TBCL 2026，專注華語教材改編與無障礙轉化。,Mandarin
+CBR-63,跨批先備解析,R07,R07-C10-01,RecommendedPrereqs,10 語言測驗信效度概念（TBD-R03）,R03-L4-10-01,recommended,No-Cycle,TBCL/TOCFL 判讀承接 10-01 效度論證與公平倫理。,Mandarin
+CBR-64,跨批先備解析,R07,R07-C10-02,RecommendedPrereqs,10 語言評量信效度（TBD-R03）；14 形成性回饋循環（TBD-R04）,R03-L4-10-01|R03-L4-10-03|R04-14-C01,recommended,No-Cycle,華語分班與雙評校準承接 14 形成性循環與 10 評分者校準原理。,Mandarin
+CBR-65,跨批先備解析,R07,R07-C11-01,HardPrerequisites+Recommended,15 通用數位教學與LMS基礎（TBD-R04）；C02 注音拼音、C03 漢字結構（TBD-R06）,R04-15-C01(required)|R06-C02-01(rec)|R06-C03-01(rec),required+recommended,No-Cycle,數位華語同步與輸入法硬依賴 15-C01 數位教學決策基礎，並以 C03-01 為上游避免循環。,Mandarin
+CBR-66,跨批先備解析,R07,R07-C11-02,HardPrerequisites,15 通用AI倫理與資料治理概念（TBD-R04）,R04-15-C03(required)|R05-20-C02(required),required,No-Cycle,華語 AI 例句查核與隱私紅線硬依賴 15-C03 通用 AI 查核與 20-C02 台灣個資兒少閘門。,Mandarin
+CBR-67,跨批先備解析,R07,R07-C11-03,RecommendedPrereqs,16 線上冷場與節奏管理（TBD-R05）,R05-16-C03,recommended,No-Cycle,無 AI 備案與線上華語突發狀況演練承接共同核心 16-C03 線上互動節奏。,Mandarin
+CBR-68,跨批先備解析,R07,R07-C12-01,RecommendedPrereqs,17 UDL與SEND非臨床界線（TBD-R05）；C03 漢字部件（TBD-R06）,R05-17-C01|R05-17-C02|R06-C03-01,recommended,No-Cycle,華裔口強識弱診斷與三元分流直接承接 17 通用 UDL/SEND 紅線與 C03 漢字認知。,Mandarin
+CBR-69,跨批先備解析,R07,R07-C12-02,RecommendedPrereqs,16 班級經營通用常規（TBD-R05）,R05-16-C01|R05-16-C03,recommended,No-Cycle,多國籍混齡華語班管理正式承接已升格為共同核心之 16 科。,Mandarin
+CBR-70,跨批先備解析,R07,R07-C12-03,HardPrerequisites+Corequisites,18 教學實習與反思協議、19 行動探究、20 兒少個資同意書（TBD-R05）,R05-20-C01(required)|R05-20-C02(required)|R05-18-C01(required)|R05-19-C01(rec)|R05-18-C03(coreq),required+corequisite,No-Cycle,華語實務整合專題統一納入全院 20-C01/C02 法規安全閘門與 18-C01 觀課協議。,Mandarin

@@ -1,0 +1,733 @@
+{
+  "schema_version": "OEW-R08-v1.0",
+  "generated_date": "2026-12-30",
+  "fine_78_competencies_table_status": "MISSING_NOT_ATTACHED",
+  "fine_78_codes_policy": "正式 78 項五級能力原表未附於輸入包及 repo（詳見 tickets/13-competency-mapping.md）；所有細碼一律保留 null，絕不編造、不宣稱已完成正式能力覆蓋或認證。",
+  "provisional_domains_status": "provisional",
+  "domains": [
+    {
+      "domain_id": "D01",
+      "status": "provisional",
+      "name_zh": "語言學知識",
+      "name_en": "Linguistics Knowledge",
+      "lead_disciplines": [
+        "05",
+        "C01"
+      ],
+      "fine_78_competency_codes": null,
+      "primary_course_ids": [
+        "OEW-05-01",
+        "OEW-05-02",
+        "OEW-05-03",
+        "OEW-05-04",
+        "OEW-05-05",
+        "OEW-05-06",
+        "OEW-C01-01",
+        "OEW-C01-02",
+        "OEW-C01-03",
+        "OEW-C01-04"
+      ],
+      "secondary_course_ids": [
+        "OEW-06-01",
+        "OEW-08-01",
+        "OEW-08-02",
+        "OEW-08-03",
+        "OEW-08-04",
+        "OEW-C02-01",
+        "OEW-C02-02",
+        "OEW-C03-01",
+        "OEW-C04-01",
+        "OEW-C05-02"
+      ],
+      "total_unique_courses_covered": 20,
+      "tier_4_supervised_course_ids": [
+        "OEW-08-01",
+        "OEW-C02-02"
+      ],
+      "knowledge_only_course_ids": [
+        "OEW-C01-01"
+      ]
+    },
+    {
+      "domain_id": "D02",
+      "status": "provisional",
+      "name_zh": "第二語言習得",
+      "name_en": "Second Language Acquisition",
+      "lead_disciplines": [
+        "06"
+      ],
+      "fine_78_competency_codes": null,
+      "primary_course_ids": [
+        "OEW-06-01",
+        "OEW-06-02",
+        "OEW-06-03",
+        "OEW-06-04"
+      ],
+      "secondary_course_ids": [
+        "OEW-07-02",
+        "OEW-08-03",
+        "OEW-C01-01",
+        "OEW-C01-04",
+        "OEW-C02-03",
+        "OEW-C04-02",
+        "OEW-C06-01"
+      ],
+      "total_unique_courses_covered": 11,
+      "tier_4_supervised_course_ids": [
+        "OEW-C02-03",
+        "OEW-C04-02",
+        "OEW-C06-01"
+      ],
+      "knowledge_only_course_ids": [
+        "OEW-C01-01"
+      ]
+    },
+    {
+      "domain_id": "D03",
+      "status": "provisional",
+      "name_zh": "教育心理與學習科學",
+      "name_en": "Educational Psychology & Learning Sciences",
+      "lead_disciplines": [
+        "02",
+        "03"
+      ],
+      "fine_78_competency_codes": null,
+      "primary_course_ids": [
+        "OEW-02-01",
+        "OEW-02-02",
+        "OEW-02-03",
+        "OEW-03-01",
+        "OEW-03-02",
+        "OEW-03-03",
+        "OEW-03-04"
+      ],
+      "secondary_course_ids": [
+        "OEW-06-04",
+        "OEW-08-02",
+        "OEW-08-05",
+        "OEW-12-02",
+        "OEW-12-03",
+        "OEW-13-02",
+        "OEW-14-01",
+        "OEW-16-01",
+        "OEW-16-02",
+        "OEW-17-01",
+        "OEW-C03-01",
+        "OEW-C03-02",
+        "OEW-C05-03",
+        "OEW-C06-03"
+      ],
+      "total_unique_courses_covered": 21,
+      "tier_4_supervised_course_ids": [
+        "OEW-12-03",
+        "OEW-14-01"
+      ],
+      "knowledge_only_course_ids": []
+    },
+    {
+      "domain_id": "D04",
+      "status": "provisional",
+      "name_zh": "教師語言能力",
+      "name_en": "Teacher Language Proficiency & Classroom Discourse",
+      "lead_disciplines": [
+        "09",
+        "C07"
+      ],
+      "fine_78_competency_codes": null,
+      "primary_course_ids": [
+        "OEW-09-01",
+        "OEW-09-02",
+        "OEW-09-03",
+        "OEW-09-04",
+        "OEW-C07-01",
+        "OEW-C07-02",
+        "OEW-C07-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-12-02",
+        "OEW-C02-02",
+        "OEW-C06-02"
+      ],
+      "total_unique_courses_covered": 10,
+      "tier_4_supervised_course_ids": [
+        "OEW-09-02",
+        "OEW-09-04",
+        "OEW-C02-02",
+        "OEW-C06-02",
+        "OEW-C07-01",
+        "OEW-C07-02",
+        "OEW-C07-03"
+      ],
+      "knowledge_only_course_ids": [
+        "OEW-09-01"
+      ]
+    },
+    {
+      "domain_id": "D05",
+      "status": "provisional",
+      "name_zh": "課程設計",
+      "name_en": "Curriculum Design",
+      "lead_disciplines": [
+        "11",
+        "C09"
+      ],
+      "fine_78_competency_codes": null,
+      "primary_course_ids": [
+        "MOD-C01",
+        "OEW-11-02",
+        "OEW-11-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-04-03",
+        "OEW-08-08",
+        "OEW-10-04",
+        "OEW-12-01",
+        "OEW-13-01",
+        "OEW-14-02",
+        "OEW-C05-01",
+        "OEW-C09-01",
+        "OEW-C09-03",
+        "OEW-C10-01",
+        "OEW-C10-02"
+      ],
+      "total_unique_courses_covered": 14,
+      "tier_4_supervised_course_ids": [
+        "OEW-08-08",
+        "OEW-C10-02"
+      ],
+      "knowledge_only_course_ids": []
+    },
+    {
+      "domain_id": "D06",
+      "status": "provisional",
+      "name_zh": "教學設計",
+      "name_en": "Instructional Design",
+      "lead_disciplines": [
+        "12"
+      ],
+      "fine_78_competency_codes": null,
+      "primary_course_ids": [
+        "OEW-12-01",
+        "OEW-12-02",
+        "OEW-12-03",
+        "OEW-12-04"
+      ],
+      "secondary_course_ids": [
+        "OEW-03-01",
+        "OEW-03-03",
+        "OEW-07-01",
+        "OEW-07-04",
+        "MOD-C01",
+        "OEW-11-02",
+        "OEW-14-01",
+        "OEW-15-01",
+        "OEW-15-02",
+        "OEW-17-01",
+        "OEW-18-02",
+        "OEW-18-03",
+        "OEW-C06-05",
+        "OEW-C09-03"
+      ],
+      "total_unique_courses_covered": 18,
+      "tier_4_supervised_course_ids": [
+        "OEW-07-04",
+        "OEW-12-03",
+        "OEW-12-04",
+        "OEW-14-01",
+        "OEW-15-02",
+        "OEW-18-03",
+        "OEW-C06-05"
+      ],
+      "knowledge_only_course_ids": []
+    },
+    {
+      "domain_id": "D07",
+      "status": "provisional",
+      "name_zh": "語言教學法",
+      "name_en": "Language Teaching Methodology",
+      "lead_disciplines": [
+        "07"
+      ],
+      "fine_78_competency_codes": null,
+      "primary_course_ids": [
+        "OEW-07-01",
+        "OEW-07-02",
+        "OEW-07-03",
+        "OEW-07-04"
+      ],
+      "secondary_course_ids": [
+        "OEW-06-02",
+        "OEW-08-06",
+        "OEW-09-03",
+        "OEW-17-03",
+        "OEW-C04-01",
+        "OEW-C04-02",
+        "OEW-C04-03",
+        "OEW-C05-02",
+        "OEW-C06-02",
+        "OEW-C07-02"
+      ],
+      "total_unique_courses_covered": 14,
+      "tier_4_supervised_course_ids": [
+        "OEW-07-04",
+        "OEW-08-06",
+        "OEW-C04-02",
+        "OEW-C04-03",
+        "OEW-C06-02",
+        "OEW-C07-02"
+      ],
+      "knowledge_only_course_ids": []
+    },
+    {
+      "domain_id": "D08",
+      "status": "provisional",
+      "name_zh": "語言技能教學",
+      "name_en": "Language Skills Teaching (PCK)",
+      "lead_disciplines": [
+        "08",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06"
+      ],
+      "fine_78_competency_codes": null,
+      "primary_course_ids": [
+        "OEW-08-01",
+        "OEW-08-02",
+        "OEW-08-03",
+        "OEW-08-04",
+        "OEW-08-05",
+        "OEW-08-06",
+        "OEW-08-07",
+        "OEW-08-08",
+        "OEW-C02-01",
+        "OEW-C02-02",
+        "OEW-C02-03",
+        "OEW-C03-01",
+        "OEW-C03-02",
+        "OEW-C03-03",
+        "OEW-C04-01",
+        "OEW-C04-02",
+        "OEW-C04-03",
+        "OEW-C05-01",
+        "OEW-C05-02",
+        "OEW-C05-03",
+        "OEW-C06-01",
+        "OEW-C06-02",
+        "OEW-C06-03",
+        "OEW-C06-04",
+        "OEW-C06-05"
+      ],
+      "secondary_course_ids": [
+        "OEW-05-01",
+        "OEW-05-02",
+        "OEW-05-03",
+        "OEW-05-04",
+        "OEW-06-02",
+        "OEW-07-02",
+        "OEW-08-09",
+        "OEW-10-02",
+        "OEW-10-03",
+        "OEW-13-02",
+        "OEW-C01-02",
+        "OEW-C07-01",
+        "OEW-C08-01",
+        "OEW-C10-02",
+        "OEW-C11-01",
+        "OEW-C11-03",
+        "OEW-C12-01",
+        "OEW-C12-03"
+      ],
+      "total_unique_courses_covered": 43,
+      "tier_4_supervised_course_ids": [
+        "OEW-08-01",
+        "OEW-08-06",
+        "OEW-08-08",
+        "OEW-10-03",
+        "OEW-C02-02",
+        "OEW-C02-03",
+        "OEW-C04-02",
+        "OEW-C04-03",
+        "OEW-C06-01",
+        "OEW-C06-02",
+        "OEW-C06-05",
+        "OEW-C07-01",
+        "OEW-C10-02",
+        "OEW-C11-01",
+        "OEW-C11-03",
+        "OEW-C12-03"
+      ],
+      "knowledge_only_course_ids": []
+    },
+    {
+      "domain_id": "D09",
+      "status": "provisional",
+      "name_zh": "教材設計與資源運用",
+      "name_en": "Materials Design & Resource Use",
+      "lead_disciplines": [
+        "13",
+        "C09"
+      ],
+      "fine_78_competency_codes": null,
+      "primary_course_ids": [
+        "OEW-13-01",
+        "OEW-13-02",
+        "OEW-13-03",
+        "OEW-13-04",
+        "OEW-C09-01",
+        "OEW-C09-02",
+        "OEW-C09-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-05-06",
+        "OEW-15-01",
+        "OEW-20-02",
+        "OEW-C01-03",
+        "OEW-C03-02",
+        "OEW-C05-01",
+        "OEW-C06-03",
+        "OEW-C08-02",
+        "OEW-C11-02"
+      ],
+      "total_unique_courses_covered": 16,
+      "tier_4_supervised_course_ids": [],
+      "knowledge_only_course_ids": [
+        "OEW-13-03",
+        "OEW-C09-02"
+      ]
+    },
+    {
+      "domain_id": "D10",
+      "status": "provisional",
+      "name_zh": "評量與回饋",
+      "name_en": "Assessment & Feedback",
+      "lead_disciplines": [
+        "14",
+        "10",
+        "C10"
+      ],
+      "fine_78_competency_codes": null,
+      "primary_course_ids": [
+        "OEW-10-01",
+        "OEW-10-02",
+        "OEW-10-03",
+        "OEW-10-04",
+        "OEW-14-01",
+        "OEW-14-02",
+        "OEW-14-03",
+        "OEW-C10-01",
+        "OEW-C10-02"
+      ],
+      "secondary_course_ids": [
+        "OEW-03-02",
+        "OEW-06-03",
+        "OEW-08-07",
+        "OEW-08-08",
+        "OEW-09-03",
+        "MOD-C01",
+        "OEW-11-03",
+        "OEW-12-04",
+        "OEW-15-03",
+        "OEW-18-01",
+        "OEW-18-03",
+        "OEW-18-04",
+        "OEW-19-01",
+        "OEW-19-02",
+        "OEW-19-03",
+        "OEW-19-04",
+        "OEW-C02-03",
+        "OEW-C04-03",
+        "OEW-C06-01",
+        "OEW-C06-04",
+        "OEW-C06-05",
+        "OEW-C12-03"
+      ],
+      "total_unique_courses_covered": 31,
+      "tier_4_supervised_course_ids": [
+        "OEW-08-08",
+        "OEW-10-03",
+        "OEW-12-04",
+        "OEW-14-01",
+        "OEW-14-03",
+        "OEW-18-03",
+        "OEW-18-04",
+        "OEW-C02-03",
+        "OEW-C04-03",
+        "OEW-C06-01",
+        "OEW-C06-05",
+        "OEW-C10-02",
+        "OEW-C12-03"
+      ],
+      "knowledge_only_course_ids": []
+    },
+    {
+      "domain_id": "D11",
+      "status": "provisional",
+      "name_zh": "課堂管理",
+      "name_en": "Classroom Management",
+      "lead_disciplines": [
+        "16"
+      ],
+      "fine_78_competency_codes": null,
+      "primary_course_ids": [
+        "OEW-16-01",
+        "OEW-16-02",
+        "OEW-16-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-01-03",
+        "OEW-02-02",
+        "OEW-07-04",
+        "OEW-09-02",
+        "OEW-15-02",
+        "OEW-18-01",
+        "OEW-18-03",
+        "OEW-21-01",
+        "OEW-21-03",
+        "OEW-C07-02",
+        "OEW-C07-03",
+        "OEW-C11-01",
+        "OEW-C11-03",
+        "OEW-C12-02"
+      ],
+      "total_unique_courses_covered": 17,
+      "tier_4_supervised_course_ids": [
+        "OEW-07-04",
+        "OEW-09-02",
+        "OEW-15-02",
+        "OEW-18-03",
+        "OEW-C07-02",
+        "OEW-C07-03",
+        "OEW-C11-01",
+        "OEW-C11-03",
+        "OEW-C12-02"
+      ],
+      "knowledge_only_course_ids": [
+        "OEW-01-03"
+      ]
+    },
+    {
+      "domain_id": "D12",
+      "status": "provisional",
+      "name_zh": "差異化與融合教育",
+      "name_en": "Differentiation & Inclusive Education",
+      "lead_disciplines": [
+        "17",
+        "C12"
+      ],
+      "fine_78_competency_codes": null,
+      "primary_course_ids": [
+        "OEW-17-01",
+        "OEW-17-02",
+        "OEW-17-03",
+        "OEW-C12-01",
+        "OEW-C12-02",
+        "OEW-C12-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-01-01",
+        "OEW-02-01",
+        "OEW-02-03",
+        "OEW-04-01",
+        "OEW-06-04",
+        "OEW-12-04",
+        "OEW-13-04",
+        "OEW-20-01",
+        "OEW-C08-02"
+      ],
+      "total_unique_courses_covered": 15,
+      "tier_4_supervised_course_ids": [
+        "OEW-12-04",
+        "OEW-C12-02",
+        "OEW-C12-03"
+      ],
+      "knowledge_only_course_ids": [
+        "OEW-20-01"
+      ]
+    },
+    {
+      "domain_id": "D13",
+      "status": "provisional",
+      "name_zh": "跨文化與多語教育",
+      "name_en": "Intercultural & Multilingual Education",
+      "lead_disciplines": [
+        "C08",
+        "08",
+        "17"
+      ],
+      "fine_78_competency_codes": null,
+      "primary_course_ids": [
+        "OEW-08-09",
+        "OEW-C08-01",
+        "OEW-C08-02"
+      ],
+      "secondary_course_ids": [
+        "OEW-01-01",
+        "OEW-01-02",
+        "OEW-03-04",
+        "OEW-05-04",
+        "OEW-05-05",
+        "OEW-07-03",
+        "OEW-13-01",
+        "OEW-17-03",
+        "OEW-21-01",
+        "OEW-21-02",
+        "OEW-C01-04",
+        "OEW-C12-01",
+        "OEW-C12-02"
+      ],
+      "total_unique_courses_covered": 16,
+      "tier_4_supervised_course_ids": [
+        "OEW-C12-02"
+      ],
+      "knowledge_only_course_ids": []
+    },
+    {
+      "domain_id": "D14",
+      "status": "provisional",
+      "name_zh": "數位科技與 AI 教學",
+      "name_en": "Digital Technology & AI in Teaching",
+      "lead_disciplines": [
+        "15",
+        "C11"
+      ],
+      "fine_78_competency_codes": null,
+      "primary_course_ids": [
+        "OEW-15-01",
+        "OEW-15-02",
+        "OEW-15-03",
+        "OEW-C11-01",
+        "OEW-C11-02",
+        "OEW-C11-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-04-02",
+        "OEW-05-06",
+        "OEW-08-07",
+        "OEW-13-04",
+        "OEW-16-03",
+        "OEW-20-02",
+        "OEW-20-03",
+        "OEW-C01-03",
+        "OEW-C03-03"
+      ],
+      "total_unique_courses_covered": 15,
+      "tier_4_supervised_course_ids": [
+        "OEW-15-02",
+        "OEW-C11-01",
+        "OEW-C11-03"
+      ],
+      "knowledge_only_course_ids": [
+        "OEW-20-03"
+      ]
+    },
+    {
+      "domain_id": "D15",
+      "status": "provisional",
+      "name_zh": "教師專業發展",
+      "name_en": "Teacher Professional Development",
+      "lead_disciplines": [
+        "01",
+        "04",
+        "18",
+        "19",
+        "20",
+        "21"
+      ],
+      "fine_78_competency_codes": null,
+      "primary_course_ids": [
+        "OEW-01-01",
+        "OEW-01-02",
+        "OEW-01-03",
+        "OEW-04-01",
+        "OEW-04-02",
+        "OEW-04-03",
+        "OEW-18-01",
+        "OEW-18-02",
+        "OEW-18-03",
+        "OEW-18-04",
+        "OEW-19-01",
+        "OEW-19-02",
+        "OEW-19-03",
+        "OEW-19-04",
+        "OEW-20-01",
+        "OEW-20-02",
+        "OEW-20-03",
+        "OEW-21-01",
+        "OEW-21-02",
+        "OEW-21-03"
+      ],
+      "secondary_course_ids": [
+        "OEW-03-04",
+        "OEW-09-01",
+        "OEW-09-04",
+        "OEW-10-01",
+        "OEW-10-04",
+        "OEW-11-03",
+        "OEW-13-03",
+        "OEW-14-03",
+        "OEW-15-03",
+        "OEW-16-02",
+        "OEW-17-02",
+        "OEW-C06-05",
+        "OEW-C07-03",
+        "OEW-C09-02",
+        "OEW-C11-02",
+        "OEW-C12-03"
+      ],
+      "total_unique_courses_covered": 36,
+      "tier_4_supervised_course_ids": [
+        "OEW-09-04",
+        "OEW-14-03",
+        "OEW-18-03",
+        "OEW-18-04",
+        "OEW-C06-05",
+        "OEW-C07-03",
+        "OEW-C12-03"
+      ],
+      "knowledge_only_course_ids": [
+        "OEW-01-03",
+        "OEW-09-01",
+        "OEW-13-03",
+        "OEW-20-01",
+        "OEW-20-03",
+        "OEW-C09-02"
+      ]
+    }
+  ],
+  "bidirectional_audit": {
+    "all_15_provisional_domains_covered": true,
+    "uncovered_domains": [],
+    "orphan_courses_without_domain": [],
+    "orphan_l3_modules": 0,
+    "knowledge_only_courses_no_transfer_claim": {
+      "count": 7,
+      "course_ids": [
+        "OEW-01-03",
+        "OEW-09-01",
+        "OEW-13-03",
+        "OEW-20-01",
+        "OEW-20-03",
+        "OEW-C01-01",
+        "OEW-C09-02"
+      ],
+      "audit_rule": "所有 Tier-1 微學習僅涵蓋概念／法規紅線／自檢覺察，不可宣稱單獨達成課堂行為遷移，須搭配實踐課與課堂證據驗證。"
+    },
+    "supervision_tier_distribution": {
+      "Tier-1-Knowledge-Only": 7,
+      "Tier-2-Simulated-Workshop": 23,
+      "Tier-3-Classroom-No-Sup": 59,
+      "Tier-4-Supervised-Calibrated": 29
+    },
+    "domains_lacking_tier4_supervision_check": [
+      "D09"
+    ],
+    "duplicate_resolution_notes": [
+      "已移除 C10.5（與共同評量底盤 OEW-14-01 重複）",
+      "已整併 R04-15-C04 進入全院唯一法規閘門 OEW-20-02（消除四重法遵重工）",
+      "已將 CAT-154（AI備課流程）移除並由 OEW-15-03 覆蓋合規查核核心",
+      "已將 CAT-096（EMI全英語解說）移除並由進階選修 OEW-08-08 承接學術英語需求"
+    ]
+  }
+}

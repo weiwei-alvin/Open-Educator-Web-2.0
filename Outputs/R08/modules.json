@@ -1,0 +1,1308 @@
+{
+  "schema_version": "OEW-R08-v1.0",
+  "generated_date": "2026-12-30",
+  "total_modules": 54,
+  "total_courses_covered": 118,
+  "orphan_modules": 0,
+  "modules": [
+    {
+      "id": "L3-01-A",
+      "discipline_id": "01",
+      "name_zh": "教育史社脈絡與制度公平",
+      "name_en": "History, Sociology & Institutional Equity",
+      "core_question": "公校與影子教育如何塑造學習機會與不平等？",
+      "scope_boundary": "聚焦制度脈絡與文化資本，不涉入個別心理診斷。",
+      "articulation_previous_modules": [],
+      "articulation_next_modules": [
+        "L3-01-B"
+      ],
+      "course_ids": [
+        "OEW-01-01"
+      ],
+      "course_count": 1,
+      "total_hours": 10,
+      "competencies_provisional": [
+        "D15"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-01-B",
+      "discipline_id": "01",
+      "name_zh": "台灣非典型場域與教師角色診斷",
+      "name_en": "Taiwan Non-Formal Contexts & Teacher Role Audit",
+      "core_question": "補教與線上教師如何在商業期待與教育使命間定位？",
+      "scope_boundary": "聚焦場域利害關係人與角色張力，法律條文歸 20。",
+      "articulation_previous_modules": [
+        "L3-01-A"
+      ],
+      "articulation_next_modules": [
+        "L3-04-A"
+      ],
+      "course_ids": [
+        "OEW-01-02",
+        "OEW-01-03"
+      ],
+      "course_count": 2,
+      "total_hours": 11,
+      "competencies_provisional": [
+        "D15"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-02-A",
+      "discipline_id": "02",
+      "name_zh": "學習者跨齡發展與動機情緒",
+      "name_en": "Lifespan Development, Motivation & Emotion",
+      "core_question": "不同年齡學員的發展差異與動機低落該如何實證診斷？",
+      "scope_boundary": "不作臨床發展障礙診斷（歸 17-02 轉介邊界）。",
+      "articulation_previous_modules": [],
+      "articulation_next_modules": [
+        "L3-02-B"
+      ],
+      "course_ids": [
+        "OEW-02-01",
+        "OEW-02-02"
+      ],
+      "course_count": 2,
+      "total_hours": 22,
+      "competencies_provisional": [
+        "D03"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-02-B",
+      "discipline_id": "02",
+      "name_zh": "自我調節與自主學習鷹架",
+      "name_en": "Self-Regulated Learning & Study Habits",
+      "core_question": "如何把零散課後複習轉為可持續的自我調節習慣？",
+      "scope_boundary": "聚焦學習策略鷹架，課堂認知記憶原理歸 03。",
+      "articulation_previous_modules": [
+        "L3-02-A"
+      ],
+      "articulation_next_modules": [
+        "L3-03-A"
+      ],
+      "course_ids": [
+        "OEW-02-03"
+      ],
+      "course_count": 1,
+      "total_hours": 8,
+      "competencies_provisional": [
+        "D03"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-03-A",
+      "discipline_id": "03",
+      "name_zh": "認知架構、記憶提取與近遷移",
+      "name_en": "Cognitive Architecture, Retrieval & Near Transfer",
+      "core_question": "如何設計不超載工作記憶且可延遲保留的練習？",
+      "scope_boundary": "嚴守近遷移與實證邊界，反對神經迷思與無據遠遷移宣稱。",
+      "articulation_previous_modules": [],
+      "articulation_next_modules": [
+        "L3-03-B"
+      ],
+      "course_ids": [
+        "OEW-03-01",
+        "OEW-03-02",
+        "OEW-03-03"
+      ],
+      "course_count": 3,
+      "total_hours": 28,
+      "competencies_provisional": [
+        "D03"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-03-B",
+      "discipline_id": "03",
+      "name_zh": "情境學習與社會文化中介",
+      "name_en": "Situated Learning & Sociocultural Mediation",
+      "core_question": "個體認知機制如何與社群互動、文化工具互補？",
+      "scope_boundary": "補齊社會文化學習取向，不否定基礎記憶與顯性示範。",
+      "articulation_previous_modules": [
+        "L3-03-A"
+      ],
+      "articulation_next_modules": [
+        "L3-06-A"
+      ],
+      "course_ids": [
+        "OEW-03-04"
+      ],
+      "course_count": 1,
+      "total_hours": 8,
+      "competencies_provisional": [
+        "D03"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-04-A",
+      "discipline_id": "04",
+      "name_zh": "課堂倫理思辨與 AI 價值決策",
+      "name_en": "Classroom Ethics & AI Value Decisions",
+      "core_question": "面對家長施壓、權力界線與 AI 代寫爭議如何做出專業判斷？",
+      "scope_boundary": "區分倫理價值與現行法令（法令底線歸 20）。",
+      "articulation_previous_modules": [
+        "L3-01-B"
+      ],
+      "articulation_next_modules": [
+        "L3-04-B"
+      ],
+      "course_ids": [
+        "OEW-04-01",
+        "OEW-04-02"
+      ],
+      "course_count": 2,
+      "total_hours": 18,
+      "competencies_provisional": [
+        "D15"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-04-B",
+      "discipline_id": "04",
+      "name_zh": "教育哲學傳統與認識論反思",
+      "name_en": "Educational Philosophy Traditions & Epistemology",
+      "core_question": "不同哲學傳統如何形塑課程知識選擇與測量時代的張力？",
+      "scope_boundary": "屬進階規範性探究，不宣稱實證效果量。",
+      "articulation_previous_modules": [
+        "L3-04-A"
+      ],
+      "articulation_next_modules": [
+        "L3-11-B"
+      ],
+      "course_ids": [
+        "OEW-04-03"
+      ],
+      "course_count": 1,
+      "total_hours": 8,
+      "competencies_provisional": [
+        "D15"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-05-A",
+      "discipline_id": "05",
+      "name_zh": "英語語音、構詞與句法本體",
+      "name_en": "English Phonology, Morphology & Syntax",
+      "core_question": "教師如何將英語音韻、構詞與句法系統轉化為可預測偏誤之分析工具？",
+      "scope_boundary": "聚焦英語語言本體分析，教學法實作歸 08。",
+      "articulation_previous_modules": [],
+      "articulation_next_modules": [
+        "L3-05-B"
+      ],
+      "course_ids": [
+        "OEW-05-01",
+        "OEW-05-02",
+        "OEW-05-03"
+      ],
+      "course_count": 3,
+      "total_hours": 28,
+      "competencies_provisional": [
+        "D01"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-05-B",
+      "discipline_id": "05",
+      "name_zh": "英語語意語用、篇章變體與語料庫",
+      "name_en": "English Semantics, Pragmatics, Discourse & Corpora",
+      "core_question": "如何分析搭配、語用禮貌、社會變體並以語料庫檢證語言真實性？",
+      "scope_boundary": "屬進階英語語言學，為 08-07/08/09 提供本體依據。",
+      "articulation_previous_modules": [
+        "L3-05-A"
+      ],
+      "articulation_next_modules": [
+        "L3-08-A"
+      ],
+      "course_ids": [
+        "OEW-05-04",
+        "OEW-05-05",
+        "OEW-05-06"
+      ],
+      "course_count": 3,
+      "total_hours": 22,
+      "competencies_provisional": [
+        "D01"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-06-A",
+      "discipline_id": "06",
+      "name_zh": "中介語、互動回饋與技能程序化",
+      "name_en": "Interlanguage, Interaction & Skill Proceduralization",
+      "core_question": "為何學生會選文法題卻寫不出正確句子？回饋何時有效？",
+      "scope_boundary": "雙軌共用 SLA 核心，個別語種細節歸 05/08 與 C01/C04。",
+      "articulation_previous_modules": [
+        "L3-03-B"
+      ],
+      "articulation_next_modules": [
+        "L3-06-B"
+      ],
+      "course_ids": [
+        "OEW-06-01",
+        "OEW-06-02",
+        "OEW-06-03"
+      ],
+      "course_count": 3,
+      "total_hours": 32,
+      "competencies_provisional": [
+        "D02"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-06-B",
+      "discipline_id": "06",
+      "name_zh": "二語學習者個體差異",
+      "name_en": "Individual Differences in SLA",
+      "core_question": "性向、工作記憶、年齡與外語焦慮如何調節教學成效？",
+      "scope_boundary": "防範年齡決定論與固定天賦迷思。",
+      "articulation_previous_modules": [
+        "L3-06-A"
+      ],
+      "articulation_next_modules": [
+        "L3-07-A"
+      ],
+      "course_ids": [
+        "OEW-06-04"
+      ],
+      "course_count": 1,
+      "total_hours": 8,
+      "competencies_provisional": [
+        "D02"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-07-A",
+      "discipline_id": "07",
+      "name_zh": "溝通任務與形式聚焦選用矩陣",
+      "name_en": "CLT/TBLT, FonF & PPP/TTT Selection Matrix",
+      "core_question": "不同程度與目標下如何實證選用任務型或顯性教學法？",
+      "scope_boundary": "通用教學法框架，不將任一學派教條化。",
+      "articulation_previous_modules": [
+        "L3-06-A"
+      ],
+      "articulation_next_modules": [
+        "L3-07-B"
+      ],
+      "course_ids": [
+        "OEW-07-01",
+        "OEW-07-02"
+      ],
+      "course_count": 2,
+      "total_hours": 20,
+      "competencies_provisional": [
+        "D07"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-07-B",
+      "discipline_id": "07",
+      "name_zh": "多語實踐與台灣場域折衷實務",
+      "name_en": "Translanguaging & Taiwan Context Pragmatic Blending",
+      "core_question": "補教應試壓力與線上一對一如何務實整合溝通與形式焦點？",
+      "scope_boundary": "含英華案例分流，兼顧升學與真實溝通。",
+      "articulation_previous_modules": [
+        "L3-07-A"
+      ],
+      "articulation_next_modules": [
+        "L3-08-A",
+        "L3-C06-A"
+      ],
+      "course_ids": [
+        "OEW-07-03",
+        "OEW-07-04"
+      ],
+      "course_count": 2,
+      "total_hours": 16,
+      "competencies_provisional": [
+        "D07"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-08-A",
+      "discipline_id": "08",
+      "name_zh": "英語音詞句核心 PCK",
+      "name_en": "English Pronunciation, Vocabulary & Grammar PCK",
+      "core_question": "如何把英語發音、語塊與動態文法轉化為真實溝通產出？",
+      "scope_boundary": "英語獨立專精，承接 05 與 06/07。",
+      "articulation_previous_modules": [
+        "L3-05-A",
+        "L3-07-B"
+      ],
+      "articulation_next_modules": [
+        "L3-08-B"
+      ],
+      "course_ids": [
+        "OEW-08-01",
+        "OEW-08-02",
+        "OEW-08-03"
+      ],
+      "course_count": 3,
+      "total_hours": 28,
+      "competencies_provisional": [
+        "D08"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-08-B",
+      "discipline_id": "08",
+      "name_zh": "英語聽說讀寫四項技能 PCK",
+      "name_en": "English Four-Skills PCK",
+      "core_question": "如何針對聽力解碼、閱讀證據、口說可理解度與寫作回饋設計教學？",
+      "scope_boundary": "英語獨立專精，各項技能含無 AI 新情境檢核。",
+      "articulation_previous_modules": [
+        "L3-08-A"
+      ],
+      "articulation_next_modules": [
+        "L3-08-C"
+      ],
+      "course_ids": [
+        "OEW-08-04",
+        "OEW-08-05",
+        "OEW-08-06",
+        "OEW-08-07"
+      ],
+      "course_count": 4,
+      "total_hours": 38,
+      "competencies_provisional": [
+        "D08"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-08-C",
+      "discipline_id": "08",
+      "name_zh": "英語整合、ESP 與全球英語中介",
+      "name_en": "Integrated Skills, ESP & Global Englishes Mediation",
+      "core_question": "如何整合多技能應試需求並培養跨文化與全球英語中介能力？",
+      "scope_boundary": "08-08 承接原 EMI 學術英語需求；08-09 補齊英語軌 D13。",
+      "articulation_previous_modules": [
+        "L3-08-B"
+      ],
+      "articulation_next_modules": [
+        "L3-10-B"
+      ],
+      "course_ids": [
+        "OEW-08-08",
+        "OEW-08-09"
+      ],
+      "course_count": 2,
+      "total_hours": 18,
+      "competencies_provisional": [
+        "D08",
+        "D13"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-09-A",
+      "discipline_id": "09",
+      "name_zh": "教師自身英語門檻自檢",
+      "name_en": "Teacher English Proficiency Self-Audit",
+      "core_question": "授課教師如何客觀評估自身教學專用英語門檻與精進點？",
+      "scope_boundary": "英語獨立微學習，嚴格與通用課室話語切分。",
+      "articulation_previous_modules": [],
+      "articulation_next_modules": [
+        "L3-09-B"
+      ],
+      "course_ids": [
+        "OEW-09-01"
+      ],
+      "course_count": 1,
+      "total_hours": 3,
+      "competencies_provisional": [
+        "D04"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-09-B",
+      "discipline_id": "09",
+      "name_zh": "通用課室話語與 SETT 互動分析",
+      "name_en": "Universal Classroom Discourse & SETT Analysis",
+      "core_question": "如何用精準指令（ICQ）、概念檢核（CCQ）與等待追問提升學生發言權？",
+      "scope_boundary": "雙軌通用話語底盤，華語口語控詞專精由 C07 承接。",
+      "articulation_previous_modules": [
+        "L3-09-A"
+      ],
+      "articulation_next_modules": [
+        "L3-C07-A"
+      ],
+      "course_ids": [
+        "OEW-09-02",
+        "OEW-09-03",
+        "OEW-09-04"
+      ],
+      "course_count": 3,
+      "total_hours": 22,
+      "competencies_provisional": [
+        "D04"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-10-A",
+      "discipline_id": "10",
+      "name_zh": "語言測驗構念、命題與口寫校準",
+      "name_en": "Language Test Constructs, Item Writing & Rubric Calibration",
+      "core_question": "如何確保自編測驗具備效度、優良干擾選項與口寫評分一致性？",
+      "scope_boundary": "單向承接 14 評量底盤，框架雙軌共用。",
+      "articulation_previous_modules": [
+        "L3-14-A"
+      ],
+      "articulation_next_modules": [
+        "L3-10-B",
+        "L3-C10-A"
+      ],
+      "course_ids": [
+        "OEW-10-01",
+        "OEW-10-02",
+        "OEW-10-03"
+      ],
+      "course_count": 3,
+      "total_hours": 28,
+      "competencies_provisional": [
+        "D10"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-10-B",
+      "discipline_id": "10",
+      "name_zh": "英語檢定對標與分班判讀",
+      "name_en": "English Proficiency Benchmarks & Placement",
+      "core_question": "如何正確解讀 CEFR、GEPT、IELTS、TOEIC 並避免不當換算？",
+      "scope_boundary": "英語獨立，華語 TBCL/TOCFL 對標歸 C10。",
+      "articulation_previous_modules": [
+        "L3-10-A"
+      ],
+      "articulation_next_modules": [
+        "L3-11-B"
+      ],
+      "course_ids": [
+        "OEW-10-04"
+      ],
+      "course_count": 1,
+      "total_hours": 8,
+      "competencies_provisional": [
+        "D10"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-11-A",
+      "discipline_id": "11",
+      "name_zh": "逆向單元設計與零散約課微課綱",
+      "name_en": "Backward Unit Design & Drop-In Micro-Curriculum",
+      "core_question": "如何由學習成果逆推教學單元，或為零散約課學員維持累積主線？",
+      "scope_boundary": "保留既有開發課 MOD-C01（11.2，Draft-Pilot）；新增零散約課微課綱。",
+      "articulation_previous_modules": [],
+      "articulation_next_modules": [
+        "L3-11-B"
+      ],
+      "course_ids": [
+        "MOD-C01",
+        "OEW-11-02"
+      ],
+      "course_count": 2,
+      "total_hours": 30,
+      "competencies_provisional": [
+        "D05"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-11-B",
+      "discipline_id": "11",
+      "name_zh": "螺旋課程地圖與 CIPP 歷程評鑑",
+      "name_en": "Spiral Curriculum Mapping & CIPP Evaluation",
+      "core_question": "如何規劃跨學期螺旋課程並依據證據迭代修訂？",
+      "scope_boundary": "保留原 CAT-116 雙軌必要先備差異；CAT-115 標記 RESEARCH。",
+      "articulation_previous_modules": [
+        "L3-11-A"
+      ],
+      "articulation_next_modules": [
+        "L3-18-B"
+      ],
+      "course_ids": [
+        "OEW-11-03"
+      ],
+      "course_count": 1,
+      "total_hours": 12,
+      "competencies_provisional": [
+        "D05"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-12-A",
+      "discipline_id": "12",
+      "name_zh": "單課任務分析、示範與權變鷹架",
+      "name_en": "Lesson Task Analysis, Modeling & Contingent Scaffolding",
+      "core_question": "如何把大目標拆解為單堂可執行步驟，並在適當時機撤除鷹架？",
+      "scope_boundary": "IGTP 為選用參考框架，不強制每課含四機制。",
+      "articulation_previous_modules": [
+        "L3-03-A"
+      ],
+      "articulation_next_modules": [
+        "L3-12-B"
+      ],
+      "course_ids": [
+        "OEW-12-01",
+        "OEW-12-02",
+        "OEW-12-03"
+      ],
+      "course_count": 3,
+      "total_hours": 24,
+      "competencies_provisional": [
+        "D06"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-12-B",
+      "discipline_id": "12",
+      "name_zh": "課中即時診斷與適應性調適",
+      "name_en": "In-the-Moment Diagnosis & Adaptive Teaching",
+      "core_question": "如何在課堂進行中以鉸鏈問題即時分流補救？",
+      "scope_boundary": "雙軌統一對接 OEW-14-01 形成性評量底盤。",
+      "articulation_previous_modules": [
+        "L3-12-A",
+        "L3-14-A"
+      ],
+      "articulation_next_modules": [
+        "L3-18-A"
+      ],
+      "course_ids": [
+        "OEW-12-04"
+      ],
+      "course_count": 1,
+      "total_hours": 10,
+      "competencies_provisional": [
+        "D06"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-13-A",
+      "discipline_id": "13",
+      "name_zh": "教材評估、文本分級與授權合規",
+      "name_en": "Materials Evaluation, Text Grading & Open Licensing",
+      "core_question": "如何實證評估並改編既有教材，兼顧偏見審查與著作權合規？",
+      "scope_boundary": "通用框架；台灣華語教材專精評估由 C09 承接。",
+      "articulation_previous_modules": [
+        "L3-20-A"
+      ],
+      "articulation_next_modules": [
+        "L3-13-B",
+        "L3-C09-A"
+      ],
+      "course_ids": [
+        "OEW-13-01",
+        "OEW-13-02",
+        "OEW-13-03"
+      ],
+      "course_count": 3,
+      "total_hours": 21,
+      "competencies_provisional": [
+        "D09"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-13-B",
+      "discipline_id": "13",
+      "name_zh": "無障礙數位教材改造",
+      "name_en": "Accessible Digital Materials (WCAG 2.2 × UDL 3.0)",
+      "core_question": "如何以低成本免費檢核降低數位講義的感官與閱讀障礙？",
+      "scope_boundary": "屬進階實作，對接 15 與 17。",
+      "articulation_previous_modules": [
+        "L3-13-A"
+      ],
+      "articulation_next_modules": [
+        "L3-15-A"
+      ],
+      "course_ids": [
+        "OEW-13-04"
+      ],
+      "course_count": 1,
+      "total_hours": 6,
+      "competencies_provisional": [
+        "D09"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-14-A",
+      "discipline_id": "14",
+      "name_zh": "形成性評量底盤與表現任務規準",
+      "name_en": "Formative Assessment Foundation & Performance Rubrics",
+      "core_question": "如何設計對齊目標的即時診斷、可行動回饋與防標準遵從規準？",
+      "scope_boundary": "全院雙軌共用評量底盤，取代原重複之 C10.5。",
+      "articulation_previous_modules": [],
+      "articulation_next_modules": [
+        "L3-14-B",
+        "L3-10-A",
+        "L3-C10-A"
+      ],
+      "course_ids": [
+        "OEW-14-01",
+        "OEW-14-02"
+      ],
+      "course_count": 2,
+      "total_hours": 18,
+      "competencies_provisional": [
+        "D10"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-14-B",
+      "discipline_id": "14",
+      "name_zh": "取樣藍圖與教師判斷偏差校正",
+      "name_en": "Sampling Blueprints & Teacher Judgment Calibration",
+      "core_question": "如何避免單次測驗與主觀印象誤差，產出誠實的非分數學習報告？",
+      "scope_boundary": "遵守 OEW 不排名、不打總分原則。",
+      "articulation_previous_modules": [
+        "L3-14-A"
+      ],
+      "articulation_next_modules": [
+        "L3-18-B"
+      ],
+      "course_ids": [
+        "OEW-14-03"
+      ],
+      "course_count": 1,
+      "total_hours": 10,
+      "competencies_provisional": [
+        "D10"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-15-A",
+      "discipline_id": "15",
+      "name_zh": "教學法優先之數位、混成與生成式 AI 應用",
+      "name_en": "Pedagogy-First Digital, Blended & GenAI Teaching",
+      "core_question": "何時該用數位／AI、何時該回歸紙本，並如何防範 AI 幻覺與認知卸載？",
+      "scope_boundary": "法規與個資閘門統一歸 20-02；華語數位與輸入法專精由 C11 承接。",
+      "articulation_previous_modules": [
+        "L3-20-A"
+      ],
+      "articulation_next_modules": [
+        "L3-C11-A"
+      ],
+      "course_ids": [
+        "OEW-15-01",
+        "OEW-15-02",
+        "OEW-15-03"
+      ],
+      "course_count": 3,
+      "total_hours": 28,
+      "competencies_provisional": [
+        "D14"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-16-A",
+      "discipline_id": "16",
+      "name_zh": "實體班級常規與正向衝突降溫",
+      "name_en": "Physical Classroom Routines & Low-Conflict De-escalation",
+      "core_question": "如何建立高參與、低衝突與具心理安全的實體課室常規？",
+      "scope_boundary": "正式升格為雙軌共同核心（原僅列英語軌）。",
+      "articulation_previous_modules": [],
+      "articulation_next_modules": [
+        "L3-16-B"
+      ],
+      "course_ids": [
+        "OEW-16-01",
+        "OEW-16-02"
+      ],
+      "course_count": 2,
+      "total_hours": 18,
+      "competencies_provisional": [
+        "D11"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-16-B",
+      "discipline_id": "16",
+      "name_zh": "線上小班與一對一節奏互動調控",
+      "name_en": "Online Small-Group & 1-on-1 Pacing & Engagement",
+      "core_question": "線上冷場、分心與突發中斷該如何有系統地引導與修復？",
+      "scope_boundary": "雙軌共用，為線上英華教師必修核心。",
+      "articulation_previous_modules": [
+        "L3-16-A"
+      ],
+      "articulation_next_modules": [
+        "L3-17-A",
+        "L3-C12-A"
+      ],
+      "course_ids": [
+        "OEW-16-03"
+      ],
+      "course_count": 1,
+      "total_hours": 6,
+      "competencies_provisional": [
+        "D11"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-17-A",
+      "discipline_id": "17",
+      "name_zh": "UDL 差異化、非臨床 SEND 與多語支持",
+      "name_en": "UDL Differentiation, Non-Clinical SEND & Multilingual Support",
+      "core_question": "如何區分任務設計障礙與能力差異，並嚴守非臨床轉介紅線？",
+      "scope_boundary": "通用融合底盤，華裔／多國籍專精由 C12 延伸承接。",
+      "articulation_previous_modules": [
+        "L3-16-A"
+      ],
+      "articulation_next_modules": [
+        "L3-C12-A"
+      ],
+      "course_ids": [
+        "OEW-17-01",
+        "OEW-17-02",
+        "OEW-17-03"
+      ],
+      "course_count": 3,
+      "total_hours": 24,
+      "competencies_provisional": [
+        "D12"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-18-A",
+      "discipline_id": "18",
+      "name_zh": "低推論觀課與微型試教驗證",
+      "name_en": "Low-Inference Observation & Microteaching",
+      "core_question": "如何以可觀察課堂證據取代主觀評語，並誠實界定模擬試教的邊界？",
+      "scope_boundary": "全院實作課起點，含非錄影替代證據方案。",
+      "articulation_previous_modules": [
+        "L3-20-A"
+      ],
+      "articulation_next_modules": [
+        "L3-18-B"
+      ],
+      "course_ids": [
+        "OEW-18-01",
+        "OEW-18-02"
+      ],
+      "course_count": 2,
+      "total_hours": 12,
+      "competencies_provisional": [
+        "D15"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-18-B",
+      "discipline_id": "18",
+      "name_zh": "受督導真實實習與證據整合專題",
+      "name_en": "Supervised Real-Classroom Practicum & Capstone",
+      "core_question": "如何透過兩輪以上真實課堂證據與雙評督導答辯檢驗教學改變？",
+      "scope_boundary": "嚴禁以任何學位或時數自動抵免；強制雙評督導。",
+      "articulation_previous_modules": [
+        "L3-18-A"
+      ],
+      "articulation_next_modules": [],
+      "course_ids": [
+        "OEW-18-03",
+        "OEW-18-04"
+      ],
+      "course_count": 2,
+      "total_hours": 28,
+      "competencies_provisional": [
+        "D15"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-19-A",
+      "discipline_id": "19",
+      "name_zh": "研究素養與課室行動探究",
+      "name_en": "Research Literacy & Classroom Action Inquiry",
+      "core_question": "第一線教師如何辨別研究可信度並合乎倫理地執行小樣本行動研究？",
+      "scope_boundary": "所有在職教師皆可修習之實務探究基礎。",
+      "articulation_previous_modules": [
+        "L3-20-A"
+      ],
+      "articulation_next_modules": [
+        "L3-19-B"
+      ],
+      "course_ids": [
+        "OEW-19-01",
+        "OEW-19-02"
+      ],
+      "course_count": 2,
+      "total_hours": 18,
+      "competencies_provisional": [
+        "D15"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-19-B",
+      "discipline_id": "19",
+      "name_zh": "進階教育量化、質性與混合研究方法",
+      "name_en": "Advanced Quantitative, Qualitative & Mixed Methods",
+      "core_question": "如何設計準實驗、分析課室數據與進行嚴謹話語編碼／混合研究？",
+      "scope_boundary": "強制補正#3 新增進階選修，不強迫新手修習但保留完整學術階梯。",
+      "articulation_previous_modules": [
+        "L3-19-A"
+      ],
+      "articulation_next_modules": [],
+      "course_ids": [
+        "OEW-19-03",
+        "OEW-19-04"
+      ],
+      "course_count": 2,
+      "total_hours": 24,
+      "competencies_provisional": [
+        "D15"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-20-A",
+      "discipline_id": "20",
+      "name_zh": "台灣三場域兒少安全、個資著作權與契約合規",
+      "name_en": "Taiwan Safety, Privacy/Copyright & Contract Compliance",
+      "core_question": "台灣公校、補習班與線上教師不可逾越的法律紅線為何？",
+      "scope_boundary": "全院唯一法規底線硬閘門；明確區分已施行與未施行條文，不提供個案法律代理。",
+      "articulation_previous_modules": [],
+      "articulation_next_modules": [
+        "L3-18-A",
+        "L3-13-A",
+        "L3-15-A"
+      ],
+      "course_ids": [
+        "OEW-20-01",
+        "OEW-20-02",
+        "OEW-20-03"
+      ],
+      "course_count": 3,
+      "total_hours": 10.5,
+      "competencies_provisional": [
+        "D15"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-21-A",
+      "discipline_id": "21",
+      "name_zh": "親師證據溝通、專業社群與職涯福祉",
+      "name_en": "Parent-Teacher Dialogue, CoP & Teacher Wellbeing",
+      "core_question": "如何在高度顧客化補教與自由接案市場維持專業界線與心理永續？",
+      "scope_boundary": "聚焦專業關係與系統性耗竭預防，非臨床心理諮商。",
+      "articulation_previous_modules": [
+        "L3-20-A"
+      ],
+      "articulation_next_modules": [],
+      "course_ids": [
+        "OEW-21-01",
+        "OEW-21-02",
+        "OEW-21-03"
+      ],
+      "course_count": 3,
+      "total_hours": 16,
+      "competencies_provisional": [
+        "D15"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-C01-A",
+      "discipline_id": "C01",
+      "name_zh": "現代漢語語言學基礎與快速補修",
+      "name_en": "Modern Chinese Linguistics Foundation & Remediation",
+      "core_question": "非中文／華語本科教師如何建立紮實的現代漢語音、詞、句、篇分析能力？",
+      "scope_boundary": "C01-01 為快速補修閘門；C01-02 為強制補正新增之系統基礎課。",
+      "articulation_previous_modules": [],
+      "articulation_next_modules": [
+        "L3-C01-B"
+      ],
+      "course_ids": [
+        "OEW-C01-01",
+        "OEW-C01-02"
+      ],
+      "course_count": 2,
+      "total_hours": 18,
+      "competencies_provisional": [
+        "D01"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-C01-B",
+      "discipline_id": "C01",
+      "name_zh": "漢語語料庫與反刻板跨語言對比",
+      "name_en": "Chinese Corpora & Anti-Stereotype Contrastive Analysis",
+      "core_question": "如何善用 COCT／CEC 語料庫並避免以國籍標籤簡化學習者偏誤？",
+      "scope_boundary": "承接 C01-02 與共同核心 06-01。",
+      "articulation_previous_modules": [
+        "L3-C01-A"
+      ],
+      "articulation_next_modules": [
+        "L3-C04-A"
+      ],
+      "course_ids": [
+        "OEW-C01-03",
+        "OEW-C01-04"
+      ],
+      "course_count": 2,
+      "total_hours": 21,
+      "competencies_provisional": [
+        "D01"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-C02-A",
+      "discipline_id": "C02",
+      "name_zh": "台灣華語標音雙軌與正音教學",
+      "name_en": "Zhuyin/Pinyin Dual-Track & Intelligibility Pronunciation",
+      "core_question": "如何協助學習者跨越聲調／變調障礙並以可理解度排序正音教學？",
+      "scope_boundary": "單向輸出給 C07，不回指 C07。",
+      "articulation_previous_modules": [
+        "L3-C01-A"
+      ],
+      "articulation_next_modules": [
+        "L3-C07-A"
+      ],
+      "course_ids": [
+        "OEW-C02-01",
+        "OEW-C02-02",
+        "OEW-C02-03"
+      ],
+      "course_count": 3,
+      "total_hours": 28,
+      "competencies_provisional": [
+        "D08"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-C03-A",
+      "discipline_id": "C03",
+      "name_zh": "繁體漢字認知、識寫分流與輸入法教學",
+      "name_en": "Traditional Character Cognition, Split Literacy & Input Methods",
+      "core_question": "如何以部件意識、認寫分流與數位輸入法降低漢字習得焦慮？",
+      "scope_boundary": "單向輸出給 C11；原 C03.6 漢字遊戲標記 RESEARCH。",
+      "articulation_previous_modules": [
+        "L3-C01-A"
+      ],
+      "articulation_next_modules": [
+        "L3-C11-A"
+      ],
+      "course_ids": [
+        "OEW-C03-01",
+        "OEW-C03-02",
+        "OEW-C03-03"
+      ],
+      "course_count": 3,
+      "total_hours": 26,
+      "competencies_provisional": [
+        "D08"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-C04-A",
+      "discipline_id": "C04",
+      "name_zh": "華語教學語法轉化與偏誤回饋閉環",
+      "name_en": "Mandarin Pedagogical Grammar & Error Feedback Loop",
+      "core_question": "如何把把字句、被字句、補語與『了』字句轉化為低負荷的互動練習與即時再教？",
+      "scope_boundary": "承接 C01-02 與共同核心 06-01/02。",
+      "articulation_previous_modules": [
+        "L3-C01-B",
+        "L3-06-A"
+      ],
+      "articulation_next_modules": [
+        "L3-C06-A"
+      ],
+      "course_ids": [
+        "OEW-C04-01",
+        "OEW-C04-02",
+        "OEW-C04-03"
+      ],
+      "course_count": 3,
+      "total_hours": 36,
+      "competencies_provisional": [
+        "D08"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-C05-A",
+      "discipline_id": "C05",
+      "name_zh": "TBCL 2026 分級詞彙與記憶遷移",
+      "name_en": "TBCL 2026 Graded Vocabulary & Transfer",
+      "core_question": "如何依據 TBCL 2026 修訂版（13,290 詞）控詞並設計量詞、近義詞與離合詞遷移？",
+      "scope_boundary": "嚴格採 2026-11-30 正式修訂版並對接 03-02 間隔提取邊界。",
+      "articulation_previous_modules": [
+        "L3-C01-A",
+        "L3-03-A"
+      ],
+      "articulation_next_modules": [
+        "L3-C06-A",
+        "L3-C09-A"
+      ],
+      "course_ids": [
+        "OEW-C05-01",
+        "OEW-C05-02",
+        "OEW-C05-03"
+      ],
+      "course_count": 3,
+      "total_hours": 26,
+      "competencies_provisional": [
+        "D08"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-C06-A",
+      "discipline_id": "C06",
+      "name_zh": "華語聽說讀寫獨立分項教學",
+      "name_en": "Mandarin Listening, Speaking, Reading & Writing",
+      "core_question": "如何獨立強化聽力語流解碼、口說流利互動、無空格閱讀斷詞與口書面語體轉換？",
+      "scope_boundary": "強制補正#3 恢復獨立口說完整課 OEW-C06-02。",
+      "articulation_previous_modules": [
+        "L3-C04-A",
+        "L3-C05-A"
+      ],
+      "articulation_next_modules": [
+        "L3-C06-B"
+      ],
+      "course_ids": [
+        "OEW-C06-01",
+        "OEW-C06-02",
+        "OEW-C06-03",
+        "OEW-C06-04"
+      ],
+      "course_count": 4,
+      "total_hours": 44,
+      "competencies_provisional": [
+        "D08"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-C06-B",
+      "discipline_id": "C06",
+      "name_zh": "華語四項技能整合實證專題",
+      "name_en": "Mandarin Four-Skills Integrated Capstone",
+      "core_question": "如何在真實課室整合四項技能並以學生前後作品驗證遷移成效？",
+      "scope_boundary": "須先完成至少兩項分項技能與安全合規閘門。",
+      "articulation_previous_modules": [
+        "L3-C06-A"
+      ],
+      "articulation_next_modules": [
+        "L3-C12-B"
+      ],
+      "course_ids": [
+        "OEW-C06-05"
+      ],
+      "course_count": 1,
+      "total_hours": 16,
+      "competencies_provisional": [
+        "D08"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-C07-A",
+      "discipline_id": "C07",
+      "name_zh": "華語標準口語控詞、無翻譯指令與互動分析",
+      "name_en": "Mandarin Oral Modeling, Zero-Translation Directives & SETT",
+      "core_question": "如何以自然台灣華語控詞示範並在不靠英文翻譯下完成零起點指令與互動診斷？",
+      "scope_boundary": "單向承接 09-02 通用話語與 C02-01 語音基礎。",
+      "articulation_previous_modules": [
+        "L3-09-B",
+        "L3-C02-A"
+      ],
+      "articulation_next_modules": [
+        "L3-C12-B"
+      ],
+      "course_ids": [
+        "OEW-C07-01",
+        "OEW-C07-02",
+        "OEW-C07-03"
+      ],
+      "course_count": 3,
+      "total_hours": 22,
+      "competencies_provisional": [
+        "D04"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-C08-A",
+      "discipline_id": "C08",
+      "name_zh": "台灣多語語境與反刻板跨文化中介",
+      "name_en": "Taiwan Multilingual Context & Anti-Stereotype Mediation",
+      "core_question": "如何在多語台灣日常情境設計尊重差異且不本質化的跨文化中介任務？",
+      "scope_boundary": "原 C08.6 中華文化專題標記 RESEARCH。",
+      "articulation_previous_modules": [
+        "L3-C01-A"
+      ],
+      "articulation_next_modules": [
+        "L3-C09-A"
+      ],
+      "course_ids": [
+        "OEW-C08-01",
+        "OEW-C08-02"
+      ],
+      "course_count": 2,
+      "total_hours": 18,
+      "competencies_provisional": [
+        "D13"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-C09-A",
+      "discipline_id": "C09",
+      "name_zh": "台灣華語教材評估、授權快查與 TBCL 改編",
+      "name_en": "Taiwan TCSL Materials Evaluation, Licensing & TBCL Adaptation",
+      "core_question": "如何評估台灣主流華語教材並按 TBCL 2026 基準改編為逆向主題單元？",
+      "scope_boundary": "承接 13-01、MOD-C01 與 20-02；原 C09.6 標記 RESEARCH。",
+      "articulation_previous_modules": [
+        "L3-13-A",
+        "L3-C05-A"
+      ],
+      "articulation_next_modules": [
+        "L3-C12-B"
+      ],
+      "course_ids": [
+        "OEW-C09-01",
+        "OEW-C09-02",
+        "OEW-C09-03"
+      ],
+      "course_count": 3,
+      "total_hours": 20.0,
+      "competencies_provisional": [
+        "D09"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-C10-A",
+      "discipline_id": "C10",
+      "name_zh": "TBCL 2026／TOCFL 2.0 判讀與華語雙評校準",
+      "name_en": "TBCL 2026 / TOCFL 2.0 Literacy & Mandarin Rater Calibration",
+      "core_question": "如何正確判讀 TBCL 三等七級、TOCFL 2.0 與 CCCC 而不誤作非法換算？",
+      "scope_boundary": "單向承接 14-01 與 10-01/03 核心框架，已移除重複之 C10.5。",
+      "articulation_previous_modules": [
+        "L3-14-A",
+        "L3-10-A"
+      ],
+      "articulation_next_modules": [
+        "L3-C12-B"
+      ],
+      "course_ids": [
+        "OEW-C10-01",
+        "OEW-C10-02"
+      ],
+      "course_count": 2,
+      "total_hours": 18,
+      "competencies_provisional": [
+        "D10"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-C11-A",
+      "discipline_id": "C11",
+      "name_zh": "數位華語輸入、GenAI 查核與無工具遷移備案",
+      "name_en": "Digital TCSL, GenAI Verification & No-AI Offline Fallback",
+      "core_question": "如何兼顧繁體線上白板互動、查核 AI 華語中國大陸用語偏差並確保學生離線能獨立開口？",
+      "scope_boundary": "單向承接 15 與 C03-03，打破跨批雙向循環。",
+      "articulation_previous_modules": [
+        "L3-15-A",
+        "L3-C03-A"
+      ],
+      "articulation_next_modules": [
+        "L3-C12-B"
+      ],
+      "course_ids": [
+        "OEW-C11-01",
+        "OEW-C11-02",
+        "OEW-C11-03"
+      ],
+      "course_count": 3,
+      "total_hours": 21,
+      "competencies_provisional": [
+        "D14"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-C12-A",
+      "discipline_id": "C12",
+      "name_zh": "多國籍、混齡與華裔六維差異化實務",
+      "name_en": "Multinational, Multi-Age & Heritage 6D Differentiation",
+      "core_question": "如何精準診斷華裔口強識弱並在多語混齡班設計共享分層任務？",
+      "scope_boundary": "承接 16 共同核心班經與 17 通用 UDL／SEND 底盤。",
+      "articulation_previous_modules": [
+        "L3-16-B",
+        "L3-17-A"
+      ],
+      "articulation_next_modules": [
+        "L3-C12-B"
+      ],
+      "course_ids": [
+        "OEW-C12-01",
+        "OEW-C12-02"
+      ],
+      "course_count": 2,
+      "total_hours": 22,
+      "competencies_provisional": [
+        "D12"
+      ],
+      "fine_78_competency_codes": null
+    },
+    {
+      "id": "L3-C12-B",
+      "discipline_id": "C12",
+      "name_zh": "華語實務整合專題與雙評督導答辯",
+      "name_en": "TCSL Applied Practicum Capstone & Dual-Rater Defense",
+      "core_question": "如何以兩輪真實華語課堂證據與督導答辯驗證專業轉化？",
+      "scope_boundary": "嚴禁自動抵免，與 18-04 採全院一致之 Tier-4 雙評驗收標準。",
+      "articulation_previous_modules": [
+        "L3-C12-A",
+        "L3-18-A"
+      ],
+      "articulation_next_modules": [],
+      "course_ids": [
+        "OEW-C12-03"
+      ],
+      "course_count": 1,
+      "total_hours": 16,
+      "competencies_provisional": [
+        "D12"
+      ],
+      "fine_78_competency_codes": null
+    }
+  ]
+}

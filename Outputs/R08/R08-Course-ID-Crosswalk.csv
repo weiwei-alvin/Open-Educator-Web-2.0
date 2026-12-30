@@ -1,0 +1,127 @@
+﻿CrosswalkRowID,RecordKind,FinalStableID,FinalDisplayCode,FinalTitleZH,DisciplineID,TrackMode,DevelopmentStatus,IsNewADD_Outside198,MappedOriginal198_IDs,OriginalDispositions,Mapped_R02_R07_ProposalIDs,PhaseB_GapFixIDs,CrosswalkNotes
+CW-001,Active-Unified-Course,OEW-01-01,01.1,教育史、教育社會學與制度公平：從公校體制到影子教育,01,共同核心,Proposed-Needs-Expert-Review,NO,CAT-011|CAT-013|CAT-014,CAT-011:MERGE|CAT-013:MERGE|CAT-014:MERGE,NONE,R08-ADD-01-01,整合自原198目錄與R02–R07/Phase B研究成果
+CW-002,Active-Unified-Course,OEW-01-02,01.2,台灣補教與線上市場的場域比較、機會補償與利害關係人診斷,01,共同核心,Proposed-Needs-Expert-Review,NO,CAT-012|CAT-015|CAT-016,CAT-012:MERGE|CAT-015:MERGE|CAT-016:DOWNGRADE,R02-01-C01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-003,Active-Unified-Course,OEW-01-03,01.3,教師角色衝突與隱性期望自檢（微學習，禁單獨宣稱遷移）,01,共同核心,Proposed-Needs-Expert-Review,YES,NONE,ADD（原198目錄無對應）,R02-01-C02,NONE,獨立新增ADD（不計入198原分母）
+CW-004,Active-Unified-Course,OEW-02-01,02.1,兒童、青少年與成人學習者發展差異與去標籤教學調適,02,共同核心,Proposed-Needs-Expert-Review,NO,CAT-021|CAT-022,CAT-021:MERGE|CAT-022:MERGE,R02-02-C01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-005,Active-Unified-Course,OEW-02-02,02.2,動機診斷與情緒安全課室營造（SDT × SEVT × CVT）,02,共同核心,Proposed-Needs-Expert-Review,NO,CAT-023,CAT-023:REVISE,R02-02-C02,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-006,Active-Unified-Course,OEW-02-03,02.3,後設認知、自我調節學習（SRL）鷹架與課外習慣設計,02,共同核心,Proposed-Needs-Expert-Review,NO,CAT-025|CAT-026,CAT-025:MERGE|CAT-026:MERGE,R02-02-C03,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-007,Active-Unified-Course,OEW-03-01,03.1,工作記憶、認知負荷管理與新手—熟手鷹架漸撤,03,共同核心,Proposed-Needs-Expert-Review,NO,CAT-031|CAT-032,CAT-031:MERGE|CAT-032:MERGE,R02-03-C01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-008,Active-Unified-Course,OEW-03-02,03.2,提取練習、間隔與交錯的實證邊界與語言課堂防誤用,03,共同核心,Proposed-Needs-Expert-Review,NO,CAT-033|CAT-034,CAT-033:MERGE|CAT-034:MERGE,R02-03-C02,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-009,Active-Unified-Course,OEW-03-03,03.3,先備概念改變、破除教學迷思與九維度近遷移任務設計,03,共同核心,Proposed-Needs-Expert-Review,NO,CAT-035|CAT-036,CAT-035:MERGE|CAT-036:MERGE,R02-03-C03,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-010,Active-Unified-Course,OEW-03-04,03.4,情境學習、社會文化理論與社群中介學習,03,共同核心,Proposed-Needs-Expert-Review,YES,NONE,ADD（原198目錄無對應）,NONE,R08-ADD-03-01,獨立新增ADD（不計入198原分母）
+CW-011,Active-Unified-Course,OEW-04-01,04.1,教學目的衝突、師生權力、公平與照顧倫理實務思辨,04,共同核心,Proposed-Needs-Expert-Review,NO,CAT-042|CAT-043|CAT-045|CAT-046,CAT-042:MERGE|CAT-043:MERGE|CAT-045:MERGE|CAT-046:MERGE,R02-04-C01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-012,Active-Unified-Course,OEW-04-02,04.2,價值判斷、法律底線與 AI 課堂倫理兩難決策,04,共同核心,Proposed-Needs-Expert-Review,YES,NONE,ADD（原198目錄無對應）,R02-04-C02,NONE,獨立新增ADD（不計入198原分母）
+CW-013,Active-Unified-Course,OEW-04-03,04.3,教育哲學傳統、認識論與測量時代的專業判斷,04,共同核心,Proposed-Needs-Expert-Review,NO,CAT-041,CAT-041:REVISE,NONE,R08-ADD-04-01,整合自原198目錄與R02–R07/Phase B研究成果
+CW-014,Active-Unified-Course,OEW-05-01,05.1,英語語音、音韻與語流重音教學分析,05,英語獨立,Proposed-Needs-Expert-Review,NO,CAT-051|CAT-052,CAT-051:MERGE|CAT-052:MERGE,R03-L4-05-01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-015,Active-Unified-Course,OEW-05-02,05.2,英語形態學、構詞與詞彙結構分析,05,英語獨立,Proposed-Needs-Expert-Review,NO,CAT-053,CAT-053:SPLIT,NONE,R08-ADD-05-01,整合自原198目錄與R02–R07/Phase B研究成果
+CW-016,Active-Unified-Course,OEW-05-03,05.3,英語句法與形—義—用教學分析,05,英語獨立,Proposed-Needs-Expert-Review,NO,CAT-054,CAT-054:REVISE,R03-L4-05-02,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-017,Active-Unified-Course,OEW-05-04,05.4,英語語意、搭配與語用禮貌教學分析,05,英語獨立,Proposed-Needs-Expert-Review,NO,CAT-053|CAT-056,CAT-053:SPLIT|CAT-056:MERGE,R03-L4-05-03,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-018,Active-Unified-Course,OEW-05-05,05.5,英語篇章銜接、體裁與社會語言學變體,05,英語獨立,Proposed-Needs-Expert-Review,NO,CAT-055,CAT-055:REVISE,NONE,R08-ADD-05-02,整合自原198目錄與R02–R07/Phase B研究成果
+CW-019,Active-Unified-Course,OEW-05-06,05.6,英語語料庫與資料驅動學習（DDL）實務工作坊,05,英語獨立,Proposed-Needs-Expert-Review,YES,NONE,ADD（原198目錄無對應）,R03-L4-05-04,NONE,獨立新增ADD（不計入198原分母）
+CW-020,Active-Unified-Course,OEW-06-01,06.1,中介語發展、跨語言影響與偏誤診斷（英華共用）,06,共同核心,Proposed-Needs-Expert-Review,NO,CAT-061|CAT-062,CAT-061:MERGE|CAT-062:MERGE,R03-L4-06-01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-021,Active-Unified-Course,OEW-06-02,06.2,輸入、互動、推動產出與矯正回饋設計（英華共用）,06,共同核心,Proposed-Needs-Expert-Review,NO,CAT-063|CAT-064|CAT-076,CAT-063:MERGE|CAT-064:MERGE|CAT-076:MOVE,R03-L4-06-02,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-022,Active-Unified-Course,OEW-06-03,06.3,技能程序化與「會選文法卻不會寫」四階診斷實務（英華共用）,06,共同核心,Proposed-Needs-Expert-Review,NO,CAT-065,CAT-065:REVISE,R03-L4-06-03,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-023,Active-Unified-Course,OEW-06-04,06.4,學習者個體差異：性向、工作記憶、年齡與外語焦慮（英華共用）,06,共同核心,Proposed-Needs-Expert-Review,NO,CAT-024,CAT-024:MOVE,R03-L4-06-04,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-024,Active-Unified-Course,OEW-07-01,07.1,溝通式（CLT）與任務型語言教學（TBLT）選用與設計,07,框架共用＋案例分流,Proposed-Needs-Expert-Review,NO,CAT-071|CAT-072,CAT-071:MERGE|CAT-072:MERGE,R03-L4-07-01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-025,Active-Unified-Course,OEW-07-02,07.2,形式聚焦（FonF）與顯性教學（PPP／TTT）選用矩陣,07,框架共用＋案例分流,Proposed-Needs-Expert-Review,NO,CAT-075,CAT-075:REVISE,R03-L4-07-02,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-026,Active-Unified-Course,OEW-07-03,07.3,多語教學與跨語言實踐（Translanguaging）的條件與退場機制,07,框架共用＋案例分流,Proposed-Needs-Expert-Review,NO,CAT-095,CAT-095:MOVE,R03-L4-07-03,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-027,Active-Unified-Course,OEW-07-04,07.4,台灣補習班應試與線上一對一教學法折衷工作坊,07,框架共用＋案例分流,Proposed-Needs-Expert-Review,YES,NONE,ADD（原198目錄無對應）,R03-L4-07-04,NONE,獨立新增ADD（不計入198原分母）
+CW-028,Active-Unified-Course,OEW-08-01,08.1,英語發音與自然發音（Phonics）教學 PCK,08,英語獨立,Proposed-Needs-Expert-Review,YES,NONE,ADD（原198目錄無對應）,R03-L4-08-01,NONE,獨立新增ADD（不計入198原分母）
+CW-029,Active-Unified-Course,OEW-08-02,08.2,英語詞彙與語塊教學 PCK,08,英語獨立,Proposed-Needs-Expert-Review,NO,CAT-085,CAT-085:REVISE,R03-L4-08-02,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-030,Active-Unified-Course,OEW-08-03,08.3,英語動態文法教學 PCK（Grammaring）與從選擇題到自由寫作,08,英語獨立,Proposed-Needs-Expert-Review,NO,CAT-086,CAT-086:REVISE,R03-L4-08-03,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-031,Active-Unified-Course,OEW-08-04,08.4,英語聽力教學 PCK：語流解碼與後設認知,08,英語獨立,Proposed-Needs-Expert-Review,NO,CAT-081,CAT-081:REVISE,R03-L4-08-04,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-032,Active-Unified-Course,OEW-08-05,08.5,英語閱讀教學 PCK：解碼、推論與文本證據整合,08,英語獨立,Proposed-Needs-Expert-Review,NO,CAT-083,CAT-083:REVISE,R03-L4-08-05,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-033,Active-Unified-Course,OEW-08-06,08.6,英語口說教學 PCK：可理解度、流暢度、互動與回饋,08,英語獨立,Proposed-Needs-Expert-Review,NO,CAT-082,CAT-082:REVISE,R03-L4-08-06,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-034,Active-Unified-Course,OEW-08-07,08.7,英語寫作教學 PCK：過程、體裁與書面回饋（WCF）,08,英語獨立,Proposed-Needs-Expert-Review,NO,CAT-084,CAT-084:REVISE,R03-L4-08-07,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-035,Active-Unified-Course,OEW-08-08,08.8,英語整合技能、ESP 與升學／檢定應試教學策略,08,英語獨立,Proposed-Needs-Expert-Review,YES,NONE,ADD（原198目錄無對應）,R03-L4-08-08,NONE,獨立新增ADD（不計入198原分母）
+CW-036,Active-Unified-Course,OEW-08-09,08.9,全球英語（Global Englishes）、跨文化溝通與 CEFR 中介教學,08,英語獨立,Proposed-Needs-Expert-Review,YES,NONE,ADD（原198目錄無對應）,NONE,R08-ADD-08-01,獨立新增ADD（不計入198原分母）
+CW-037,Active-Unified-Course,OEW-09-01,09.1,教師自身英語能力門檻與教學專用英語自檢（微學習，禁宣稱遷移）,09,英語獨立,Proposed-Needs-Expert-Review,NO,CAT-091,CAT-091:REVISE,R03-L4-09-01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-038,Active-Unified-Course,OEW-09-02,09.2,清晰指令與指令檢核（ICQ）微演練工作坊（雙軌通用話語底盤）,09,框架共用＋案例分流,Proposed-Needs-Expert-Review,NO,CAT-093,CAT-093:REVISE,R03-L4-09-02,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-039,Active-Unified-Course,OEW-09-03,09.3,概念解說、概念檢核（CCQ）、等待與追問技巧,09,框架共用＋案例分流,Proposed-Needs-Expert-Review,NO,CAT-094|CAT-073,CAT-094:MERGE|CAT-073:MOVE,R03-L4-09-03,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-040,Active-Unified-Course,OEW-09-04,09.4,即席改述、語言分級微調與 SETT 課室話語分析,09,框架共用＋案例分流,Proposed-Needs-Expert-Review,NO,CAT-092,CAT-092:REVISE,R03-L4-09-04,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-041,Active-Unified-Course,OEW-10-01,10.1,語言測驗構念、效度論證與公平倫理,10,框架共用＋案例分流,Proposed-Needs-Expert-Review,NO,CAT-101|CAT-102,CAT-101:MERGE|CAT-102:MERGE,R03-L4-10-01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-042,Active-Unified-Course,OEW-10-02,10.2,語言分項命題、干擾選項與測驗藍圖設計,10,框架共用＋案例分流,Proposed-Needs-Expert-Review,NO,CAT-103|CAT-105,CAT-103:MERGE|CAT-105:MERGE,R03-L4-10-02,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-043,Active-Unified-Course,OEW-10-03,10.3,口說與寫作規準（Rubrics）設計與評分者校準工作坊,10,框架共用＋案例分流,Proposed-Needs-Expert-Review,NO,CAT-104,CAT-104:REVISE,R03-L4-10-03,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-044,Active-Unified-Course,OEW-10-04,10.4,CEFR／GEPT／IELTS／TOEIC 對標、分班與測驗結果用途,10,英語獨立,Proposed-Needs-Expert-Review,NO,CAT-106,CAT-106:REVISE,R03-L4-10-04,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-045,Active-Unified-Course,MOD-C01,11.2,逆向設計：從學習成果出發的教學設計（含 M0–M8 與現在完成式微課程切片）,11,共同核心,Developed-Draft-Pilot,NO,MOD-C01|CAT-111,MOD-C01:KEEP|CAT-111:MERGE,R04-11-C01,NONE,既有已開發試行草稿（repo實讀核實，保留M0–M8與MOD-C01）
+CW-046,Active-Unified-Course,OEW-11-02,11.1,零散約課與受限場域的微課程規劃,11,共同核心,Proposed-Needs-Expert-Review,YES,NONE,ADD（原198目錄無對應）,R04-11-C02,NONE,獨立新增ADD（不計入198原分母）
+CW-047,Active-Unified-Course,OEW-11-03,11.3,課程地圖、螺旋進程與 CIPP 歷程評鑑修訂,11,共同核心,Proposed-Needs-Expert-Review,NO,CAT-113|CAT-114|CAT-116,CAT-113:MERGE|CAT-114:MERGE|CAT-116:MERGE,R04-11-C03,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-048,Active-Unified-Course,OEW-12-01,12.1,任務分析、單課尺度與目標對齊教案設計,12,共同核心,Proposed-Needs-Expert-Review,NO,CAT-121|CAT-122,CAT-121:REVISE|CAT-122:DOWNGRADE,R04-12-C01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-049,Active-Unified-Course,OEW-12-02,12.2,思考出聲、範例示範與認知學徒教學實務,12,共同核心,Proposed-Needs-Expert-Review,NO,CAT-123,CAT-123:REVISE,R04-12-C02,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-050,Active-Unified-Course,OEW-12-03,12.3,權變鷹架設計、漸進撤除與責任移轉工作坊,12,共同核心,Proposed-Needs-Expert-Review,NO,CAT-124,CAT-124:REVISE,R04-12-C03,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-051,Active-Unified-Course,OEW-12-04,12.4,課中即時診斷與適應性教學調適（SRR）,12,共同核心,Proposed-Needs-Expert-Review,NO,CAT-125|CAT-126,CAT-125:MERGE|CAT-126:MERGE,R04-12-C04,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-052,Active-Unified-Course,OEW-13-01,13.1,實證導向教材評估、偏見審查與試用修訂循環,13,框架共用＋案例分流,Proposed-Needs-Expert-Review,NO,CAT-131|CAT-135|CAT-136|CAT-044,CAT-131:MERGE|CAT-135:DOWNGRADE|CAT-136:MERGE|CAT-044:MOVE,R04-13-C01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-053,Active-Unified-Course,OEW-13-02,13.2,文本分級、詞彙覆蓋率與多媒體邊界設計,13,框架共用＋案例分流,Proposed-Needs-Expert-Review,NO,CAT-133|CAT-134,CAT-133:MERGE|CAT-134:MERGE,R04-13-C02,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-054,Active-Unified-Course,OEW-13-03,13.3,CC 開放授權與教材改作合規操作（微學習，禁單獨宣稱遷移）,13,框架共用＋案例分流,Proposed-Needs-Expert-Review,NO,CAT-132,CAT-132:REVISE,R04-13-C03,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-055,Active-Unified-Course,OEW-13-04,13.4,無障礙數位教材設計（WCAG 2.2 × UDL 3.0）,13,框架共用＋案例分流,Proposed-Needs-Expert-Review,YES,NONE,ADD（原198目錄無對應）,R04-13-C04,NONE,獨立新增ADD（不計入198原分母）
+CW-056,Active-Unified-Course,OEW-14-01,14.1,形成性評量循環、有效回饋與課堂證據工具（雙軌共用底盤）,14,框架共用＋案例分流,Proposed-Needs-Expert-Review,NO,CAT-141|CAT-143|CAT-144,CAT-141:MERGE|CAT-143:DOWNGRADE|CAT-144:MERGE,R04-14-C01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-057,Active-Unified-Course,OEW-14-02,14.2,真實表現任務與分析式評分規準設計（防範標準遵從）,14,框架共用＋案例分流,Proposed-Needs-Expert-Review,NO,CAT-145,CAT-145:REVISE,R04-14-C02,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-058,Active-Unified-Course,OEW-14-03,14.3,評量取樣藍圖、教師判斷偏差校正與效度論證,14,框架共用＋案例分流,Proposed-Needs-Expert-Review,NO,CAT-142|CAT-146,CAT-142:MERGE|CAT-146:MERGE,R04-14-C03,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-059,Active-Unified-Course,OEW-15-01,15.1,教學法優先的數位決策（PICRAT × DigCompEdu）與紙本替代評估,15,框架共用＋案例分流,Proposed-Needs-Expert-Review,NO,CAT-151,CAT-151:REVISE,R04-15-C01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-060,Active-Unified-Course,OEW-15-02,15.2,同步、非同步、混成學習環境與斷線備案設計,15,框架共用＋案例分流,Proposed-Needs-Expert-Review,NO,CAT-152,CAT-152:REVISE,R04-15-C02,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-061,Active-Unified-Course,OEW-15-03,15.3,生成式 AI 教學應用、幻覺偏見查核與無 AI 遷移任務設計,15,框架共用＋案例分流,Proposed-Needs-Expert-Review,NO,CAT-153|CAT-156,CAT-153:MERGE|CAT-156:MERGE,R04-15-C03,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-062,Active-Unified-Course,OEW-16-01,16.1,實體班級常規、分組公平參與與心理安全營造（雙軌共用）,16,共同核心,Proposed-Needs-Expert-Review,NO,CAT-161|CAT-163|CAT-164|CAT-074,CAT-161:MERGE|CAT-163:MERGE|CAT-164:MERGE|CAT-074:MOVE,R05-16-C01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-063,Active-Unified-Course,OEW-16-02,16.2,正向行為引導、低衝突降溫與關係修復實務（雙軌共用）,16,共同核心,Proposed-Needs-Expert-Review,NO,CAT-162,CAT-162:REVISE,R05-16-C02,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-064,Active-Unified-Course,OEW-16-03,16.3,線上小班與一對一節奏、冷場破冰與突發中斷調控（雙軌共用）,16,共同核心,Proposed-Needs-Expert-Review,NO,CAT-165|CAT-166,CAT-165:MERGE|CAT-166:MERGE,R05-16-C03,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-065,Active-Unified-Course,OEW-17-01,17.1,差異化任務設計、UDL 3.0 與「任務障礙 vs. 能力差異」診斷,17,框架共用＋案例分流,Proposed-Needs-Expert-Review,NO,CAT-171|CAT-172|CAT-173|CAT-174,CAT-171:MERGE|CAT-172:MERGE|CAT-173:MERGE|CAT-174:MERGE,R05-17-C01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-066,Active-Unified-Course,OEW-17-02,17.2,非臨床特殊需求（SEND）覺察、合理調整與轉介邊界,17,框架共用＋案例分流,Proposed-Needs-Expert-Review,YES,NONE,ADD（原198目錄無對應）,R05-17-C02,NONE,獨立新增ADD（不計入198原分母）
+CW-067,Active-Unified-Course,OEW-17-03,17.3,異質與多語課室的跨語言鷹架與個別支持退場實作,17,框架共用＋案例分流,Proposed-Needs-Expert-Review,NO,CAT-175|CAT-176,CAT-175:MERGE|CAT-176:MERGE,R05-17-C03,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-068,Active-Unified-Course,OEW-18-01,18.1,低推論結構化觀課議課與課室錄影／非錄影覺察工作坊,18,共同核心,Proposed-Needs-Expert-Review,NO,CAT-181,CAT-181:REVISE,R05-18-C01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-069,Active-Unified-Course,OEW-18-02,18.2,微型試教、同儕回饋與角色／AI 模擬演練（含生態效度限制）,18,共同核心,Proposed-Needs-Expert-Review,NO,CAT-182,CAT-182:REVISE,R05-18-C02,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-070,Active-Unified-Course,OEW-18-03,18.3,受督導真實課堂教學實習、課堂小實驗與同儕教練,18,共同核心,Proposed-Needs-Expert-Review,NO,CAT-183|CAT-184|CAT-185,CAT-183:MERGE|CAT-184:MERGE|CAT-185:MERGE,R05-18-C03,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-071,Active-Unified-Course,OEW-18-04,18.4,證據導向教學實踐整合專題與成果答辯,18,共同核心,Proposed-Needs-Expert-Review,NO,CAT-186,CAT-186:REVISE,R05-18-C04,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-072,Active-Unified-Course,OEW-19-01,19.1,教學研究提問、文獻查核與實證可信度判讀,19,共同核心,Proposed-Needs-Expert-Review,NO,CAT-191|CAT-192,CAT-191:MERGE|CAT-192:MERGE,R05-19-C01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-073,Active-Unified-Course,OEW-19-02,19.2,小樣本課堂行動研究、探索實踐與研究倫理,19,共同核心,Proposed-Needs-Expert-Review,NO,CAT-193|CAT-195|CAT-196,CAT-193:MERGE|CAT-195:MERGE|CAT-196:MERGE,R05-19-C02,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-074,Active-Unified-Course,OEW-19-03,19.3,教育量化研究設計、準實驗與課室數據分析實務（進階選修）,19,共同核心,Proposed-Needs-Expert-Review,YES,NONE,ADD（原198目錄無對應）,NONE,R08-ADD-19-01,獨立新增ADD（不計入198原分母）
+CW-075,Active-Unified-Course,OEW-19-04,19.4,質性研究、課室話語觀察編碼與混合方法設計（進階選修）,19,共同核心,Proposed-Needs-Expert-Review,NO,CAT-194,CAT-194:REVISE,NONE,R08-ADD-19-02,整合自原198目錄與R02–R07/Phase B研究成果
+CW-076,Active-Unified-Course,OEW-20-01,20.1,兒少保護、性平三法分流與三場域安全通報須知（全院安全硬閘門）,20,共同核心,Proposed-Needs-Expert-Review,NO,CAT-201|CAT-202|CAT-203|CAT-204,CAT-201:MERGE|CAT-202:DOWNGRADE|CAT-203:MERGE|CAT-204:MERGE,R05-20-C01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-077,Active-Unified-Course,OEW-20-02,20.2,線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）,20,共同核心,Proposed-Needs-Expert-Review,NO,CAT-205|CAT-155,CAT-205:MERGE|CAT-155:MOVE,R05-20-C02|R04-15-C04,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-078,Active-Unified-Course,OEW-20-03,20.3,補習班契約履約、承攬僱傭界線與跨國教學合規（微學習，禁宣稱遷移）,20,共同核心,Proposed-Needs-Expert-Review,YES,NONE,ADD（原198目錄無對應）,R05-20-C03,NONE,獨立新增ADD（不計入198原分母）
+CW-079,Active-Unified-Course,OEW-21-01,21.1,跨文化與顧客化親師溝通、證據對話與衝突界線管理,21,共同核心,Proposed-Needs-Expert-Review,NO,CAT-211|CAT-212|CAT-206,CAT-211:MERGE|CAT-212:MERGE|CAT-206:DOWNGRADE,R05-21-C01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-080,Active-Unified-Course,OEW-21-02,21.2,教師身分、反形式主義同儕社群與非典型職涯永續規劃,21,共同核心,Proposed-Needs-Expert-Review,NO,CAT-213|CAT-214|CAT-216,CAT-213:MERGE|CAT-214:MERGE|CAT-216:MERGE,R05-21-C02,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-081,Active-Unified-Course,OEW-21-03,21.3,補教與線上教師情緒勞動調適、工作量界線與耗竭預防工作坊,21,共同核心,Proposed-Needs-Expert-Review,NO,CAT-215,CAT-215:REVISE,R05-21-C03,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-082,Active-Unified-Course,OEW-C01-01,C01.1,漢語語言學基礎補修與快速診斷（非本科速成閘門，微學習禁宣稱遷移）,C01,華語獨立,Proposed-Needs-Expert-Review,YES,NONE,ADD（原198目錄無對應）,R06-C01-01,NONE,獨立新增ADD（不計入198原分母）
+CW-083,Active-Unified-Course,OEW-C01-02,C01.2,現代漢語語言學系統基礎：音韻、語素詞界、話題句法與語篇,C01,華語獨立,Proposed-Needs-Expert-Review,NO,C01.1|C01.2,C01.1:MERGE|C01.2:MERGE,NONE,R08-ADD-C01-01,整合自原198目錄與R02–R07/Phase B研究成果
+CW-084,Active-Unified-Course,OEW-C01-03,C01.3,漢語語料庫（COCT／CEC）入門與真實用例檢索實作,C01,華語獨立,Proposed-Needs-Expert-Review,NO,C01.5,C01.5:REVISE,R06-C01-02,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-085,Active-Unified-Course,OEW-C01-04,C01.4,跨語言對比分析與反國籍刻板印象偏誤診斷,C01,華語獨立,Proposed-Needs-Expert-Review,NO,C01.3|C01.4,C01.3:MERGE|C01.4:MERGE,R06-C01-03,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-086,Active-Unified-Course,OEW-C02-01,C02.1,注音與漢語拼音雙軌轉換及台灣華語語音特徵,C02,華語獨立,Proposed-Needs-Expert-Review,NO,C02.1,C02.1:REVISE,R06-C02-01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-087,Active-Unified-Course,OEW-C02-02,C02.2,聲韻調、變調、輕聲與語流正音演練工作坊,C02,華語獨立,Proposed-Needs-Expert-Review,NO,C02.2|C02.3|C02.4,C02.2:MERGE|C02.3:MERGE|C02.4:MERGE,R06-C02-02,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-088,Active-Unified-Course,OEW-C02-03,C02.3,可理解度導向之句調正音診斷與優先序設計,C02,華語獨立,Proposed-Needs-Expert-Review,NO,C02.5|C02.6,C02.5:MERGE|C02.6:MERGE,R06-C02-03,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-089,Active-Unified-Course,OEW-C03-01,C03.1,繁體漢字構形、部件意識、形聲字與形音義辨識教學,C03,華語獨立,Proposed-Needs-Expert-Review,NO,C03.1|C03.2|C03.3,C03.1:MERGE|C03.2:MERGE|C03.3:MERGE,R06-C03-01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-090,Active-Unified-Course,OEW-C03-02,C03.2,認讀優先、識寫分流策略與正簡體漢字對照實務,C03,華語獨立,Proposed-Needs-Expert-Review,NO,C03.4|C03.5,C03.4:MERGE|C03.5:SPLIT,R06-C03-02,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-091,Active-Unified-Course,OEW-C03-03,C03.3,注音與拼音輸入法導入及漢字錯字診斷工作坊,C03,華語獨立,Proposed-Needs-Expert-Review,NO,C03.5,C03.5:SPLIT,R06-C03-03,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-092,Active-Unified-Course,OEW-C04-01,C04.1,華語教學語法三維轉化、核心句式（把／被／補語）與 TBCL 分級排序,C04,華語獨立,Proposed-Needs-Expert-Review,NO,C04.1|C04.3|C04.4|C01.6,C04.1:MERGE|C04.3:MERGE|C04.4:MERGE|C01.6:DOWNGRADE,R06-C04-01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-093,Active-Unified-Course,OEW-C04-02,C04.2,華語中介語偏誤分析與「了」字句教學全閉環,C04,華語獨立,Proposed-Needs-Expert-Review,NO,C04.2|C04.5,C04.2:MERGE|C04.5:MERGE,R06-C04-02,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-094,Active-Unified-Course,OEW-C04-03,C04.3,互動式矯正回饋與即時語法再教工作坊,C04,華語獨立,Proposed-Needs-Expert-Review,NO,C04.6,C04.6:REVISE,R06-C04-03,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-095,Active-Unified-Course,OEW-C05-01,C05.1,"TBCL 2026 修訂版（13,290 詞）實務與分級控詞",C05,華語獨立,Proposed-Needs-Expert-Review,NO,C05.3|C05.4,C05.3:REVISE|C05.4:DOWNGRADE,R06-C05-01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-096,Active-Unified-Course,OEW-C05-02,C05.2,漢語構詞法、近義詞辨析、量詞與離合詞語塊教學,C05,華語獨立,Proposed-Needs-Expert-Review,NO,C05.1|C05.2|C05.5,C05.1:MERGE|C05.2:MERGE|C05.5:MERGE,R06-C05-02,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-097,Active-Unified-Course,OEW-C05-03,C05.3,詞彙間隔提取練習與跨情境遷移活動設計,C05,華語獨立,Proposed-Needs-Expert-Review,NO,C05.6,C05.6:REVISE,R06-C05-03,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-098,Active-Unified-Course,OEW-C06-01,C06.1,華語聽力解碼、台灣日常語流與聽說困難分離診斷,C06,華語獨立,Proposed-Needs-Expert-Review,NO,C06.1,C06.1:REVISE,R06-C06-01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-099,Active-Unified-Course,OEW-C06-02,C06.2,華語口說教學：流利度、互動修補、口語鷹架與回饋（強制補正恢復獨立課）,C06,華語獨立,Proposed-Needs-Expert-Review,NO,C06.2,C06.2:REVISE,NONE,R08-ADD-C06-01,整合自原198目錄與R02–R07/Phase B研究成果
+CW-100,Active-Unified-Course,OEW-C06-03,C06.3,華語無空格閱讀斷詞與篇章策略教學,C06,華語獨立,Proposed-Needs-Expert-Review,NO,C06.3,C06.3:REVISE,R06-C06-02,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-101,Active-Unified-Course,OEW-C06-04,C06.4,華語口書面語體轉換、篇章銜接與寫作教學,C06,華語獨立,Proposed-Needs-Expert-Review,NO,C06.4,C06.4:REVISE,R06-C06-03,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-102,Active-Unified-Course,OEW-C06-05,C06.5,華語聽說讀寫整合任務設計與課堂實證專題,C06,華語獨立,Proposed-Needs-Expert-Review,NO,C06.5|C06.6,C06.5:MERGE|C06.6:MERGE,R06-C06-04,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-103,Active-Unified-Course,OEW-C07-01,C07.1,華語教師標準口語示範、自然變體與 TBCL 動態控詞,C07,華語獨立,Proposed-Needs-Expert-Review,NO,C07.1|C07.3,C07.1:MERGE|C07.3:MERGE,R07-C07-01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-104,Active-Unified-Course,OEW-C07-02,C07.2,零起點指令精簡、不用翻譯釋義與即時糾錯演練工作坊,C07,華語獨立,Proposed-Needs-Expert-Review,NO,C07.2|C07.4|C07.6,C07.2:MERGE|C07.4:MERGE|C07.6:MERGE,R07-C07-02,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-105,Active-Unified-Course,OEW-C07-03,C07.3,以 SETT 與話輪分析診斷華語課室互動偏差,C07,華語獨立,Proposed-Needs-Expert-Review,NO,C07.5,C07.5:REVISE,R07-C07-03,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-106,Active-Unified-Course,OEW-C08-01,C08.1,台灣多語語境、跨地區華語變體與日常禮貌語用教學,C08,華語獨立,Proposed-Needs-Expert-Review,NO,C08.1|C08.2|C08.3|C08.5,C08.1:MERGE|C08.2:DOWNGRADE|C08.3:MERGE|C08.5:MERGE,R07-C08-01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-107,Active-Unified-Course,OEW-C08-02,C08.2,跨文化中介任務設計與文化刻板印象五項審查,C08,華語獨立,Proposed-Needs-Expert-Review,NO,C08.4,C08.4:REVISE,R07-C08-02,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-108,Active-Unified-Course,OEW-C09-01,C09.1,台灣主流華語教材評估、著作權紅線與素材選用,C09,華語獨立,Proposed-Needs-Expert-Review,NO,C09.1|C09.2,C09.1:REVISE|C09.2:DOWNGRADE,R07-C09-01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-109,Active-Unified-Course,OEW-C09-02,C09.2,台灣補教與線上華語教師教材授權快查手冊（微學習，禁宣稱遷移）,C09,華語獨立,Proposed-Needs-Expert-Review,YES,NONE,ADD（原198目錄無對應）,R07-C09-02,NONE,獨立新增ADD（不計入198原分母）
+CW-110,Active-Unified-Course,OEW-C09-03,C09.3,TBCL 2026 分級改編、真實對話轉化與華語主題逆向單元設計,C09,華語獨立,Proposed-Needs-Expert-Review,NO,C09.3|C09.4|C09.5,C09.3:MERGE|C09.4:MERGE|C09.5:MERGE,R07-C09-03,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-111,Active-Unified-Course,OEW-C10-01,C10.1,TBCL 2026 三等七級解讀、TOCFL 2.0／CCCC 判讀與不換算紅線,C10,華語獨立,Proposed-Needs-Expert-Review,NO,C10.1|C10.2,C10.1:MERGE|C10.2:MERGE,R07-C10-01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-112,Active-Unified-Course,OEW-C10-02,C10.2,華語分班測驗、TOCFL 診斷與口寫雙評校準實作,C10,華語獨立,Proposed-Needs-Expert-Review,NO,C10.3|C10.4|C10.6,C10.3:MERGE|C10.4:MERGE|C10.6:MERGE,R07-C10-02,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-113,Active-Unified-Course,OEW-C11-01,C11.1,繁體輸入法設定、同步白板互動與線上／混成華語課室設計,C11,華語獨立,Proposed-Needs-Expert-Review,NO,C11.1|C11.2|C11.3|C11.4,C11.1:MERGE|C11.2:DOWNGRADE|C11.3:MERGE|C11.4:MERGE,R07-C11-01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-114,Active-Unified-Course,OEW-C11-02,C11.2,生成式 AI 華語例句與台灣用法查核及兒少個資紅線,C11,華語獨立,Proposed-Needs-Expert-Review,NO,C11.5,C11.5:REVISE,R07-C11-02,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-115,Active-Unified-Course,OEW-C11-03,C11.3,AI 對話後無工具獨立口說與線上華語斷網備案工作坊,C11,華語獨立,Proposed-Needs-Expert-Review,NO,C11.6,C11.6:REVISE,R07-C11-03,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-116,Active-Unified-Course,OEW-C12-01,C12.1,多國籍與華裔／非華裔六維差異診斷（含口強識弱與 SEND 三元分流）,C12,華語獨立,Proposed-Needs-Expert-Review,NO,C12.1|C12.2|C12.4,C12.1:MERGE|C12.2:MERGE|C12.4:MERGE,R07-C12-01,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-117,Active-Unified-Course,OEW-C12-02,C12.2,混齡與多語華語班之 UDL 分層任務、公平參與與跨文化班經,C12,華語獨立,Proposed-Needs-Expert-Review,NO,C12.3|C12.5,C12.3:MERGE|C12.5:MERGE,R07-C12-02,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-118,Active-Unified-Course,OEW-C12-03,C12.3,華語實務整合專題：真實課室困境診斷、差異介入與證據驗證,C12,華語獨立,Proposed-Needs-Expert-Review,NO,C12.6,C12.6:REVISE,R07-C12-03,NONE,整合自原198目錄與R02–R07/Phase B研究成果
+CW-119,NonActive-RESEARCH,RESEARCH-CAT-066,06.6,流暢度、自動化與遷移,06,共同,Unresolved-Research,NO,CAT-066,CAT-066:RESEARCH,NONE,NONE,標記RESEARCH（未定案）
+CW-120,NonActive-REMOVE,REMOVED (covered-in: OEW-08-08),09.6,英語授課與學術解說,09,英文,Removed-Redundant,NO,CAT-096,CAT-096:REMOVE,NONE,NONE,刪除覆蓋影響：原EMI／大學學術全英語解說偏離台灣補習班、兒少與一般線上一對一核心對象；學術英語需求由進階選修OEW-08-08（ESP）承接，零核心路徑損失。
+CW-121,NonActive-RESEARCH,RESEARCH-CAT-115,11.5,跨領域主題課程,11,共同,Unresolved-Research,NO,CAT-115,CAT-115:RESEARCH,NONE,NONE,標記RESEARCH（未定案）
+CW-122,NonActive-REMOVE,REMOVED (covered-in: OEW-15-03),15.4,可重現的 AI 備課流程,15,英文,Removed-Redundant,NO,CAT-154,CAT-154:REMOVE,NONE,NONE,刪除覆蓋影響：『可重現的AI備課流程』易使OEW滑向『AI備課工具教學』（違反SPEC §1產品定位），其合規與查核核心已由OEW-15-03完整覆蓋，無能力缺口。
+CW-123,NonActive-RESEARCH,RESEARCH-C03.6,C03.6,繁簡轉換與台灣生活識字,C03,華語,Unresolved-Research,NO,C03.6,C03.6:RESEARCH,NONE,NONE,標記RESEARCH（未定案）
+CW-124,NonActive-RESEARCH,RESEARCH-C08.6,C08.6,議題討論與文化反思,C08,華語,Unresolved-Research,NO,C08.6,C08.6:RESEARCH,NONE,NONE,標記RESEARCH（未定案）
+CW-125,NonActive-RESEARCH,RESEARCH-C09.6,C09.6,語言中心與線上一對一課綱,C09,華語,Unresolved-Research,NO,C09.6,C09.6:RESEARCH,NONE,NONE,標記RESEARCH（未定案）
+CW-126,NonActive-REMOVE,REMOVED (covered-in: OEW-14-01),C10.5,課堂形成性評量與再教,C10,華語,Removed-Redundant,NO,C10.5,C10.5:REMOVE,NONE,NONE,刪除覆蓋影響：『課堂形成性評量與再教』與升格為雙軌共同核心之OEW-14-01完全重複，違反R04→R07防重工契約（H-C10-01）；移除後華語教師直接修習共同核心OEW-14-01（附華語實例），零能力損失。

@@ -1,0 +1,5445 @@
+{
+  "schema_version": "OEW-R08-v1.0",
+  "generated_date": "2026-12-30",
+  "verification_note": "本檔之無環、無失效 ID 與拓撲排序結果為自動化圖論結構驗證，不等同於教學順序之實證學業驗證。",
+  "resolved_cross_batch_conflicts": [
+    {
+      "conflict": "14 教育評量 ↔ 10 語言測驗",
+      "resolution": "單向 14-01/02 → 10-01/02/03（打破雙向循環）"
+    },
+    {
+      "conflict": "C02 華語語音 ↔ C07 華語課室語言",
+      "resolution": "單向 C02-01 → C07-01/02（打破雙向循環）"
+    },
+    {
+      "conflict": "C03 漢字輸入 ↔ C11 數位華語",
+      "resolution": "單向 C03-03 → C11-01（打破雙向循環）"
+    },
+    {
+      "conflict": "14-01 vs C10.5 重複",
+      "resolution": "移除 C10.5，華語評量統一單向承接 OEW-14-01"
+    },
+    {
+      "conflict": "R04-15-C04 / 13-C03 / C09-02 / 20-02 四重法遵重疊",
+      "resolution": "R04-15-C04 併入全院唯一硬閘門 OEW-20-02；13-03 與 C09-02 保留微查手冊並單向依賴 20-02"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "OEW-01-01",
+      "display_code": "01.1",
+      "discipline_id": "01",
+      "track_layer": "共同核心",
+      "tier": "專業基礎",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-01-02",
+      "display_code": "01.2",
+      "discipline_id": "01",
+      "track_layer": "共同核心",
+      "tier": "專業實踐",
+      "hours_total": 8
+    },
+    {
+      "id": "OEW-01-03",
+      "display_code": "01.3",
+      "discipline_id": "01",
+      "track_layer": "共同核心",
+      "tier": "專業基礎",
+      "hours_total": 3
+    },
+    {
+      "id": "OEW-02-01",
+      "display_code": "02.1",
+      "discipline_id": "02",
+      "track_layer": "共同核心",
+      "tier": "專業基礎",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-02-02",
+      "display_code": "02.2",
+      "discipline_id": "02",
+      "track_layer": "共同核心",
+      "tier": "專業實踐",
+      "hours_total": 12
+    },
+    {
+      "id": "OEW-02-03",
+      "display_code": "02.3",
+      "discipline_id": "02",
+      "track_layer": "共同核心",
+      "tier": "進階專精",
+      "hours_total": 8
+    },
+    {
+      "id": "OEW-03-01",
+      "display_code": "03.1",
+      "discipline_id": "03",
+      "track_layer": "共同核心",
+      "tier": "專業基礎",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-03-02",
+      "display_code": "03.2",
+      "discipline_id": "03",
+      "track_layer": "共同核心",
+      "tier": "專業實踐",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-03-03",
+      "display_code": "03.3",
+      "discipline_id": "03",
+      "track_layer": "共同核心",
+      "tier": "進階專精",
+      "hours_total": 8
+    },
+    {
+      "id": "OEW-03-04",
+      "display_code": "03.4",
+      "discipline_id": "03",
+      "track_layer": "共同核心",
+      "tier": "專業基礎",
+      "hours_total": 8
+    },
+    {
+      "id": "OEW-04-01",
+      "display_code": "04.1",
+      "discipline_id": "04",
+      "track_layer": "共同核心",
+      "tier": "專業實踐",
+      "hours_total": 8
+    },
+    {
+      "id": "OEW-04-02",
+      "display_code": "04.2",
+      "discipline_id": "04",
+      "track_layer": "共同核心",
+      "tier": "專業實踐",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-04-03",
+      "display_code": "04.3",
+      "discipline_id": "04",
+      "track_layer": "共同核心",
+      "tier": "進階專精",
+      "hours_total": 8
+    },
+    {
+      "id": "OEW-05-01",
+      "display_code": "05.1",
+      "discipline_id": "05",
+      "track_layer": "英語獨立",
+      "tier": "專業基礎",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-05-02",
+      "display_code": "05.2",
+      "discipline_id": "05",
+      "track_layer": "英語獨立",
+      "tier": "專業基礎",
+      "hours_total": 8
+    },
+    {
+      "id": "OEW-05-03",
+      "display_code": "05.3",
+      "discipline_id": "05",
+      "track_layer": "英語獨立",
+      "tier": "專業基礎",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-05-04",
+      "display_code": "05.4",
+      "discipline_id": "05",
+      "track_layer": "英語獨立",
+      "tier": "進階專精",
+      "hours_total": 8
+    },
+    {
+      "id": "OEW-05-05",
+      "display_code": "05.5",
+      "discipline_id": "05",
+      "track_layer": "英語獨立",
+      "tier": "進階專精",
+      "hours_total": 8
+    },
+    {
+      "id": "OEW-05-06",
+      "display_code": "05.6",
+      "discipline_id": "05",
+      "track_layer": "英語獨立",
+      "tier": "進階專精",
+      "hours_total": 6
+    },
+    {
+      "id": "OEW-06-01",
+      "display_code": "06.1",
+      "discipline_id": "06",
+      "track_layer": "共同核心",
+      "tier": "專業基礎",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-06-02",
+      "display_code": "06.2",
+      "discipline_id": "06",
+      "track_layer": "共同核心",
+      "tier": "專業實踐",
+      "hours_total": 12
+    },
+    {
+      "id": "OEW-06-03",
+      "display_code": "06.3",
+      "discipline_id": "06",
+      "track_layer": "共同核心",
+      "tier": "專業實踐",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-06-04",
+      "display_code": "06.4",
+      "discipline_id": "06",
+      "track_layer": "共同核心",
+      "tier": "進階專精",
+      "hours_total": 8
+    },
+    {
+      "id": "OEW-07-01",
+      "display_code": "07.1",
+      "discipline_id": "07",
+      "track_layer": "框架共用＋案例分流",
+      "tier": "專業實踐",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-07-02",
+      "display_code": "07.2",
+      "discipline_id": "07",
+      "track_layer": "框架共用＋案例分流",
+      "tier": "專業實踐",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-07-03",
+      "display_code": "07.3",
+      "discipline_id": "07",
+      "track_layer": "框架共用＋案例分流",
+      "tier": "進階專精",
+      "hours_total": 8
+    },
+    {
+      "id": "OEW-07-04",
+      "display_code": "07.4",
+      "discipline_id": "07",
+      "track_layer": "框架共用＋案例分流",
+      "tier": "專業實踐",
+      "hours_total": 8
+    },
+    {
+      "id": "OEW-08-01",
+      "display_code": "08.1",
+      "discipline_id": "08",
+      "track_layer": "英語獨立",
+      "tier": "專業實踐",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-08-02",
+      "display_code": "08.2",
+      "discipline_id": "08",
+      "track_layer": "英語獨立",
+      "tier": "專業實踐",
+      "hours_total": 8
+    },
+    {
+      "id": "OEW-08-03",
+      "display_code": "08.3",
+      "discipline_id": "08",
+      "track_layer": "英語獨立",
+      "tier": "專業實踐",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-08-04",
+      "display_code": "08.4",
+      "discipline_id": "08",
+      "track_layer": "英語獨立",
+      "tier": "專業實踐",
+      "hours_total": 8
+    },
+    {
+      "id": "OEW-08-05",
+      "display_code": "08.5",
+      "discipline_id": "08",
+      "track_layer": "英語獨立",
+      "tier": "專業實踐",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-08-06",
+      "display_code": "08.6",
+      "discipline_id": "08",
+      "track_layer": "英語獨立",
+      "tier": "專業實踐",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-08-07",
+      "display_code": "08.7",
+      "discipline_id": "08",
+      "track_layer": "英語獨立",
+      "tier": "專業實踐",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-08-08",
+      "display_code": "08.8",
+      "discipline_id": "08",
+      "track_layer": "英語獨立",
+      "tier": "進階專精",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-08-09",
+      "display_code": "08.9",
+      "discipline_id": "08",
+      "track_layer": "英語獨立",
+      "tier": "進階專精",
+      "hours_total": 8
+    },
+    {
+      "id": "OEW-09-01",
+      "display_code": "09.1",
+      "discipline_id": "09",
+      "track_layer": "英語獨立",
+      "tier": "專業基礎",
+      "hours_total": 3
+    },
+    {
+      "id": "OEW-09-02",
+      "display_code": "09.2",
+      "discipline_id": "09",
+      "track_layer": "框架共用＋案例分流",
+      "tier": "專業實踐",
+      "hours_total": 6
+    },
+    {
+      "id": "OEW-09-03",
+      "display_code": "09.3",
+      "discipline_id": "09",
+      "track_layer": "框架共用＋案例分流",
+      "tier": "專業實踐",
+      "hours_total": 8
+    },
+    {
+      "id": "OEW-09-04",
+      "display_code": "09.4",
+      "discipline_id": "09",
+      "track_layer": "框架共用＋案例分流",
+      "tier": "進階專精",
+      "hours_total": 8
+    },
+    {
+      "id": "OEW-10-01",
+      "display_code": "10.1",
+      "discipline_id": "10",
+      "track_layer": "框架共用＋案例分流",
+      "tier": "專業實踐",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-10-02",
+      "display_code": "10.2",
+      "discipline_id": "10",
+      "track_layer": "框架共用＋案例分流",
+      "tier": "專業實踐",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-10-03",
+      "display_code": "10.3",
+      "discipline_id": "10",
+      "track_layer": "框架共用＋案例分流",
+      "tier": "專業實踐",
+      "hours_total": 8
+    },
+    {
+      "id": "OEW-10-04",
+      "display_code": "10.4",
+      "discipline_id": "10",
+      "track_layer": "英語獨立",
+      "tier": "進階專精",
+      "hours_total": 8
+    },
+    {
+      "id": "MOD-C01",
+      "display_code": "11.2",
+      "discipline_id": "11",
+      "track_layer": "共同核心",
+      "tier": "專業實踐",
+      "hours_total": 24
+    },
+    {
+      "id": "OEW-11-02",
+      "display_code": "11.1",
+      "discipline_id": "11",
+      "track_layer": "共同核心",
+      "tier": "專業實踐",
+      "hours_total": 6
+    },
+    {
+      "id": "OEW-11-03",
+      "display_code": "11.3",
+      "discipline_id": "11",
+      "track_layer": "共同核心",
+      "tier": "進階專精",
+      "hours_total": 12
+    },
+    {
+      "id": "OEW-12-01",
+      "display_code": "12.1",
+      "discipline_id": "12",
+      "track_layer": "共同核心",
+      "tier": "專業實踐",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-12-02",
+      "display_code": "12.2",
+      "discipline_id": "12",
+      "track_layer": "共同核心",
+      "tier": "專業實踐",
+      "hours_total": 6
+    },
+    {
+      "id": "OEW-12-03",
+      "display_code": "12.3",
+      "discipline_id": "12",
+      "track_layer": "共同核心",
+      "tier": "專業實踐",
+      "hours_total": 8
+    },
+    {
+      "id": "OEW-12-04",
+      "display_code": "12.4",
+      "discipline_id": "12",
+      "track_layer": "共同核心",
+      "tier": "進階專精",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-13-01",
+      "display_code": "13.1",
+      "discipline_id": "13",
+      "track_layer": "框架共用＋案例分流",
+      "tier": "專業實踐",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-13-02",
+      "display_code": "13.2",
+      "discipline_id": "13",
+      "track_layer": "框架共用＋案例分流",
+      "tier": "專業實踐",
+      "hours_total": 8
+    },
+    {
+      "id": "OEW-13-03",
+      "display_code": "13.3",
+      "discipline_id": "13",
+      "track_layer": "框架共用＋案例分流",
+      "tier": "專業基礎",
+      "hours_total": 3
+    },
+    {
+      "id": "OEW-13-04",
+      "display_code": "13.4",
+      "discipline_id": "13",
+      "track_layer": "框架共用＋案例分流",
+      "tier": "進階專精",
+      "hours_total": 6
+    },
+    {
+      "id": "OEW-14-01",
+      "display_code": "14.1",
+      "discipline_id": "14",
+      "track_layer": "框架共用＋案例分流",
+      "tier": "專業實踐",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-14-02",
+      "display_code": "14.2",
+      "discipline_id": "14",
+      "track_layer": "框架共用＋案例分流",
+      "tier": "專業實踐",
+      "hours_total": 8
+    },
+    {
+      "id": "OEW-14-03",
+      "display_code": "14.3",
+      "discipline_id": "14",
+      "track_layer": "框架共用＋案例分流",
+      "tier": "進階專精",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-15-01",
+      "display_code": "15.1",
+      "discipline_id": "15",
+      "track_layer": "框架共用＋案例分流",
+      "tier": "專業實踐",
+      "hours_total": 6
+    },
+    {
+      "id": "OEW-15-02",
+      "display_code": "15.2",
+      "discipline_id": "15",
+      "track_layer": "框架共用＋案例分流",
+      "tier": "專業實踐",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-15-03",
+      "display_code": "15.3",
+      "discipline_id": "15",
+      "track_layer": "框架共用＋案例分流",
+      "tier": "專業實踐",
+      "hours_total": 12
+    },
+    {
+      "id": "OEW-16-01",
+      "display_code": "16.1",
+      "discipline_id": "16",
+      "track_layer": "共同核心",
+      "tier": "專業實踐",
+      "hours_total": 12
+    },
+    {
+      "id": "OEW-16-02",
+      "display_code": "16.2",
+      "discipline_id": "16",
+      "track_layer": "共同核心",
+      "tier": "專業實踐",
+      "hours_total": 6
+    },
+    {
+      "id": "OEW-16-03",
+      "display_code": "16.3",
+      "discipline_id": "16",
+      "track_layer": "共同核心",
+      "tier": "專業實踐",
+      "hours_total": 6
+    },
+    {
+      "id": "OEW-17-01",
+      "display_code": "17.1",
+      "discipline_id": "17",
+      "track_layer": "框架共用＋案例分流",
+      "tier": "專業實踐",
+      "hours_total": 12
+    },
+    {
+      "id": "OEW-17-02",
+      "display_code": "17.2",
+      "discipline_id": "17",
+      "track_layer": "框架共用＋案例分流",
+      "tier": "專業實踐",
+      "hours_total": 6
+    },
+    {
+      "id": "OEW-17-03",
+      "display_code": "17.3",
+      "discipline_id": "17",
+      "track_layer": "框架共用＋案例分流",
+      "tier": "進階專精",
+      "hours_total": 6
+    },
+    {
+      "id": "OEW-18-01",
+      "display_code": "18.1",
+      "discipline_id": "18",
+      "track_layer": "共同核心",
+      "tier": "專業實踐",
+      "hours_total": 6
+    },
+    {
+      "id": "OEW-18-02",
+      "display_code": "18.2",
+      "discipline_id": "18",
+      "track_layer": "共同核心",
+      "tier": "專業實踐",
+      "hours_total": 6
+    },
+    {
+      "id": "OEW-18-03",
+      "display_code": "18.3",
+      "discipline_id": "18",
+      "track_layer": "共同核心",
+      "tier": "整合實作",
+      "hours_total": 16
+    },
+    {
+      "id": "OEW-18-04",
+      "display_code": "18.4",
+      "discipline_id": "18",
+      "track_layer": "共同核心",
+      "tier": "整合實作",
+      "hours_total": 12
+    },
+    {
+      "id": "OEW-19-01",
+      "display_code": "19.1",
+      "discipline_id": "19",
+      "track_layer": "共同核心",
+      "tier": "專業基礎",
+      "hours_total": 6
+    },
+    {
+      "id": "OEW-19-02",
+      "display_code": "19.2",
+      "discipline_id": "19",
+      "track_layer": "共同核心",
+      "tier": "專業實踐",
+      "hours_total": 12
+    },
+    {
+      "id": "OEW-19-03",
+      "display_code": "19.3",
+      "discipline_id": "19",
+      "track_layer": "共同核心",
+      "tier": "進階專精",
+      "hours_total": 12
+    },
+    {
+      "id": "OEW-19-04",
+      "display_code": "19.4",
+      "discipline_id": "19",
+      "track_layer": "共同核心",
+      "tier": "進階專精",
+      "hours_total": 12
+    },
+    {
+      "id": "OEW-20-01",
+      "display_code": "20.1",
+      "discipline_id": "20",
+      "track_layer": "共同核心",
+      "tier": "專業基礎",
+      "hours_total": 3
+    },
+    {
+      "id": "OEW-20-02",
+      "display_code": "20.2",
+      "discipline_id": "20",
+      "track_layer": "共同核心",
+      "tier": "專業基礎",
+      "hours_total": 5
+    },
+    {
+      "id": "OEW-20-03",
+      "display_code": "20.3",
+      "discipline_id": "20",
+      "track_layer": "共同核心",
+      "tier": "專業基礎",
+      "hours_total": 2.5
+    },
+    {
+      "id": "OEW-21-01",
+      "display_code": "21.1",
+      "discipline_id": "21",
+      "track_layer": "共同核心",
+      "tier": "專業實踐",
+      "hours_total": 6
+    },
+    {
+      "id": "OEW-21-02",
+      "display_code": "21.2",
+      "discipline_id": "21",
+      "track_layer": "共同核心",
+      "tier": "專業實踐",
+      "hours_total": 6
+    },
+    {
+      "id": "OEW-21-03",
+      "display_code": "21.3",
+      "discipline_id": "21",
+      "track_layer": "共同核心",
+      "tier": "專業實踐",
+      "hours_total": 4
+    },
+    {
+      "id": "OEW-C01-01",
+      "display_code": "C01.1",
+      "discipline_id": "C01",
+      "track_layer": "華語獨立",
+      "tier": "專業基礎",
+      "hours_total": 6
+    },
+    {
+      "id": "OEW-C01-02",
+      "display_code": "C01.2",
+      "discipline_id": "C01",
+      "track_layer": "華語獨立",
+      "tier": "專業基礎",
+      "hours_total": 12
+    },
+    {
+      "id": "OEW-C01-03",
+      "display_code": "C01.3",
+      "discipline_id": "C01",
+      "track_layer": "華語獨立",
+      "tier": "進階專精",
+      "hours_total": 7
+    },
+    {
+      "id": "OEW-C01-04",
+      "display_code": "C01.4",
+      "discipline_id": "C01",
+      "track_layer": "華語獨立",
+      "tier": "專業實踐",
+      "hours_total": 14
+    },
+    {
+      "id": "OEW-C02-01",
+      "display_code": "C02.1",
+      "discipline_id": "C02",
+      "track_layer": "華語獨立",
+      "tier": "專業基礎",
+      "hours_total": 6
+    },
+    {
+      "id": "OEW-C02-02",
+      "display_code": "C02.2",
+      "discipline_id": "C02",
+      "track_layer": "華語獨立",
+      "tier": "專業實踐",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-C02-03",
+      "display_code": "C02.3",
+      "discipline_id": "C02",
+      "track_layer": "華語獨立",
+      "tier": "專業實踐",
+      "hours_total": 12
+    },
+    {
+      "id": "OEW-C03-01",
+      "display_code": "C03.1",
+      "discipline_id": "C03",
+      "track_layer": "華語獨立",
+      "tier": "專業實踐",
+      "hours_total": 12
+    },
+    {
+      "id": "OEW-C03-02",
+      "display_code": "C03.2",
+      "discipline_id": "C03",
+      "track_layer": "華語獨立",
+      "tier": "專業實踐",
+      "hours_total": 8
+    },
+    {
+      "id": "OEW-C03-03",
+      "display_code": "C03.3",
+      "discipline_id": "C03",
+      "track_layer": "華語獨立",
+      "tier": "專業實踐",
+      "hours_total": 6
+    },
+    {
+      "id": "OEW-C04-01",
+      "display_code": "C04.1",
+      "discipline_id": "C04",
+      "track_layer": "華語獨立",
+      "tier": "專業實踐",
+      "hours_total": 14
+    },
+    {
+      "id": "OEW-C04-02",
+      "display_code": "C04.2",
+      "discipline_id": "C04",
+      "track_layer": "華語獨立",
+      "tier": "專業實踐",
+      "hours_total": 14
+    },
+    {
+      "id": "OEW-C04-03",
+      "display_code": "C04.3",
+      "discipline_id": "C04",
+      "track_layer": "華語獨立",
+      "tier": "專業實踐",
+      "hours_total": 8
+    },
+    {
+      "id": "OEW-C05-01",
+      "display_code": "C05.1",
+      "discipline_id": "C05",
+      "track_layer": "華語獨立",
+      "tier": "專業實踐",
+      "hours_total": 7
+    },
+    {
+      "id": "OEW-C05-02",
+      "display_code": "C05.2",
+      "discipline_id": "C05",
+      "track_layer": "華語獨立",
+      "tier": "專業實踐",
+      "hours_total": 12
+    },
+    {
+      "id": "OEW-C05-03",
+      "display_code": "C05.3",
+      "discipline_id": "C05",
+      "track_layer": "華語獨立",
+      "tier": "進階專精",
+      "hours_total": 7
+    },
+    {
+      "id": "OEW-C06-01",
+      "display_code": "C06.1",
+      "discipline_id": "C06",
+      "track_layer": "華語獨立",
+      "tier": "專業實踐",
+      "hours_total": 12
+    },
+    {
+      "id": "OEW-C06-02",
+      "display_code": "C06.2",
+      "discipline_id": "C06",
+      "track_layer": "華語獨立",
+      "tier": "專業實踐",
+      "hours_total": 12
+    },
+    {
+      "id": "OEW-C06-03",
+      "display_code": "C06.3",
+      "discipline_id": "C06",
+      "track_layer": "華語獨立",
+      "tier": "專業實踐",
+      "hours_total": 12
+    },
+    {
+      "id": "OEW-C06-04",
+      "display_code": "C06.4",
+      "discipline_id": "C06",
+      "track_layer": "華語獨立",
+      "tier": "進階專精",
+      "hours_total": 8
+    },
+    {
+      "id": "OEW-C06-05",
+      "display_code": "C06.5",
+      "discipline_id": "C06",
+      "track_layer": "華語獨立",
+      "tier": "整合實作",
+      "hours_total": 16
+    },
+    {
+      "id": "OEW-C07-01",
+      "display_code": "C07.1",
+      "discipline_id": "C07",
+      "track_layer": "華語獨立",
+      "tier": "專業實踐",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-C07-02",
+      "display_code": "C07.2",
+      "discipline_id": "C07",
+      "track_layer": "華語獨立",
+      "tier": "專業實踐",
+      "hours_total": 6
+    },
+    {
+      "id": "OEW-C07-03",
+      "display_code": "C07.3",
+      "discipline_id": "C07",
+      "track_layer": "華語獨立",
+      "tier": "進階專精",
+      "hours_total": 6
+    },
+    {
+      "id": "OEW-C08-01",
+      "display_code": "C08.1",
+      "discipline_id": "C08",
+      "track_layer": "華語獨立",
+      "tier": "專業實踐",
+      "hours_total": 8
+    },
+    {
+      "id": "OEW-C08-02",
+      "display_code": "C08.2",
+      "discipline_id": "C08",
+      "track_layer": "華語獨立",
+      "tier": "進階專精",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-C09-01",
+      "display_code": "C09.1",
+      "discipline_id": "C09",
+      "track_layer": "華語獨立",
+      "tier": "專業實踐",
+      "hours_total": 6
+    },
+    {
+      "id": "OEW-C09-02",
+      "display_code": "C09.2",
+      "discipline_id": "C09",
+      "track_layer": "華語獨立",
+      "tier": "專業基礎",
+      "hours_total": 2.0
+    },
+    {
+      "id": "OEW-C09-03",
+      "display_code": "C09.3",
+      "discipline_id": "C09",
+      "track_layer": "華語獨立",
+      "tier": "專業實踐",
+      "hours_total": 12
+    },
+    {
+      "id": "OEW-C10-01",
+      "display_code": "C10.1",
+      "discipline_id": "C10",
+      "track_layer": "華語獨立",
+      "tier": "專業實踐",
+      "hours_total": 6
+    },
+    {
+      "id": "OEW-C10-02",
+      "display_code": "C10.2",
+      "discipline_id": "C10",
+      "track_layer": "華語獨立",
+      "tier": "專業實踐",
+      "hours_total": 12
+    },
+    {
+      "id": "OEW-C11-01",
+      "display_code": "C11.1",
+      "discipline_id": "C11",
+      "track_layer": "華語獨立",
+      "tier": "專業實踐",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-C11-02",
+      "display_code": "C11.2",
+      "discipline_id": "C11",
+      "track_layer": "華語獨立",
+      "tier": "專業實踐",
+      "hours_total": 6
+    },
+    {
+      "id": "OEW-C11-03",
+      "display_code": "C11.3",
+      "discipline_id": "C11",
+      "track_layer": "華語獨立",
+      "tier": "專業實踐",
+      "hours_total": 5
+    },
+    {
+      "id": "OEW-C12-01",
+      "display_code": "C12.1",
+      "discipline_id": "C12",
+      "track_layer": "華語獨立",
+      "tier": "專業實踐",
+      "hours_total": 12
+    },
+    {
+      "id": "OEW-C12-02",
+      "display_code": "C12.2",
+      "discipline_id": "C12",
+      "track_layer": "華語獨立",
+      "tier": "專業實踐",
+      "hours_total": 10
+    },
+    {
+      "id": "OEW-C12-03",
+      "display_code": "C12.3",
+      "discipline_id": "C12",
+      "track_layer": "華語獨立",
+      "tier": "整合實作",
+      "hours_total": 16
+    }
+  ],
+  "tracks": {
+    "english_track": {
+      "track": "English-Track",
+      "node_count": 81,
+      "required_edge_count": 101,
+      "recommended_edge_count": 74,
+      "node_ids": [
+        "OEW-01-01",
+        "OEW-01-02",
+        "OEW-01-03",
+        "OEW-02-01",
+        "OEW-02-02",
+        "OEW-02-03",
+        "OEW-03-01",
+        "OEW-03-02",
+        "OEW-03-03",
+        "OEW-03-04",
+        "OEW-04-01",
+        "OEW-04-02",
+        "OEW-04-03",
+        "OEW-05-01",
+        "OEW-05-02",
+        "OEW-05-03",
+        "OEW-05-04",
+        "OEW-05-05",
+        "OEW-05-06",
+        "OEW-06-01",
+        "OEW-06-02",
+        "OEW-06-03",
+        "OEW-06-04",
+        "OEW-07-01",
+        "OEW-07-02",
+        "OEW-07-03",
+        "OEW-07-04",
+        "OEW-08-01",
+        "OEW-08-02",
+        "OEW-08-03",
+        "OEW-08-04",
+        "OEW-08-05",
+        "OEW-08-06",
+        "OEW-08-07",
+        "OEW-08-08",
+        "OEW-08-09",
+        "OEW-09-01",
+        "OEW-09-02",
+        "OEW-09-03",
+        "OEW-09-04",
+        "OEW-10-01",
+        "OEW-10-02",
+        "OEW-10-03",
+        "OEW-10-04",
+        "MOD-C01",
+        "OEW-11-02",
+        "OEW-11-03",
+        "OEW-12-01",
+        "OEW-12-02",
+        "OEW-12-03",
+        "OEW-12-04",
+        "OEW-13-01",
+        "OEW-13-02",
+        "OEW-13-03",
+        "OEW-13-04",
+        "OEW-14-01",
+        "OEW-14-02",
+        "OEW-14-03",
+        "OEW-15-01",
+        "OEW-15-02",
+        "OEW-15-03",
+        "OEW-16-01",
+        "OEW-16-02",
+        "OEW-16-03",
+        "OEW-17-01",
+        "OEW-17-02",
+        "OEW-17-03",
+        "OEW-18-01",
+        "OEW-18-02",
+        "OEW-18-03",
+        "OEW-18-04",
+        "OEW-19-01",
+        "OEW-19-02",
+        "OEW-19-03",
+        "OEW-19-04",
+        "OEW-20-01",
+        "OEW-20-02",
+        "OEW-20-03",
+        "OEW-21-01",
+        "OEW-21-02",
+        "OEW-21-03"
+      ],
+      "required_edges": [
+        {
+          "from": "OEW-01-01",
+          "to": "OEW-01-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-02-01",
+          "to": "OEW-02-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-02-02",
+          "to": "OEW-02-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-03-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-03-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-03-02",
+          "to": "OEW-03-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-01-01",
+          "to": "OEW-04-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-04-01",
+          "to": "OEW-04-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-04-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-04-01",
+          "to": "OEW-04-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-05-02",
+          "to": "OEW-05-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-05-03",
+          "to": "OEW-05-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-05-03",
+          "to": "OEW-05-05",
+          "type": "required"
+        },
+        {
+          "from": "OEW-05-03",
+          "to": "OEW-05-06",
+          "type": "required"
+        },
+        {
+          "from": "OEW-05-04",
+          "to": "OEW-05-06",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-01",
+          "to": "OEW-06-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-01",
+          "to": "OEW-06-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-06-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-01",
+          "to": "OEW-06-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-02-01",
+          "to": "OEW-06-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-02",
+          "to": "OEW-07-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-01",
+          "to": "OEW-07-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-03",
+          "to": "OEW-07-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-01",
+          "to": "OEW-07-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-07-01",
+          "to": "OEW-07-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-07-01",
+          "to": "OEW-07-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-07-02",
+          "to": "OEW-07-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-05-01",
+          "to": "OEW-08-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-01",
+          "to": "OEW-08-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-05-02",
+          "to": "OEW-08-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-03-02",
+          "to": "OEW-08-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-05-03",
+          "to": "OEW-08-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-03",
+          "to": "OEW-08-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-05-01",
+          "to": "OEW-08-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-02",
+          "to": "OEW-08-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-05-03",
+          "to": "OEW-08-05",
+          "type": "required"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-08-05",
+          "type": "required"
+        },
+        {
+          "from": "OEW-05-01",
+          "to": "OEW-08-06",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-02",
+          "to": "OEW-08-06",
+          "type": "required"
+        },
+        {
+          "from": "OEW-07-01",
+          "to": "OEW-08-06",
+          "type": "required"
+        },
+        {
+          "from": "OEW-05-03",
+          "to": "OEW-08-07",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-03",
+          "to": "OEW-08-07",
+          "type": "required"
+        },
+        {
+          "from": "OEW-08-03",
+          "to": "OEW-08-07",
+          "type": "required"
+        },
+        {
+          "from": "OEW-08-03",
+          "to": "OEW-08-08",
+          "type": "required"
+        },
+        {
+          "from": "OEW-08-06",
+          "to": "OEW-08-08",
+          "type": "required"
+        },
+        {
+          "from": "OEW-08-07",
+          "to": "OEW-08-08",
+          "type": "required"
+        },
+        {
+          "from": "OEW-05-05",
+          "to": "OEW-08-09",
+          "type": "required"
+        },
+        {
+          "from": "OEW-07-01",
+          "to": "OEW-08-09",
+          "type": "required"
+        },
+        {
+          "from": "OEW-09-02",
+          "to": "OEW-09-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-09-03",
+          "to": "OEW-09-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-10-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-10-01",
+          "to": "OEW-10-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-10-01",
+          "to": "OEW-10-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-02",
+          "to": "OEW-10-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-10-01",
+          "to": "OEW-10-04",
+          "type": "required"
+        },
+        {
+          "from": "MOD-C01",
+          "to": "OEW-11-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-11-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-12-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-12-01",
+          "to": "OEW-12-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-12-01",
+          "to": "OEW-12-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-12-02",
+          "to": "OEW-12-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-12-03",
+          "to": "OEW-12-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-12-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-13-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-13-01",
+          "to": "OEW-13-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-13-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-13-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-13-01",
+          "to": "OEW-13-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-14-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-14-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-02",
+          "to": "OEW-14-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-15-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-15-01",
+          "to": "OEW-15-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-15-01",
+          "to": "OEW-15-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-15-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-16-01",
+          "to": "OEW-16-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-01",
+          "to": "OEW-16-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-02-01",
+          "to": "OEW-17-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-16-01",
+          "to": "OEW-17-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-17-01",
+          "to": "OEW-17-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-01",
+          "to": "OEW-17-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-17-01",
+          "to": "OEW-17-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-07-03",
+          "to": "OEW-17-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-01",
+          "to": "OEW-18-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-18-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-18-01",
+          "to": "OEW-18-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-12-01",
+          "to": "OEW-18-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-18-01",
+          "to": "OEW-18-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-12-01",
+          "to": "OEW-18-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-18-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-16-01",
+          "to": "OEW-18-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-18-03",
+          "to": "OEW-18-04",
+          "type": "required"
+        },
+        {
+          "from": "MOD-C01",
+          "to": "OEW-18-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-19-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-19-01",
+          "to": "OEW-19-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-01",
+          "to": "OEW-19-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-19-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-19-01",
+          "to": "OEW-19-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-19-01",
+          "to": "OEW-19-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-01",
+          "to": "OEW-21-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-01-02",
+          "to": "OEW-21-02",
+          "type": "required"
+        }
+      ],
+      "recommended_edges": [
+        {
+          "from": "OEW-01-01",
+          "to": "OEW-01-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-01-01",
+          "to": "OEW-02-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-02-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-02-01",
+          "to": "OEW-03-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-01-01",
+          "to": "OEW-03-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-02-01",
+          "to": "OEW-03-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-20-01",
+          "to": "OEW-04-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-01-01",
+          "to": "OEW-04-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-05-01",
+          "to": "OEW-05-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-05-02",
+          "to": "OEW-05-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-05-04",
+          "to": "OEW-05-05",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-05-03",
+          "to": "OEW-06-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-04",
+          "to": "OEW-06-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-02",
+          "to": "OEW-06-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-02-02",
+          "to": "OEW-06-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-04",
+          "to": "OEW-07-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-07-01",
+          "to": "OEW-07-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-01-02",
+          "to": "OEW-07-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-07-02",
+          "to": "OEW-08-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-06-02",
+          "to": "OEW-08-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-07-02",
+          "to": "OEW-08-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-08-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-08-02",
+          "to": "OEW-08-05",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-09-02",
+          "to": "OEW-08-06",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-05-05",
+          "to": "OEW-08-07",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-07-04",
+          "to": "OEW-08-08",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-10-04",
+          "to": "OEW-08-08",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-08-06",
+          "to": "OEW-08-09",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-05-01",
+          "to": "OEW-09-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-09-01",
+          "to": "OEW-09-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-06-02",
+          "to": "OEW-09-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-18-01",
+          "to": "OEW-09-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-06-01",
+          "to": "OEW-10-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-02",
+          "to": "OEW-10-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-10-02",
+          "to": "OEW-10-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-11-02",
+          "to": "MOD-C01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "MOD-C01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-01-02",
+          "to": "OEW-11-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-03",
+          "to": "OEW-11-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-12-01",
+          "type": "recommended"
+        },
+        {
+          "from": "MOD-C01",
+          "to": "OEW-12-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-09-02",
+          "to": "OEW-12-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-04",
+          "to": "OEW-12-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-17-01",
+          "to": "OEW-12-04",
+          "type": "recommended"
+        },
+        {
+          "from": "MOD-C01",
+          "to": "OEW-13-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-13-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-17-01",
+          "to": "OEW-13-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-02",
+          "to": "OEW-14-01",
+          "type": "recommended"
+        },
+        {
+          "from": "MOD-C01",
+          "to": "OEW-14-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-12-01",
+          "to": "OEW-15-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-16-03",
+          "to": "OEW-15-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-04-02",
+          "to": "OEW-15-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-02-02",
+          "to": "OEW-16-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-02-02",
+          "to": "OEW-16-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-09-02",
+          "to": "OEW-16-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-17-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-18-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-09-02",
+          "to": "OEW-18-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-18-02",
+          "to": "OEW-18-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-19-01",
+          "to": "OEW-18-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-03",
+          "to": "OEW-18-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-19-02",
+          "to": "OEW-18-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-03",
+          "to": "OEW-19-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-19-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-18-01",
+          "to": "OEW-19-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-03",
+          "to": "OEW-19-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-18-01",
+          "to": "OEW-19-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-09-04",
+          "to": "OEW-19-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-20-01",
+          "to": "OEW-20-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-03",
+          "to": "OEW-21-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-04-01",
+          "to": "OEW-21-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-20-03",
+          "to": "OEW-21-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-21-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-21-01",
+          "to": "OEW-21-03",
+          "type": "recommended"
+        }
+      ],
+      "topological_order_required": [
+        "MOD-C01",
+        "OEW-01-01",
+        "OEW-01-03",
+        "OEW-02-01",
+        "OEW-03-01",
+        "OEW-03-04",
+        "OEW-05-01",
+        "OEW-05-02",
+        "OEW-05-03",
+        "OEW-06-01",
+        "OEW-09-01",
+        "OEW-09-02",
+        "OEW-11-02",
+        "OEW-14-01",
+        "OEW-16-01",
+        "OEW-16-03",
+        "OEW-20-01",
+        "OEW-20-02",
+        "OEW-20-03",
+        "OEW-21-03",
+        "OEW-01-02",
+        "OEW-04-01",
+        "OEW-02-02",
+        "OEW-03-02",
+        "OEW-12-01",
+        "OEW-05-04",
+        "OEW-05-05",
+        "OEW-08-05",
+        "OEW-06-02",
+        "OEW-06-03",
+        "OEW-06-04",
+        "OEW-08-01",
+        "OEW-09-03",
+        "OEW-10-01",
+        "OEW-11-03",
+        "OEW-14-02",
+        "OEW-17-01",
+        "OEW-16-02",
+        "OEW-21-01",
+        "OEW-13-01",
+        "OEW-13-03",
+        "OEW-15-01",
+        "OEW-18-01",
+        "OEW-19-01",
+        "OEW-21-02",
+        "OEW-04-02",
+        "OEW-04-03",
+        "OEW-02-03",
+        "OEW-03-03",
+        "OEW-08-02",
+        "OEW-12-02",
+        "OEW-05-06",
+        "OEW-07-01",
+        "OEW-08-04",
+        "OEW-07-02",
+        "OEW-08-03",
+        "OEW-09-04",
+        "OEW-10-02",
+        "OEW-10-04",
+        "OEW-10-03",
+        "OEW-14-03",
+        "OEW-17-02",
+        "OEW-13-02",
+        "OEW-13-04",
+        "OEW-15-02",
+        "OEW-15-03",
+        "OEW-18-02",
+        "OEW-18-03",
+        "OEW-19-02",
+        "OEW-19-03",
+        "OEW-19-04",
+        "OEW-12-03",
+        "OEW-07-03",
+        "OEW-08-06",
+        "OEW-08-09",
+        "OEW-07-04",
+        "OEW-08-07",
+        "OEW-18-04",
+        "OEW-12-04",
+        "OEW-17-03",
+        "OEW-08-08"
+      ],
+      "validation": {
+        "broken_id_count": 0,
+        "broken_ids": [],
+        "required_dag_cycle_count": 0,
+        "required_dag_cycle_nodes": [],
+        "full_graph_cycle_count": 0,
+        "full_graph_cycle_nodes": [],
+        "max_required_depth": 4,
+        "entry_node_count": 20,
+        "entry_nodes": [
+          "MOD-C01",
+          "OEW-01-01",
+          "OEW-01-03",
+          "OEW-02-01",
+          "OEW-03-01",
+          "OEW-03-04",
+          "OEW-05-01",
+          "OEW-05-02",
+          "OEW-05-03",
+          "OEW-06-01",
+          "OEW-09-01",
+          "OEW-09-02",
+          "OEW-11-02",
+          "OEW-14-01",
+          "OEW-16-01",
+          "OEW-16-03",
+          "OEW-20-01",
+          "OEW-20-02",
+          "OEW-20-03",
+          "OEW-21-03"
+        ],
+        "terminal_node_count": 42,
+        "terminal_nodes": [
+          "OEW-01-03",
+          "OEW-02-03",
+          "OEW-03-03",
+          "OEW-03-04",
+          "OEW-04-02",
+          "OEW-04-03",
+          "OEW-05-06",
+          "OEW-06-04",
+          "OEW-07-04",
+          "OEW-08-01",
+          "OEW-08-02",
+          "OEW-08-04",
+          "OEW-08-05",
+          "OEW-08-08",
+          "OEW-08-09",
+          "OEW-09-01",
+          "OEW-09-04",
+          "OEW-10-02",
+          "OEW-10-03",
+          "OEW-10-04",
+          "OEW-11-02",
+          "OEW-11-03",
+          "OEW-12-04",
+          "OEW-13-02",
+          "OEW-13-03",
+          "OEW-13-04",
+          "OEW-14-03",
+          "OEW-15-02",
+          "OEW-15-03",
+          "OEW-16-02",
+          "OEW-16-03",
+          "OEW-17-02",
+          "OEW-17-03",
+          "OEW-18-02",
+          "OEW-18-04",
+          "OEW-19-02",
+          "OEW-19-03",
+          "OEW-19-04",
+          "OEW-20-03",
+          "OEW-21-01",
+          "OEW-21-02",
+          "OEW-21-03"
+        ]
+      }
+    },
+    "mandarin_track": {
+      "track": "Mandarin-Track",
+      "node_count": 101,
+      "required_edge_count": 146,
+      "recommended_edge_count": 102,
+      "node_ids": [
+        "OEW-01-01",
+        "OEW-01-02",
+        "OEW-01-03",
+        "OEW-02-01",
+        "OEW-02-02",
+        "OEW-02-03",
+        "OEW-03-01",
+        "OEW-03-02",
+        "OEW-03-03",
+        "OEW-03-04",
+        "OEW-04-01",
+        "OEW-04-02",
+        "OEW-04-03",
+        "OEW-06-01",
+        "OEW-06-02",
+        "OEW-06-03",
+        "OEW-06-04",
+        "OEW-07-01",
+        "OEW-07-02",
+        "OEW-07-03",
+        "OEW-07-04",
+        "OEW-09-02",
+        "OEW-09-03",
+        "OEW-09-04",
+        "OEW-10-01",
+        "OEW-10-02",
+        "OEW-10-03",
+        "MOD-C01",
+        "OEW-11-02",
+        "OEW-11-03",
+        "OEW-12-01",
+        "OEW-12-02",
+        "OEW-12-03",
+        "OEW-12-04",
+        "OEW-13-01",
+        "OEW-13-02",
+        "OEW-13-03",
+        "OEW-13-04",
+        "OEW-14-01",
+        "OEW-14-02",
+        "OEW-14-03",
+        "OEW-15-01",
+        "OEW-15-02",
+        "OEW-15-03",
+        "OEW-16-01",
+        "OEW-16-02",
+        "OEW-16-03",
+        "OEW-17-01",
+        "OEW-17-02",
+        "OEW-17-03",
+        "OEW-18-01",
+        "OEW-18-02",
+        "OEW-18-03",
+        "OEW-18-04",
+        "OEW-19-01",
+        "OEW-19-02",
+        "OEW-19-03",
+        "OEW-19-04",
+        "OEW-20-01",
+        "OEW-20-02",
+        "OEW-20-03",
+        "OEW-21-01",
+        "OEW-21-02",
+        "OEW-21-03",
+        "OEW-C01-01",
+        "OEW-C01-02",
+        "OEW-C01-03",
+        "OEW-C01-04",
+        "OEW-C02-01",
+        "OEW-C02-02",
+        "OEW-C02-03",
+        "OEW-C03-01",
+        "OEW-C03-02",
+        "OEW-C03-03",
+        "OEW-C04-01",
+        "OEW-C04-02",
+        "OEW-C04-03",
+        "OEW-C05-01",
+        "OEW-C05-02",
+        "OEW-C05-03",
+        "OEW-C06-01",
+        "OEW-C06-02",
+        "OEW-C06-03",
+        "OEW-C06-04",
+        "OEW-C06-05",
+        "OEW-C07-01",
+        "OEW-C07-02",
+        "OEW-C07-03",
+        "OEW-C08-01",
+        "OEW-C08-02",
+        "OEW-C09-01",
+        "OEW-C09-02",
+        "OEW-C09-03",
+        "OEW-C10-01",
+        "OEW-C10-02",
+        "OEW-C11-01",
+        "OEW-C11-02",
+        "OEW-C11-03",
+        "OEW-C12-01",
+        "OEW-C12-02",
+        "OEW-C12-03"
+      ],
+      "required_edges": [
+        {
+          "from": "OEW-01-01",
+          "to": "OEW-01-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-02-01",
+          "to": "OEW-02-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-02-02",
+          "to": "OEW-02-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-03-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-03-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-03-02",
+          "to": "OEW-03-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-01-01",
+          "to": "OEW-04-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-04-01",
+          "to": "OEW-04-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-04-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-04-01",
+          "to": "OEW-04-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-01",
+          "to": "OEW-06-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-01",
+          "to": "OEW-06-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-06-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-01",
+          "to": "OEW-06-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-02-01",
+          "to": "OEW-06-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-02",
+          "to": "OEW-07-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-01",
+          "to": "OEW-07-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-03",
+          "to": "OEW-07-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-01",
+          "to": "OEW-07-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-07-01",
+          "to": "OEW-07-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-07-01",
+          "to": "OEW-07-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-07-02",
+          "to": "OEW-07-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-09-02",
+          "to": "OEW-09-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-09-03",
+          "to": "OEW-09-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-10-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-10-01",
+          "to": "OEW-10-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-10-01",
+          "to": "OEW-10-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-02",
+          "to": "OEW-10-03",
+          "type": "required"
+        },
+        {
+          "from": "MOD-C01",
+          "to": "OEW-11-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-11-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C10-01",
+          "to": "OEW-11-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-12-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-12-01",
+          "to": "OEW-12-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-12-01",
+          "to": "OEW-12-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-12-02",
+          "to": "OEW-12-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-12-03",
+          "to": "OEW-12-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-12-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-13-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-13-01",
+          "to": "OEW-13-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-13-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-13-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-13-01",
+          "to": "OEW-13-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-14-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-14-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-02",
+          "to": "OEW-14-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-15-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-15-01",
+          "to": "OEW-15-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-15-01",
+          "to": "OEW-15-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-15-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-16-01",
+          "to": "OEW-16-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-01",
+          "to": "OEW-16-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-02-01",
+          "to": "OEW-17-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-16-01",
+          "to": "OEW-17-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-17-01",
+          "to": "OEW-17-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-01",
+          "to": "OEW-17-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-17-01",
+          "to": "OEW-17-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-07-03",
+          "to": "OEW-17-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-01",
+          "to": "OEW-18-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-18-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-18-01",
+          "to": "OEW-18-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-12-01",
+          "to": "OEW-18-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-18-01",
+          "to": "OEW-18-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-12-01",
+          "to": "OEW-18-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-18-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-16-01",
+          "to": "OEW-18-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-18-03",
+          "to": "OEW-18-04",
+          "type": "required"
+        },
+        {
+          "from": "MOD-C01",
+          "to": "OEW-18-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-19-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-19-01",
+          "to": "OEW-19-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-01",
+          "to": "OEW-19-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-19-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-19-01",
+          "to": "OEW-19-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-19-01",
+          "to": "OEW-19-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-01",
+          "to": "OEW-21-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-01-02",
+          "to": "OEW-21-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C01-02",
+          "to": "OEW-C01-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C01-02",
+          "to": "OEW-C01-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-01",
+          "to": "OEW-C01-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C01-02",
+          "to": "OEW-C02-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C02-01",
+          "to": "OEW-C02-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C02-02",
+          "to": "OEW-C02-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-01",
+          "to": "OEW-C02-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C01-02",
+          "to": "OEW-C03-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C03-01",
+          "to": "OEW-C03-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C03-01",
+          "to": "OEW-C03-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C02-01",
+          "to": "OEW-C03-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C01-02",
+          "to": "OEW-C04-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-01",
+          "to": "OEW-C04-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C04-01",
+          "to": "OEW-C04-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-03",
+          "to": "OEW-C04-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C04-01",
+          "to": "OEW-C04-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-02",
+          "to": "OEW-C04-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C01-02",
+          "to": "OEW-C05-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C05-01",
+          "to": "OEW-C05-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C05-01",
+          "to": "OEW-C05-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-03-02",
+          "to": "OEW-C05-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C02-01",
+          "to": "OEW-C06-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-02",
+          "to": "OEW-C06-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C02-02",
+          "to": "OEW-C06-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C04-01",
+          "to": "OEW-C06-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-07-01",
+          "to": "OEW-C06-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C03-01",
+          "to": "OEW-C06-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C05-01",
+          "to": "OEW-C06-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C04-01",
+          "to": "OEW-C06-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C06-03",
+          "to": "OEW-C06-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C06-01",
+          "to": "OEW-C06-05",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C06-02",
+          "to": "OEW-C06-05",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C06-03",
+          "to": "OEW-C06-05",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-01",
+          "to": "OEW-C06-05",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-C06-05",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C02-01",
+          "to": "OEW-C07-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C05-01",
+          "to": "OEW-C07-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C07-01",
+          "to": "OEW-C07-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-09-02",
+          "to": "OEW-C07-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C07-02",
+          "to": "OEW-C07-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-18-01",
+          "to": "OEW-C07-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C01-02",
+          "to": "OEW-C08-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C08-01",
+          "to": "OEW-C08-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-C09-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C05-01",
+          "to": "OEW-C09-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-C09-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C09-01",
+          "to": "OEW-C09-03",
+          "type": "required"
+        },
+        {
+          "from": "MOD-C01",
+          "to": "OEW-C09-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-C10-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C05-01",
+          "to": "OEW-C10-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C10-01",
+          "to": "OEW-C10-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-02",
+          "to": "OEW-C10-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C03-03",
+          "to": "OEW-C11-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-15-01",
+          "to": "OEW-C11-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C11-01",
+          "to": "OEW-C11-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-15-03",
+          "to": "OEW-C11-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-C11-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C11-01",
+          "to": "OEW-C11-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C11-02",
+          "to": "OEW-C11-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-17-01",
+          "to": "OEW-C12-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-17-02",
+          "to": "OEW-C12-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C12-01",
+          "to": "OEW-C12-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-16-01",
+          "to": "OEW-C12-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-01",
+          "to": "OEW-C12-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-C12-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-18-01",
+          "to": "OEW-C12-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C07-02",
+          "to": "OEW-C12-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C09-03",
+          "to": "OEW-C12-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C10-02",
+          "to": "OEW-C12-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C11-03",
+          "to": "OEW-C12-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C12-02",
+          "to": "OEW-C12-03",
+          "type": "required"
+        }
+      ],
+      "recommended_edges": [
+        {
+          "from": "OEW-01-01",
+          "to": "OEW-01-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-01-01",
+          "to": "OEW-02-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-02-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-02-01",
+          "to": "OEW-03-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-01-01",
+          "to": "OEW-03-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-02-01",
+          "to": "OEW-03-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-20-01",
+          "to": "OEW-04-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-01-01",
+          "to": "OEW-04-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C01-02",
+          "to": "OEW-06-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-04",
+          "to": "OEW-06-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-02",
+          "to": "OEW-06-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-02-02",
+          "to": "OEW-06-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-04",
+          "to": "OEW-07-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-07-01",
+          "to": "OEW-07-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-01-02",
+          "to": "OEW-07-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-06-02",
+          "to": "OEW-09-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-18-01",
+          "to": "OEW-09-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-06-01",
+          "to": "OEW-10-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-02",
+          "to": "OEW-10-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-11-02",
+          "to": "MOD-C01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "MOD-C01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C10-01",
+          "to": "MOD-C01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-01-02",
+          "to": "OEW-11-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-03",
+          "to": "OEW-11-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C10-02",
+          "to": "OEW-11-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-12-01",
+          "type": "recommended"
+        },
+        {
+          "from": "MOD-C01",
+          "to": "OEW-12-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C10-01",
+          "to": "OEW-12-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-09-02",
+          "to": "OEW-12-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-04",
+          "to": "OEW-12-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-17-01",
+          "to": "OEW-12-04",
+          "type": "recommended"
+        },
+        {
+          "from": "MOD-C01",
+          "to": "OEW-13-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-13-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-17-01",
+          "to": "OEW-13-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-02",
+          "to": "OEW-14-01",
+          "type": "recommended"
+        },
+        {
+          "from": "MOD-C01",
+          "to": "OEW-14-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-12-01",
+          "to": "OEW-15-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-16-03",
+          "to": "OEW-15-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-04-02",
+          "to": "OEW-15-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-02-02",
+          "to": "OEW-16-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-02-02",
+          "to": "OEW-16-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-09-02",
+          "to": "OEW-16-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-17-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-18-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-09-02",
+          "to": "OEW-18-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C07-02",
+          "to": "OEW-18-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-18-02",
+          "to": "OEW-18-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-19-01",
+          "to": "OEW-18-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C10-01",
+          "to": "OEW-18-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-03",
+          "to": "OEW-18-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-19-02",
+          "to": "OEW-18-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C10-02",
+          "to": "OEW-18-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-03",
+          "to": "OEW-19-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-19-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-18-01",
+          "to": "OEW-19-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-03",
+          "to": "OEW-19-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-18-01",
+          "to": "OEW-19-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C07-03",
+          "to": "OEW-19-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-20-01",
+          "to": "OEW-20-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-03",
+          "to": "OEW-21-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C10-02",
+          "to": "OEW-21-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-04-01",
+          "to": "OEW-21-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-20-03",
+          "to": "OEW-21-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-21-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-21-01",
+          "to": "OEW-21-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C01-01",
+          "to": "OEW-C01-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C01-03",
+          "to": "OEW-C01-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C01-04",
+          "to": "OEW-C02-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-C03-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-02",
+          "to": "OEW-C03-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C03-02",
+          "to": "OEW-C03-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-07-02",
+          "to": "OEW-C04-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C01-04",
+          "to": "OEW-C04-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C04-02",
+          "to": "OEW-C04-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C01-03",
+          "to": "OEW-C05-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C05-02",
+          "to": "OEW-C05-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C05-01",
+          "to": "OEW-C06-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C05-01",
+          "to": "OEW-C06-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-C06-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C05-02",
+          "to": "OEW-C06-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C06-04",
+          "to": "OEW-C06-05",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-18-01",
+          "to": "OEW-C06-05",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-09-02",
+          "to": "OEW-C07-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-09-03",
+          "to": "OEW-C07-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-09-04",
+          "to": "OEW-C07-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-04",
+          "to": "OEW-C08-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-07-01",
+          "to": "OEW-C08-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-13-01",
+          "to": "OEW-C09-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C08-02",
+          "to": "OEW-C09-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-13-02",
+          "to": "OEW-C09-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-10-01",
+          "to": "OEW-C10-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-10-03",
+          "to": "OEW-C10-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-15-02",
+          "to": "OEW-C11-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-16-03",
+          "to": "OEW-C11-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C05-01",
+          "to": "OEW-C11-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C06-02",
+          "to": "OEW-C11-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C08-01",
+          "to": "OEW-C12-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C03-02",
+          "to": "OEW-C12-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-16-03",
+          "to": "OEW-C12-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C08-02",
+          "to": "OEW-C12-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C06-05",
+          "to": "OEW-C12-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-18-03",
+          "to": "OEW-C12-03",
+          "type": "recommended"
+        }
+      ],
+      "topological_order_required": [
+        "MOD-C01",
+        "OEW-01-01",
+        "OEW-01-03",
+        "OEW-02-01",
+        "OEW-03-01",
+        "OEW-03-04",
+        "OEW-06-01",
+        "OEW-09-02",
+        "OEW-11-02",
+        "OEW-14-01",
+        "OEW-16-01",
+        "OEW-16-03",
+        "OEW-20-01",
+        "OEW-20-02",
+        "OEW-20-03",
+        "OEW-21-03",
+        "OEW-C01-01",
+        "OEW-C01-02",
+        "OEW-01-02",
+        "OEW-04-01",
+        "OEW-02-02",
+        "OEW-03-02",
+        "OEW-12-01",
+        "OEW-06-02",
+        "OEW-06-03",
+        "OEW-06-04",
+        "OEW-09-03",
+        "OEW-10-01",
+        "OEW-14-02",
+        "OEW-17-01",
+        "OEW-16-02",
+        "OEW-21-01",
+        "OEW-13-01",
+        "OEW-13-03",
+        "OEW-15-01",
+        "OEW-18-01",
+        "OEW-19-01",
+        "OEW-C09-02",
+        "OEW-C01-03",
+        "OEW-C01-04",
+        "OEW-C02-01",
+        "OEW-C03-01",
+        "OEW-C04-01",
+        "OEW-C05-01",
+        "OEW-C08-01",
+        "OEW-21-02",
+        "OEW-04-02",
+        "OEW-04-03",
+        "OEW-02-03",
+        "OEW-03-03",
+        "OEW-12-02",
+        "OEW-07-01",
+        "OEW-07-02",
+        "OEW-09-04",
+        "OEW-10-02",
+        "OEW-10-03",
+        "OEW-14-03",
+        "OEW-17-02",
+        "OEW-13-02",
+        "OEW-13-04",
+        "OEW-15-02",
+        "OEW-15-03",
+        "OEW-18-02",
+        "OEW-18-03",
+        "OEW-19-02",
+        "OEW-19-03",
+        "OEW-19-04",
+        "OEW-C02-02",
+        "OEW-C06-01",
+        "OEW-C03-02",
+        "OEW-C03-03",
+        "OEW-C04-02",
+        "OEW-C04-03",
+        "OEW-C05-02",
+        "OEW-C05-03",
+        "OEW-C06-03",
+        "OEW-C07-01",
+        "OEW-C09-01",
+        "OEW-C10-01",
+        "OEW-C08-02",
+        "OEW-12-03",
+        "OEW-07-03",
+        "OEW-07-04",
+        "OEW-C12-01",
+        "OEW-18-04",
+        "OEW-C02-03",
+        "OEW-C06-02",
+        "OEW-C11-01",
+        "OEW-C06-04",
+        "OEW-C07-02",
+        "OEW-C09-03",
+        "OEW-11-03",
+        "OEW-C10-02",
+        "OEW-12-04",
+        "OEW-17-03",
+        "OEW-C12-02",
+        "OEW-C06-05",
+        "OEW-C11-02",
+        "OEW-C07-03",
+        "OEW-C11-03",
+        "OEW-C12-03"
+      ],
+      "validation": {
+        "broken_id_count": 0,
+        "broken_ids": [],
+        "required_dag_cycle_count": 0,
+        "required_dag_cycle_nodes": [],
+        "full_graph_cycle_count": 0,
+        "full_graph_cycle_nodes": [],
+        "max_required_depth": 6,
+        "entry_node_count": 18,
+        "entry_nodes": [
+          "MOD-C01",
+          "OEW-01-01",
+          "OEW-01-03",
+          "OEW-02-01",
+          "OEW-03-01",
+          "OEW-03-04",
+          "OEW-06-01",
+          "OEW-09-02",
+          "OEW-11-02",
+          "OEW-14-01",
+          "OEW-16-01",
+          "OEW-16-03",
+          "OEW-20-01",
+          "OEW-20-02",
+          "OEW-20-03",
+          "OEW-21-03",
+          "OEW-C01-01",
+          "OEW-C01-02"
+        ],
+        "terminal_node_count": 46,
+        "terminal_nodes": [
+          "OEW-01-03",
+          "OEW-02-03",
+          "OEW-03-03",
+          "OEW-03-04",
+          "OEW-04-02",
+          "OEW-04-03",
+          "OEW-06-04",
+          "OEW-07-04",
+          "OEW-09-04",
+          "OEW-10-02",
+          "OEW-10-03",
+          "OEW-11-02",
+          "OEW-11-03",
+          "OEW-12-04",
+          "OEW-13-02",
+          "OEW-13-03",
+          "OEW-13-04",
+          "OEW-14-03",
+          "OEW-15-02",
+          "OEW-16-02",
+          "OEW-16-03",
+          "OEW-17-03",
+          "OEW-18-02",
+          "OEW-18-04",
+          "OEW-19-02",
+          "OEW-19-03",
+          "OEW-19-04",
+          "OEW-20-03",
+          "OEW-21-01",
+          "OEW-21-02",
+          "OEW-21-03",
+          "OEW-C01-01",
+          "OEW-C01-03",
+          "OEW-C01-04",
+          "OEW-C02-03",
+          "OEW-C03-02",
+          "OEW-C04-02",
+          "OEW-C04-03",
+          "OEW-C05-02",
+          "OEW-C05-03",
+          "OEW-C06-04",
+          "OEW-C06-05",
+          "OEW-C07-03",
+          "OEW-C08-02",
+          "OEW-C09-02",
+          "OEW-C12-03"
+        ]
+      }
+    },
+    "global_union": {
+      "track": "Global-Union",
+      "node_count": 118,
+      "required_edge_count": 173,
+      "recommended_edge_count": 120,
+      "node_ids": [
+        "OEW-01-01",
+        "OEW-01-02",
+        "OEW-01-03",
+        "OEW-02-01",
+        "OEW-02-02",
+        "OEW-02-03",
+        "OEW-03-01",
+        "OEW-03-02",
+        "OEW-03-03",
+        "OEW-03-04",
+        "OEW-04-01",
+        "OEW-04-02",
+        "OEW-04-03",
+        "OEW-05-01",
+        "OEW-05-02",
+        "OEW-05-03",
+        "OEW-05-04",
+        "OEW-05-05",
+        "OEW-05-06",
+        "OEW-06-01",
+        "OEW-06-02",
+        "OEW-06-03",
+        "OEW-06-04",
+        "OEW-07-01",
+        "OEW-07-02",
+        "OEW-07-03",
+        "OEW-07-04",
+        "OEW-08-01",
+        "OEW-08-02",
+        "OEW-08-03",
+        "OEW-08-04",
+        "OEW-08-05",
+        "OEW-08-06",
+        "OEW-08-07",
+        "OEW-08-08",
+        "OEW-08-09",
+        "OEW-09-01",
+        "OEW-09-02",
+        "OEW-09-03",
+        "OEW-09-04",
+        "OEW-10-01",
+        "OEW-10-02",
+        "OEW-10-03",
+        "OEW-10-04",
+        "MOD-C01",
+        "OEW-11-02",
+        "OEW-11-03",
+        "OEW-12-01",
+        "OEW-12-02",
+        "OEW-12-03",
+        "OEW-12-04",
+        "OEW-13-01",
+        "OEW-13-02",
+        "OEW-13-03",
+        "OEW-13-04",
+        "OEW-14-01",
+        "OEW-14-02",
+        "OEW-14-03",
+        "OEW-15-01",
+        "OEW-15-02",
+        "OEW-15-03",
+        "OEW-16-01",
+        "OEW-16-02",
+        "OEW-16-03",
+        "OEW-17-01",
+        "OEW-17-02",
+        "OEW-17-03",
+        "OEW-18-01",
+        "OEW-18-02",
+        "OEW-18-03",
+        "OEW-18-04",
+        "OEW-19-01",
+        "OEW-19-02",
+        "OEW-19-03",
+        "OEW-19-04",
+        "OEW-20-01",
+        "OEW-20-02",
+        "OEW-20-03",
+        "OEW-21-01",
+        "OEW-21-02",
+        "OEW-21-03",
+        "OEW-C01-01",
+        "OEW-C01-02",
+        "OEW-C01-03",
+        "OEW-C01-04",
+        "OEW-C02-01",
+        "OEW-C02-02",
+        "OEW-C02-03",
+        "OEW-C03-01",
+        "OEW-C03-02",
+        "OEW-C03-03",
+        "OEW-C04-01",
+        "OEW-C04-02",
+        "OEW-C04-03",
+        "OEW-C05-01",
+        "OEW-C05-02",
+        "OEW-C05-03",
+        "OEW-C06-01",
+        "OEW-C06-02",
+        "OEW-C06-03",
+        "OEW-C06-04",
+        "OEW-C06-05",
+        "OEW-C07-01",
+        "OEW-C07-02",
+        "OEW-C07-03",
+        "OEW-C08-01",
+        "OEW-C08-02",
+        "OEW-C09-01",
+        "OEW-C09-02",
+        "OEW-C09-03",
+        "OEW-C10-01",
+        "OEW-C10-02",
+        "OEW-C11-01",
+        "OEW-C11-02",
+        "OEW-C11-03",
+        "OEW-C12-01",
+        "OEW-C12-02",
+        "OEW-C12-03"
+      ],
+      "required_edges": [
+        {
+          "from": "OEW-01-01",
+          "to": "OEW-01-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-02-01",
+          "to": "OEW-02-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-02-02",
+          "to": "OEW-02-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-03-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-03-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-03-02",
+          "to": "OEW-03-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-01-01",
+          "to": "OEW-04-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-04-01",
+          "to": "OEW-04-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-04-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-04-01",
+          "to": "OEW-04-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-05-02",
+          "to": "OEW-05-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-05-03",
+          "to": "OEW-05-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-05-03",
+          "to": "OEW-05-05",
+          "type": "required"
+        },
+        {
+          "from": "OEW-05-03",
+          "to": "OEW-05-06",
+          "type": "required"
+        },
+        {
+          "from": "OEW-05-04",
+          "to": "OEW-05-06",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-01",
+          "to": "OEW-06-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-06-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-01",
+          "to": "OEW-06-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-02-01",
+          "to": "OEW-06-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-01",
+          "to": "OEW-06-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-02",
+          "to": "OEW-07-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-01",
+          "to": "OEW-07-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-03",
+          "to": "OEW-07-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-01",
+          "to": "OEW-07-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-07-01",
+          "to": "OEW-07-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-07-01",
+          "to": "OEW-07-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-07-02",
+          "to": "OEW-07-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-05-01",
+          "to": "OEW-08-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-01",
+          "to": "OEW-08-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-03-02",
+          "to": "OEW-08-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-05-02",
+          "to": "OEW-08-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-05-03",
+          "to": "OEW-08-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-03",
+          "to": "OEW-08-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-05-01",
+          "to": "OEW-08-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-02",
+          "to": "OEW-08-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-08-05",
+          "type": "required"
+        },
+        {
+          "from": "OEW-05-03",
+          "to": "OEW-08-05",
+          "type": "required"
+        },
+        {
+          "from": "OEW-05-01",
+          "to": "OEW-08-06",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-02",
+          "to": "OEW-08-06",
+          "type": "required"
+        },
+        {
+          "from": "OEW-07-01",
+          "to": "OEW-08-06",
+          "type": "required"
+        },
+        {
+          "from": "OEW-05-03",
+          "to": "OEW-08-07",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-03",
+          "to": "OEW-08-07",
+          "type": "required"
+        },
+        {
+          "from": "OEW-08-03",
+          "to": "OEW-08-07",
+          "type": "required"
+        },
+        {
+          "from": "OEW-08-03",
+          "to": "OEW-08-08",
+          "type": "required"
+        },
+        {
+          "from": "OEW-08-06",
+          "to": "OEW-08-08",
+          "type": "required"
+        },
+        {
+          "from": "OEW-08-07",
+          "to": "OEW-08-08",
+          "type": "required"
+        },
+        {
+          "from": "OEW-05-05",
+          "to": "OEW-08-09",
+          "type": "required"
+        },
+        {
+          "from": "OEW-07-01",
+          "to": "OEW-08-09",
+          "type": "required"
+        },
+        {
+          "from": "OEW-09-02",
+          "to": "OEW-09-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-09-03",
+          "to": "OEW-09-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-10-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-10-01",
+          "to": "OEW-10-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-10-01",
+          "to": "OEW-10-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-02",
+          "to": "OEW-10-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-10-01",
+          "to": "OEW-10-04",
+          "type": "required"
+        },
+        {
+          "from": "MOD-C01",
+          "to": "OEW-11-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-11-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C10-01",
+          "to": "OEW-11-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-12-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-12-01",
+          "to": "OEW-12-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-12-01",
+          "to": "OEW-12-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-12-02",
+          "to": "OEW-12-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-12-03",
+          "to": "OEW-12-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-12-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-13-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-13-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-13-01",
+          "to": "OEW-13-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-13-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-13-01",
+          "to": "OEW-13-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-14-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-14-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-02",
+          "to": "OEW-14-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-15-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-15-01",
+          "to": "OEW-15-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-15-01",
+          "to": "OEW-15-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-15-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-16-01",
+          "to": "OEW-16-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-01",
+          "to": "OEW-16-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-02-01",
+          "to": "OEW-17-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-16-01",
+          "to": "OEW-17-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-17-01",
+          "to": "OEW-17-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-01",
+          "to": "OEW-17-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-07-03",
+          "to": "OEW-17-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-17-01",
+          "to": "OEW-17-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-01",
+          "to": "OEW-18-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-18-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-12-01",
+          "to": "OEW-18-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-18-01",
+          "to": "OEW-18-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-12-01",
+          "to": "OEW-18-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-18-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-16-01",
+          "to": "OEW-18-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-18-01",
+          "to": "OEW-18-03",
+          "type": "required"
+        },
+        {
+          "from": "MOD-C01",
+          "to": "OEW-18-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-18-03",
+          "to": "OEW-18-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-19-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-19-01",
+          "to": "OEW-19-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-01",
+          "to": "OEW-19-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-19-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-19-01",
+          "to": "OEW-19-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-19-01",
+          "to": "OEW-19-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-01",
+          "to": "OEW-21-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-01-02",
+          "to": "OEW-21-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C01-02",
+          "to": "OEW-C01-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-01",
+          "to": "OEW-C01-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C01-02",
+          "to": "OEW-C01-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C01-02",
+          "to": "OEW-C02-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C02-01",
+          "to": "OEW-C02-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-01",
+          "to": "OEW-C02-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C02-02",
+          "to": "OEW-C02-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C01-02",
+          "to": "OEW-C03-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C03-01",
+          "to": "OEW-C03-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C02-01",
+          "to": "OEW-C03-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C03-01",
+          "to": "OEW-C03-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-01",
+          "to": "OEW-C04-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C01-02",
+          "to": "OEW-C04-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-03",
+          "to": "OEW-C04-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C04-01",
+          "to": "OEW-C04-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-02",
+          "to": "OEW-C04-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C04-01",
+          "to": "OEW-C04-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C01-02",
+          "to": "OEW-C05-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C05-01",
+          "to": "OEW-C05-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-03-02",
+          "to": "OEW-C05-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C05-01",
+          "to": "OEW-C05-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-06-02",
+          "to": "OEW-C06-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C02-01",
+          "to": "OEW-C06-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-07-01",
+          "to": "OEW-C06-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C02-02",
+          "to": "OEW-C06-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C04-01",
+          "to": "OEW-C06-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C03-01",
+          "to": "OEW-C06-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C05-01",
+          "to": "OEW-C06-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C04-01",
+          "to": "OEW-C06-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C06-03",
+          "to": "OEW-C06-04",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-01",
+          "to": "OEW-C06-05",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-C06-05",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C06-01",
+          "to": "OEW-C06-05",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C06-02",
+          "to": "OEW-C06-05",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C06-03",
+          "to": "OEW-C06-05",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C02-01",
+          "to": "OEW-C07-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C05-01",
+          "to": "OEW-C07-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-09-02",
+          "to": "OEW-C07-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C07-01",
+          "to": "OEW-C07-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-18-01",
+          "to": "OEW-C07-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C07-02",
+          "to": "OEW-C07-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C01-02",
+          "to": "OEW-C08-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C08-01",
+          "to": "OEW-C08-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-C09-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C05-01",
+          "to": "OEW-C09-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-C09-02",
+          "type": "required"
+        },
+        {
+          "from": "MOD-C01",
+          "to": "OEW-C09-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C09-01",
+          "to": "OEW-C09-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-C10-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C05-01",
+          "to": "OEW-C10-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-14-02",
+          "to": "OEW-C10-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C10-01",
+          "to": "OEW-C10-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-15-01",
+          "to": "OEW-C11-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C03-03",
+          "to": "OEW-C11-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-15-03",
+          "to": "OEW-C11-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-C11-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C11-01",
+          "to": "OEW-C11-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C11-01",
+          "to": "OEW-C11-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C11-02",
+          "to": "OEW-C11-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-17-01",
+          "to": "OEW-C12-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-17-02",
+          "to": "OEW-C12-01",
+          "type": "required"
+        },
+        {
+          "from": "OEW-16-01",
+          "to": "OEW-C12-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C12-01",
+          "to": "OEW-C12-02",
+          "type": "required"
+        },
+        {
+          "from": "OEW-18-01",
+          "to": "OEW-C12-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-01",
+          "to": "OEW-C12-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-20-02",
+          "to": "OEW-C12-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C07-02",
+          "to": "OEW-C12-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C09-03",
+          "to": "OEW-C12-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C10-02",
+          "to": "OEW-C12-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C11-03",
+          "to": "OEW-C12-03",
+          "type": "required"
+        },
+        {
+          "from": "OEW-C12-02",
+          "to": "OEW-C12-03",
+          "type": "required"
+        }
+      ],
+      "recommended_edges": [
+        {
+          "from": "OEW-01-01",
+          "to": "OEW-01-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-01-01",
+          "to": "OEW-02-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-02-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-02-01",
+          "to": "OEW-03-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-01-01",
+          "to": "OEW-03-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-02-01",
+          "to": "OEW-03-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-20-01",
+          "to": "OEW-04-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-01-01",
+          "to": "OEW-04-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-05-01",
+          "to": "OEW-05-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-05-02",
+          "to": "OEW-05-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-05-04",
+          "to": "OEW-05-05",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-05-03",
+          "to": "OEW-06-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C01-02",
+          "to": "OEW-06-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-04",
+          "to": "OEW-06-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-02",
+          "to": "OEW-06-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-02-02",
+          "to": "OEW-06-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-04",
+          "to": "OEW-07-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-07-01",
+          "to": "OEW-07-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-01-02",
+          "to": "OEW-07-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-07-02",
+          "to": "OEW-08-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-06-02",
+          "to": "OEW-08-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-07-02",
+          "to": "OEW-08-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-08-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-08-02",
+          "to": "OEW-08-05",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-09-02",
+          "to": "OEW-08-06",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-05-05",
+          "to": "OEW-08-07",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-07-04",
+          "to": "OEW-08-08",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-10-04",
+          "to": "OEW-08-08",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-08-06",
+          "to": "OEW-08-09",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-05-01",
+          "to": "OEW-09-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-09-01",
+          "to": "OEW-09-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-06-02",
+          "to": "OEW-09-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-18-01",
+          "to": "OEW-09-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-06-01",
+          "to": "OEW-10-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-02",
+          "to": "OEW-10-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-10-02",
+          "to": "OEW-10-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-11-02",
+          "to": "MOD-C01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "MOD-C01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C10-01",
+          "to": "MOD-C01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-01-02",
+          "to": "OEW-11-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-03",
+          "to": "OEW-11-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C10-02",
+          "to": "OEW-11-03",
+          "type": "recommended"
+        },
+        {
+          "from": "MOD-C01",
+          "to": "OEW-12-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-12-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C10-01",
+          "to": "OEW-12-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-09-02",
+          "to": "OEW-12-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-04",
+          "to": "OEW-12-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-17-01",
+          "to": "OEW-12-04",
+          "type": "recommended"
+        },
+        {
+          "from": "MOD-C01",
+          "to": "OEW-13-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-13-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-17-01",
+          "to": "OEW-13-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-02",
+          "to": "OEW-14-01",
+          "type": "recommended"
+        },
+        {
+          "from": "MOD-C01",
+          "to": "OEW-14-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-12-01",
+          "to": "OEW-15-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-16-03",
+          "to": "OEW-15-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-04-02",
+          "to": "OEW-15-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-02-02",
+          "to": "OEW-16-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-02-02",
+          "to": "OEW-16-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-09-02",
+          "to": "OEW-16-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-17-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-18-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-09-02",
+          "to": "OEW-18-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C07-02",
+          "to": "OEW-18-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-18-02",
+          "to": "OEW-18-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-19-01",
+          "to": "OEW-18-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C10-01",
+          "to": "OEW-18-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-03",
+          "to": "OEW-18-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-19-02",
+          "to": "OEW-18-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C10-02",
+          "to": "OEW-18-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-03",
+          "to": "OEW-19-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-19-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-18-01",
+          "to": "OEW-19-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-03",
+          "to": "OEW-19-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-09-04",
+          "to": "OEW-19-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-18-01",
+          "to": "OEW-19-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C07-03",
+          "to": "OEW-19-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-20-01",
+          "to": "OEW-20-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-04-01",
+          "to": "OEW-21-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-03",
+          "to": "OEW-21-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C10-02",
+          "to": "OEW-21-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-20-03",
+          "to": "OEW-21-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-14-01",
+          "to": "OEW-21-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-21-01",
+          "to": "OEW-21-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C01-01",
+          "to": "OEW-C01-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C01-03",
+          "to": "OEW-C01-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C01-04",
+          "to": "OEW-C02-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-C03-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-02",
+          "to": "OEW-C03-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C03-02",
+          "to": "OEW-C03-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-07-02",
+          "to": "OEW-C04-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C01-04",
+          "to": "OEW-C04-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C04-02",
+          "to": "OEW-C04-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C01-03",
+          "to": "OEW-C05-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C05-02",
+          "to": "OEW-C05-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C05-01",
+          "to": "OEW-C06-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C05-01",
+          "to": "OEW-C06-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-01",
+          "to": "OEW-C06-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C05-02",
+          "to": "OEW-C06-04",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-18-01",
+          "to": "OEW-C06-05",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C06-04",
+          "to": "OEW-C06-05",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-09-02",
+          "to": "OEW-C07-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-09-03",
+          "to": "OEW-C07-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-09-04",
+          "to": "OEW-C07-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-03-04",
+          "to": "OEW-C08-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-07-01",
+          "to": "OEW-C08-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-13-01",
+          "to": "OEW-C09-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-13-02",
+          "to": "OEW-C09-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C08-02",
+          "to": "OEW-C09-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-10-01",
+          "to": "OEW-C10-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-10-03",
+          "to": "OEW-C10-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-15-02",
+          "to": "OEW-C11-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-16-03",
+          "to": "OEW-C11-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C05-01",
+          "to": "OEW-C11-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C06-02",
+          "to": "OEW-C11-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C03-02",
+          "to": "OEW-C12-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C08-01",
+          "to": "OEW-C12-01",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-16-03",
+          "to": "OEW-C12-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C08-02",
+          "to": "OEW-C12-02",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-18-03",
+          "to": "OEW-C12-03",
+          "type": "recommended"
+        },
+        {
+          "from": "OEW-C06-05",
+          "to": "OEW-C12-03",
+          "type": "recommended"
+        }
+      ],
+      "topological_order_required": [
+        "MOD-C01",
+        "OEW-01-01",
+        "OEW-01-03",
+        "OEW-02-01",
+        "OEW-03-01",
+        "OEW-03-04",
+        "OEW-05-01",
+        "OEW-05-02",
+        "OEW-05-03",
+        "OEW-06-01",
+        "OEW-09-01",
+        "OEW-09-02",
+        "OEW-11-02",
+        "OEW-14-01",
+        "OEW-16-01",
+        "OEW-16-03",
+        "OEW-20-01",
+        "OEW-20-02",
+        "OEW-20-03",
+        "OEW-21-03",
+        "OEW-C01-01",
+        "OEW-C01-02",
+        "OEW-01-02",
+        "OEW-04-01",
+        "OEW-02-02",
+        "OEW-03-02",
+        "OEW-12-01",
+        "OEW-05-04",
+        "OEW-05-05",
+        "OEW-08-05",
+        "OEW-06-02",
+        "OEW-06-03",
+        "OEW-06-04",
+        "OEW-08-01",
+        "OEW-09-03",
+        "OEW-10-01",
+        "OEW-14-02",
+        "OEW-17-01",
+        "OEW-16-02",
+        "OEW-21-01",
+        "OEW-13-01",
+        "OEW-13-03",
+        "OEW-15-01",
+        "OEW-18-01",
+        "OEW-19-01",
+        "OEW-C09-02",
+        "OEW-C01-03",
+        "OEW-C01-04",
+        "OEW-C02-01",
+        "OEW-C03-01",
+        "OEW-C04-01",
+        "OEW-C05-01",
+        "OEW-C08-01",
+        "OEW-21-02",
+        "OEW-04-02",
+        "OEW-04-03",
+        "OEW-02-03",
+        "OEW-03-03",
+        "OEW-08-02",
+        "OEW-12-02",
+        "OEW-05-06",
+        "OEW-07-01",
+        "OEW-08-04",
+        "OEW-07-02",
+        "OEW-08-03",
+        "OEW-09-04",
+        "OEW-10-02",
+        "OEW-10-04",
+        "OEW-10-03",
+        "OEW-14-03",
+        "OEW-17-02",
+        "OEW-13-02",
+        "OEW-13-04",
+        "OEW-15-02",
+        "OEW-15-03",
+        "OEW-18-02",
+        "OEW-18-03",
+        "OEW-19-02",
+        "OEW-19-03",
+        "OEW-19-04",
+        "OEW-C02-02",
+        "OEW-C06-01",
+        "OEW-C03-02",
+        "OEW-C03-03",
+        "OEW-C04-02",
+        "OEW-C04-03",
+        "OEW-C05-02",
+        "OEW-C05-03",
+        "OEW-C06-03",
+        "OEW-C07-01",
+        "OEW-C09-01",
+        "OEW-C10-01",
+        "OEW-C08-02",
+        "OEW-12-03",
+        "OEW-07-03",
+        "OEW-08-06",
+        "OEW-08-09",
+        "OEW-07-04",
+        "OEW-08-07",
+        "OEW-C12-01",
+        "OEW-18-04",
+        "OEW-C02-03",
+        "OEW-C06-02",
+        "OEW-C11-01",
+        "OEW-C06-04",
+        "OEW-C07-02",
+        "OEW-C09-03",
+        "OEW-11-03",
+        "OEW-C10-02",
+        "OEW-12-04",
+        "OEW-17-03",
+        "OEW-08-08",
+        "OEW-C12-02",
+        "OEW-C06-05",
+        "OEW-C11-02",
+        "OEW-C07-03",
+        "OEW-C11-03",
+        "OEW-C12-03"
+      ],
+      "validation": {
+        "broken_id_count": 0,
+        "broken_ids": [],
+        "required_dag_cycle_count": 0,
+        "required_dag_cycle_nodes": [],
+        "full_graph_cycle_count": 0,
+        "full_graph_cycle_nodes": [],
+        "max_required_depth": 6,
+        "entry_node_count": 22,
+        "entry_nodes": [
+          "MOD-C01",
+          "OEW-01-01",
+          "OEW-01-03",
+          "OEW-02-01",
+          "OEW-03-01",
+          "OEW-03-04",
+          "OEW-05-01",
+          "OEW-05-02",
+          "OEW-05-03",
+          "OEW-06-01",
+          "OEW-09-01",
+          "OEW-09-02",
+          "OEW-11-02",
+          "OEW-14-01",
+          "OEW-16-01",
+          "OEW-16-03",
+          "OEW-20-01",
+          "OEW-20-02",
+          "OEW-20-03",
+          "OEW-21-03",
+          "OEW-C01-01",
+          "OEW-C01-02"
+        ],
+        "terminal_node_count": 55,
+        "terminal_nodes": [
+          "OEW-01-03",
+          "OEW-02-03",
+          "OEW-03-03",
+          "OEW-03-04",
+          "OEW-04-02",
+          "OEW-04-03",
+          "OEW-05-06",
+          "OEW-06-04",
+          "OEW-07-04",
+          "OEW-08-01",
+          "OEW-08-02",
+          "OEW-08-04",
+          "OEW-08-05",
+          "OEW-08-08",
+          "OEW-08-09",
+          "OEW-09-01",
+          "OEW-09-04",
+          "OEW-10-02",
+          "OEW-10-03",
+          "OEW-10-04",
+          "OEW-11-02",
+          "OEW-11-03",
+          "OEW-12-04",
+          "OEW-13-02",
+          "OEW-13-03",
+          "OEW-13-04",
+          "OEW-14-03",
+          "OEW-15-02",
+          "OEW-16-02",
+          "OEW-16-03",
+          "OEW-17-03",
+          "OEW-18-02",
+          "OEW-18-04",
+          "OEW-19-02",
+          "OEW-19-03",
+          "OEW-19-04",
+          "OEW-20-03",
+          "OEW-21-01",
+          "OEW-21-02",
+          "OEW-21-03",
+          "OEW-C01-01",
+          "OEW-C01-03",
+          "OEW-C01-04",
+          "OEW-C02-03",
+          "OEW-C03-02",
+          "OEW-C04-02",
+          "OEW-C04-03",
+          "OEW-C05-02",
+          "OEW-C05-03",
+          "OEW-C06-04",
+          "OEW-C06-05",
+          "OEW-C07-03",
+          "OEW-C08-02",
+          "OEW-C09-02",
+          "OEW-C12-03"
+        ]
+      }
+    }
+  }
+}

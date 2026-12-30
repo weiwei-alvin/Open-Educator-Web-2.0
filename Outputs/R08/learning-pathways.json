@@ -1,0 +1,3336 @@
+{
+  "schema_version": "OEW-R08-v1.0",
+  "generated_date": "2026-12-30",
+  "total_pathways": 15,
+  "all_pathways_closure_passed": true,
+  "non_credential_disclaimer": "所有路徑旨在支持教師以課堂證據改善教學，不代表、不等同亦不授與任何大學學位、教育部正式教師證或對外華語認證。",
+  "pathways": [
+    {
+      "pathway_id": "PW-01",
+      "name_zh": "零師培新手入門路徑（英／華雙軌通用起點）",
+      "name_en": "Zero Teacher-Prep Beginner Entry Pathway (Dual-Track Foundation)",
+      "track_scope": "Dual-Shared",
+      "target_audience": "無任何教育學分或正式師培背景、即將進入補習班、線上一對一或教學現場之英語與華語新手",
+      "entry_point": "零門檻入學；強制以台灣安全與合規硬閘門（OEW-20-01/02）為前兩門起點",
+      "target_outcome": "能合乎台灣法律與兒少安全底線站上講台，掌握工作記憶負荷、清晰指令（ICQ）、單課目標對齊、基礎形成性評量與基本班經，並具備低推論課室觀察能力",
+      "entry_rpl_prerequisites": [],
+      "required_sequence": [
+        {
+          "step": 1,
+          "course_id": "OEW-20-01",
+          "display_code": "20.1",
+          "name_zh": "兒少保護、性平三法分流與三場域安全通報須知（全院安全硬閘門）",
+          "hours_study": 2,
+          "hours_practice": 1,
+          "hours_total": 3
+        },
+        {
+          "step": 2,
+          "course_id": "OEW-20-02",
+          "display_code": "20.2",
+          "name_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "hours_study": 3,
+          "hours_practice": 2,
+          "hours_total": 5
+        },
+        {
+          "step": 3,
+          "course_id": "OEW-01-01",
+          "display_code": "01.1",
+          "name_zh": "教育史、教育社會學與制度公平：從公校體制到影子教育",
+          "hours_study": 7,
+          "hours_practice": 3,
+          "hours_total": 10
+        },
+        {
+          "step": 4,
+          "course_id": "OEW-02-01",
+          "display_code": "02.1",
+          "name_zh": "兒童、青少年與成人學習者發展差異與去標籤教學調適",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 5,
+          "course_id": "OEW-03-01",
+          "display_code": "03.1",
+          "name_zh": "工作記憶、認知負荷管理與新手—熟手鷹架漸撤",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 6,
+          "course_id": "OEW-06-01",
+          "display_code": "06.1",
+          "name_zh": "中介語發展、跨語言影響與偏誤診斷（英華共用）",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 7,
+          "course_id": "OEW-09-02",
+          "display_code": "09.2",
+          "name_zh": "清晰指令與指令檢核（ICQ）微演練工作坊（雙軌通用話語底盤）",
+          "hours_study": 3,
+          "hours_practice": 3,
+          "hours_total": 6
+        },
+        {
+          "step": 8,
+          "course_id": "OEW-14-01",
+          "display_code": "14.1",
+          "name_zh": "形成性評量循環、有效回饋與課堂證據工具（雙軌共用底盤）",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 9,
+          "course_id": "OEW-16-01",
+          "display_code": "16.1",
+          "name_zh": "實體班級常規、分組公平參與與心理安全營造（雙軌共用）",
+          "hours_study": 7,
+          "hours_practice": 5,
+          "hours_total": 12
+        },
+        {
+          "step": 10,
+          "course_id": "OEW-12-01",
+          "display_code": "12.1",
+          "name_zh": "任務分析、單課尺度與目標對齊教案設計",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 11,
+          "course_id": "OEW-18-01",
+          "display_code": "18.1",
+          "name_zh": "低推論結構化觀課議課與課室錄影／非錄影覺察工作坊",
+          "hours_study": 3,
+          "hours_practice": 3,
+          "hours_total": 6
+        }
+      ],
+      "elective_options": [
+        {
+          "course_id": "OEW-01-03",
+          "display_code": "01.3",
+          "name_zh": "教師角色衝突與隱性期望自檢（微學習，禁單獨宣稱遷移）",
+          "hours_total": 3
+        },
+        {
+          "course_id": "OEW-16-03",
+          "display_code": "16.3",
+          "name_zh": "線上小班與一對一節奏、冷場破冰與突發中斷調控（雙軌共用）",
+          "hours_total": 6
+        },
+        {
+          "course_id": "OEW-20-03",
+          "display_code": "20.3",
+          "name_zh": "補習班契約履約、承攬僱傭界線與跨國教學合規（微學習，禁宣稱遷移）",
+          "hours_total": 2.5
+        },
+        {
+          "course_id": "OEW-09-01",
+          "display_code": "09.1",
+          "name_zh": "教師自身英語能力門檻與教學專用英語自檢（微學習，禁宣稱遷移）",
+          "hours_total": 3
+        },
+        {
+          "course_id": "OEW-C01-01",
+          "display_code": "C01.1",
+          "name_zh": "漢語語言學基礎補修與快速診斷（非本科速成閘門，微學習禁宣稱遷移）",
+          "hours_total": 6
+        }
+      ],
+      "rpl_exemption_rules": "零師培路徑不建議大幅抵免；20-01、20-02、09-02、18-01 為硬閘門不可抵免；具大學心理／語言學學分者可憑快測抵免 02-01、03-01 或 06-01。",
+      "hours_summary": {
+        "required_course_count": 11,
+        "required_study_hours": 55,
+        "required_practice_hours": 37,
+        "required_deduplicated_total_hours": 92,
+        "elective_course_count": 5,
+        "required_plus_all_electives_deduplicated_hours": 112.5,
+        "duplicates_removed": 0
+      },
+      "milestone_artifacts": [
+        "台灣三場域兒少通報與個資著作權合規檢核表",
+        "50 分鐘目標對齊單堂教案（含認知負荷與 ICQ 指令腳本）",
+        "15 分鐘低推論課室觀察紀錄表與離堂券形成性回饋樣本"
+      ],
+      "capstone_acceptance_criteria": "通過全部法規安全快測（100%）、提交 1 份目標—活動—出口檢核一致之單課教案，並完成 1 次低推論觀課紀錄校準後，始得銜接 PW-02（新手英語）或 PW-03（新手華語）。",
+      "prerequisite_closure_check": {
+        "passed": true,
+        "closure_mode": "strict_self_contained",
+        "violation_count": 0,
+        "dual_branch_additional_notes": []
+      }
+    },
+    {
+      "pathway_id": "PW-02",
+      "name_zh": "新手英語教師核心實戰路徑",
+      "name_en": "Novice English Teacher Core Practice Pathway",
+      "track_scope": "EN",
+      "target_audience": "0–2 年教學經驗之台灣補習班、兒少美語或線上一對一英語教師",
+      "entry_point": "銜接 PW-01 或直接由法規閘門＋英語語言學基礎入學",
+      "target_outcome": "能以英語音韻／構詞／句法與 SLA 原理診斷學習者偏誤，設計 CLT/FonF 單課與動態文法／口說實作，並透過微試教與受督導真實課堂完成兩輪證據驗證",
+      "entry_rpl_prerequisites": [],
+      "required_sequence": [
+        {
+          "step": 1,
+          "course_id": "OEW-20-01",
+          "display_code": "20.1",
+          "name_zh": "兒少保護、性平三法分流與三場域安全通報須知（全院安全硬閘門）",
+          "hours_study": 2,
+          "hours_practice": 1,
+          "hours_total": 3
+        },
+        {
+          "step": 2,
+          "course_id": "OEW-20-02",
+          "display_code": "20.2",
+          "name_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "hours_study": 3,
+          "hours_practice": 2,
+          "hours_total": 5
+        },
+        {
+          "step": 3,
+          "course_id": "OEW-03-01",
+          "display_code": "03.1",
+          "name_zh": "工作記憶、認知負荷管理與新手—熟手鷹架漸撤",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 4,
+          "course_id": "OEW-05-01",
+          "display_code": "05.1",
+          "name_zh": "英語語音、音韻與語流重音教學分析",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 5,
+          "course_id": "OEW-05-02",
+          "display_code": "05.2",
+          "name_zh": "英語形態學、構詞與詞彙結構分析",
+          "hours_study": 5,
+          "hours_practice": 3,
+          "hours_total": 8
+        },
+        {
+          "step": 6,
+          "course_id": "OEW-05-03",
+          "display_code": "05.3",
+          "name_zh": "英語句法與形—義—用教學分析",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 7,
+          "course_id": "OEW-06-01",
+          "display_code": "06.1",
+          "name_zh": "中介語發展、跨語言影響與偏誤診斷（英華共用）",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 8,
+          "course_id": "OEW-06-02",
+          "display_code": "06.2",
+          "name_zh": "輸入、互動、推動產出與矯正回饋設計（英華共用）",
+          "hours_study": 7,
+          "hours_practice": 5,
+          "hours_total": 12
+        },
+        {
+          "step": 9,
+          "course_id": "OEW-06-03",
+          "display_code": "06.3",
+          "name_zh": "技能程序化與「會選文法卻不會寫」四階診斷實務（英華共用）",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 10,
+          "course_id": "OEW-07-01",
+          "display_code": "07.1",
+          "name_zh": "溝通式（CLT）與任務型語言教學（TBLT）選用與設計",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 11,
+          "course_id": "OEW-07-02",
+          "display_code": "07.2",
+          "name_zh": "形式聚焦（FonF）與顯性教學（PPP／TTT）選用矩陣",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 12,
+          "course_id": "OEW-08-03",
+          "display_code": "08.3",
+          "name_zh": "英語動態文法教學 PCK（Grammaring）與從選擇題到自由寫作",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 13,
+          "course_id": "OEW-08-06",
+          "display_code": "08.6",
+          "name_zh": "英語口說教學 PCK：可理解度、流暢度、互動與回饋",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 14,
+          "course_id": "OEW-09-02",
+          "display_code": "09.2",
+          "name_zh": "清晰指令與指令檢核（ICQ）微演練工作坊（雙軌通用話語底盤）",
+          "hours_study": 3,
+          "hours_practice": 3,
+          "hours_total": 6
+        },
+        {
+          "step": 15,
+          "course_id": "OEW-12-01",
+          "display_code": "12.1",
+          "name_zh": "任務分析、單課尺度與目標對齊教案設計",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 16,
+          "course_id": "OEW-14-01",
+          "display_code": "14.1",
+          "name_zh": "形成性評量循環、有效回饋與課堂證據工具（雙軌共用底盤）",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 17,
+          "course_id": "OEW-16-01",
+          "display_code": "16.1",
+          "name_zh": "實體班級常規、分組公平參與與心理安全營造（雙軌共用）",
+          "hours_study": 7,
+          "hours_practice": 5,
+          "hours_total": 12
+        },
+        {
+          "step": 18,
+          "course_id": "OEW-18-01",
+          "display_code": "18.1",
+          "name_zh": "低推論結構化觀課議課與課室錄影／非錄影覺察工作坊",
+          "hours_study": 3,
+          "hours_practice": 3,
+          "hours_total": 6
+        },
+        {
+          "step": 19,
+          "course_id": "OEW-18-02",
+          "display_code": "18.2",
+          "name_zh": "微型試教、同儕回饋與角色／AI 模擬演練（含生態效度限制）",
+          "hours_study": 3,
+          "hours_practice": 3,
+          "hours_total": 6
+        },
+        {
+          "step": 20,
+          "course_id": "OEW-18-03",
+          "display_code": "18.3",
+          "name_zh": "受督導真實課堂教學實習、課堂小實驗與同儕教練",
+          "hours_study": 4,
+          "hours_practice": 12,
+          "hours_total": 16
+        }
+      ],
+      "elective_options": [
+        {
+          "course_id": "OEW-09-01",
+          "display_code": "09.1",
+          "name_zh": "教師自身英語能力門檻與教學專用英語自檢（微學習，禁宣稱遷移）",
+          "hours_total": 3
+        },
+        {
+          "course_id": "OEW-08-01",
+          "display_code": "08.1",
+          "name_zh": "英語發音與自然發音（Phonics）教學 PCK",
+          "hours_total": 10
+        },
+        {
+          "course_id": "OEW-08-04",
+          "display_code": "08.4",
+          "name_zh": "英語聽力教學 PCK：語流解碼與後設認知",
+          "hours_total": 8
+        },
+        {
+          "course_id": "OEW-08-05",
+          "display_code": "08.5",
+          "name_zh": "英語閱讀教學 PCK：解碼、推論與文本證據整合",
+          "hours_total": 10
+        },
+        {
+          "course_id": "OEW-07-04",
+          "display_code": "07.4",
+          "name_zh": "台灣補習班應試與線上一對一教學法折衷工作坊",
+          "hours_total": 8
+        },
+        {
+          "course_id": "OEW-16-03",
+          "display_code": "16.3",
+          "name_zh": "線上小班與一對一節奏、冷場破冰與突發中斷調控（雙軌共用）",
+          "hours_total": 6
+        }
+      ],
+      "rpl_exemption_rules": "外文／英語教學本科憑學分＋快測可抵免 05-01/02/03 或 06-01；20-01、20-02、18-01、18-03 嚴禁自動抵免。",
+      "hours_summary": {
+        "required_course_count": 20,
+        "required_study_hours": 103,
+        "required_practice_hours": 81,
+        "required_deduplicated_total_hours": 184,
+        "elective_course_count": 6,
+        "required_plus_all_electives_deduplicated_hours": 229,
+        "duplicates_removed": 0
+      },
+      "milestone_artifacts": [
+        "英語學習者語料偏誤與『會選不會寫』四階診斷檔案",
+        "動態文法（Grammaring）與口說互動微試教修正教案",
+        "受督導真實英語課堂兩輪小實驗證據檔案（含去識別化前後樣本）"
+      ],
+      "capstone_acceptance_criteria": "通過 OEW-18-03 督導校準：展現至少 1 項英語教學困境之兩輪真實課堂修正，且無 AI 條件下能於 15 分鐘內獨立診斷文法／口說偏誤並設計補救活動。",
+      "prerequisite_closure_check": {
+        "passed": true,
+        "closure_mode": "strict_self_contained",
+        "violation_count": 0,
+        "dual_branch_additional_notes": []
+      }
+    },
+    {
+      "pathway_id": "PW-03",
+      "name_zh": "新手華語教師核心實戰路徑",
+      "name_en": "Novice Mandarin (TCSL) Teacher Core Practice Pathway",
+      "track_scope": "ZH",
+      "target_audience": "0–2 年教學經驗之華語補習班、大學華語中心兼任或線上華語新手（含非本科轉職）",
+      "entry_point": "非本科先做 C01-01 快篩，正式由 20-01/02 與現代漢語系統基礎 C01-02 起步",
+      "target_outcome": "能依 TBCL 2026 修訂版（13,290 詞）控詞、雙軌標音正音、繁體部件識寫分流、教學語法與獨立口說教學，並完成零起點無翻譯指令演練與真實課堂實習驗證",
+      "entry_rpl_prerequisites": [],
+      "required_sequence": [
+        {
+          "step": 1,
+          "course_id": "OEW-20-01",
+          "display_code": "20.1",
+          "name_zh": "兒少保護、性平三法分流與三場域安全通報須知（全院安全硬閘門）",
+          "hours_study": 2,
+          "hours_practice": 1,
+          "hours_total": 3
+        },
+        {
+          "step": 2,
+          "course_id": "OEW-20-02",
+          "display_code": "20.2",
+          "name_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "hours_study": 3,
+          "hours_practice": 2,
+          "hours_total": 5
+        },
+        {
+          "step": 3,
+          "course_id": "OEW-03-01",
+          "display_code": "03.1",
+          "name_zh": "工作記憶、認知負荷管理與新手—熟手鷹架漸撤",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 4,
+          "course_id": "OEW-06-01",
+          "display_code": "06.1",
+          "name_zh": "中介語發展、跨語言影響與偏誤診斷（英華共用）",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 5,
+          "course_id": "OEW-06-02",
+          "display_code": "06.2",
+          "name_zh": "輸入、互動、推動產出與矯正回饋設計（英華共用）",
+          "hours_study": 7,
+          "hours_practice": 5,
+          "hours_total": 12
+        },
+        {
+          "step": 6,
+          "course_id": "OEW-07-01",
+          "display_code": "07.1",
+          "name_zh": "溝通式（CLT）與任務型語言教學（TBLT）選用與設計",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 7,
+          "course_id": "OEW-09-02",
+          "display_code": "09.2",
+          "name_zh": "清晰指令與指令檢核（ICQ）微演練工作坊（雙軌通用話語底盤）",
+          "hours_study": 3,
+          "hours_practice": 3,
+          "hours_total": 6
+        },
+        {
+          "step": 8,
+          "course_id": "OEW-12-01",
+          "display_code": "12.1",
+          "name_zh": "任務分析、單課尺度與目標對齊教案設計",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 9,
+          "course_id": "OEW-14-01",
+          "display_code": "14.1",
+          "name_zh": "形成性評量循環、有效回饋與課堂證據工具（雙軌共用底盤）",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 10,
+          "course_id": "OEW-16-01",
+          "display_code": "16.1",
+          "name_zh": "實體班級常規、分組公平參與與心理安全營造（雙軌共用）",
+          "hours_study": 7,
+          "hours_practice": 5,
+          "hours_total": 12
+        },
+        {
+          "step": 11,
+          "course_id": "OEW-C01-02",
+          "display_code": "C01.2",
+          "name_zh": "現代漢語語言學系統基礎：音韻、語素詞界、話題句法與語篇",
+          "hours_study": 8,
+          "hours_practice": 4,
+          "hours_total": 12
+        },
+        {
+          "step": 12,
+          "course_id": "OEW-C02-01",
+          "display_code": "C02.1",
+          "name_zh": "注音與漢語拼音雙軌轉換及台灣華語語音特徵",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        },
+        {
+          "step": 13,
+          "course_id": "OEW-C02-02",
+          "display_code": "C02.2",
+          "name_zh": "聲韻調、變調、輕聲與語流正音演練工作坊",
+          "hours_study": 4,
+          "hours_practice": 6,
+          "hours_total": 10
+        },
+        {
+          "step": 14,
+          "course_id": "OEW-C03-01",
+          "display_code": "C03.1",
+          "name_zh": "繁體漢字構形、部件意識、形聲字與形音義辨識教學",
+          "hours_study": 7,
+          "hours_practice": 5,
+          "hours_total": 12
+        },
+        {
+          "step": 15,
+          "course_id": "OEW-C04-01",
+          "display_code": "C04.1",
+          "name_zh": "華語教學語法三維轉化、核心句式（把／被／補語）與 TBCL 分級排序",
+          "hours_study": 8,
+          "hours_practice": 6,
+          "hours_total": 14
+        },
+        {
+          "step": 16,
+          "course_id": "OEW-C05-01",
+          "display_code": "C05.1",
+          "name_zh": "TBCL 2026 修訂版（13,290 詞）實務與分級控詞",
+          "hours_study": 4,
+          "hours_practice": 3,
+          "hours_total": 7
+        },
+        {
+          "step": 17,
+          "course_id": "OEW-C06-02",
+          "display_code": "C06.2",
+          "name_zh": "華語口說教學：流利度、互動修補、口語鷹架與回饋（強制補正恢復獨立課）",
+          "hours_study": 7,
+          "hours_practice": 5,
+          "hours_total": 12
+        },
+        {
+          "step": 18,
+          "course_id": "OEW-C07-01",
+          "display_code": "C07.1",
+          "name_zh": "華語教師標準口語示範、自然變體與 TBCL 動態控詞",
+          "hours_study": 5,
+          "hours_practice": 5,
+          "hours_total": 10
+        },
+        {
+          "step": 19,
+          "course_id": "OEW-C07-02",
+          "display_code": "C07.2",
+          "name_zh": "零起點指令精簡、不用翻譯釋義與即時糾錯演練工作坊",
+          "hours_study": 3,
+          "hours_practice": 3,
+          "hours_total": 6
+        },
+        {
+          "step": 20,
+          "course_id": "OEW-18-01",
+          "display_code": "18.1",
+          "name_zh": "低推論結構化觀課議課與課室錄影／非錄影覺察工作坊",
+          "hours_study": 3,
+          "hours_practice": 3,
+          "hours_total": 6
+        },
+        {
+          "step": 21,
+          "course_id": "OEW-18-03",
+          "display_code": "18.3",
+          "name_zh": "受督導真實課堂教學實習、課堂小實驗與同儕教練",
+          "hours_study": 4,
+          "hours_practice": 12,
+          "hours_total": 16
+        }
+      ],
+      "elective_options": [
+        {
+          "course_id": "OEW-C01-01",
+          "display_code": "C01.1",
+          "name_zh": "漢語語言學基礎補修與快速診斷（非本科速成閘門，微學習禁宣稱遷移）",
+          "hours_total": 6
+        },
+        {
+          "course_id": "OEW-C03-02",
+          "display_code": "C03.2",
+          "name_zh": "認讀優先、識寫分流策略與正簡體漢字對照實務",
+          "hours_total": 8
+        },
+        {
+          "course_id": "OEW-C06-01",
+          "display_code": "C06.1",
+          "name_zh": "華語聽力解碼、台灣日常語流與聽說困難分離診斷",
+          "hours_total": 12
+        },
+        {
+          "course_id": "OEW-C06-03",
+          "display_code": "C06.3",
+          "name_zh": "華語無空格閱讀斷詞與篇章策略教學",
+          "hours_total": 12
+        },
+        {
+          "course_id": "OEW-C08-01",
+          "display_code": "C08.1",
+          "name_zh": "台灣多語語境、跨地區華語變體與日常禮貌語用教學",
+          "hours_total": 8
+        },
+        {
+          "course_id": "OEW-C10-01",
+          "display_code": "C10.1",
+          "name_zh": "TBCL 2026 三等七級解讀、TOCFL 2.0／CCCC 判讀與不換算紅線",
+          "hours_total": 6
+        }
+      ],
+      "rpl_exemption_rules": "華語本科憑學分＋快測可抵免 C01-02、C02-01 或 C03-01；TBCL 2026 新制（C05-01）、口語控詞（C07-01/02）及法規／實習（20-01/02、18-01/03）不得自動抵免。",
+      "hours_summary": {
+        "required_course_count": 21,
+        "required_study_hours": 109,
+        "required_practice_hours": 90,
+        "required_deduplicated_total_hours": 199,
+        "elective_course_count": 6,
+        "required_plus_all_electives_deduplicated_hours": 251,
+        "duplicates_removed": 0
+      },
+      "milestone_artifacts": [
+        "TBCL 2026 分級控詞與 3 分鐘 A1 零起點無翻譯示範音檔",
+        "繁體部件識字、把／被句三維教學語法與華語口說互動教案包",
+        "受督導真實華語課堂兩輪介入驗證檔案（含非錄影替代選項）"
+      ],
+      "capstone_acceptance_criteria": "通過 C02-02 正音校準、C07-02 無翻譯指令微演練及 18-03 真實華語課室兩輪驗證，不得宣稱等同學位或教育部對外華語證照。",
+      "prerequisite_closure_check": {
+        "passed": true,
+        "closure_mode": "strict_self_contained",
+        "violation_count": 0,
+        "dual_branch_additional_notes": []
+      }
+    },
+    {
+      "pathway_id": "PW-04",
+      "name_zh": "台灣國高中補習班英語教師路徑",
+      "name_en": "Taiwan Secondary Cram-School English Teacher Pathway",
+      "track_scope": "EN",
+      "target_audience": "任教於台灣立案文理／英語補習班，面對會考、學測、分科測驗與家長續班壓力的英語教師",
+      "entry_point": "聚焦補教高張力實務痛點：會考學測刷題 vs. 真實讀寫遷移、大班常規與補教法規避險",
+      "target_outcome": "能在升學應試壓力下務實折衷溝通與形式教學，破除『會選文法題卻寫不出作文』斷層，合規改編講義（避開著作權§46排除紅線），並妥善處理親師績效溝通",
+      "entry_rpl_prerequisites": [],
+      "required_sequence": [
+        {
+          "step": 1,
+          "course_id": "OEW-20-01",
+          "display_code": "20.1",
+          "name_zh": "兒少保護、性平三法分流與三場域安全通報須知（全院安全硬閘門）",
+          "hours_study": 2,
+          "hours_practice": 1,
+          "hours_total": 3
+        },
+        {
+          "step": 2,
+          "course_id": "OEW-20-02",
+          "display_code": "20.2",
+          "name_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "hours_study": 3,
+          "hours_practice": 2,
+          "hours_total": 5
+        },
+        {
+          "step": 3,
+          "course_id": "OEW-20-03",
+          "display_code": "20.3",
+          "name_zh": "補習班契約履約、承攬僱傭界線與跨國教學合規（微學習，禁宣稱遷移）",
+          "hours_study": 2,
+          "hours_practice": 0.5,
+          "hours_total": 2.5
+        },
+        {
+          "step": 4,
+          "course_id": "OEW-01-01",
+          "display_code": "01.1",
+          "name_zh": "教育史、教育社會學與制度公平：從公校體制到影子教育",
+          "hours_study": 7,
+          "hours_practice": 3,
+          "hours_total": 10
+        },
+        {
+          "step": 5,
+          "course_id": "OEW-01-02",
+          "display_code": "01.2",
+          "name_zh": "台灣補教與線上市場的場域比較、機會補償與利害關係人診斷",
+          "hours_study": 5,
+          "hours_practice": 3,
+          "hours_total": 8
+        },
+        {
+          "step": 6,
+          "course_id": "OEW-03-01",
+          "display_code": "03.1",
+          "name_zh": "工作記憶、認知負荷管理與新手—熟手鷹架漸撤",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 7,
+          "course_id": "OEW-03-02",
+          "display_code": "03.2",
+          "name_zh": "提取練習、間隔與交錯的實證邊界與語言課堂防誤用",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 8,
+          "course_id": "OEW-05-01",
+          "display_code": "05.1",
+          "name_zh": "英語語音、音韻與語流重音教學分析",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 9,
+          "course_id": "OEW-05-03",
+          "display_code": "05.3",
+          "name_zh": "英語句法與形—義—用教學分析",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 10,
+          "course_id": "OEW-06-01",
+          "display_code": "06.1",
+          "name_zh": "中介語發展、跨語言影響與偏誤診斷（英華共用）",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 11,
+          "course_id": "OEW-06-02",
+          "display_code": "06.2",
+          "name_zh": "輸入、互動、推動產出與矯正回饋設計（英華共用）",
+          "hours_study": 7,
+          "hours_practice": 5,
+          "hours_total": 12
+        },
+        {
+          "step": 12,
+          "course_id": "OEW-06-03",
+          "display_code": "06.3",
+          "name_zh": "技能程序化與「會選文法卻不會寫」四階診斷實務（英華共用）",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 13,
+          "course_id": "OEW-07-01",
+          "display_code": "07.1",
+          "name_zh": "溝通式（CLT）與任務型語言教學（TBLT）選用與設計",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 14,
+          "course_id": "OEW-07-02",
+          "display_code": "07.2",
+          "name_zh": "形式聚焦（FonF）與顯性教學（PPP／TTT）選用矩陣",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 15,
+          "course_id": "OEW-07-04",
+          "display_code": "07.4",
+          "name_zh": "台灣補習班應試與線上一對一教學法折衷工作坊",
+          "hours_study": 4,
+          "hours_practice": 4,
+          "hours_total": 8
+        },
+        {
+          "step": 16,
+          "course_id": "OEW-08-03",
+          "display_code": "08.3",
+          "name_zh": "英語動態文法教學 PCK（Grammaring）與從選擇題到自由寫作",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 17,
+          "course_id": "OEW-08-05",
+          "display_code": "08.5",
+          "name_zh": "英語閱讀教學 PCK：解碼、推論與文本證據整合",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 18,
+          "course_id": "OEW-08-06",
+          "display_code": "08.6",
+          "name_zh": "英語口說教學 PCK：可理解度、流暢度、互動與回饋",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 19,
+          "course_id": "OEW-08-07",
+          "display_code": "08.7",
+          "name_zh": "英語寫作教學 PCK：過程、體裁與書面回饋（WCF）",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 20,
+          "course_id": "OEW-08-08",
+          "display_code": "08.8",
+          "name_zh": "英語整合技能、ESP 與升學／檢定應試教學策略",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 21,
+          "course_id": "OEW-14-01",
+          "display_code": "14.1",
+          "name_zh": "形成性評量循環、有效回饋與課堂證據工具（雙軌共用底盤）",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 22,
+          "course_id": "OEW-10-01",
+          "display_code": "10.1",
+          "name_zh": "語言測驗構念、效度論證與公平倫理",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 23,
+          "course_id": "OEW-10-02",
+          "display_code": "10.2",
+          "name_zh": "語言分項命題、干擾選項與測驗藍圖設計",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 24,
+          "course_id": "OEW-16-01",
+          "display_code": "16.1",
+          "name_zh": "實體班級常規、分組公平參與與心理安全營造（雙軌共用）",
+          "hours_study": 7,
+          "hours_practice": 5,
+          "hours_total": 12
+        },
+        {
+          "step": 25,
+          "course_id": "OEW-16-02",
+          "display_code": "16.2",
+          "name_zh": "正向行為引導、低衝突降溫與關係修復實務（雙軌共用）",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        },
+        {
+          "step": 26,
+          "course_id": "OEW-21-01",
+          "display_code": "21.1",
+          "name_zh": "跨文化與顧客化親師溝通、證據對話與衝突界線管理",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        }
+      ],
+      "elective_options": [
+        {
+          "course_id": "OEW-04-01",
+          "display_code": "04.1",
+          "name_zh": "教學目的衝突、師生權力、公平與照顧倫理實務思辨",
+          "hours_total": 8
+        },
+        {
+          "course_id": "OEW-10-04",
+          "display_code": "10.4",
+          "name_zh": "CEFR／GEPT／IELTS／TOEIC 對標、分班與測驗結果用途",
+          "hours_total": 8
+        },
+        {
+          "course_id": "OEW-13-01",
+          "display_code": "13.1",
+          "name_zh": "實證導向教材評估、偏見審查與試用修訂循環",
+          "hours_total": 10
+        },
+        {
+          "course_id": "OEW-21-03",
+          "display_code": "21.3",
+          "name_zh": "補教與線上教師情緒勞動調適、工作量界線與耗竭預防工作坊",
+          "hours_total": 4
+        }
+      ],
+      "rpl_exemption_rules": "具補教3年以上經驗者可憑檔案快測抵免 01-02、05-03 或 16-01；台灣補教法規（20-01/02/03）、折衷工作坊（07-04）與衝突降溫（16-02）不可抵免。",
+      "hours_summary": {
+        "required_course_count": 26,
+        "required_study_hours": 141,
+        "required_practice_hours": 91.5,
+        "required_deduplicated_total_hours": 232.5,
+        "elective_course_count": 4,
+        "required_plus_all_electives_deduplicated_hours": 262.5,
+        "duplicates_removed": 0
+      },
+      "milestone_artifacts": [
+        "補教講義著作權避險審查單與去識別化評量藍圖",
+        "50 分鐘補教折衷教案（兼顧會考／學測考點與自由寫作遷移）",
+        "兩輪學生 WCF 寫作修正樣本與證據導向親師會談腳本"
+      ],
+      "capstone_acceptance_criteria": "實際提交補習班學生『選擇題正確率 vs. 自由寫作遷移』前後對照證據，並通過 07-04 折衷微試教與無 AI 親師壓力情境回應檢核。",
+      "prerequisite_closure_check": {
+        "passed": true,
+        "closure_mode": "strict_self_contained",
+        "violation_count": 0,
+        "dual_branch_additional_notes": []
+      }
+    },
+    {
+      "pathway_id": "PW-05",
+      "name_zh": "線上一對一英語教師路徑",
+      "name_en": "Online 1-on-1 English Teacher Pathway",
+      "track_scope": "EN",
+      "target_audience": "在線上平台或自營接案進行一對一英語會話、商英或檢定輔導之自由教師",
+      "entry_point": "針對零散約課、冷場破冰、線上隱私錄影與 AI 工具查核等一對一高頻痛點設計",
+      "target_outcome": "能為不定時約課學員建立 3–5 堂累積微課綱，精準控場避免單向尬聊，善用口說回饋與混成斷線備案，同時維護承攬契約權益與預防情緒耗竭",
+      "entry_rpl_prerequisites": [],
+      "required_sequence": [
+        {
+          "step": 1,
+          "course_id": "OEW-20-01",
+          "display_code": "20.1",
+          "name_zh": "兒少保護、性平三法分流與三場域安全通報須知（全院安全硬閘門）",
+          "hours_study": 2,
+          "hours_practice": 1,
+          "hours_total": 3
+        },
+        {
+          "step": 2,
+          "course_id": "OEW-20-02",
+          "display_code": "20.2",
+          "name_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "hours_study": 3,
+          "hours_practice": 2,
+          "hours_total": 5
+        },
+        {
+          "step": 3,
+          "course_id": "OEW-20-03",
+          "display_code": "20.3",
+          "name_zh": "補習班契約履約、承攬僱傭界線與跨國教學合規（微學習，禁宣稱遷移）",
+          "hours_study": 2,
+          "hours_practice": 0.5,
+          "hours_total": 2.5
+        },
+        {
+          "step": 4,
+          "course_id": "OEW-03-01",
+          "display_code": "03.1",
+          "name_zh": "工作記憶、認知負荷管理與新手—熟手鷹架漸撤",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 5,
+          "course_id": "OEW-05-01",
+          "display_code": "05.1",
+          "name_zh": "英語語音、音韻與語流重音教學分析",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 6,
+          "course_id": "OEW-06-01",
+          "display_code": "06.1",
+          "name_zh": "中介語發展、跨語言影響與偏誤診斷（英華共用）",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 7,
+          "course_id": "OEW-06-02",
+          "display_code": "06.2",
+          "name_zh": "輸入、互動、推動產出與矯正回饋設計（英華共用）",
+          "hours_study": 7,
+          "hours_practice": 5,
+          "hours_total": 12
+        },
+        {
+          "step": 8,
+          "course_id": "OEW-07-01",
+          "display_code": "07.1",
+          "name_zh": "溝通式（CLT）與任務型語言教學（TBLT）選用與設計",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 9,
+          "course_id": "OEW-08-06",
+          "display_code": "08.6",
+          "name_zh": "英語口說教學 PCK：可理解度、流暢度、互動與回饋",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 10,
+          "course_id": "OEW-09-02",
+          "display_code": "09.2",
+          "name_zh": "清晰指令與指令檢核（ICQ）微演練工作坊（雙軌通用話語底盤）",
+          "hours_study": 3,
+          "hours_practice": 3,
+          "hours_total": 6
+        },
+        {
+          "step": 11,
+          "course_id": "OEW-11-02",
+          "display_code": "11.1",
+          "name_zh": "零散約課與受限場域的微課程規劃",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        },
+        {
+          "step": 12,
+          "course_id": "OEW-14-01",
+          "display_code": "14.1",
+          "name_zh": "形成性評量循環、有效回饋與課堂證據工具（雙軌共用底盤）",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 13,
+          "course_id": "OEW-15-01",
+          "display_code": "15.1",
+          "name_zh": "教學法優先的數位決策（PICRAT × DigCompEdu）與紙本替代評估",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        },
+        {
+          "step": 14,
+          "course_id": "OEW-15-02",
+          "display_code": "15.2",
+          "name_zh": "同步、非同步、混成學習環境與斷線備案設計",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 15,
+          "course_id": "OEW-15-03",
+          "display_code": "15.3",
+          "name_zh": "生成式 AI 教學應用、幻覺偏見查核與無 AI 遷移任務設計",
+          "hours_study": 7,
+          "hours_practice": 5,
+          "hours_total": 12
+        },
+        {
+          "step": 16,
+          "course_id": "OEW-16-03",
+          "display_code": "16.3",
+          "name_zh": "線上小班與一對一節奏、冷場破冰與突發中斷調控（雙軌共用）",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        },
+        {
+          "step": 17,
+          "course_id": "OEW-21-03",
+          "display_code": "21.3",
+          "name_zh": "補教與線上教師情緒勞動調適、工作量界線與耗竭預防工作坊",
+          "hours_study": 2,
+          "hours_practice": 2,
+          "hours_total": 4
+        }
+      ],
+      "elective_options": [
+        {
+          "course_id": "OEW-05-04",
+          "display_code": "05.4",
+          "name_zh": "英語語意、搭配與語用禮貌教學分析",
+          "hours_total": 8
+        },
+        {
+          "course_id": "OEW-07-04",
+          "display_code": "07.4",
+          "name_zh": "台灣補習班應試與線上一對一教學法折衷工作坊",
+          "hours_total": 8
+        },
+        {
+          "course_id": "OEW-08-09",
+          "display_code": "08.9",
+          "name_zh": "全球英語（Global Englishes）、跨文化溝通與 CEFR 中介教學",
+          "hours_total": 8
+        },
+        {
+          "course_id": "OEW-10-04",
+          "display_code": "10.4",
+          "name_zh": "CEFR／GEPT／IELTS／TOEIC 對標、分班與測驗結果用途",
+          "hours_total": 8
+        },
+        {
+          "course_id": "OEW-21-02",
+          "display_code": "21.2",
+          "name_zh": "教師身分、反形式主義同儕社群與非典型職涯永續規劃",
+          "hours_total": 6
+        }
+      ],
+      "rpl_exemption_rules": "具線上1對1經驗1年以上可憑實績抵免 11-02 或 16-03；法規（20-01/02/03）、GenAI 查核（15-03）與耗竭工作坊（21-03）建議直接修習。",
+      "hours_summary": {
+        "required_course_count": 17,
+        "required_study_hours": 80,
+        "required_practice_hours": 52.5,
+        "required_deduplicated_total_hours": 132.5,
+        "elective_course_count": 5,
+        "required_plus_all_electives_deduplicated_hours": 170.5,
+        "duplicates_removed": 0
+      },
+      "milestone_artifacts": [
+        "3–5 堂零散約課模組微課綱與單堂帶走銜接卡",
+        "線上 1 對 1 互動節奏、冷場修復與斷線備案腳本",
+        "AI 生成口說教材幻覺查核表＋無 AI 獨立口說轉移任務"
+      ],
+      "capstone_acceptance_criteria": "提交連續 3 堂真實（或同意錄音之去識別化）線上一對一互動話輪比例與學生獨立產出前後證據，並通過無 AI 斷網備案與 15 分鐘課綱即席設計檢核。",
+      "prerequisite_closure_check": {
+        "passed": true,
+        "closure_mode": "strict_self_contained",
+        "violation_count": 0,
+        "dual_branch_additional_notes": []
+      }
+    },
+    {
+      "pathway_id": "PW-06",
+      "name_zh": "線上一對一華語教師路徑",
+      "name_en": "Online 1-on-1 Mandarin (TCSL) Teacher Pathway",
+      "track_scope": "ZH",
+      "target_audience": "線上華語平台或獨立自營之線上一對一華語教師（含跨時區成人與海外華裔生）",
+      "entry_point": "由台灣線上合規、現代漢語基礎與 TBCL 2026 控詞起步，直通數位繁體互動與 AI 勘誤",
+      "target_outcome": "能於線上零起點不靠翻譯流暢控詞授課，熟練繁體注音／拼音輸入與白板互動，查核 AI 中國大陸用語偏差，並設計零散約課微課綱與無 AI 獨立口說任務",
+      "entry_rpl_prerequisites": [],
+      "required_sequence": [
+        {
+          "step": 1,
+          "course_id": "OEW-20-01",
+          "display_code": "20.1",
+          "name_zh": "兒少保護、性平三法分流與三場域安全通報須知（全院安全硬閘門）",
+          "hours_study": 2,
+          "hours_practice": 1,
+          "hours_total": 3
+        },
+        {
+          "step": 2,
+          "course_id": "OEW-20-02",
+          "display_code": "20.2",
+          "name_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "hours_study": 3,
+          "hours_practice": 2,
+          "hours_total": 5
+        },
+        {
+          "step": 3,
+          "course_id": "OEW-20-03",
+          "display_code": "20.3",
+          "name_zh": "補習班契約履約、承攬僱傭界線與跨國教學合規（微學習，禁宣稱遷移）",
+          "hours_study": 2,
+          "hours_practice": 0.5,
+          "hours_total": 2.5
+        },
+        {
+          "step": 4,
+          "course_id": "OEW-06-01",
+          "display_code": "06.1",
+          "name_zh": "中介語發展、跨語言影響與偏誤診斷（英華共用）",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 5,
+          "course_id": "OEW-06-02",
+          "display_code": "06.2",
+          "name_zh": "輸入、互動、推動產出與矯正回饋設計（英華共用）",
+          "hours_study": 7,
+          "hours_practice": 5,
+          "hours_total": 12
+        },
+        {
+          "step": 6,
+          "course_id": "OEW-07-01",
+          "display_code": "07.1",
+          "name_zh": "溝通式（CLT）與任務型語言教學（TBLT）選用與設計",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 7,
+          "course_id": "OEW-09-02",
+          "display_code": "09.2",
+          "name_zh": "清晰指令與指令檢核（ICQ）微演練工作坊（雙軌通用話語底盤）",
+          "hours_study": 3,
+          "hours_practice": 3,
+          "hours_total": 6
+        },
+        {
+          "step": 8,
+          "course_id": "OEW-11-02",
+          "display_code": "11.1",
+          "name_zh": "零散約課與受限場域的微課程規劃",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        },
+        {
+          "step": 9,
+          "course_id": "OEW-15-01",
+          "display_code": "15.1",
+          "name_zh": "教學法優先的數位決策（PICRAT × DigCompEdu）與紙本替代評估",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        },
+        {
+          "step": 10,
+          "course_id": "OEW-15-03",
+          "display_code": "15.3",
+          "name_zh": "生成式 AI 教學應用、幻覺偏見查核與無 AI 遷移任務設計",
+          "hours_study": 7,
+          "hours_practice": 5,
+          "hours_total": 12
+        },
+        {
+          "step": 11,
+          "course_id": "OEW-16-03",
+          "display_code": "16.3",
+          "name_zh": "線上小班與一對一節奏、冷場破冰與突發中斷調控（雙軌共用）",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        },
+        {
+          "step": 12,
+          "course_id": "OEW-C01-02",
+          "display_code": "C01.2",
+          "name_zh": "現代漢語語言學系統基礎：音韻、語素詞界、話題句法與語篇",
+          "hours_study": 8,
+          "hours_practice": 4,
+          "hours_total": 12
+        },
+        {
+          "step": 13,
+          "course_id": "OEW-C02-01",
+          "display_code": "C02.1",
+          "name_zh": "注音與漢語拼音雙軌轉換及台灣華語語音特徵",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        },
+        {
+          "step": 14,
+          "course_id": "OEW-C02-02",
+          "display_code": "C02.2",
+          "name_zh": "聲韻調、變調、輕聲與語流正音演練工作坊",
+          "hours_study": 4,
+          "hours_practice": 6,
+          "hours_total": 10
+        },
+        {
+          "step": 15,
+          "course_id": "OEW-C03-01",
+          "display_code": "C03.1",
+          "name_zh": "繁體漢字構形、部件意識、形聲字與形音義辨識教學",
+          "hours_study": 7,
+          "hours_practice": 5,
+          "hours_total": 12
+        },
+        {
+          "step": 16,
+          "course_id": "OEW-C03-03",
+          "display_code": "C03.3",
+          "name_zh": "注音與拼音輸入法導入及漢字錯字診斷工作坊",
+          "hours_study": 3,
+          "hours_practice": 3,
+          "hours_total": 6
+        },
+        {
+          "step": 17,
+          "course_id": "OEW-C04-01",
+          "display_code": "C04.1",
+          "name_zh": "華語教學語法三維轉化、核心句式（把／被／補語）與 TBCL 分級排序",
+          "hours_study": 8,
+          "hours_practice": 6,
+          "hours_total": 14
+        },
+        {
+          "step": 18,
+          "course_id": "OEW-C05-01",
+          "display_code": "C05.1",
+          "name_zh": "TBCL 2026 修訂版（13,290 詞）實務與分級控詞",
+          "hours_study": 4,
+          "hours_practice": 3,
+          "hours_total": 7
+        },
+        {
+          "step": 19,
+          "course_id": "OEW-C06-02",
+          "display_code": "C06.2",
+          "name_zh": "華語口說教學：流利度、互動修補、口語鷹架與回饋（強制補正恢復獨立課）",
+          "hours_study": 7,
+          "hours_practice": 5,
+          "hours_total": 12
+        },
+        {
+          "step": 20,
+          "course_id": "OEW-C07-01",
+          "display_code": "C07.1",
+          "name_zh": "華語教師標準口語示範、自然變體與 TBCL 動態控詞",
+          "hours_study": 5,
+          "hours_practice": 5,
+          "hours_total": 10
+        },
+        {
+          "step": 21,
+          "course_id": "OEW-C07-02",
+          "display_code": "C07.2",
+          "name_zh": "零起點指令精簡、不用翻譯釋義與即時糾錯演練工作坊",
+          "hours_study": 3,
+          "hours_practice": 3,
+          "hours_total": 6
+        },
+        {
+          "step": 22,
+          "course_id": "OEW-C11-01",
+          "display_code": "C11.1",
+          "name_zh": "繁體輸入法設定、同步白板互動與線上／混成華語課室設計",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 23,
+          "course_id": "OEW-C11-02",
+          "display_code": "C11.2",
+          "name_zh": "生成式 AI 華語例句與台灣用法查核及兒少個資紅線",
+          "hours_study": 3,
+          "hours_practice": 3,
+          "hours_total": 6
+        },
+        {
+          "step": 24,
+          "course_id": "OEW-C11-03",
+          "display_code": "C11.3",
+          "name_zh": "AI 對話後無工具獨立口說與線上華語斷網備案工作坊",
+          "hours_study": 2,
+          "hours_practice": 3,
+          "hours_total": 5
+        }
+      ],
+      "elective_options": [
+        {
+          "course_id": "OEW-C01-01",
+          "display_code": "C01.1",
+          "name_zh": "漢語語言學基礎補修與快速診斷（非本科速成閘門，微學習禁宣稱遷移）",
+          "hours_total": 6
+        },
+        {
+          "course_id": "OEW-C08-01",
+          "display_code": "C08.1",
+          "name_zh": "台灣多語語境、跨地區華語變體與日常禮貌語用教學",
+          "hours_total": 8
+        },
+        {
+          "course_id": "OEW-C09-02",
+          "display_code": "C09.2",
+          "name_zh": "台灣補教與線上華語教師教材授權快查手冊（微學習，禁宣稱遷移）",
+          "hours_total": 2.0
+        },
+        {
+          "course_id": "OEW-21-02",
+          "display_code": "21.2",
+          "name_zh": "教師身分、反形式主義同儕社群與非典型職涯永續規劃",
+          "hours_total": 6
+        },
+        {
+          "course_id": "OEW-21-03",
+          "display_code": "21.3",
+          "name_zh": "補教與線上教師情緒勞動調適、工作量界線與耗竭預防工作坊",
+          "hours_total": 4
+        }
+      ],
+      "rpl_exemption_rules": "華語本科可憑快測抵免 C01-02、C02-01 或 C03-01；TBCL 2026（C05-01）、無翻譯指令（C07-02）、AI 台灣用法勘誤（C11-02）與斷網演練（C11-03）不得免修。",
+      "hours_summary": {
+        "required_course_count": 24,
+        "required_study_hours": 112,
+        "required_practice_hours": 82.5,
+        "required_deduplicated_total_hours": 194.5,
+        "elective_course_count": 5,
+        "required_plus_all_electives_deduplicated_hours": 220.5,
+        "duplicates_removed": 0
+      },
+      "milestone_artifacts": [
+        "線上一對一 4 堂華語微課綱＋繁體同步白板互動包",
+        "3 分鐘 TBCL 2026 動態控詞與無翻譯指令演練紀錄",
+        "AI 華語輸出勘誤表（去除簡體／非台灣用語）＋無 AI 獨立口說任務"
+      ],
+      "capstone_acceptance_criteria": "通過 C11-03 實作工作坊驗收：於 15 分鐘無 AI 斷網情境完成一對一華語口說引導，並證明學生脫離 AI 對話後仍可獨立完成目標溝通。",
+      "prerequisite_closure_check": {
+        "passed": true,
+        "closure_mode": "strict_self_contained",
+        "violation_count": 0,
+        "dual_branch_additional_notes": []
+      }
+    },
+    {
+      "pathway_id": "PW-07",
+      "name_zh": "成人語言學習者教學路徑（英／華雙軌選修分流）",
+      "name_en": "Adult Language Learners Teaching Pathway (EN/ZH Dual Branch)",
+      "track_scope": "Dual-Branch",
+      "target_audience": "教授職場成人、商務溝通、留學／移居或興趣進修成人學員之英語與華語教師",
+      "entry_point": "聚焦成人學習者動機、自我調節時間碎片化、外語焦慮與真實跨文化任務",
+      "target_outcome": "能針對成人低容錯焦慮與零散工時設計 SRL 課外習慣與微課綱，以需求分析驅動真實職場／生活任務，避免把兒童管理或填鴨操練誤套於成人課堂",
+      "entry_rpl_prerequisites": [],
+      "required_sequence": [
+        {
+          "step": 1,
+          "course_id": "OEW-20-01",
+          "display_code": "20.1",
+          "name_zh": "兒少保護、性平三法分流與三場域安全通報須知（全院安全硬閘門）",
+          "hours_study": 2,
+          "hours_practice": 1,
+          "hours_total": 3
+        },
+        {
+          "step": 2,
+          "course_id": "OEW-20-02",
+          "display_code": "20.2",
+          "name_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "hours_study": 3,
+          "hours_practice": 2,
+          "hours_total": 5
+        },
+        {
+          "step": 3,
+          "course_id": "OEW-02-01",
+          "display_code": "02.1",
+          "name_zh": "兒童、青少年與成人學習者發展差異與去標籤教學調適",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 4,
+          "course_id": "OEW-02-02",
+          "display_code": "02.2",
+          "name_zh": "動機診斷與情緒安全課室營造（SDT × SEVT × CVT）",
+          "hours_study": 7,
+          "hours_practice": 5,
+          "hours_total": 12
+        },
+        {
+          "step": 5,
+          "course_id": "OEW-02-03",
+          "display_code": "02.3",
+          "name_zh": "後設認知、自我調節學習（SRL）鷹架與課外習慣設計",
+          "hours_study": 5,
+          "hours_practice": 3,
+          "hours_total": 8
+        },
+        {
+          "step": 6,
+          "course_id": "OEW-03-01",
+          "display_code": "03.1",
+          "name_zh": "工作記憶、認知負荷管理與新手—熟手鷹架漸撤",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 7,
+          "course_id": "OEW-03-04",
+          "display_code": "03.4",
+          "name_zh": "情境學習、社會文化理論與社群中介學習",
+          "hours_study": 5,
+          "hours_practice": 3,
+          "hours_total": 8
+        },
+        {
+          "step": 8,
+          "course_id": "OEW-06-01",
+          "display_code": "06.1",
+          "name_zh": "中介語發展、跨語言影響與偏誤診斷（英華共用）",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 9,
+          "course_id": "OEW-06-02",
+          "display_code": "06.2",
+          "name_zh": "輸入、互動、推動產出與矯正回饋設計（英華共用）",
+          "hours_study": 7,
+          "hours_practice": 5,
+          "hours_total": 12
+        },
+        {
+          "step": 10,
+          "course_id": "OEW-06-04",
+          "display_code": "06.4",
+          "name_zh": "學習者個體差異：性向、工作記憶、年齡與外語焦慮（英華共用）",
+          "hours_study": 5,
+          "hours_practice": 3,
+          "hours_total": 8
+        },
+        {
+          "step": 11,
+          "course_id": "OEW-07-01",
+          "display_code": "07.1",
+          "name_zh": "溝通式（CLT）與任務型語言教學（TBLT）選用與設計",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 12,
+          "course_id": "OEW-11-02",
+          "display_code": "11.1",
+          "name_zh": "零散約課與受限場域的微課程規劃",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        },
+        {
+          "step": 13,
+          "course_id": "MOD-C01",
+          "display_code": "11.2",
+          "name_zh": "逆向設計：從學習成果出發的教學設計（含 M0–M8 與現在完成式微課程切片）",
+          "hours_study": 14,
+          "hours_practice": 10,
+          "hours_total": 24
+        },
+        {
+          "step": 14,
+          "course_id": "OEW-14-01",
+          "display_code": "14.1",
+          "name_zh": "形成性評量循環、有效回饋與課堂證據工具（雙軌共用底盤）",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 15,
+          "course_id": "OEW-16-03",
+          "display_code": "16.3",
+          "name_zh": "線上小班與一對一節奏、冷場破冰與突發中斷調控（雙軌共用）",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        }
+      ],
+      "elective_options": [
+        {
+          "course_id": "OEW-08-06",
+          "display_code": "08.6",
+          "name_zh": "英語口說教學 PCK：可理解度、流暢度、互動與回饋",
+          "hours_total": 10
+        },
+        {
+          "course_id": "OEW-08-08",
+          "display_code": "08.8",
+          "name_zh": "英語整合技能、ESP 與升學／檢定應試教學策略",
+          "hours_total": 10
+        },
+        {
+          "course_id": "OEW-08-09",
+          "display_code": "08.9",
+          "name_zh": "全球英語（Global Englishes）、跨文化溝通與 CEFR 中介教學",
+          "hours_total": 8
+        },
+        {
+          "course_id": "OEW-10-04",
+          "display_code": "10.4",
+          "name_zh": "CEFR／GEPT／IELTS／TOEIC 對標、分班與測驗結果用途",
+          "hours_total": 8
+        },
+        {
+          "course_id": "OEW-C06-02",
+          "display_code": "C06.2",
+          "name_zh": "華語口說教學：流利度、互動修補、口語鷹架與回饋（強制補正恢復獨立課）",
+          "hours_total": 12
+        },
+        {
+          "course_id": "OEW-C08-01",
+          "display_code": "C08.1",
+          "name_zh": "台灣多語語境、跨地區華語變體與日常禮貌語用教學",
+          "hours_total": 8
+        },
+        {
+          "course_id": "OEW-C08-02",
+          "display_code": "C08.2",
+          "name_zh": "跨文化中介任務設計與文化刻板印象五項審查",
+          "hours_total": 10
+        },
+        {
+          "course_id": "OEW-C10-01",
+          "display_code": "C10.1",
+          "name_zh": "TBCL 2026 三等七級解讀、TOCFL 2.0／CCCC 判讀與不換算紅線",
+          "hours_total": 6
+        }
+      ],
+      "rpl_exemption_rules": "具成人語言教學 2 年以上經驗可憑檔案申請抵免 02-01、11-02 或 16-03；英語教師建議續選 08-08/09，華語教師建議續選 C08-01/02（須先備各軌基礎）。",
+      "hours_summary": {
+        "required_course_count": 15,
+        "required_study_hours": 86,
+        "required_practice_hours": 56,
+        "required_deduplicated_total_hours": 142,
+        "elective_course_count": 8,
+        "required_plus_all_electives_deduplicated_hours": 214,
+        "duplicates_removed": 0
+      },
+      "milestone_artifacts": [
+        "成人學員動機、外語焦慮與 4 週碎片化 SRL 習慣計畫",
+        "職場／生活真實溝通逆向設計單元與微銜接卡",
+        "去識別化成人學員課後獨立溝通證據與焦慮追蹤紀錄"
+      ],
+      "capstone_acceptance_criteria": "提交 1 位成人學員完整需求診斷、4 週 SRL 習慣追蹤與真實任務前後產出，且不以兒童化獎懲或單一分數評定成人表現。",
+      "prerequisite_closure_check": {
+        "passed": true,
+        "closure_mode": "strict_self_contained",
+        "violation_count": 0,
+        "dual_branch_additional_notes": []
+      }
+    },
+    {
+      "pathway_id": "PW-08",
+      "name_zh": "兒童與青少年語言教學路徑（英／華雙軌選修分流）",
+      "name_en": "Children & Young Learners Teaching Pathway (EN/ZH Dual Branch)",
+      "track_scope": "Dual-Branch",
+      "target_audience": "任教於兒美補習班、安親美語、海外／台灣兒童華語班或青少年課室之教師",
+      "entry_point": "以台灣兒少保護安全紅線、跨齡發展去標籤與低衝突正向班經為最高優先",
+      "target_outcome": "能嚴格遵守兒少保護與非臨床 SEND 轉介紅線，依兒少注意力與工作記憶規律設計高參與鷹架與正向班級常規，並以證據而非情緒與家長建立信任對話",
+      "entry_rpl_prerequisites": [],
+      "required_sequence": [
+        {
+          "step": 1,
+          "course_id": "OEW-20-01",
+          "display_code": "20.1",
+          "name_zh": "兒少保護、性平三法分流與三場域安全通報須知（全院安全硬閘門）",
+          "hours_study": 2,
+          "hours_practice": 1,
+          "hours_total": 3
+        },
+        {
+          "step": 2,
+          "course_id": "OEW-20-02",
+          "display_code": "20.2",
+          "name_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "hours_study": 3,
+          "hours_practice": 2,
+          "hours_total": 5
+        },
+        {
+          "step": 3,
+          "course_id": "OEW-02-01",
+          "display_code": "02.1",
+          "name_zh": "兒童、青少年與成人學習者發展差異與去標籤教學調適",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 4,
+          "course_id": "OEW-02-02",
+          "display_code": "02.2",
+          "name_zh": "動機診斷與情緒安全課室營造（SDT × SEVT × CVT）",
+          "hours_study": 7,
+          "hours_practice": 5,
+          "hours_total": 12
+        },
+        {
+          "step": 5,
+          "course_id": "OEW-03-01",
+          "display_code": "03.1",
+          "name_zh": "工作記憶、認知負荷管理與新手—熟手鷹架漸撤",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 6,
+          "course_id": "OEW-06-01",
+          "display_code": "06.1",
+          "name_zh": "中介語發展、跨語言影響與偏誤診斷（英華共用）",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 7,
+          "course_id": "OEW-06-04",
+          "display_code": "06.4",
+          "name_zh": "學習者個體差異：性向、工作記憶、年齡與外語焦慮（英華共用）",
+          "hours_study": 5,
+          "hours_practice": 3,
+          "hours_total": 8
+        },
+        {
+          "step": 8,
+          "course_id": "OEW-09-02",
+          "display_code": "09.2",
+          "name_zh": "清晰指令與指令檢核（ICQ）微演練工作坊（雙軌通用話語底盤）",
+          "hours_study": 3,
+          "hours_practice": 3,
+          "hours_total": 6
+        },
+        {
+          "step": 9,
+          "course_id": "OEW-12-01",
+          "display_code": "12.1",
+          "name_zh": "任務分析、單課尺度與目標對齊教案設計",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 10,
+          "course_id": "OEW-12-02",
+          "display_code": "12.2",
+          "name_zh": "思考出聲、範例示範與認知學徒教學實務",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        },
+        {
+          "step": 11,
+          "course_id": "OEW-12-03",
+          "display_code": "12.3",
+          "name_zh": "權變鷹架設計、漸進撤除與責任移轉工作坊",
+          "hours_study": 4,
+          "hours_practice": 4,
+          "hours_total": 8
+        },
+        {
+          "step": 12,
+          "course_id": "OEW-14-01",
+          "display_code": "14.1",
+          "name_zh": "形成性評量循環、有效回饋與課堂證據工具（雙軌共用底盤）",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 13,
+          "course_id": "OEW-16-01",
+          "display_code": "16.1",
+          "name_zh": "實體班級常規、分組公平參與與心理安全營造（雙軌共用）",
+          "hours_study": 7,
+          "hours_practice": 5,
+          "hours_total": 12
+        },
+        {
+          "step": 14,
+          "course_id": "OEW-16-02",
+          "display_code": "16.2",
+          "name_zh": "正向行為引導、低衝突降溫與關係修復實務（雙軌共用）",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        },
+        {
+          "step": 15,
+          "course_id": "OEW-17-01",
+          "display_code": "17.1",
+          "name_zh": "差異化任務設計、UDL 3.0 與「任務障礙 vs. 能力差異」診斷",
+          "hours_study": 7,
+          "hours_practice": 5,
+          "hours_total": 12
+        },
+        {
+          "step": 16,
+          "course_id": "OEW-17-02",
+          "display_code": "17.2",
+          "name_zh": "非臨床特殊需求（SEND）覺察、合理調整與轉介邊界",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        },
+        {
+          "step": 17,
+          "course_id": "OEW-21-01",
+          "display_code": "21.1",
+          "name_zh": "跨文化與顧客化親師溝通、證據對話與衝突界線管理",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        }
+      ],
+      "elective_options": [
+        {
+          "course_id": "OEW-08-01",
+          "display_code": "08.1",
+          "name_zh": "英語發音與自然發音（Phonics）教學 PCK",
+          "hours_total": 10
+        },
+        {
+          "course_id": "OEW-08-02",
+          "display_code": "08.2",
+          "name_zh": "英語詞彙與語塊教學 PCK",
+          "hours_total": 8
+        },
+        {
+          "course_id": "OEW-C02-01",
+          "display_code": "C02.1",
+          "name_zh": "注音與漢語拼音雙軌轉換及台灣華語語音特徵",
+          "hours_total": 6
+        },
+        {
+          "course_id": "OEW-C03-01",
+          "display_code": "C03.1",
+          "name_zh": "繁體漢字構形、部件意識、形聲字與形音義辨識教學",
+          "hours_total": 12
+        },
+        {
+          "course_id": "OEW-C03-02",
+          "display_code": "C03.2",
+          "name_zh": "認讀優先、識寫分流策略與正簡體漢字對照實務",
+          "hours_total": 8
+        },
+        {
+          "course_id": "OEW-C12-01",
+          "display_code": "C12.1",
+          "name_zh": "多國籍與華裔／非華裔六維差異診斷（含口強識弱與 SEND 三元分流）",
+          "hours_total": 12
+        },
+        {
+          "course_id": "OEW-C12-02",
+          "display_code": "C12.2",
+          "name_zh": "混齡與多語華語班之 UDL 分層任務、公平參與與跨文化班經",
+          "hours_total": 10
+        }
+      ],
+      "rpl_exemption_rules": "兒少場域法律與安全門檻極高：20-01、20-02、16-02、17-02、12-03 全面不可抵免；具幼教／小教本科背景者可憑快測抵免 02-01 或 16-01。",
+      "hours_summary": {
+        "required_course_count": 17,
+        "required_study_hours": 84,
+        "required_practice_hours": 56,
+        "required_deduplicated_total_hours": 140,
+        "elective_course_count": 7,
+        "required_plus_all_electives_deduplicated_hours": 206,
+        "duplicates_removed": 0
+      },
+      "milestone_artifacts": [
+        "兒少保護通報流程卡＋非臨床 SEND 觀察與轉介邊界檢核表",
+        "去標籤跨齡鷹架漸撤教案與正向低衝突班級常規手冊",
+        "去識別化兒少分層表現樣本與親師證據溝通腳本"
+      ],
+      "capstone_acceptance_criteria": "通過 16-02 衝突降溫演練、17-02 絕不越界醫療診斷檢核，及 12-03 鷹架撤除後兒童獨立產出證據驗證。",
+      "prerequisite_closure_check": {
+        "passed": true,
+        "closure_mode": "strict_self_contained",
+        "violation_count": 0,
+        "dual_branch_additional_notes": []
+      }
+    },
+    {
+      "pathway_id": "PW-09",
+      "name_zh": "混合程度與多元學習需求路徑（差異化與融合專精）",
+      "name_en": "Mixed-Level & Inclusive Differentiation Pathway",
+      "track_scope": "Dual-Branch",
+      "target_audience": "面對同班程度落差極大、混齡、多國籍、華裔與非華裔混班或疑似學習困難學員之英華教師",
+      "entry_point": "以 UDL 3.0 區分『任務障礙 vs. 能力差異』，拒絕貼標籤與放牛吃草",
+      "target_outcome": "能設計三層共享任務與課中鉸鏈即時分流，運用跨語言鷹架與無障礙數位教材降低非必要門檻，華語教師並可延伸掌握華裔口強識弱六維診斷",
+      "entry_rpl_prerequisites": [],
+      "required_sequence": [
+        {
+          "step": 1,
+          "course_id": "OEW-20-01",
+          "display_code": "20.1",
+          "name_zh": "兒少保護、性平三法分流與三場域安全通報須知（全院安全硬閘門）",
+          "hours_study": 2,
+          "hours_practice": 1,
+          "hours_total": 3
+        },
+        {
+          "step": 2,
+          "course_id": "OEW-20-02",
+          "display_code": "20.2",
+          "name_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "hours_study": 3,
+          "hours_practice": 2,
+          "hours_total": 5
+        },
+        {
+          "step": 3,
+          "course_id": "OEW-02-01",
+          "display_code": "02.1",
+          "name_zh": "兒童、青少年與成人學習者發展差異與去標籤教學調適",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 4,
+          "course_id": "OEW-03-01",
+          "display_code": "03.1",
+          "name_zh": "工作記憶、認知負荷管理與新手—熟手鷹架漸撤",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 5,
+          "course_id": "OEW-06-01",
+          "display_code": "06.1",
+          "name_zh": "中介語發展、跨語言影響與偏誤診斷（英華共用）",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 6,
+          "course_id": "OEW-06-02",
+          "display_code": "06.2",
+          "name_zh": "輸入、互動、推動產出與矯正回饋設計（英華共用）",
+          "hours_study": 7,
+          "hours_practice": 5,
+          "hours_total": 12
+        },
+        {
+          "step": 7,
+          "course_id": "OEW-06-04",
+          "display_code": "06.4",
+          "name_zh": "學習者個體差異：性向、工作記憶、年齡與外語焦慮（英華共用）",
+          "hours_study": 5,
+          "hours_practice": 3,
+          "hours_total": 8
+        },
+        {
+          "step": 8,
+          "course_id": "OEW-07-01",
+          "display_code": "07.1",
+          "name_zh": "溝通式（CLT）與任務型語言教學（TBLT）選用與設計",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 9,
+          "course_id": "OEW-07-03",
+          "display_code": "07.3",
+          "name_zh": "多語教學與跨語言實踐（Translanguaging）的條件與退場機制",
+          "hours_study": 5,
+          "hours_practice": 3,
+          "hours_total": 8
+        },
+        {
+          "step": 10,
+          "course_id": "OEW-12-01",
+          "display_code": "12.1",
+          "name_zh": "任務分析、單課尺度與目標對齊教案設計",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 11,
+          "course_id": "OEW-12-02",
+          "display_code": "12.2",
+          "name_zh": "思考出聲、範例示範與認知學徒教學實務",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        },
+        {
+          "step": 12,
+          "course_id": "OEW-12-03",
+          "display_code": "12.3",
+          "name_zh": "權變鷹架設計、漸進撤除與責任移轉工作坊",
+          "hours_study": 4,
+          "hours_practice": 4,
+          "hours_total": 8
+        },
+        {
+          "step": 13,
+          "course_id": "OEW-14-01",
+          "display_code": "14.1",
+          "name_zh": "形成性評量循環、有效回饋與課堂證據工具（雙軌共用底盤）",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 14,
+          "course_id": "OEW-12-04",
+          "display_code": "12.4",
+          "name_zh": "課中即時診斷與適應性教學調適（SRR）",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 15,
+          "course_id": "OEW-16-01",
+          "display_code": "16.1",
+          "name_zh": "實體班級常規、分組公平參與與心理安全營造（雙軌共用）",
+          "hours_study": 7,
+          "hours_practice": 5,
+          "hours_total": 12
+        },
+        {
+          "step": 16,
+          "course_id": "OEW-17-01",
+          "display_code": "17.1",
+          "name_zh": "差異化任務設計、UDL 3.0 與「任務障礙 vs. 能力差異」診斷",
+          "hours_study": 7,
+          "hours_practice": 5,
+          "hours_total": 12
+        },
+        {
+          "step": 17,
+          "course_id": "OEW-17-02",
+          "display_code": "17.2",
+          "name_zh": "非臨床特殊需求（SEND）覺察、合理調整與轉介邊界",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        },
+        {
+          "step": 18,
+          "course_id": "OEW-17-03",
+          "display_code": "17.3",
+          "name_zh": "異質與多語課室的跨語言鷹架與個別支持退場實作",
+          "hours_study": 3,
+          "hours_practice": 3,
+          "hours_total": 6
+        }
+      ],
+      "elective_options": [
+        {
+          "course_id": "OEW-13-01",
+          "display_code": "13.1",
+          "name_zh": "實證導向教材評估、偏見審查與試用修訂循環",
+          "hours_total": 10
+        },
+        {
+          "course_id": "OEW-13-04",
+          "display_code": "13.4",
+          "name_zh": "無障礙數位教材設計（WCAG 2.2 × UDL 3.0）",
+          "hours_total": 6
+        },
+        {
+          "course_id": "OEW-16-03",
+          "display_code": "16.3",
+          "name_zh": "線上小班與一對一節奏、冷場破冰與突發中斷調控（雙軌共用）",
+          "hours_total": 6
+        },
+        {
+          "course_id": "OEW-C12-01",
+          "display_code": "C12.1",
+          "name_zh": "多國籍與華裔／非華裔六維差異診斷（含口強識弱與 SEND 三元分流）",
+          "hours_total": 12
+        },
+        {
+          "course_id": "OEW-C12-02",
+          "display_code": "C12.2",
+          "name_zh": "混齡與多語華語班之 UDL 分層任務、公平參與與跨文化班經",
+          "hours_total": 10
+        }
+      ],
+      "rpl_exemption_rules": "具特教或融合教學實務者可憑檔案抵免 17-01；非臨床紅線（17-02）、權變鷹架（12-03）與課中即時調適（12-04）均不可抵免。",
+      "hours_summary": {
+        "required_course_count": 18,
+        "required_study_hours": 93,
+        "required_practice_hours": 63,
+        "required_deduplicated_total_hours": 156,
+        "elective_course_count": 5,
+        "required_plus_all_electives_deduplicated_hours": 200,
+        "duplicates_removed": 0
+      },
+      "milestone_artifacts": [
+        "『任務障礙 vs. 能力差異』課堂診斷與 UDL 三層共享任務包",
+        "課中鉸鏈問題 A/B 分支即時補救決策樹與二次授課紀錄",
+        "異質多語課室跨語言鷹架與個別支持漸進退場檔案"
+      ],
+      "capstone_acceptance_criteria": "於真實混合程度班級實施 UDL 三層共享任務與鉸鏈即時分流，提出低成就與高成就學員皆獲得具證據支持之學習進展紀錄。",
+      "prerequisite_closure_check": {
+        "passed": true,
+        "closure_mode": "strict_self_contained",
+        "violation_count": 0,
+        "dual_branch_additional_notes": []
+      }
+    },
+    {
+      "pathway_id": "PW-10",
+      "name_zh": "課程設計專精路徑",
+      "name_en": "Curriculum Design Specialist Pathway",
+      "track_scope": "Dual-Branch",
+      "target_audience": "負責補習班課程研發、教學組長、自營課程開發者與欲系統規劃學期課程之教師",
+      "entry_point": "以 OEW 既有已開發課 MOD-C01（逆向設計 M0–M8）為核心樞紐，向上延伸至螺旋課程地圖與 CIPP 評鑑",
+      "target_outcome": "能從教育哲學立場與學習科學出發，規劃兼具單堂任務尺度、逆向單元對齊、多點評量取樣與學期螺旋進程的完整課程方案，並依真實證據版本迭代",
+      "entry_rpl_prerequisites": [],
+      "required_sequence": [
+        {
+          "step": 1,
+          "course_id": "OEW-20-01",
+          "display_code": "20.1",
+          "name_zh": "兒少保護、性平三法分流與三場域安全通報須知（全院安全硬閘門）",
+          "hours_study": 2,
+          "hours_practice": 1,
+          "hours_total": 3
+        },
+        {
+          "step": 2,
+          "course_id": "OEW-20-02",
+          "display_code": "20.2",
+          "name_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "hours_study": 3,
+          "hours_practice": 2,
+          "hours_total": 5
+        },
+        {
+          "step": 3,
+          "course_id": "OEW-01-01",
+          "display_code": "01.1",
+          "name_zh": "教育史、教育社會學與制度公平：從公校體制到影子教育",
+          "hours_study": 7,
+          "hours_practice": 3,
+          "hours_total": 10
+        },
+        {
+          "step": 4,
+          "course_id": "OEW-03-01",
+          "display_code": "03.1",
+          "name_zh": "工作記憶、認知負荷管理與新手—熟手鷹架漸撤",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 5,
+          "course_id": "OEW-04-01",
+          "display_code": "04.1",
+          "name_zh": "教學目的衝突、師生權力、公平與照顧倫理實務思辨",
+          "hours_study": 4,
+          "hours_practice": 4,
+          "hours_total": 8
+        },
+        {
+          "step": 6,
+          "course_id": "OEW-04-03",
+          "display_code": "04.3",
+          "name_zh": "教育哲學傳統、認識論與測量時代的專業判斷",
+          "hours_study": 6,
+          "hours_practice": 2,
+          "hours_total": 8
+        },
+        {
+          "step": 7,
+          "course_id": "OEW-11-02",
+          "display_code": "11.1",
+          "name_zh": "零散約課與受限場域的微課程規劃",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        },
+        {
+          "step": 8,
+          "course_id": "MOD-C01",
+          "display_code": "11.2",
+          "name_zh": "逆向設計：從學習成果出發的教學設計（含 M0–M8 與現在完成式微課程切片）",
+          "hours_study": 14,
+          "hours_practice": 10,
+          "hours_total": 24
+        },
+        {
+          "step": 9,
+          "course_id": "OEW-12-01",
+          "display_code": "12.1",
+          "name_zh": "任務分析、單課尺度與目標對齊教案設計",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 10,
+          "course_id": "OEW-12-02",
+          "display_code": "12.2",
+          "name_zh": "思考出聲、範例示範與認知學徒教學實務",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        },
+        {
+          "step": 11,
+          "course_id": "OEW-12-03",
+          "display_code": "12.3",
+          "name_zh": "權變鷹架設計、漸進撤除與責任移轉工作坊",
+          "hours_study": 4,
+          "hours_practice": 4,
+          "hours_total": 8
+        },
+        {
+          "step": 12,
+          "course_id": "OEW-14-01",
+          "display_code": "14.1",
+          "name_zh": "形成性評量循環、有效回饋與課堂證據工具（雙軌共用底盤）",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 13,
+          "course_id": "OEW-14-02",
+          "display_code": "14.2",
+          "name_zh": "真實表現任務與分析式評分規準設計（防範標準遵從）",
+          "hours_study": 4,
+          "hours_practice": 4,
+          "hours_total": 8
+        },
+        {
+          "step": 14,
+          "course_id": "OEW-14-03",
+          "display_code": "14.3",
+          "name_zh": "評量取樣藍圖、教師判斷偏差校正與效度論證",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 15,
+          "course_id": "OEW-11-03",
+          "display_code": "11.3",
+          "name_zh": "課程地圖、螺旋進程與 CIPP 歷程評鑑修訂",
+          "hours_study": 8,
+          "hours_practice": 4,
+          "hours_total": 12
+        },
+        {
+          "step": 16,
+          "course_id": "OEW-13-01",
+          "display_code": "13.1",
+          "name_zh": "實證導向教材評估、偏見審查與試用修訂循環",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        }
+      ],
+      "elective_options": [
+        {
+          "course_id": "OEW-12-04",
+          "display_code": "12.4",
+          "name_zh": "課中即時診斷與適應性教學調適（SRR）",
+          "hours_total": 10
+        },
+        {
+          "course_id": "OEW-13-02",
+          "display_code": "13.2",
+          "name_zh": "文本分級、詞彙覆蓋率與多媒體邊界設計",
+          "hours_total": 8
+        },
+        {
+          "course_id": "OEW-C05-01",
+          "display_code": "C05.1",
+          "name_zh": "TBCL 2026 修訂版（13,290 詞）實務與分級控詞",
+          "hours_total": 7
+        },
+        {
+          "course_id": "OEW-C09-01",
+          "display_code": "C09.1",
+          "name_zh": "台灣主流華語教材評估、著作權紅線與素材選用",
+          "hours_total": 6
+        },
+        {
+          "course_id": "OEW-C09-03",
+          "display_code": "C09.3",
+          "name_zh": "TBCL 2026 分級改編、真實對話轉化與華語主題逆向單元設計",
+          "hours_total": 12
+        },
+        {
+          "course_id": "OEW-C10-01",
+          "display_code": "C10.1",
+          "name_zh": "TBCL 2026 三等七級解讀、TOCFL 2.0／CCCC 判讀與不換算紅線",
+          "hours_total": 6
+        }
+      ],
+      "rpl_exemption_rules": "注意華語教師修習 OEW-11-03 時依雙軌規則須先備 OEW-C10-01（可於選修前置修畢）；已完成 repo 既有 MOD-C01 並提交真實試教修正證據者可申請抵免 MOD-C01。",
+      "hours_summary": {
+        "required_course_count": 16,
+        "required_study_hours": 90,
+        "required_practice_hours": 58,
+        "required_deduplicated_total_hours": 148,
+        "elective_course_count": 6,
+        "required_plus_all_electives_deduplicated_hours": 197,
+        "duplicates_removed": 0
+      },
+      "milestone_artifacts": [
+        "經真實試教與修正之 MOD-C01 逆向設計完整單元（保留 24/28、32%、9/28 案例結構）",
+        "學期螺旋課程地圖與 CIPP 歷程評鑑修訂報告",
+        "多點取樣評量藍圖與既有教材對齊改編分析"
+      ],
+      "capstone_acceptance_criteria": "產出 1 份跨單元螺旋課程地圖與經真實試教修正之逆向單元包，所有目標—證據—活動一致，並誠實標註試教限制與未解缺口。",
+      "prerequisite_closure_check": {
+        "passed": true,
+        "closure_mode": "strict_self_contained",
+        "violation_count": 0,
+        "dual_branch_additional_notes": [
+          "華語軌修 OEW-11-03 另需先備 OEW-C10-01"
+        ]
+      }
+    },
+    {
+      "pathway_id": "PW-11",
+      "name_zh": "教材設計與改編專精路徑",
+      "name_en": "Materials Design & Adaptation Specialist Pathway",
+      "track_scope": "Dual-Branch",
+      "target_audience": "需自編講義、改編商業課本、設計無障礙數位學習單或台灣華語分級教材之英華教師",
+      "entry_point": "先過台灣著作權§46避險與 CC 開放授權閘門，強調『實證選用與精準改編』優先於從零重寫（GAO 2026）",
+      "target_outcome": "能以認知負荷、詞彙覆蓋率、文化反刻板審查與 WCAG 2.2 無障礙標準系統評估與改編教材，合乎台灣著作權規範並以學生試作證據完成修訂循環",
+      "entry_rpl_prerequisites": [],
+      "required_sequence": [
+        {
+          "step": 1,
+          "course_id": "OEW-20-02",
+          "display_code": "20.2",
+          "name_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "hours_study": 3,
+          "hours_practice": 2,
+          "hours_total": 5
+        },
+        {
+          "step": 2,
+          "course_id": "OEW-03-01",
+          "display_code": "03.1",
+          "name_zh": "工作記憶、認知負荷管理與新手—熟手鷹架漸撤",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 3,
+          "course_id": "OEW-03-02",
+          "display_code": "03.2",
+          "name_zh": "提取練習、間隔與交錯的實證邊界與語言課堂防誤用",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 4,
+          "course_id": "MOD-C01",
+          "display_code": "11.2",
+          "name_zh": "逆向設計：從學習成果出發的教學設計（含 M0–M8 與現在完成式微課程切片）",
+          "hours_study": 14,
+          "hours_practice": 10,
+          "hours_total": 24
+        },
+        {
+          "step": 5,
+          "course_id": "OEW-13-01",
+          "display_code": "13.1",
+          "name_zh": "實證導向教材評估、偏見審查與試用修訂循環",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 6,
+          "course_id": "OEW-13-02",
+          "display_code": "13.2",
+          "name_zh": "文本分級、詞彙覆蓋率與多媒體邊界設計",
+          "hours_study": 5,
+          "hours_practice": 3,
+          "hours_total": 8
+        },
+        {
+          "step": 7,
+          "course_id": "OEW-13-03",
+          "display_code": "13.3",
+          "name_zh": "CC 開放授權與教材改作合規操作（微學習，禁單獨宣稱遷移）",
+          "hours_study": 2,
+          "hours_practice": 1,
+          "hours_total": 3
+        },
+        {
+          "step": 8,
+          "course_id": "OEW-13-04",
+          "display_code": "13.4",
+          "name_zh": "無障礙數位教材設計（WCAG 2.2 × UDL 3.0）",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        },
+        {
+          "step": 9,
+          "course_id": "OEW-15-01",
+          "display_code": "15.1",
+          "name_zh": "教學法優先的數位決策（PICRAT × DigCompEdu）與紙本替代評估",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        },
+        {
+          "step": 10,
+          "course_id": "OEW-15-03",
+          "display_code": "15.3",
+          "name_zh": "生成式 AI 教學應用、幻覺偏見查核與無 AI 遷移任務設計",
+          "hours_study": 7,
+          "hours_practice": 5,
+          "hours_total": 12
+        }
+      ],
+      "elective_options": [
+        {
+          "course_id": "OEW-05-06",
+          "display_code": "05.6",
+          "name_zh": "英語語料庫與資料驅動學習（DDL）實務工作坊",
+          "hours_total": 6
+        },
+        {
+          "course_id": "OEW-08-05",
+          "display_code": "08.5",
+          "name_zh": "英語閱讀教學 PCK：解碼、推論與文本證據整合",
+          "hours_total": 10
+        },
+        {
+          "course_id": "OEW-C01-02",
+          "display_code": "C01.2",
+          "name_zh": "現代漢語語言學系統基礎：音韻、語素詞界、話題句法與語篇",
+          "hours_total": 12
+        },
+        {
+          "course_id": "OEW-C05-01",
+          "display_code": "C05.1",
+          "name_zh": "TBCL 2026 修訂版（13,290 詞）實務與分級控詞",
+          "hours_total": 7
+        },
+        {
+          "course_id": "OEW-C08-01",
+          "display_code": "C08.1",
+          "name_zh": "台灣多語語境、跨地區華語變體與日常禮貌語用教學",
+          "hours_total": 8
+        },
+        {
+          "course_id": "OEW-C08-02",
+          "display_code": "C08.2",
+          "name_zh": "跨文化中介任務設計與文化刻板印象五項審查",
+          "hours_total": 10
+        },
+        {
+          "course_id": "OEW-C09-01",
+          "display_code": "C09.1",
+          "name_zh": "台灣主流華語教材評估、著作權紅線與素材選用",
+          "hours_total": 6
+        },
+        {
+          "course_id": "OEW-C09-02",
+          "display_code": "C09.2",
+          "name_zh": "台灣補教與線上華語教師教材授權快查手冊（微學習，禁宣稱遷移）",
+          "hours_total": 2.0
+        },
+        {
+          "course_id": "OEW-C09-03",
+          "display_code": "C09.3",
+          "name_zh": "TBCL 2026 分級改編、真實對話轉化與華語主題逆向單元設計",
+          "hours_total": 12
+        }
+      ],
+      "rpl_exemption_rules": "20-02、13-03（CC 授權）、15-03（AI 教材幻覺查核）不可抵免；華語教材專精者請加選 C05-01 → C09-01 → C09-03 並務必採 TBCL 2026 修訂版。",
+      "hours_summary": {
+        "required_course_count": 10,
+        "required_study_hours": 57,
+        "required_practice_hours": 37,
+        "required_deduplicated_total_hours": 94,
+        "elective_course_count": 9,
+        "required_plus_all_electives_deduplicated_hours": 167.0,
+        "duplicates_removed": 0
+      },
+      "milestone_artifacts": [
+        "教材評估、文化偏見審查與著作權／CC 歸屬合規清冊",
+        "真實素材分級改寫包（標註詞彙覆蓋率跨語限制與多媒體原則）",
+        "通過 WCAG 2.2 檢核之無障礙數位教材改造版與學生試作修訂紀錄"
+      ],
+      "capstone_acceptance_criteria": "提交 1 套完整改編教材（零違反台灣著作權§46排除與 CC 條款、零 AI 幻覺錯漏），並附至少 5 位學生試作回收之修訂前後版本對照。",
+      "prerequisite_closure_check": {
+        "passed": true,
+        "closure_mode": "strict_self_contained",
+        "violation_count": 0,
+        "dual_branch_additional_notes": []
+      }
+    },
+    {
+      "pathway_id": "PW-12",
+      "name_zh": "語言評量與回饋專精路徑",
+      "name_en": "Language Assessment & Feedback Specialist Pathway",
+      "track_scope": "Dual-Branch",
+      "target_audience": "負責班級診斷、模擬考命題、口寫評分規準建置、分班測驗或檢定輔導之英華教師",
+      "entry_point": "嚴守全院『14 評量底盤 → 10 語言測驗 → 英語 10-04 / 華語 C10』單向架構，拒絕單次總分與非法跨檢定換算",
+      "target_outcome": "能設計對齊構念之形成性回饋循環、防範標準遵從的口寫分析式規準、高誘答力分項試題，並透過雙評校準降低教師主觀判斷偏差（Südkamp r≈0.63）",
+      "entry_rpl_prerequisites": [],
+      "required_sequence": [
+        {
+          "step": 1,
+          "course_id": "OEW-20-02",
+          "display_code": "20.2",
+          "name_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "hours_study": 3,
+          "hours_practice": 2,
+          "hours_total": 5
+        },
+        {
+          "step": 2,
+          "course_id": "OEW-06-01",
+          "display_code": "06.1",
+          "name_zh": "中介語發展、跨語言影響與偏誤診斷（英華共用）",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 3,
+          "course_id": "OEW-14-01",
+          "display_code": "14.1",
+          "name_zh": "形成性評量循環、有效回饋與課堂證據工具（雙軌共用底盤）",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 4,
+          "course_id": "OEW-14-02",
+          "display_code": "14.2",
+          "name_zh": "真實表現任務與分析式評分規準設計（防範標準遵從）",
+          "hours_study": 4,
+          "hours_practice": 4,
+          "hours_total": 8
+        },
+        {
+          "step": 5,
+          "course_id": "OEW-14-03",
+          "display_code": "14.3",
+          "name_zh": "評量取樣藍圖、教師判斷偏差校正與效度論證",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 6,
+          "course_id": "OEW-10-01",
+          "display_code": "10.1",
+          "name_zh": "語言測驗構念、效度論證與公平倫理",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 7,
+          "course_id": "OEW-10-02",
+          "display_code": "10.2",
+          "name_zh": "語言分項命題、干擾選項與測驗藍圖設計",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 8,
+          "course_id": "OEW-10-03",
+          "display_code": "10.3",
+          "name_zh": "口說與寫作規準（Rubrics）設計與評分者校準工作坊",
+          "hours_study": 4,
+          "hours_practice": 4,
+          "hours_total": 8
+        }
+      ],
+      "elective_options": [
+        {
+          "course_id": "OEW-10-04",
+          "display_code": "10.4",
+          "name_zh": "CEFR／GEPT／IELTS／TOEIC 對標、分班與測驗結果用途",
+          "hours_total": 8
+        },
+        {
+          "course_id": "OEW-C01-02",
+          "display_code": "C01.2",
+          "name_zh": "現代漢語語言學系統基礎：音韻、語素詞界、話題句法與語篇",
+          "hours_total": 12
+        },
+        {
+          "course_id": "OEW-C05-01",
+          "display_code": "C05.1",
+          "name_zh": "TBCL 2026 修訂版（13,290 詞）實務與分級控詞",
+          "hours_total": 7
+        },
+        {
+          "course_id": "OEW-C10-01",
+          "display_code": "C10.1",
+          "name_zh": "TBCL 2026 三等七級解讀、TOCFL 2.0／CCCC 判讀與不換算紅線",
+          "hours_total": 6
+        },
+        {
+          "course_id": "OEW-C10-02",
+          "display_code": "C10.2",
+          "name_zh": "華語分班測驗、TOCFL 診斷與口寫雙評校準實作",
+          "hours_total": 12
+        },
+        {
+          "course_id": "OEW-19-03",
+          "display_code": "19.3",
+          "name_zh": "教育量化研究設計、準實驗與課室數據分析實務（進階選修）",
+          "hours_total": 12
+        }
+      ],
+      "rpl_exemption_rules": "雙評校準工作坊（14-03、10-03、C10-02）及 2026/2027 新制判讀（C10-01）嚴禁免修；英語軌建議加選 10-04，華語軌建議加選 C05-01 → C10-01 → C10-02。",
+      "hours_summary": {
+        "required_course_count": 8,
+        "required_study_hours": 41,
+        "required_practice_hours": 30,
+        "required_deduplicated_total_hours": 71,
+        "elective_course_count": 6,
+        "required_plus_all_electives_deduplicated_hours": 128,
+        "duplicates_removed": 0
+      },
+      "milestone_artifacts": [
+        "兩輪形成性回饋學生修正樣本與防標準遵從表現規準",
+        "含構念效度論證與干擾選項審查之 15 題語言測驗藍圖",
+        "口寫雙人盲評校準分歧分析報告與非分數綜合學習回饋書"
+      ],
+      "capstone_acceptance_criteria": "通過 14-03 與 10-03 雙評校準分歧審核，遵守 OEW 不排名不打總分原則，且於無 AI 情境下能指出單次測驗推論的 3 項效度漏洞。",
+      "prerequisite_closure_check": {
+        "passed": true,
+        "closure_mode": "strict_self_contained",
+        "violation_count": 0,
+        "dual_branch_additional_notes": []
+      }
+    },
+    {
+      "pathway_id": "PW-13",
+      "name_zh": "課室行動研究與實證探究路徑",
+      "name_en": "Classroom Action Research & Empirical Inquiry Pathway",
+      "track_scope": "Dual-Shared",
+      "target_audience": "希望用課堂真實數據檢驗教學創新、申請教研專案或進階修習量／質性研究方法之在職英華教師",
+      "entry_point": "完整呈現強制補正#3 恢復之三層研究階梯：素養判讀（19-01）→ 行動研究（19-02）→ 量化／質性混合進階選修（19-03/04）",
+      "target_outcome": "能批判性判讀文獻效果量與因果限制，在嚴守台灣個資與未成年人知情同意倫理下執行小樣本課堂行動研究，並依興趣選修量化準實驗或質性話語編碼",
+      "entry_rpl_prerequisites": [],
+      "required_sequence": [
+        {
+          "step": 1,
+          "course_id": "OEW-20-01",
+          "display_code": "20.1",
+          "name_zh": "兒少保護、性平三法分流與三場域安全通報須知（全院安全硬閘門）",
+          "hours_study": 2,
+          "hours_practice": 1,
+          "hours_total": 3
+        },
+        {
+          "step": 2,
+          "course_id": "OEW-20-02",
+          "display_code": "20.2",
+          "name_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "hours_study": 3,
+          "hours_practice": 2,
+          "hours_total": 5
+        },
+        {
+          "step": 3,
+          "course_id": "OEW-03-01",
+          "display_code": "03.1",
+          "name_zh": "工作記憶、認知負荷管理與新手—熟手鷹架漸撤",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 4,
+          "course_id": "OEW-03-02",
+          "display_code": "03.2",
+          "name_zh": "提取練習、間隔與交錯的實證邊界與語言課堂防誤用",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 5,
+          "course_id": "OEW-03-03",
+          "display_code": "03.3",
+          "name_zh": "先備概念改變、破除教學迷思與九維度近遷移任務設計",
+          "hours_study": 5,
+          "hours_practice": 3,
+          "hours_total": 8
+        },
+        {
+          "step": 6,
+          "course_id": "OEW-14-01",
+          "display_code": "14.1",
+          "name_zh": "形成性評量循環、有效回饋與課堂證據工具（雙軌共用底盤）",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 7,
+          "course_id": "OEW-14-02",
+          "display_code": "14.2",
+          "name_zh": "真實表現任務與分析式評分規準設計（防範標準遵從）",
+          "hours_study": 4,
+          "hours_practice": 4,
+          "hours_total": 8
+        },
+        {
+          "step": 8,
+          "course_id": "OEW-14-03",
+          "display_code": "14.3",
+          "name_zh": "評量取樣藍圖、教師判斷偏差校正與效度論證",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 9,
+          "course_id": "OEW-18-01",
+          "display_code": "18.1",
+          "name_zh": "低推論結構化觀課議課與課室錄影／非錄影覺察工作坊",
+          "hours_study": 3,
+          "hours_practice": 3,
+          "hours_total": 6
+        },
+        {
+          "step": 10,
+          "course_id": "OEW-19-01",
+          "display_code": "19.1",
+          "name_zh": "教學研究提問、文獻查核與實證可信度判讀",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        },
+        {
+          "step": 11,
+          "course_id": "OEW-19-02",
+          "display_code": "19.2",
+          "name_zh": "小樣本課堂行動研究、探索實踐與研究倫理",
+          "hours_study": 6,
+          "hours_practice": 6,
+          "hours_total": 12
+        }
+      ],
+      "elective_options": [
+        {
+          "course_id": "OEW-19-03",
+          "display_code": "19.3",
+          "name_zh": "教育量化研究設計、準實驗與課室數據分析實務（進階選修）",
+          "hours_total": 12
+        },
+        {
+          "course_id": "OEW-19-04",
+          "display_code": "19.4",
+          "name_zh": "質性研究、課室話語觀察編碼與混合方法設計（進階選修）",
+          "hours_total": 12
+        },
+        {
+          "course_id": "OEW-09-04",
+          "display_code": "09.4",
+          "name_zh": "即席改述、語言分級微調與 SETT 課室話語分析",
+          "hours_total": 8
+        },
+        {
+          "course_id": "OEW-C07-03",
+          "display_code": "C07.3",
+          "name_zh": "以 SETT 與話輪分析診斷華語課室互動偏差",
+          "hours_total": 6
+        }
+      ],
+      "rpl_exemption_rules": "具碩士論文或研究方法學分者可憑判讀快測抵免 19-01；台灣個資倫理閘門（20-01/02）與低推論觀課校準（18-01）不可免修。",
+      "hours_summary": {
+        "required_course_count": 11,
+        "required_study_hours": 51,
+        "required_practice_hours": 37,
+        "required_deduplicated_total_hours": 88,
+        "elective_course_count": 4,
+        "required_plus_all_electives_deduplicated_hours": 126,
+        "duplicates_removed": 0
+      },
+      "milestone_artifacts": [
+        "2 篇語言教學研究之方法品質、樣本限制與反證判讀表",
+        "含知情同意與去識別化設計之小樣本課堂行動研究完整報告",
+        "選修進階成果：準實驗數據分析腳本（19-03）或課室話語雙評編碼表（19-04）"
+      ],
+      "capstone_acceptance_criteria": "行動研究報告嚴格區分『相關 vs. 因果』、不以 5–15 人小樣本過度推論通則，且完整呈現無效或反證觀察紀錄。",
+      "prerequisite_closure_check": {
+        "passed": true,
+        "closure_mode": "strict_self_contained",
+        "violation_count": 0,
+        "dual_branch_additional_notes": []
+      }
+    },
+    {
+      "pathway_id": "PW-14",
+      "name_zh": "教學法優先之 AI 與數位教學路徑",
+      "name_en": "Pedagogy-First AI & Digital Teaching Pathway",
+      "track_scope": "Dual-Branch",
+      "target_audience": "欲將生成式 AI 與混成數位工具導入語言教學，同時避免幻覺、版權侵權與學生認知卸載之英華教師",
+      "entry_point": "嚴格遵守 OEW 產品定位：不教『AI 一鍵備課秘技』，先過法律與倫理紅線，再練 AI 查核與強制無 AI 遷移驗收",
+      "target_outcome": "能以 PICRAT 評估數位工具必要性（含紙本替代）、建立班級 AI 透明公約、系統查核 GenAI 語言幻覺與偏見，並設計確保學生離線獨立表現之無 AI 遷移任務",
+      "entry_rpl_prerequisites": [],
+      "required_sequence": [
+        {
+          "step": 1,
+          "course_id": "OEW-20-01",
+          "display_code": "20.1",
+          "name_zh": "兒少保護、性平三法分流與三場域安全通報須知（全院安全硬閘門）",
+          "hours_study": 2,
+          "hours_practice": 1,
+          "hours_total": 3
+        },
+        {
+          "step": 2,
+          "course_id": "OEW-20-02",
+          "display_code": "20.2",
+          "name_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "hours_study": 3,
+          "hours_practice": 2,
+          "hours_total": 5
+        },
+        {
+          "step": 3,
+          "course_id": "OEW-01-01",
+          "display_code": "01.1",
+          "name_zh": "教育史、教育社會學與制度公平：從公校體制到影子教育",
+          "hours_study": 7,
+          "hours_practice": 3,
+          "hours_total": 10
+        },
+        {
+          "step": 4,
+          "course_id": "OEW-03-01",
+          "display_code": "03.1",
+          "name_zh": "工作記憶、認知負荷管理與新手—熟手鷹架漸撤",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 5,
+          "course_id": "OEW-04-01",
+          "display_code": "04.1",
+          "name_zh": "教學目的衝突、師生權力、公平與照顧倫理實務思辨",
+          "hours_study": 4,
+          "hours_practice": 4,
+          "hours_total": 8
+        },
+        {
+          "step": 6,
+          "course_id": "OEW-04-02",
+          "display_code": "04.2",
+          "name_zh": "價值判斷、法律底線與 AI 課堂倫理兩難決策",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 7,
+          "course_id": "OEW-12-01",
+          "display_code": "12.1",
+          "name_zh": "任務分析、單課尺度與目標對齊教案設計",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 8,
+          "course_id": "OEW-13-01",
+          "display_code": "13.1",
+          "name_zh": "實證導向教材評估、偏見審查與試用修訂循環",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 9,
+          "course_id": "OEW-13-03",
+          "display_code": "13.3",
+          "name_zh": "CC 開放授權與教材改作合規操作（微學習，禁單獨宣稱遷移）",
+          "hours_study": 2,
+          "hours_practice": 1,
+          "hours_total": 3
+        },
+        {
+          "step": 10,
+          "course_id": "OEW-15-01",
+          "display_code": "15.1",
+          "name_zh": "教學法優先的數位決策（PICRAT × DigCompEdu）與紙本替代評估",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        },
+        {
+          "step": 11,
+          "course_id": "OEW-15-02",
+          "display_code": "15.2",
+          "name_zh": "同步、非同步、混成學習環境與斷線備案設計",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 12,
+          "course_id": "OEW-15-03",
+          "display_code": "15.3",
+          "name_zh": "生成式 AI 教學應用、幻覺偏見查核與無 AI 遷移任務設計",
+          "hours_study": 7,
+          "hours_practice": 5,
+          "hours_total": 12
+        },
+        {
+          "step": 13,
+          "course_id": "OEW-16-03",
+          "display_code": "16.3",
+          "name_zh": "線上小班與一對一節奏、冷場破冰與突發中斷調控（雙軌共用）",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        }
+      ],
+      "elective_options": [
+        {
+          "course_id": "OEW-13-04",
+          "display_code": "13.4",
+          "name_zh": "無障礙數位教材設計（WCAG 2.2 × UDL 3.0）",
+          "hours_total": 6
+        },
+        {
+          "course_id": "OEW-C01-02",
+          "display_code": "C01.2",
+          "name_zh": "現代漢語語言學系統基礎：音韻、語素詞界、話題句法與語篇",
+          "hours_total": 12
+        },
+        {
+          "course_id": "OEW-C02-01",
+          "display_code": "C02.1",
+          "name_zh": "注音與漢語拼音雙軌轉換及台灣華語語音特徵",
+          "hours_total": 6
+        },
+        {
+          "course_id": "OEW-C03-01",
+          "display_code": "C03.1",
+          "name_zh": "繁體漢字構形、部件意識、形聲字與形音義辨識教學",
+          "hours_total": 12
+        },
+        {
+          "course_id": "OEW-C03-03",
+          "display_code": "C03.3",
+          "name_zh": "注音與拼音輸入法導入及漢字錯字診斷工作坊",
+          "hours_total": 6
+        },
+        {
+          "course_id": "OEW-C11-01",
+          "display_code": "C11.1",
+          "name_zh": "繁體輸入法設定、同步白板互動與線上／混成華語課室設計",
+          "hours_total": 10
+        },
+        {
+          "course_id": "OEW-C11-02",
+          "display_code": "C11.2",
+          "name_zh": "生成式 AI 華語例句與台灣用法查核及兒少個資紅線",
+          "hours_total": 6
+        },
+        {
+          "course_id": "OEW-C11-03",
+          "display_code": "C11.3",
+          "name_zh": "AI 對話後無工具獨立口說與線上華語斷網備案工作坊",
+          "hours_total": 5
+        }
+      ],
+      "rpl_exemption_rules": "AI 倫理法規與安全實作具高時效風險：20-02、04-02、15-03（及華語 C11-02/03）全面不可抵免；華語教師建議接續選修 C03-03 → C11-01 → C11-02 → C11-03。",
+      "hours_summary": {
+        "required_course_count": 13,
+        "required_study_hours": 63,
+        "required_practice_hours": 40,
+        "required_deduplicated_total_hours": 103,
+        "elective_course_count": 8,
+        "required_plus_all_electives_deduplicated_hours": 166,
+        "duplicates_removed": 0
+      },
+      "milestone_artifacts": [
+        "班級 AI 使用透明公約、三元倫理決策書與去識別化操作清單",
+        "PICRAT 數位／紙本比較表與同步混成斷線備案腳本",
+        "GenAI 語言輸出幻覺偏見查核紀錄＋學生無 AI 獨立遷移前後作品"
+      ],
+      "capstone_acceptance_criteria": "證明任一導入 AI 之教學單元皆附『AI 輔助 vs. 無 AI 獨立表現』對照證據，確認未引發 Bastani et al. (2025) 所述拐杖效應與認知卸載。",
+      "prerequisite_closure_check": {
+        "passed": true,
+        "closure_mode": "strict_self_contained",
+        "violation_count": 0,
+        "dual_branch_additional_notes": []
+      }
+    },
+    {
+      "pathway_id": "PW-15",
+      "name_zh": "資深教師高階進修與督導深化路徑",
+      "name_en": "Experienced Teacher Advanced & Supervision Deepening Pathway",
+      "track_scope": "Dual-Branch",
+      "target_audience": "具 3 年以上一線授課經驗、欲突破教學高原期、發展課中適應性專業判斷、帶領同儕社群或完成最高階整合專題答辯之資深英華教師",
+      "entry_point": "支持 RPL 實績作品快速抵免基礎課，但仍強制通過台灣最新法規閘門（20-01/02）與低推論觀課校準（18-01），直攻高階診斷、評量效度、課程地圖、研究與整合答辯",
+      "target_outcome": "能從『熟練直覺教學』躍升為『證據導向適應性專家』，主導螺旋課程修訂與雙評校準，以非形式主義社群支持新手同儕，並完成 Tier-4 雙評督導整合專題答辯",
+      "entry_rpl_prerequisites": [
+        "OEW-01-01",
+        "OEW-03-01",
+        "OEW-09-02",
+        "OEW-09-03",
+        "OEW-12-01",
+        "OEW-12-02",
+        "OEW-16-01"
+      ],
+      "required_sequence": [
+        {
+          "step": 1,
+          "course_id": "OEW-20-01",
+          "display_code": "20.1",
+          "name_zh": "兒少保護、性平三法分流與三場域安全通報須知（全院安全硬閘門）",
+          "hours_study": 2,
+          "hours_practice": 1,
+          "hours_total": 3
+        },
+        {
+          "step": 2,
+          "course_id": "OEW-20-02",
+          "display_code": "20.2",
+          "name_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "hours_study": 3,
+          "hours_practice": 2,
+          "hours_total": 5
+        },
+        {
+          "step": 3,
+          "course_id": "OEW-04-01",
+          "display_code": "04.1",
+          "name_zh": "教學目的衝突、師生權力、公平與照顧倫理實務思辨",
+          "hours_study": 4,
+          "hours_practice": 4,
+          "hours_total": 8
+        },
+        {
+          "step": 4,
+          "course_id": "OEW-04-03",
+          "display_code": "04.3",
+          "name_zh": "教育哲學傳統、認識論與測量時代的專業判斷",
+          "hours_study": 6,
+          "hours_practice": 2,
+          "hours_total": 8
+        },
+        {
+          "step": 5,
+          "course_id": "MOD-C01",
+          "display_code": "11.2",
+          "name_zh": "逆向設計：從學習成果出發的教學設計（含 M0–M8 與現在完成式微課程切片）",
+          "hours_study": 14,
+          "hours_practice": 10,
+          "hours_total": 24
+        },
+        {
+          "step": 6,
+          "course_id": "OEW-12-03",
+          "display_code": "12.3",
+          "name_zh": "權變鷹架設計、漸進撤除與責任移轉工作坊",
+          "hours_study": 4,
+          "hours_practice": 4,
+          "hours_total": 8
+        },
+        {
+          "step": 7,
+          "course_id": "OEW-14-01",
+          "display_code": "14.1",
+          "name_zh": "形成性評量循環、有效回饋與課堂證據工具（雙軌共用底盤）",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 8,
+          "course_id": "OEW-14-02",
+          "display_code": "14.2",
+          "name_zh": "真實表現任務與分析式評分規準設計（防範標準遵從）",
+          "hours_study": 4,
+          "hours_practice": 4,
+          "hours_total": 8
+        },
+        {
+          "step": 9,
+          "course_id": "OEW-14-03",
+          "display_code": "14.3",
+          "name_zh": "評量取樣藍圖、教師判斷偏差校正與效度論證",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 10,
+          "course_id": "OEW-12-04",
+          "display_code": "12.4",
+          "name_zh": "課中即時診斷與適應性教學調適（SRR）",
+          "hours_study": 6,
+          "hours_practice": 4,
+          "hours_total": 10
+        },
+        {
+          "step": 11,
+          "course_id": "OEW-11-03",
+          "display_code": "11.3",
+          "name_zh": "課程地圖、螺旋進程與 CIPP 歷程評鑑修訂",
+          "hours_study": 8,
+          "hours_practice": 4,
+          "hours_total": 12
+        },
+        {
+          "step": 12,
+          "course_id": "OEW-18-01",
+          "display_code": "18.1",
+          "name_zh": "低推論結構化觀課議課與課室錄影／非錄影覺察工作坊",
+          "hours_study": 3,
+          "hours_practice": 3,
+          "hours_total": 6
+        },
+        {
+          "step": 13,
+          "course_id": "OEW-09-04",
+          "display_code": "09.4",
+          "name_zh": "即席改述、語言分級微調與 SETT 課室話語分析",
+          "hours_study": 4,
+          "hours_practice": 4,
+          "hours_total": 8
+        },
+        {
+          "step": 14,
+          "course_id": "OEW-19-01",
+          "display_code": "19.1",
+          "name_zh": "教學研究提問、文獻查核與實證可信度判讀",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        },
+        {
+          "step": 15,
+          "course_id": "OEW-19-02",
+          "display_code": "19.2",
+          "name_zh": "小樣本課堂行動研究、探索實踐與研究倫理",
+          "hours_study": 6,
+          "hours_practice": 6,
+          "hours_total": 12
+        },
+        {
+          "step": 16,
+          "course_id": "OEW-18-03",
+          "display_code": "18.3",
+          "name_zh": "受督導真實課堂教學實習、課堂小實驗與同儕教練",
+          "hours_study": 4,
+          "hours_practice": 12,
+          "hours_total": 16
+        },
+        {
+          "step": 17,
+          "course_id": "OEW-18-04",
+          "display_code": "18.4",
+          "name_zh": "證據導向教學實踐整合專題與成果答辯",
+          "hours_study": 4,
+          "hours_practice": 8,
+          "hours_total": 12
+        },
+        {
+          "step": 18,
+          "course_id": "OEW-21-01",
+          "display_code": "21.1",
+          "name_zh": "跨文化與顧客化親師溝通、證據對話與衝突界線管理",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        },
+        {
+          "step": 19,
+          "course_id": "OEW-01-02",
+          "display_code": "01.2",
+          "name_zh": "台灣補教與線上市場的場域比較、機會補償與利害關係人診斷",
+          "hours_study": 5,
+          "hours_practice": 3,
+          "hours_total": 8
+        },
+        {
+          "step": 20,
+          "course_id": "OEW-21-02",
+          "display_code": "21.2",
+          "name_zh": "教師身分、反形式主義同儕社群與非典型職涯永續規劃",
+          "hours_study": 4,
+          "hours_practice": 2,
+          "hours_total": 6
+        }
+      ],
+      "elective_options": [
+        {
+          "course_id": "OEW-19-03",
+          "display_code": "19.3",
+          "name_zh": "教育量化研究設計、準實驗與課室數據分析實務（進階選修）",
+          "hours_total": 12
+        },
+        {
+          "course_id": "OEW-19-04",
+          "display_code": "19.4",
+          "name_zh": "質性研究、課室話語觀察編碼與混合方法設計（進階選修）",
+          "hours_total": 12
+        },
+        {
+          "course_id": "OEW-08-08",
+          "display_code": "08.8",
+          "name_zh": "英語整合技能、ESP 與升學／檢定應試教學策略",
+          "hours_total": 10
+        },
+        {
+          "course_id": "OEW-08-09",
+          "display_code": "08.9",
+          "name_zh": "全球英語（Global Englishes）、跨文化溝通與 CEFR 中介教學",
+          "hours_total": 8
+        },
+        {
+          "course_id": "OEW-C07-03",
+          "display_code": "C07.3",
+          "name_zh": "以 SETT 與話輪分析診斷華語課室互動偏差",
+          "hours_total": 6
+        },
+        {
+          "course_id": "OEW-C10-01",
+          "display_code": "C10.1",
+          "name_zh": "TBCL 2026 三等七級解讀、TOCFL 2.0／CCCC 判讀與不換算紅線",
+          "hours_total": 6
+        },
+        {
+          "course_id": "OEW-C10-02",
+          "display_code": "C10.2",
+          "name_zh": "華語分班測驗、TOCFL 診斷與口寫雙評校準實作",
+          "hours_total": 12
+        },
+        {
+          "course_id": "OEW-C12-03",
+          "display_code": "C12.3",
+          "name_zh": "華語實務整合專題：真實課室困境診斷、差異介入與證據驗證",
+          "hours_total": 16
+        }
+      ],
+      "rpl_exemption_rules": "資深教師須先以『教學作品與快測 RPL 檢核』確認已具備 entry_rpl_prerequisites（01-01、03-01、09-02/03、12-01/02、16-01），缺項須先補修；20-01/02、12-03/04、14-03、09-04、18-01/03/04 嚴禁以年資免修。華語軌修 11-03 須同步先修 C10-01。",
+      "hours_summary": {
+        "required_course_count": 20,
+        "required_study_hours": 101,
+        "required_practice_hours": 85,
+        "required_deduplicated_total_hours": 186,
+        "elective_course_count": 8,
+        "required_plus_all_electives_deduplicated_hours": 268,
+        "duplicates_removed": 0
+      },
+      "milestone_artifacts": [
+        "SETT 課室話語雙評分析報告與課中鉸鏈即時調適二次證據",
+        "學期螺旋課程地圖（CIPP 修訂版）與小樣本行動研究報告",
+        "OEW-18-04（或華語 C12-03）證據導向整合專題完整檔案與雙評督導答辯紀錄"
+      ],
+      "capstone_acceptance_criteria": "通過雙評督導口頭與書面答辯（含 15 分鐘無 AI 替代解釋檢驗），展現跨兩輪以上真實課堂學生學習證據與反證反思；OEW 明確聲明此成果非官方學位或教師認證。",
+      "prerequisite_closure_check": {
+        "passed": true,
+        "closure_mode": "entry_rpl_declared",
+        "violation_count": 0,
+        "dual_branch_additional_notes": [
+          "華語軌修 OEW-11-03 另需先備 OEW-C10-01"
+        ]
+      }
+    }
+  ]
+}

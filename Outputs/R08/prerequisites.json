@@ -1,0 +1,5648 @@
+{
+  "schema_version": "OEW-R08-v1.0",
+  "generated_date": "2026-12-30",
+  "tbd_remaining_count": 0,
+  "preserved_r08_only_dual_track_diffs": {
+    "CAT-061": "EN建議=CAT-054 vs ZH建議=C01.2（保留雙軌對應：英→OEW-05-03 / 華→OEW-C01-02）",
+    "MOD-C01": "EN建議=CAT-111|CAT-141 vs ZH建議=CAT-111|C10.1（保留雙軌對應：英→OEW-14-01 / 華→OEW-14-01|OEW-C10-01）",
+    "CAT-116": "EN必要=CAT-114|CAT-141,建議=CAT-146 vs ZH必要=CAT-114|C10.1,建議=C10.6（保留雙軌對應）",
+    "CAT-121": "EN建議=CAT-141 vs ZH建議=C10.1（保留雙軌對應）",
+    "CAT-125": "EN建議=CAT-143 vs ZH建議=C10.5（整合後統一對接共同核心OEW-14-01）",
+    "CAT-182": "EN建議=CAT-144 vs ZH建議=C10.5（整合後統一對接共同核心OEW-14-01）",
+    "CAT-183": "EN建議=CAT-141|CAT-191 vs ZH建議=C10.1|CAT-191（保留雙軌對應）",
+    "CAT-186": "EN建議=CAT-146 vs ZH建議=C10.6（保留雙軌對應）",
+    "CAT-211": "EN建議=CAT-146 vs ZH建議=C10.6（保留雙軌對應）",
+    "CAT-213": "EN建議=CAT-144 vs ZH建議=C10.5（整合後統一對接共同核心OEW-14-01）"
+  },
+  "total_courses": 118,
+  "prerequisites": [
+    {
+      "course_id": "OEW-01-01",
+      "display_code": "01.1",
+      "discipline_id": "01",
+      "track_layer": "共同核心",
+      "required_common": [],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [],
+      "required_zh_full_ids": [],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "正式師培教育概論／教育社會學學分＋1份補教公平門檻分析單可抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-01-02",
+        "OEW-01-03",
+        "OEW-02-01",
+        "OEW-03-04",
+        "OEW-04-01",
+        "OEW-04-03"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-01-02",
+        "OEW-01-03",
+        "OEW-02-01",
+        "OEW-03-04",
+        "OEW-04-01",
+        "OEW-04-03"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-01-02",
+      "display_code": "01.2",
+      "discipline_id": "01",
+      "track_layer": "共同核心",
+      "required_common": [
+        {
+          "prereq_id": "OEW-01-01",
+          "prereq_title_zh": "教育史、教育社會學與制度公平：從公校體制到影子教育",
+          "dependent_skill": "教育史社脈絡與學習機會公平分析",
+          "impact_if_missing": "易陷入純技術工具思維或社經宿命論",
+          "verification_method": "提交1份課堂公平門檻分析卡",
+          "equivalent_artifact": "正式師培教育社會學/教育概論成績單＋場域分析短文"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-01-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-01-01"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "具台灣補教或線上教學2年以上實務並提交利害關係人診斷表可抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-07-04",
+        "OEW-11-02",
+        "OEW-21-02"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-07-04",
+        "OEW-11-02",
+        "OEW-21-02"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-01-03",
+      "display_code": "01.3",
+      "discipline_id": "01",
+      "track_layer": "共同核心",
+      "required_common": [],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [],
+      "required_zh_full_ids": [],
+      "recommended_en_ids": [
+        "OEW-01-01"
+      ],
+      "recommended_zh_ids": [
+        "OEW-01-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "3小時微學習自我覺察模組，建議直接完成（禁單獨宣稱行為遷移）"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-02-01",
+      "display_code": "02.1",
+      "discipline_id": "02",
+      "track_layer": "共同核心",
+      "required_common": [],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [],
+      "required_zh_full_ids": [],
+      "recommended_en_ids": [
+        "OEW-01-01"
+      ],
+      "recommended_zh_ids": [
+        "OEW-01-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "修畢發展心理學／教育心理學並完成跨齡任務改寫快測可抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-02-02",
+        "OEW-03-01",
+        "OEW-03-04",
+        "OEW-06-04",
+        "OEW-17-01"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-02-02",
+        "OEW-03-01",
+        "OEW-03-04",
+        "OEW-06-04",
+        "OEW-17-01"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-02-02",
+      "display_code": "02.2",
+      "discipline_id": "02",
+      "track_layer": "共同核心",
+      "required_common": [
+        {
+          "prereq_id": "OEW-02-01",
+          "prereq_title_zh": "兒童、青少年與成人學習者發展差異與去標籤教學調適",
+          "dependent_skill": "跨齡認知與社會情緒發展調適",
+          "impact_if_missing": "易將年齡/發展差異誤判為態度或智力問題",
+          "verification_method": "跨齡任務改寫快篩",
+          "equivalent_artifact": "修畢教育心理學且具1年以上跨齡授課調整紀錄"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-02-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-02-01"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交SDT×CVT課室動機診斷案例檔案可申請抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-02-03",
+        "OEW-06-04",
+        "OEW-16-01",
+        "OEW-16-02"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-02-03",
+        "OEW-06-04",
+        "OEW-16-01",
+        "OEW-16-02"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-02-03",
+      "display_code": "02.3",
+      "discipline_id": "02",
+      "track_layer": "共同核心",
+      "required_common": [
+        {
+          "prereq_id": "OEW-02-02",
+          "prereq_title_zh": "動機診斷與情緒安全課室營造（SDT × SEVT × CVT）",
+          "dependent_skill": "動機診斷（SDT×SEVT×CVT）與情緒安全營造",
+          "impact_if_missing": "班級經營或差異化容易退化為威權獎懲控制",
+          "verification_method": "課室動機診斷矩陣檢核",
+          "equivalent_artifact": "去識別化學生動機訪談與課室調整紀錄"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-02-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-02-02"
+      ],
+      "recommended_en_ids": [
+        "OEW-03-01"
+      ],
+      "recommended_zh_ids": [
+        "OEW-03-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交4週學生SRL追蹤實務檔案可申請抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-03-01",
+      "display_code": "03.1",
+      "discipline_id": "03",
+      "track_layer": "共同核心",
+      "required_common": [],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [],
+      "required_zh_full_ids": [],
+      "recommended_en_ids": [
+        "OEW-02-01"
+      ],
+      "recommended_zh_ids": [
+        "OEW-02-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "通過認知負荷教材減負改寫快測可申請抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-02-03",
+        "OEW-03-02",
+        "OEW-03-03",
+        "OEW-06-03",
+        "OEW-08-04",
+        "OEW-08-05",
+        "OEW-12-01",
+        "OEW-13-01",
+        "OEW-13-02"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-02-03",
+        "OEW-03-02",
+        "OEW-03-03",
+        "OEW-06-03",
+        "OEW-08-05",
+        "OEW-12-01",
+        "OEW-13-01",
+        "OEW-13-02",
+        "OEW-C03-01",
+        "OEW-C06-03"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-03-02",
+      "display_code": "03.2",
+      "discipline_id": "03",
+      "track_layer": "共同核心",
+      "required_common": [
+        {
+          "prereq_id": "OEW-03-01",
+          "prereq_title_zh": "工作記憶、認知負荷管理與新手—熟手鷹架漸撤",
+          "dependent_skill": "工作記憶限制、認知負荷管理與鷹架漸撤",
+          "impact_if_missing": "教材改編或單課教學容易造成新手超載或專家逆轉",
+          "verification_method": "單頁教材認知負荷診斷單",
+          "equivalent_artifact": "具2年以上教學設計經驗並通過負荷診斷案例快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-03-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-03-01"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交2週延遲保留追蹤紀錄並通過邊界判讀快測可申請抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-03-03",
+        "OEW-06-03",
+        "OEW-08-02",
+        "OEW-14-01",
+        "OEW-C05-03"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-03-03",
+        "OEW-06-03",
+        "OEW-08-02",
+        "OEW-14-01",
+        "OEW-C03-02",
+        "OEW-C05-03"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-03-03",
+      "display_code": "03.3",
+      "discipline_id": "03",
+      "track_layer": "共同核心",
+      "required_common": [
+        {
+          "prereq_id": "OEW-03-01",
+          "prereq_title_zh": "工作記憶、認知負荷管理與新手—熟手鷹架漸撤",
+          "dependent_skill": "工作記憶限制、認知負荷管理與鷹架漸撤",
+          "impact_if_missing": "教材改編或單課教學容易造成新手超載或專家逆轉",
+          "verification_method": "單頁教材認知負荷診斷單",
+          "equivalent_artifact": "具2年以上教學設計經驗並通過負荷診斷案例快測"
+        },
+        {
+          "prereq_id": "OEW-03-02",
+          "prereq_title_zh": "提取練習、間隔與交錯的實證邊界與語言課堂防誤用",
+          "dependent_skill": "提取練習、間隔與交錯之實證邊界",
+          "impact_if_missing": "詞彙或技能練習流於集中填鴨而無延遲保留",
+          "verification_method": "2週延遲複習排程設計卡",
+          "equivalent_artifact": "既有課程複習規劃表＋邊界判讀快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-03-01",
+        "OEW-03-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-03-01",
+        "OEW-03-02"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交反駁文本與近遷移任務實證包可申請抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-19-01"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-19-01"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-03-04",
+      "display_code": "03.4",
+      "discipline_id": "03",
+      "track_layer": "共同核心",
+      "required_common": [],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [],
+      "required_zh_full_ids": [],
+      "recommended_en_ids": [
+        "OEW-01-01",
+        "OEW-02-01"
+      ],
+      "recommended_zh_ids": [
+        "OEW-01-01",
+        "OEW-02-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交社會文化中介與社群互動教案分析單可申請抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-06-02",
+        "OEW-07-01",
+        "OEW-12-03"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-06-02",
+        "OEW-07-01",
+        "OEW-12-03",
+        "OEW-C08-01"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-04-01",
+      "display_code": "04.1",
+      "discipline_id": "04",
+      "track_layer": "共同核心",
+      "required_common": [
+        {
+          "prereq_id": "OEW-01-01",
+          "prereq_title_zh": "教育史、教育社會學與制度公平：從公校體制到影子教育",
+          "dependent_skill": "教育史社脈絡與學習機會公平分析",
+          "impact_if_missing": "易陷入純技術工具思維或社經宿命論",
+          "verification_method": "提交1份課堂公平門檻分析卡",
+          "equivalent_artifact": "正式師培教育社會學/教育概論成績單＋場域分析短文"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-01-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-01-01"
+      ],
+      "recommended_en_ids": [
+        "OEW-20-01"
+      ],
+      "recommended_zh_ids": [
+        "OEW-20-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "倫理兩難思辨工作坊須經同儕攻防演練，不開放純書面抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-04-02",
+        "OEW-04-03",
+        "OEW-21-01"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-04-02",
+        "OEW-04-03",
+        "OEW-21-01"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-04-02",
+      "display_code": "04.2",
+      "discipline_id": "04",
+      "track_layer": "共同核心",
+      "required_common": [
+        {
+          "prereq_id": "OEW-04-01",
+          "prereq_title_zh": "教學目的衝突、師生權力、公平與照顧倫理實務思辨",
+          "dependent_skill": "教育目的張力、師生權力界線與照顧倫理思辨",
+          "impact_if_missing": "遇家長或補教利益施壓時缺乏專業倫理支撐",
+          "verification_method": "倫理兩難雙論證案例分析",
+          "equivalent_artifact": "既有一線倫理處理案例反思書"
+        },
+        {
+          "prereq_id": "OEW-20-02",
+          "prereq_title_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "dependent_skill": "線上錄影同意、學生去識別化、AI個資與著作權§46避險",
+          "impact_if_missing": "錄影觀課、上傳作業或改編教材恐違反個資法與著作權法",
+          "verification_method": "通過去識別化與§46避險實作檢核",
+          "equivalent_artifact": "不可抵免（全院台灣法規合規硬閘門）"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-04-01",
+        "OEW-20-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-04-01",
+        "OEW-20-02"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "涉及台灣現行個資法與AI課堂透明公約起草，須直接完成"
+      },
+      "next_recommended_en_ids": [
+        "OEW-15-03"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-15-03"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-04-03",
+      "display_code": "04.3",
+      "discipline_id": "04",
+      "track_layer": "共同核心",
+      "required_common": [
+        {
+          "prereq_id": "OEW-04-01",
+          "prereq_title_zh": "教學目的衝突、師生權力、公平與照顧倫理實務思辨",
+          "dependent_skill": "教育目的張力、師生權力界線與照顧倫理思辨",
+          "impact_if_missing": "遇家長或補教利益施壓時缺乏專業倫理支撐",
+          "verification_method": "倫理兩難雙論證案例分析",
+          "equivalent_artifact": "既有一線倫理處理案例反思書"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-04-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-04-01"
+      ],
+      "recommended_en_ids": [
+        "OEW-01-01"
+      ],
+      "recommended_zh_ids": [
+        "OEW-01-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "修畢教育哲學學分並提交2種哲學傳統課程評析專文可抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-05-01",
+      "display_code": "05.1",
+      "discipline_id": "05",
+      "track_layer": "英語獨立",
+      "required_common": [],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [],
+      "required_zh_full_ids": [],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "英語音韻學學分證明＋音段／超音段學習者偏誤診斷快測可抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-05-02",
+        "OEW-08-01",
+        "OEW-08-04",
+        "OEW-08-06",
+        "OEW-09-01"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-08-01",
+        "OEW-08-04",
+        "OEW-08-06"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-05-02",
+      "display_code": "05.2",
+      "discipline_id": "05",
+      "track_layer": "英語獨立",
+      "required_common": [],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [],
+      "required_zh_full_ids": [],
+      "recommended_en_ids": [
+        "OEW-05-01"
+      ],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "英語形態學學分＋構詞詞族教學分析快測可抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-05-03",
+        "OEW-05-04",
+        "OEW-08-02"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-05-04",
+        "OEW-08-02"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-05-03",
+      "display_code": "05.3",
+      "discipline_id": "05",
+      "track_layer": "英語獨立",
+      "required_common": [],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [],
+      "required_zh_full_ids": [],
+      "recommended_en_ids": [
+        "OEW-05-02"
+      ],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "英語句法學分＋形義用三維分析快測可抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-05-04",
+        "OEW-05-05",
+        "OEW-05-06",
+        "OEW-06-01",
+        "OEW-08-03",
+        "OEW-08-05",
+        "OEW-08-07"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-05-04",
+        "OEW-05-05",
+        "OEW-05-06",
+        "OEW-08-03",
+        "OEW-08-05",
+        "OEW-08-07"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-05-04",
+      "display_code": "05.4",
+      "discipline_id": "05",
+      "track_layer": "英語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-05-02",
+          "prereq_title_zh": "英語形態學、構詞與詞彙結構分析",
+          "dependent_skill": "英語形態構詞與詞族結構分析",
+          "impact_if_missing": "詞彙教學僅靠死背字母與中文對譯",
+          "verification_method": "構詞拆解與詞族分析單",
+          "equivalent_artifact": "語言學形態學背景＋構詞分析快測"
+        },
+        {
+          "prereq_id": "OEW-05-03",
+          "prereq_title_zh": "英語句法與形—義—用教學分析",
+          "dependent_skill": "英語句法與形—義—用三維分析",
+          "impact_if_missing": "文法與寫作教學退化為背規則口訣",
+          "verification_method": "複雜句型形義用拆解單",
+          "equivalent_artifact": "英語語法學背景＋句型分析快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-05-02",
+        "OEW-05-03"
+      ],
+      "required_zh_full_ids": [
+        "OEW-05-02",
+        "OEW-05-03"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "語意／語用學背景＋搭配語用診斷案例可抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-05-05",
+        "OEW-05-06"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-05-06"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-05-05",
+      "display_code": "05.5",
+      "discipline_id": "05",
+      "track_layer": "英語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-05-03",
+          "prereq_title_zh": "英語句法與形—義—用教學分析",
+          "dependent_skill": "英語句法與形—義—用三維分析",
+          "impact_if_missing": "文法與寫作教學退化為背規則口訣",
+          "verification_method": "複雜句型形義用拆解單",
+          "equivalent_artifact": "英語語法學背景＋句型分析快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-05-03"
+      ],
+      "required_zh_full_ids": [
+        "OEW-05-03"
+      ],
+      "recommended_en_ids": [
+        "OEW-05-04"
+      ],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "篇章分析／社會語言學學分＋體裁標註作品可抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-08-07",
+        "OEW-08-09"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-08-09"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-05-06",
+      "display_code": "05.6",
+      "discipline_id": "05",
+      "track_layer": "英語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-05-03",
+          "prereq_title_zh": "英語句法與形—義—用教學分析",
+          "dependent_skill": "英語句法與形—義—用三維分析",
+          "impact_if_missing": "文法與寫作教學退化為背規則口訣",
+          "verification_method": "複雜句型形義用拆解單",
+          "equivalent_artifact": "英語語法學背景＋句型分析快測"
+        },
+        {
+          "prereq_id": "OEW-05-04",
+          "prereq_title_zh": "英語語意、搭配與語用禮貌教學分析",
+          "dependent_skill": "英語語意搭配與語用禮貌分析",
+          "impact_if_missing": "口說、寫作與中介教學忽略語域與自然搭配",
+          "verification_method": "語用失誤與搭配修正單",
+          "equivalent_artifact": "語用學課程背景＋搭配診斷快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-05-03",
+        "OEW-05-04"
+      ],
+      "required_zh_full_ids": [
+        "OEW-05-03",
+        "OEW-05-04"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交COCA/BNC實作教學工作單＋DDL防誤用檢核可抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-06-01",
+      "display_code": "06.1",
+      "discipline_id": "06",
+      "track_layer": "共同核心",
+      "required_common": [],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [],
+      "required_zh_full_ids": [],
+      "recommended_en_ids": [
+        "OEW-05-03"
+      ],
+      "recommended_zh_ids": [
+        "OEW-C01-02"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "修畢SLA學分並完成真實學習者語料偏誤診斷快測可抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-06-02",
+        "OEW-06-03",
+        "OEW-06-04",
+        "OEW-07-02",
+        "OEW-07-03",
+        "OEW-08-01",
+        "OEW-10-01",
+        "OEW-C01-04",
+        "OEW-C02-03",
+        "OEW-C04-01"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-06-02",
+        "OEW-06-03",
+        "OEW-06-04",
+        "OEW-07-02",
+        "OEW-07-03",
+        "OEW-08-01",
+        "OEW-10-01",
+        "OEW-C01-04",
+        "OEW-C02-03",
+        "OEW-C04-01"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": "保留原 CAT-061 雙軌建議先備差異：英語軌建議 OEW-05-03（英語句法），華語軌建議 OEW-C01-02（現代漢語語言學系統基礎）"
+    },
+    {
+      "course_id": "OEW-06-02",
+      "display_code": "06.2",
+      "discipline_id": "06",
+      "track_layer": "共同核心",
+      "required_common": [
+        {
+          "prereq_id": "OEW-06-01",
+          "prereq_title_zh": "中介語發展、跨語言影響與偏誤診斷（英華共用）",
+          "dependent_skill": "中介語發展、跨語言影響（CLI）與偏誤系統診斷",
+          "impact_if_missing": "誤把發展性過渡偏誤當作粗心或單純母語直譯",
+          "verification_method": "學習者真實語料偏誤分類單",
+          "equivalent_artifact": "SLA學分證明＋語料診斷快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-06-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-06-01"
+      ],
+      "recommended_en_ids": [
+        "OEW-03-04"
+      ],
+      "recommended_zh_ids": [
+        "OEW-03-04"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交互動協商與矯正回饋課室實作紀錄可申請抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-07-01",
+        "OEW-08-02",
+        "OEW-08-04",
+        "OEW-08-06",
+        "OEW-09-03",
+        "OEW-C04-03",
+        "OEW-C06-01"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-07-01",
+        "OEW-08-04",
+        "OEW-08-06",
+        "OEW-09-03",
+        "OEW-C04-03",
+        "OEW-C06-01"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-06-03",
+      "display_code": "06.3",
+      "discipline_id": "06",
+      "track_layer": "共同核心",
+      "required_common": [
+        {
+          "prereq_id": "OEW-06-01",
+          "prereq_title_zh": "中介語發展、跨語言影響與偏誤診斷（英華共用）",
+          "dependent_skill": "中介語發展、跨語言影響（CLI）與偏誤系統診斷",
+          "impact_if_missing": "誤把發展性過渡偏誤當作粗心或單純母語直譯",
+          "verification_method": "學習者真實語料偏誤分類單",
+          "equivalent_artifact": "SLA學分證明＋語料診斷快測"
+        },
+        {
+          "prereq_id": "OEW-03-01",
+          "prereq_title_zh": "工作記憶、認知負荷管理與新手—熟手鷹架漸撤",
+          "dependent_skill": "工作記憶限制、認知負荷管理與鷹架漸撤",
+          "impact_if_missing": "教材改編或單課教學容易造成新手超載或專家逆轉",
+          "verification_method": "單頁教材認知負荷診斷單",
+          "equivalent_artifact": "具2年以上教學設計經驗並通過負荷診斷案例快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-06-01",
+        "OEW-03-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-06-01",
+        "OEW-03-01"
+      ],
+      "recommended_en_ids": [
+        "OEW-03-02"
+      ],
+      "recommended_zh_ids": [
+        "OEW-03-02"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交『會選不會寫』四階診斷與練習重設檔案可申請抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-07-02",
+        "OEW-08-03",
+        "OEW-08-07",
+        "OEW-C04-02"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-07-02",
+        "OEW-08-03",
+        "OEW-08-07",
+        "OEW-C04-02"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-06-04",
+      "display_code": "06.4",
+      "discipline_id": "06",
+      "track_layer": "共同核心",
+      "required_common": [
+        {
+          "prereq_id": "OEW-06-01",
+          "prereq_title_zh": "中介語發展、跨語言影響與偏誤診斷（英華共用）",
+          "dependent_skill": "中介語發展、跨語言影響（CLI）與偏誤系統診斷",
+          "impact_if_missing": "誤把發展性過渡偏誤當作粗心或單純母語直譯",
+          "verification_method": "學習者真實語料偏誤分類單",
+          "equivalent_artifact": "SLA學分證明＋語料診斷快測"
+        },
+        {
+          "prereq_id": "OEW-02-01",
+          "prereq_title_zh": "兒童、青少年與成人學習者發展差異與去標籤教學調適",
+          "dependent_skill": "跨齡認知與社會情緒發展調適",
+          "impact_if_missing": "易將年齡/發展差異誤判為態度或智力問題",
+          "verification_method": "跨齡任務改寫快篩",
+          "equivalent_artifact": "修畢教育心理學且具1年以上跨齡授課調整紀錄"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-06-01",
+        "OEW-02-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-06-01",
+        "OEW-02-01"
+      ],
+      "recommended_en_ids": [
+        "OEW-02-02"
+      ],
+      "recommended_zh_ids": [
+        "OEW-02-02"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交個體差異與外語焦慮課室調適案例可申請抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-07-01",
+      "display_code": "07.1",
+      "discipline_id": "07",
+      "track_layer": "框架共用＋案例分流",
+      "required_common": [
+        {
+          "prereq_id": "OEW-06-02",
+          "prereq_title_zh": "輸入、互動、推動產出與矯正回饋設計（英華共用）",
+          "dependent_skill": "輸入、互動、推動產出與矯正回饋設計",
+          "impact_if_missing": "課堂互動缺乏有效協商與即時修補機制",
+          "verification_method": "矯正回饋類型對照與選用卡",
+          "equivalent_artifact": "SLA實務背景＋課室回饋紀錄"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-06-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-06-02"
+      ],
+      "recommended_en_ids": [
+        "OEW-03-04"
+      ],
+      "recommended_zh_ids": [
+        "OEW-03-04"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交已執行之CLT/TBLT任務教案與課後證據反思可抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-07-02",
+        "OEW-07-03",
+        "OEW-07-04",
+        "OEW-08-06",
+        "OEW-08-09",
+        "OEW-C06-02"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-07-02",
+        "OEW-07-03",
+        "OEW-07-04",
+        "OEW-08-06",
+        "OEW-08-09",
+        "OEW-C06-02",
+        "OEW-C08-02"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-07-02",
+      "display_code": "07.2",
+      "discipline_id": "07",
+      "track_layer": "框架共用＋案例分流",
+      "required_common": [
+        {
+          "prereq_id": "OEW-06-01",
+          "prereq_title_zh": "中介語發展、跨語言影響與偏誤診斷（英華共用）",
+          "dependent_skill": "中介語發展、跨語言影響（CLI）與偏誤系統診斷",
+          "impact_if_missing": "誤把發展性過渡偏誤當作粗心或單純母語直譯",
+          "verification_method": "學習者真實語料偏誤分類單",
+          "equivalent_artifact": "SLA學分證明＋語料診斷快測"
+        },
+        {
+          "prereq_id": "OEW-06-03",
+          "prereq_title_zh": "技能程序化與「會選文法卻不會寫」四階診斷實務（英華共用）",
+          "dependent_skill": "技能程序化與「會選不會寫」四階診斷",
+          "impact_if_missing": "應試刷題與真實語言產出持續斷裂",
+          "verification_method": "四階診斷與練習重設單",
+          "equivalent_artifact": "真實學生選擇題與自由產出對照分析"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-06-01",
+        "OEW-06-03"
+      ],
+      "required_zh_full_ids": [
+        "OEW-06-01",
+        "OEW-06-03"
+      ],
+      "recommended_en_ids": [
+        "OEW-07-01"
+      ],
+      "recommended_zh_ids": [
+        "OEW-07-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交FonF/PPP/TTT選用決策矩陣與兩份對照教案可抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-07-04",
+        "OEW-08-01",
+        "OEW-08-03"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-07-04",
+        "OEW-C04-01"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-07-03",
+      "display_code": "07.3",
+      "discipline_id": "07",
+      "track_layer": "框架共用＋案例分流",
+      "required_common": [
+        {
+          "prereq_id": "OEW-06-01",
+          "prereq_title_zh": "中介語發展、跨語言影響與偏誤診斷（英華共用）",
+          "dependent_skill": "中介語發展、跨語言影響（CLI）與偏誤系統診斷",
+          "impact_if_missing": "誤把發展性過渡偏誤當作粗心或單純母語直譯",
+          "verification_method": "學習者真實語料偏誤分類單",
+          "equivalent_artifact": "SLA學分證明＋語料診斷快測"
+        },
+        {
+          "prereq_id": "OEW-07-01",
+          "prereq_title_zh": "溝通式（CLT）與任務型語言教學（TBLT）選用與設計",
+          "dependent_skill": "CLT／TBLT 任務型溝通設計原則",
+          "impact_if_missing": "技能教學與單元設計缺乏真實溝通目的",
+          "verification_method": "任務型流程檢核表",
+          "equivalent_artifact": "1份已實施之TBLT教案＋任務反思"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-06-01",
+        "OEW-07-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-06-01",
+        "OEW-07-01"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交策略性跨語言鷹架與退場紀錄可抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-17-03"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-17-03"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-07-04",
+      "display_code": "07.4",
+      "discipline_id": "07",
+      "track_layer": "框架共用＋案例分流",
+      "required_common": [
+        {
+          "prereq_id": "OEW-07-01",
+          "prereq_title_zh": "溝通式（CLT）與任務型語言教學（TBLT）選用與設計",
+          "dependent_skill": "CLT／TBLT 任務型溝通設計原則",
+          "impact_if_missing": "技能教學與單元設計缺乏真實溝通目的",
+          "verification_method": "任務型流程檢核表",
+          "equivalent_artifact": "1份已實施之TBLT教案＋任務反思"
+        },
+        {
+          "prereq_id": "OEW-07-02",
+          "prereq_title_zh": "形式聚焦（FonF）與顯性教學（PPP／TTT）選用矩陣",
+          "dependent_skill": "形式聚焦（FonF）與顯性教學（PPP／TTT）選用矩陣",
+          "impact_if_missing": "過度放任無形式焦點或退回純機械操練",
+          "verification_method": "教學法選用決策表",
+          "equivalent_artifact": "2份不同程度教案之方法選用說明"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-07-01",
+        "OEW-07-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-07-01",
+        "OEW-07-02"
+      ],
+      "recommended_en_ids": [
+        "OEW-01-02"
+      ],
+      "recommended_zh_ids": [
+        "OEW-01-02"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "台灣補教與線上折衷微試教工作坊，須實地觀課演練，不開放免修"
+      },
+      "next_recommended_en_ids": [
+        "OEW-08-08"
+      ],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-08-01",
+      "display_code": "08.1",
+      "discipline_id": "08",
+      "track_layer": "英語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-05-01",
+          "prereq_title_zh": "英語語音、音韻與語流重音教學分析",
+          "dependent_skill": "英語音韻、語流連音與重音教學分析",
+          "impact_if_missing": "發音與聽力教學停留在單字跟讀而無法診斷母語干擾",
+          "verification_method": "英語音段／超音段偏誤診斷單",
+          "equivalent_artifact": "英語語言學／音韻學學分證明＋診斷快測"
+        },
+        {
+          "prereq_id": "OEW-06-01",
+          "prereq_title_zh": "中介語發展、跨語言影響與偏誤診斷（英華共用）",
+          "dependent_skill": "中介語發展、跨語言影響（CLI）與偏誤系統診斷",
+          "impact_if_missing": "誤把發展性過渡偏誤當作粗心或單純母語直譯",
+          "verification_method": "學習者真實語料偏誤分類單",
+          "equivalent_artifact": "SLA學分證明＋語料診斷快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-05-01",
+        "OEW-06-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-05-01",
+        "OEW-06-01"
+      ],
+      "recommended_en_ids": [
+        "OEW-07-02"
+      ],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交Phonics／可理解度發音微試教與學生語音前後樣本可申請抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-08-02",
+      "display_code": "08.2",
+      "discipline_id": "08",
+      "track_layer": "英語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-05-02",
+          "prereq_title_zh": "英語形態學、構詞與詞彙結構分析",
+          "dependent_skill": "英語形態構詞與詞族結構分析",
+          "impact_if_missing": "詞彙教學僅靠死背字母與中文對譯",
+          "verification_method": "構詞拆解與詞族分析單",
+          "equivalent_artifact": "語言學形態學背景＋構詞分析快測"
+        },
+        {
+          "prereq_id": "OEW-03-02",
+          "prereq_title_zh": "提取練習、間隔與交錯的實證邊界與語言課堂防誤用",
+          "dependent_skill": "提取練習、間隔與交錯之實證邊界",
+          "impact_if_missing": "詞彙或技能練習流於集中填鴨而無延遲保留",
+          "verification_method": "2週延遲複習排程設計卡",
+          "equivalent_artifact": "既有課程複習規劃表＋邊界判讀快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-05-02",
+        "OEW-03-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-05-02",
+        "OEW-03-02"
+      ],
+      "recommended_en_ids": [
+        "OEW-06-02"
+      ],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交語塊教學與2週延遲產出追蹤樣本可申請抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-08-05"
+      ],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-08-03",
+      "display_code": "08.3",
+      "discipline_id": "08",
+      "track_layer": "英語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-05-03",
+          "prereq_title_zh": "英語句法與形—義—用教學分析",
+          "dependent_skill": "英語句法與形—義—用三維分析",
+          "impact_if_missing": "文法與寫作教學退化為背規則口訣",
+          "verification_method": "複雜句型形義用拆解單",
+          "equivalent_artifact": "英語語法學背景＋句型分析快測"
+        },
+        {
+          "prereq_id": "OEW-06-03",
+          "prereq_title_zh": "技能程序化與「會選文法卻不會寫」四階診斷實務（英華共用）",
+          "dependent_skill": "技能程序化與「會選不會寫」四階診斷",
+          "impact_if_missing": "應試刷題與真實語言產出持續斷裂",
+          "verification_method": "四階診斷與練習重設單",
+          "equivalent_artifact": "真實學生選擇題與自由產出對照分析"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-05-03",
+        "OEW-06-03"
+      ],
+      "required_zh_full_ids": [
+        "OEW-05-03",
+        "OEW-06-03"
+      ],
+      "recommended_en_ids": [
+        "OEW-07-02"
+      ],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交動態文法教學設計與學生從選擇題遷移至自由寫作證據可申請抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-08-07",
+        "OEW-08-08"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-08-07",
+        "OEW-08-08"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-08-04",
+      "display_code": "08.4",
+      "discipline_id": "08",
+      "track_layer": "英語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-05-01",
+          "prereq_title_zh": "英語語音、音韻與語流重音教學分析",
+          "dependent_skill": "英語音韻、語流連音與重音教學分析",
+          "impact_if_missing": "發音與聽力教學停留在單字跟讀而無法診斷母語干擾",
+          "verification_method": "英語音段／超音段偏誤診斷單",
+          "equivalent_artifact": "英語語言學／音韻學學分證明＋診斷快測"
+        },
+        {
+          "prereq_id": "OEW-06-02",
+          "prereq_title_zh": "輸入、互動、推動產出與矯正回饋設計（英華共用）",
+          "dependent_skill": "輸入、互動、推動產出與矯正回饋設計",
+          "impact_if_missing": "課堂互動缺乏有效協商與即時修補機制",
+          "verification_method": "矯正回饋類型對照與選用卡",
+          "equivalent_artifact": "SLA實務背景＋課室回饋紀錄"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-05-01",
+        "OEW-06-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-05-01",
+        "OEW-06-02"
+      ],
+      "recommended_en_ids": [
+        "OEW-03-01"
+      ],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交語流解碼與後設認知聽力診斷教案可申請抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-08-05",
+      "display_code": "08.5",
+      "discipline_id": "08",
+      "track_layer": "英語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-05-03",
+          "prereq_title_zh": "英語句法與形—義—用教學分析",
+          "dependent_skill": "英語句法與形—義—用三維分析",
+          "impact_if_missing": "文法與寫作教學退化為背規則口訣",
+          "verification_method": "複雜句型形義用拆解單",
+          "equivalent_artifact": "英語語法學背景＋句型分析快測"
+        },
+        {
+          "prereq_id": "OEW-03-01",
+          "prereq_title_zh": "工作記憶、認知負荷管理與新手—熟手鷹架漸撤",
+          "dependent_skill": "工作記憶限制、認知負荷管理與鷹架漸撤",
+          "impact_if_missing": "教材改編或單課教學容易造成新手超載或專家逆轉",
+          "verification_method": "單頁教材認知負荷診斷單",
+          "equivalent_artifact": "具2年以上教學設計經驗並通過負荷診斷案例快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-05-03",
+        "OEW-03-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-05-03",
+        "OEW-03-01"
+      ],
+      "recommended_en_ids": [
+        "OEW-08-02"
+      ],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交解碼與文本證據推論閱讀單元檔可申請抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-08-06",
+      "display_code": "08.6",
+      "discipline_id": "08",
+      "track_layer": "英語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-05-01",
+          "prereq_title_zh": "英語語音、音韻與語流重音教學分析",
+          "dependent_skill": "英語音韻、語流連音與重音教學分析",
+          "impact_if_missing": "發音與聽力教學停留在單字跟讀而無法診斷母語干擾",
+          "verification_method": "英語音段／超音段偏誤診斷單",
+          "equivalent_artifact": "英語語言學／音韻學學分證明＋診斷快測"
+        },
+        {
+          "prereq_id": "OEW-06-02",
+          "prereq_title_zh": "輸入、互動、推動產出與矯正回饋設計（英華共用）",
+          "dependent_skill": "輸入、互動、推動產出與矯正回饋設計",
+          "impact_if_missing": "課堂互動缺乏有效協商與即時修補機制",
+          "verification_method": "矯正回饋類型對照與選用卡",
+          "equivalent_artifact": "SLA實務背景＋課室回饋紀錄"
+        },
+        {
+          "prereq_id": "OEW-07-01",
+          "prereq_title_zh": "溝通式（CLT）與任務型語言教學（TBLT）選用與設計",
+          "dependent_skill": "CLT／TBLT 任務型溝通設計原則",
+          "impact_if_missing": "技能教學與單元設計缺乏真實溝通目的",
+          "verification_method": "任務型流程檢核表",
+          "equivalent_artifact": "1份已實施之TBLT教案＋任務反思"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-05-01",
+        "OEW-06-02",
+        "OEW-07-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-05-01",
+        "OEW-06-02",
+        "OEW-07-01"
+      ],
+      "recommended_en_ids": [
+        "OEW-09-02"
+      ],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "口說教學須含微試教與互動回饋檢核，建議直接修習或以督導觀課審查"
+      },
+      "next_recommended_en_ids": [
+        "OEW-08-08",
+        "OEW-08-09"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-08-08"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-08-07",
+      "display_code": "08.7",
+      "discipline_id": "08",
+      "track_layer": "英語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-05-03",
+          "prereq_title_zh": "英語句法與形—義—用教學分析",
+          "dependent_skill": "英語句法與形—義—用三維分析",
+          "impact_if_missing": "文法與寫作教學退化為背規則口訣",
+          "verification_method": "複雜句型形義用拆解單",
+          "equivalent_artifact": "英語語法學背景＋句型分析快測"
+        },
+        {
+          "prereq_id": "OEW-06-03",
+          "prereq_title_zh": "技能程序化與「會選文法卻不會寫」四階診斷實務（英華共用）",
+          "dependent_skill": "技能程序化與「會選不會寫」四階診斷",
+          "impact_if_missing": "應試刷題與真實語言產出持續斷裂",
+          "verification_method": "四階診斷與練習重設單",
+          "equivalent_artifact": "真實學生選擇題與自由產出對照分析"
+        },
+        {
+          "prereq_id": "OEW-08-03",
+          "prereq_title_zh": "英語動態文法教學 PCK（Grammaring）與從選擇題到自由寫作",
+          "dependent_skill": "英語動態文法（Grammaring）教學 PCK",
+          "impact_if_missing": "進階整合與應試教學易回流背口訣刷題",
+          "verification_method": "文法遷移至寫作任務單",
+          "equivalent_artifact": "既有英語文法教學案例＋學生產出樣本"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-05-03",
+        "OEW-06-03",
+        "OEW-08-03"
+      ],
+      "required_zh_full_ids": [
+        "OEW-05-03",
+        "OEW-06-03",
+        "OEW-08-03"
+      ],
+      "recommended_en_ids": [
+        "OEW-05-05"
+      ],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交過程／體裁寫作教案與兩輪WCF修改前後樣本可申請抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-08-08"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-08-08"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-08-08",
+      "display_code": "08.8",
+      "discipline_id": "08",
+      "track_layer": "英語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-08-03",
+          "prereq_title_zh": "英語動態文法教學 PCK（Grammaring）與從選擇題到自由寫作",
+          "dependent_skill": "英語動態文法（Grammaring）教學 PCK",
+          "impact_if_missing": "進階整合與應試教學易回流背口訣刷題",
+          "verification_method": "文法遷移至寫作任務單",
+          "equivalent_artifact": "既有英語文法教學案例＋學生產出樣本"
+        },
+        {
+          "prereq_id": "OEW-08-06",
+          "prereq_title_zh": "英語口說教學 PCK：可理解度、流暢度、互動與回饋",
+          "dependent_skill": "英語口說可理解度與互動回饋 PCK",
+          "impact_if_missing": "整合技能與評量校準缺乏口語表現判準",
+          "verification_method": "口說互動任務與回饋紀錄",
+          "equivalent_artifact": "既有口說教學音檔／評析紀錄"
+        },
+        {
+          "prereq_id": "OEW-08-07",
+          "prereq_title_zh": "英語寫作教學 PCK：過程、體裁與書面回饋（WCF）",
+          "dependent_skill": "英語寫作過程、體裁與書面回饋（WCF）PCK",
+          "impact_if_missing": "無法有效銜接學術寫作與整合評量",
+          "verification_method": "寫作修改前後對照樣本",
+          "equivalent_artifact": "既有寫作批改前後對照檔案"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-08-03",
+        "OEW-08-06",
+        "OEW-08-07"
+      ],
+      "required_zh_full_ids": [
+        "OEW-08-03",
+        "OEW-08-06",
+        "OEW-08-07"
+      ],
+      "recommended_en_ids": [
+        "OEW-07-04",
+        "OEW-10-04"
+      ],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交ESP或升學整合技能教案與反洗牌效應證據可申請抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-08-09",
+      "display_code": "08.9",
+      "discipline_id": "08",
+      "track_layer": "英語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-05-05",
+          "prereq_title_zh": "英語篇章銜接、體裁與社會語言學變體",
+          "dependent_skill": "英語篇章銜接、體裁與社會語言變體",
+          "impact_if_missing": "進階讀寫與全球英語教學流於單句正確但篇章鬆散",
+          "verification_method": "體裁結構與變體分析單",
+          "equivalent_artifact": "應用語言學背景＋篇章標註作業"
+        },
+        {
+          "prereq_id": "OEW-07-01",
+          "prereq_title_zh": "溝通式（CLT）與任務型語言教學（TBLT）選用與設計",
+          "dependent_skill": "CLT／TBLT 任務型溝通設計原則",
+          "impact_if_missing": "技能教學與單元設計缺乏真實溝通目的",
+          "verification_method": "任務型流程檢核表",
+          "equivalent_artifact": "1份已實施之TBLT教案＋任務反思"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-05-05",
+        "OEW-07-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-05-05",
+        "OEW-07-01"
+      ],
+      "recommended_en_ids": [
+        "OEW-08-06"
+      ],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交Global Englishes與CEFR跨文化中介改編任務檔可申請抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-09-01",
+      "display_code": "09.1",
+      "discipline_id": "09",
+      "track_layer": "英語獨立",
+      "required_common": [],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [],
+      "required_zh_full_ids": [],
+      "recommended_en_ids": [
+        "OEW-05-01"
+      ],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "持有CEFR C1/C2效期檢定證明仍須完成15分鐘教學專用英語自檢微任務"
+      },
+      "next_recommended_en_ids": [
+        "OEW-09-02"
+      ],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-09-02",
+      "display_code": "09.2",
+      "discipline_id": "09",
+      "track_layer": "框架共用＋案例分流",
+      "required_common": [],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [],
+      "required_zh_full_ids": [],
+      "recommended_en_ids": [
+        "OEW-09-01"
+      ],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "6小時ICQ清晰指令微演練工作坊，具高度實作校準價值，不建議抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-08-06",
+        "OEW-09-03",
+        "OEW-12-02",
+        "OEW-16-03",
+        "OEW-18-02",
+        "OEW-C07-02"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-09-03",
+        "OEW-12-02",
+        "OEW-16-03",
+        "OEW-18-02",
+        "OEW-C07-01",
+        "OEW-C07-02"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-09-03",
+      "display_code": "09.3",
+      "discipline_id": "09",
+      "track_layer": "框架共用＋案例分流",
+      "required_common": [
+        {
+          "prereq_id": "OEW-09-02",
+          "prereq_title_zh": "清晰指令與指令檢核（ICQ）微演練工作坊（雙軌通用話語底盤）",
+          "dependent_skill": "清晰指令與指令檢核（ICQ）通用課室話語",
+          "impact_if_missing": "零起點或分組任務因指令冗長混淆而卡關",
+          "verification_method": "3組ICQ指令微演練檢核",
+          "equivalent_artifact": "5分鐘真實課堂指令逐字稿檢核"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-09-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-09-02"
+      ],
+      "recommended_en_ids": [
+        "OEW-06-02"
+      ],
+      "recommended_zh_ids": [
+        "OEW-06-02"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交真實課堂CCQ與等待時間話輪分析報告可申請抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-09-04"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-09-04",
+        "OEW-C07-02"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-09-04",
+      "display_code": "09.4",
+      "discipline_id": "09",
+      "track_layer": "框架共用＋案例分流",
+      "required_common": [
+        {
+          "prereq_id": "OEW-09-03",
+          "prereq_title_zh": "概念解說、概念檢核（CCQ）、等待與追問技巧",
+          "dependent_skill": "概念解說（CCQ）、等待時間與追問技巧",
+          "impact_if_missing": "課室對話淪為教師獨白與封閉是非題",
+          "verification_method": "CCQ與等待時間話輪檢核",
+          "equivalent_artifact": "課室提問逐字稿分析"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-09-03"
+      ],
+      "required_zh_full_ids": [
+        "OEW-09-03"
+      ],
+      "recommended_en_ids": [
+        "OEW-18-01"
+      ],
+      "recommended_zh_ids": [
+        "OEW-18-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "SETT課室話語編碼須經雙評校準，不開放免修"
+      },
+      "next_recommended_en_ids": [
+        "OEW-19-04"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-C07-03"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-10-01",
+      "display_code": "10.1",
+      "discipline_id": "10",
+      "track_layer": "框架共用＋案例分流",
+      "required_common": [
+        {
+          "prereq_id": "OEW-14-01",
+          "prereq_title_zh": "形成性評量循環、有效回饋與課堂證據工具（雙軌共用底盤）",
+          "dependent_skill": "形成性評量循環、即時證據工具與可行動回饋",
+          "impact_if_missing": "語言測驗、課中調適與實習缺乏課堂證據閉環",
+          "verification_method": "離堂券設計＋回饋修訂前後樣本",
+          "equivalent_artifact": "既有形成性診斷工具與學生修正作品"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-14-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-14-01"
+      ],
+      "recommended_en_ids": [
+        "OEW-06-01"
+      ],
+      "recommended_zh_ids": [
+        "OEW-06-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "語言評量學分＋效度論證分析案可抵免（須確認先備14-01形成性循環概念）"
+      },
+      "next_recommended_en_ids": [
+        "OEW-10-02",
+        "OEW-10-03",
+        "OEW-10-04"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-10-02",
+        "OEW-10-03",
+        "OEW-10-04",
+        "OEW-C10-01"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-10-02",
+      "display_code": "10.2",
+      "discipline_id": "10",
+      "track_layer": "框架共用＋案例分流",
+      "required_common": [
+        {
+          "prereq_id": "OEW-10-01",
+          "prereq_title_zh": "語言測驗構念、效度論證與公平倫理",
+          "dependent_skill": "語言測驗構念、效度論證與公平倫理",
+          "impact_if_missing": "自編命題與檢定判讀易產生構念無關變異與誤用",
+          "verification_method": "構念藍圖與效度檢核單",
+          "equivalent_artifact": "語言評量學分＋構念檢核案例"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-10-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-10-01"
+      ],
+      "recommended_en_ids": [
+        "OEW-14-02"
+      ],
+      "recommended_zh_ids": [
+        "OEW-14-02"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交15題分項命題藍圖與誘答力審查紀錄可申請抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-10-04"
+      ],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-10-03",
+      "display_code": "10.3",
+      "discipline_id": "10",
+      "track_layer": "框架共用＋案例分流",
+      "required_common": [
+        {
+          "prereq_id": "OEW-10-01",
+          "prereq_title_zh": "語言測驗構念、效度論證與公平倫理",
+          "dependent_skill": "語言測驗構念、效度論證與公平倫理",
+          "impact_if_missing": "自編命題與檢定判讀易產生構念無關變異與誤用",
+          "verification_method": "構念藍圖與效度檢核單",
+          "equivalent_artifact": "語言評量學分＋構念檢核案例"
+        },
+        {
+          "prereq_id": "OEW-14-02",
+          "prereq_title_zh": "真實表現任務與分析式評分規準設計（防範標準遵從）",
+          "dependent_skill": "真實表現任務與防標準遵從評分規準",
+          "impact_if_missing": "口寫規準容易退化為機械湊字數打勾表",
+          "verification_method": "分析式規準與匿名試評單",
+          "equivalent_artifact": "既有表現任務規準與試評紀錄"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-10-01",
+        "OEW-14-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-10-01",
+        "OEW-14-02"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "口寫評分者校準工作坊必須實際參與雙人盲評分歧對談，不得抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [
+        "OEW-C10-02"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-10-04",
+      "display_code": "10.4",
+      "discipline_id": "10",
+      "track_layer": "英語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-10-01",
+          "prereq_title_zh": "語言測驗構念、效度論證與公平倫理",
+          "dependent_skill": "語言測驗構念、效度論證與公平倫理",
+          "impact_if_missing": "自編命題與檢定判讀易產生構念無關變異與誤用",
+          "verification_method": "構念藍圖與效度檢核單",
+          "equivalent_artifact": "語言評量學分＋構念檢核案例"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-10-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-10-01"
+      ],
+      "recommended_en_ids": [
+        "OEW-10-02"
+      ],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交英語檢定分班診斷與防不當換算說明書可申請抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-08-08"
+      ],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "MOD-C01",
+      "display_code": "11.2",
+      "discipline_id": "11",
+      "track_layer": "共同核心",
+      "required_common": [],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [],
+      "required_zh_full_ids": [],
+      "recommended_en_ids": [
+        "OEW-11-02",
+        "OEW-14-01"
+      ],
+      "recommended_zh_ids": [
+        "OEW-11-02",
+        "OEW-14-01",
+        "OEW-C10-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交經真實試教修正之完整UbD三階段單元檔案並通過無AI快測可抵免（既有repo M0–M8為Draft-Pilot）"
+      },
+      "next_recommended_en_ids": [
+        "OEW-11-03",
+        "OEW-12-01",
+        "OEW-13-01",
+        "OEW-14-02",
+        "OEW-18-04",
+        "OEW-C09-03"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-11-03",
+        "OEW-12-01",
+        "OEW-13-01",
+        "OEW-14-02",
+        "OEW-18-04",
+        "OEW-C09-03"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": "保留原 MOD-C01（11.2）雙軌建議先備差異：英語軌建議 OEW-11-02/OEW-14-01；華語軌另建議對接 OEW-C10-01（原C10.1）"
+    },
+    {
+      "course_id": "OEW-11-02",
+      "display_code": "11.1",
+      "discipline_id": "11",
+      "track_layer": "共同核心",
+      "required_common": [],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [],
+      "required_zh_full_ids": [],
+      "recommended_en_ids": [
+        "OEW-01-02"
+      ],
+      "recommended_zh_ids": [
+        "OEW-01-02"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交連續4堂線上一對一零散約課模組銜接檔案可申請抵免"
+      },
+      "next_recommended_en_ids": [
+        "MOD-C01"
+      ],
+      "next_recommended_zh_ids": [
+        "MOD-C01"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-11-03",
+      "display_code": "11.3",
+      "discipline_id": "11",
+      "track_layer": "共同核心",
+      "required_common": [
+        {
+          "prereq_id": "MOD-C01",
+          "prereq_title_zh": "逆向設計：從學習成果出發的教學設計（含 M0–M8 與現在完成式微課程切片）",
+          "dependent_skill": "逆向設計三階段對齊（預期成果→可接受證據→學習活動）",
+          "impact_if_missing": "教材改編、課程地圖與實習易淪為零散活動堆砌",
+          "verification_method": "Stage 1–3 單元對齊檢核表",
+          "equivalent_artifact": "既有完整逆向設計教案並通過無AI三階段快測"
+        }
+      ],
+      "required_en_additional": [
+        {
+          "prereq_id": "OEW-14-01",
+          "prereq_title_zh": "形成性評量循環、有效回饋與課堂證據工具（雙軌共用底盤）",
+          "dependent_skill": "形成性評量循環、即時證據工具與可行動回饋",
+          "impact_if_missing": "語言測驗、課中調適與實習缺乏課堂證據閉環",
+          "verification_method": "離堂券設計＋回饋修訂前後樣本",
+          "equivalent_artifact": "既有形成性診斷工具與學生修正作品"
+        }
+      ],
+      "required_zh_additional": [
+        {
+          "prereq_id": "OEW-14-01",
+          "prereq_title_zh": "形成性評量循環、有效回饋與課堂證據工具（雙軌共用底盤）",
+          "dependent_skill": "形成性評量循環、即時證據工具與可行動回饋",
+          "impact_if_missing": "語言測驗、課中調適與實習缺乏課堂證據閉環",
+          "verification_method": "離堂券設計＋回饋修訂前後樣本",
+          "equivalent_artifact": "既有形成性診斷工具與學生修正作品"
+        },
+        {
+          "prereq_id": "OEW-C10-01",
+          "prereq_title_zh": "TBCL 2026 三等七級解讀、TOCFL 2.0／CCCC 判讀與不換算紅線",
+          "dependent_skill": "TBCL 2026 三等七級、TOCFL 2.0／CCCC 判讀與不換算紅線",
+          "impact_if_missing": "分班測驗與口寫雙評易誤用過時詞表或非法分數換算",
+          "verification_method": "等級判讀與不換算合規檢核表",
+          "equivalent_artifact": "完成2026/2027新制判讀測驗（不可用舊8,000詞時代經驗抵免）"
+        }
+      ],
+      "required_en_full_ids": [
+        "MOD-C01",
+        "OEW-14-01"
+      ],
+      "required_zh_full_ids": [
+        "MOD-C01",
+        "OEW-14-01",
+        "OEW-C10-01"
+      ],
+      "recommended_en_ids": [
+        "OEW-14-03"
+      ],
+      "recommended_zh_ids": [
+        "OEW-14-03",
+        "OEW-C10-02"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交學期螺旋課程地圖與CIPP修訂證據報告可申請抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": "保留原 CAT-116 雙軌必要與建議先備差異：英語軌必要 MOD-C01+OEW-14-01、建議 OEW-14-03；華語軌必要另含 OEW-C10-01、建議另含 OEW-C10-02"
+    },
+    {
+      "course_id": "OEW-12-01",
+      "display_code": "12.1",
+      "discipline_id": "12",
+      "track_layer": "共同核心",
+      "required_common": [
+        {
+          "prereq_id": "OEW-03-01",
+          "prereq_title_zh": "工作記憶、認知負荷管理與新手—熟手鷹架漸撤",
+          "dependent_skill": "工作記憶限制、認知負荷管理與鷹架漸撤",
+          "impact_if_missing": "教材改編或單課教學容易造成新手超載或專家逆轉",
+          "verification_method": "單頁教材認知負荷診斷單",
+          "equivalent_artifact": "具2年以上教學設計經驗並通過負荷診斷案例快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-03-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-03-01"
+      ],
+      "recommended_en_ids": [
+        "OEW-14-01",
+        "MOD-C01"
+      ],
+      "recommended_zh_ids": [
+        "OEW-14-01",
+        "MOD-C01",
+        "OEW-C10-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交2份50分鐘目標對齊教案與課後時間偏差覆盤紀錄可申請抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-12-02",
+        "OEW-12-03",
+        "OEW-15-01",
+        "OEW-18-02",
+        "OEW-18-03"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-12-02",
+        "OEW-12-03",
+        "OEW-15-01",
+        "OEW-18-02",
+        "OEW-18-03"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": "保留原 CAT-121 雙軌建議先備差異：英語軌建議 OEW-14-01；華語軌另建議對接 OEW-C10-01"
+    },
+    {
+      "course_id": "OEW-12-02",
+      "display_code": "12.2",
+      "discipline_id": "12",
+      "track_layer": "共同核心",
+      "required_common": [
+        {
+          "prereq_id": "OEW-12-01",
+          "prereq_title_zh": "任務分析、單課尺度與目標對齊教案設計",
+          "dependent_skill": "單課任務分析、成功條件與目標對齊教案",
+          "impact_if_missing": "鷹架、即時調適與微試教缺乏清晰單課骨架",
+          "verification_method": "50分鐘對齊教案檢核表",
+          "equivalent_artifact": "1份含成功條件與出口檢核之實際教案"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-12-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-12-01"
+      ],
+      "recommended_en_ids": [
+        "OEW-09-02"
+      ],
+      "recommended_zh_ids": [
+        "OEW-09-02"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交90秒思考出聲腳本與學生仿作檢核可申請抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-12-03"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-12-03"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-12-03",
+      "display_code": "12.3",
+      "discipline_id": "12",
+      "track_layer": "共同核心",
+      "required_common": [
+        {
+          "prereq_id": "OEW-12-01",
+          "prereq_title_zh": "任務分析、單課尺度與目標對齊教案設計",
+          "dependent_skill": "單課任務分析、成功條件與目標對齊教案",
+          "impact_if_missing": "鷹架、即時調適與微試教缺乏清晰單課骨架",
+          "verification_method": "50分鐘對齊教案檢核表",
+          "equivalent_artifact": "1份含成功條件與出口檢核之實際教案"
+        },
+        {
+          "prereq_id": "OEW-12-02",
+          "prereq_title_zh": "思考出聲、範例示範與認知學徒教學實務",
+          "dependent_skill": "思考出聲示範與正反例認知學徒技巧",
+          "impact_if_missing": "鷹架設計缺乏清晰示範基準",
+          "verification_method": "90秒思考出聲腳本",
+          "equivalent_artifact": "既有課堂示範逐字稿"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-12-01",
+        "OEW-12-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-12-01",
+        "OEW-12-02"
+      ],
+      "recommended_en_ids": [
+        "OEW-03-04"
+      ],
+      "recommended_zh_ids": [
+        "OEW-03-04"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "權變鷹架撤除工作坊須經課堂獨立產出實證校準，不開放免修"
+      },
+      "next_recommended_en_ids": [
+        "OEW-12-04"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-12-04"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-12-04",
+      "display_code": "12.4",
+      "discipline_id": "12",
+      "track_layer": "共同核心",
+      "required_common": [
+        {
+          "prereq_id": "OEW-12-03",
+          "prereq_title_zh": "權變鷹架設計、漸進撤除與責任移轉工作坊",
+          "dependent_skill": "權變鷹架與漸進撤除計畫",
+          "impact_if_missing": "課中調適容易變成永久提示而阻礙學生獨立",
+          "verification_method": "3階段鷹架撤除表",
+          "equivalent_artifact": "鷹架撤除前後學生獨立作品"
+        },
+        {
+          "prereq_id": "OEW-14-01",
+          "prereq_title_zh": "形成性評量循環、有效回饋與課堂證據工具（雙軌共用底盤）",
+          "dependent_skill": "形成性評量循環、即時證據工具與可行動回饋",
+          "impact_if_missing": "語言測驗、課中調適與實習缺乏課堂證據閉環",
+          "verification_method": "離堂券設計＋回饋修訂前後樣本",
+          "equivalent_artifact": "既有形成性診斷工具與學生修正作品"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-12-03",
+        "OEW-14-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-12-03",
+        "OEW-14-01"
+      ],
+      "recommended_en_ids": [
+        "OEW-17-01"
+      ],
+      "recommended_zh_ids": [
+        "OEW-17-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "課中鉸鏈題即時調適須具兩輪授課證據與督導校準，不開放免修"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": "原 CAT-125 雙軌差異（EN 14.3 vs ZH C10.5）於 R08 統一收斂至共同評量底盤 OEW-14-01"
+    },
+    {
+      "course_id": "OEW-13-01",
+      "display_code": "13.1",
+      "discipline_id": "13",
+      "track_layer": "框架共用＋案例分流",
+      "required_common": [
+        {
+          "prereq_id": "OEW-20-02",
+          "prereq_title_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "dependent_skill": "線上錄影同意、學生去識別化、AI個資與著作權§46避險",
+          "impact_if_missing": "錄影觀課、上傳作業或改編教材恐違反個資法與著作權法",
+          "verification_method": "通過去識別化與§46避險實作檢核",
+          "equivalent_artifact": "不可抵免（全院台灣法規合規硬閘門）"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-20-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-20-02"
+      ],
+      "recommended_en_ids": [
+        "MOD-C01",
+        "OEW-03-01"
+      ],
+      "recommended_zh_ids": [
+        "MOD-C01",
+        "OEW-03-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交教材評估報告、文化偏見審查與學生試作修訂版可申請抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-13-02",
+        "OEW-13-04"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-13-02",
+        "OEW-13-04",
+        "OEW-C09-01"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-13-02",
+      "display_code": "13.2",
+      "discipline_id": "13",
+      "track_layer": "框架共用＋案例分流",
+      "required_common": [
+        {
+          "prereq_id": "OEW-13-01",
+          "prereq_title_zh": "實證導向教材評估、偏見審查與試用修訂循環",
+          "dependent_skill": "實證教材評估、偏見審查與試用修訂循環",
+          "impact_if_missing": "華語或無障礙教材改編缺乏結構化刪改依據",
+          "verification_method": "2頁教材評估與改編對照表",
+          "equivalent_artifact": "既有教材改編前後版與試用紀錄"
+        },
+        {
+          "prereq_id": "OEW-03-01",
+          "prereq_title_zh": "工作記憶、認知負荷管理與新手—熟手鷹架漸撤",
+          "dependent_skill": "工作記憶限制、認知負荷管理與鷹架漸撤",
+          "impact_if_missing": "教材改編或單課教學容易造成新手超載或專家逆轉",
+          "verification_method": "單頁教材認知負荷診斷單",
+          "equivalent_artifact": "具2年以上教學設計經驗並通過負荷診斷案例快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-13-01",
+        "OEW-03-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-13-01",
+        "OEW-03-01"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交真實素材分級改寫包與詞彙覆蓋率分析（含跨語限制說明）可抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [
+        "OEW-C09-03"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-13-03",
+      "display_code": "13.3",
+      "discipline_id": "13",
+      "track_layer": "框架共用＋案例分流",
+      "required_common": [
+        {
+          "prereq_id": "OEW-20-02",
+          "prereq_title_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "dependent_skill": "線上錄影同意、學生去識別化、AI個資與著作權§46避險",
+          "impact_if_missing": "錄影觀課、上傳作業或改編教材恐違反個資法與著作權法",
+          "verification_method": "通過去識別化與§46避險實作檢核",
+          "equivalent_artifact": "不可抵免（全院台灣法規合規硬閘門）"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-20-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-20-02"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "3小時CC授權實務微學習，須搭配20-02完成（禁單獨宣稱行為遷移）"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-13-04",
+      "display_code": "13.4",
+      "discipline_id": "13",
+      "track_layer": "框架共用＋案例分流",
+      "required_common": [
+        {
+          "prereq_id": "OEW-13-01",
+          "prereq_title_zh": "實證導向教材評估、偏見審查與試用修訂循環",
+          "dependent_skill": "實證教材評估、偏見審查與試用修訂循環",
+          "impact_if_missing": "華語或無障礙教材改編缺乏結構化刪改依據",
+          "verification_method": "2頁教材評估與改編對照表",
+          "equivalent_artifact": "既有教材改編前後版與試用紀錄"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-13-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-13-01"
+      ],
+      "recommended_en_ids": [
+        "OEW-17-01"
+      ],
+      "recommended_zh_ids": [
+        "OEW-17-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交通過WCAG 2.2基本檢核之無障礙教材改造前後版可抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-14-01",
+      "display_code": "14.1",
+      "discipline_id": "14",
+      "track_layer": "框架共用＋案例分流",
+      "required_common": [],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [],
+      "required_zh_full_ids": [],
+      "recommended_en_ids": [
+        "OEW-03-02"
+      ],
+      "recommended_zh_ids": [
+        "OEW-03-02"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交形成性診斷工具與兩輪學生回饋修正前後樣本可申請抵免"
+      },
+      "next_recommended_en_ids": [
+        "MOD-C01",
+        "OEW-10-01",
+        "OEW-11-03",
+        "OEW-12-01",
+        "OEW-12-04",
+        "OEW-14-02",
+        "OEW-14-03",
+        "OEW-17-01",
+        "OEW-18-01",
+        "OEW-18-03",
+        "OEW-19-02",
+        "OEW-21-03",
+        "OEW-C10-01"
+      ],
+      "next_recommended_zh_ids": [
+        "MOD-C01",
+        "OEW-10-01",
+        "OEW-11-03",
+        "OEW-12-01",
+        "OEW-12-04",
+        "OEW-14-02",
+        "OEW-14-03",
+        "OEW-17-01",
+        "OEW-18-01",
+        "OEW-18-03",
+        "OEW-19-02",
+        "OEW-21-03",
+        "OEW-C10-01"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-14-02",
+      "display_code": "14.2",
+      "discipline_id": "14",
+      "track_layer": "框架共用＋案例分流",
+      "required_common": [
+        {
+          "prereq_id": "OEW-14-01",
+          "prereq_title_zh": "形成性評量循環、有效回饋與課堂證據工具（雙軌共用底盤）",
+          "dependent_skill": "形成性評量循環、即時證據工具與可行動回饋",
+          "impact_if_missing": "語言測驗、課中調適與實習缺乏課堂證據閉環",
+          "verification_method": "離堂券設計＋回饋修訂前後樣本",
+          "equivalent_artifact": "既有形成性診斷工具與學生修正作品"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-14-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-14-01"
+      ],
+      "recommended_en_ids": [
+        "MOD-C01"
+      ],
+      "recommended_zh_ids": [
+        "MOD-C01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交表現任務、分析式規準與防標準遵從檢核紀錄可申請抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-10-02",
+        "OEW-10-03",
+        "OEW-14-03",
+        "OEW-C10-02"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-10-02",
+        "OEW-10-03",
+        "OEW-14-03",
+        "OEW-C10-02"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-14-03",
+      "display_code": "14.3",
+      "discipline_id": "14",
+      "track_layer": "框架共用＋案例分流",
+      "required_common": [
+        {
+          "prereq_id": "OEW-14-01",
+          "prereq_title_zh": "形成性評量循環、有效回饋與課堂證據工具（雙軌共用底盤）",
+          "dependent_skill": "形成性評量循環、即時證據工具與可行動回饋",
+          "impact_if_missing": "語言測驗、課中調適與實習缺乏課堂證據閉環",
+          "verification_method": "離堂券設計＋回饋修訂前後樣本",
+          "equivalent_artifact": "既有形成性診斷工具與學生修正作品"
+        },
+        {
+          "prereq_id": "OEW-14-02",
+          "prereq_title_zh": "真實表現任務與分析式評分規準設計（防範標準遵從）",
+          "dependent_skill": "真實表現任務與防標準遵從評分規準",
+          "impact_if_missing": "口寫規準容易退化為機械湊字數打勾表",
+          "verification_method": "分析式規準與匿名試評單",
+          "equivalent_artifact": "既有表現任務規準與試評紀錄"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-14-01",
+        "OEW-14-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-14-01",
+        "OEW-14-02"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "教師判斷偏差雙評校準須實際參與評分分歧對照，不開放免修"
+      },
+      "next_recommended_en_ids": [
+        "OEW-11-03",
+        "OEW-18-04",
+        "OEW-19-03",
+        "OEW-21-01"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-11-03",
+        "OEW-18-04",
+        "OEW-19-03",
+        "OEW-21-01"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-15-01",
+      "display_code": "15.1",
+      "discipline_id": "15",
+      "track_layer": "框架共用＋案例分流",
+      "required_common": [
+        {
+          "prereq_id": "OEW-20-02",
+          "prereq_title_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "dependent_skill": "線上錄影同意、學生去識別化、AI個資與著作權§46避險",
+          "impact_if_missing": "錄影觀課、上傳作業或改編教材恐違反個資法與著作權法",
+          "verification_method": "通過去識別化與§46避險實作檢核",
+          "equivalent_artifact": "不可抵免（全院台灣法規合規硬閘門）"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-20-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-20-02"
+      ],
+      "recommended_en_ids": [
+        "OEW-12-01"
+      ],
+      "recommended_zh_ids": [
+        "OEW-12-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交PICRAT工具評選與紙本替代比較表可申請抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-15-02",
+        "OEW-15-03",
+        "OEW-C11-01"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-15-02",
+        "OEW-15-03",
+        "OEW-C11-01"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-15-02",
+      "display_code": "15.2",
+      "discipline_id": "15",
+      "track_layer": "框架共用＋案例分流",
+      "required_common": [
+        {
+          "prereq_id": "OEW-15-01",
+          "prereq_title_zh": "教學法優先的數位決策（PICRAT × DigCompEdu）與紙本替代評估",
+          "dependent_skill": "教學法優先數位決策（PICRAT）與紙本替代評估",
+          "impact_if_missing": "數位與AI工具淪為炫技或無效替代",
+          "verification_method": "PICRAT決策矩陣表",
+          "equivalent_artifact": "既有數位工具選用評估紀錄"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-15-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-15-01"
+      ],
+      "recommended_en_ids": [
+        "OEW-16-03"
+      ],
+      "recommended_zh_ids": [
+        "OEW-16-03"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交混成課室流程與實際斷線備案演練紀錄可申請抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [
+        "OEW-C11-01"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-15-03",
+      "display_code": "15.3",
+      "discipline_id": "15",
+      "track_layer": "框架共用＋案例分流",
+      "required_common": [
+        {
+          "prereq_id": "OEW-15-01",
+          "prereq_title_zh": "教學法優先的數位決策（PICRAT × DigCompEdu）與紙本替代評估",
+          "dependent_skill": "教學法優先數位決策（PICRAT）與紙本替代評估",
+          "impact_if_missing": "數位與AI工具淪為炫技或無效替代",
+          "verification_method": "PICRAT決策矩陣表",
+          "equivalent_artifact": "既有數位工具選用評估紀錄"
+        },
+        {
+          "prereq_id": "OEW-20-02",
+          "prereq_title_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "dependent_skill": "線上錄影同意、學生去識別化、AI個資與著作權§46避險",
+          "impact_if_missing": "錄影觀課、上傳作業或改編教材恐違反個資法與著作權法",
+          "verification_method": "通過去識別化與§46避險實作檢核",
+          "equivalent_artifact": "不可抵免（全院台灣法規合規硬閘門）"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-15-01",
+        "OEW-20-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-15-01",
+        "OEW-20-02"
+      ],
+      "recommended_en_ids": [
+        "OEW-04-02"
+      ],
+      "recommended_zh_ids": [
+        "OEW-04-02"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "GenAI幻覺查核與無AI遷移任務設計具高度時效與安全風險，須直接完成"
+      },
+      "next_recommended_en_ids": [
+        "OEW-C11-02"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-C11-02"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-16-01",
+      "display_code": "16.1",
+      "discipline_id": "16",
+      "track_layer": "共同核心",
+      "required_common": [],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [],
+      "required_zh_full_ids": [],
+      "recommended_en_ids": [
+        "OEW-02-02"
+      ],
+      "recommended_zh_ids": [
+        "OEW-02-02"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "具2年以上實體團班經驗並提交去識別化常規與參與檢核紀錄可申請抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-16-02",
+        "OEW-17-01",
+        "OEW-18-03",
+        "OEW-C12-02"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-16-02",
+        "OEW-17-01",
+        "OEW-18-03",
+        "OEW-C12-02"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-16-02",
+      "display_code": "16.2",
+      "discipline_id": "16",
+      "track_layer": "共同核心",
+      "required_common": [
+        {
+          "prereq_id": "OEW-16-01",
+          "prereq_title_zh": "實體班級常規、分組公平參與與心理安全營造（雙軌共用）",
+          "dependent_skill": "實體班級常規、公平參與與心理安全營造",
+          "impact_if_missing": "差異化分組、衝突處理與真實實習易失序",
+          "verification_method": "班級常規建立與輪流參與表",
+          "equivalent_artifact": "既有班級常規設計與執行觀察紀錄"
+        },
+        {
+          "prereq_id": "OEW-20-01",
+          "prereq_title_zh": "兒少保護、性平三法分流與三場域安全通報須知（全院安全硬閘門）",
+          "dependent_skill": "兒少保護、性平三法分流與通報紅線",
+          "impact_if_missing": "進班實習、觀課或線上互動恐觸法並危及學生安全",
+          "verification_method": "完成三場域危機分流測驗（100%通過）",
+          "equivalent_artifact": "不可抵免（全院台灣法規安全硬閘門）"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-16-01",
+        "OEW-20-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-16-01",
+        "OEW-20-01"
+      ],
+      "recommended_en_ids": [
+        "OEW-02-02"
+      ],
+      "recommended_zh_ids": [
+        "OEW-02-02"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "正向衝突降溫與零違法管教界線須經情境模擬演練，不開放免修"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-16-03",
+      "display_code": "16.3",
+      "discipline_id": "16",
+      "track_layer": "共同核心",
+      "required_common": [],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [],
+      "required_zh_full_ids": [],
+      "recommended_en_ids": [
+        "OEW-09-02"
+      ],
+      "recommended_zh_ids": [
+        "OEW-09-02"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "具1年以上線上授課經驗並提交線上互動節奏紀錄可申請抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-15-02"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-15-02",
+        "OEW-C11-01",
+        "OEW-C12-02"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-17-01",
+      "display_code": "17.1",
+      "discipline_id": "17",
+      "track_layer": "框架共用＋案例分流",
+      "required_common": [
+        {
+          "prereq_id": "OEW-02-01",
+          "prereq_title_zh": "兒童、青少年與成人學習者發展差異與去標籤教學調適",
+          "dependent_skill": "跨齡認知與社會情緒發展調適",
+          "impact_if_missing": "易將年齡/發展差異誤判為態度或智力問題",
+          "verification_method": "跨齡任務改寫快篩",
+          "equivalent_artifact": "修畢教育心理學且具1年以上跨齡授課調整紀錄"
+        },
+        {
+          "prereq_id": "OEW-16-01",
+          "prereq_title_zh": "實體班級常規、分組公平參與與心理安全營造（雙軌共用）",
+          "dependent_skill": "實體班級常規、公平參與與心理安全營造",
+          "impact_if_missing": "差異化分組、衝突處理與真實實習易失序",
+          "verification_method": "班級常規建立與輪流參與表",
+          "equivalent_artifact": "既有班級常規設計與執行觀察紀錄"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-02-01",
+        "OEW-16-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-02-01",
+        "OEW-16-01"
+      ],
+      "recommended_en_ids": [
+        "OEW-14-01"
+      ],
+      "recommended_zh_ids": [
+        "OEW-14-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交UDL三層共享任務與學生分層表現樣本可申請抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-12-04",
+        "OEW-13-04",
+        "OEW-17-02",
+        "OEW-17-03",
+        "OEW-C12-01"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-12-04",
+        "OEW-13-04",
+        "OEW-17-02",
+        "OEW-17-03",
+        "OEW-C12-01"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-17-02",
+      "display_code": "17.2",
+      "discipline_id": "17",
+      "track_layer": "框架共用＋案例分流",
+      "required_common": [
+        {
+          "prereq_id": "OEW-17-01",
+          "prereq_title_zh": "差異化任務設計、UDL 3.0 與「任務障礙 vs. 能力差異」診斷",
+          "dependent_skill": "UDL 3.0 差異化與『任務障礙 vs. 能力差異』診斷",
+          "impact_if_missing": "混齡與華裔教學易錯把教材門檻當學生程度不足",
+          "verification_method": "三層共享任務設計表",
+          "equivalent_artifact": "既有差異化教案與分層作答樣本"
+        },
+        {
+          "prereq_id": "OEW-20-01",
+          "prereq_title_zh": "兒少保護、性平三法分流與三場域安全通報須知（全院安全硬閘門）",
+          "dependent_skill": "兒少保護、性平三法分流與通報紅線",
+          "impact_if_missing": "進班實習、觀課或線上互動恐觸法並危及學生安全",
+          "verification_method": "完成三場域危機分流測驗（100%通過）",
+          "equivalent_artifact": "不可抵免（全院台灣法規安全硬閘門）"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-17-01",
+        "OEW-20-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-17-01",
+        "OEW-20-01"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "涉及台灣特教與兒少非臨床轉介紅線，不得免修"
+      },
+      "next_recommended_en_ids": [
+        "OEW-C12-01"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-C12-01"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-17-03",
+      "display_code": "17.3",
+      "discipline_id": "17",
+      "track_layer": "框架共用＋案例分流",
+      "required_common": [
+        {
+          "prereq_id": "OEW-17-01",
+          "prereq_title_zh": "差異化任務設計、UDL 3.0 與「任務障礙 vs. 能力差異」診斷",
+          "dependent_skill": "UDL 3.0 差異化與『任務障礙 vs. 能力差異』診斷",
+          "impact_if_missing": "混齡與華裔教學易錯把教材門檻當學生程度不足",
+          "verification_method": "三層共享任務設計表",
+          "equivalent_artifact": "既有差異化教案與分層作答樣本"
+        },
+        {
+          "prereq_id": "OEW-07-03",
+          "prereq_title_zh": "多語教學與跨語言實踐（Translanguaging）的條件與退場機制",
+          "dependent_skill": "多語教學與跨語言實踐（Translanguaging）的條件與退場機制",
+          "impact_if_missing": "缺乏必要先備核心能力將影響本課任務完成度",
+          "verification_method": "完成先備課核心產出檢核",
+          "equivalent_artifact": "提交等效教學作品並通過快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-17-01",
+        "OEW-07-03"
+      ],
+      "required_zh_full_ids": [
+        "OEW-17-01",
+        "OEW-07-03"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交異質多語課室跨語言鷹架撤除檔案可申請抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-18-01",
+      "display_code": "18.1",
+      "discipline_id": "18",
+      "track_layer": "共同核心",
+      "required_common": [
+        {
+          "prereq_id": "OEW-20-01",
+          "prereq_title_zh": "兒少保護、性平三法分流與三場域安全通報須知（全院安全硬閘門）",
+          "dependent_skill": "兒少保護、性平三法分流與通報紅線",
+          "impact_if_missing": "進班實習、觀課或線上互動恐觸法並危及學生安全",
+          "verification_method": "完成三場域危機分流測驗（100%通過）",
+          "equivalent_artifact": "不可抵免（全院台灣法規安全硬閘門）"
+        },
+        {
+          "prereq_id": "OEW-20-02",
+          "prereq_title_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "dependent_skill": "線上錄影同意、學生去識別化、AI個資與著作權§46避險",
+          "impact_if_missing": "錄影觀課、上傳作業或改編教材恐違反個資法與著作權法",
+          "verification_method": "通過去識別化與§46避險實作檢核",
+          "equivalent_artifact": "不可抵免（全院台灣法規合規硬閘門）"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-20-01",
+        "OEW-20-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-20-01",
+        "OEW-20-02"
+      ],
+      "recommended_en_ids": [
+        "OEW-14-01"
+      ],
+      "recommended_zh_ids": [
+        "OEW-14-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "全院低推論觀課與非錄影證據校準起點，不開放自動抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-09-04",
+        "OEW-18-02",
+        "OEW-18-03",
+        "OEW-19-02",
+        "OEW-19-04",
+        "OEW-C07-03",
+        "OEW-C12-03"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-09-04",
+        "OEW-18-02",
+        "OEW-18-03",
+        "OEW-19-02",
+        "OEW-19-04",
+        "OEW-C06-05",
+        "OEW-C07-03",
+        "OEW-C12-03"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": "原 CAT-182 雙軌差異（EN 14.4 vs ZH C10.5）於 R08 統一收斂至共同評量底盤 OEW-14-01"
+    },
+    {
+      "course_id": "OEW-18-02",
+      "display_code": "18.2",
+      "discipline_id": "18",
+      "track_layer": "共同核心",
+      "required_common": [
+        {
+          "prereq_id": "OEW-18-01",
+          "prereq_title_zh": "低推論結構化觀課議課與課室錄影／非錄影覺察工作坊",
+          "dependent_skill": "低推論結構化觀課與非錄影證據紀錄",
+          "impact_if_missing": "微試教與真實實習淪為主觀印象式自我感覺良好",
+          "verification_method": "15分鐘低推論課室紀錄表",
+          "equivalent_artifact": "不可自動抵免（須通過低推論紀錄校準）"
+        },
+        {
+          "prereq_id": "OEW-12-01",
+          "prereq_title_zh": "任務分析、單課尺度與目標對齊教案設計",
+          "dependent_skill": "單課任務分析、成功條件與目標對齊教案",
+          "impact_if_missing": "鷹架、即時調適與微試教缺乏清晰單課骨架",
+          "verification_method": "50分鐘對齊教案檢核表",
+          "equivalent_artifact": "1份含成功條件與出口檢核之實際教案"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-18-01",
+        "OEW-12-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-18-01",
+        "OEW-12-01"
+      ],
+      "recommended_en_ids": [
+        "OEW-09-02"
+      ],
+      "recommended_zh_ids": [
+        "OEW-09-02",
+        "OEW-C07-02"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "具3年以上在職教學並通過18-01低推論真實課堂觀課審查者可申請免修微試教"
+      },
+      "next_recommended_en_ids": [
+        "OEW-18-03"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-18-03"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-18-03",
+      "display_code": "18.3",
+      "discipline_id": "18",
+      "track_layer": "共同核心",
+      "required_common": [
+        {
+          "prereq_id": "OEW-18-01",
+          "prereq_title_zh": "低推論結構化觀課議課與課室錄影／非錄影覺察工作坊",
+          "dependent_skill": "低推論結構化觀課與非錄影證據紀錄",
+          "impact_if_missing": "微試教與真實實習淪為主觀印象式自我感覺良好",
+          "verification_method": "15分鐘低推論課室紀錄表",
+          "equivalent_artifact": "不可自動抵免（須通過低推論紀錄校準）"
+        },
+        {
+          "prereq_id": "OEW-12-01",
+          "prereq_title_zh": "任務分析、單課尺度與目標對齊教案設計",
+          "dependent_skill": "單課任務分析、成功條件與目標對齊教案",
+          "impact_if_missing": "鷹架、即時調適與微試教缺乏清晰單課骨架",
+          "verification_method": "50分鐘對齊教案檢核表",
+          "equivalent_artifact": "1份含成功條件與出口檢核之實際教案"
+        },
+        {
+          "prereq_id": "OEW-14-01",
+          "prereq_title_zh": "形成性評量循環、有效回饋與課堂證據工具（雙軌共用底盤）",
+          "dependent_skill": "形成性評量循環、即時證據工具與可行動回饋",
+          "impact_if_missing": "語言測驗、課中調適與實習缺乏課堂證據閉環",
+          "verification_method": "離堂券設計＋回饋修訂前後樣本",
+          "equivalent_artifact": "既有形成性診斷工具與學生修正作品"
+        },
+        {
+          "prereq_id": "OEW-16-01",
+          "prereq_title_zh": "實體班級常規、分組公平參與與心理安全營造（雙軌共用）",
+          "dependent_skill": "實體班級常規、公平參與與心理安全營造",
+          "impact_if_missing": "差異化分組、衝突處理與真實實習易失序",
+          "verification_method": "班級常規建立與輪流參與表",
+          "equivalent_artifact": "既有班級常規設計與執行觀察紀錄"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-18-01",
+        "OEW-12-01",
+        "OEW-14-01",
+        "OEW-16-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-18-01",
+        "OEW-12-01",
+        "OEW-14-01",
+        "OEW-16-01"
+      ],
+      "recommended_en_ids": [
+        "OEW-18-02",
+        "OEW-19-01"
+      ],
+      "recommended_zh_ids": [
+        "OEW-18-02",
+        "OEW-19-01",
+        "OEW-C10-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "受督導真實課堂實習為OEW最高證據標準，嚴禁以學位、證書或年資自動抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-18-04"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-18-04",
+        "OEW-C12-03"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": "保留原 CAT-183 雙軌建議先備差異：英語軌建議 OEW-14-01/19-01；華語軌另建議對接 OEW-C10-01"
+    },
+    {
+      "course_id": "OEW-18-04",
+      "display_code": "18.4",
+      "discipline_id": "18",
+      "track_layer": "共同核心",
+      "required_common": [
+        {
+          "prereq_id": "OEW-18-03",
+          "prereq_title_zh": "受督導真實課堂教學實習、課堂小實驗與同儕教練",
+          "dependent_skill": "受督導真實課堂小實驗與兩輪介入驗證",
+          "impact_if_missing": "整合專題缺乏真實課堂前後證據鏈",
+          "verification_method": "兩輪真實課堂小實驗檔案",
+          "equivalent_artifact": "不可自動抵免（必須具備真實課堂雙輪證據）"
+        },
+        {
+          "prereq_id": "MOD-C01",
+          "prereq_title_zh": "逆向設計：從學習成果出發的教學設計（含 M0–M8 與現在完成式微課程切片）",
+          "dependent_skill": "逆向設計三階段對齊（預期成果→可接受證據→學習活動）",
+          "impact_if_missing": "教材改編、課程地圖與實習易淪為零散活動堆砌",
+          "verification_method": "Stage 1–3 單元對齊檢核表",
+          "equivalent_artifact": "既有完整逆向設計教案並通過無AI三階段快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-18-03",
+        "MOD-C01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-18-03",
+        "MOD-C01"
+      ],
+      "recommended_en_ids": [
+        "OEW-14-03",
+        "OEW-19-02"
+      ],
+      "recommended_zh_ids": [
+        "OEW-14-03",
+        "OEW-19-02",
+        "OEW-C10-02"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "全院證據導向整合專題與雙評督導答辯，嚴禁任何形式自動抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": "保留原 CAT-186 雙軌建議先備差異：英語軌建議 OEW-14-03；華語軌另建議對接 OEW-C10-02"
+    },
+    {
+      "course_id": "OEW-19-01",
+      "display_code": "19.1",
+      "discipline_id": "19",
+      "track_layer": "共同核心",
+      "required_common": [
+        {
+          "prereq_id": "OEW-20-02",
+          "prereq_title_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "dependent_skill": "線上錄影同意、學生去識別化、AI個資與著作權§46避險",
+          "impact_if_missing": "錄影觀課、上傳作業或改編教材恐違反個資法與著作權法",
+          "verification_method": "通過去識別化與§46避險實作檢核",
+          "equivalent_artifact": "不可抵免（全院台灣法規合規硬閘門）"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-20-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-20-02"
+      ],
+      "recommended_en_ids": [
+        "OEW-03-03"
+      ],
+      "recommended_zh_ids": [
+        "OEW-03-03"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "研究所研究方法學分＋2篇實證論文方法判讀快測可抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-18-03",
+        "OEW-19-02",
+        "OEW-19-03",
+        "OEW-19-04"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-18-03",
+        "OEW-19-02",
+        "OEW-19-03",
+        "OEW-19-04"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-19-02",
+      "display_code": "19.2",
+      "discipline_id": "19",
+      "track_layer": "共同核心",
+      "required_common": [
+        {
+          "prereq_id": "OEW-19-01",
+          "prereq_title_zh": "教學研究提問、文獻查核與實證可信度判讀",
+          "dependent_skill": "研究提問、文獻查核與實證可信度判讀",
+          "impact_if_missing": "行動研究或進階方法易誤用無效證據或混淆相關因果",
+          "verification_method": "2篇研究方法品質判讀表",
+          "equivalent_artifact": "碩士以上研究方法學分＋文獻判讀快測"
+        },
+        {
+          "prereq_id": "OEW-20-01",
+          "prereq_title_zh": "兒少保護、性平三法分流與三場域安全通報須知（全院安全硬閘門）",
+          "dependent_skill": "兒少保護、性平三法分流與通報紅線",
+          "impact_if_missing": "進班實習、觀課或線上互動恐觸法並危及學生安全",
+          "verification_method": "完成三場域危機分流測驗（100%通過）",
+          "equivalent_artifact": "不可抵免（全院台灣法規安全硬閘門）"
+        },
+        {
+          "prereq_id": "OEW-20-02",
+          "prereq_title_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "dependent_skill": "線上錄影同意、學生去識別化、AI個資與著作權§46避險",
+          "impact_if_missing": "錄影觀課、上傳作業或改編教材恐違反個資法與著作權法",
+          "verification_method": "通過去識別化與§46避險實作檢核",
+          "equivalent_artifact": "不可抵免（全院台灣法規合規硬閘門）"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-19-01",
+        "OEW-20-01",
+        "OEW-20-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-19-01",
+        "OEW-20-01",
+        "OEW-20-02"
+      ],
+      "recommended_en_ids": [
+        "OEW-14-01",
+        "OEW-18-01"
+      ],
+      "recommended_zh_ids": [
+        "OEW-14-01",
+        "OEW-18-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交完整具研究倫理頁之小樣本課室行動研究報告可抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-18-04"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-18-04"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-19-03",
+      "display_code": "19.3",
+      "discipline_id": "19",
+      "track_layer": "共同核心",
+      "required_common": [
+        {
+          "prereq_id": "OEW-19-01",
+          "prereq_title_zh": "教學研究提問、文獻查核與實證可信度判讀",
+          "dependent_skill": "研究提問、文獻查核與實證可信度判讀",
+          "impact_if_missing": "行動研究或進階方法易誤用無效證據或混淆相關因果",
+          "verification_method": "2篇研究方法品質判讀表",
+          "equivalent_artifact": "碩士以上研究方法學分＋文獻判讀快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-19-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-19-01"
+      ],
+      "recommended_en_ids": [
+        "OEW-14-03"
+      ],
+      "recommended_zh_ids": [
+        "OEW-14-03"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "教育統計／量化研究方法學分＋準實驗數據分析作品可抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-19-04",
+      "display_code": "19.4",
+      "discipline_id": "19",
+      "track_layer": "共同核心",
+      "required_common": [
+        {
+          "prereq_id": "OEW-19-01",
+          "prereq_title_zh": "教學研究提問、文獻查核與實證可信度判讀",
+          "dependent_skill": "研究提問、文獻查核與實證可信度判讀",
+          "impact_if_missing": "行動研究或進階方法易誤用無效證據或混淆相關因果",
+          "verification_method": "2篇研究方法品質判讀表",
+          "equivalent_artifact": "碩士以上研究方法學分＋文獻判讀快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-19-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-19-01"
+      ],
+      "recommended_en_ids": [
+        "OEW-18-01",
+        "OEW-09-04"
+      ],
+      "recommended_zh_ids": [
+        "OEW-18-01",
+        "OEW-C07-03"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "質性研究／混合方法學分＋課室話語雙人編碼報告可抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-20-01",
+      "display_code": "20.1",
+      "discipline_id": "20",
+      "track_layer": "共同核心",
+      "required_common": [],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [],
+      "required_zh_full_ids": [],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "全院台灣兒少與性平三法安全硬閘門，不可抵免（須年度複核最新施行法規）"
+      },
+      "next_recommended_en_ids": [
+        "OEW-04-01",
+        "OEW-16-02",
+        "OEW-17-02",
+        "OEW-18-01",
+        "OEW-19-02",
+        "OEW-20-03",
+        "OEW-21-01",
+        "OEW-C06-05",
+        "OEW-C12-03"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-04-01",
+        "OEW-16-02",
+        "OEW-17-02",
+        "OEW-18-01",
+        "OEW-19-02",
+        "OEW-20-03",
+        "OEW-21-01",
+        "OEW-C06-05",
+        "OEW-C12-03"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-20-02",
+      "display_code": "20.2",
+      "discipline_id": "20",
+      "track_layer": "共同核心",
+      "required_common": [],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [],
+      "required_zh_full_ids": [],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "全院台灣個資法、AI隱私與著作權§46合規硬閘門，不可抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-04-02",
+        "OEW-13-01",
+        "OEW-13-03",
+        "OEW-15-01",
+        "OEW-15-03",
+        "OEW-18-01",
+        "OEW-19-01",
+        "OEW-19-02",
+        "OEW-C06-05",
+        "OEW-C09-01",
+        "OEW-C09-02",
+        "OEW-C11-02",
+        "OEW-C12-03"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-04-02",
+        "OEW-13-01",
+        "OEW-13-03",
+        "OEW-15-01",
+        "OEW-15-03",
+        "OEW-18-01",
+        "OEW-19-01",
+        "OEW-19-02",
+        "OEW-C06-05",
+        "OEW-C09-01",
+        "OEW-C09-02",
+        "OEW-C11-02",
+        "OEW-C12-03"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-20-03",
+      "display_code": "20.3",
+      "discipline_id": "20",
+      "track_layer": "共同核心",
+      "required_common": [],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [],
+      "required_zh_full_ids": [],
+      "recommended_en_ids": [
+        "OEW-20-01"
+      ],
+      "recommended_zh_ids": [
+        "OEW-20-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "2.5小時台灣補教契約與勞動界線微學習，建議直接完成（禁單獨宣稱行為遷移）"
+      },
+      "next_recommended_en_ids": [
+        "OEW-21-02"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-21-02"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-21-01",
+      "display_code": "21.1",
+      "discipline_id": "21",
+      "track_layer": "共同核心",
+      "required_common": [
+        {
+          "prereq_id": "OEW-20-01",
+          "prereq_title_zh": "兒少保護、性平三法分流與三場域安全通報須知（全院安全硬閘門）",
+          "dependent_skill": "兒少保護、性平三法分流與通報紅線",
+          "impact_if_missing": "進班實習、觀課或線上互動恐觸法並危及學生安全",
+          "verification_method": "完成三場域危機分流測驗（100%通過）",
+          "equivalent_artifact": "不可抵免（全院台灣法規安全硬閘門）"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-20-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-20-01"
+      ],
+      "recommended_en_ids": [
+        "OEW-14-03",
+        "OEW-04-01"
+      ],
+      "recommended_zh_ids": [
+        "OEW-14-03",
+        "OEW-C10-02",
+        "OEW-04-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交證據導向親師會談紀錄與衝突界線腳本可申請抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-21-03"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-21-03"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": "保留原 CAT-211 雙軌建議先備差異：英語軌建議 OEW-14-03；華語軌另建議對接 OEW-C10-02"
+    },
+    {
+      "course_id": "OEW-21-02",
+      "display_code": "21.2",
+      "discipline_id": "21",
+      "track_layer": "共同核心",
+      "required_common": [
+        {
+          "prereq_id": "OEW-01-02",
+          "prereq_title_zh": "台灣補教與線上市場的場域比較、機會補償與利害關係人診斷",
+          "dependent_skill": "台灣補教與線上市場的場域比較、機會補償與利害關係人診斷",
+          "impact_if_missing": "缺乏必要先備核心能力將影響本課任務完成度",
+          "verification_method": "完成先備課核心產出檢核",
+          "equivalent_artifact": "提交等效教學作品並通過快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-01-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-01-02"
+      ],
+      "recommended_en_ids": [
+        "OEW-20-03"
+      ],
+      "recommended_zh_ids": [
+        "OEW-20-03"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交3年個人永續職涯藍圖與同儕社群運作紀錄可申請抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-21-03",
+      "display_code": "21.3",
+      "discipline_id": "21",
+      "track_layer": "共同核心",
+      "required_common": [],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [],
+      "required_zh_full_ids": [],
+      "recommended_en_ids": [
+        "OEW-14-01",
+        "OEW-21-01"
+      ],
+      "recommended_zh_ids": [
+        "OEW-14-01",
+        "OEW-21-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "4小時情緒勞動與耗竭預防實作工作坊，建議直接參與自我保護"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": "原 CAT-213 雙軌差異（EN 14.4 vs ZH C10.5）於 R08 統一收斂至共同評量底盤 OEW-14-01"
+    },
+    {
+      "course_id": "OEW-C01-01",
+      "display_code": "C01.1",
+      "discipline_id": "C01",
+      "track_layer": "華語獨立",
+      "required_common": [],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [],
+      "required_zh_full_ids": [],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "中文／華語教學本科或通過漢語基礎快篩（≥85%）即可抵免（微學習禁宣稱遷移）"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [
+        "OEW-C01-02"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C01-02",
+      "display_code": "C01.2",
+      "discipline_id": "C01",
+      "track_layer": "華語獨立",
+      "required_common": [],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [],
+      "required_zh_full_ids": [],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-C01-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "大學現代漢語語言學學分證明＋音韻／構詞／話題句法診斷快測可抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-C01-03",
+        "OEW-C01-04",
+        "OEW-C02-01",
+        "OEW-C03-01",
+        "OEW-C04-01",
+        "OEW-C05-01",
+        "OEW-C08-01"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-06-01",
+        "OEW-C01-03",
+        "OEW-C01-04",
+        "OEW-C02-01",
+        "OEW-C03-01",
+        "OEW-C04-01",
+        "OEW-C05-01",
+        "OEW-C08-01"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C01-03",
+      "display_code": "C01.3",
+      "discipline_id": "C01",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C01-02",
+          "prereq_title_zh": "現代漢語語言學系統基礎：音韻、語素詞界、話題句法與語篇",
+          "dependent_skill": "現代漢語語言學系統分析（音韻、構詞、話題句法、語篇）",
+          "impact_if_missing": "跨語言對比與教學語法易流於直覺猜測",
+          "verification_method": "漢語結構系統分析報告",
+          "equivalent_artifact": "大學現代漢語語言學學分證明＋語法語音診斷快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C01-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C01-02"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交COCT/CEC語料檢索實作與教學例句改寫包可抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [
+        "OEW-C01-04",
+        "OEW-C05-02"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C01-04",
+      "display_code": "C01.4",
+      "discipline_id": "C01",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C01-02",
+          "prereq_title_zh": "現代漢語語言學系統基礎：音韻、語素詞界、話題句法與語篇",
+          "dependent_skill": "現代漢語語言學系統分析（音韻、構詞、話題句法、語篇）",
+          "impact_if_missing": "跨語言對比與教學語法易流於直覺猜測",
+          "verification_method": "漢語結構系統分析報告",
+          "equivalent_artifact": "大學現代漢語語言學學分證明＋語法語音診斷快測"
+        },
+        {
+          "prereq_id": "OEW-06-01",
+          "prereq_title_zh": "中介語發展、跨語言影響與偏誤診斷（英華共用）",
+          "dependent_skill": "中介語發展、跨語言影響（CLI）與偏誤系統診斷",
+          "impact_if_missing": "誤把發展性過渡偏誤當作粗心或單純母語直譯",
+          "verification_method": "學習者真實語料偏誤分類單",
+          "equivalent_artifact": "SLA學分證明＋語料診斷快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C01-02",
+        "OEW-06-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C01-02",
+        "OEW-06-01"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-C01-03"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交2組跨母語偏誤診斷報告（附反國籍刻板檢核）可申請抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [
+        "OEW-C02-03",
+        "OEW-C04-02"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C02-01",
+      "display_code": "C02.1",
+      "discipline_id": "C02",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C01-02",
+          "prereq_title_zh": "現代漢語語言學系統基礎：音韻、語素詞界、話題句法與語篇",
+          "dependent_skill": "現代漢語語言學系統分析（音韻、構詞、話題句法、語篇）",
+          "impact_if_missing": "跨語言對比與教學語法易流於直覺猜測",
+          "verification_method": "漢語結構系統分析報告",
+          "equivalent_artifact": "大學現代漢語語言學學分證明＋語法語音診斷快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C01-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C01-02"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "通過注音／漢語拼音雙軌互轉與台灣語音特徵快測可抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-C02-02",
+        "OEW-C03-03",
+        "OEW-C06-01",
+        "OEW-C07-01"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-C02-02",
+        "OEW-C03-03",
+        "OEW-C06-01",
+        "OEW-C07-01"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C02-02",
+      "display_code": "C02.2",
+      "discipline_id": "C02",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C02-01",
+          "prereq_title_zh": "注音與漢語拼音雙軌轉換及台灣華語語音特徵",
+          "dependent_skill": "注音與漢語拼音雙軌轉換及台灣華語語音特徵",
+          "impact_if_missing": "正音與口語示範易混淆兩岸語音或無法切換標音系統",
+          "verification_method": "雙軌標音轉換實作檢核",
+          "equivalent_artifact": "通過注音／拼音互轉與台灣語音標註快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C02-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C02-01"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "聲韻調與變調正音演練工作坊須經語音聽辨與示範督導校準，不開放純書面抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-C02-03",
+        "OEW-C06-02"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-C02-03",
+        "OEW-C06-02"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C02-03",
+      "display_code": "C02.3",
+      "discipline_id": "C02",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C02-02",
+          "prereq_title_zh": "聲韻調、變調、輕聲與語流正音演練工作坊",
+          "dependent_skill": "聲韻調、變調與語流正音實作能力",
+          "impact_if_missing": "句調優先序診斷缺乏音段與變調基礎",
+          "verification_method": "3分鐘正音示範與錯誤診斷音檔",
+          "equivalent_artifact": "具華語正音授課實務並通過語音聽辨診斷測驗"
+        },
+        {
+          "prereq_id": "OEW-06-01",
+          "prereq_title_zh": "中介語發展、跨語言影響與偏誤診斷（英華共用）",
+          "dependent_skill": "中介語發展、跨語言影響（CLI）與偏誤系統診斷",
+          "impact_if_missing": "誤把發展性過渡偏誤當作粗心或單純母語直譯",
+          "verification_method": "學習者真實語料偏誤分類單",
+          "equivalent_artifact": "SLA學分證明＋語料診斷快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C02-02",
+        "OEW-06-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C02-02",
+        "OEW-06-01"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-C01-04"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交學習者語音可理解度診斷與優先序介入前後音檔可申請抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C03-01",
+      "display_code": "C03.1",
+      "discipline_id": "C03",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C01-02",
+          "prereq_title_zh": "現代漢語語言學系統基礎：音韻、語素詞界、話題句法與語篇",
+          "dependent_skill": "現代漢語語言學系統分析（音韻、構詞、話題句法、語篇）",
+          "impact_if_missing": "跨語言對比與教學語法易流於直覺猜測",
+          "verification_method": "漢語結構系統分析報告",
+          "equivalent_artifact": "大學現代漢語語言學學分證明＋語法語音診斷快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C01-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C01-02"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-03-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "漢字學分＋20字繁體部件與形聲字教學分析單可抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-C03-02",
+        "OEW-C03-03",
+        "OEW-C06-03"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-C03-02",
+        "OEW-C03-03",
+        "OEW-C06-03"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C03-02",
+      "display_code": "C03.2",
+      "discipline_id": "C03",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C03-01",
+          "prereq_title_zh": "繁體漢字構形、部件意識、形聲字與形音義辨識教學",
+          "dependent_skill": "繁體漢字部件意識與形聲字認知結構",
+          "impact_if_missing": "識寫分流、輸入法與無空格閱讀缺乏漢字底層理解",
+          "verification_method": "20字部件拆解與形聲歸類卡",
+          "equivalent_artifact": "漢字學背景＋部件教學分析快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C03-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C03-01"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-03-02"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交認讀優先與識寫分流單元學習單＋正簡對照實作可抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [
+        "OEW-C03-03",
+        "OEW-C12-01"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C03-03",
+      "display_code": "C03.3",
+      "discipline_id": "C03",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C03-01",
+          "prereq_title_zh": "繁體漢字構形、部件意識、形聲字與形音義辨識教學",
+          "dependent_skill": "繁體漢字部件意識與形聲字認知結構",
+          "impact_if_missing": "識寫分流、輸入法與無空格閱讀缺乏漢字底層理解",
+          "verification_method": "20字部件拆解與形聲歸類卡",
+          "equivalent_artifact": "漢字學背景＋部件教學分析快測"
+        },
+        {
+          "prereq_id": "OEW-C02-01",
+          "prereq_title_zh": "注音與漢語拼音雙軌轉換及台灣華語語音特徵",
+          "dependent_skill": "注音與漢語拼音雙軌轉換及台灣華語語音特徵",
+          "impact_if_missing": "正音與口語示範易混淆兩岸語音或無法切換標音系統",
+          "verification_method": "雙軌標音轉換實作檢核",
+          "equivalent_artifact": "通過注音／拼音互轉與台灣語音標註快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C03-01",
+        "OEW-C02-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C03-01",
+        "OEW-C02-01"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-C03-02"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "注音／拼音輸入法與數位錯字診斷實作工作坊，建議直接演練"
+      },
+      "next_recommended_en_ids": [
+        "OEW-C11-01"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-C11-01"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C04-01",
+      "display_code": "C04.1",
+      "discipline_id": "C04",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C01-02",
+          "prereq_title_zh": "現代漢語語言學系統基礎：音韻、語素詞界、話題句法與語篇",
+          "dependent_skill": "現代漢語語言學系統分析（音韻、構詞、話題句法、語篇）",
+          "impact_if_missing": "跨語言對比與教學語法易流於直覺猜測",
+          "verification_method": "漢語結構系統分析報告",
+          "equivalent_artifact": "大學現代漢語語言學學分證明＋語法語音診斷快測"
+        },
+        {
+          "prereq_id": "OEW-06-01",
+          "prereq_title_zh": "中介語發展、跨語言影響與偏誤診斷（英華共用）",
+          "dependent_skill": "中介語發展、跨語言影響（CLI）與偏誤系統診斷",
+          "impact_if_missing": "誤把發展性過渡偏誤當作粗心或單純母語直譯",
+          "verification_method": "學習者真實語料偏誤分類單",
+          "equivalent_artifact": "SLA學分證明＋語料診斷快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C01-02",
+        "OEW-06-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C01-02",
+        "OEW-06-01"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-07-02"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "華語教學語法學分＋把／被／補語三維教學設計單可抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-C04-02",
+        "OEW-C04-03",
+        "OEW-C06-02",
+        "OEW-C06-04"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-C04-02",
+        "OEW-C04-03",
+        "OEW-C06-02",
+        "OEW-C06-04"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C04-02",
+      "display_code": "C04.2",
+      "discipline_id": "C04",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C04-01",
+          "prereq_title_zh": "華語教學語法三維轉化、核心句式（把／被／補語）與 TBCL 分級排序",
+          "dependent_skill": "華語教學語法三維轉化與 TBCL 分級排序",
+          "impact_if_missing": "偏誤分析與技能教學缺乏教學語法系統架構",
+          "verification_method": "把／被／補語三維教學設計單",
+          "equivalent_artifact": "華語教學語法學分＋核心句式轉化快測"
+        },
+        {
+          "prereq_id": "OEW-06-03",
+          "prereq_title_zh": "技能程序化與「會選文法卻不會寫」四階診斷實務（英華共用）",
+          "dependent_skill": "技能程序化與「會選不會寫」四階診斷",
+          "impact_if_missing": "應試刷題與真實語言產出持續斷裂",
+          "verification_method": "四階診斷與練習重設單",
+          "equivalent_artifact": "真實學生選擇題與自由產出對照分析"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C04-01",
+        "OEW-06-03"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C04-01",
+        "OEW-06-03"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-C01-04"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交真實華語學習者『了』字句偏誤分析與二次再教證據可抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [
+        "OEW-C04-03"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C04-03",
+      "display_code": "C04.3",
+      "discipline_id": "C04",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C04-01",
+          "prereq_title_zh": "華語教學語法三維轉化、核心句式（把／被／補語）與 TBCL 分級排序",
+          "dependent_skill": "華語教學語法三維轉化與 TBCL 分級排序",
+          "impact_if_missing": "偏誤分析與技能教學缺乏教學語法系統架構",
+          "verification_method": "把／被／補語三維教學設計單",
+          "equivalent_artifact": "華語教學語法學分＋核心句式轉化快測"
+        },
+        {
+          "prereq_id": "OEW-06-02",
+          "prereq_title_zh": "輸入、互動、推動產出與矯正回饋設計（英華共用）",
+          "dependent_skill": "輸入、互動、推動產出與矯正回饋設計",
+          "impact_if_missing": "課堂互動缺乏有效協商與即時修補機制",
+          "verification_method": "矯正回饋類型對照與選用卡",
+          "equivalent_artifact": "SLA實務背景＋課室回饋紀錄"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C04-01",
+        "OEW-06-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C04-01",
+        "OEW-06-02"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-C04-02"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "互動式矯正回饋與即時語法再教工作坊須實際同儕演練校準，不開放免修"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C05-01",
+      "display_code": "C05.1",
+      "discipline_id": "C05",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C01-02",
+          "prereq_title_zh": "現代漢語語言學系統基礎：音韻、語素詞界、話題句法與語篇",
+          "dependent_skill": "現代漢語語言學系統分析（音韻、構詞、話題句法、語篇）",
+          "impact_if_missing": "跨語言對比與教學語法易流於直覺猜測",
+          "verification_method": "漢語結構系統分析報告",
+          "equivalent_artifact": "大學現代漢語語言學學分證明＋語法語音診斷快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C01-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C01-02"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "TBCL 2026修訂版（13,290詞）於2026-11-30發布，不可用舊8,000詞經驗抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-C05-02",
+        "OEW-C05-03",
+        "OEW-C06-03",
+        "OEW-C07-01",
+        "OEW-C09-01",
+        "OEW-C10-01"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-C05-02",
+        "OEW-C05-03",
+        "OEW-C06-01",
+        "OEW-C06-02",
+        "OEW-C06-03",
+        "OEW-C07-01",
+        "OEW-C09-01",
+        "OEW-C10-01",
+        "OEW-C11-02"
+      ],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C05-02",
+      "display_code": "C05.2",
+      "discipline_id": "C05",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C05-01",
+          "prereq_title_zh": "TBCL 2026 修訂版（13,290 詞）實務與分級控詞",
+          "dependent_skill": "TBCL 2026 修訂版（13,290詞）查檢與分級控詞",
+          "impact_if_missing": "教材改編、口語控詞與測驗判讀停留在過時舊標準",
+          "verification_method": "TBCL 2026 文本超綱詞診斷表",
+          "equivalent_artifact": "完成2026修訂版（13,290詞）實作查核（不可用2020舊版抵免）"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C05-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C05-01"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-C01-03"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交近義詞、量詞與離合詞教學對比卡及語料檢核可抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [
+        "OEW-C05-03",
+        "OEW-C06-04"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C05-03",
+      "display_code": "C05.3",
+      "discipline_id": "C05",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C05-01",
+          "prereq_title_zh": "TBCL 2026 修訂版（13,290 詞）實務與分級控詞",
+          "dependent_skill": "TBCL 2026 修訂版（13,290詞）查檢與分級控詞",
+          "impact_if_missing": "教材改編、口語控詞與測驗判讀停留在過時舊標準",
+          "verification_method": "TBCL 2026 文本超綱詞診斷表",
+          "equivalent_artifact": "完成2026修訂版（13,290詞）實作查核（不可用2020舊版抵免）"
+        },
+        {
+          "prereq_id": "OEW-03-02",
+          "prereq_title_zh": "提取練習、間隔與交錯的實證邊界與語言課堂防誤用",
+          "dependent_skill": "提取練習、間隔與交錯之實證邊界",
+          "impact_if_missing": "詞彙或技能練習流於集中填鴨而無延遲保留",
+          "verification_method": "2週延遲複習排程設計卡",
+          "equivalent_artifact": "既有課程複習規劃表＋邊界判讀快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C05-01",
+        "OEW-03-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C05-01",
+        "OEW-03-02"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-C05-02"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交詞彙間隔提取與2週後遷移產出追蹤樣本可抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C06-01",
+      "display_code": "C06.1",
+      "discipline_id": "C06",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C02-01",
+          "prereq_title_zh": "注音與漢語拼音雙軌轉換及台灣華語語音特徵",
+          "dependent_skill": "注音與漢語拼音雙軌轉換及台灣華語語音特徵",
+          "impact_if_missing": "正音與口語示範易混淆兩岸語音或無法切換標音系統",
+          "verification_method": "雙軌標音轉換實作檢核",
+          "equivalent_artifact": "通過注音／拼音互轉與台灣語音標註快測"
+        },
+        {
+          "prereq_id": "OEW-06-02",
+          "prereq_title_zh": "輸入、互動、推動產出與矯正回饋設計（英華共用）",
+          "dependent_skill": "輸入、互動、推動產出與矯正回饋設計",
+          "impact_if_missing": "課堂互動缺乏有效協商與即時修補機制",
+          "verification_method": "矯正回饋類型對照與選用卡",
+          "equivalent_artifact": "SLA實務背景＋課室回饋紀錄"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C02-01",
+        "OEW-06-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C02-01",
+        "OEW-06-02"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-C05-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交台灣日常語流拆解教案與聽說分離診斷紀錄可抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-C06-05"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-C06-05"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C06-02",
+      "display_code": "C06.2",
+      "discipline_id": "C06",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C02-02",
+          "prereq_title_zh": "聲韻調、變調、輕聲與語流正音演練工作坊",
+          "dependent_skill": "聲韻調、變調與語流正音實作能力",
+          "impact_if_missing": "句調優先序診斷缺乏音段與變調基礎",
+          "verification_method": "3分鐘正音示範與錯誤診斷音檔",
+          "equivalent_artifact": "具華語正音授課實務並通過語音聽辨診斷測驗"
+        },
+        {
+          "prereq_id": "OEW-C04-01",
+          "prereq_title_zh": "華語教學語法三維轉化、核心句式（把／被／補語）與 TBCL 分級排序",
+          "dependent_skill": "華語教學語法三維轉化與 TBCL 分級排序",
+          "impact_if_missing": "偏誤分析與技能教學缺乏教學語法系統架構",
+          "verification_method": "把／被／補語三維教學設計單",
+          "equivalent_artifact": "華語教學語法學分＋核心句式轉化快測"
+        },
+        {
+          "prereq_id": "OEW-07-01",
+          "prereq_title_zh": "溝通式（CLT）與任務型語言教學（TBLT）選用與設計",
+          "dependent_skill": "CLT／TBLT 任務型溝通設計原則",
+          "impact_if_missing": "技能教學與單元設計缺乏真實溝通目的",
+          "verification_method": "任務型流程檢核表",
+          "equivalent_artifact": "1份已實施之TBLT教案＋任務反思"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C02-02",
+        "OEW-C04-01",
+        "OEW-07-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C02-02",
+        "OEW-C04-01",
+        "OEW-07-01"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-C05-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "華語獨立口說教學完整課含微試教與互動回饋校準，建議直接修習"
+      },
+      "next_recommended_en_ids": [
+        "OEW-C06-05"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-C06-05",
+        "OEW-C11-03"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C06-03",
+      "display_code": "C06.3",
+      "discipline_id": "C06",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C03-01",
+          "prereq_title_zh": "繁體漢字構形、部件意識、形聲字與形音義辨識教學",
+          "dependent_skill": "繁體漢字部件意識與形聲字認知結構",
+          "impact_if_missing": "識寫分流、輸入法與無空格閱讀缺乏漢字底層理解",
+          "verification_method": "20字部件拆解與形聲歸類卡",
+          "equivalent_artifact": "漢字學背景＋部件教學分析快測"
+        },
+        {
+          "prereq_id": "OEW-C05-01",
+          "prereq_title_zh": "TBCL 2026 修訂版（13,290 詞）實務與分級控詞",
+          "dependent_skill": "TBCL 2026 修訂版（13,290詞）查檢與分級控詞",
+          "impact_if_missing": "教材改編、口語控詞與測驗判讀停留在過時舊標準",
+          "verification_method": "TBCL 2026 文本超綱詞診斷表",
+          "equivalent_artifact": "完成2026修訂版（13,290詞）實作查核（不可用2020舊版抵免）"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C03-01",
+        "OEW-C05-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C03-01",
+        "OEW-C05-01"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-03-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交無空格華語閱讀斷詞策略教案與學生閱讀理解證據可抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-C06-04",
+        "OEW-C06-05"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-C06-04",
+        "OEW-C06-05"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C06-04",
+      "display_code": "C06.4",
+      "discipline_id": "C06",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C04-01",
+          "prereq_title_zh": "華語教學語法三維轉化、核心句式（把／被／補語）與 TBCL 分級排序",
+          "dependent_skill": "華語教學語法三維轉化與 TBCL 分級排序",
+          "impact_if_missing": "偏誤分析與技能教學缺乏教學語法系統架構",
+          "verification_method": "把／被／補語三維教學設計單",
+          "equivalent_artifact": "華語教學語法學分＋核心句式轉化快測"
+        },
+        {
+          "prereq_id": "OEW-C06-03",
+          "prereq_title_zh": "華語無空格閱讀斷詞與篇章策略教學",
+          "dependent_skill": "華語無空格閱讀斷詞與篇章策略",
+          "impact_if_missing": "寫作與整合專題缺乏華語斷詞閱讀銜接",
+          "verification_method": "無空格文本斷詞策略教案",
+          "equivalent_artifact": "既有華語閱讀斷詞教學紀錄"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C04-01",
+        "OEW-C06-03"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C04-01",
+        "OEW-C06-03"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-C05-02"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交口書面語體轉換與寫作兩輪回饋修改檔可抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [
+        "OEW-C06-05"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C06-05",
+      "display_code": "C06.5",
+      "discipline_id": "C06",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C06-01",
+          "prereq_title_zh": "華語聽力解碼、台灣日常語流與聽說困難分離診斷",
+          "dependent_skill": "華語聽力語流解碼與聽說分離診斷",
+          "impact_if_missing": "整合專題易把聽不懂誤判為詞彙或口說問題",
+          "verification_method": "聽力語流弱讀拆解教學單",
+          "equivalent_artifact": "既有華語聽力教學診斷紀錄"
+        },
+        {
+          "prereq_id": "OEW-C06-02",
+          "prereq_title_zh": "華語口說教學：流利度、互動修補、口語鷹架與回饋（強制補正恢復獨立課）",
+          "dependent_skill": "華語口說流利度、互動修補與口語鷹架教學",
+          "impact_if_missing": "整合專題與AI對話後無工具檢核缺乏口說教學骨架",
+          "verification_method": "3步驟口說互動鷹架任務單",
+          "equivalent_artifact": "既有華語口說互動課堂紀錄"
+        },
+        {
+          "prereq_id": "OEW-C06-03",
+          "prereq_title_zh": "華語無空格閱讀斷詞與篇章策略教學",
+          "dependent_skill": "華語無空格閱讀斷詞與篇章策略",
+          "impact_if_missing": "寫作與整合專題缺乏華語斷詞閱讀銜接",
+          "verification_method": "無空格文本斷詞策略教案",
+          "equivalent_artifact": "既有華語閱讀斷詞教學紀錄"
+        },
+        {
+          "prereq_id": "OEW-20-01",
+          "prereq_title_zh": "兒少保護、性平三法分流與三場域安全通報須知（全院安全硬閘門）",
+          "dependent_skill": "兒少保護、性平三法分流與通報紅線",
+          "impact_if_missing": "進班實習、觀課或線上互動恐觸法並危及學生安全",
+          "verification_method": "完成三場域危機分流測驗（100%通過）",
+          "equivalent_artifact": "不可抵免（全院台灣法規安全硬閘門）"
+        },
+        {
+          "prereq_id": "OEW-20-02",
+          "prereq_title_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "dependent_skill": "線上錄影同意、學生去識別化、AI個資與著作權§46避險",
+          "impact_if_missing": "錄影觀課、上傳作業或改編教材恐違反個資法與著作權法",
+          "verification_method": "通過去識別化與§46避險實作檢核",
+          "equivalent_artifact": "不可抵免（全院台灣法規合規硬閘門）"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C06-01",
+        "OEW-C06-02",
+        "OEW-C06-03",
+        "OEW-20-01",
+        "OEW-20-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C06-01",
+        "OEW-C06-02",
+        "OEW-C06-03",
+        "OEW-20-01",
+        "OEW-20-02"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-C06-04",
+        "OEW-18-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "華語四技能整合實證專題須經真實課堂驗證與督導評核，不得自動抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [
+        "OEW-C12-03"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C07-01",
+      "display_code": "C07.1",
+      "discipline_id": "C07",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C02-01",
+          "prereq_title_zh": "注音與漢語拼音雙軌轉換及台灣華語語音特徵",
+          "dependent_skill": "注音與漢語拼音雙軌轉換及台灣華語語音特徵",
+          "impact_if_missing": "正音與口語示範易混淆兩岸語音或無法切換標音系統",
+          "verification_method": "雙軌標音轉換實作檢核",
+          "equivalent_artifact": "通過注音／拼音互轉與台灣語音標註快測"
+        },
+        {
+          "prereq_id": "OEW-C05-01",
+          "prereq_title_zh": "TBCL 2026 修訂版（13,290 詞）實務與分級控詞",
+          "dependent_skill": "TBCL 2026 修訂版（13,290詞）查檢與分級控詞",
+          "impact_if_missing": "教材改編、口語控詞與測驗判讀停留在過時舊標準",
+          "verification_method": "TBCL 2026 文本超綱詞診斷表",
+          "equivalent_artifact": "完成2026修訂版（13,290詞）實作查核（不可用2020舊版抵免）"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C02-01",
+        "OEW-C05-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C02-01",
+        "OEW-C05-01"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-09-02"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "華語標準口語示範與TBCL 2026動態控詞須經音檔實作校準，不開放純學歷抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-C07-02"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-C07-02"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C07-02",
+      "display_code": "C07.2",
+      "discipline_id": "C07",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C07-01",
+          "prereq_title_zh": "華語教師標準口語示範、自然變體與 TBCL 動態控詞",
+          "dependent_skill": "華語標準口語示範與 TBCL 動態控詞",
+          "impact_if_missing": "零起點無翻譯授課與互動分析缺乏可控教師語言",
+          "verification_method": "3分鐘A1控詞口語示範錄音",
+          "equivalent_artifact": "提交3分鐘零起點控詞示範音檔通過檢核"
+        },
+        {
+          "prereq_id": "OEW-09-02",
+          "prereq_title_zh": "清晰指令與指令檢核（ICQ）微演練工作坊（雙軌通用話語底盤）",
+          "dependent_skill": "清晰指令與指令檢核（ICQ）通用課室話語",
+          "impact_if_missing": "零起點或分組任務因指令冗長混淆而卡關",
+          "verification_method": "3組ICQ指令微演練檢核",
+          "equivalent_artifact": "5分鐘真實課堂指令逐字稿檢核"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C07-01",
+        "OEW-09-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C07-01",
+        "OEW-09-02"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-09-03"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "零起點無翻譯指令演練工作坊須實地微演練校準，不開放免修"
+      },
+      "next_recommended_en_ids": [
+        "OEW-C07-03",
+        "OEW-C12-03"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-18-02",
+        "OEW-C07-03",
+        "OEW-C12-03"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C07-03",
+      "display_code": "C07.3",
+      "discipline_id": "C07",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C07-02",
+          "prereq_title_zh": "零起點指令精簡、不用翻譯釋義與即時糾錯演練工作坊",
+          "dependent_skill": "零起點指令精簡、不用翻譯釋義與即時糾錯演練工作坊",
+          "impact_if_missing": "缺乏必要先備核心能力將影響本課任務完成度",
+          "verification_method": "完成先備課核心產出檢核",
+          "equivalent_artifact": "提交等效教學作品並通過快測"
+        },
+        {
+          "prereq_id": "OEW-18-01",
+          "prereq_title_zh": "低推論結構化觀課議課與課室錄影／非錄影覺察工作坊",
+          "dependent_skill": "低推論結構化觀課與非錄影證據紀錄",
+          "impact_if_missing": "微試教與真實實習淪為主觀印象式自我感覺良好",
+          "verification_method": "15分鐘低推論課室紀錄表",
+          "equivalent_artifact": "不可自動抵免（須通過低推論紀錄校準）"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C07-02",
+        "OEW-18-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C07-02",
+        "OEW-18-01"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-09-04"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "華語課室SETT互動編碼須經雙評校準，不開放免修"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [
+        "OEW-19-04"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C08-01",
+      "display_code": "C08.1",
+      "discipline_id": "C08",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C01-02",
+          "prereq_title_zh": "現代漢語語言學系統基礎：音韻、語素詞界、話題句法與語篇",
+          "dependent_skill": "現代漢語語言學系統分析（音韻、構詞、話題句法、語篇）",
+          "impact_if_missing": "跨語言對比與教學語法易流於直覺猜測",
+          "verification_method": "漢語結構系統分析報告",
+          "equivalent_artifact": "大學現代漢語語言學學分證明＋語法語音診斷快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C01-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C01-02"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-03-04"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交台灣多語語境與日常禮貌語用教學案例可抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-C08-02"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-C08-02",
+        "OEW-C12-01"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C08-02",
+      "display_code": "C08.2",
+      "discipline_id": "C08",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C08-01",
+          "prereq_title_zh": "台灣多語語境、跨地區華語變體與日常禮貌語用教學",
+          "dependent_skill": "台灣多語語境、華語變體與日常禮貌語用",
+          "impact_if_missing": "跨文化中介與華裔課室易落入單一標準或刻板印象",
+          "verification_method": "台灣日常禮貌語用分析單",
+          "equivalent_artifact": "台灣語境跨文化案例改寫紀錄"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C08-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C08-01"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-07-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交反刻板五項審查改寫包與跨文化中介任務可抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [
+        "OEW-C09-03",
+        "OEW-C12-02"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C09-01",
+      "display_code": "C09.1",
+      "discipline_id": "C09",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-20-02",
+          "prereq_title_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "dependent_skill": "線上錄影同意、學生去識別化、AI個資與著作權§46避險",
+          "impact_if_missing": "錄影觀課、上傳作業或改編教材恐違反個資法與著作權法",
+          "verification_method": "通過去識別化與§46避險實作檢核",
+          "equivalent_artifact": "不可抵免（全院台灣法規合規硬閘門）"
+        },
+        {
+          "prereq_id": "OEW-C05-01",
+          "prereq_title_zh": "TBCL 2026 修訂版（13,290 詞）實務與分級控詞",
+          "dependent_skill": "TBCL 2026 修訂版（13,290詞）查檢與分級控詞",
+          "impact_if_missing": "教材改編、口語控詞與測驗判讀停留在過時舊標準",
+          "verification_method": "TBCL 2026 文本超綱詞診斷表",
+          "equivalent_artifact": "完成2026修訂版（13,290詞）實作查核（不可用2020舊版抵免）"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-20-02",
+        "OEW-C05-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-20-02",
+        "OEW-C05-01"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-13-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交台灣主流華語教材兩課評估與著作權紅線檢核表可抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-C09-03"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-C09-03"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C09-02",
+      "display_code": "C09.2",
+      "discipline_id": "C09",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-20-02",
+          "prereq_title_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "dependent_skill": "線上錄影同意、學生去識別化、AI個資與著作權§46避險",
+          "impact_if_missing": "錄影觀課、上傳作業或改編教材恐違反個資法與著作權法",
+          "verification_method": "通過去識別化與§46避險實作檢核",
+          "equivalent_artifact": "不可抵免（全院台灣法規合規硬閘門）"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-20-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-20-02"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "2小時台灣華語教材授權快查微學習，須搭配20-02完成（禁宣稱遷移）"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": false,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C09-03",
+      "display_code": "C09.3",
+      "discipline_id": "C09",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C09-01",
+          "prereq_title_zh": "台灣主流華語教材評估、著作權紅線與素材選用",
+          "dependent_skill": "台灣主流華語教材評估與著作權紅線",
+          "impact_if_missing": "教材改編缺乏選材基準與版權警覺",
+          "verification_method": "主流華語課本2課評估表",
+          "equivalent_artifact": "既有華語教材評估與授權檢核表"
+        },
+        {
+          "prereq_id": "MOD-C01",
+          "prereq_title_zh": "逆向設計：從學習成果出發的教學設計（含 M0–M8 與現在完成式微課程切片）",
+          "dependent_skill": "逆向設計三階段對齊（預期成果→可接受證據→學習活動）",
+          "impact_if_missing": "教材改編、課程地圖與實習易淪為零散活動堆砌",
+          "verification_method": "Stage 1–3 單元對齊檢核表",
+          "equivalent_artifact": "既有完整逆向設計教案並通過無AI三階段快測"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C09-01",
+        "MOD-C01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C09-01",
+        "MOD-C01"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-C08-02",
+        "OEW-13-02"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交TBCL 2026改編主題逆向單元與學生試作修訂紀錄可抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-C12-03"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-C12-03"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C10-01",
+      "display_code": "C10.1",
+      "discipline_id": "C10",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-14-01",
+          "prereq_title_zh": "形成性評量循環、有效回饋與課堂證據工具（雙軌共用底盤）",
+          "dependent_skill": "形成性評量循環、即時證據工具與可行動回饋",
+          "impact_if_missing": "語言測驗、課中調適與實習缺乏課堂證據閉環",
+          "verification_method": "離堂券設計＋回饋修訂前後樣本",
+          "equivalent_artifact": "既有形成性診斷工具與學生修正作品"
+        },
+        {
+          "prereq_id": "OEW-C05-01",
+          "prereq_title_zh": "TBCL 2026 修訂版（13,290 詞）實務與分級控詞",
+          "dependent_skill": "TBCL 2026 修訂版（13,290詞）查檢與分級控詞",
+          "impact_if_missing": "教材改編、口語控詞與測驗判讀停留在過時舊標準",
+          "verification_method": "TBCL 2026 文本超綱詞診斷表",
+          "equivalent_artifact": "完成2026修訂版（13,290詞）實作查核（不可用2020舊版抵免）"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-14-01",
+        "OEW-C05-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-14-01",
+        "OEW-C05-01"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-10-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "涉及TBCL 2026修訂版與2027 TOCFL 2.0官方新制，不可用舊制經驗抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-C10-02"
+      ],
+      "next_recommended_zh_ids": [
+        "MOD-C01",
+        "OEW-11-03",
+        "OEW-12-01",
+        "OEW-18-03",
+        "OEW-C10-02"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C10-02",
+      "display_code": "C10.2",
+      "discipline_id": "C10",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C10-01",
+          "prereq_title_zh": "TBCL 2026 三等七級解讀、TOCFL 2.0／CCCC 判讀與不換算紅線",
+          "dependent_skill": "TBCL 2026 三等七級、TOCFL 2.0／CCCC 判讀與不換算紅線",
+          "impact_if_missing": "分班測驗與口寫雙評易誤用過時詞表或非法分數換算",
+          "verification_method": "等級判讀與不換算合規檢核表",
+          "equivalent_artifact": "完成2026/2027新制判讀測驗（不可用舊8,000詞時代經驗抵免）"
+        },
+        {
+          "prereq_id": "OEW-14-02",
+          "prereq_title_zh": "真實表現任務與分析式評分規準設計（防範標準遵從）",
+          "dependent_skill": "真實表現任務與防標準遵從評分規準",
+          "impact_if_missing": "口寫規準容易退化為機械湊字數打勾表",
+          "verification_method": "分析式規準與匿名試評單",
+          "equivalent_artifact": "既有表現任務規準與試評紀錄"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C10-01",
+        "OEW-14-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C10-01",
+        "OEW-14-02"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-10-03"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "華語分班與口寫雙評校準工作坊須實際參與分歧校準，不開放免修"
+      },
+      "next_recommended_en_ids": [
+        "OEW-C12-03"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-11-03",
+        "OEW-18-04",
+        "OEW-21-01",
+        "OEW-C12-03"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C11-01",
+      "display_code": "C11.1",
+      "discipline_id": "C11",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C03-03",
+          "prereq_title_zh": "注音與拼音輸入法導入及漢字錯字診斷工作坊",
+          "dependent_skill": "注音／拼音輸入法導入與數位錯字診斷",
+          "impact_if_missing": "數位華語線上課堂無法有效排除同音錯字干擾",
+          "verification_method": "輸入法錯字分類診斷表",
+          "equivalent_artifact": "既有線上漢字輸入指導紀錄"
+        },
+        {
+          "prereq_id": "OEW-15-01",
+          "prereq_title_zh": "教學法優先的數位決策（PICRAT × DigCompEdu）與紙本替代評估",
+          "dependent_skill": "教學法優先數位決策（PICRAT）與紙本替代評估",
+          "impact_if_missing": "數位與AI工具淪為炫技或無效替代",
+          "verification_method": "PICRAT決策矩陣表",
+          "equivalent_artifact": "既有數位工具選用評估紀錄"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C03-03",
+        "OEW-15-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C03-03",
+        "OEW-15-01"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-15-02",
+        "OEW-16-03"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交繁體線上同步華語白板互動教案與執行紀錄可抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-C11-02",
+        "OEW-C11-03"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-C11-02",
+        "OEW-C11-03"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C11-02",
+      "display_code": "C11.2",
+      "discipline_id": "C11",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C11-01",
+          "prereq_title_zh": "繁體輸入法設定、同步白板互動與線上／混成華語課室設計",
+          "dependent_skill": "繁體輸入法設定與線上同步華語互動設計",
+          "impact_if_missing": "AI華語應用與斷網備案缺乏線上課室底層設計",
+          "verification_method": "線上華語白板互動腳本",
+          "equivalent_artifact": "既有同步華語線上教案與白板互動紀錄"
+        },
+        {
+          "prereq_id": "OEW-15-03",
+          "prereq_title_zh": "生成式 AI 教學應用、幻覺偏見查核與無 AI 遷移任務設計",
+          "dependent_skill": "生成式AI幻覺偏見查核與無AI遷移任務設計",
+          "impact_if_missing": "無法防範學生認知卸載或AI錯誤例句外流",
+          "verification_method": "AI查核紀錄＋無AI遷移任務",
+          "equivalent_artifact": "AI出錯查核案例＋無AI學生作品"
+        },
+        {
+          "prereq_id": "OEW-20-02",
+          "prereq_title_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "dependent_skill": "線上錄影同意、學生去識別化、AI個資與著作權§46避險",
+          "impact_if_missing": "錄影觀課、上傳作業或改編教材恐違反個資法與著作權法",
+          "verification_method": "通過去識別化與§46避險實作檢核",
+          "equivalent_artifact": "不可抵免（全院台灣法規合規硬閘門）"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C11-01",
+        "OEW-15-03",
+        "OEW-20-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C11-01",
+        "OEW-15-03",
+        "OEW-20-02"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-C05-01"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "GenAI華語台灣用語勘誤與兒少個資紅線具高風險，不開放免修"
+      },
+      "next_recommended_en_ids": [
+        "OEW-C11-03"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-C11-03"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C11-03",
+      "display_code": "C11.3",
+      "discipline_id": "C11",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C11-01",
+          "prereq_title_zh": "繁體輸入法設定、同步白板互動與線上／混成華語課室設計",
+          "dependent_skill": "繁體輸入法設定與線上同步華語互動設計",
+          "impact_if_missing": "AI華語應用與斷網備案缺乏線上課室底層設計",
+          "verification_method": "線上華語白板互動腳本",
+          "equivalent_artifact": "既有同步華語線上教案與白板互動紀錄"
+        },
+        {
+          "prereq_id": "OEW-C11-02",
+          "prereq_title_zh": "生成式 AI 華語例句與台灣用法查核及兒少個資紅線",
+          "dependent_skill": "GenAI 華語例句與台灣用法查核及兒少個資紅線",
+          "impact_if_missing": "無法有效查核 AI 簡體／中國大陸用語偏差與幻覺",
+          "verification_method": "AI華語例句查核修正紀錄",
+          "equivalent_artifact": "既有AI華語輸出勘誤表"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C11-01",
+        "OEW-C11-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C11-01",
+        "OEW-C11-02"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-C06-02"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "AI對話後無工具獨立口說與斷網備案實作工作坊，須實地演練不可免修"
+      },
+      "next_recommended_en_ids": [
+        "OEW-C12-03"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-C12-03"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C12-01",
+      "display_code": "C12.1",
+      "discipline_id": "C12",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-17-01",
+          "prereq_title_zh": "差異化任務設計、UDL 3.0 與「任務障礙 vs. 能力差異」診斷",
+          "dependent_skill": "UDL 3.0 差異化與『任務障礙 vs. 能力差異』診斷",
+          "impact_if_missing": "混齡與華裔教學易錯把教材門檻當學生程度不足",
+          "verification_method": "三層共享任務設計表",
+          "equivalent_artifact": "既有差異化教案與分層作答樣本"
+        },
+        {
+          "prereq_id": "OEW-17-02",
+          "prereq_title_zh": "非臨床特殊需求（SEND）覺察、合理調整與轉介邊界",
+          "dependent_skill": "非臨床特殊需求（SEND）覺察與轉介紅線",
+          "impact_if_missing": "面對學習困難學生恐越界貼診斷標籤",
+          "verification_method": "合理調整與轉介邊界情境卡",
+          "equivalent_artifact": "非臨床調整紀錄與家校溝通腳本"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-17-01",
+        "OEW-17-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-17-01",
+        "OEW-17-02"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-C08-01",
+        "OEW-C03-02"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交真實華裔／多國籍學習者六維診斷與SEND三元分流檔案可抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-C12-02"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-C12-02"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C12-02",
+      "display_code": "C12.2",
+      "discipline_id": "C12",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-C12-01",
+          "prereq_title_zh": "多國籍與華裔／非華裔六維差異診斷（含口強識弱與 SEND 三元分流）",
+          "dependent_skill": "多國籍與華裔口強識弱六維差異診斷",
+          "impact_if_missing": "混齡分層與華語整合專題易誤判華裔生需求",
+          "verification_method": "六維差異診斷報告",
+          "equivalent_artifact": "真實華裔／多國籍學習者六維診斷檔案"
+        },
+        {
+          "prereq_id": "OEW-16-01",
+          "prereq_title_zh": "實體班級常規、分組公平參與與心理安全營造（雙軌共用）",
+          "dependent_skill": "實體班級常規、公平參與與心理安全營造",
+          "impact_if_missing": "差異化分組、衝突處理與真實實習易失序",
+          "verification_method": "班級常規建立與輪流參與表",
+          "equivalent_artifact": "既有班級常規設計與執行觀察紀錄"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-C12-01",
+        "OEW-16-01"
+      ],
+      "required_zh_full_ids": [
+        "OEW-C12-01",
+        "OEW-16-01"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-16-03",
+        "OEW-C08-02"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": true,
+        "policy": "提交混齡多語華語班UDL分層教案與參與證據可申請抵免"
+      },
+      "next_recommended_en_ids": [
+        "OEW-C12-03"
+      ],
+      "next_recommended_zh_ids": [
+        "OEW-C12-03"
+      ],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    },
+    {
+      "course_id": "OEW-C12-03",
+      "display_code": "C12.3",
+      "discipline_id": "C12",
+      "track_layer": "華語獨立",
+      "required_common": [
+        {
+          "prereq_id": "OEW-20-01",
+          "prereq_title_zh": "兒少保護、性平三法分流與三場域安全通報須知（全院安全硬閘門）",
+          "dependent_skill": "兒少保護、性平三法分流與通報紅線",
+          "impact_if_missing": "進班實習、觀課或線上互動恐觸法並危及學生安全",
+          "verification_method": "完成三場域危機分流測驗（100%通過）",
+          "equivalent_artifact": "不可抵免（全院台灣法規安全硬閘門）"
+        },
+        {
+          "prereq_id": "OEW-20-02",
+          "prereq_title_zh": "線上錄影、學生資料最小化、AI 隱私與台灣著作權 §46 避險（全院合規硬閘門）",
+          "dependent_skill": "線上錄影同意、學生去識別化、AI個資與著作權§46避險",
+          "impact_if_missing": "錄影觀課、上傳作業或改編教材恐違反個資法與著作權法",
+          "verification_method": "通過去識別化與§46避險實作檢核",
+          "equivalent_artifact": "不可抵免（全院台灣法規合規硬閘門）"
+        },
+        {
+          "prereq_id": "OEW-18-01",
+          "prereq_title_zh": "低推論結構化觀課議課與課室錄影／非錄影覺察工作坊",
+          "dependent_skill": "低推論結構化觀課與非錄影證據紀錄",
+          "impact_if_missing": "微試教與真實實習淪為主觀印象式自我感覺良好",
+          "verification_method": "15分鐘低推論課室紀錄表",
+          "equivalent_artifact": "不可自動抵免（須通過低推論紀錄校準）"
+        },
+        {
+          "prereq_id": "OEW-C07-02",
+          "prereq_title_zh": "零起點指令精簡、不用翻譯釋義與即時糾錯演練工作坊",
+          "dependent_skill": "零起點指令精簡、不用翻譯釋義與即時糾錯演練工作坊",
+          "impact_if_missing": "缺乏必要先備核心能力將影響本課任務完成度",
+          "verification_method": "完成先備課核心產出檢核",
+          "equivalent_artifact": "提交等效教學作品並通過快測"
+        },
+        {
+          "prereq_id": "OEW-C09-03",
+          "prereq_title_zh": "TBCL 2026 分級改編、真實對話轉化與華語主題逆向單元設計",
+          "dependent_skill": "TBCL 2026 分級改編與華語逆向主題單元",
+          "impact_if_missing": "華語整合專題缺乏合法且分級適配之教學單元",
+          "verification_method": "TBCL 2026 改編單元包",
+          "equivalent_artifact": "既有TBCL 2026改編單元與試用紀錄"
+        },
+        {
+          "prereq_id": "OEW-C10-02",
+          "prereq_title_zh": "華語分班測驗、TOCFL 診斷與口寫雙評校準實作",
+          "dependent_skill": "華語分班測驗、TOCFL 診斷與口寫雙評校準實作",
+          "impact_if_missing": "缺乏必要先備核心能力將影響本課任務完成度",
+          "verification_method": "完成先備課核心產出檢核",
+          "equivalent_artifact": "提交等效教學作品並通過快測"
+        },
+        {
+          "prereq_id": "OEW-C11-03",
+          "prereq_title_zh": "AI 對話後無工具獨立口說與線上華語斷網備案工作坊",
+          "dependent_skill": "AI 對話後無工具獨立口說與線上華語斷網備案工作坊",
+          "impact_if_missing": "缺乏必要先備核心能力將影響本課任務完成度",
+          "verification_method": "完成先備課核心產出檢核",
+          "equivalent_artifact": "提交等效教學作品並通過快測"
+        },
+        {
+          "prereq_id": "OEW-C12-02",
+          "prereq_title_zh": "混齡與多語華語班之 UDL 分層任務、公平參與與跨文化班經",
+          "dependent_skill": "混齡多語華語班之 UDL 分層與跨文化班經",
+          "impact_if_missing": "華語整合專題在異質課室難以穩定執行介入",
+          "verification_method": "混齡共享分層教案",
+          "equivalent_artifact": "混齡華語班分層實作紀錄"
+        }
+      ],
+      "required_en_additional": [],
+      "required_zh_additional": [],
+      "required_en_full_ids": [
+        "OEW-20-01",
+        "OEW-20-02",
+        "OEW-18-01",
+        "OEW-C07-02",
+        "OEW-C09-03",
+        "OEW-C10-02",
+        "OEW-C11-03",
+        "OEW-C12-02"
+      ],
+      "required_zh_full_ids": [
+        "OEW-20-01",
+        "OEW-20-02",
+        "OEW-18-01",
+        "OEW-C07-02",
+        "OEW-C09-03",
+        "OEW-C10-02",
+        "OEW-C11-03",
+        "OEW-C12-02"
+      ],
+      "recommended_en_ids": [],
+      "recommended_zh_ids": [
+        "OEW-C06-05",
+        "OEW-18-03"
+      ],
+      "corequisite_ids": [],
+      "rpl_exemption": {
+        "eligible": false,
+        "policy": "華語實務整合專題與雙評督導答辯，嚴禁以任何學位、證書或教學年資自動抵免"
+      },
+      "next_recommended_en_ids": [],
+      "next_recommended_zh_ids": [],
+      "dual_track_diff_flag": true,
+      "dual_track_diff_note": ""
+    }
+  ]
+}
