@@ -118,3 +118,20 @@ test("search and group copy is bilingual, addresses teachers as 您, and is hone
   assert.doesNotMatch(JSON.stringify(zh.catalog), /二十一學科|一百二十六/);
   assert.doesNotMatch(JSON.stringify(en.catalog), /twenty-one disciplines|126 courses/);
 });
+
+test("academy search: plain subject words, IME-safe input, browse hides while searching", () => {
+  const page = readFileSync(new URL("../app/[locale]/academy/page.tsx", import.meta.url), "utf8");
+  // Teachers type 歷史/英文, not discipline names: synonyms must map them.
+  assert.match(page, /"HUM-01": "歷史/);
+  assert.match(page, /英文 英語 English/);
+  assert.match(page, /id="academy-browse"/);
+  const search = readFileSync(
+    new URL("../app/[locale]/academy/AcademySearch.tsx", import.meta.url),
+    "utf8",
+  );
+  assert.match(search, /onCompositionStart/);
+  assert.match(search, /onCompositionEnd/);
+  assert.match(search, /academy-browse/);
+  assert.match(search, /copy\.examples\.map/);
+  assert.ok(zh.search.examples.includes("歷史"));
+});

@@ -1,5 +1,13 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
+最後更新：2027-01-01（小卡：學院搜尋修復，分支 `fix-academy-search`，本機 commit 未推送）
+## 2027-01-01 小卡：學院搜尋「沒辦法用」修復（分支 `fix-academy-search`，基於 `acad-hist-merge`）
+
+- **查證**：Vercel production 部署 `462b8a8` 為 READY，線上學院頁有搜尋框；本機同版 headless 實測輸入「逆向設計」結果 42→3 筆，邏輯本身會動。問題在體感與詞彙：搜尋後下方路徑／全部學科列表完全不變，看起來像沒反應；老師打的白話科目名「歷史」查無結果（0 筆，HUM-01 名稱不含「歷史」）；中文輸入法組字時受控 input 可能被打斷。
+- **修復**：搜尋中收起下方瀏覽區（`#academy-browse` hidden，清除後恢復）；學科同義詞（歷史→HUM-01、數學/科學→STEM-01、英文/英語、華語/中文、評量）；IME 組字期間不強制覆寫輸入（composition 事件＋顯示文字與查詢分開）；範例按鈕（逆向設計／評量／華語／歷史／英文，中英同步）。
+- **驗證（本機）**：`npm test` 231/231、`npm run lint` 0 errors（5 既有 warnings）、`npm run build` 通過；headless 390×844 實測：初始 42 筆、歷史 1 筆（HUM-01）、逆向設計 3 筆、搜尋中瀏覽區隱藏、清除恢復、英文範例按鈕 8 筆、console 無錯誤。
+- **未驗證**：實體手機（iOS IME）實測、部署。推送待戴良維核准。
+
 最後更新：2027-01-01（小卡：`ACAD-04`＋`ACAD-05`＋學院搜尋引擎介面，分支 `acad-search`，本機 commit 未推送）
 ## 2027-01-01 小卡：`ACAD-04` 三層目錄＋`ACAD-05` L3 展開預覽＋學院改搜尋引擎介面（分支 `acad-search`，基於 `origin/main` `6a16e9c`）
 

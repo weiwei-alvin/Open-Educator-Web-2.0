@@ -33,6 +33,8 @@ export const academy = {
     results: "找到 {count} 筆結果",
     empty: "沒有找到符合的結果。您可以換個關鍵字，或清除搜尋看全部學科。",
     clear: "清除搜尋",
+    examplesLabel: "試試看：",
+    examples: ["逆向設計", "評量", "華語", "歷史", "英文"],
     kinds: {
       all: "全部",
       course: "已開課課程",

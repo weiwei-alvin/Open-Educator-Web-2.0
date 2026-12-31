@@ -36,6 +36,8 @@ export const academy: Translation<typeof source> = {
     results: "{count} results",
     empty: "No matches. Try another keyword, or clear the search to see every discipline.",
     clear: "Clear search",
+    examplesLabel: "Try:",
+    examples: ["backward design", "assessment", "Mandarin", "history", "English"],
     kinds: {
       all: "All",
       course: "Open courses",

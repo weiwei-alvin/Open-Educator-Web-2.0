@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import {
   searchAcademy,
   type SearchEntry,
@@ -17,6 +17,8 @@ export type AcademySearchCopy = {
   results: string;
   empty: string;
   clear: string;
+  examplesLabel: string;
+  examples: string[];
   kinds: Record<SearchKindFilter, string>;
 };
 
@@ -35,7 +37,17 @@ export function AcademySearch({
   copy: AcademySearchCopy;
 }) {
   const [query, setQuery] = useState("");
+  const [text, setText] = useState("");
   const [kind, setKind] = useState<SearchKindFilter>("all");
+  const composing = useRef(false);
+
+  // While searching, hide the browse sections below so typing visibly
+  // changes the whole page, not just this list (2027-01-01 user report:
+  // search "did not work" because the page below never changed).
+  useEffect(() => {
+    const browse = document.getElementById("academy-browse");
+    if (browse) browse.hidden = Boolean(query.trim());
+  }, [query]);
 
   const results = useMemo(() => {
     const found = searchAcademy(entries, query, kind);
@@ -57,18 +69,43 @@ export function AcademySearch({
         <input
           id="academy-search"
           type="search"
-          value={query}
+          value={text}
           placeholder={copy.placeholder}
-          onChange={(event) => setQuery(event.target.value)}
+          onCompositionStart={() => {
+            composing.current = true;
+          }}
+          onCompositionEnd={(event) => {
+            composing.current = false;
+            setText(event.currentTarget.value);
+            setQuery(event.currentTarget.value);
+          }}
+          onChange={(event) => {
+            setText(event.target.value);
+            // Do not fight the IME while composing Chinese characters.
+            if (!composing.current) setQuery(event.target.value);
+          }}
           autoComplete="off"
         />
-        {query && (
-          <button type="button" className={styles.searchClear} onClick={() => setQuery("")}>
+        {text && (
+          <button type="button" className={styles.searchClear} onClick={() => { setText(""); setQuery(""); }}>
             {copy.clear}
           </button>
         )}
       </div>
       <p className={styles.searchHint}>{copy.hint}</p>
+      <div className={styles.searchKinds}>
+        <span className={styles.searchHint}>{copy.examplesLabel}</span>
+        {copy.examples.map((example) => (
+          <button
+            key={example}
+            type="button"
+            className={styles.kind}
+            onClick={() => { setText(example); setQuery(example); }}
+          >
+            {example}
+          </button>
+        ))}
+      </div>
       <div className={styles.searchKinds} role="group" aria-label={copy.label}>
         {KIND_FILTERS.map((item) => (
           <button

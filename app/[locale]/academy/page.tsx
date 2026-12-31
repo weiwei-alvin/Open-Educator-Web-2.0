@@ -19,6 +19,14 @@ import { getPublicTracks } from "./structure";
 const catalog = catalogJson as AcademyCatalog;
 const LAYER_ORDER: Layer[] = ["universal", "cluster", "subject"];
 
+/** Plain words teachers actually type, mapped to discipline codes. */
+const DISCIPLINE_SYNONYMS: Record<string, string> = {
+  "HUM-01": "歷史 人文 社會 史料 history humanities",
+  "STEM-01": "數學 自然 科學 理化 生物 math science STEM",
+  "06": "語言習得 SLA",
+  "14": "評量 測驗 assessment",
+};
+
 export async function generateMetadata({ params }: PageProps<"/[locale]/academy">): Promise<Metadata> {
   return { title: getMessages((await params).locale).academy.title };
 }
@@ -92,6 +100,12 @@ export default async function AcademyPage({
         href: `#discipline-${discipline.code}`,
         keywords: `${discipline.code} ${otherDisciplineName(discipline.code)} ${
           planned?.modules.map((module) => module.title).join(" ") ?? ""
+        } ${DISCIPLINE_SYNONYMS[discipline.code] ?? ""} ${
+          discipline.trackId === "english"
+            ? "英文 英語 English"
+            : discipline.trackId === "mandarin"
+              ? "華語 中文 Mandarin Chinese"
+              : ""
         }`,
       };
     }),
@@ -219,6 +233,7 @@ export default async function AcademyPage({
         </p>
       </div>
 
+      <div id="academy-browse">
       <section id="academy-paths" className={styles.domain} aria-labelledby="academy-paths-heading">
         <div className={styles.heading}>
           <span className={styles.numeral} aria-hidden="true">
@@ -301,6 +316,7 @@ export default async function AcademyPage({
             </div>
           </dl>
         </section>
+      </div>
       </div>
     </div>
   );
