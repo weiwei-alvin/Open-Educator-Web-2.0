@@ -118,33 +118,11 @@
   }
 }
 
-.tracks {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-2);
-  align-items: baseline;
-}
-
-.track,
-.trackCurrent {
-  padding: 0.35rem 0.9rem;
-  border: 1.5px solid var(--color-line-strong);
-  border-radius: var(--radius);
-  text-decoration: none;
-}
-
-.trackCurrent {
-  background: var(--color-bg-quiet);
-  font-weight: 700;
-}
 
 .rowQuiet .number { color: var(--color-text-muted); }
 .rowQuiet .name { color: var(--color-text); }
 .status { grid-column: 2; margin-top: 0.35rem; }
 .row .course { border-radius: var(--radius); border: 1px solid var(--color-line); }
-.trackCurrent { background: var(--color-panel); color: var(--color-on-panel); border-color: var(--color-panel); }
-.track, .trackCurrent { transition: transform var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out); }
-.track:hover { background: var(--color-bg-quiet); }
 
 .tiers {
   display: grid;
@@ -189,4 +167,188 @@
   color: var(--color-text-muted);
   font-size: var(--text-small);
   line-height: 1.6;
+}
+
+/* Search-engine interface: one box, kind filters, one results list. */
+.search {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  background: var(--color-bg-quiet);
+}
+
+.searchLabel {
+  font-family: var(--font-title);
+  font-size: var(--text-h3);
+  font-weight: 700;
+}
+
+.searchBox {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.searchBox input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.7rem 0.9rem;
+  border: 1.5px solid var(--color-line-strong);
+  border-radius: var(--radius);
+  background: var(--color-bg);
+  color: var(--color-text);
+  font: inherit;
+}
+
+.searchClear,
+.kind,
+.kindCurrent {
+  padding: 0.35rem 0.9rem;
+  border: 1.5px solid var(--color-line-strong);
+  border-radius: var(--radius);
+  background: var(--color-bg);
+  color: var(--color-text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.kindCurrent {
+  background: var(--color-panel);
+  color: var(--color-on-panel);
+  border-color: var(--color-panel);
+  font-weight: 700;
+}
+
+.searchHint,
+.searchCount {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--text-small);
+}
+
+.searchKinds {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+
+.results {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.result {
+  display: grid;
+  grid-template-columns: 6.5rem minmax(0, 1fr) auto;
+  column-gap: var(--space-2);
+  align-items: baseline;
+  padding-block: 0.6rem;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.result:last-child {
+  border-bottom: 0;
+}
+
+.resultKind,
+.resultStatus {
+  color: var(--color-text-muted);
+  font-size: var(--text-small);
+  white-space: nowrap;
+}
+
+.resultTitle {
+  font-family: var(--font-title);
+  font-size: var(--text-h3);
+  line-height: 1.5;
+}
+
+.resultSubtitle {
+  margin: 0.15rem 0 0;
+  color: var(--color-text-muted);
+  font-size: var(--text-small);
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 30rem) {
+  .result {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .resultKind {
+    grid-column: 1 / -1;
+  }
+}
+
+.pathSteps {
+  margin: 0.25rem 0 0;
+  color: var(--color-text-muted);
+  font-size: var(--text-small);
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+
+/* Domain-internal layer section headings (ACAD-05): headings, never
+   per-row badges (2026-12-28 ruling). */
+.layerHeading {
+  margin: var(--space-2) 0 0;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--color-line-strong);
+  font-family: var(--font-title);
+  font-size: var(--text-small);
+  color: var(--color-text-muted);
+}
+
+/* Planned L3 modules (ACAD-05): native details, collapsed by default. */
+.plannedModules {
+  grid-column: 2;
+  margin-top: 0.35rem;
+  min-width: 0;
+  font-size: var(--text-small);
+  color: var(--color-text-muted);
+}
+
+.plannedModules summary {
+  cursor: pointer;
+  padding-block: 0.25rem;
+}
+
+.plannedModules p {
+  margin: 0.35rem 0;
+  line-height: 1.6;
+}
+
+.moduleList {
+  display: grid;
+  gap: 0.3rem;
+  margin: 0.35rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.moduleList li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  align-items: baseline;
+}
+
+@media (max-width: 30rem) {
+  .plannedModules {
+    grid-column: 1 / -1;
+  }
+}
+
+.searchBox input:focus-visible,
+.searchClear:focus-visible,
+.kind:focus-visible,
+.kindCurrent:focus-visible,
+.plannedModules summary:focus-visible,
+.resultTitle:focus-visible {
+  outline: 2px solid var(--color-line-strong);
+  outline-offset: 2px;
 }

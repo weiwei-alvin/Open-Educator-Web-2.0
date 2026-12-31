@@ -1,0 +1,216 @@
+{
+  "status": "NEEDS REVIEW",
+  "validation": {
+    "cycles": 0,
+    "invalid_ids": 0,
+    "tbd": 0,
+    "orphan_courses": [],
+    "contains_06_sla": false,
+    "nodes": 25,
+    "edges": 18
+  },
+  "nodes": [
+    {
+      "id": "01",
+      "type": "universal-discipline"
+    },
+    {
+      "id": "02",
+      "type": "universal-discipline"
+    },
+    {
+      "id": "03",
+      "type": "universal-discipline"
+    },
+    {
+      "id": "04",
+      "type": "universal-discipline"
+    },
+    {
+      "id": "11",
+      "type": "universal-discipline"
+    },
+    {
+      "id": "12",
+      "type": "universal-discipline"
+    },
+    {
+      "id": "13",
+      "type": "universal-discipline"
+    },
+    {
+      "id": "14",
+      "type": "universal-discipline"
+    },
+    {
+      "id": "15",
+      "type": "universal-discipline"
+    },
+    {
+      "id": "16",
+      "type": "universal-discipline"
+    },
+    {
+      "id": "17",
+      "type": "universal-discipline"
+    },
+    {
+      "id": "18",
+      "type": "universal-discipline"
+    },
+    {
+      "id": "19",
+      "type": "universal-discipline"
+    },
+    {
+      "id": "20",
+      "type": "universal-discipline"
+    },
+    {
+      "id": "21",
+      "type": "universal-discipline"
+    },
+    {
+      "id": "hum-text-inquiry",
+      "type": "course",
+      "discipline": "HUM-01"
+    },
+    {
+      "id": "hist-ck-foundations",
+      "type": "course",
+      "discipline": "HIST-01"
+    },
+    {
+      "id": "hist-source-evidence",
+      "type": "course",
+      "discipline": "HIST-02"
+    },
+    {
+      "id": "hist-causation-change",
+      "type": "course",
+      "discipline": "HIST-03"
+    },
+    {
+      "id": "hist-argument-writing",
+      "type": "course",
+      "discipline": "HIST-04"
+    },
+    {
+      "id": "hist-assessment-design",
+      "type": "course",
+      "discipline": "HIST-04"
+    },
+    {
+      "id": "hist-controversial-issues",
+      "type": "course",
+      "discipline": "HIST-05"
+    },
+    {
+      "id": "hist-curriculum-translation",
+      "type": "course",
+      "discipline": "HIST-06"
+    },
+    {
+      "id": "hist-digital-ai-verification",
+      "type": "course",
+      "discipline": "HIST-07"
+    },
+    {
+      "id": "hist-capstone-inquiry",
+      "type": "course",
+      "discipline": "HIST-02"
+    }
+  ],
+  "edges": [
+    {
+      "from": "11",
+      "to": "hum-text-inquiry",
+      "type": "Soft"
+    },
+    {
+      "from": "hum-text-inquiry",
+      "to": "hist-ck-foundations",
+      "type": "Soft"
+    },
+    {
+      "from": "hum-text-inquiry",
+      "to": "hist-source-evidence",
+      "type": "Hard"
+    },
+    {
+      "from": "12",
+      "to": "hist-source-evidence",
+      "type": "Soft"
+    },
+    {
+      "from": "hist-source-evidence",
+      "to": "hist-causation-change",
+      "type": "Soft"
+    },
+    {
+      "from": "hist-source-evidence",
+      "to": "hist-argument-writing",
+      "type": "Hard"
+    },
+    {
+      "from": "14",
+      "to": "hist-argument-writing",
+      "type": "Soft"
+    },
+    {
+      "from": "hist-argument-writing",
+      "to": "hist-assessment-design",
+      "type": "Soft"
+    },
+    {
+      "from": "14",
+      "to": "hist-assessment-design",
+      "type": "Hard"
+    },
+    {
+      "from": "hist-causation-change",
+      "to": "hist-controversial-issues",
+      "type": "Soft"
+    },
+    {
+      "from": "18",
+      "to": "hist-controversial-issues",
+      "type": "Soft"
+    },
+    {
+      "from": "hist-ck-foundations",
+      "to": "hist-curriculum-translation",
+      "type": "Soft"
+    },
+    {
+      "from": "11",
+      "to": "hist-curriculum-translation",
+      "type": "Hard"
+    },
+    {
+      "from": "hist-source-evidence",
+      "to": "hist-digital-ai-verification",
+      "type": "Hard"
+    },
+    {
+      "from": "15",
+      "to": "hist-digital-ai-verification",
+      "type": "Soft"
+    },
+    {
+      "from": "hist-argument-writing",
+      "to": "hist-capstone-inquiry",
+      "type": "Hard"
+    },
+    {
+      "from": "hist-curriculum-translation",
+      "to": "hist-capstone-inquiry",
+      "type": "Soft"
+    },
+    {
+      "from": "hist-controversial-issues",
+      "to": "hist-capstone-inquiry",
+      "type": "Diagnostic-Bypass"
+    }
+  ]
+}

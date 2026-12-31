@@ -1,0 +1,25 @@
+BoKID,Domain,CK_or_PCK,Level,DeclarativeKnowledge,ProceduralKnowledge,ConditionalKnowledge,NoviceExpertGap,EvidenceStatus,ClusterBoundary,SourceIDs,Status
+BOK-01,史學本體與歷史知識性質,CK,Essential,過去與歷史敘事之別、詮釋性,區分史實/觀點/推論,何時強調多重詮釋、何時先建立事實底線,把教科書當唯一真相,穩定共識（Seixas/C3）,humanities共用方法、歷史深化,S01-HIST-001;S01-HIST-002,NEEDS REVIEW
+BOK-02,臺灣史核心敘事與爭議節點,CK,Essential,臺灣通史架構、原住民/移民/殖民/戰後,定位事件於長時段脈絡,依學段選深度、避單一敘事,只背年代、缺結構,課綱與專門科目表支持,歷史專精,S01-HIST-007;S01-HIST-014,NEEDS REVIEW
+BOK-03,中國史核心敘事與制度變遷,CK,Essential,通史架構、制度/思想/社會變遷,比較斷代延續與變遷,避免朝代流水帳,朝代背誦取代分析,專門科目表支持,歷史專精,S01-HIST-014;S01-HIST-016,NEEDS REVIEW
+BOK-04,世界史與跨區域連結,CK,Core,世界通史、交流/帝國/全球化,跨區域比較與連結,選案例而非全覆蓋,歐洲中心或零散國別史,專門科目表支持,歷史專精,S01-HIST-014,NEEDS REVIEW
+BOK-05,史學方法與史料類型,CK,Essential,一手/二手、檔案/口述/影像/物質,判讀史料性質與限制,依問題選史料類型,把史料當資訊容器,穩定共識,humanities共用,S01-HIST-002;S01-HIST-014,NEEDS REVIEW
+BOK-06,來源批判 sourcing,PCK,Essential,作者/目的/受眾/時地,先看來源再讀內容、預測立場,短史料先行、長文分段,直接抄句子答題,後設分析支持來源教學（即時任務）,humanities共用+歷史深化,S01-HIST-004;S01-HIST-009,NEEDS REVIEW
+BOK-07,脈絡化 contextualization,PCK,Essential,時代語境、當時人所知/不知,把詞彙制度放回當時,防現在主義,以今度古,概念穩定、教學效果證據較弱（待查反證）,humanities共用,S01-HIST-004,NEEDS REVIEW
+BOK-08,互證 corroboration,PCK,Essential,多源一致/衝突判讀,跨史料比對、處理衝突,衝突即教材而非麻煩,單一史料定論,概念穩定、效果證據待補,humanities共用,S01-HIST-004,NEEDS REVIEW
+BOK-09,精讀 close reading,PCK,Core,主張/證據/修辭/沉默,標註主張與證據鏈,文言/譯文需鷹架,抓關鍵字猜答,與來源教學同屬實證範圍,humanities共用（國文共用）,S01-HIST-004,NEEDS REVIEW
+BOK-10,歷史重要性判斷,PCK,Core,為何記得、對誰重要,用判準論證重要性,避免偉人/大事迷思,重要=考試會考,Seixas 概念支持,歷史專精,S01-HIST-002,NEEDS REVIEW
+BOK-11,延續與變遷,PCK,Essential,變/不變、速度、轉折,雙時點比較、找延續,防進步史觀單線,只記變化事件,Seixas/C3 支持,歷史專精,S01-HIST-001;S01-HIST-002,NEEDS REVIEW
+BOK-12,因果與後果分析,PCK,Essential,多因、條件、觸發、非預期後果,因果鏈/網絡圖、反事實檢驗,區分必要/充分條件,單因論、事後歸因,概念穩定,歷史專精,S01-HIST-002;S01-HIST-008,NEEDS REVIEW
+BOK-13,歷史觀點取替 perspective,PCK,Core,當時人世界觀、結構限制,重建觀點而不背書,理解≠認同,現在主義或相對主義,概念穩定、倫理邊界需引導,humanities共用,S01-HIST-002,NEEDS REVIEW
+BOK-14,倫理面向與歷史判斷,PCK,Core,紀念/責任/轉型正義,區分理解、判斷、紀念行動,敏感議題安全規則,迴避或灌輸,學術爭議中,歷史專精,S01-HIST-002;S01-HIST-028,NEEDS REVIEW
+BOK-15,適齡史料挑選與改寫,PCK,Essential,長度/語言/代表性/版權,節錄、註解、改寫不失真,保留關鍵措辭與出處,原文太難或改寫失真,實務共識、效果待查,歷史專精,S01-HIST-004,NEEDS REVIEW
+BOK-16,歷史探究提問設計,PCK,Essential,可探究問題、證據需求,由卡點設計探究弧,問題須能用證據回答,活動熱鬧無探究,C3 Inquiry Arc 支持,humanities共用,S01-HIST-001,NEEDS REVIEW
+BOK-17,歷史論證寫作教學,PCK,Essential,主張-證據-推理-反駁,策略教學、範文拆解、修訂,先口頭論證再寫作,列事實不論證,多項實驗支持（摘要層級）,歷史專精（國文共用寫作）,S01-HIST-010;S01-HIST-011;S01-HIST-012;S01-HIST-013,NEEDS REVIEW
+BOK-18,歷史評量與規準設計,PCK,Core,構念、史料題、表現任務,設計可觀察證據與描述規準,考試題型≠能力本身,只測記憶,測驗目標文件支持方向,B類框架共用+歷史案例,S01-HIST-008,NEEDS REVIEW
+BOK-19,爭議議題課室引導,PCK,Core,多重視角、權力不對等、安全,平衡呈現+不假等值、討論規範,受害/加害不假中立,迴避或偏袒,學術爭議、需專家審,歷史專精,S01-HIST-028,NEEDS REVIEW
+BOK-20,課綱轉譯與教材批判,PCK,Core,十二年國教社會領綱、教科書敘事,對照課綱/教材/史學新知,課綱是學生標準非教師能力,照本宣科,官方文件支持,歷史專精,S01-HIST-007;S01-HIST-006,NEEDS REVIEW
+BOK-21,合科與跨科整合（社會領域）,PCK,Core,歷史/地理/公民概念連結,領域核心+跨科案例,整合不稀釋學科方法,合科變拼盤,台灣專門科目表結構支持,humanities/社會領域共用,S01-HIST-014;S01-HIST-018,NEEDS REVIEW
+BOK-22,數位史料與檔案素養,PCK,Advanced,數位典藏、檢索、影像判讀,查證出處、版本、授權,網路史料先查來源,截圖當證據,實務發展中,humanities共用,S01-HIST-014,NEEDS REVIEW
+BOK-23,AI生成偽史料查核,PCK,Advanced,LLM幻覺、偽引文/偽檔案,回查原典、交叉驗證、標示AI使用,AI可輔助不可作證據,把AI輸出當史料,新興風險、證據待累積,B類通用AI+歷史案例,S01-HIST-009,NEEDS REVIEW
+BOK-24,公共史學與地方史田野,PCK,Specialized,口述史、地方文獻、博物館,訪談倫理、田野紀錄,社區敏感議題先同意,獵奇或未授權使用,專門科目表列探究方法,歷史專精,S01-HIST-014,NEEDS REVIEW

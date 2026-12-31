@@ -1,0 +1,9 @@
+DisciplineCode,Layer,ClusterOrTrack,TitleZh,TitleEn,Extends,Status,Notes
+HUM-01,cluster,humanities,文本、史料詮釋與探究,"Text, Source Interpretation and Inquiry",,Proposed-Needs-Expert-Review,既有規劃（registry/SPEC §4.2），本票核實後建議保留名稱、縮小範圍見SPEC提案
+HIST-01,subject,history,歷史學科知識與史學方法,Historical Knowledge and Historiographical Method,,Proposed-Needs-Expert-Review,臺灣/中國/世界史敘事與史學本體
+HIST-02,subject,history,史料證據與歷史思維,Historical Evidence and Thinking,,Proposed-Needs-Expert-Review,來源批判/脈絡化/互證/精讀的歷史深化與課堂設計
+HIST-03,subject,history,歷史敘事、因果與變遷,"Narrative, Causation, Continuity and Change",,Proposed-Needs-Expert-Review,重要性、延續變遷、因果、觀點
+HIST-04,subject,history,歷史論證寫作與評量,Historical Argumentation Writing and Assessment,14,Proposed-Needs-Expert-Review,論證策略教學、史料題與規準（extends通用評量框架，不取代）
+HIST-05,subject,history,爭議議題、多重視角與倫理,"Controversial Issues, Multiperspectivity and Ethics",,Proposed-Needs-Expert-Review,敏感議題引導與倫理判斷
+HIST-06,subject,history,課綱轉譯與合科整合,Curriculum Translation and Social-Studies Integration,,Proposed-Needs-Expert-Review,社會領綱轉譯、教材批判、歷史/地理/公民整合
+HIST-07,subject,history,數位史料、AI查核與公共史學,"Digital Sources, AI Verification and Public History",15,Proposed-Needs-Expert-Review,數位典藏、偽史料查核、地方史田野（extends通用數位/AI，不取代）

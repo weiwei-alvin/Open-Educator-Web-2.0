@@ -1,5 +1,6 @@
 {
- "version": "規劃版 1.0",
+ "version": "三層架構規劃版 2.0",
+ "note": "L3 主題模組規劃資料：disciplineCode 與 layer 對齊 lib/academy/registry.ts；status 為 planned 者尚未開課、未經專家審查。C01–C12、HUM-01、STEM-01 尚未完成研究定案，modules 留空，不捏造模組或課名。",
  "paths": [
   {
    "title": "文法會選，寫作卻用不出來",
@@ -11,8 +12,7 @@
     "14.1 從學習目標抽取證據",
     "18.3 把教學瓶頸改寫為假設",
     "18.4 實施與回收學習證據",
-    "18.5 保留",
-    "調整或停止"
+    "18.5 保留、調整或停止"
    ],
    "courseIds": [
     "06.5",
@@ -67,8 +67,7 @@
    "title": "AI 備課後，確認學生能獨立完成",
    "steps": [
     "20.1 辨識教學場域與適用規範",
-    "20.5 錄課",
-    "作品展示與個資",
+    "20.5 錄課、作品展示與個資",
     "15.5 學生資料最小化",
     "15.3 辨識生成內容的錯誤與偏見",
     "14.1 從學習目標抽取證據",
@@ -92,8 +91,7 @@
     "18.2 微型試教與同儕回饋",
     "18.3 把教學瓶頸改寫為假設",
     "18.4 實施與回收學習證據",
-    "18.5 保留",
-    "調整或停止",
+    "18.5 保留、調整或停止",
     "18.6 教師實踐成果答辯"
    ],
    "courseIds": [
@@ -110,13 +108,17 @@
  ],
  "disciplines": [
   {
+   "disciplineCode": "01",
    "number": "01",
    "name": "教育學基礎",
    "domain": "教育基礎",
    "code": "DISC-01",
+   "layer": "universal",
+   "status": "planned",
    "modules": [
     {
      "title": "教育目的與制度",
+     "status": "planned",
      "courses": [
       {
        "id": "01.1",
@@ -124,7 +126,8 @@
        "competency": "D15 教師專業發展",
        "description": "把育人主張轉成可觀察的學生行動。交付「教育目標說明書」。",
        "prerequisite": "無",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       },
       {
        "id": "01.2",
@@ -132,12 +135,14 @@
        "competency": "D13 跨文化與多語教育",
        "description": "比較兩種場域的責任與限制並調整目標。交付「場域比較表」。",
        "prerequisite": "01.1 教育目的如何落進一堂課",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "教育史與社會",
+     "status": "planned",
      "courses": [
       {
        "id": "01.3",
@@ -145,7 +150,8 @@
        "competency": "D13 跨文化與多語教育",
        "description": "用兩份史料解釋一項課堂慣例的形成。交付「制度沿革圖」。",
        "prerequisite": "無",
-       "suggested": "01.1 教育目的如何落進一堂課"
+       "suggested": "01.1 教育目的如何落進一堂課",
+       "status": "planned"
       },
       {
        "id": "01.4",
@@ -153,12 +159,14 @@
        "competency": "D12 差異化與融合教育",
        "description": "找出作業隱含的資源門檻並設計替代方案。交付「作業公平性檢核表」。",
        "prerequisite": "無",
-       "suggested": "01.3 從教育史看今日教室"
+       "suggested": "01.3 從教育史看今日教室",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "教育現場判讀",
+     "status": "planned",
      "courses": [
       {
        "id": "01.5",
@@ -166,7 +174,8 @@
        "competency": "D13 跨文化與多語教育",
        "description": "區分學生、家長與機構對成功的不同期待。交付「利害關係人圖」。",
        "prerequisite": "無",
-       "suggested": "01.2 比較學校、補習班與線上教學"
+       "suggested": "01.2 比較學校、補習班與線上教學",
+       "status": "planned"
       },
       {
        "id": "01.6",
@@ -174,20 +183,25 @@
        "competency": "D15 教師專業發展",
        "description": "對同一困境提出兩案並說明取捨。交付「教學立場書」。",
        "prerequisite": "01.1 教育目的如何落進一堂課、01.5 誰在決定學生學什麼",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       }
      ]
     }
    ]
   },
   {
+   "disciplineCode": "02",
    "number": "02",
    "name": "教育心理學",
    "domain": "教育基礎",
    "code": "DISC-02",
+   "layer": "universal",
+   "status": "planned",
    "modules": [
     {
      "title": "發展與學習者",
+     "status": "planned",
      "courses": [
       {
        "id": "02.1",
@@ -195,7 +209,8 @@
        "competency": "D03 教育心理與學習科學",
        "description": "分開記錄行為事實與發展推論。交付「學習觀察紀錄」。",
        "prerequisite": "無",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       },
       {
        "id": "02.2",
@@ -203,12 +218,14 @@
        "competency": "D03 教育心理與學習科學",
        "description": "改寫會引發同儕比較的回饋。交付「師生對話稿」。",
        "prerequisite": "02.1 從發展差異看學習行為",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "動機與情緒",
+     "status": "planned",
      "courses": [
       {
        "id": "02.3",
@@ -216,7 +233,8 @@
        "competency": "D03 教育心理與學習科學",
        "description": "用訪談區辨低期待、低價值與高成本。交付「動機假說表」。",
        "prerequisite": "無",
-       "suggested": "02.1 從發展差異看學習行為"
+       "suggested": "02.1 從發展差異看學習行為",
+       "status": "planned"
       },
       {
        "id": "02.4",
@@ -224,12 +242,14 @@
        "competency": "D03 教育心理與學習科學",
        "description": "設計低風險試說並記錄自願發言變化。交付「試說活動紀錄」。",
        "prerequisite": "02.3 學生為何不投入",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "自主學習",
+     "status": "planned",
      "courses": [
       {
        "id": "02.5",
@@ -237,7 +257,8 @@
        "competency": "D03 教育心理與學習科學",
        "description": "比較學生自評與實際表現的落差。交付「預測核對單」。",
        "prerequisite": "無",
-       "suggested": "03.3 提取練習與延宕保留"
+       "suggested": "03.3 提取練習與延宕保留",
+       "status": "planned"
       },
       {
        "id": "02.6",
@@ -245,20 +266,25 @@
        "competency": "D12 差異化與融合教育",
        "description": "依學生表現逐步撤除提醒。交付「兩週自學方案」。",
        "prerequisite": "02.5 後設認知與自我監控",
-       "suggested": "02.3 學生為何不投入"
+       "suggested": "02.3 學生為何不投入",
+       "status": "planned"
       }
      ]
     }
    ]
   },
   {
+   "disciplineCode": "03",
    "number": "03",
    "name": "學習科學",
    "domain": "教育基礎",
    "code": "DISC-03",
+   "layer": "universal",
+   "status": "planned",
    "modules": [
     {
      "title": "注意與認知負荷",
+     "status": "planned",
      "courses": [
       {
        "id": "03.1",
@@ -266,7 +292,8 @@
        "competency": "D03 教育心理與學習科學",
        "description": "辨認一項任務中須同時處理的資訊。交付「負荷分析圖」。",
        "prerequisite": "無",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       },
       {
        "id": "03.2",
@@ -274,12 +301,14 @@
        "competency": "D06 教學設計",
        "description": "把複雜題改成逐步減少提示的示例。交付「漸退示例組」。",
        "prerequisite": "03.1 工作記憶與注意力",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "記憶與練習",
+     "status": "planned",
      "courses": [
       {
        "id": "03.3",
@@ -287,7 +316,8 @@
        "competency": "D03 教育心理與學習科學",
        "description": "設計無提示提取及延後檢查。交付「雙時點小測」。",
        "prerequisite": "無",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       },
       {
        "id": "03.4",
@@ -295,12 +325,14 @@
        "competency": "D03 教育心理與學習科學",
        "description": "依混淆類型安排複習次序與間距。交付「四週複習表」。",
        "prerequisite": "03.3 提取練習與延宕保留",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "概念與遷移",
+     "status": "planned",
      "courses": [
       {
        "id": "03.5",
@@ -308,7 +340,8 @@
        "competency": "D03 教育心理與學習科學",
        "description": "以對比題找出錯誤規則。交付「迷思診斷題組」。",
        "prerequisite": "無",
-       "suggested": "03.1 工作記憶與注意力"
+       "suggested": "03.1 工作記憶與注意力",
+       "status": "planned"
       },
       {
        "id": "03.6",
@@ -316,20 +349,25 @@
        "competency": "D06 教學設計",
        "description": "改變情境並保留同一核心能力。交付「近遠遷移任務對」。",
        "prerequisite": "03.5 先備知識與迷思診斷",
-       "suggested": "03.4 間隔與交錯練習"
+       "suggested": "03.4 間隔與交錯練習",
+       "status": "planned"
       }
      ]
     }
    ]
   },
   {
+   "disciplineCode": "04",
    "number": "04",
    "name": "教育哲學與倫理",
    "domain": "教育基礎",
    "code": "DISC-04",
+   "layer": "universal",
+   "status": "planned",
    "modules": [
     {
      "title": "教育價值",
+     "status": "planned",
      "courses": [
       {
        "id": "04.1",
@@ -337,7 +375,8 @@
        "competency": "D15 教師專業發展",
        "description": "比較兩種哲學對同一教案的不同主張。交付「立場比較稿」。",
        "prerequisite": "無",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       },
       {
        "id": "04.2",
@@ -345,12 +384,14 @@
        "competency": "D15 教師專業發展",
        "description": "為教師介入與學生選擇劃出理由充分的界線。交付「兩難案例答辯」。",
        "prerequisite": "04.1 教育哲學的課堂選擇",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "公平與尊嚴",
+     "status": "planned",
      "courses": [
       {
        "id": "04.3",
@@ -358,7 +399,8 @@
        "competency": "D12 差異化與融合教育",
        "description": "區分共同標準與合理支持。交付「支持決策表」。",
        "prerequisite": "無",
-       "suggested": "01.4 家庭資源與學習機會"
+       "suggested": "01.4 家庭資源與學習機會",
+       "status": "planned"
       },
       {
        "id": "04.4",
@@ -366,12 +408,14 @@
        "competency": "D13 跨文化與多語教育",
        "description": "辨認刻板印象並補入缺席觀點。交付「文本修訂對照」。",
        "prerequisite": "無",
-       "suggested": "04.3 公平是否等於一視同仁"
+       "suggested": "04.3 公平是否等於一視同仁",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "專業倫理判斷",
+     "status": "planned",
      "courses": [
       {
        "id": "04.5",
@@ -379,7 +423,8 @@
        "competency": "D15 教師專業發展",
        "description": "辨認角色衝突並設計迴避程序。交付「倫理決策紀錄」。",
        "prerequisite": "無",
-       "suggested": "04.2 自主、權威與界線"
+       "suggested": "04.2 自主、權威與界線",
+       "status": "planned"
       },
       {
        "id": "04.6",
@@ -387,20 +432,25 @@
        "competency": "D15 教師專業發展",
        "description": "以反方觀點修正原有判斷。交付「倫理案例評議」。",
        "prerequisite": "04.5 評分與利益衝突",
-       "suggested": "04.3 公平是否等於一視同仁"
+       "suggested": "04.3 公平是否等於一視同仁",
+       "status": "planned"
       }
      ]
     }
    ]
   },
   {
+   "disciplineCode": "05",
    "number": "05",
    "name": "英語語言學",
    "domain": "語言教育專精",
    "code": "DISC-05",
+   "layer": "subject",
+   "status": "planned",
    "modules": [
     {
      "title": "語音與音韻",
+     "status": "planned",
      "courses": [
       {
        "id": "05.1",
@@ -408,7 +458,8 @@
        "competency": "D01 語言學知識",
        "description": "用發音部位解釋常見辨音困難。交付「最小對立音表」。",
        "prerequisite": "無",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       },
       {
        "id": "05.2",
@@ -416,12 +467,14 @@
        "competency": "D01 語言學知識",
        "description": "標註自然語流中影響理解的線索。交付「語流標註錄音」。",
        "prerequisite": "05.1 英語音段與音標",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "詞彙與句法",
+     "status": "planned",
      "courses": [
       {
        "id": "05.3",
@@ -429,7 +482,8 @@
        "competency": "D01 語言學知識",
        "description": "用語料區分近義詞的搭配限制。交付「詞彙對比頁」。",
        "prerequisite": "無",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       },
       {
        "id": "05.4",
@@ -437,12 +491,14 @@
        "competency": "D01 語言學知識",
        "description": "用情境對比解釋形式與意義。交付「文法概念圖」。",
        "prerequisite": "無",
-       "suggested": "05.3 構詞、詞義與搭配"
+       "suggested": "05.3 構詞、詞義與搭配",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "篇章與語用",
+     "status": "planned",
      "courses": [
       {
        "id": "05.5",
@@ -450,7 +506,8 @@
        "competency": "D01 語言學知識",
        "description": "追蹤段落中指涉與新舊資訊。交付「篇章註解稿」。",
        "prerequisite": "無",
-       "suggested": "05.4 句法、時態與體貌"
+       "suggested": "05.4 句法、時態與體貌",
+       "status": "planned"
       },
       {
        "id": "05.6",
@@ -458,20 +515,25 @@
        "competency": "D01 語言學知識",
        "description": "依人際關係改寫請求並說明效果。交付「語用情境組」。",
        "prerequisite": "05.5 銜接、指涉與資訊結構",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       }
      ]
     }
    ]
   },
   {
+   "disciplineCode": "06",
    "number": "06",
    "name": "第二語言習得",
    "domain": "語言教育專精",
    "code": "DISC-06",
+   "layer": "cluster",
+   "status": "planned",
    "modules": [
     {
      "title": "習得歷程",
+     "status": "planned",
      "courses": [
       {
        "id": "06.1",
@@ -479,7 +541,8 @@
        "competency": "D02 第二語言習得",
        "description": "從多次產出推論學習者自建規則。交付「中介語樣本分析」。",
        "prerequisite": "無",
-       "suggested": "05.4 句法、時態與體貌"
+       "suggested": "05.4 句法、時態與體貌",
+       "status": "planned"
       },
       {
        "id": "06.2",
@@ -487,12 +550,14 @@
        "competency": "D02 第二語言習得",
        "description": "比較遷移及發展性錯誤兩種解釋。交付「跨語錯誤對照」。",
        "prerequisite": "06.1 中介語與發展順序",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "習得機制",
+     "status": "planned",
      "courses": [
       {
        "id": "06.3",
@@ -500,7 +565,8 @@
        "competency": "D02 第二語言習得",
        "description": "標出學習者需注意的形式與意義線索。交付「輸入加工稿」。",
        "prerequisite": "無",
-       "suggested": "03.1 工作記憶與注意力"
+       "suggested": "03.1 工作記憶與注意力",
+       "status": "planned"
       },
       {
        "id": "06.4",
@@ -508,12 +574,14 @@
        "competency": "D02 第二語言習得",
        "description": "設計需要澄清或修正才能完成的任務。交付「資訊差任務」。",
        "prerequisite": "06.3 可理解輸入與注意",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "知識程序化",
+     "status": "planned",
      "courses": [
       {
        "id": "06.5",
@@ -521,7 +589,8 @@
        "competency": "D02 第二語言習得",
        "description": "對比辨識與即時產出以定位落差。交付「雙任務診斷單」。",
        "prerequisite": "無",
-       "suggested": "06.4 互動、協商與推動產出"
+       "suggested": "06.4 互動、協商與推動產出",
+       "status": "planned"
       },
       {
        "id": "06.6",
@@ -529,20 +598,25 @@
        "competency": "D02 第二語言習得",
        "description": "用變換情境的重複任務檢查穩定性。交付「三輪產出樣本」。",
        "prerequisite": "06.5 知道規則卻用不出來",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       }
      ]
     }
    ]
   },
   {
+   "disciplineCode": "07",
    "number": "07",
    "name": "語言教學法",
    "domain": "語言教育專精",
    "code": "DISC-07",
+   "layer": "subject",
+   "status": "planned",
    "modules": [
     {
      "title": "教學法選擇",
+     "status": "planned",
      "courses": [
       {
        "id": "07.1",
@@ -550,7 +624,8 @@
        "competency": "D07 語言教學法",
        "description": "依目標比較三種活動的學習機會。交付「教法決策表」。",
        "prerequisite": "無",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       },
       {
        "id": "07.2",
@@ -558,12 +633,14 @@
        "competency": "D06 教學設計",
        "description": "讓任務具資訊缺口與可判定結果。交付「任務循環教案」。",
        "prerequisite": "07.1 比較翻譯、聽說與溝通取向",
-       "suggested": "06.4 互動、協商與推動產出"
+       "suggested": "06.4 互動、協商與推動產出",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "引導與互動",
+     "status": "planned",
      "courses": [
       {
        "id": "07.3",
@@ -571,7 +648,8 @@
        "competency": "D07 語言教學法",
        "description": "以問題揭露推理並據回答追問。交付「分支提問稿」。",
        "prerequisite": "無",
-       "suggested": "09.3 簡短指令與理解確認"
+       "suggested": "09.3 簡短指令與理解確認",
+       "status": "planned"
       },
       {
        "id": "07.4",
@@ -579,12 +657,14 @@
        "competency": "D11 課堂管理",
        "description": "安排互賴角色並確認個人產出。交付「合作任務包」。",
        "prerequisite": "無",
-       "suggested": "16.3 辨認沉默與發言壟斷"
+       "suggested": "16.3 辨認沉默與發言壟斷",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "形式與意義",
+     "status": "planned",
      "courses": [
       {
        "id": "07.5",
@@ -592,7 +672,8 @@
        "competency": "D07 語言教學法",
        "description": "從學生真實表達插入簡短形式教學。交付「微型教學腳本」。",
        "prerequisite": "無",
-       "suggested": "05.4 句法、時態與體貌、06.4 互動、協商與推動產出"
+       "suggested": "05.4 句法、時態與體貌、06.4 互動、協商與推動產出",
+       "status": "planned"
       },
       {
        "id": "07.6",
@@ -600,20 +681,25 @@
        "competency": "D07 語言教學法",
        "description": "依錯誤類型選擇提示並檢查自我修正。交付「糾錯逐字稿」。",
        "prerequisite": "07.5 在溝通中聚焦形式",
-       "suggested": "07.3 概念檢核與追問"
+       "suggested": "07.3 概念檢核與追問",
+       "status": "planned"
       }
      ]
     }
    ]
   },
   {
+   "disciplineCode": "08",
    "number": "08",
    "name": "英語學科教學專業",
    "domain": "語言教育專精",
    "code": "DISC-08",
+   "layer": "subject",
+   "status": "planned",
    "modules": [
     {
      "title": "聽說教學",
+     "status": "planned",
      "courses": [
       {
        "id": "08.1",
@@ -621,7 +707,8 @@
        "competency": "D08 語言技能教學",
        "description": "區辨連音辨識與詞義理解困難。交付「聽力診斷包」。",
        "prerequisite": "無",
-       "suggested": "05.2 重音、節奏與連音"
+       "suggested": "05.2 重音、節奏與連音",
+       "status": "planned"
       },
       {
        "id": "08.2",
@@ -629,12 +716,14 @@
        "competency": "D08 語言技能教學",
        "description": "依聽者誤解設計發音與重述練習。交付「口說前後錄音」。",
        "prerequisite": "08.1 從聽不懂定位解碼障礙",
-       "suggested": "07.3 概念檢核與追問"
+       "suggested": "07.3 概念檢核與追問",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "讀寫教學",
+     "status": "planned",
      "courses": [
       {
        "id": "08.3",
@@ -642,7 +731,8 @@
        "competency": "D08 語言技能教學",
        "description": "引導學生連結線索形成可辯護推論。交付「閱讀提問鏈」。",
        "prerequisite": "無",
-       "suggested": "05.5 銜接、指涉與資訊結構"
+       "suggested": "05.5 銜接、指涉與資訊結構",
+       "status": "planned"
       },
       {
        "id": "08.4",
@@ -650,12 +740,14 @@
        "competency": "D08 語言技能教學",
        "description": "示範組織策略並依草稿修訂。交付「寫作歷程檔」。",
        "prerequisite": "08.3 英文閱讀推論與文本證據",
-       "suggested": "12.3 思考出聲與認知示範"
+       "suggested": "12.3 思考出聲與認知示範",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "語言系統整合",
+     "status": "planned",
      "courses": [
       {
        "id": "08.5",
@@ -663,7 +755,8 @@
        "competency": "D08 語言技能教學",
        "description": "讓新詞跨文本進入自主表達。交付「詞彙再用任務」。",
        "prerequisite": "無",
-       "suggested": "05.3 構詞、詞義與搭配"
+       "suggested": "05.3 構詞、詞義與搭配",
+       "status": "planned"
       },
       {
        "id": "08.6",
@@ -671,20 +764,25 @@
        "competency": "D08 語言技能教學",
        "description": "用陌生寫作情境檢查目標結構是否自然出現。交付「無提示寫作證據包」。",
        "prerequisite": "08.4 從段落示範到獨立寫作、06.5 知道規則卻用不出來",
-       "suggested": "07.5 在溝通中聚焦形式、03.6 從熟題到陌生情境"
+       "suggested": "07.5 在溝通中聚焦形式、03.6 從熟題到陌生情境",
+       "status": "planned"
       }
      ]
     }
    ]
   },
   {
+   "disciplineCode": "09",
    "number": "09",
    "name": "教師語言能力與課堂語言",
    "domain": "語言教育專精",
    "code": "DISC-17",
+   "layer": "subject",
+   "status": "planned",
    "modules": [
     {
      "title": "教師語言校準",
+     "status": "planned",
      "courses": [
       {
        "id": "09.1",
@@ -692,7 +790,8 @@
        "competency": "D04 教師語言能力",
        "description": "依課堂錄音辨識影響理解的語言問題。交付「錄音自評表」。",
        "prerequisite": "無",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       },
       {
        "id": "09.2",
@@ -700,12 +799,14 @@
        "competency": "D04 教師語言能力",
        "description": "用兩種程度的英語解釋相同概念。交付「雙版本解說」。",
        "prerequisite": "09.1 教師英語自我診斷",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "課堂話語",
+     "status": "planned",
      "courses": [
       {
        "id": "09.3",
@@ -713,7 +814,8 @@
        "competency": "D04 教師語言能力",
        "description": "分步下指令並以學生示範檢查理解。交付「指令試教片段」。",
        "prerequisite": "無",
-       "suggested": "09.2 精確釋義與即席改述"
+       "suggested": "09.2 精確釋義與即席改述",
+       "status": "planned"
       },
       {
        "id": "09.4",
@@ -721,12 +823,14 @@
        "competency": "D04 教師語言能力",
        "description": "把評斷式回應改為延伸學生思考的話輪。交付「話輪分析稿」。",
        "prerequisite": "09.3 簡短指令與理解確認",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "多語與專業表達",
+     "status": "planned",
      "courses": [
       {
        "id": "09.5",
@@ -734,7 +838,8 @@
        "competency": "D13 跨文化與多語教育",
        "description": "說明母語介入條件及回到目標語的時機。交付「語言切換紀錄」。",
        "prerequisite": "無",
-       "suggested": "06.2 第一語言與跨語言影響"
+       "suggested": "06.2 第一語言與跨語言影響",
+       "status": "planned"
       },
       {
        "id": "09.6",
@@ -742,20 +847,25 @@
        "competency": "D04 教師語言能力",
        "description": "以路標語組織具例證的短講。交付「三分鐘專業短講」。",
        "prerequisite": "無",
-       "suggested": "09.2 精確釋義與即席改述、05.6 語用、語域與言外之意"
+       "suggested": "09.2 精確釋義與即席改述、05.6 語用、語域與言外之意",
+       "status": "planned"
       }
      ]
     }
    ]
   },
   {
+   "disciplineCode": "10",
    "number": "10",
    "name": "語言測驗與評量",
    "domain": "語言教育專精",
    "code": "DISC-18",
+   "layer": "subject",
+   "status": "planned",
    "modules": [
     {
      "title": "語言能力構念",
+     "status": "planned",
      "courses": [
       {
        "id": "10.1",
@@ -763,7 +873,8 @@
        "competency": "D10 評量與回饋",
        "description": "從用途定義目標能力並排除無關難度。交付「測驗規格書」。",
        "prerequisite": "無",
-       "suggested": "14.1 從學習目標抽取證據"
+       "suggested": "14.1 從學習目標抽取證據",
+       "status": "planned"
       },
       {
        "id": "10.2",
@@ -771,12 +882,14 @@
        "competency": "D10 評量與回饋",
        "description": "用描述語解釋樣本差異及判斷限制。交付「錨定樣本冊」。",
        "prerequisite": "10.1 界定語言能力與任務",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "分技能測驗",
+     "status": "planned",
      "courses": [
       {
        "id": "10.3",
@@ -784,7 +897,8 @@
        "competency": "D10 評量與回饋",
        "description": "逐題標記證據位置並排除猜題線索。交付「試題審查表」。",
        "prerequisite": "10.1 界定語言能力與任務",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       },
       {
        "id": "10.4",
@@ -792,12 +906,14 @@
        "competency": "D10 評量與回饋",
        "description": "比較評分分歧並以錨例修訂規準。交付「雙評校準紀錄」。",
        "prerequisite": "10.1 界定語言能力與任務",
-       "suggested": "14.5 表現任務與分析式規準"
+       "suggested": "14.5 表現任務與分析式規準",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "測驗品質",
+     "status": "planned",
      "courses": [
       {
        "id": "10.5",
@@ -805,7 +921,8 @@
        "competency": "D10 評量與回饋",
        "description": "由試答分布判定保留或修題並說明限制。交付「試題分析表」。",
        "prerequisite": "10.3 聽讀題本與干擾選項",
-       "suggested": "19.5 小樣本資料與推論限制"
+       "suggested": "19.5 小樣本資料與推論限制",
+       "status": "planned"
       },
       {
        "id": "10.6",
@@ -813,20 +930,25 @@
        "competency": "D10 評量與回饋",
        "description": "整合多種樣本處理臨界個案。交付「分班決策報告」。",
        "prerequisite": "10.2 能力描述與樣本判讀、10.4 說寫任務與評分校準",
-       "suggested": "10.5 試題難度與鑑別判讀"
+       "suggested": "10.5 試題難度與鑑別判讀",
+       "status": "planned"
       }
      ]
     }
    ]
   },
   {
+   "disciplineCode": "11",
    "number": "11",
    "name": "課程設計",
    "domain": "課程與教學",
    "code": "DISC-09",
+   "layer": "universal",
+   "status": "partially-open",
    "modules": [
     {
      "title": "課程設計理論與架構",
+     "status": "partially-open",
      "courses": [
       {
        "id": "11.1",
@@ -834,7 +956,8 @@
        "competency": "D05 課程設計",
        "description": "依學習問題比較目標導向與歸納式設計。交付「需求與模式選擇書」。",
        "prerequisite": "無",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       },
       {
        "id": "11.2",
@@ -842,12 +965,14 @@
        "competency": "D05 課程設計",
        "description": "對齊預期成果、評量證據與學習經驗並試教修訂。交付「三階段單元設計與修訂報告」。",
        "prerequisite": "無",
-       "suggested": "11.1 從需求分析選擇課程模式、14.1 從學習目標抽取證據"
+       "suggested": "11.1 從需求分析選擇課程模式、14.1 從學習目標抽取證據",
+       "status": "open"
       }
      ]
     },
     {
      "title": "範圍與順序",
+     "status": "planned",
      "courses": [
       {
        "id": "11.3",
@@ -855,7 +980,8 @@
        "competency": "D05 課程設計",
        "description": "將終點表現拆成可追蹤的先備節點。交付「能力依存圖」。",
        "prerequisite": "無",
-       "suggested": "11.1 從需求分析選擇課程模式"
+       "suggested": "11.1 從需求分析選擇課程模式",
+       "status": "planned"
       },
       {
        "id": "11.4",
@@ -863,12 +989,14 @@
        "competency": "D05 課程設計",
        "description": "安排重訪概念時逐次提高任務要求。交付「學期範圍順序表」。",
        "prerequisite": "11.3 從能力拆解到課程地圖",
-       "suggested": "03.4 間隔與交錯練習"
+       "suggested": "03.4 間隔與交錯練習",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "課程整合與評鑑",
+     "status": "planned",
      "courses": [
       {
        "id": "11.5",
@@ -876,7 +1004,8 @@
        "competency": "D05 課程設計",
        "description": "設計需要兩科知識共同解決的任務。交付「跨科單元圖」。",
        "prerequisite": "11.3 從能力拆解到課程地圖",
-       "suggested": "11.2 逆向設計：從學習成果出發的教學設計"
+       "suggested": "11.2 逆向設計：從學習成果出發的教學設計",
+       "status": "planned"
       },
       {
        "id": "11.6",
@@ -884,20 +1013,25 @@
        "competency": "D05 課程設計",
        "description": "用作品分布判斷重複、斷層與修訂順序。交付「課程版本差異表」。",
        "prerequisite": "11.4 螺旋課程與學期進程、14.1 從學習目標抽取證據",
-       "suggested": "14.6 綜合證據與學習報告"
+       "suggested": "14.6 綜合證據與學習報告",
+       "status": "planned"
       }
      ]
     }
    ]
   },
   {
+   "disciplineCode": "12",
    "number": "12",
    "name": "教學設計",
    "domain": "課程與教學",
    "code": "DISC-10",
+   "layer": "universal",
+   "status": "planned",
    "modules": [
     {
      "title": "單堂課架構",
+     "status": "planned",
      "courses": [
       {
        "id": "12.1",
@@ -905,7 +1039,8 @@
        "competency": "D06 教學設計",
        "description": "把單元成果轉成一節課可驗證的表現。交付「單課設計簡報」。",
        "prerequisite": "無",
-       "suggested": "14.1 從學習目標抽取證據"
+       "suggested": "14.1 從學習目標抽取證據",
+       "status": "planned"
       },
       {
        "id": "12.2",
@@ -913,12 +1048,14 @@
        "competency": "D06 教學設計",
        "description": "為示範、練習及檢核安排時間與備案。交付「分段流程表」。",
        "prerequisite": "12.1 一堂課的目標與成功條件",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "鷹架與示範",
+     "status": "planned",
      "courses": [
       {
        "id": "12.3",
@@ -926,7 +1063,8 @@
        "competency": "D07 語言教學法",
        "description": "讓示範呈現選擇依據與錯誤修正。交付「教師示範逐字稿」。",
        "prerequisite": "無",
-       "suggested": "03.2 示例學習與分步呈現"
+       "suggested": "03.2 示例學習與分步呈現",
+       "status": "planned"
       },
       {
        "id": "12.4",
@@ -934,12 +1072,14 @@
        "competency": "D06 教學設計",
        "description": "依成功條件決定何時減少提示。交付「鷹架撤除表」。",
        "prerequisite": "12.3 思考出聲與認知示範",
-       "suggested": "03.2 示例學習與分步呈現"
+       "suggested": "03.2 示例學習與分步呈現",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "適應性教學",
+     "status": "planned",
      "courses": [
       {
        "id": "12.5",
@@ -947,7 +1087,8 @@
        "competency": "D10 評量與回饋",
        "description": "預判三種回答並制定分流條件。交付「課中決策樹」。",
        "prerequisite": "無",
-       "suggested": "14.3 離堂券與即時診斷"
+       "suggested": "14.3 離堂券與即時診斷",
+       "status": "planned"
       },
       {
        "id": "12.6",
@@ -955,20 +1096,25 @@
        "competency": "D06 教學設計",
        "description": "保留原目標並替換無效活動後再測。交付「再教方案與證據」。",
        "prerequisite": "12.1 一堂課的目標與成功條件、12.5 用關鍵問題決定下一步",
-       "suggested": "12.4 從共同完成到獨立實作"
+       "suggested": "12.4 從共同完成到獨立實作",
+       "status": "planned"
       }
      ]
     }
    ]
   },
   {
+   "disciplineCode": "13",
    "number": "13",
    "name": "教材設計與資源發展",
    "domain": "課程與教學",
    "code": "DISC-11",
+   "layer": "universal",
+   "status": "planned",
    "modules": [
     {
      "title": "教材選用",
+     "status": "planned",
      "courses": [
       {
        "id": "13.1",
@@ -976,7 +1122,8 @@
        "competency": "D09 教材設計與資源運用",
        "description": "辨識教材提供與缺少的練習機會。交付「教材評選矩陣」。",
        "prerequisite": "無",
-       "suggested": "12.1 一堂課的目標與成功條件"
+       "suggested": "12.1 一堂課的目標與成功條件",
+       "status": "planned"
       },
       {
        "id": "13.2",
@@ -984,12 +1131,14 @@
        "competency": "D09 教材設計與資源運用",
        "description": "記錄來源、使用條件及尚待確認的權限。交付「素材來源台帳」。",
        "prerequisite": "無",
-       "suggested": "20.1 辨識教學場域與適用規範"
+       "suggested": "20.1 辨識教學場域與適用規範",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "文本與多媒體",
+     "status": "planned",
      "courses": [
       {
        "id": "13.3",
@@ -997,7 +1146,8 @@
        "competency": "D09 教材設計與資源運用",
        "description": "降低語言難度並保留原任務推理要求。交付「分級文本對照」。",
        "prerequisite": "13.1 從任務目標審查教材",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       },
       {
        "id": "13.4",
@@ -1005,12 +1155,14 @@
        "competency": "D09 教材設計與資源運用",
        "description": "讓圖文線索指向同一概念並刪除干擾。交付「教材分鏡稿」。",
        "prerequisite": "無",
-       "suggested": "03.1 工作記憶與注意力"
+       "suggested": "03.1 工作記憶與注意力",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "資源生產與迭代",
+     "status": "planned",
      "courses": [
       {
        "id": "13.5",
@@ -1018,7 +1170,8 @@
        "competency": "D09 教材設計與資源運用",
        "description": "分離題幹模板、示例、解答與變體。交付「可替換練習包」。",
        "prerequisite": "無",
-       "suggested": "13.3 文本分級與真實材料改寫、13.4 圖解、講義與影音分段"
+       "suggested": "13.3 文本分級與真實材料改寫、13.4 圖解、講義與影音分段",
+       "status": "planned"
       },
       {
        "id": "13.6",
@@ -1026,20 +1179,25 @@
        "competency": "D09 教材設計與資源運用",
        "description": "依誤讀位置區分版面與概念問題。交付「教材試用修訂紀錄」。",
        "prerequisite": "13.5 設計可重用的練習包",
-       "suggested": "14.3 離堂券與即時診斷"
+       "suggested": "14.3 離堂券與即時診斷",
+       "status": "planned"
       }
      ]
     }
    ]
   },
   {
+   "disciplineCode": "14",
    "number": "14",
    "name": "教育評量",
    "domain": "課程與教學",
    "code": "DISC-12",
+   "layer": "universal",
+   "status": "planned",
    "modules": [
     {
      "title": "評量設計",
+     "status": "planned",
      "courses": [
       {
        "id": "14.1",
@@ -1047,7 +1205,8 @@
        "competency": "D10 評量與回饋",
        "description": "為每項目標界定能支持判斷的行為。交付「目標證據矩陣」。",
        "prerequisite": "無",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       },
       {
        "id": "14.2",
@@ -1055,12 +1214,14 @@
        "competency": "D10 評量與回饋",
        "description": "依目標重要性分配任務類型與取樣。交付「雙向細目表」。",
        "prerequisite": "14.1 從學習目標抽取證據",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "形成性評量",
+     "status": "planned",
      "courses": [
       {
        "id": "14.3",
@@ -1068,7 +1229,8 @@
        "competency": "D10 評量與回饋",
        "description": "根據回答分群決定次堂課起點。交付「離堂券與分流表」。",
        "prerequisite": "無",
-       "suggested": "14.1 從學習目標抽取證據"
+       "suggested": "14.1 從學習目標抽取證據",
+       "status": "planned"
       },
       {
        "id": "14.4",
@@ -1076,12 +1238,14 @@
        "competency": "D10 評量與回饋",
        "description": "讓學生據一項具體建議修訂並解釋變化。交付「回饋與二稿」。",
        "prerequisite": "14.3 離堂券與即時診斷",
-       "suggested": "14.5 表現任務與分析式規準"
+       "suggested": "14.5 表現任務與分析式規準",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "真實表現與推論",
+     "status": "planned",
      "courses": [
       {
        "id": "14.5",
@@ -1089,7 +1253,8 @@
        "competency": "D10 評量與回饋",
        "description": "用不同品質的作品驗證規準能否區分表現。交付「任務規準與錨例」。",
        "prerequisite": "14.1 從學習目標抽取證據",
-       "suggested": "11.2 逆向設計：從學習成果出發的教學設計"
+       "suggested": "11.2 逆向設計：從學習成果出發的教學設計",
+       "status": "planned"
       },
       {
        "id": "14.6",
@@ -1097,20 +1262,25 @@
        "competency": "D10 評量與回饋",
        "description": "處理互相矛盾的證據並說明判斷邊界。交付「學習證據報告」。",
        "prerequisite": "14.5 表現任務與分析式規準",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       }
      ]
     }
    ]
   },
   {
+   "disciplineCode": "15",
    "number": "15",
    "name": "數位教育與人工智慧",
    "domain": "課程與教學",
    "code": "DISC-19",
+   "layer": "universal",
+   "status": "planned",
    "modules": [
     {
      "title": "數位教學決策",
+     "status": "planned",
      "courses": [
       {
        "id": "15.1",
@@ -1118,7 +1288,8 @@
        "competency": "D14 數位科技與 AI 教學",
        "description": "比較數位與非數位方案的效益及成本。交付「工具決策表」。",
        "prerequisite": "無",
-       "suggested": "13.1 從任務目標審查教材"
+       "suggested": "13.1 從任務目標審查教材",
+       "status": "planned"
       },
       {
        "id": "15.2",
@@ -1126,12 +1297,14 @@
        "competency": "D14 數位科技與 AI 教學",
        "description": "銜接同步與非同步任務並保留替代入口。交付「混成教學流程圖」。",
        "prerequisite": "15.1 用學習需求挑選工具",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "AI 協作與查核",
+     "status": "planned",
      "courses": [
       {
        "id": "15.3",
@@ -1139,7 +1312,8 @@
        "competency": "D14 數位科技與 AI 教學",
        "description": "以原始資料核對主張並修正失真內容。交付「查核註記稿」。",
        "prerequisite": "無",
-       "suggested": "15.5 學生資料最小化"
+       "suggested": "15.5 學生資料最小化",
+       "status": "planned"
       },
       {
        "id": "15.4",
@@ -1147,12 +1321,14 @@
        "competency": "D14 數位科技與 AI 教學",
        "description": "固定輸入條件並以測例檢查教材品質。交付「備課流程與測試集」。",
        "prerequisite": "15.3 辨識生成內容的錯誤與偏見",
-       "suggested": "13.2 來源、授權與改作紀錄"
+       "suggested": "13.2 來源、授權與改作紀錄",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "資料治理與學習自主",
+     "status": "planned",
      "courses": [
       {
        "id": "15.5",
@@ -1160,7 +1336,8 @@
        "competency": "D14 數位科技與 AI 教學",
        "description": "以虛構資料畫出收集、傳送與刪除路徑。交付「資料流與刪除表」。",
        "prerequisite": "無",
-       "suggested": "20.5 錄課、作品展示與個資"
+       "suggested": "20.5 錄課、作品展示與個資",
+       "status": "planned"
       },
       {
        "id": "15.6",
@@ -1168,20 +1345,25 @@
        "competency": "D14 數位科技與 AI 教學",
        "description": "比較有輔助與無輔助的新情境表現。交付「獨立表現核對報告」。",
        "prerequisite": "15.3 辨識生成內容的錯誤與偏見、14.1 從學習目標抽取證據",
-       "suggested": "03.6 從熟題到陌生情境"
+       "suggested": "03.6 從熟題到陌生情境",
+       "status": "planned"
       }
      ]
     }
    ]
   },
   {
+   "disciplineCode": "16",
    "number": "16",
    "name": "班級經營與課室互動",
    "domain": "課室與教育實踐",
    "code": "DISC-13",
+   "layer": "universal",
+   "status": "planned",
    "modules": [
     {
      "title": "秩序與安全感",
+     "status": "planned",
      "courses": [
       {
        "id": "16.1",
@@ -1189,7 +1371,8 @@
        "competency": "D11 課堂管理",
        "description": "把抽象班規轉成可演練的行為。交付「開班常規腳本」。",
        "prerequisite": "無",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       },
       {
        "id": "16.2",
@@ -1197,12 +1380,14 @@
        "competency": "D11 課堂管理",
        "description": "依干擾程度選擇低干預回應與後續修復。交付「事件回應演練」。",
        "prerequisite": "16.1 共訂規範與建立常規",
-       "suggested": "02.4 降低外語表達焦慮"
+       "suggested": "02.4 降低外語表達焦慮",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "參與結構",
+     "status": "planned",
      "courses": [
       {
        "id": "16.3",
@@ -1210,7 +1395,8 @@
        "competency": "D11 課堂管理",
        "description": "用發言分布找出參與失衡環節。交付「匿名互動圖」。",
        "prerequisite": "無",
-       "suggested": "02.1 從發展差異看學習行為"
+       "suggested": "02.1 從發展差異看學習行為",
+       "status": "planned"
       },
       {
        "id": "16.4",
@@ -1218,12 +1404,14 @@
        "competency": "D11 課堂管理",
        "description": "改變角色與輪替方式並比較參與分布。交付「分組前後紀錄」。",
        "prerequisite": "16.3 辨認沉默與發言壟斷",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "多場域經營",
+     "status": "planned",
      "courses": [
       {
        "id": "16.5",
@@ -1231,7 +1419,8 @@
        "competency": "D11 課堂管理",
        "description": "調整教師話量以保留學生獨立思考時間。交付「話量時間軸」。",
        "prerequisite": "無",
-       "suggested": "09.4 等待、承接與追問"
+       "suggested": "09.4 等待、承接與追問",
+       "status": "planned"
       },
       {
        "id": "16.6",
@@ -1239,20 +1428,25 @@
        "competency": "D11 課堂管理",
        "description": "設計斷線、遲到及重返任務的程序。交付「線上課應變卡」。",
        "prerequisite": "無",
-       "suggested": "15.2 混成教學與離線備援"
+       "suggested": "15.2 混成教學與離線備援",
+       "status": "planned"
       }
      ]
     }
    ]
   },
   {
+   "disciplineCode": "17",
    "number": "17",
    "name": "差異化與融合教育",
    "domain": "課室與教育實踐",
    "code": "DISC-14",
+   "layer": "universal",
+   "status": "planned",
    "modules": [
     {
      "title": "差異辨識",
+     "status": "planned",
      "courses": [
       {
        "id": "17.1",
@@ -1260,7 +1454,8 @@
        "competency": "D12 差異化與融合教育",
        "description": "用作品和訪談辨認優勢與支持需求。交付「匿名學習概況」。",
        "prerequisite": "無",
-       "suggested": "02.1 從發展差異看學習行為"
+       "suggested": "02.1 從發展差異看學習行為",
+       "status": "planned"
       },
       {
        "id": "17.2",
@@ -1268,12 +1463,14 @@
        "competency": "D12 差異化與融合教育",
        "description": "改變呈現方式檢驗困難來源。交付「障礙比較紀錄」。",
        "prerequisite": "無",
-       "suggested": "17.1 建立動態學習者概況"
+       "suggested": "17.1 建立動態學習者概況",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "共同目標與多元路徑",
+     "status": "planned",
      "courses": [
       {
        "id": "17.3",
@@ -1281,7 +1478,8 @@
        "competency": "D12 差異化與融合教育",
        "description": "為同一成果提供可及的輸入及表達途徑。交付「無障礙任務改版」。",
        "prerequisite": "無",
-       "suggested": "17.2 區分能力落差與任務障礙"
+       "suggested": "17.2 區分能力落差與任務障礙",
+       "status": "planned"
       },
       {
        "id": "17.4",
@@ -1289,12 +1487,14 @@
        "competency": "D12 差異化與融合教育",
        "description": "維持共同成功條件並改變支援強度。交付「三層任務組」。",
        "prerequisite": "17.3 通用學習設計與無障礙",
-       "suggested": "17.1 建立動態學習者概況"
+       "suggested": "17.1 建立動態學習者概況",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "支持與協作",
+     "status": "planned",
      "courses": [
       {
        "id": "17.5",
@@ -1302,7 +1502,8 @@
        "competency": "D13 跨文化與多語教育",
        "description": "允許跨語資源協助理解並核對目標表現。交付「多語支持方案」。",
        "prerequisite": "無",
-       "suggested": "09.5 何時切換教學語言"
+       "suggested": "09.5 何時切換教學語言",
+       "status": "planned"
       },
       {
        "id": "17.6",
@@ -1310,20 +1511,25 @@
        "competency": "D12 差異化與融合教育",
        "description": "與協作者約定追蹤指標及退場條件。交付「支持檢討紀錄」。",
        "prerequisite": "17.1 建立動態學習者概況",
-       "suggested": "17.4 混合程度的分層任務"
+       "suggested": "17.4 混合程度的分層任務",
+       "status": "planned"
       }
      ]
     }
    ]
   },
   {
+   "disciplineCode": "18",
    "number": "18",
    "name": "教學實習與反思實踐",
    "domain": "課室與教育實踐",
    "code": "DISC-16",
+   "layer": "universal",
+   "status": "planned",
    "modules": [
     {
      "title": "觀課與試教",
+     "status": "planned",
      "courses": [
       {
        "id": "18.1",
@@ -1331,7 +1537,8 @@
        "competency": "D15 教師專業發展",
        "description": "把觀察證據與觀課者評價分欄。交付「時間戳觀課表」。",
        "prerequisite": "無",
-       "suggested": "04.5 評分與利益衝突"
+       "suggested": "04.5 評分與利益衝突",
+       "status": "planned"
       },
       {
        "id": "18.2",
@@ -1339,12 +1546,14 @@
        "competency": "D15 教師專業發展",
        "description": "依片段證據提出一項可重試的修正。交付「兩輪微試教比較」。",
        "prerequisite": "18.1 低推論觀課紀錄、12.1 一堂課的目標與成功條件",
-       "suggested": "14.4 讓學生用得上的回饋"
+       "suggested": "14.4 讓學生用得上的回饋",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "課堂小實驗",
+     "status": "planned",
      "courses": [
       {
        "id": "18.3",
@@ -1352,7 +1561,8 @@
        "competency": "D15 教師專業發展",
        "description": "界定單一改變、預測、觀察及反證。交付「五欄課堂實驗卡」。",
        "prerequisite": "無",
-       "suggested": "14.1 從學習目標抽取證據、19.1 提出可回答的教學研究問題"
+       "suggested": "14.1 從學習目標抽取證據、19.1 提出可回答的教學研究問題",
+       "status": "planned"
       },
       {
        "id": "18.4",
@@ -1360,12 +1570,14 @@
        "competency": "D10 評量與回饋",
        "description": "保存可比較的前後作品及無提示遷移樣本。交付「匿名實驗證據包」。",
        "prerequisite": "18.3 把教學瓶頸改寫為假設",
-       "suggested": "19.3 取樣、同意與研究倫理"
+       "suggested": "19.3 取樣、同意與研究倫理",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "反思與實踐檔案",
+     "status": "planned",
      "courses": [
       {
        "id": "18.5",
@@ -1373,7 +1585,8 @@
        "competency": "D15 教師專業發展",
        "description": "對照預測與結果並檢查替代解釋。交付「實驗決策札記」。",
        "prerequisite": "18.4 實施與回收學習證據",
-       "suggested": "19.5 小樣本資料與推論限制"
+       "suggested": "19.5 小樣本資料與推論限制",
+       "status": "planned"
       },
       {
        "id": "18.6",
@@ -1381,20 +1594,25 @@
        "competency": "D15 教師專業發展",
        "description": "以跨次證據說明教學修正及適用限制。交付「成長檔案與答辯稿」。",
        "prerequisite": "18.5 保留、調整或停止",
-       "suggested": "14.6 綜合證據與學習報告"
+       "suggested": "14.6 綜合證據與學習報告",
+       "status": "planned"
       }
      ]
     }
    ]
   },
   {
+   "disciplineCode": "19",
    "number": "19",
    "name": "教育研究方法",
    "domain": "教師專業與教育治理",
    "code": "DISC-15",
+   "layer": "universal",
+   "status": "planned",
    "modules": [
     {
      "title": "研究提問與文獻",
+     "status": "planned",
      "courses": [
       {
        "id": "19.1",
@@ -1402,7 +1620,8 @@
        "competency": "D15 教師專業發展",
        "description": "限定對象、介入、結果與情境。交付「研究問題卡」。",
        "prerequisite": "無",
-       "suggested": "03.5 先備知識與迷思診斷"
+       "suggested": "03.5 先備知識與迷思診斷",
+       "status": "planned"
       },
       {
        "id": "19.2",
@@ -1410,12 +1629,14 @@
        "competency": "D15 教師專業發展",
        "description": "比較研究設計與自身課堂的適用差異。交付「文獻證據矩陣」。",
        "prerequisite": "19.1 提出可回答的教學研究問題",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "研究設計與資料",
+     "status": "planned",
      "courses": [
       {
        "id": "19.3",
@@ -1423,7 +1644,8 @@
        "competency": "D15 教師專業發展",
        "description": "說明自願參與、退出安排及資料處理。交付「研究資料管理計畫」。",
        "prerequisite": "19.1 提出可回答的教學研究問題",
-       "suggested": "20.5 錄課、作品展示與個資"
+       "suggested": "20.5 錄課、作品展示與個資",
+       "status": "planned"
       },
       {
        "id": "19.4",
@@ -1431,12 +1653,14 @@
        "competency": "D15 教師專業發展",
        "description": "以反例檢查編碼規則的一致性。交付「匿名編碼本」。",
        "prerequisite": "19.3 取樣、同意與研究倫理",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "分析與行動研究",
+     "status": "planned",
      "courses": [
       {
        "id": "19.5",
@@ -1444,7 +1668,8 @@
        "competency": "D10 評量與回饋",
        "description": "呈現個別變化、缺失值及不確定性。交付「描述統計圖表」。",
        "prerequisite": "19.3 取樣、同意與研究倫理",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       },
       {
        "id": "19.6",
@@ -1452,20 +1677,25 @@
        "competency": "D15 教師專業發展",
        "description": "整合質量證據並規劃下一輪探究。交付「行動研究短報告」。",
        "prerequisite": "19.2 文獻檢索與可信度判讀、19.4 觀察訪談與質性編碼、19.5 小樣本資料與推論限制、18.5 保留、調整或停止",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       }
      ]
     }
    ]
   },
   {
+   "disciplineCode": "20",
    "number": "20",
    "name": "教育政策、法規與學生權益",
    "domain": "教師專業與教育治理",
    "code": "DISC-20",
+   "layer": "universal",
+   "status": "planned",
    "modules": [
     {
      "title": "制度與權責",
+     "status": "planned",
      "courses": [
       {
        "id": "20.1",
@@ -1473,7 +1703,8 @@
        "competency": "D15 教師專業發展",
        "description": "區分政策、法規與機構規定並記錄版本。交付「規範查核清單」。",
        "prerequisite": "無",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       },
       {
        "id": "20.2",
@@ -1481,12 +1712,14 @@
        "competency": "D15 教師專業發展",
        "description": "由官方文件追蹤適用對象與待釐清事項。交付「政策影響摘要」。",
        "prerequisite": "20.1 辨識教學場域與適用規範",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "學生權益與保護",
+     "status": "planned",
      "courses": [
       {
        "id": "20.3",
@@ -1494,7 +1727,8 @@
        "competency": "D12 差異化與融合教育",
        "description": "以模擬事件辨識學生表意及求助管道。交付「權益案例流程圖」。",
        "prerequisite": "無",
-       "suggested": "04.3 公平是否等於一視同仁"
+       "suggested": "04.3 公平是否等於一視同仁",
+       "status": "planned"
       },
       {
        "id": "20.4",
@@ -1502,12 +1736,14 @@
        "competency": "D15 教師專業發展",
        "description": "區分觀察紀錄、權責窗口及需查證程序。交付「情境演練紀錄」。",
        "prerequisite": "20.1 辨識教學場域與適用規範",
-       "suggested": "20.3 學生表意、平等與申訴"
+       "suggested": "20.3 學生表意、平等與申訴",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "資訊與專業責任",
+     "status": "planned",
      "courses": [
       {
        "id": "20.5",
@@ -1515,7 +1751,8 @@
        "competency": "D14 數位科技與 AI 教學",
        "description": "逐項確認用途、範圍及授權依據。交付「公開前查核表」。",
        "prerequisite": "20.1 辨識教學場域與適用規範",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       },
       {
        "id": "20.6",
@@ -1523,20 +1760,25 @@
        "competency": "D15 教師專業發展",
        "description": "依時間線分開事實、主張與待確認事項。交付「模擬事件紀錄包」。",
        "prerequisite": "20.3 學生表意、平等與申訴",
-       "suggested": "21.1 以學習證據進行親師溝通"
+       "suggested": "21.1 以學習證據進行親師溝通",
+       "status": "planned"
       }
      ]
     }
    ]
   },
   {
+   "disciplineCode": "21",
    "number": "21",
    "name": "教師專業關係、職涯與福祉",
    "domain": "教師專業與教育治理",
    "code": "DISC-21",
+   "layer": "universal",
+   "status": "planned",
    "modules": [
     {
      "title": "專業溝通",
+     "status": "planned",
      "courses": [
       {
        "id": "21.1",
@@ -1544,7 +1786,8 @@
        "competency": "D13 跨文化與多語教育",
        "description": "把評價詞換成具體觀察並邀請對方補充。交付「親師會談稿」。",
        "prerequisite": "無",
-       "suggested": "14.6 綜合證據與學習報告"
+       "suggested": "14.6 綜合證據與學習報告",
+       "status": "planned"
       },
       {
        "id": "21.2",
@@ -1552,12 +1795,14 @@
        "competency": "D11 課堂管理",
        "description": "釐清分歧並寫下雙方可追蹤的行動。交付「協議追蹤單」。",
        "prerequisite": "21.1 以學習證據進行親師溝通",
-       "suggested": "04.2 自主、權威與界線"
+       "suggested": "04.2 自主、權威與界線",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "同儕與職涯",
+     "status": "planned",
      "courses": [
       {
        "id": "21.3",
@@ -1565,7 +1810,8 @@
        "competency": "D15 教師專業發展",
        "description": "圍繞一份學生作品主持共備討論。交付「共備決議與追蹤表」。",
        "prerequisite": "18.1 低推論觀課紀錄",
-       "suggested": "14.4 讓學生用得上的回饋"
+       "suggested": "14.4 讓學生用得上的回饋",
+       "status": "planned"
       },
       {
        "id": "21.4",
@@ -1573,12 +1819,14 @@
        "competency": "D15 教師專業發展",
        "description": "以作品證據選出下一項發展重點。交付「職涯證據地圖」。",
        "prerequisite": "無",
-       "suggested": "18.5 保留、調整或停止"
+       "suggested": "18.5 保留、調整或停止",
+       "status": "planned"
       }
      ]
     },
     {
      "title": "福祉與持續成長",
+     "status": "planned",
      "courses": [
       {
        "id": "21.5",
@@ -1586,7 +1834,8 @@
        "competency": "D15 教師專業發展",
        "description": "辨認耗時來源並協商可維持的回應界線。交付「一週負荷調整表」。",
        "prerequisite": "無",
-       "suggested": "04.2 自主、權威與界線"
+       "suggested": "04.2 自主、權威與界線",
+       "status": "planned"
       },
       {
        "id": "21.6",
@@ -1594,11 +1843,152 @@
        "competency": "D15 教師專業發展",
        "description": "把一項成長目標排入工作週並設定檢討日期。交付「九十天成長計畫」。",
        "prerequisite": "21.4 教師職涯與能力盤點、21.5 教學工作量與專業界線",
-       "suggested": "無"
+       "suggested": "無",
+       "status": "planned"
       }
      ]
     }
    ]
+  },
+  {
+   "disciplineCode": "C01",
+   "number": "C01",
+   "name": "漢語語言學與跨語言對比",
+   "domain": "學科教育專精",
+   "code": "DISC-C01",
+   "layer": "subject",
+   "status": "planned",
+   "modules": []
+  },
+  {
+   "disciplineCode": "C02",
+   "number": "C02",
+   "name": "華語語音、聲調與正音教學",
+   "domain": "學科教育專精",
+   "code": "DISC-C02",
+   "layer": "subject",
+   "status": "planned",
+   "modules": []
+  },
+  {
+   "disciplineCode": "C03",
+   "number": "C03",
+   "name": "漢字結構、認知與識寫教學",
+   "domain": "學科教育專精",
+   "code": "DISC-C03",
+   "layer": "subject",
+   "status": "planned",
+   "modules": []
+  },
+  {
+   "disciplineCode": "C04",
+   "number": "C04",
+   "name": "華語教學語法與偏誤分析",
+   "domain": "學科教育專精",
+   "code": "DISC-C04",
+   "layer": "subject",
+   "status": "planned",
+   "modules": []
+  },
+  {
+   "disciplineCode": "C05",
+   "number": "C05",
+   "name": "華語詞彙學與 TBCL 分級教學",
+   "domain": "學科教育專精",
+   "code": "DISC-C05",
+   "layer": "subject",
+   "status": "planned",
+   "modules": []
+  },
+  {
+   "disciplineCode": "C06",
+   "number": "C06",
+   "name": "華語聽說讀寫分項技能教學",
+   "domain": "學科教育專精",
+   "code": "DISC-C06",
+   "layer": "subject",
+   "status": "planned",
+   "modules": []
+  },
+  {
+   "disciplineCode": "C07",
+   "number": "C07",
+   "name": "華語課室語言與標準口語示範",
+   "domain": "學科教育專精",
+   "code": "DISC-C07",
+   "layer": "subject",
+   "status": "planned",
+   "modules": []
+  },
+  {
+   "disciplineCode": "C08",
+   "number": "C08",
+   "name": "華人社會文化、台灣語境與跨文化中介",
+   "domain": "學科教育專精",
+   "code": "DISC-C08",
+   "layer": "subject",
+   "status": "planned",
+   "modules": []
+  },
+  {
+   "disciplineCode": "C09",
+   "number": "C09",
+   "name": "台灣華語教材評估、改編與課程設計",
+   "domain": "課程與教學",
+   "code": "DISC-C09",
+   "layer": "subject",
+   "status": "planned",
+   "modules": []
+  },
+  {
+   "disciplineCode": "C10",
+   "number": "C10",
+   "name": "TBCL 基準、TOCFL 測驗與課室評量",
+   "domain": "課程與教學",
+   "code": "DISC-C10",
+   "layer": "subject",
+   "status": "planned",
+   "modules": []
+  },
+  {
+   "disciplineCode": "C11",
+   "number": "C11",
+   "name": "數位華語、線上同步教學與 AI 工具應用",
+   "domain": "課程與教學",
+   "code": "DISC-C11",
+   "layer": "subject",
+   "status": "planned",
+   "modules": []
+  },
+  {
+   "disciplineCode": "C12",
+   "number": "C12",
+   "name": "多國籍、混齡與華裔／非華裔差異化教學",
+   "domain": "課室與教育實踐",
+   "code": "DISC-C12",
+   "layer": "subject",
+   "status": "planned",
+   "modules": []
+  },
+  {
+   "disciplineCode": "HUM-01",
+   "number": "HUM-01",
+   "name": "文本、史料詮釋與探究",
+   "domain": "學科教育專精",
+   "code": "DISC-HUM-01",
+   "layer": "cluster",
+   "status": "planned",
+   "modules": []
+  },
+  {
+   "disciplineCode": "STEM-01",
+   "number": "STEM-01",
+   "name": "抽象概念表徵與實證推理",
+   "domain": "學科教育專精",
+   "code": "DISC-STEM-01",
+   "layer": "cluster",
+   "status": "planned",
+   "modules": []
   }
  ]
 }

@@ -1,0 +1,25 @@
+BoKID,Domain,Allocation,Destination,Rationale,Status
+BOK-01,史學本體與歷史知識性質,D,HIST-01,歷史獨有CK/PCK或人文共用方法,NEEDS REVIEW
+BOK-02,臺灣史核心敘事與爭議節點,D,HIST-01,歷史獨有CK/PCK或人文共用方法,NEEDS REVIEW
+BOK-03,中國史核心敘事與制度變遷,D,HIST-01,歷史獨有CK/PCK或人文共用方法,NEEDS REVIEW
+BOK-04,世界史與跨區域連結,D,HIST-01,歷史獨有CK/PCK或人文共用方法,NEEDS REVIEW
+BOK-05,史學方法與史料類型,C,HUM-01,歷史獨有CK/PCK或人文共用方法,NEEDS REVIEW
+BOK-06,來源批判 sourcing,C,HUM-01+ HIST-02深化,歷史獨有CK/PCK或人文共用方法,NEEDS REVIEW
+BOK-07,脈絡化 contextualization,C,HUM-01+ HIST-02深化,歷史獨有CK/PCK或人文共用方法,NEEDS REVIEW
+BOK-08,互證 corroboration,C,HUM-01,歷史獨有CK/PCK或人文共用方法,NEEDS REVIEW
+BOK-09,精讀 close reading,D,HIST-03,歷史獨有CK/PCK或人文共用方法,NEEDS REVIEW
+BOK-10,歷史重要性判斷,D,HIST-03,歷史獨有CK/PCK或人文共用方法,NEEDS REVIEW
+BOK-11,延續與變遷,D,HIST-03,歷史獨有CK/PCK或人文共用方法,NEEDS REVIEW
+BOK-12,因果與後果分析,C,HUM-01+ HIST-03深化,歷史獨有CK/PCK或人文共用方法,NEEDS REVIEW
+BOK-13,歷史觀點取替 perspective,D,HIST-05,歷史獨有CK/PCK或人文共用方法,NEEDS REVIEW
+BOK-14,倫理面向與歷史判斷,D,HIST-02,歷史獨有CK/PCK或人文共用方法,NEEDS REVIEW
+BOK-15,適齡史料挑選與改寫,C,HUM-01,歷史獨有CK/PCK或人文共用方法,NEEDS REVIEW
+BOK-16,歷史探究提問設計,D,HIST-04,歷史獨有CK/PCK或人文共用方法,NEEDS REVIEW
+BOK-17,歷史論證寫作教學,B,universal 14 + history案例,"A完全共用/B框架共用+分流/C群組核心/D單科專精；通用教育學（01-04,11-21）不重複建課，僅掛歷史案例",NEEDS REVIEW
+BOK-18,歷史評量與規準設計,D,HIST-05,歷史獨有CK/PCK或人文共用方法,NEEDS REVIEW
+BOK-19,爭議議題課室引導,D,HIST-06,歷史獨有CK/PCK或人文共用方法,NEEDS REVIEW
+BOK-20,課綱轉譯與教材批判,C,HUM-01/社會領域,歷史獨有CK/PCK或人文共用方法,NEEDS REVIEW
+BOK-21,合科與跨科整合（社會領域）,C,HUM-01+ HIST-07深化,歷史獨有CK/PCK或人文共用方法,NEEDS REVIEW
+BOK-22,數位史料與檔案素養,B,universal 15 + history案例,"A完全共用/B框架共用+分流/C群組核心/D單科專精；通用教育學（01-04,11-21）不重複建課，僅掛歷史案例",NEEDS REVIEW
+BOK-23,AI生成偽史料查核,D,HIST-07,歷史獨有CK/PCK或人文共用方法,NEEDS REVIEW
+BOK-24,公共史學與地方史田野,D,HIST-07,歷史獨有CK/PCK或人文共用方法,NEEDS REVIEW

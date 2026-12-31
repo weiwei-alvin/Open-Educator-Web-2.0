@@ -1,0 +1,12 @@
+Path,SHA256,Readable,Lines,Note
+Outputs/S01-history/S01-Report.md,0de067483ffd1c4efd4ace4a0a158497a1ec4b156191b4de9df48ab8511af324,yes,57,
+Outputs/S01-history/S01-Sources.csv,cf794aff760238b5f7107bff767b44f608d398b07b3c4c2efb07b9a7f8f7fc7d,yes,29,
+Outputs/S01-history/S01-Programs.csv,61a77c44ce9528fcad5a0ad96a9fa67b483bc88fc35fd012966de1b90d8d3467,yes,15,
+Outputs/S01-history/S01-BoK-PCK.csv,d007cb4782d29a4e9786908a21f69db4a41c9ea39ac4d2983d317ad9ef8c9f04,yes,25,
+Outputs/S01-history/S01-Misconceptions.csv,afdc3306f46fc428d632b49cc9fee8ac0c2c5a584b649d34742961069593a7e9,yes,13,
+Outputs/S01-history/S01-Handoff.md,13d6d065b9e658f3acc4b58570305b16a9e3a6564d56927dfb07a73bc04c5e5e,yes,30,
+research/competency/COMP-001/Teacher-Competency-Framework.md,6f2afa8d903d37ec140ff471d5fc0881e0dd55c8b045623289b1a396cef7634c,yes,209,
+research/competency/COMP-001/Competency-Register.csv,191f68824e72c093c743a5c6e65cffcd5f35fded7a392c0ffdeda50ad806de22,yes,79,78項能力以Register實讀為準
+research/competency/COMP-002/Competency-Level-Descriptors.csv,7658ab4423e616d33a2d94f93faf57452fb6dbfb4fc8c33ace9a087e1e095cf4,yes,391,
+SPEC.md,b23329f5c215a021acbd8edca1d40f05477c86ad729a06d898c5f96e2d3893c1,yes,455,
+lib/academy/registry.ts,63b87c72e7ca2e1278466eaa1a74a7b9396fd9cc48ef0ebdca7fcda95b2c6dd5,yes,284,

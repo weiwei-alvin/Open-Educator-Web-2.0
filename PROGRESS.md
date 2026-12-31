@@ -1,5 +1,18 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
+最後更新：2027-01-01（小卡：`ACAD-04`＋`ACAD-05`＋學院搜尋引擎介面，分支 `acad-search`，本機 commit 未推送）
+## 2027-01-01 小卡：`ACAD-04` 三層目錄＋`ACAD-05` L3 展開預覽＋學院改搜尋引擎介面（分支 `acad-search`，基於 `origin/main` `6a16e9c`）
+
+- **背景**：`ACAD-01`～`ACAD-03` 已合入 `origin/main`（路加），本分支不重做；接續先前未 commit 的 `ACAD-04`/`05` 與搜尋介面改動，盤點後補齊誠實標示不一致處並驗收。使用者裁示（2027-01-01）：學院改搜尋引擎介面，不分英語／華語軌道分類。
+- **做了什麼**：
+  - `ACAD-04`：`content/catalog.json` 升級三層架構（35 科全數對齊 `lib/academy/registry.ts` 的 `disciplineCode`／`layer`，零漂移）；既有 21 科／63 模組／126 規劃課零遺失，`paths` 被逗號拆斷的 steps 修復（每步＝課程編號＋完整課名）；`C01`–`C12`、`HUM-01`、`STEM-01` 僅標 `planned` 且 `modules: []`，不捏造課名；僅 `11.2` 為 `open`，第 `11` 科與其所屬模組「課程設計理論與架構」標 `partially-open`。新增 `lib/academy/catalog.ts`（`validateCatalog`：代碼已知、層級零漂移、狀態誠實、ID 唯一、路徑可解析、已開課不得掛在 `planned` 學科／模組下，未來科目如 `HIST-01` 註冊後即可掛入）、`content/catalog.schema.json`，並納入 `scripts/check-content.ts`。`messages/{zh,en}/academy.ts` 移除過時「二十一學科、一百二十六門課」口徑。
+  - `ACAD-05`：學院頁接入目錄，每科原生 `<details>/<summary>` 預設收合展開 L3 規劃模組（鍵盤可操作、`:focus-visible` 明確）；無 L3 細目者誠實顯示研究規劃中；領域內以「全學科共同核心／群組核心／單科專精」區段小標題分組，單列無 badge（守 2026-12-28 裁示）；模組標籤依實際狀態顯示（規劃中／部分已開課／已開課）；英文頁誠實標註規劃模組名稱尚待翻譯。
+  - 搜尋介面（裁示）：`app/[locale]/academy/AcademySearch.tsx`＋`lib/academy/search.ts`，一個搜尋框查已開課課程／學科／學習路徑／規劃中課程，單一結果列表，僅以結果種類篩選，不分英語／華語／其他科目軌道；移除軌道切換列與 `tracks` 文案，全部 35 科不分類並列瀏覽。舊 `?track=` 不再篩選或標籤本頁，僅透傳進課程連結保留 `ACAD-01`/`03` 工作表範例上下文（非法值過濾）；體驗入口誠實標示「以英文文法為例」。已開課的 `11.2` 不出現在「規劃中課程」篩選，搜 `11.2` 或其課名直達已開課課程。
+  - 中文全「您」；未動 `content/courses/*` 與案例數據（`24/28`、`9/28`、`32%`）。
+- **驗證（本機）**：`npm run check:content` 通過（含 `catalog.json`）；`npm run lint` 0 errors（5 個既有 warnings）；`npm test` **230/230 通過**（含新增 `tests/academy-search.test.ts`、強化 `tests/catalog.test.ts`）；`npx next typegen && npx tsc --noEmit` 0 errors；`npm run build:agent`、`npm run build` 通過。本機 `next start` 實抓 `/zh/academy` 與 `/en/academy?track=mandarin`：搜尋框在、35 個 `<details>`、無「您教的是哪一個科目」與軌道文案、`?track=mandarin` 透傳進課程連結、英文頁待翻譯提示與 `Partially open` 皆在。
+- **未驗證／既有狀況**：學院頁因讀 `searchParams` 維持動態渲染（`main` 既有行為，非本票引入）；`390×844`／`1440×900` 視覺走查、實體手機與鍵盤實測、CI、部署皆未做；本分支僅本機 commit，**未推送**，待戴良維核准。
+- **下一步**：獨立審查代理驗收 `ACAD-04`/`05` 與搜尋介面（重點：目錄與註冊表零漂移、無捏造課名、無單列 badge、搜尋不分軌道）；核准後再推送合併。
+
 最後更新：2027-01-01（路加：`ACAD-03` 同步 `main` `485ebb3` 並解 `PROGRESS.md` 衝突，分支 `feat/acad-03-track-worksheet-examples`）
 ## 2027-01-01 路加：`ACAD-03` 同步 `main` 並解衝突
 
@@ -388,3 +401,10 @@ FIX-01 gitleaks CI（增量掃描、自訂金鑰檔規則，本機 binary 實測
 - OEW 1.0（weiwei-alvin/Open-Educator-Web main a9176e8e）文檔 621 份（13.28 MB）去重搬入 docs/legacy-1.0/：搬入 616 份（13.24 MB，research 500、docs 40、design 31、peer 11 等），跳過 5 份（AGENTS/PROGRESS/README 2.0 同路徑新版取代；2 份 LICENSE.txt 與 2.0 內容完全相同）。原文未改，NEEDS REVIEW 標示保留；索引 docs/legacy-1.0/INDEX.md。
 
 - 2026-12-31：修 catalog 漏接 4 拆檔（34e80c8）Vercel READY；open-educator-web.pages.dev 302 轉址 2.0，1.0 舊部署全刪（剩轉址版 1 個），GitHub 自動部署關閉。
+
+- 2027-01-01（小卡）：歷史科 HIST-01～03 研究與設計文件（分支 `hist-research`，基於 origin/main `6a16e9c`，worktree `~/workspace/projects/oew-hist-wt`，本機 commit、未推送、未部署、未改產品程式碼／SPEC／registry，歷史軌未上線）。
+  - HIST-01（S01）：`Outputs/S01-history/` 六檔——研究報告、來源 28 筆（證據四分法，多為 Abstract-Only/Syllabus/Title-Only 誠實標示）、學程比較 14 列（國際 8＋台灣 6）、BoK/PCK 24 項、迷思 12 項、交接 checkpoint。四套標準（課綱／教師專業標準／教檢專門科目／升學測驗）嚴格區分；無編造頁碼／DOI／數據，效果數字皆摘要轉述。
+  - HIST-02（S02）：`Outputs/S02-history/` 12 項交付＋`validate_s02.py`、MANIFEST、SHA256SUMS，打包 `Outputs/OEW-S02-history-Deliverables.zip`（testzip、sha256sum -c 實跑通過）。HUM-01 保留名稱並提案明定邊界；專精 HIST-01～07、課程 10 門（規劃值學習 54＋實作 45 小時）；不使用 replacedUniversal；確認 06 未入歷史軌；BoK 24 項全數分流；能力映射 29 列×14 欄（正式 78 項，缺漏 HIST-EXT-01～04 提案）；DAG 腳本驗證 0 循環／0 失效 ID／0 TBD／0 孤立課程。
+  - HIST-03（S03）：`Outputs/S03-history/` 旗艦課 `hist-source-evidence` UbD 藍圖（6 模組、規劃值）、15 分鐘微課程（claims_classroom_transfer=false、L1 上限）、工作表範例 JSON（track: history、一小步／預測留白）、作者自檢表含給專家 5 問。方法卡書目層級、頁碼標 PAGE-TO-VERIFY。
+  - 驗證：`npm run lint` 0 錯誤（5 既有警告，非本批檔案）；`npm test` 222/222；CSV/JSON 全數可解析；S03 中文無「你」。驗證層級僅本機文件與既有測試，未做專家審查、真人試學、瀏覽器走查。
+  - 待辦不執行：HIST-04 專家審查、HIST-05 試學、HIST-06 使用者拍板（見 `Outputs/README-history.md`）。全部文件標 NEEDS REVIEW / Proposed-Needs-Expert-Review / draft-pilot。

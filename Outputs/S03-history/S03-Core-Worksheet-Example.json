@@ -1,0 +1,28 @@
+{
+  "track": "history",
+  "status": "draft-pilot",
+  "reviewStatus": "NEEDS REVIEW",
+  "note": "共同核心（逆向設計單元三）工作表範例草稿；一小步/預測/對照留白，不替老師代寫",
+  "zh": {
+    "topic": "國中歷史：清代臺灣開港通商的影響（範例主題）",
+    "outcome": "學生能用兩份立場不同的史料，論證開港對臺灣社會的影響，並指出證據限制",
+    "evidence": "論證短文：主張＋至少兩處引句支撐＋處理一份衝突證據＋一句限制說明",
+    "activities": "來源三問對讀→因果網絡圖→口頭論證→寫作與同儕規準互評→修訂",
+    "scaffolding_removal": "第一輪給三問提示卡與句型鷹架，第二輪撤除提示卡，遷移題無鷹架",
+    "parallel_check": "換日治時期史料組，無提示完成同型論證，判讀是否仍抄句",
+    "one_small_step": "",
+    "prediction": "",
+    "later_comparison": ""
+  },
+  "en": {
+    "topic": "Junior high history: effects of opening Taiwan's ports in the Qing period (example topic)",
+    "outcome": "Students argue the effects of port opening using two sources with different stances and state evidence limits",
+    "evidence": "Short argument: claim, at least two cited lines, one conflicting source addressed, one sentence on limits",
+    "activities": "Three-question source reading, causal network, oral argument, writing with peer rubric review, revision",
+    "scaffolding_removal": "Prompt card and sentence frames in round one; removed in round two and in the transfer task",
+    "parallel_check": "New source set from the Japanese period, same argument type without prompts",
+    "one_small_step": "",
+    "prediction": "",
+    "later_comparison": ""
+  }
+}

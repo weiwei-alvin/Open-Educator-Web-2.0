@@ -194,7 +194,8 @@ test("all 35 registered disciplines have bilingual names and Chinese copy addres
   const zhCopy = JSON.stringify({
     intro: zh.intro,
     layers: zh.layers,
-    tracks: zh.tracks,
+    search: zh.search,
+    groups: zh.groups,
     domains: zh.domains,
     disciplines: zh.disciplines,
   });
@@ -226,9 +227,11 @@ test("universal core view shows only 15 universal disciplines and no language or
   assert.equal(courseMatchesUniversalCore({ discipline: "05" }), false);
   assert.equal(courseMatchesUniversalCore({ discipline: "C04" }), false);
 
+  // Track data stays in the registry (2027-01-01 search ruling removes
+  // only the track-classification UI, not the underlying data).
   assert.deepEqual(getPublicTracks().map((t) => t.id), ["english", "mandarin"]);
-  assert.ok(zh.tracks.core.label.length > 0 && en.tracks?.core?.label);
-  assert.ok(!JSON.stringify(zh.tracks.core).includes("你"));
+  assert.ok(zh.search.label.length > 0 && en.search?.label);
+  assert.ok(!JSON.stringify(zh.search).includes("你"));
 });
 
 test("navigation tour/help align with three-tier architecture and CSS fits long discipline codes (ACAD-02)", () => {

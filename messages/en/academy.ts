@@ -4,7 +4,7 @@ import type { academy as source } from "../zh/academy";
 export const academy: Translation<typeof source> = {
   title: "Academy",
   intro:
-    "A universal core, a cluster core shared by related subjects, plus the specialization for the subject you teach. This is a knowledge skeleton that shows what the teaching profession is made of, not a fixed order of study.",
+    "Search directly for the course, discipline or learning path you want — no need to pick a subject category first. Results list open courses, every discipline, and planned topic modules, so you can see what the teaching profession is made of.",
   firstCourse: {
     label: "First course",
     syllabusLink: "See the 24-hour backward design syllabus",
@@ -21,54 +21,51 @@ export const academy: Translation<typeof source> = {
     cluster: {
       title: "Cluster core (as needed)",
       summary:
-        "Shared by related subjects: language tracks share Second Language Acquisition; humanities (textual and historical source inquiry) and STEM (abstract representation and empirical reasoning) will attach by cluster as subjects launch.",
+        "Shared by related subjects: language subjects share Second Language Acquisition; humanities (textual and historical source inquiry) and STEM (abstract representation and empirical reasoning) will attach by cluster as subjects launch.",
     },
     subject: {
       title: "Subject specialization",
       summary:
-        "Only the content knowledge (CK) and pedagogical content knowledge (PCK) unique to each subject. English and Mandarin tracks are open now; other subjects will open after research and expert review.",
+        "Only the content knowledge (CK) and pedagogical content knowledge (PCK) unique to each subject. English and Mandarin disciplines are listed below; other subjects will open after research and expert review, and everything is searchable in one place.",
     },
   },
-  tracks: {
-    label: "Which subject do you teach?",
-    byId: {
-      english: {
-        label: "Teaching English",
-        intro:
-          "The English track: fifteen universal-core disciplines, one language-cluster discipline (Second Language Acquisition), plus five English specialization disciplines, twenty-one in five domains.",
-        status: "All three units of the first course are ready to take. More courses and disciplines will open over time.",
-        specializationDomain: "Language Education Specialization",
-      },
-      mandarin: {
-        label: "Teaching Mandarin",
-        intro:
-          "The Mandarin track: the universal core, the language-cluster discipline (Second Language Acquisition), plus twelve Mandarin specialization disciplines (four of which extend materials, assessment, digital teaching and classroom management), twenty-three in five domains.",
-        status: "Mandarin specialization courses will open over time. The first Mandarin case is in preparation.",
-        specializationDomain: "Language Education Specialization",
-      },
+  search: {
+    label: "Search courses, disciplines and paths",
+    placeholder: "Type a keyword, e.g. backward design, assessment, Mandarin",
+    hint: "Before you type, open courses, learning paths and all disciplines are listed. Once you search, planned courses are included too.",
+    results: "{count} results",
+    empty: "No matches. Try another keyword, or clear the search to see every discipline.",
+    clear: "Clear search",
+    kinds: {
+      all: "All",
+      course: "Open courses",
+      discipline: "Disciplines",
+      path: "Learning paths",
+      planned: "Planned courses",
     },
-    core: {
-      label: "Other subjects (common core)",
-      intro:
-        "Fifteen universal-core disciplines across foundations, curriculum and instruction, classroom practice, and professionalism and governance, shared by teachers of every subject.",
-      status:
-        "The cross-subject universal-core course (Backward Design) is open now; cluster cores and specializations for other subjects will open after research and expert review.",
-      specializationDomain: "Subject Education Specialization",
-      emptySpecialization:
-        "Cluster cores and subject specializations for other subjects will open here after research and expert review. You can start with the fifteen universal-core disciplines across the other four domains.",
-    },
+  },
+  groups: {
+    universal: "Universal core",
+    cluster: "Cluster core",
+    subject: "Subject specialization",
+    plannedModules: "View planned modules ({count})",
+    plannedNote: "Most topic modules below are planned: not open yet and not expert-reviewed. Where a module is marked partially open, only its marked course can be taken.",
+    researching: "Topic modules for this discipline are under research and planning. They will be published after research and expert review.",
+    browseHeading: "All disciplines",
+    browseIntro: "Every discipline across the five domains, in one list with no subject categories. Expand any discipline to see its planned topic modules.",
   },
   catalog: {
-    title: "Full course catalog (planning edition)",
-    summary: "Five domains, twenty-one disciplines, sixty-three topic modules, and 126 courses. This catalog is a planning edition: only 11.2 Backward Design is open; the rest are marked as planned and not yet available. Course titles below are in Chinese pending translation.",
-    pathsTitle: "Five problem-based paths",
+    title: "Course and topic-module catalog (planning edition)",
+    summary: "The catalog follows the three-tier architecture: universal core, cluster core and subject specialization. Only courses marked open can be taken; the rest are planned and not yet available, so please read it as a map. Disciplines whose research is not settled are marked planned only, with no invented module or course names.",
+    pathsTitle: "Problem-based learning paths",
     pathsIntro: "Start from the difficulty in front of you and follow a path course by course.",
     browse: "Browse courses in this discipline",
     planned: "Planned",
+    partiallyOpen: "Partially open",
     open: "Open — see syllabus",
     prerequisite: "Required prerequisite",
     suggested: "Suggested before",
-    mandarinNote: "The catalog currently covers the English-teaching track; the Mandarin specialization catalog is in planning, and the common-core courses apply to you as well.",
+    mandarinNote: "Planned module titles below are currently in Chinese pending translation.",
   },
   domains: {
     foundations: "Foundations of Education",
