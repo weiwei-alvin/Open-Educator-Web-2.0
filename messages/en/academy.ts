@@ -41,6 +41,16 @@ export const academy: Translation<typeof source> = {
         specializationDomain: "Language Education Specialization",
       },
     },
+    core: {
+      label: "Other subjects (common core)",
+      intro:
+        "Fifteen universal-core disciplines across foundations, curriculum and instruction, classroom practice, and professionalism and governance, shared by teachers of every subject.",
+      status:
+        "The cross-subject universal-core course (Backward Design) is open now; cluster cores and specializations for other subjects will open after research and expert review.",
+      specializationDomain: "Subject Education Specialization",
+      emptySpecialization:
+        "Cluster cores and subject specializations for other subjects will open here after research and expert review. You can start with the fifteen universal-core disciplines across the other four domains.",
+    },
   },
   catalog: {
     title: "Full course catalog (planning edition)",

@@ -1,5 +1,20 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
+最後更新：2026-12-31（agy：`ACAD-02` 同步 `main` `3e07fb9`、解衝突 `F-02` 並修復極窄螢幕溢出 `F-01`，分支 `feat/acad-02-universal-view-and-layout`）
+## 2026-12-31 agy：`ACAD-02` 全學科共同核心視圖＋放寬代碼欄寬＋三層導覽文案對齊（分支 `feat/acad-02-universal-view-and-layout`）
+
+- **做了什麼**：
+  - `lib/academy/registry.ts` 與 `app/[locale]/academy/structure.ts`：新增 `UNIVERSAL_VIEW_ID`（`"core"`）、`resolveUniversalDomains`（恰取 `universal` 15 科，領域 Ⅱ 回傳 `[]`）與 `courseMatchesUniversalCore`（排除 `06`、語言專精與限定特定軌道的課程）；**未**在 `TRACKS` 新增假公開科目，`getPublicTracks()` 維持 `["english", "mandarin"]`。
+  - `app/[locale]/academy/page.tsx`：軌道切換列新增第三入口「其他科目（共同核心）」（`?track=core`）；切至通用視圖時僅顯示 15 科全學科共同核心與跨科課程（`backward-design`），領域 Ⅱ 顯示誠實的規劃中說明區塊（`.emptyDomain`），**無**單列「共同核心／專精」小標籤回歸。同步 `main`（`3e07fb9`，含 `ACAD-01`）時解決 `F-02` 衝突：以 `trackQuery = normalizeAcademyTrack(isCoreView ? UNIVERSAL_VIEW_ID : activeTrack!.id, publicTracks)` 統一處理預設、華語與 `core` 視圖的 `?track=` 傳遞。
+  - `app/[locale]/academy/academy.module.css`：`.heading, .row` 編號欄寬由固定 `2.25rem` 放寬至 `5rem`（桌機 `>=56rem` 處 `.heading` 維持 `2.25rem`，`.row` 全寬度維持 `5rem`），`.number` 加 `white-space: nowrap` 以容納 `HUM-01`／`STEM-01`／`HIST-01`／`MATH-01`；新增 `.emptyDomain` 樣式（僅用 `var(--radius)` 與無陰影）。並針對 Claude `REV-ACAD-02` 的 `F-01` 修復極窄螢幕（`320px`/`344px`）溢出：`.row > .course` 補 `min-width: 0; max-width: 100%`、`.row > .course > span` 與 `.emptyDomain > span` 允許 `white-space: normal; overflow-wrap: break-word` 換行，且於 `@media (max-width: 30rem)` 將 `.row > .course` 改為 `grid-column: 1 / -1` 展開全寬。
+  - `messages/{zh,en}/academy.ts`：新增 `tracks.core` 中英對照文案（中文全「您」、無白名單外英文）。
+  - `messages/{zh,en}/navigation.ts`：保留 `ACAD-01` 的三類 `hints.course`／`courseFull`／`courseMicro`，並更新 `tour.steps[2]` 與 `help.sections[3]` 移除舊「英文或華語專精」口徑。
+  - `tests/academy-track.test.ts`：涵蓋 `?track=core` 15 科邊界、`courseMatchesUniversalCore`、無舊導覽字串、CSS 欄寬／不換行、`F-01` 換行與全寬規則，以及 `F-02` 的 `core` 視圖 `withTrackQuery`/`academyHref` 往返。
+  - 未更動 `content/courses/*` 與鎖定案例數據（`24/28`、`9/28`、`32%`）。
+- **驗證到哪一層（本機，同步 `main` `3e07fb9` 與修復 `F-01` 後）**：衝突標記 `CONFLICT_EXIT=1`（0 筆）、舊口徑 `OLD_COPY_EXIT=1`（0 筆）、`npm run check:content` 通過、`npm test` 217/217 通過（0 fail）、`npm run lint` 0 errors（5 個既有 warnings）、`npx next typegen && npx tsc --noEmit` 0 errors、`npm run build:agent` 通過、`npm run build` 通過（Turbopack、88/88 靜態頁面）；本機 `next start` SSR 確認 `/zh/academy?track=core`、`/en/academy?track=core`、`/zh/academy?track=mandarin` 與預設 `/zh/academy` 之 `?track=` 連結與 15 科邊界正確；本機無頭 Chrome（CDP）實測 `/en/academy`、`/en/academy?track=core`、`/zh/academy`、`/zh/academy?track=core` 於 `320`、`344`、`360`、`390`、`1440`px 皆 **`overflowX <= 0`**，且注入長代碼 `HUM-01`/`STEM-01`/`HIST-01`/`MATH-01` 於 `320`/`390`/`1440`px 皆單行無重疊（`numW: 80, gap: 8, singleLine: true`）。
+- **未完成／未驗證**：GitHub Actions CI（repo 目前無 workflow）、Vercel 預覽／正式部署實走查、實體手機／Safari／鍵盤操作、Claude 以新 SHA 複驗 `REV-ACAD-02`。另註無頭 Chrome 在 `320–390px` 掃描到的頂部導覽列水平滾動項（`Portfolio`/`Library`/`Community` 等）屬既有頁首 nav 行為，非本票引起（未造成整頁 `scrollWidth > innerWidth`）。
+- **下一步**：交獨立審查代理（Claude）以新 commit SHA 複驗 `feat/acad-02-universal-view-and-layout`（重點確認 `F-01` 320/344px 歸零與 `F-02` `core` 往返）；過關並獲戴良維核准合併後，再同步 `ACAD-03`（`1097b9a`）。
+
 最後更新：2026-12-31（agy：`ACAD-01` 實作，分支 `fix/acad-01-course-hint-and-track-link` 基於 `origin/main` `54b8b56`）
 ## 2026-12-31 agy：`ACAD-01` 修正通用課程落地頁寫死「現在完成式」提示＋保留 `?track=` 軌道上下文（分支 `fix/acad-01-course-hint-and-track-link`）
 

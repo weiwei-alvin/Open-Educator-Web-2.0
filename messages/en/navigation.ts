@@ -60,7 +60,7 @@ export const navigation: Translation<typeof source> = {
     steps: [
       { title: "Two doors, pick one", body: "Two doors: this round's shared experiment, or name a stuck classroom moment. Not sure where to start? Start with what is stuck." },
       { title: "First course: backward design", body: "Through the present perfect example, in 15 to 45 minutes, ending with one small step for your own lesson." },
-      { title: "The Academy is a training map", body: "A common core plus English or Mandarin specialization. See the whole map, then choose what to build." },
+      { title: "The Academy is a training map", body: "A universal core, a cluster core, and subject specialization—English and Mandarin tracks are open first, with other subjects added as research completes. See the whole map, then choose what to build." },
       { title: "Help lives here", body: "Forgot how something works, or want this tour again? Come back through Help in the menu." },
       { title: "My learning picks up where you left off", body: "Courses you started and experiments awaiting a report live here, ready when you return." },
     ],
@@ -96,7 +96,7 @@ export const navigation: Translation<typeof source> = {
       { title: "Meet OEW", body: "A training and shared-experiment space for teachers: learn a method, try it in class, experiment with peers.", link: "Read about OEW" },
       { title: "First visit", body: "Pick one thing from the home page: solve a teaching problem, or look at the course first.", link: "Start from home" },
       { title: "Solve a teaching problem", body: "Name the stuck moment, clarify likely causes, confirm the consent card, then enter the micro-course.", link: "Go to the micro-course" },
-      { title: "Learn and train", body: "The Academy is a training map: a common core plus English or Mandarin specialization, courses opening over time.", link: "See the Academy" },
+      { title: "Learn and train", body: "The Academy is a training map: a universal core, a cluster core, and subject specialization. English and Mandarin tracks are open first, with other subjects added as research completes.", link: "See the Academy" },
       { title: "Classroom practice", body: "Turn a method into one small step, report evidence and reflection, then keep, adjust or stop.", link: "See my learning" },
       { title: "AI and your data", body: "The whole flow works without AI. When AI is used, you see the content before it is sent. Learning records stay in your browser by default.", link: "See your portfolio" },
     ],

@@ -9,7 +9,14 @@ import { courseHref, normalizeAcademyTrack, syllabusHref, withTrackQuery } from 
 import { getMessages } from "@/lib/i18n";
 import { defaultLocale, isLocale } from "@/lib/locale";
 import styles from "./academy.module.css";
-import { courseMatchesTrack, getPublicTracks, resolveTrackDomains } from "./structure";
+import {
+  UNIVERSAL_VIEW_ID,
+  courseMatchesTrack,
+  courseMatchesUniversalCore,
+  getPublicTracks,
+  resolveTrackDomains,
+  resolveUniversalDomains,
+} from "./structure";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/academy">): Promise<Metadata> {
   return { title: getMessages((await params).locale).academy.title };
@@ -22,13 +29,20 @@ export default async function AcademyPage({
   const { locale } = await params;
   const publicTracks = getPublicTracks();
   const requested = (await searchParams).track;
-  const activeTrack =
-    publicTracks.find((item) => item.id === requested) ?? publicTracks[0];
-  const trackQuery = normalizeAcademyTrack(activeTrack.id, publicTracks);
+  const isCoreView = requested === UNIVERSAL_VIEW_ID;
+  const activeTrack = isCoreView
+    ? undefined
+    : (publicTracks.find((item) => item.id === requested) ?? publicTracks[0]);
+  const trackQuery = normalizeAcademyTrack(
+    isCoreView ? UNIVERSAL_VIEW_ID : activeTrack!.id,
+    publicTracks,
+  );
   const { academy: m, common, course: courseMessages } = getMessages(locale);
   const language = isLocale(locale) ? locale : defaultLocale;
-  const trackCopy = m.tracks.byId[activeTrack.id as keyof typeof m.tracks.byId];
-  const activeDomains = resolveTrackDomains(activeTrack);
+  const trackCopy = isCoreView
+    ? m.tracks.core
+    : m.tracks.byId[activeTrack!.id as keyof typeof m.tracks.byId];
+  const activeDomains = isCoreView ? resolveUniversalDomains() : resolveTrackDomains(activeTrack!);
 
   // Every catalog course appears under its discipline (FIX-25): a new
   // course is listed here by registering it, with no page edit.
@@ -41,7 +55,9 @@ export default async function AcademyPage({
     title: localize<string>(course.title, language),
   }));
   const firstCourse = allCatalog[0];
-  const catalog = allCatalog.filter((course) => courseMatchesTrack(course, activeTrack));
+  const catalog = allCatalog.filter((course) =>
+    isCoreView ? courseMatchesUniversalCore(course) : courseMatchesTrack(course, activeTrack!),
+  );
 
   const disciplineName = (code: string) =>
     m.disciplines[code as keyof typeof m.disciplines] ?? code;
@@ -116,17 +132,25 @@ export default async function AcademyPage({
           <span>{m.tracks.label}</span>
           {publicTracks.map((item) => {
             const itemCopy = m.tracks.byId[item.id as keyof typeof m.tracks.byId];
+            const current = !isCoreView && activeTrack?.id === item.id;
             return (
               <Link
                 key={item.id}
                 href={item.id === publicTracks[0].id ? `/${locale}/academy` : `/${locale}/academy?track=${item.id}`}
-                aria-current={activeTrack.id === item.id ? "page" : undefined}
-                className={activeTrack.id === item.id ? styles.trackCurrent : styles.track}
+                aria-current={current ? "page" : undefined}
+                className={current ? styles.trackCurrent : styles.track}
               >
                 {itemCopy.label}
               </Link>
             );
           })}
+          <Link
+            href={`/${locale}/academy?track=${UNIVERSAL_VIEW_ID}`}
+            aria-current={isCoreView ? "page" : undefined}
+            className={isCoreView ? styles.trackCurrent : styles.track}
+          >
+            {m.tracks.core.label}
+          </Link>
         </nav>
         <p>{trackCopy.intro}</p>
       </div>
@@ -145,9 +169,16 @@ export default async function AcademyPage({
                   <h2 id={`domain-${key}`}>{domainTitle}</h2>
                 </div>
               </div>
-              <ol className={styles.list}>
-                {disciplines.map((code) => disciplineRow(code))}
-              </ol>
+              {disciplines.length > 0 ? (
+                <ol className={styles.list}>
+                  {disciplines.map((code) => disciplineRow(code))}
+                </ol>
+              ) : (
+                <div className={styles.emptyDomain}>
+                  <p>{m.tracks.core.emptySpecialization}</p>
+                  <StatusTag>{common.status.comingSoon}</StatusTag>
+                </div>
+              )}
             </section>
           );
         })}
