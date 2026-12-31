@@ -1,5 +1,12 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
+最後更新：2027-01-01（小卡：能力架構三份移至正式位置，分支 `competency-official`）
+## 2027-01-01 小卡：能力架構三份文件移至正式位置 `research/competency/`
+
+- **做了什麼**：`COMP-001/Teacher-Competency-Framework.md`、`COMP-001/Competency-Register.csv`、`COMP-002/Competency-Level-Descriptors.csv` 自 `docs/legacy-1.0/research/competency/` 以 `git mv` 移至 `research/competency/`（內容未改，NEEDS REVIEW 標示保留）；legacy 原檔刪除，`docs/legacy-1.0/INDEX.md` 同步（legacy 現存 613 份、research 497 份、三份標註已移至正式位置）。`docs/oew-new-subject-sop.md` 既有引用本就指向正式路徑，搬移後有效；全 repo 無其他指向 legacy 路徑的引用。
+- **驗證**：lint＋test 見 commit 前實跑結果。
+- **未完成**：推送需核准；刪除檔推送需逐檔 delete_file。
+
 最後更新：2026-12-31（agy：`ACAD-02` 同步 `main` `3e07fb9`、解衝突 `F-02` 並修復極窄螢幕溢出 `F-01`，分支 `feat/acad-02-universal-view-and-layout`）
 ## 2026-12-31 agy：`ACAD-02` 全學科共同核心視圖＋放寬代碼欄寬＋三層導覽文案對齊（分支 `feat/acad-02-universal-view-and-layout`）
 
