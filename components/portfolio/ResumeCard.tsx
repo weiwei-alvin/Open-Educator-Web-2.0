@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import { TrackLink } from "../navigation/TrackLink";
 import type { Unit, WorksheetBlock } from "@/lib/course/types";
 import type { Messages } from "@/lib/i18n";
 import type { Locale } from "@/lib/locale";
@@ -76,12 +76,12 @@ export function ResumeCard({ part, messages: m, only }: Props) {
         </>
       )}
       <p>
-        <Link
+        <TrackLink
           href={to(ask === "unit" ? unit.id : ask === "sheet" ? sheetUnitId : "practice")}
           onClick={() => record && updatePortfolio((stored) => setCurrent(stored, record.id))}
         >
           {m.links[ask]}
-        </Link>
+        </TrackLink>
       </p>
     </section>
   );
