@@ -253,3 +253,32 @@ export function courseMatchesTrack(
   const domains = resolveTrackDomains(track, options);
   return domains.some((domain) => domain.disciplines.includes(course.discipline));
 }
+
+export const UNIVERSAL_VIEW_ID = "core" as const;
+
+export function resolveUniversalDomains(
+  options?: Pick<ResolveOptions, "disciplines">,
+): DomainGroup[] {
+  const disciplines = options?.disciplines ?? DISCIPLINES;
+  const universal = disciplines.filter((item) => item.layer === "universal");
+  return DOMAIN_ORDER.map(({ key, numeral }) => ({
+    key,
+    numeral,
+    disciplines: universal
+      .filter((item) => item.domain === key)
+      .sort(compareDisciplines)
+      .map(({ code }) => code),
+  }));
+}
+
+export function courseMatchesUniversalCore(
+  course: { discipline: string; tracks?: readonly string[] },
+  options?: Pick<ResolveOptions, "disciplines">,
+): boolean {
+  if (course.tracks && course.tracks.length > 0) {
+    return false;
+  }
+  return resolveUniversalDomains(options).some((domain) =>
+    domain.disciplines.includes(course.discipline),
+  );
+}

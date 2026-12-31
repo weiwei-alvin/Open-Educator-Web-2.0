@@ -1,4 +1,20 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
+
+最後更新：2026-12-31（agy：`ACAD-02` 實作，分支 `feat/acad-02-universal-view-and-layout` 基於 `origin/main` `54b8b56`）
+## 2026-12-31 agy：`ACAD-02` 全學科共同核心視圖＋放寬代碼欄寬＋三層導覽文案對齊（分支 `feat/acad-02-universal-view-and-layout`）
+
+- **做了什麼**：
+  - `lib/academy/registry.ts` 與 `app/[locale]/academy/structure.ts`：新增 `UNIVERSAL_VIEW_ID`（`"core"`）、`resolveUniversalDomains`（恰取 `universal` 15 科，領域 Ⅱ 回傳 `[]`）與 `courseMatchesUniversalCore`（排除 `06`、語言專精與限定特定軌道的課程）；**未**在 `TRACKS` 新增假公開科目，`getPublicTracks()` 維持 `["english", "mandarin"]`。
+  - `app/[locale]/academy/page.tsx`：軌道切換列新增第三入口「其他科目（共同核心）」（`?track=core`）；切至通用視圖時僅顯示 15 科全學科共同核心與跨科課程（`backward-design`），領域 Ⅱ 顯示誠實的規劃中說明區塊（`.emptyDomain`），**無**單列「共同核心／專精」小標籤回歸。
+  - `app/[locale]/academy/academy.module.css`：`.heading, .row` 編號欄寬由固定 `2.25rem` 放寬至 `5rem`（桌機 `>=56rem` 處 `.heading` 維持 `2.25rem`，`.row` 全寬度維持 `5rem`），`.number` 加 `white-space: nowrap` 以容納 `HUM-01`／`STEM-01`／`HIST-01`／`MATH-01`；新增 `.emptyDomain` 樣式（僅用 `var(--radius)` 與無陰影）。
+  - `messages/{zh,en}/academy.ts`：新增 `tracks.core` 中英對照文案（中文全「您」、無白名單外英文）。
+  - `messages/{zh,en}/navigation.ts`：更新 `tour.steps[2]` 與 `help.sections[3]`，移除舊「英文或華語專精」口徑，對齊三層全學科架構。
+  - `tests/academy-track.test.ts`：新增 2 項測試涵蓋 `?track=core` 15 科邊界、`courseMatchesUniversalCore`、無舊導覽字串與 CSS 欄寬／不換行檢查。
+  - 未更動 `content/courses/*` 與鎖定案例數據（`24/28`、`9/28`、`32%`）。
+- **驗證到哪一層（本機）**：舊口徑字串搜尋 `OLD_COPY_EXIT=1`（0 筆）、`npm run check:content` 通過、`npm test` 215/215 通過（0 fail）、`npm run lint` 0 errors（5 個既有 warnings）、`npx next typegen && npx tsc --noEmit` 0 errors、`npm run build:agent` 通過、`npm run build` 通過（Turbopack、88/88 靜態頁面）；本機 `next start` SSR 實測 `/zh/academy?track=core` 與 `/en/academy?track=core` 皆 HTTP 200、恰含 15 科（`01–04`, `11–21`，零 `06`／`05`／`C01`）、領域 Ⅱ 誠實說明與 `aria-current="page"` 正確，`/zh/academy` 維持 21 科與「英文教學」為預設選中。
+- **未完成／未驗證**：GitHub Actions CI、預覽／正式部署、真瀏覽器截圖與手機 `390×844`／桌機 `1440×900` 視覺走查（含實測長代碼 `HUM-01`/`HIST-01` 渲染畫面）、獨立審查代理複驗（`REV-ACAD-02`）。
+- **下一步**：交付獨立審查代理依 `REV-ACAD-02` 驗收分支 `feat/acad-02-universal-view-and-layout`；此外提醒 `messages/*/navigation.ts` 的 `tour.steps[1]` 仍含「拿現在完成式當例子」，若欲全面去單科化可另開微調票；工程下一張為 `ACAD-03`（依 `track` 切換工作表範例，待 `ACAD-02` 核准合併後接續）。
+
 ## 2026-12-31 小卡：照 SOP v2.0 標竿重做全課62節（分支 `sop-rewrite-62`，未推送）
 
 使用者裁示照 docs/course-design-sop 的 SOP v2.0＋M3 3.1 demo 厚度重做全課。三線並行（M0-M2／M3-M5／M6-M8）後整合：每節教學本體四件套（真實情境150-300字、講透原理400-800字、專家帶著想拆解350-600字含改過頭反例、正反例 compare＋judge→answer 引導過渡），教學中文合計約1200-2200字/節（s31 照 demo After 全文轉寫為例外，較長）；每模組至少1 method-card（APA7、supports 書目層級引用未讀全文核對）＋1 glossary，每節至少1 compare；每節只留1聚焦任務，刪 -answer 偷塞作業與重複寫作框（m1-three-minute-1/2/3、m2-transfer、m3/m4/m5-task-*-7 併入 output、m8-revise/transfer/reflect，舊答案進 orphaned 不遺失）。中英同步、中文全您、案例數據鎖定不漂移、既有 id 除上述刪除外不改名。拆檔新增 m0.part2/m1.part4/m4.part2/m7.part2，單檔皆<100KB。舊測試與 SOP 衝突處更新預期：FIX-13 每節≤7區塊上限改為四件套存在檢查、末節 task 改認 output（tests/bd-dedup、bd-coverage）。驗證：check:content 通過、npm test 211/211、lint 0 錯誤（5既有警告）。未驗證：真瀏覽器/手機閱讀、試學、專家頁碼核對、minutes 未調整（測試鎖定，文案標規劃值與教學四成分配）。未推送，待核准。

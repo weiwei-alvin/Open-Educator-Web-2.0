@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import {
   CLUSTERS,
@@ -10,11 +11,14 @@ import {
   MANDARIN_SPECIALIZATION,
   TRACKS,
   UNIVERSAL_CORE,
+  UNIVERSAL_VIEW_ID,
   courseMatchesTrack,
+  courseMatchesUniversalCore,
   getDiscipline,
   getPublicTracks,
   resolveTrackDomains,
   resolveTrackLayers,
+  resolveUniversalDomains,
   type DisciplineDef,
   type TrackDef,
 } from "../lib/academy/registry.ts";
@@ -28,6 +32,8 @@ import {
 } from "../app/[locale]/academy/structure.ts";
 import { academy as en } from "../messages/en/academy.ts";
 import { academy as zh } from "../messages/zh/academy.ts";
+import { navigation as enNav } from "../messages/en/navigation.ts";
+import { navigation as zhNav } from "../messages/zh/navigation.ts";
 
 test("universal core is 15 disciplines and excludes language-cluster 06 and subject codes", () => {
   const expected = [
@@ -188,4 +194,48 @@ test("all 35 registered disciplines have bilingual names and Chinese copy addres
     disciplines: zh.disciplines,
   });
   assert.ok(!zhCopy.includes("你"), zhCopy);
+});
+
+test("universal core view shows only 15 universal disciplines and no language or subject codes (ACAD-02)", () => {
+  assert.equal(UNIVERSAL_VIEW_ID, "core");
+  const coreDomains = resolveUniversalDomains();
+  assert.deepEqual(
+    coreDomains.map(({ key, disciplines }) => [key, disciplines]),
+    [
+      ["foundations", ["01", "02", "03", "04"]],
+      ["specialization", []],
+      ["curriculum", ["11", "12", "13", "14", "15"]],
+      ["practice", ["16", "17", "18"]],
+      ["profession", ["19", "20", "21"]],
+    ],
+  );
+  const allCodes = coreDomains.flatMap((d) => d.disciplines);
+  assert.equal(allCodes.length, 15);
+  for (const excluded of ["06", "HUM-01", "STEM-01", ...ENGLISH_SPECIALIZATION, ...MANDARIN_SPECIALIZATION]) {
+    assert.equal(allCodes.includes(excluded), false, `${excluded} must not appear in core view`);
+  }
+
+  assert.equal(courseMatchesUniversalCore({ discipline: "11" }), true);
+  assert.equal(courseMatchesUniversalCore({ discipline: "11", tracks: ["english"] }), false);
+  assert.equal(courseMatchesUniversalCore({ discipline: "06" }), false);
+  assert.equal(courseMatchesUniversalCore({ discipline: "05" }), false);
+  assert.equal(courseMatchesUniversalCore({ discipline: "C04" }), false);
+
+  assert.deepEqual(getPublicTracks().map((t) => t.id), ["english", "mandarin"]);
+  assert.ok(zh.tracks.core.label.length > 0 && en.tracks?.core?.label);
+  assert.ok(!JSON.stringify(zh.tracks.core).includes("你"));
+});
+
+test("navigation tour/help align with three-tier architecture and CSS fits long discipline codes (ACAD-02)", () => {
+  assert.doesNotMatch(JSON.stringify(zhNav), /英文或華語專精/);
+  assert.doesNotMatch(JSON.stringify(enNav), /English or Mandarin specialization/i);
+
+  const css = readFileSync(
+    new URL("../app/[locale]/academy/academy.module.css", import.meta.url),
+    "utf8",
+  );
+  const colMatch = css.match(/\.heading,\s*\.row\s*\{[^}]*grid-template-columns:\s*([0-9.]+)rem\s+minmax\(0,\s*1fr\);/s);
+  assert.ok(colMatch, "expected .heading, .row grid-template-columns rule");
+  assert.ok(Number(colMatch[1]) >= 4.5, `code column too narrow: ${colMatch[1]}rem`);
+  assert.match(css, /\.number\s*\{[^}]*white-space:\s*nowrap;/s);
 });
