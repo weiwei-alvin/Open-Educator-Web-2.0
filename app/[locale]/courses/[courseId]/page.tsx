@@ -1,15 +1,19 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Icon } from "@/components/Icon";
+import { BackToAcademyLink } from "@/components/navigation/BackToAcademyLink";
 import { ContextHint } from "@/components/navigation/ContextHint";
 import { PageIntro } from "@/components/PageIntro";
 import { StatusTag } from "@/components/StatusTag";
 import { ResumeCard } from "@/components/portfolio/ResumeCard";
 import { courses, firstCoursePart } from "@/lib/course/catalog";
 import {
+  academyHref,
   coursePageData,
   courseParams,
+  resolveCourseHint,
   syllabusHref,
   unitHref,
 } from "@/lib/course/routes";
@@ -42,12 +46,15 @@ export default async function CoursePage({ params }: Props) {
   if (!course) notFound();
   const { course: m, common, worksheet, navigation } = getMessages(locale);
   const part = firstCoursePart(locale);
+  const hint = resolveCourseHint(course.hintKind, navigation.hints);
 
   return (
     <div className="page">
       <div className="stack">
         <p className="small">
-          <Link href={`/${locale}/academy`}>{m.backToAcademy}</Link>
+          <Suspense fallback={<Link href={academyHref(locale)}>{m.backToAcademy}</Link>}>
+            <BackToAcademyLink locale={locale} label={m.backToAcademy} />
+          </Suspense>
         </p>
         <PageIntro title={course.title} intro={course.intro} />
         <p className="action-row">
@@ -68,7 +75,7 @@ export default async function CoursePage({ params }: Props) {
           <StatusTag>{m.reviewStatus[course.reviewStatus]}</StatusTag>
         </p>
       </div>
-      <ContextHint purpose={navigation.hints.course.purpose} next={navigation.hints.course.next} />
+      <ContextHint purpose={hint.purpose} next={hint.next} />
       {part?.courseId === course.courseId && (
         <ResumeCard part={part} messages={worksheet.resume} />
       )}

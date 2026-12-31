@@ -2,11 +2,15 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { test } from "node:test";
 import {
+  academyHref,
   courseCrumbLabels,
+  courseHintKind,
   coursePageData,
   courseParams,
   legacyRedirects,
   localizedUnit,
+  normalizeAcademyTrack,
+  resolveCourseHint,
   syllabusHref,
   syllabusParams,
   syllabusView,
@@ -14,10 +18,13 @@ import {
   unitHref,
   unitPageData,
   unitParams,
+  withTrackQuery,
 } from "../lib/course/routes.ts";
 import { loadCourse } from "../lib/course/load.ts";
 import type { Course } from "../lib/course/types.ts";
 import { validateCourse } from "../lib/course/validate.ts";
+import { navigation as zhNav } from "../messages/zh/navigation.ts";
+import { navigation as enNav } from "../messages/en/navigation.ts";
 
 // FIX-25: one course system. A new course goes live by registering its
 // file in the catalog; these tests prove it with a fixture course that
@@ -284,4 +291,62 @@ test("learning_tutor recommends M1-M8 from the catalog syllabus", () => {
   // course (manifest syllabus), not the stale flat duplicate.
   assert.match(build, /loadCourse\("backward-design"\)/);
   assert.match(build, /recommendWhen/);
+});
+
+test("course landing hints follow course structure and drop present-perfect hardcoding (ACAD-01)", () => {
+  const genericShort: Course = {
+    ...fixture,
+    id: "generic-short-course",
+    syllabus: undefined,
+  };
+  assert.equal(courseHintKind(flagship), "full");
+  assert.equal(coursePageData(flagship, "zh").hintKind, "full");
+  assert.equal(courseHintKind(micro), "micro");
+  assert.equal(coursePageData(micro, "en").hintKind, "micro");
+  assert.equal(courseHintKind(genericShort), "general");
+  assert.equal(coursePageData(genericShort, "zh").hintKind, "general");
+
+  for (const hints of [zhNav.hints, enNav.hints]) {
+    const full = resolveCourseHint("full", hints);
+    const general = resolveCourseHint("general", hints);
+    const microHint = resolveCourseHint("micro", hints);
+    for (const hint of [full, general]) {
+      const text = `${hint.purpose} ${hint.next}`;
+      assert.doesNotMatch(text, /現在完成式|present perfect|十五到四十五|15 to 45|15–45/i);
+    }
+    assert.match(microHint.purpose, /微學習|micro-learning/i);
+    assert.doesNotMatch(`${microHint.purpose} ${microHint.next}`, /現在完成式|present perfect/i);
+  }
+});
+
+test("academy return and course links preserve only allowlisted track params (ACAD-01)", () => {
+  assert.equal(normalizeAcademyTrack("mandarin"), "mandarin");
+  assert.equal(normalizeAcademyTrack("core"), "core");
+  assert.equal(normalizeAcademyTrack("english"), undefined);
+  assert.equal(normalizeAcademyTrack(undefined), undefined);
+  assert.equal(normalizeAcademyTrack(null), undefined);
+
+  assert.equal(academyHref("zh", "mandarin"), "/zh/academy?track=mandarin");
+  assert.equal(academyHref("en", "core"), "/en/academy?track=core");
+  assert.equal(academyHref("zh", "english"), "/zh/academy");
+  assert.equal(academyHref("zh", undefined), "/zh/academy");
+
+  assert.equal(
+    withTrackQuery("/zh/courses/backward-design", "mandarin"),
+    "/zh/courses/backward-design?track=mandarin",
+  );
+  assert.equal(
+    withTrackQuery("/zh/courses/backward-design", "english"),
+    "/zh/courses/backward-design",
+  );
+  assert.equal(
+    withTrackQuery("/zh/courses/backward-design?tab=1", "core"),
+    "/zh/courses/backward-design?tab=1&track=core",
+  );
+
+  for (const bad of ["evil", "javascript:alert(1)", "history", "../admin", ""]) {
+    assert.equal(normalizeAcademyTrack(bad), undefined, bad);
+    assert.equal(academyHref("zh", bad), "/zh/academy", bad);
+    assert.equal(withTrackQuery("/zh/courses/backward-design", bad), "/zh/courses/backward-design", bad);
+  }
 });

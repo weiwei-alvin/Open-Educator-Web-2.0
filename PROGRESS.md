@@ -15,6 +15,20 @@
 - **未完成／未驗證**：GitHub Actions CI、預覽／正式部署、真瀏覽器截圖與手機 `390×844`／桌機 `1440×900` 視覺走查（含實測長代碼 `HUM-01`/`HIST-01` 渲染畫面）、獨立審查代理複驗（`REV-ACAD-02`）。
 - **下一步**：交付獨立審查代理依 `REV-ACAD-02` 驗收分支 `feat/acad-02-universal-view-and-layout`；此外提醒 `messages/*/navigation.ts` 的 `tour.steps[1]` 仍含「拿現在完成式當例子」，若欲全面去單科化可另開微調票；工程下一張為 `ACAD-03`（依 `track` 切換工作表範例，待 `ACAD-02` 核准合併後接續）。
 
+最後更新：2026-12-31（agy：`ACAD-01` 實作，分支 `fix/acad-01-course-hint-and-track-link` 基於 `origin/main` `54b8b56`）
+## 2026-12-31 agy：`ACAD-01` 修正通用課程落地頁寫死「現在完成式」提示＋保留 `?track=` 軌道上下文（分支 `fix/acad-01-course-hint-and-track-link`）
+
+- **做了什麼**：
+  - `lib/course/routes.ts`：新增純函數 `courseHintKind`（依課程結構判定 `full`／`micro`／`general`，禁止硬編碼 `courseId`）、`resolveCourseHint`、`normalizeAcademyTrack`（僅放行非預設公開軌道與 `core`，過濾非法與未公開值）、`academyHref`、`withTrackQuery`，並於 `coursePageData` 帶出 `hintKind`。
+  - `messages/zh/navigation.ts`、`messages/en/navigation.ts`：將原寫死「現在完成式／present perfect」的 `hints.course` 拆分為 `course`（通用）／`courseFull`（完整模組化課程）／`courseMicro`（短課微學習），中英鍵 100% 同步、中文全「您」。
+  - `components/navigation/BackToAcademyLink.tsx`（新增）與 `app/[locale]/courses/[courseId]/page.tsx`：以 `<Suspense>` 包覆 `useSearchParams()` 保留返回線上學院的合法 `?track=` 參數，維持 `/[locale]/courses/[courseId]` 為 `● (SSG)` 靜態預渲染；落地頁 `<ContextHint>` 改吃 `resolveCourseHint`。
+  - `app/[locale]/academy/page.tsx`：從非預設軌道（如 `?track=mandarin`）點擊課程與大綱連結時，透過 `withTrackQuery` 傳遞合法 `?track=` 參數。
+  - `tests/course-routes.test.ts`：新增 2 項測試涵蓋三類課程結構提示判定、零現在完成式硬編碼、以及合法／預設／非法 `?track=` 過濾。
+  - 未更動 `content/courses/*`、鎖定案例數據（`24/28`、`9/28`、`32%`）與 `lib/course/legacy-redirects.ts`。
+- **驗證到哪一層（本機）**：`npm run check:content` 通過、`npm test` 215/215 通過（0 fail）、`npm run lint` 0 errors（5 個既有 warnings）、`npx next typegen && npx tsc --noEmit` 0 errors、`npm run build:agent` 通過、`npm run build` 通過（Turbopack、88/88 靜態頁面，`/[locale]/courses/[courseId]` 維持 `● (SSG)`）；預渲染 HTML 檢查確認中英 `backward-design.html` 的 `<aside>` 提示區零「現在完成式／present perfect／十五到四十五／15 to 45」殘留（僅頁面既有 `tour` 導覽與他課麵包屑標籤中仍存在相關名詞）。
+- **未完成／未驗證**：GitHub Actions CI、預覽／正式部署、真瀏覽器與手機 `390×844` 實際點擊返回走查、獨立審查代理複驗（`REV-ACAD-01`）。
+- **下一步**：交付獨立審查代理依 `REV-ACAD-01` 驗收分支 `fix/acad-01-course-hint-and-track-link`；另建議於 `ACAD-02` 一併更新 `tour` 導覽步驟中的「拿現在完成式當例子」與舊「英文或華語專精」文案。
+
 ## 2026-12-31 小卡：照 SOP v2.0 標竿重做全課62節（分支 `sop-rewrite-62`，未推送）
 
 使用者裁示照 docs/course-design-sop 的 SOP v2.0＋M3 3.1 demo 厚度重做全課。三線並行（M0-M2／M3-M5／M6-M8）後整合：每節教學本體四件套（真實情境150-300字、講透原理400-800字、專家帶著想拆解350-600字含改過頭反例、正反例 compare＋judge→answer 引導過渡），教學中文合計約1200-2200字/節（s31 照 demo After 全文轉寫為例外，較長）；每模組至少1 method-card（APA7、supports 書目層級引用未讀全文核對）＋1 glossary，每節至少1 compare；每節只留1聚焦任務，刪 -answer 偷塞作業與重複寫作框（m1-three-minute-1/2/3、m2-transfer、m3/m4/m5-task-*-7 併入 output、m8-revise/transfer/reflect，舊答案進 orphaned 不遺失）。中英同步、中文全您、案例數據鎖定不漂移、既有 id 除上述刪除外不改名。拆檔新增 m0.part2/m1.part4/m4.part2/m7.part2，單檔皆<100KB。舊測試與 SOP 衝突處更新預期：FIX-13 每節≤7區塊上限改為四件套存在檢查、末節 task 改認 output（tests/bd-dedup、bd-coverage）。驗證：check:content 通過、npm test 211/211、lint 0 錯誤（5既有警告）。未驗證：真瀏覽器/手機閱讀、試學、專家頁碼核對、minutes 未調整（測試鎖定，文案標規劃值與教學四成分配）。未推送，待核准。
