@@ -1,0 +1,39 @@
+$ git log --graph --format=%h %p %s 54b8b56..8951663
+* 8951663 033c4b5 agy：修正 ACAD-02 極窄螢幕溢出（F-01）並補齊 core 視圖軌道連結測試與進度紀錄
+*   033c4b5 0ad176d 3e07fb9 agy：同步 main（合入 ACAD-01）並整合 ?track=core 連結（解 F-02）
+|\  
+| * 3e07fb9 54b8b56 3c0e1e7 agy：合併 fix/acad-01-course-hint-and-track-link（ACAD-01 通用課頁提示修正與 ?track= 保留）
+| * 3c0e1e7 54b8b56 agy：實作 ACAD-01（依課程屬性切換落地頁提示並保留 ?track= 返回學院連結）
+* 0ad176d 54b8b56 agy：實作 ACAD-02（新增全學科共同核心視圖、放寬代碼欄寬並對齊三層導覽文案）
+[exit 0]
+
+$ git diff --stat 3e07fb9 8951663
+ PROGRESS.md                             | 15 ++++++++
+ app/[locale]/academy/academy.module.css | 41 +++++++++++++++++++-
+ app/[locale]/academy/page.tsx           | 55 +++++++++++++++++++++------
+ app/[locale]/academy/structure.ts       |  3 ++
+ lib/academy/registry.ts                 | 29 ++++++++++++++
+ messages/en/academy.ts                  | 10 +++++
+ messages/en/navigation.ts               |  4 +-
+ messages/zh/academy.ts                  | 10 +++++
+ messages/zh/navigation.ts               |  4 +-
+ tests/academy-track.test.ts             | 67 +++++++++++++++++++++++++++++++++
+ 10 files changed, 220 insertions(+), 18 deletions(-)
+[exit 0]
+
+$ git diff --stat 3c0e1e7 3e07fb9
+[exit 0]
+
+$ git diff --name-only 54b8b56 8951663 -- content lib/course/legacy-redirects.ts
+[exit 0]
+
+$ git merge-tree --write-tree --name-only 3e07fb9 8951663
+d36d4d435a58feee08780d3ccd3730404c1cded4
+[exit 0]
+
+$ git grep -nE 英文或華語專精|English or Mandarin specialization 8951663 -- messages
+[exit 1]
+
+$ git grep -nE ^(<<<<<<<|>>>>>>>) 8951663
+[exit 1]
+

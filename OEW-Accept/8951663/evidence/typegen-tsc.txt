@@ -1,0 +1,5 @@
+$ npx next typegen && npx tsc --noEmit
+HEAD 8951663481dbc5bb47821b02bca3ad31b3e0c2b1 node v22.23.2 Linux 2026-12-31T12:42:37Z
+Generating route types...
+✓ Types generated successfully
+[exit 0, 17s]

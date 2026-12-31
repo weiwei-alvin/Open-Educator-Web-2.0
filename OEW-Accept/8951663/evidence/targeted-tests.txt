@@ -1,0 +1,157 @@
+$ node --test tests/academy-track.test.ts tests/reading-page.test.ts tests/languages.test.ts tests/course-routes.test.ts
+HEAD 8951663481dbc5bb47821b02bca3ad31b3e0c2b1 node v22.23.2 Linux 2026-12-31T12:42:52Z
+TAP version 13
+# Subtest: universal core is 15 disciplines and excludes language-cluster 06 and subject codes
+ok 1 - universal core is 15 disciplines and excludes language-cluster 06 and subject codes
+  ---
+  duration_ms: 1.357237
+  type: 'test'
+  ...
+# Subtest: clusters define language (active), humanities (planned), and stem (planned) with zero overlap
+ok 2 - clusters define language (active), humanities (planned), and stem (planned) with zero overlap
+  ---
+  duration_ms: 0.472947
+  type: 'test'
+  ...
+# Subtest: english track resolves to 21 disciplines in five domains with backward-compatible order
+ok 3 - english track resolves to 21 disciplines in five domains with backward-compatible order
+  ---
+  duration_ms: 0.201144
+  type: 'test'
+  ...
+# Subtest: mandarin track resolves to 23 disciplines with C09-C12 extending 13-17
+ok 4 - mandarin track resolves to 23 disciplines with C09-C12 extending 13-17
+  ---
+  duration_ms: 0.343552
+  type: 'test'
+  ...
+# Subtest: future history and math tracks attach cleanly via cluster without modifying page logic
+ok 5 - future history and math tracks attach cleanly via cluster without modifying page logic
+  ---
+  duration_ms: 13.027923
+  type: 'test'
+  ...
+# Subtest: all 35 registered disciplines have bilingual names and Chinese copy addresses teachers as 您
+ok 6 - all 35 registered disciplines have bilingual names and Chinese copy addresses teachers as 您
+  ---
+  duration_ms: 0.901079
+  type: 'test'
+  ...
+# Subtest: universal core view shows only 15 universal disciplines and no language or subject codes (ACAD-02)
+ok 7 - universal core view shows only 15 universal disciplines and no language or subject codes (ACAD-02)
+  ---
+  duration_ms: 0.668245
+  type: 'test'
+  ...
+# Subtest: navigation tour/help align with three-tier architecture and CSS fits long discipline codes (ACAD-02)
+ok 8 - navigation tour/help align with three-tier architecture and CSS fits long discipline codes (ACAD-02)
+  ---
+  duration_ms: 0.820288
+  type: 'test'
+  ...
+# Subtest: a fixture course validates and goes live from the catalog alone
+ok 9 - a fixture course validates and goes live from the catalog alone
+  ---
+  duration_ms: 7.158495
+  type: 'test'
+  ...
+# Subtest: the flagship syllabus lives in its course file, joined to M0-M8
+ok 10 - the flagship syllabus lives in its course file, joined to M0-M8
+  ---
+  duration_ms: 14.492332
+  type: 'test'
+  ...
+# Subtest: a syllabus row naming no unit fails content validation
+ok 11 - a syllabus row naming no unit fails content validation
+  ---
+  duration_ms: 0.541301
+  type: 'test'
+  ...
+# Subtest: legacy flagship URLs redirect to real catalog routes (crawl)
+ok 12 - legacy flagship URLs redirect to real catalog routes (crawl)
+  ---
+  duration_ms: 9.795836
+  type: 'test'
+  ...
+# Subtest: no backward-design syllabus copy is hardcoded in UI messages
+ok 13 - no backward-design syllabus copy is hardcoded in UI messages
+  ---
+  duration_ms: 0.600876
+  type: 'test'
+  ...
+# Subtest: learning_tutor recommends M1-M8 from the catalog syllabus
+ok 14 - learning_tutor recommends M1-M8 from the catalog syllabus
+  ---
+  duration_ms: 0.560324
+  type: 'test'
+  ...
+# Subtest: course landing hints follow course structure and drop present-perfect hardcoding (ACAD-01)
+ok 15 - course landing hints follow course structure and drop present-perfect hardcoding (ACAD-01)
+  ---
+  duration_ms: 0.627316
+  type: 'test'
+  ...
+# Subtest: academy return and course links preserve only allowlisted track params (ACAD-01)
+ok 16 - academy return and course links preserve only allowlisted track params (ACAD-01)
+  ---
+  duration_ms: 0.365692
+  type: 'test'
+  ...
+# Subtest: Chinese text contains no English beyond proper names
+ok 17 - Chinese text contains no English beyond proper names
+  ---
+  duration_ms: 1.859739
+  type: 'test'
+  ...
+# Subtest: course Chinese may carry English teaching examples, never placeholders
+ok 18 - course Chinese may carry English teaching examples, never placeholders
+  ---
+  duration_ms: 48.837278
+  type: 'test'
+  ...
+# Subtest: English text contains no Chinese
+ok 19 - English text contains no Chinese
+  ---
+  duration_ms: 0.485496
+  type: 'test'
+  ...
+# Subtest: every Chinese string has an English translation
+ok 20 - every Chinese string has an English translation
+  ---
+  duration_ms: 8.723673
+  type: 'test'
+  ...
+# Subtest: one radius token, no card shadows, no grid behind reading text
+ok 21 - one radius token, no card shadows, no grid behind reading text
+  ---
+  duration_ms: 4.143214
+  type: 'test'
+  ...
+# Subtest: titles are Noto Serif TC and action buttons are the two shared kinds
+ok 22 - titles are Noto Serif TC and action buttons are the two shared kinds
+  ---
+  duration_ms: 0.36545
+  type: 'test'
+  ...
+# Subtest: section list is a sidebar, a dropdown drawer on phones, controls at section end
+ok 23 - section list is a sidebar, a dropdown drawer on phones, controls at section end
+  ---
+  duration_ms: 0.285364
+  type: 'test'
+  ...
+# Subtest: reading pages demote the H1 and show an autosave note
+ok 24 - reading pages demote the H1 and show an autosave note
+  ---
+  duration_ms: 0.301458
+  type: 'test'
+  ...
+1..24
+# tests 24
+# suites 0
+# pass 24
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1409.606933
+[exit 0, 2s]

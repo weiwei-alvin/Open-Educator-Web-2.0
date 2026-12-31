@@ -1,0 +1,94 @@
+[flow/1440x900/en] core: 5 course links, all carry track=true
+[flow/1440x900/en] CLICK /en/courses/teaching-present-perfect?track=core -> back href=/en/academy?track=core -> landed /en/academy?track=core current=Other subjects (common core)
+[flow/1440x900/en] CLICK /en/courses/backward-design?track=core -> back href=/en/academy?track=core -> landed /en/academy?track=core current=Other subjects (common core)
+[flow/1440x900/en] mandarin: 5 course links, all carry track=true
+[flow/1440x900/en] CLICK /en/courses/teaching-present-perfect?track=mandarin -> back href=/en/academy?track=mandarin -> landed /en/academy?track=mandarin current=Teaching Mandarin
+[flow/1440x900/en] CLICK /en/courses/backward-design?track=mandarin -> back href=/en/academy?track=mandarin -> landed /en/academy?track=mandarin current=Teaching Mandarin
+[flow/1440x900/en] course?track=evil -> back href=/en/academy
+[flow/1440x900/en] course?track=javascript:alert(1) -> back href=/en/academy
+[flow/1440x900/en] course?track=english -> back href=/en/academy
+[flow/1440x900/en] console errors=0 
+[flow/1440x900/zh] core: 5 course links, all carry track=true
+[flow/1440x900/zh] CLICK /zh/courses/teaching-present-perfect?track=core -> back href=/zh/academy?track=core -> landed /zh/academy?track=core current=其他科目（共同核心）
+[flow/1440x900/zh] CLICK /zh/courses/backward-design?track=core -> back href=/zh/academy?track=core -> landed /zh/academy?track=core current=其他科目（共同核心）
+[flow/1440x900/zh] mandarin: 5 course links, all carry track=true
+[flow/1440x900/zh] CLICK /zh/courses/teaching-present-perfect?track=mandarin -> back href=/zh/academy?track=mandarin -> landed /zh/academy?track=mandarin current=華語教學
+[flow/1440x900/zh] CLICK /zh/courses/backward-design?track=mandarin -> back href=/zh/academy?track=mandarin -> landed /zh/academy?track=mandarin current=華語教學
+[flow/1440x900/zh] course?track=evil -> back href=/zh/academy
+[flow/1440x900/zh] course?track=javascript:alert(1) -> back href=/zh/academy
+[flow/1440x900/zh] course?track=english -> back href=/zh/academy
+[flow/1440x900/zh] console errors=0 
+[flow/390x844/en] core: 5 course links, all carry track=true
+[flow/390x844/en] CLICK /en/courses/teaching-present-perfect?track=core -> back href=/en/academy?track=core -> landed /en/academy?track=core current=Other subjects (common core)
+[flow/390x844/en] CLICK /en/courses/backward-design?track=core -> back href=/en/academy?track=core -> landed /en/academy?track=core current=Other subjects (common core)
+[flow/390x844/en] mandarin: 5 course links, all carry track=true
+[flow/390x844/en] CLICK /en/courses/teaching-present-perfect?track=mandarin -> back href=/en/academy?track=mandarin -> landed /en/academy?track=mandarin current=Teaching Mandarin
+[flow/390x844/en] CLICK /en/courses/backward-design?track=mandarin -> back href=/en/academy?track=mandarin -> landed /en/academy?track=mandarin current=Teaching Mandarin
+[flow/390x844/en] course?track=evil -> back href=/en/academy
+[flow/390x844/en] course?track=javascript:alert(1) -> back href=/en/academy
+[flow/390x844/en] course?track=english -> back href=/en/academy
+[flow/390x844/en] console errors=0 
+[flow/390x844/zh] core: 5 course links, all carry track=true
+[flow/390x844/zh] CLICK /zh/courses/teaching-present-perfect?track=core -> back href=/zh/academy?track=core -> landed /zh/academy?track=core current=其他科目（共同核心）
+[flow/390x844/zh] CLICK /zh/courses/backward-design?track=core -> back href=/zh/academy?track=core -> landed /zh/academy?track=core current=其他科目（共同核心）
+[flow/390x844/zh] mandarin: 5 course links, all carry track=true
+[flow/390x844/zh] CLICK /zh/courses/teaching-present-perfect?track=mandarin -> back href=/zh/academy?track=mandarin -> landed /zh/academy?track=mandarin current=華語教學
+[flow/390x844/zh] CLICK /zh/courses/backward-design?track=mandarin -> back href=/zh/academy?track=mandarin -> landed /zh/academy?track=mandarin current=華語教學
+[flow/390x844/zh] course?track=evil -> back href=/zh/academy
+[flow/390x844/zh] course?track=javascript:alert(1) -> back href=/zh/academy
+[flow/390x844/zh] course?track=english -> back href=/zh/academy
+[flow/390x844/zh] console errors=0 
+[layout/en] w=320 (default) overflowX=0 withLongCodes=0 | all 21 rows as long codes: maxText=55.6px minGap=32.4px maxLines=1 cardOverlaps=0
+[layout/en] w=320 ?track=core overflowX=0 withLongCodes=0 | all 15 rows as long codes: maxText=55.6px minGap=32.4px maxLines=1 cardOverlaps=0 exact15=true
+[layout/en] w=320 ?track=mandarin overflowX=0 withLongCodes=0 | all 23 rows as long codes: maxText=55.6px minGap=32.4px maxLines=1 cardOverlaps=0
+[layout/en] w=344 (default) overflowX=0 withLongCodes=0 | all 21 rows as long codes: maxText=55.6px minGap=32.4px maxLines=1 cardOverlaps=0
+[layout/en] w=344 ?track=core overflowX=0 withLongCodes=0 | all 15 rows as long codes: maxText=55.6px minGap=32.4px maxLines=1 cardOverlaps=0 exact15=true
+[layout/en] w=344 ?track=mandarin overflowX=0 withLongCodes=0 | all 23 rows as long codes: maxText=55.6px minGap=32.4px maxLines=1 cardOverlaps=0
+[layout/en] w=360 (default) overflowX=0 withLongCodes=0 | all 21 rows as long codes: maxText=55.6px minGap=32.4px maxLines=1 cardOverlaps=0
+[layout/en] w=360 ?track=core overflowX=0 withLongCodes=0 | all 15 rows as long codes: maxText=55.6px minGap=32.4px maxLines=1 cardOverlaps=0 exact15=true
+[layout/en] w=360 ?track=mandarin overflowX=0 withLongCodes=0 | all 23 rows as long codes: maxText=55.6px minGap=32.4px maxLines=1 cardOverlaps=0
+[layout/en] w=390 (default) overflowX=0 withLongCodes=0 | all 21 rows as long codes: maxText=55.6px minGap=32.4px maxLines=1 cardOverlaps=0
+[layout/en] w=390 ?track=core overflowX=0 withLongCodes=0 | all 15 rows as long codes: maxText=55.6px minGap=32.4px maxLines=1 cardOverlaps=0 exact15=true
+[layout/en] w=390 ?track=mandarin overflowX=0 withLongCodes=0 | all 23 rows as long codes: maxText=55.6px minGap=32.4px maxLines=1 cardOverlaps=0
+[layout/en] w=480 (default) overflowX=0 withLongCodes=0 | all 21 rows as long codes: maxText=55.6px minGap=32.4px maxLines=1 cardOverlaps=0
+[layout/en] w=480 ?track=core overflowX=0 withLongCodes=0 | all 15 rows as long codes: maxText=55.6px minGap=32.4px maxLines=1 cardOverlaps=0 exact15=true
+[layout/en] w=480 ?track=mandarin overflowX=0 withLongCodes=0 | all 23 rows as long codes: maxText=55.6px minGap=32.4px maxLines=1 cardOverlaps=0
+[layout/en] w=481 (default) overflowX=0 withLongCodes=0 | all 21 rows as long codes: maxText=55.6px minGap=32.4px maxLines=1 cardOverlaps=0
+[layout/en] w=481 ?track=core overflowX=0 withLongCodes=0 | all 15 rows as long codes: maxText=55.6px minGap=32.4px maxLines=1 cardOverlaps=0 exact15=true
+[layout/en] w=481 ?track=mandarin overflowX=0 withLongCodes=0 | all 23 rows as long codes: maxText=55.6px minGap=32.4px maxLines=1 cardOverlaps=0
+[layout/en] w=895 (default) overflowX=0 withLongCodes=0 | all 21 rows as long codes: maxText=55.6px minGap=32.4px maxLines=1 cardOverlaps=0
+[layout/en] w=895 ?track=core overflowX=0 withLongCodes=0 | all 15 rows as long codes: maxText=55.6px minGap=32.4px maxLines=1 cardOverlaps=0 exact15=true
+[layout/en] w=895 ?track=mandarin overflowX=0 withLongCodes=0 | all 23 rows as long codes: maxText=55.6px minGap=32.4px maxLines=1 cardOverlaps=0
+[layout/en] w=897 (default) overflowX=0 withLongCodes=0 | all 21 rows as long codes: maxText=55.6px minGap=32.4px maxLines=1 cardOverlaps=0
+[layout/en] w=897 ?track=core overflowX=0 withLongCodes=0 | all 15 rows as long codes: maxText=55.6px minGap=32.4px maxLines=1 cardOverlaps=0 exact15=true
+[layout/en] w=897 ?track=mandarin overflowX=0 withLongCodes=0 | all 23 rows as long codes: maxText=55.6px minGap=32.4px maxLines=1 cardOverlaps=0
+[layout/en] w=1440 (default) overflowX=0 withLongCodes=0 | all 21 rows as long codes: maxText=55.6px minGap=32.4px maxLines=1 cardOverlaps=0
+[layout/en] w=1440 ?track=core overflowX=0 withLongCodes=0 | all 15 rows as long codes: maxText=55.6px minGap=32.4px maxLines=1 cardOverlaps=0 exact15=true
+[layout/en] w=1440 ?track=mandarin overflowX=0 withLongCodes=0 | all 23 rows as long codes: maxText=55.6px minGap=32.4px maxLines=1 cardOverlaps=0
+[layout/zh] w=320 (default) overflowX=0 withLongCodes=0 | all 21 rows as long codes: maxText=62.1px minGap=25.9px maxLines=1 cardOverlaps=0
+[layout/zh] w=320 ?track=core overflowX=0 withLongCodes=0 | all 15 rows as long codes: maxText=62.1px minGap=25.9px maxLines=1 cardOverlaps=0 exact15=true
+[layout/zh] w=320 ?track=mandarin overflowX=0 withLongCodes=0 | all 23 rows as long codes: maxText=62.1px minGap=25.9px maxLines=1 cardOverlaps=0
+[layout/zh] w=344 (default) overflowX=0 withLongCodes=0 | all 21 rows as long codes: maxText=62.1px minGap=25.9px maxLines=1 cardOverlaps=0
+[layout/zh] w=344 ?track=core overflowX=0 withLongCodes=0 | all 15 rows as long codes: maxText=62.1px minGap=25.9px maxLines=1 cardOverlaps=0 exact15=true
+[layout/zh] w=344 ?track=mandarin overflowX=0 withLongCodes=0 | all 23 rows as long codes: maxText=62.1px minGap=25.9px maxLines=1 cardOverlaps=0
+[layout/zh] w=360 (default) overflowX=0 withLongCodes=0 | all 21 rows as long codes: maxText=62.1px minGap=25.9px maxLines=1 cardOverlaps=0
+[layout/zh] w=360 ?track=core overflowX=0 withLongCodes=0 | all 15 rows as long codes: maxText=62.1px minGap=25.9px maxLines=1 cardOverlaps=0 exact15=true
+[layout/zh] w=360 ?track=mandarin overflowX=0 withLongCodes=0 | all 23 rows as long codes: maxText=62.1px minGap=25.9px maxLines=1 cardOverlaps=0
+[layout/zh] w=390 (default) overflowX=0 withLongCodes=0 | all 21 rows as long codes: maxText=62.1px minGap=25.9px maxLines=1 cardOverlaps=0
+[layout/zh] w=390 ?track=core overflowX=0 withLongCodes=0 | all 15 rows as long codes: maxText=62.1px minGap=25.9px maxLines=1 cardOverlaps=0 exact15=true
+[layout/zh] w=390 ?track=mandarin overflowX=0 withLongCodes=0 | all 23 rows as long codes: maxText=62.1px minGap=25.9px maxLines=1 cardOverlaps=0
+[layout/zh] w=480 (default) overflowX=0 withLongCodes=0 | all 21 rows as long codes: maxText=62.1px minGap=25.9px maxLines=1 cardOverlaps=0
+[layout/zh] w=480 ?track=core overflowX=0 withLongCodes=0 | all 15 rows as long codes: maxText=62.1px minGap=25.9px maxLines=1 cardOverlaps=0 exact15=true
+[layout/zh] w=480 ?track=mandarin overflowX=0 withLongCodes=0 | all 23 rows as long codes: maxText=62.1px minGap=25.9px maxLines=1 cardOverlaps=0
+[layout/zh] w=481 (default) overflowX=0 withLongCodes=0 | all 21 rows as long codes: maxText=62.1px minGap=25.9px maxLines=1 cardOverlaps=0
+[layout/zh] w=481 ?track=core overflowX=0 withLongCodes=0 | all 15 rows as long codes: maxText=62.1px minGap=25.9px maxLines=1 cardOverlaps=0 exact15=true
+[layout/zh] w=481 ?track=mandarin overflowX=0 withLongCodes=0 | all 23 rows as long codes: maxText=62.1px minGap=25.9px maxLines=1 cardOverlaps=0
+[layout/zh] w=895 (default) overflowX=0 withLongCodes=0 | all 21 rows as long codes: maxText=62.1px minGap=25.9px maxLines=1 cardOverlaps=0
+[layout/zh] w=895 ?track=core overflowX=0 withLongCodes=0 | all 15 rows as long codes: maxText=62.1px minGap=25.9px maxLines=1 cardOverlaps=0 exact15=true
+[layout/zh] w=895 ?track=mandarin overflowX=0 withLongCodes=0 | all 23 rows as long codes: maxText=62.1px minGap=25.9px maxLines=1 cardOverlaps=0
+[layout/zh] w=897 (default) overflowX=0 withLongCodes=0 | all 21 rows as long codes: maxText=62.1px minGap=25.9px maxLines=1 cardOverlaps=0
+[layout/zh] w=897 ?track=core overflowX=0 withLongCodes=0 | all 15 rows as long codes: maxText=62.1px minGap=25.9px maxLines=1 cardOverlaps=0 exact15=true
+[layout/zh] w=897 ?track=mandarin overflowX=0 withLongCodes=0 | all 23 rows as long codes: maxText=62.1px minGap=25.9px maxLines=1 cardOverlaps=0
+[layout/zh] w=1440 (default) overflowX=0 withLongCodes=0 | all 21 rows as long codes: maxText=62.1px minGap=25.9px maxLines=1 cardOverlaps=0
+[layout/zh] w=1440 ?track=core overflowX=0 withLongCodes=0 | all 15 rows as long codes: maxText=62.1px minGap=25.9px maxLines=1 cardOverlaps=0 exact15=true
+[layout/zh] w=1440 ?track=mandarin overflowX=0 withLongCodes=0 | all 23 rows as long codes: maxText=62.1px minGap=25.9px maxLines=1 cardOverlaps=0
