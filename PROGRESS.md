@@ -1,5 +1,20 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
+最後更新：2027-01-01（路加：`ACAD-03` 同步 `main` `485ebb3` 並解 `PROGRESS.md` 衝突，分支 `feat/acad-03-track-worksheet-examples`）
+## 2027-01-01 路加：`ACAD-03` 同步 `main` 並解衝突
+
+- **做了什麼**：將 `main` `485ebb3` 併入本分支（`444510d`）。唯一衝突是 `PROGRESS.md` 檔頭，兩側紀錄全數保留、新的在前；程式碼無衝突，未另作修改。
+- **驗證（本機 Alpine、Node 22）**：check:content 通過、測試 222/222、lint 0 errors（5 個既有 warnings）、tsc 0 errors、build:agent 通過。此機 Node 未內建 TypeScript 支援，check:content 與測試以 repo 外的轉譯載入器執行。
+- **未驗證**：合併後未重跑 `next build`；CI、部署、實體手機與 Safari 待驗。
+- **下一步**：`REV-ACAD-03` 已於 `444510d` 通過（報告在 `review/acad-03-acceptance`），待戴良維核准推送與合併 `main`。
+
+最後更新：2027-01-01（小卡：能力架構三份移至正式位置，分支 `competency-official`）
+## 2027-01-01 小卡：能力架構三份文件移至正式位置 `research/competency/`
+
+- **做了什麼**：`COMP-001/Teacher-Competency-Framework.md`、`COMP-001/Competency-Register.csv`、`COMP-002/Competency-Level-Descriptors.csv` 自 `docs/legacy-1.0/research/competency/` 以 `git mv` 移至 `research/competency/`（內容未改，NEEDS REVIEW 標示保留）；legacy 原檔刪除，`docs/legacy-1.0/INDEX.md` 同步（legacy 現存 613 份、research 497 份、三份標註已移至正式位置）。`docs/oew-new-subject-sop.md` 既有引用本就指向正式路徑，搬移後有效；全 repo 無其他指向 legacy 路徑的引用。
+- **驗證**：lint＋test 見 commit 前實跑結果。
+- **未完成**：推送需核准；刪除檔推送需逐檔 delete_file。
+
 最後更新：2026-12-31（agy：`ACAD-03` 修復 `REV-ACAD-03` 複驗之 `F-03`，分支 `feat/acad-03-track-worksheet-examples`）
 ## 2026-12-31 agy：`ACAD-03` 工作表依 `track` 切換範例＋多軌首課體驗入口標示釐清（分支 `feat/acad-03-track-worksheet-examples`）
 

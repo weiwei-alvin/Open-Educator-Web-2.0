@@ -3,6 +3,7 @@
 - 來源：`weiwei-alvin/Open-Educator-Web`（公開 repo）main `a9176e8e85cba7cefdc66123acf20bccb4c8453b`，2026-12-30 搬移。
 - 範圍：md／csv／json／txt 文檔，排除程式碼、圖片二進位、node_modules、.git。
 - 總數 621 份（13.28 MB）；搬入 616 份（13.24 MB）；去重跳過 5 份。
+- 2027-01-01：能力架構三份（COMP-001 Teacher-Competency-Framework.md、Competency-Register.csv；COMP-002 Competency-Level-Descriptors.csv）移至正式位置 `research/competency/`，legacy 現存 613 份。
 - 原文未改動；原文中的 NEEDS REVIEW／gate 標示保留原樣，搬移不代表驗收或定版。
 - 去重判定：與 2.0 同路徑（新版取代）或內容 SHA-256 完全相同者不搬。
 
@@ -10,7 +11,7 @@
 
 | 頂層目錄 | 份數 |
 |---|---:|
-| research | 500 |
+| research | 497 |
 | docs | 40 |
 | design | 31 |
 | peer | 10 |
@@ -172,10 +173,10 @@
 - `research/HANDOFF.md`（11435 bytes）
 - `research/PROGRESS.md`（20931 bytes）
 - `research/competency/COMP-001/Competency-Crosswalk.csv`（153631 bytes）
-- `research/competency/COMP-001/Competency-Register.csv`（40918 bytes）
+- `research/competency/COMP-001/Competency-Register.csv`（已移至正式位置 `research/competency/`；原 40918 bytes）
 - `research/competency/COMP-001/Execution-Record.md`（6333 bytes）
-- `research/competency/COMP-001/Teacher-Competency-Framework.md`（27491 bytes）
-- `research/competency/COMP-002/Competency-Level-Descriptors.csv`（633102 bytes）
+- `research/competency/COMP-001/Teacher-Competency-Framework.md`（已移至正式位置 `research/competency/`；原 27491 bytes）
+- `research/competency/COMP-002/Competency-Level-Descriptors.csv`（已移至正式位置 `research/competency/`；原 633102 bytes）
 - `research/competency/COMP-002/Competency-Level-Model.md`（8948 bytes）
 - `research/competency/COMP-002/Execution-Record.md`（5782 bytes）
 - `research/competency/COMP-003/Assessment-Rubrics.md`（17278 bytes）
