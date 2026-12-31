@@ -5,6 +5,7 @@ import {
   academyHref,
   courseCrumbLabels,
   courseHintKind,
+  courseHref,
   coursePageData,
   courseParams,
   legacyRedirects,
@@ -20,6 +21,7 @@ import {
   unitParams,
   withTrackQuery,
 } from "../lib/course/routes.ts";
+import { getPublicTracks } from "../lib/academy/registry.ts";
 import { loadCourse } from "../lib/course/load.ts";
 import type { Course } from "../lib/course/types.ts";
 import { validateCourse } from "../lib/course/validate.ts";
@@ -350,3 +352,41 @@ test("academy return and course links preserve only allowlisted track params (AC
     assert.equal(withTrackQuery("/zh/courses/backward-design", bad), "/zh/courses/backward-design", bad);
   }
 });
+
+test("course, syllabus, and unit navigation preserve validated ?track= to worksheet (ACAD-03 F-02)", () => {
+  const publicWithHistory = getPublicTracks([
+    { id: "english", clusterId: "language" as const, visibility: "public" as const },
+    { id: "mandarin", clusterId: "language" as const, visibility: "public" as const },
+    { id: "history", clusterId: "humanities" as const, visibility: "public" as const },
+    { id: "draft-subj", clusterId: "stem" as const, visibility: "draft" as const },
+  ]);
+
+  for (const href of [
+    courseHref("zh", "teaching-present-perfect"),
+    syllabusHref("zh", "backward-design"),
+    unitHref("zh", "teaching-present-perfect", "unit-3"),
+    "/zh/courses/teaching-present-perfect/practice",
+  ]) {
+    assert.equal(withTrackQuery(href, "mandarin", publicWithHistory), `${href}?track=mandarin`);
+    assert.equal(withTrackQuery(href, "core", publicWithHistory), `${href}?track=core`);
+    assert.equal(withTrackQuery(href, "history", publicWithHistory), `${href}?track=history`);
+    assert.equal(withTrackQuery(href, "english", publicWithHistory), href);
+    assert.equal(withTrackQuery(href, "draft-subj", publicWithHistory), href);
+    assert.equal(withTrackQuery(href, "evil", publicWithHistory), href);
+  }
+
+  const read = (rel: string) => readFileSync(new URL(`../${rel}`, import.meta.url), "utf8");
+  const trackLink = read("components/navigation/TrackLink.tsx");
+  assert.match(trackLink, /<Suspense\s+fallback=\{<Link\s+href=\{href\}/);
+  assert.match(trackLink, /<Link\s+href=\{withTrackQuery\(href,\s*track\)\}/);
+
+  for (const file of [
+    "app/[locale]/courses/[courseId]/page.tsx",
+    "app/[locale]/courses/[courseId]/syllabus/page.tsx",
+    "app/[locale]/courses/[courseId]/[unitId]/page.tsx",
+    "components/course/UnitPlayer.tsx",
+  ]) {
+    assert.match(read(file), /<TrackLink\b/, file);
+  }
+});
+

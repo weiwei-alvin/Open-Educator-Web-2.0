@@ -1,13 +1,12 @@
-import { Suspense } from "react";
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AnalysisReport } from "@/components/course/AnalysisReport";
 import { CapstoneReport } from "@/components/course/CapstoneReport";
 import { DiagnosticReport } from "@/components/course/DiagnosticReport";
 import { UnitPlayer } from "@/components/course/UnitPlayer";
 import { BackToFlow } from "@/components/micro-course/BackToFlow";
-import { Worksheet } from "@/components/worksheet/Worksheet";
+import { TrackLink } from "@/components/navigation/TrackLink";
+import { TrackedWorksheet } from "@/components/worksheet/Worksheet";
 import { StatusTag } from "@/components/StatusTag";
 import { courses } from "@/lib/course/catalog";
 import { playerMessages } from "@/lib/course/player-messages";
@@ -111,9 +110,9 @@ export default async function UnitPage({ params }: Props) {
           <h2 id="practice-report-title">{m.practiceReport.title}</h2>
           <p>{m.practiceReport.body}</p>
           <p className="action-row">
-            <Link className="btn-primary" href={practiceHref(locale, panel.practiceCourseId)}>
+            <TrackLink className="btn-primary" href={practiceHref(locale, panel.practiceCourseId)}>
               {m.practiceReport.link}
-            </Link>
+            </TrackLink>
           </p>
         </section>
       );
@@ -125,7 +124,7 @@ export default async function UnitPage({ params }: Props) {
     <div className="page page--reading">
       <header className="stack">
         <p className="small">
-          <Link href={backHref}>{backLabel}</Link>
+          <TrackLink href={backHref}>{backLabel}</TrackLink>
         </p>
         <h1>{data.hasSyllabus ? `${unit.label}：${unit.title}` : unit.title}</h1>
         {(data.hasSyllabus || worksheet) && <p className="prose">{unit.summary}</p>}
@@ -135,16 +134,14 @@ export default async function UnitPage({ params }: Props) {
       </header>
       {worksheet ? (
         <>
-          <Suspense fallback={null}>
-            <Worksheet
-              locale={isLocale(locale) ? locale : "zh"}
-              courseId={courseId}
-              units={units}
-              block={worksheet}
-              closing={unit.closing}
-              messages={worksheetMessages}
-            />
-          </Suspense>
+          <TrackedWorksheet
+            locale={isLocale(locale) ? locale : "zh"}
+            courseId={courseId}
+            units={units}
+            block={worksheet}
+            closing={unit.closing}
+            messages={worksheetMessages}
+          />
           {back}
         </>
       ) : (

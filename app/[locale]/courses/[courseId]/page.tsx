@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { Icon } from "@/components/Icon";
 import { BackToAcademyLink } from "@/components/navigation/BackToAcademyLink";
 import { ContextHint } from "@/components/navigation/ContextHint";
+import { TrackLink } from "@/components/navigation/TrackLink";
 import { PageIntro } from "@/components/PageIntro";
 import { StatusTag } from "@/components/StatusTag";
 import { ResumeCard } from "@/components/portfolio/ResumeCard";
@@ -59,18 +60,18 @@ export default async function CoursePage({ params }: Props) {
         <PageIntro title={course.title} intro={course.intro} />
         <p className="action-row">
           {course.firstOpenUnitId && (
-            <Link
+            <TrackLink
               className="btn-primary"
               href={unitHref(locale, course.courseId, course.firstOpenUnitId)}
             >
               {m.startFirst}
               <Icon name="arrow" size={18} />
-            </Link>
+            </TrackLink>
           )}
           {course.hasSyllabus && (
-            <Link className="btn-secondary" href={syllabusHref(locale, course.courseId)}>
+            <TrackLink className="btn-secondary" href={syllabusHref(locale, course.courseId)}>
               {m.syllabusLink}
-            </Link>
+            </TrackLink>
           )}
           <StatusTag>{m.reviewStatus[course.reviewStatus]}</StatusTag>
         </p>
@@ -88,7 +89,7 @@ export default async function CoursePage({ params }: Props) {
               <div className={styles.text}>
                 <h3>
                   {unit.status === "open" ? (
-                    <Link href={unitHref(locale, course.courseId, unit.id)}>{unit.title}</Link>
+                    <TrackLink href={unitHref(locale, course.courseId, unit.id)}>{unit.title}</TrackLink>
                   ) : (
                     unit.title
                   )}

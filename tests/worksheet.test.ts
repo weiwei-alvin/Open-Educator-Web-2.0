@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { loadCourse } from "../lib/course/load.ts";
 import { test } from "node:test";
 import { localizeCourse } from "../lib/course/localize.ts";
@@ -161,3 +162,25 @@ test("worksheet picks matching track example, falls back safely, and preserves e
   assert.deepEqual(existing.sheet.answers, { topic: "我的教案", next_step: "小步測試" });
   assert.equal(existing.sheet.example, "take-cost");
 });
+
+test("worksheet prerenders full fallback and isolates useSearchParams (ACAD-03 F-01)", () => {
+  const worksheetSrc = readFileSync(
+    new URL("../components/worksheet/Worksheet.tsx", import.meta.url),
+    "utf8",
+  );
+  const start = worksheetSrc.indexOf("export function Worksheet(");
+  const innerStart = worksheetSrc.indexOf("function TrackedWorksheetInner(");
+  assert.ok(start >= 0 && innerStart > start);
+  const worksheetBody = worksheetSrc.slice(start, innerStart);
+  assert.doesNotMatch(worksheetBody, /useSearchParams/);
+  assert.match(worksheetSrc, /export function TrackedWorksheet\(/);
+  assert.match(worksheetSrc, /<Suspense fallback=\{<Worksheet \{\.\.\.props\} \/>\}>/);
+
+  const unitPageSrc = readFileSync(
+    new URL("../app/[locale]/courses/[courseId]/[unitId]/page.tsx", import.meta.url),
+    "utf8",
+  );
+  assert.match(unitPageSrc, /<TrackedWorksheet\b/);
+  assert.doesNotMatch(unitPageSrc, /<Suspense fallback=\{null\}>/);
+});
+

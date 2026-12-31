@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { TrackLink } from "@/components/navigation/TrackLink";
 import { notFound } from "next/navigation";
 import { Icon } from "@/components/Icon";
 import { StatusTag } from "@/components/StatusTag";
@@ -47,13 +47,13 @@ export default async function SyllabusPage({ params }: Props) {
         <p>{s.intro}</p>
         <p className="action-row">
           {view.firstOpenUnitId && (
-            <Link
+            <TrackLink
               className="btn-primary"
               href={unitHref(locale, courseId, view.firstOpenUnitId)}
             >
               {s.startLabel ?? m.startCourse}
               <Icon name="arrow" size={18} />
-            </Link>
+            </TrackLink>
           )}
           <StatusTag>{s.status ?? courseMessages.reviewStatus[view.reviewStatus]}</StatusTag>
         </p>
@@ -113,10 +113,10 @@ export default async function SyllabusPage({ params }: Props) {
               </p>
               {mod.open ? (
                 <p className="action-row">
-                  <Link className="btn-secondary" href={unitHref(locale, courseId, mod.unitId)}>
+                  <TrackLink className="btn-secondary" href={unitHref(locale, courseId, mod.unitId)}>
                     {m.startModule}
                     <Icon name="arrow" size={18} />
-                  </Link>
+                  </TrackLink>
                   <StatusTag>{m.openNow}</StatusTag>
                 </p>
               ) : (
@@ -154,10 +154,10 @@ export default async function SyllabusPage({ params }: Props) {
           </div>
           {s.taster && (
             <p className="action-row">
-              <Link className="btn-secondary" href={courseHref(locale, s.taster.courseId)}>
+              <TrackLink className="btn-secondary" href={courseHref(locale, s.taster.courseId)}>
                 {s.taster.label}
                 <Icon name="arrow" size={18} />
-              </Link>
+              </TrackLink>
             </p>
           )}
           {s.note && <p className={styles.note}>{s.note}</p>}

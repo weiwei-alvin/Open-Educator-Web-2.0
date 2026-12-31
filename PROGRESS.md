@@ -1,18 +1,27 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
-最後更新：2026-12-31（agy：`ACAD-03` 同步 `main` `38427e4` 並解衝突，分支 `feat/acad-03-track-worksheet-examples`）
+最後更新：2026-12-31（agy：`ACAD-03` 修復 `REV-ACAD-03` 之 `F-01` 與 `F-02`，分支 `feat/acad-03-track-worksheet-examples`）
 ## 2026-12-31 agy：`ACAD-03` 工作表依 `track` 切換範例＋多軌首課體驗入口標示釐清（分支 `feat/acad-03-track-worksheet-examples`）
 
-- **做了什麼**（原基於 `0ad176d`，已以 `--no-ff` 同步最新 `main` `38427e4`〔含 `ACAD-01` 與 `ACAD-02`〕）：
+- **做了什麼**（原基於 `0ad176d`，已以 `--no-ff` 同步最新 `main` `38427e4`〔含 `ACAD-01` 與 `ACAD-02`〕，並修復 Claude `REV-ACAD-03` 報告之 `F-01`、`F-02`）：
   - `lib/portfolio/worksheet.ts`：新增純函數 `pickDefaultExample`（① 同 `track` → ② 未標 `track` 通用範例 → ③ `examples[0]`）、`initialSheetForTrack`（保留 `ownFields` 留白）與 `activeSheetForTrack`（已有草稿／已存作品時永不覆寫）。
-  - `components/worksheet/Worksheet.tsx` 與 `app/[locale]/courses/[courseId]/[unitId]/page.tsx`：支援讀取 `track` prop 或 `?track=` query 選擇初始範例（維持手動切換所有範例與既有草稿保護），以 `<Suspense fallback={null}>` 包覆維持 `/[locale]/courses/[courseId]/[unitId]` 為 `● (SSG)`。
+  - `components/worksheet/Worksheet.tsx`（含 `F-01` 修復）：匯出 `WorksheetProps` 並將 `useSearchParams().get("track")` 從 `Worksheet` 主體抽離至 `TrackedWorksheetInner`／`TrackedWorksheet`，以 `<Suspense fallback={<Worksheet {...props} />}>` 包覆；維持 `/[locale]/courses/[courseId]/[unitId]` 為 `● (SSG)` 且完整預渲染工作表表單、消除桌機 CLS。
+  - `components/navigation/TrackLink.tsx`（新增，`F-02` 修復）與 `app/[locale]/courses/[courseId]/{page.tsx,syllabus/page.tsx,[unitId]/page.tsx}`、`components/course/UnitPlayer.tsx`：以 `<Suspense fallback={<Link href={href} {...rest} />}>` 薄包裝元件讀取並透過 `withTrackQuery` 驗證透傳合法 `?track=`，接線至課程落地頁主按鈕／大綱／單元列表、課綱頁主按鈕／開放模組／體驗短課、單元頁返回與實作連結，以及 `UnitPlayer` 下一單元連結；`[unitId]/page.tsx` 改掛 `<TrackedWorksheet>` 移除 `<Suspense fallback={null}>`。
   - `content/courses/teaching-present-perfect/units/unit-3.json`：僅為既有兩筆範例（`present-perfect`、`take-cost`）補上 `"track": "english"`，**零更動**任何案例內容與鎖定數據（`24/28`、`9/28 位嘗試使用超過一次`、`嘗試使用的 32% 用對`）。
-  - `messages/{zh,en}/academy.ts` 與 `app/[locale]/academy/page.tsx`：於華語軌與 `?track=core` 通用視圖中，維持主按鈕導向跨科 24 小時 `backward-design`，次按鈕與第 `11` 科列項明確標示「15 分鐘體驗（以英文文法為例）」／「跨科方法・英文文法範例」（英文版同步）；同步 `main` 時保留 `ACAD-01`／`ACAD-02` 之 `withTrackQuery(..., trackQuery, publicTracks)` 與 `ACAD-03` 之 `isEnglishTrack` 標籤。
-  - `tests/worksheet.test.ts`：新增 `ACAD-03` 測試涵蓋真實 `unit-3.json` 標註、三層回退邏輯、空清單安全回退、`ownFields` 留白與草稿保護。
-  - `tests/course-content.test.ts`：於 `HIST-01` 自訂註冊表 fixture 補入 `english` 軌道（因真實 `unit-3.json` 兩筆範例現已合法標註 `track: "english"`）。
-- **驗證到哪一層（本機，同步 `main` `38427e4` 後）**：衝突標記 `ZERO_CONFLICTS`、`git diff main --stat` 僅含 `ACAD-03` 之 10 個檔案、`git diff main -- content/courses/` 僅新增 2 行 `"track": "english"`；`npm run check:content` 通過、`npm test` 218/218 通過（0 fail，含 `case-data.test.ts` 與 `languages.test.ts`）、`npm run lint` 0 errors（5 個既有 warnings）、`npx next typegen && npx tsc --noEmit` 0 errors、`npm run build:agent` 通過、`npm run build` 通過（Turbopack、88/88 靜態頁面，`/[locale]/courses/[courseId]` 與 `/[locale]/courses/[courseId]/[unitId]` 皆維持 `● (SSG)`）；全新本機 `next start`（port `3101`）SSR 6/6 通過（`/zh/academy`、`/en/academy` 預設與 `?track=mandarin`／`?track=core` 同時驗證英文範例標示與 `?track=` 傳遞）；本機無頭 Chrome（CDP）16/16 通過（`/en/academy` 與 `/zh/academy` 之 `?track=core`／`?track=mandarin` 於 `320`、`344`、`390`、`1440`px 皆 `overflowX <= 0`、`btnHref` 保留 `?track=`、`pageErr=0`），且 `/zh/courses/teaching-present-perfect/unit-3?track=mandarin` 與 `?track=english` 皆 `hasForm=true`、`pageErr=0`、`consoleErr=0`（另附註：前次診斷發現先前遺留的舊 `next-server` 進程佔用 `3097`/`3098` 造成假性 chunk error 與舊 HTML，已於重測前清除並以 `./node_modules/.bin/next start` 於 `3101` 驗證通過）。
-- **未完成／未驗證**：GitHub Actions CI（repo 目前無 workflow）、Vercel 預覽／正式部署、真瀏覽器帶草稿切換 `?track=` 互動、實體手機／Safari／鍵盤操作、獨立審查代理複驗（`REV-ACAD-03`）。
-- **下一步**：交獨立審查代理依 `REV-ACAD-03` 審查 `git diff 38427e4..HEAD`。
+  - `messages/{zh,en}/academy.ts` 與 `app/[locale]/academy/page.tsx`：於華語軌與 `?track=core` 通用視圖中，維持主按鈕導向跨科 24 小時 `backward-design`，次按鈕與第 `11` 科列項明確標示「15 分鐘體驗（以英文文法為例）」／「跨科方法・英文文法範例」（英文版同步）；保留 `ACAD-01`／`ACAD-02` 之 `withTrackQuery`。
+  - `tests/worksheet.test.ts`：涵蓋真實 `unit-3.json` 標註、三層回退、空清單、`ownFields` 留白與草稿保護；另新增 `F-01` 測試鎖定 `TrackedWorksheet` 隔離 `useSearchParams` 且無 `fallback={null}`。
+  - `tests/course-routes.test.ts`：新增 `F-02` 測試驗證 `withTrackQuery` 跨課程／課綱／單元／練習頁僅放行合法公開軌道與 `core`（排除預設與 draft），並確認 `TrackLink` 與四處導覽檔接線。
+  - `tests/course-content.test.ts`：於 `HIST-01` 自訂註冊表 fixture 補入 `english` 軌道。
+  - 未修改 `components/worksheet/RichField.tsx`（`X-01` 為 `main` 既有缺陷，維持範圍外另案處理）。
+- **驗證到哪一層（本機，修復 `F-01`／`F-02` 後）**：
+  - `git diff main -- content/courses/` 僅新增 2 行 `"track": "english"`。
+  - `npm run check:content` 通過、`npm test` **220/220 通過**（0 fail，0 skipped）、`npm run lint` 0 errors（5 個既有 warnings）、`npx next typegen && npx tsc --noEmit` 0 errors、`npm run build:agent` 通過、`npm run build` 通過（Turbopack、88/88 靜態頁面，`/[locale]/courses/[courseId]`、`/[locale]/courses/[courseId]/syllabus`、`/[locale]/courses/[courseId]/[unitId]` 皆維持 `● (SSG)`）。
+  - 預渲染 HTML（`F-01`）：`.next/server/app/zh/courses/teaching-present-perfect/unit-3.html` `textareas=11`、`mainChars=1710`；英文版 `textareas=11`、`mainChars=5521`。
+  - 無頭 Chrome CDP（`F-01`）：`/zh/.../unit-3`、`/zh/.../unit-3?track=mandarin`、`/en/.../unit-3?track=core` 於 `1280×800` 各 3 次與 `390×844` 共 12/12 次 **`cls=0`**（`shifts=[]`、`ta=11`、`overflowX<=0`、`pageErr=0`）；禁用 JS 載入 `/zh/.../unit-3` 為 `ta=11`、`innerTextChars=989`（螢幕可見表單，不含隱藏列印區）、`textContentChars=1710`。
+  - 無頭 Chrome CDP（`F-02`）：Path A（`mandarin` → 課程 → `unit-3` → 返回 → `回到線上學院`）、Path B（`core` → 課程 → `unit-1` → 完成 → `unit-2?track=core` → 完成 → `unit-3?track=core`）、Path C（`mandarin` → 課綱 → `m0?track=mandarin`／9 個模組／體驗短課皆含 `?track=mandarin`）、Path D（`?track=evil` 零洩漏）全數通過，`pageErr=0`。
+  - 另觀察既有全域麵包屑「課程」連結（`<nav>` 內）仍指向 `/zh/academy`（未帶 `?track=`），屬範圍外導覽元件。
+- **未完成／未驗證**：GitHub Actions CI（repo 目前無 workflow）、Vercel 預覽／正式部署、實體手機／Safari／鍵盤操作、真人專家審查與試學、Claude 複驗 `REV-ACAD-03`；範圍外 `X-01`（`RichField.tsx` 未編輯自動建立紀錄）仍待另案處理。
+- **下一步**：交獨立審查代理（Claude）依 `REV-ACAD-03` 複驗新 commit（重點確認 `F-01` 預渲染／CLS 歸零與 `F-02` 全路徑 `?track=` 透傳）；通過並經戴良維核准後再合併 `main`。
 
 最後更新：2026-12-31（agy：`ACAD-02` 同步 `main` `3e07fb9`、解衝突 `F-02` 並修復極窄螢幕溢出 `F-01`，分支 `feat/acad-02-universal-view-and-layout`）
 ## 2026-12-31 agy：`ACAD-02` 全學科共同核心視圖＋放寬代碼欄寬＋三層導覽文案對齊（分支 `feat/acad-02-universal-view-and-layout`）

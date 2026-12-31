@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { useMemo, useState } from "react";
+import { Suspense, useMemo, useState } from "react";
 import type { Unit, WorksheetBlock } from "@/lib/course/types";
 import { download, fileDate, formatDate } from "@/lib/download";
 import type { Messages } from "@/lib/i18n";
@@ -42,7 +42,7 @@ const groups = [
 
 const rows: Partial<Record<SheetField, number>> = { topic: 1, attempt: 2, accuracy: 2, activities: 6, compare_later: 2 };
 
-type Props = {
+export type WorksheetProps = {
   locale: Locale;
   courseId: string;
   /** The open units before the worksheet. */
@@ -53,18 +53,16 @@ type Props = {
   track?: string | null;
 };
 
-export function Worksheet({ locale, courseId, units, block, closing, messages: m, track }: Props) {
+export function Worksheet({ locale, courseId, units, block, closing, messages: m, track }: WorksheetProps) {
   const { portfolio, ready, cannotSave } = usePortfolio();
-  const queryTrack = useSearchParams().get("track");
-  const activeTrack = track ?? queryTrack;
   const marks = useUnitMarks(courseId, units.map(({ id }) => id));
   const [checking, setChecking] = useState(false);
   const [problem, setProblem] = useState("");
   const examples = useMemo(() => examplesOf(block), [block]);
-  const initialSheet = useMemo(() => initialSheetForTrack(block, activeTrack), [block, activeTrack]);
+  const initialSheet = useMemo(() => initialSheetForTrack(block, track), [block, track]);
 
   const record = currentRecord(portfolio);
-  const sheet = activeSheetForTrack(record, block, activeTrack);
+  const sheet = activeSheetForTrack(record, block, track);
   const plan = planNow(sheet, examples);
   const label = (field: SheetField) => block.fields.find(({ id }) => id === field)?.label ?? field;
   const checks = checking ? checkSheet(sheet, examples) : [];
@@ -330,6 +328,20 @@ export function Worksheet({ locale, courseId, units, block, closing, messages: m
       </div>
       <PlanPrint plan={plan} record={record} status={status} block={block} labels={m.labels} />
     </>
+  );
+}
+
+function TrackedWorksheetInner(props: Omit<WorksheetProps, "track">) {
+  const queryTrack = useSearchParams().get("track");
+  return <Worksheet {...props} track={queryTrack} />;
+}
+
+/** Reads ?track= inside its own Suspense boundary while prerendering the full Worksheet in SSG HTML. */
+export function TrackedWorksheet(props: Omit<WorksheetProps, "track">) {
+  return (
+    <Suspense fallback={<Worksheet {...props} />}>
+      <TrackedWorksheetInner {...props} />
+    </Suspense>
   );
 }
 

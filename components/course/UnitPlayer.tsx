@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import { TrackLink } from "../navigation/TrackLink";
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import { blockingBlock, conceptMarks, emptyProgress, revealAnswer, tryAnswer, type Progress } from "@/lib/course/progress";
 import { isCheck, type Unit } from "@/lib/course/types";
@@ -218,9 +218,9 @@ export function UnitPlayer({ locale = "zh", courseId, unit, loadUnit, unitIds, m
           {afterFinish}
           {next && (
             <p className="action-row">
-              <Link className="btn-primary" href={next.href}>
+              <TrackLink className="btn-primary" href={next.href}>
                 {m.nextUnit.replace("{unit}", next.title)}
-              </Link>
+              </TrackLink>
             </p>
           )}
         </section>
