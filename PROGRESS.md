@@ -320,3 +320,5 @@ FIX-01 gitleaks CI（增量掃描、自訂金鑰檔規則，本機 binary 實測
 ## 2026-12-30（小卡，1.0 文檔搬移，分支 migrate-1.0-docs，未推送）
 
 - OEW 1.0（weiwei-alvin/Open-Educator-Web main a9176e8e）文檔 621 份（13.28 MB）去重搬入 docs/legacy-1.0/：搬入 616 份（13.24 MB，research 500、docs 40、design 31、peer 11 等），跳過 5 份（AGENTS/PROGRESS/README 2.0 同路徑新版取代；2 份 LICENSE.txt 與 2.0 內容完全相同）。原文未改，NEEDS REVIEW 標示保留；索引 docs/legacy-1.0/INDEX.md。
+
+- 2026-12-31：修 catalog 漏接 4 拆檔（34e80c8）Vercel READY；open-educator-web.pages.dev 302 轉址 2.0，1.0 舊部署全刪（剩轉址版 1 個），GitHub 自動部署關閉。
