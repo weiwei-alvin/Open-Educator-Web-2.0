@@ -1,5 +1,23 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
+最後更新：2026-12-31（agy：`X-01` 修復 `RichField` 掛載 `setEditable` 誤觸 `onUpdate` 自動建檔，分支 `fix/x01-richfield-auto-record` 基於 `main` `38427e4`）
+## 2026-12-31 agy：`X-01` 修復 `RichField` 未編輯自動建立紀錄＋切換範例活動欄鎖死（分支 `fix/x01-richfield-auto-record`）
+
+- **根因**：`@tiptap/core` 的 `setEditable(editable, emitUpdate = true)` 預設會以 `transaction.docChanged === false` 觸發 `"update"` 事件。`RichField` 掛載後執行 `useEffect(() => { editor?.setEditable(!readOnly); })`，立即誤觸 `onUpdate` → `Worksheet.change()`，在老師未編輯時即建立 IndexedDB 紀錄、把預設英文範例活動複製進 `sheet.answers.activities`（造成切換範例時活動欄鎖死），並於每次重訪時改寫 `updated_at`。
+- **做了什麼**（獨立分支自 `main` `38427e4`，未更動 `feat/acad-03-track-worksheet-examples`、`content/courses/*`、`Worksheet.tsx`、`package.json`）：
+  - `components/worksheet/RichField.tsx`：`editor?.setEditable(!readOnly, false)` 關閉掛載／切換 `readOnly` 的假更新事件；`onUpdate` 新增三重守衛（`readOnly`、`!transaction.docChanged`、`next === value` 提前返回）；保留 `editor.isFocused` 防跳游標邏輯。
+  - `tests/rich-field.test.ts`（新增）：透過 Node 22 `module.registerHooks`＋`typescript.transpileModule`＋`react-dom/server` 實際執行 `RichField.tsx` 並攔截 `useEffect` 與模擬 `@tiptap/core` `setEditable` 預設 `emitUpdate = true` 行為，驗證 5 項情境（掛載不觸發 `onChange`、忽略 `docChanged=false` 與未變動文字、忽略 `readOnly` 更新、切換範例靜默同步 `emitUpdate: false`、真實編輯轉發一次）。
+- **驗證到哪一層（本機）**：
+  - 範圍檢查：`git diff main --stat`（提交前）僅改 `components/worksheet/RichField.tsx`（+7/-2）與新增 `tests/rich-field.test.ts`。
+  - `npm run check:content` 通過、`npm test` **222/222 通過**（0 fail，0 skipped，含 5 項新 `RichField` 測試）、`npm run lint` 0 errors（5 個既有 warnings）、`npx next typegen && npx tsc --noEmit` 0 errors、`npm run build:agent` 通過、`npm run build` 通過（Turbopack、88/88 靜態頁面）。
+  - 無頭 Chrome CDP 真實 IndexedDB（`oew` / `records` / `oew:portfolio:v1`）4 項端到端驗證全過（`pageErr=0`、`consoleErr=0`）：
+    1. 未編輯首次載入 `unit-3` 靜候 2.5 秒：`portfolio: null`（零自動建檔）。
+    2. 切換範例 `take-cost` → `空白` → `present-perfect`：活動欄同步更新，且 `answers: {}` 未洩漏 `activities`。
+    3. 實際於 `#field-activities` 輸入「`1. 老師自訂的新活動`」後寫入 IndexedDB；再切換至 `take-cost`，主題切換而自訂活動保留不變。
+    4. 重載 `unit-3` 靜候 2 秒：`updated_at` 逐字相同（`2026-12-31T15:48:32.687Z`）。
+- **未完成／未驗證**：GitHub Actions CI（repo 目前無 workflow）、Vercel 預覽／正式部署、實體手機／Safari／鍵盤操作、獨立審查代理複驗；待合併進 `main` 後，與 `ACAD-03` 整合時零檔案重疊。
+- **下一步**：交獨立審查代理（Claude）審查 `fix/x01-richfield-auto-record`，通過並經戴良維核准後再合併 `main`。
+
 最後更新：2026-12-31（agy：`ACAD-02` 同步 `main` `3e07fb9`、解衝突 `F-02` 並修復極窄螢幕溢出 `F-01`，分支 `feat/acad-02-universal-view-and-layout`）
 ## 2026-12-31 agy：`ACAD-02` 全學科共同核心視圖＋放寬代碼欄寬＋三層導覽文案對齊（分支 `feat/acad-02-universal-view-and-layout`）
 

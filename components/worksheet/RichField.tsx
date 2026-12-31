@@ -38,7 +38,12 @@ export function RichField({ id, value, readOnly, describedBy, labelledBy, labels
     editorProps: {
       attributes: { id, role: "textbox", "aria-multiline": "true", "aria-labelledby": labelledBy, "aria-describedby": describedBy, class: styles.richEditor },
     },
-    onUpdate: ({ editor: current }) => onChange(current.getText({ blockSeparator: "\n" })),
+    onUpdate: ({ editor: current, transaction }) => {
+      if (readOnly || !transaction.docChanged) return;
+      const next = current.getText({ blockSeparator: "\n" });
+      if (next === value) return;
+      onChange(next);
+    },
   });
 
   // Example switches and record changes arrive from outside the editor.
@@ -50,7 +55,7 @@ export function RichField({ id, value, readOnly, describedBy, labelledBy, labels
   }, [editor, value]);
 
   useEffect(() => {
-    editor?.setEditable(!readOnly);
+    editor?.setEditable(!readOnly, false);
   }, [editor, readOnly]);
 
   if (!editor) return null;
