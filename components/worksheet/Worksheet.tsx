@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { useMemo, useState } from "react";
 import type { Unit, WorksheetBlock } from "@/lib/course/types";
 import { download, fileDate, formatDate } from "@/lib/download";
@@ -12,7 +13,6 @@ import {
   changedSincePlan,
   changeRecord,
   currentRecord,
-  defaultSheet,
   fromDifficulty,
   isLocked,
   missingFields,
@@ -23,7 +23,7 @@ import {
   type RecordChange,
   type SheetField,
 } from "@/lib/portfolio/record";
-import { examplesOf, planNow } from "@/lib/portfolio/worksheet";
+import { activeSheetForTrack, examplesOf, initialSheetForTrack, planNow } from "@/lib/portfolio/worksheet";
 import buttons from "../course/UnitPlayer.module.css";
 import { useUnitMarks } from "../course/useUnitMarks";
 import { updatePortfolio, usePortfolio } from "../portfolio/usePortfolio";
@@ -50,17 +50,21 @@ type Props = {
   block: WorksheetBlock<string>;
   closing?: string;
   messages: Messages["worksheet"];
+  track?: string | null;
 };
 
-export function Worksheet({ locale, courseId, units, block, closing, messages: m }: Props) {
+export function Worksheet({ locale, courseId, units, block, closing, messages: m, track }: Props) {
   const { portfolio, ready, cannotSave } = usePortfolio();
+  const queryTrack = useSearchParams().get("track");
+  const activeTrack = track ?? queryTrack;
   const marks = useUnitMarks(courseId, units.map(({ id }) => id));
   const [checking, setChecking] = useState(false);
   const [problem, setProblem] = useState("");
   const examples = useMemo(() => examplesOf(block), [block]);
+  const initialSheet = useMemo(() => initialSheetForTrack(block, activeTrack), [block, activeTrack]);
 
   const record = currentRecord(portfolio);
-  const sheet = record?.sheet ?? defaultSheet;
+  const sheet = activeSheetForTrack(record, block, activeTrack);
   const plan = planNow(sheet, examples);
   const label = (field: SheetField) => block.fields.find(({ id }) => id === field)?.label ?? field;
   const checks = checking ? checkSheet(sheet, examples) : [];
@@ -76,7 +80,7 @@ export function Worksheet({ locale, courseId, units, block, closing, messages: m
     updatePortfolio((stored) =>
       record
         ? changeRecord(stored, record.id, next)
-        : startRecord(stored, { language: locale, ...next }),
+        : startRecord(stored, { language: locale, sheet: initialSheet, ...next }),
     );
   }
 

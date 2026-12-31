@@ -5,7 +5,13 @@ export const academy: Translation<typeof source> = {
   title: "Academy",
   intro:
     "A universal core, a cluster core shared by related subjects, plus the specialization for the subject you teach. This is a knowledge skeleton that shows what the teaching profession is made of, not a fixed order of study.",
-  firstCourse: { label: "First course", syllabusLink: "See the 24-hour backward design syllabus", startLink: "Start with the 15-minute taster" },
+  firstCourse: {
+    label: "First course",
+    syllabusLink: "See the 24-hour backward design syllabus",
+    startLink: "Start with the 15-minute taster",
+    startLinkEnglishExample: "15-minute taster (English grammar example)",
+    englishExampleNote: "Cross-subject method · English grammar example",
+  },
   layers: {
     heading: "Three-tier curriculum architecture",
     universal: {

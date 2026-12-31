@@ -8,7 +8,7 @@ import { planMarkdown, portfolioJson, portfolioMarkdown } from "../lib/portfolio
 import { currentRecord, emptyPortfolio, fromDifficulty, missingFields, requiredFields, resolveSheet, savePlan, sheetFields, startRecord, type Sheet, type SheetField } from "../lib/portfolio/record.ts";
 import { startPractice } from "../lib/portfolio/practice.ts";
 import { findResume } from "../lib/portfolio/resume.ts";
-import { examplesOf, planNow } from "../lib/portfolio/worksheet.ts";
+import { activeSheetForTrack, examplesOf, initialSheetForTrack, pickDefaultExample, planNow } from "../lib/portfolio/worksheet.ts";
 import { worksheet as zhText } from "../messages/zh/worksheet.ts";
 
 const course = loadCourse("teaching-present-perfect");
@@ -118,4 +118,46 @@ test("a returning teacher is asked about the right thing", () => {
 test("required blanks are listed, never a false pass (FIX-16)", () => {
   assert.deepEqual(missingFields(resolveSheet(sheet({}, null), zh)), [...requiredFields]);
   assert.deepEqual(missingFields(resolveSheet(sheet({ next_step: "先試一次", prediction: "一半的人" }), zh)), []);
+});
+
+test("worksheet picks matching track example, falls back safely, and preserves existing drafts (ACAD-03)", () => {
+  const realBlock = blockIn("zh");
+  assert.deepEqual(
+    realBlock.examples?.map(({ id, track }) => ({ id, track })),
+    [
+      { id: "present-perfect", track: "english" },
+      { id: "take-cost", track: "english" },
+    ],
+  );
+  assert.equal(pickDefaultExample(realBlock.examples, "english"), "present-perfect");
+  assert.equal(pickDefaultExample(realBlock.examples, "mandarin"), "present-perfect");
+  assert.equal(pickDefaultExample(realBlock.examples, "history"), "present-perfect");
+  assert.equal(pickDefaultExample(realBlock.examples, "evil"), "present-perfect");
+
+  const multiTrack = [
+    { id: "en-sample", track: "english" },
+    { id: "general-sample" },
+    { id: "hist-sample", track: "history" },
+  ];
+  assert.equal(pickDefaultExample(multiTrack, "english"), "en-sample");
+  assert.equal(pickDefaultExample(multiTrack, "history"), "hist-sample");
+  assert.equal(pickDefaultExample(multiTrack, "mandarin"), "general-sample");
+  assert.equal(pickDefaultExample(multiTrack, undefined), "general-sample");
+  assert.equal(pickDefaultExample(multiTrack, "evil"), "general-sample");
+  assert.equal(pickDefaultExample([], "english"), null);
+  assert.equal(pickDefaultExample(undefined, "english"), null);
+
+  const histInit = initialSheetForTrack({ examples: multiTrack.map((e) => ({ ...e, label: e.id, values: {} })) }, "history");
+  assert.equal(histInit.example, "hist-sample");
+  assert.deepEqual(histInit.answers, {});
+  assert.deepEqual(histInit.prefill, {});
+
+  // Switching ?track= never overwrites or clears an existing teacher draft or saved plan.
+  const existing = { sheet: sheet({ topic: "我的教案", next_step: "小步測試" }, "take-cost") };
+  assert.strictEqual(
+    activeSheetForTrack(existing, { examples: multiTrack.map((e) => ({ ...e, label: e.id, values: {} })) }, "history"),
+    existing.sheet,
+  );
+  assert.deepEqual(existing.sheet.answers, { topic: "我的教案", next_step: "小步測試" });
+  assert.equal(existing.sheet.example, "take-cost");
 });

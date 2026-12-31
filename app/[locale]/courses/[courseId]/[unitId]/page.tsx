@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -134,14 +135,16 @@ export default async function UnitPage({ params }: Props) {
       </header>
       {worksheet ? (
         <>
-          <Worksheet
-            locale={isLocale(locale) ? locale : "zh"}
-            courseId={courseId}
-            units={units}
-            block={worksheet}
-            closing={unit.closing}
-            messages={worksheetMessages}
-          />
+          <Suspense fallback={null}>
+            <Worksheet
+              locale={isLocale(locale) ? locale : "zh"}
+              courseId={courseId}
+              units={units}
+              block={worksheet}
+              closing={unit.closing}
+              messages={worksheetMessages}
+            />
+          </Suspense>
           {back}
         </>
       ) : (

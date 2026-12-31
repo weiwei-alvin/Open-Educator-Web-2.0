@@ -51,6 +51,7 @@ export default async function AcademyPage({
     title: localize<string>(course.title, language),
   }));
   const firstCourse = allCatalog[0];
+  const isEnglishTrack = !isCoreView && activeTrack?.id === "english";
   const catalog = allCatalog.filter((course) =>
     isCoreView ? courseMatchesUniversalCore(course) : courseMatchesTrack(course, activeTrack!),
   );
@@ -72,7 +73,9 @@ export default async function AcademyPage({
           <div key={course.id} className={styles.course}>
             <p>
               {course.id === firstCourse.id && (
-                <span className={styles.courseLabel}>{m.firstCourse.label}</span>
+                <span className={styles.courseLabel}>
+                  {isEnglishTrack ? m.firstCourse.label : m.firstCourse.englishExampleNote}
+                </span>
               )}
               <Link className={styles.name} href={courseHref(locale, course.id)}>
                 {course.title}
@@ -104,7 +107,7 @@ export default async function AcademyPage({
             <Icon name="arrow" size={18} />
           </Link>
           <Link className="btn-secondary" href={courseHref(locale, firstCourse.id)}>
-            {m.firstCourse.startLink}
+            {isEnglishTrack ? m.firstCourse.startLink : m.firstCourse.startLinkEnglishExample}
           </Link>
         </p>
         <section className={styles.tiers} aria-labelledby="academy-tiers-heading">

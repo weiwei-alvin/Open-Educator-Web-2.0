@@ -1,5 +1,19 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
+最後更新：2026-12-31（agy：`ACAD-03` 實作，分支 `feat/acad-03-track-worksheet-examples` 基於 `feat/acad-02-universal-view-and-layout` `0ad176d`）
+## 2026-12-31 agy：`ACAD-03` 工作表依 `track` 切換範例＋多軌首課體驗入口標示釐清（分支 `feat/acad-03-track-worksheet-examples`）
+
+- **做了什麼**（堆疊於前置分支 `feat/acad-02-universal-view-and-layout` `0ad176d`）：
+  - `lib/portfolio/worksheet.ts`：新增純函數 `pickDefaultExample`（① 同 `track` → ② 未標 `track` 通用範例 → ③ `examples[0]`）、`initialSheetForTrack`（保留 `ownFields` 留白）與 `activeSheetForTrack`（已有草稿／已存作品時永不覆寫）。
+  - `components/worksheet/Worksheet.tsx` 與 `app/[locale]/courses/[courseId]/[unitId]/page.tsx`：支援讀取 `track` prop 或 `?track=` query 選擇初始範例（維持手動切換所有範例與既有草稿保護），以 `<Suspense fallback={null}>` 包覆維持 `/[locale]/courses/[courseId]/[unitId]` 為 `● (SSG)`。
+  - `content/courses/teaching-present-perfect/units/unit-3.json`：僅為既有兩筆範例（`present-perfect`、`take-cost`）補上 `"track": "english"`，**零更動**任何案例內容與鎖定數據（`24/28`、`9/28 位嘗試使用超過一次`、`嘗試使用的 32% 用對`）。
+  - `messages/{zh,en}/academy.ts` 與 `app/[locale]/academy/page.tsx`：於華語軌與 `?track=core` 通用視圖中，維持主按鈕導向跨科 24 小時 `backward-design`，次按鈕與第 `11` 科列項明確標示「15 分鐘體驗（以英文文法為例）」／「跨科方法・英文文法範例」（英文版同步）。
+  - `tests/worksheet.test.ts`：新增 `ACAD-03` 測試涵蓋真實 `unit-3.json` 標註、三層回退邏輯、空清單安全回退、`ownFields` 留白與草稿保護。
+  - `tests/course-content.test.ts`：於 `HIST-01` 自訂註冊表 fixture 補入 `english` 軌道（因真實 `unit-3.json` 兩筆範例現已合法標註 `track: "english"`）。
+- **驗證到哪一層（本機）**：`git diff content/courses/` 確認僅新增 2 行 `"track": "english"`；`npm run check:content` 通過、`npm test` 216/216 通過（0 fail，含 `case-data.test.ts` 與 `languages.test.ts`）、`npm run lint` 0 errors（5 個既有 warnings）、`npx next typegen && npx tsc --noEmit` 0 errors、`npm run build:agent` 通過、`npm run build` 通過（88/88 靜態頁面，`/[locale]/courses/[courseId]/[unitId]` 維持 `● (SSG)`）；本機 `next start` SSR 實測 `/zh/academy`、`/zh/academy?track=mandarin`、`/zh/academy?track=core`、`/en/academy?track=core` 全數符合預期。
+- **未完成／未驗證**：GitHub Actions CI、預覽／正式部署、真瀏覽器帶草稿切換 `?track=` 互動與手機實機走查、獨立審查代理複驗（`REV-ACAD-03`）。
+- **下一步**：交獨立審查代理依 `REV-ACAD-03` 審查 `git diff 0ad176d..HEAD`；合併順序須留意 `ACAD-01` → `ACAD-02` → `ACAD-03`（`ACAD-01` 與 `ACAD-02/03` 合併時保留 `ACAD-01` 的 `withTrackQuery`）。
+
 最後更新：2026-12-31（agy：`ACAD-02` 實作，分支 `feat/acad-02-universal-view-and-layout` 基於 `origin/main` `54b8b56`）
 ## 2026-12-31 agy：`ACAD-02` 全學科共同核心視圖＋放寬代碼欄寬＋三層導覽文案對齊（分支 `feat/acad-02-universal-view-and-layout`）
 

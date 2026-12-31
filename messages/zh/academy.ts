@@ -2,7 +2,13 @@ export const academy = {
   title: "線上學院",
   intro:
     "全學科共同核心、學科群組核心，加上您教的科目的單科專精。這是一份知識骨架，幫您看清教學這門專業包含哪些部分，不是固定的修課順序。",
-  firstCourse: { label: "第一堂課", syllabusLink: "看逆向設計 24 小時大綱", startLink: "先上 15 分鐘體驗入口" },
+  firstCourse: {
+    label: "第一堂課",
+    syllabusLink: "看逆向設計 24 小時大綱",
+    startLink: "先上 15 分鐘體驗入口",
+    startLinkEnglishExample: "15 分鐘體驗（以英文文法為例）",
+    englishExampleNote: "跨科方法・英文文法範例",
+  },
   layers: {
     heading: "三層學科架構",
     universal: {

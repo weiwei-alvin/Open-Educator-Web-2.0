@@ -178,7 +178,10 @@ test("discipline codes and optional track fields validate against the academy re
       disciplines: [
         { code: "HIST-01", layer: "subject", domain: "specialization", trackId: "history" },
       ],
-      tracks: [{ id: "history", clusterId: "humanities", visibility: "draft" }],
+      tracks: [
+        { id: "english", clusterId: "language", visibility: "public" },
+        { id: "history", clusterId: "humanities", visibility: "draft" },
+      ],
     }),
     [],
   );
