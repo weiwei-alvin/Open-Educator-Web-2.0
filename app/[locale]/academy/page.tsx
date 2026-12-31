@@ -5,7 +5,7 @@ import { PageIntro } from "@/components/PageIntro";
 import { StatusTag } from "@/components/StatusTag";
 import { courses, FLAGSHIP_COURSE_ID } from "@/lib/course/catalog";
 import { localize } from "@/lib/course/localize";
-import { courseHref, syllabusHref } from "@/lib/course/routes";
+import { courseHref, normalizeAcademyTrack, syllabusHref, withTrackQuery } from "@/lib/course/routes";
 import { getMessages } from "@/lib/i18n";
 import { defaultLocale, isLocale } from "@/lib/locale";
 import styles from "./academy.module.css";
@@ -33,6 +33,10 @@ export default async function AcademyPage({
   const activeTrack = isCoreView
     ? undefined
     : (publicTracks.find((item) => item.id === requested) ?? publicTracks[0]);
+  const trackQuery = normalizeAcademyTrack(
+    isCoreView ? UNIVERSAL_VIEW_ID : activeTrack!.id,
+    publicTracks,
+  );
   const { academy: m, common, course: courseMessages } = getMessages(locale);
   const language = isLocale(locale) ? locale : defaultLocale;
   const trackCopy = isCoreView
@@ -77,13 +81,13 @@ export default async function AcademyPage({
                   {isEnglishTrack ? m.firstCourse.label : m.firstCourse.englishExampleNote}
                 </span>
               )}
-              <Link className={styles.name} href={courseHref(locale, course.id)}>
+              <Link className={styles.name} href={withTrackQuery(courseHref(locale, course.id), trackQuery, publicTracks)}>
                 {course.title}
               </Link>
               {course.hasSyllabus && (
                 <>
                   {" "}
-                  <Link href={syllabusHref(locale, course.id)}>
+                  <Link href={withTrackQuery(syllabusHref(locale, course.id), trackQuery, publicTracks)}>
                     {courseMessages.syllabusLink}
                   </Link>
                 </>
@@ -102,11 +106,11 @@ export default async function AcademyPage({
         <PageIntro title={m.title} intro={m.intro} />
         <p>{trackCopy.status}</p>
         <p className="action-row">
-          <Link className="btn-primary" href={syllabusHref(locale, FLAGSHIP_COURSE_ID)}>
+          <Link className="btn-primary" href={withTrackQuery(syllabusHref(locale, FLAGSHIP_COURSE_ID), trackQuery, publicTracks)}>
             {m.firstCourse.syllabusLink}
             <Icon name="arrow" size={18} />
           </Link>
-          <Link className="btn-secondary" href={courseHref(locale, firstCourse.id)}>
+          <Link className="btn-secondary" href={withTrackQuery(courseHref(locale, firstCourse.id), trackQuery, publicTracks)}>
             {isEnglishTrack ? m.firstCourse.startLink : m.firstCourse.startLinkEnglishExample}
           </Link>
         </p>

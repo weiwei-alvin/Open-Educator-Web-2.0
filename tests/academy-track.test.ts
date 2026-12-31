@@ -30,6 +30,11 @@ import {
   tracks,
   universalCore,
 } from "../app/[locale]/academy/structure.ts";
+import {
+  academyHref,
+  normalizeAcademyTrack,
+  withTrackQuery,
+} from "../lib/course/routes.ts";
 import { academy as en } from "../messages/en/academy.ts";
 import { academy as zh } from "../messages/zh/academy.ts";
 import { navigation as enNav } from "../messages/en/navigation.ts";
@@ -238,4 +243,16 @@ test("navigation tour/help align with three-tier architecture and CSS fits long 
   assert.ok(colMatch, "expected .heading, .row grid-template-columns rule");
   assert.ok(Number(colMatch[1]) >= 4.5, `code column too narrow: ${colMatch[1]}rem`);
   assert.match(css, /\.number\s*\{[^}]*white-space:\s*nowrap;/s);
+
+  // F-01: narrow screens (320px/344px) allow StatusTags to wrap and widen course cards.
+  assert.match(css, /\.row\s*>\s*\.course\s*>\s*span[\s\S]*white-space:\s*normal;/);
+  assert.match(css, /@media\s*\(max-width:\s*30rem\)\s*\{[^}]*\.row\s*>\s*\.course\s*\{[^}]*grid-column:\s*1\s*\/\s*-1;/s);
+
+  // F-02: core universal view preserves ?track=core across course and back links.
+  assert.equal(normalizeAcademyTrack(UNIVERSAL_VIEW_ID), "core");
+  assert.equal(
+    withTrackQuery("/zh/courses/backward-design", UNIVERSAL_VIEW_ID),
+    "/zh/courses/backward-design?track=core",
+  );
+  assert.equal(academyHref("zh", UNIVERSAL_VIEW_ID), "/zh/academy?track=core");
 });
