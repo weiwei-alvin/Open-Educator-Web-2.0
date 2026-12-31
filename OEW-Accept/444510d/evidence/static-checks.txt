@@ -1,0 +1,37 @@
+$ git rev-parse
+38427e4fd0d56a9512910c2bf61f8bc4d32d7f84
+8cab470f6d9d3dfe05c4b65433a4da67f1b99932
+444510d7011148e0fc2c58f82594802d5f97c36b
+== 8cab470..444510d
+ PROGRESS.md                         |  26 ++--
+ components/portfolio/ResumeCard.tsx |   6 +-
+ tests/resume-card-track.test.ts     | 262 ++++++++++++++++++++++++++++++++++++
+ 3 files changed, 277 insertions(+), 17 deletions(-)
+M	PROGRESS.md
+M	components/portfolio/ResumeCard.tsx
+A	tests/resume-card-track.test.ts
+== content/ 對 main
+2	0	content/courses/teaching-present-perfect/units/unit-3.json
+diff --git a/content/courses/teaching-present-perfect/units/unit-3.json b/content/courses/teaching-present-perfect/units/unit-3.json
+index 578203e..1ac2cf5 100644
+--- a/content/courses/teaching-present-perfect/units/unit-3.json
++++ b/content/courses/teaching-present-perfect/units/unit-3.json
+@@ -154,6 +154,7 @@
+           "examples": [
+             {
+               "id": "present-perfect",
++              "track": "english",
+               "label": {
+                 "zh": "現在完成式",
+                 "en": "Present perfect"
+@@ -207,6 +208,7 @@
+             },
+             {
+               "id": "take-cost",
++              "track": "english",
+               "label": {
+                 "zh": "take、cost、spend、pay",
+                 "en": "take, cost, spend, pay"
+== RichField.tsx blob（main／受審）
+f6e1543a35df63f548d109a98b3e9fb5af865b30
+f6e1543a35df63f548d109a98b3e9fb5af865b30

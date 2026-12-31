@@ -1,0 +1,51 @@
+chrome 159.0.8154.112
+## A. 完成單元一、二 → 回課程頁 → 實點卡片
+INFO 8cab470(對照) zh mandarin /zh/courses/teaching-present-perfect?track=mandarin [接著寫教案] href=/zh/courses/teaching-present-perfect/unit-3 > /zh/courses/teaching-present-perfect/unit-3 evilLinks=0 errs=[]
+INFO 8cab470(對照) zh core /zh/courses/teaching-present-perfect?track=core [接著寫教案] href=/zh/courses/teaching-present-perfect/unit-3 > /zh/courses/teaching-present-perfect/unit-3 evilLinks=0 errs=[]
+INFO 8cab470(對照) zh evil /zh/courses/teaching-present-perfect?track=evil [接著寫教案] href=/zh/courses/teaching-present-perfect/unit-3 > /zh/courses/teaching-present-perfect/unit-3 evilLinks=0 errs=[]
+INFO 8cab470(對照) zh english /zh/courses/teaching-present-perfect?track=english [接著寫教案] href=/zh/courses/teaching-present-perfect/unit-3 > /zh/courses/teaching-present-perfect/unit-3 evilLinks=0 errs=[]
+INFO 8cab470(對照) zh - /zh/courses/teaching-present-perfect [接著寫教案] href=/zh/courses/teaching-present-perfect/unit-3 > /zh/courses/teaching-present-perfect/unit-3 evilLinks=0 errs=[]
+INFO 8cab470(對照) en mandarin /en/courses/teaching-present-perfect?track=mandarin [Continue the plan] href=/en/courses/teaching-present-perfect/unit-3 > /en/courses/teaching-present-perfect/unit-3 evilLinks=0 errs=[]
+INFO 8cab470(對照) en core /en/courses/teaching-present-perfect?track=core [Continue the plan] href=/en/courses/teaching-present-perfect/unit-3 > /en/courses/teaching-present-perfect/unit-3 evilLinks=0 errs=[]
+INFO 8cab470(對照) en evil /en/courses/teaching-present-perfect?track=evil [Continue the plan] href=/en/courses/teaching-present-perfect/unit-3 > /en/courses/teaching-present-perfect/unit-3 evilLinks=0 errs=[]
+INFO 8cab470(對照) en english /en/courses/teaching-present-perfect?track=english [Continue the plan] href=/en/courses/teaching-present-perfect/unit-3 > /en/courses/teaching-present-perfect/unit-3 evilLinks=0 errs=[]
+INFO 8cab470(對照) en - /en/courses/teaching-present-perfect [Continue the plan] href=/en/courses/teaching-present-perfect/unit-3 > /en/courses/teaching-present-perfect/unit-3 evilLinks=0 errs=[]
+PASS 444510d zh 1280 mandarin /zh/courses/teaching-present-perfect?track=mandarin [接著寫教案] href=/zh/courses/teaching-present-perfect/unit-3?track=mandarin > /zh/courses/teaching-present-perfect/unit-3?track=mandarin evilLinks=0 errs=[]
+PASS 444510d zh 390 mandarin /zh/courses/teaching-present-perfect?track=mandarin [接著寫教案] href=/zh/courses/teaching-present-perfect/unit-3?track=mandarin > /zh/courses/teaching-present-perfect/unit-3?track=mandarin evilLinks=0 errs=[]
+PASS 444510d zh 1280 core /zh/courses/teaching-present-perfect?track=core [接著寫教案] href=/zh/courses/teaching-present-perfect/unit-3?track=core > /zh/courses/teaching-present-perfect/unit-3?track=core evilLinks=0 errs=[]
+PASS 444510d zh 390 core /zh/courses/teaching-present-perfect?track=core [接著寫教案] href=/zh/courses/teaching-present-perfect/unit-3?track=core > /zh/courses/teaching-present-perfect/unit-3?track=core evilLinks=0 errs=[]
+PASS 444510d zh 1280 evil /zh/courses/teaching-present-perfect?track=evil [接著寫教案] href=/zh/courses/teaching-present-perfect/unit-3 > /zh/courses/teaching-present-perfect/unit-3 evilLinks=0 errs=[]
+PASS 444510d zh 390 evil /zh/courses/teaching-present-perfect?track=evil [接著寫教案] href=/zh/courses/teaching-present-perfect/unit-3 > /zh/courses/teaching-present-perfect/unit-3 evilLinks=0 errs=[]
+PASS 444510d zh 1280 english /zh/courses/teaching-present-perfect?track=english [接著寫教案] href=/zh/courses/teaching-present-perfect/unit-3 > /zh/courses/teaching-present-perfect/unit-3 evilLinks=0 errs=[]
+PASS 444510d zh 390 english /zh/courses/teaching-present-perfect?track=english [接著寫教案] href=/zh/courses/teaching-present-perfect/unit-3 > /zh/courses/teaching-present-perfect/unit-3 evilLinks=0 errs=[]
+PASS 444510d zh 1280 - /zh/courses/teaching-present-perfect [接著寫教案] href=/zh/courses/teaching-present-perfect/unit-3 > /zh/courses/teaching-present-perfect/unit-3 evilLinks=0 errs=[]
+PASS 444510d zh 390 - /zh/courses/teaching-present-perfect [接著寫教案] href=/zh/courses/teaching-present-perfect/unit-3 > /zh/courses/teaching-present-perfect/unit-3 evilLinks=0 errs=[]
+PASS 444510d en 1280 mandarin /en/courses/teaching-present-perfect?track=mandarin [Continue the plan] href=/en/courses/teaching-present-perfect/unit-3?track=mandarin > /en/courses/teaching-present-perfect/unit-3?track=mandarin evilLinks=0 errs=[]
+PASS 444510d en 390 mandarin /en/courses/teaching-present-perfect?track=mandarin [Continue the plan] href=/en/courses/teaching-present-perfect/unit-3?track=mandarin > /en/courses/teaching-present-perfect/unit-3?track=mandarin evilLinks=0 errs=[]
+PASS 444510d en 1280 core /en/courses/teaching-present-perfect?track=core [Continue the plan] href=/en/courses/teaching-present-perfect/unit-3?track=core > /en/courses/teaching-present-perfect/unit-3?track=core evilLinks=0 errs=[]
+PASS 444510d en 390 core /en/courses/teaching-present-perfect?track=core [Continue the plan] href=/en/courses/teaching-present-perfect/unit-3?track=core > /en/courses/teaching-present-perfect/unit-3?track=core evilLinks=0 errs=[]
+PASS 444510d en 1280 evil /en/courses/teaching-present-perfect?track=evil [Continue the plan] href=/en/courses/teaching-present-perfect/unit-3 > /en/courses/teaching-present-perfect/unit-3 evilLinks=0 errs=[]
+PASS 444510d en 390 evil /en/courses/teaching-present-perfect?track=evil [Continue the plan] href=/en/courses/teaching-present-perfect/unit-3 > /en/courses/teaching-present-perfect/unit-3 evilLinks=0 errs=[]
+PASS 444510d en 1280 english /en/courses/teaching-present-perfect?track=english [Continue the plan] href=/en/courses/teaching-present-perfect/unit-3 > /en/courses/teaching-present-perfect/unit-3 evilLinks=0 errs=[]
+PASS 444510d en 390 english /en/courses/teaching-present-perfect?track=english [Continue the plan] href=/en/courses/teaching-present-perfect/unit-3 > /en/courses/teaching-present-perfect/unit-3 evilLinks=0 errs=[]
+PASS 444510d en 1280 - /en/courses/teaching-present-perfect [Continue the plan] href=/en/courses/teaching-present-perfect/unit-3 > /en/courses/teaching-present-perfect/unit-3 evilLinks=0 errs=[]
+PASS 444510d en 390 - /en/courses/teaching-present-perfect [Continue the plan] href=/en/courses/teaching-present-perfect/unit-3 > /en/courses/teaching-present-perfect/unit-3 evilLinks=0 errs=[]
+## B. 既有草稿：current=null（直接改 IndexedDB 佈置）→ 點卡片
+PASS draft mandarin click current None > draftId records 1>1 topic=草稿主題XYZ url=/zh/courses/teaching-present-perfect/unit-3?track=mandarin errs=[]
+PASS draft mandarin Enter current None > draftId records 1>1 topic=草稿主題XYZ url=/zh/courses/teaching-present-perfect/unit-3?track=mandarin errs=[]
+PASS draft core click current None > draftId records 1>1 topic=草稿主題XYZ url=/zh/courses/teaching-present-perfect/unit-3?track=core errs=[]
+PASS draft core Enter current None > draftId records 1>1 topic=草稿主題XYZ url=/zh/courses/teaching-present-perfect/unit-3?track=core errs=[]
+PASS draft evil click current None > draftId records 1>1 topic=草稿主題XYZ url=/zh/courses/teaching-present-perfect/unit-3 errs=[]
+PASS draft evil Enter current None > draftId records 1>1 topic=草稿主題XYZ url=/zh/courses/teaching-present-perfect/unit-3 errs=[]
+INFO 負對照：current=null 直接開 unit-3，不點卡片 → topic= 用現在完成式說自己的經驗 records 1 > 2
+## C. 兩份草稿、current 指向較舊那份
+PASS two drafts keeps older current 
+## D. 卡片的其他使用位置
+PASS card on /zh ['/zh/courses/teaching-present-perfect/unit-3'][]
+PASS card on /zh/portfolio ['/zh/courses/teaching-present-perfect/unit-3'][]
+## E. F-01 回歸抽查
+PASS CLS zh 1280 0
+PASS CLS en 1280 0.0489
+PASS prerender textarea zh 11
+PASS prerender textarea en 11
+FAILURES 0
