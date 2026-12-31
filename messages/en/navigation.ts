@@ -71,7 +71,15 @@ export const navigation: Translation<typeof source> = {
       next: "Next: pick the cause closest to your situation, or rewrite it. Before anything is sent you see the full text and decide whether AI receives it.",
     },
     course: {
-      purpose: "This is the micro-learning entry to backward design: the present perfect is the worked example, three units in 15 to 45 minutes. The full 24-hour syllabus lives in the Academy.",
+      purpose: "This course is organized into the open units below. You can read and practice in order; your answers and progress save automatically in your browser.",
+      next: "Next: start with the first open unit, then return to the Academy to explore other disciplines and courses.",
+    },
+    courseFull: {
+      purpose: "This is a complete modular course. You can read the syllabus for an overview or start straight from the first open unit; your progress saves automatically in your browser.",
+      next: "Next: select the start button above to work through the modules in order; each module builds toward your classroom design.",
+    },
+    courseMicro: {
+      purpose: "This is a short micro-learning entry: work through a focused classroom example, then apply the method to your own topic. Full course syllabuses live in the Academy.",
       next: "Next: after a unit, use the worksheet on your own topic and choose one small step for your classroom.",
     },
     consent: {

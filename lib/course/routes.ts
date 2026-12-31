@@ -6,6 +6,7 @@
  * over these pure functions, which the tests exercise with a fixture
  * course that exists only in the test.
  */
+import { getPublicTracks, type TrackDef } from "../academy/registry.ts";
 import { analysisSource } from "./analysis-report.ts";
 import { diagnosticSource } from "./diagnostic.ts";
 import { localize } from "./localize.ts";
@@ -19,6 +20,60 @@ export const unitHref = (locale: string, courseId: string, unitId: string) =>
   `${courseHref(locale, courseId)}/${unitId}`;
 export const practiceHref = (locale: string, courseId: string) =>
   `${courseHref(locale, courseId)}/practice`;
+
+export type CourseHintKind = "full" | "micro" | "general";
+export type CourseHint = { purpose: string; next: string };
+export type CourseHintMessages = {
+  course: CourseHint;
+  courseFull: CourseHint;
+  courseMicro: CourseHint;
+};
+
+/** Classify a course's landing hint from structure, never by courseId. */
+export function courseHintKind(course: Pick<Course, "syllabus" | "units">): CourseHintKind {
+  if (course.syllabus) return "full";
+  if (course.units.some((unit) => Boolean(worksheetOf(unit)))) return "micro";
+  return "general";
+}
+
+export function resolveCourseHint(kind: CourseHintKind, hints: CourseHintMessages): CourseHint {
+  if (kind === "full") return hints.courseFull;
+  if (kind === "micro") return hints.courseMicro;
+  return hints.course;
+}
+
+/** Accept only non-default public tracks or the "core" common-core view. */
+export function normalizeAcademyTrack(
+  track: string | null | undefined,
+  publicTracks: readonly TrackDef[] = getPublicTracks(),
+): string | undefined {
+  if (!track) return undefined;
+  const defaultTrack = publicTracks[0]?.id;
+  if (track === defaultTrack) return undefined;
+  if (track === "core" || publicTracks.some((item) => item.id === track)) {
+    return track;
+  }
+  return undefined;
+}
+
+export function academyHref(
+  locale: string,
+  track?: string | null,
+  publicTracks?: readonly TrackDef[],
+): string {
+  const valid = normalizeAcademyTrack(track, publicTracks);
+  return valid ? `/${locale}/academy?track=${encodeURIComponent(valid)}` : `/${locale}/academy`;
+}
+
+export function withTrackQuery(
+  href: string,
+  track?: string | null,
+  publicTracks?: readonly TrackDef[],
+): string {
+  const valid = normalizeAcademyTrack(track, publicTracks);
+  if (!valid) return href;
+  return `${href}${href.includes("?") ? "&" : "?"}track=${encodeURIComponent(valid)}`;
+}
 
 /** Static params for /[locale]/courses/[courseId]. */
 export const courseParams = (catalog: Course[]) =>
@@ -125,6 +180,7 @@ export function coursePageData(course: Course, locale: "zh" | "en") {
     intro: localize<string>(course.intro, locale),
     reviewStatus: course.reviewStatus,
     hasSyllabus: Boolean(course.syllabus),
+    hintKind: courseHintKind(course),
     unitsHeading: course.syllabus
       ? localize<string>(course.syllabus.modulesHeading, locale)
       : undefined,
