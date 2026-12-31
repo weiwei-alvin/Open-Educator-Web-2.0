@@ -1,0 +1,2 @@
+    throw new ERR_UNSUPPORTED_ESM_URL_SCHEME(parsed, schemes);
+HEAD 54b8b56 build:agent on Windows

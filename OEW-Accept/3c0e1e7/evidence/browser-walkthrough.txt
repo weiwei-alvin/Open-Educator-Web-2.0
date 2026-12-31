@@ -1,0 +1,82 @@
+[mobile/en] first-visit backward-design visible keyword hits=0 dialogs=0 overflowX=0
+[mobile/en] mandarin academy course links: /en/courses/backward-design/syllabus?track=mandarin /en/courses/teaching-present-perfect?track=mandarin /en/courses/backward-design?track=mandarin
+[desktop/zh] first-visit backward-design visible keyword hits=0 dialogs=0 overflowX=0
+[desktop/zh] mandarin academy course links: /zh/courses/backward-design/syllabus?track=mandarin /zh/courses/teaching-present-perfect?track=mandarin /zh/courses/backward-design?track=mandarin
+[mobile/en] CLICK /en/courses/backward-design/syllabus?track=mandarin : no "Back to Academy" link; academy hrefs=header:/en/academy nav:/en/academy
+[desktop/zh] CLICK /zh/courses/backward-design/syllabus?track=mandarin : no "回到線上學院" link; academy hrefs=header:/zh/academy nav:/zh/academy
+[mobile/en] CLICK /en/courses/teaching-present-perfect?track=mandarin -> back href=/en/academy?track=mandarin -> landed /en/academy?track=mandarin
+[desktop/zh] CLICK /zh/courses/teaching-present-perfect?track=mandarin -> back href=/zh/academy?track=mandarin -> landed /zh/academy?track=mandarin
+[mobile/en] CLICK /en/courses/backward-design?track=mandarin -> back href=/en/academy?track=mandarin -> landed /en/academy?track=mandarin
+[mobile/en] ?track=mandarin -> back href=/en/academy?track=mandarin | academy hrefs=header:/en/academy nav:/en/academy main:/en/academy?track=mandarin
+[desktop/zh] CLICK /zh/courses/backward-design?track=mandarin -> back href=/zh/academy?track=mandarin -> landed /zh/academy?track=mandarin
+[mobile/en] ?track=evil -> back href=/en/academy | academy hrefs=header:/en/academy nav:/en/academy main:/en/academy
+[desktop/zh] ?track=mandarin -> back href=/zh/academy?track=mandarin | academy hrefs=header:/zh/academy nav:/zh/academy main:/zh/academy?track=mandarin
+[mobile/en] ?track=javascript:alert(1) -> back href=/en/academy | academy hrefs=header:/en/academy nav:/en/academy main:/en/academy
+[desktop/zh] ?track=evil -> back href=/zh/academy | academy hrefs=header:/zh/academy nav:/zh/academy main:/zh/academy
+[mobile/en] ?track=%2F%2Fevil.com -> back href=/en/academy | academy hrefs=header:/en/academy nav:/en/academy main:/en/academy
+[desktop/zh] ?track=javascript:alert(1) -> back href=/zh/academy | academy hrefs=header:/zh/academy nav:/zh/academy main:/zh/academy
+[mobile/en] ?track=%22%3E%3Cscript%3E -> back href=/en/academy | academy hrefs=header:/en/academy nav:/en/academy main:/en/academy
+[desktop/zh] ?track=%2F%2Fevil.com -> back href=/zh/academy | academy hrefs=header:/zh/academy nav:/zh/academy main:/zh/academy
+[mobile/en] ?track=english -> back href=/en/academy | academy hrefs=header:/en/academy nav:/en/academy main:/en/academy
+[desktop/zh] ?track=%22%3E%3Cscript%3E -> back href=/zh/academy | academy hrefs=header:/zh/academy nav:/zh/academy main:/zh/academy
+[mobile/en] ?track=core -> back href=/en/academy?track=core | academy hrefs=header:/en/academy nav:/en/academy main:/en/academy?track=core
+[desktop/zh] ?track=english -> back href=/zh/academy | academy hrefs=header:/zh/academy nav:/zh/academy main:/zh/academy
+[mobile/en] ?track=evil&track=mandarin -> back href=/en/academy | academy hrefs=header:/en/academy nav:/en/academy main:/en/academy
+[desktop/zh] ?track=core -> back href=/zh/academy?track=core | academy hrefs=header:/zh/academy nav:/zh/academy main:/zh/academy?track=core
+[mobile/en] ?track= -> back href=/en/academy | academy hrefs=header:/en/academy nav:/en/academy main:/en/academy
+[desktop/zh] ?track=evil&track=mandarin -> back href=/zh/academy | academy hrefs=header:/zh/academy nav:/zh/academy main:/zh/academy
+[mobile/en] ? -> back href=/en/academy | academy hrefs=header:/en/academy nav:/en/academy main:/en/academy
+[mobile/en] academy?track=mandarin status=200 main current=["Teaching Mandarin"]
+[desktop/zh] ?track= -> back href=/zh/academy | academy hrefs=header:/zh/academy nav:/zh/academy main:/zh/academy
+[mobile/en] academy?track=evil status=200 main current=["Teaching English"]
+[mobile/en] academy?track=core status=200 main current=["Teaching English"]
+[desktop/zh] ? -> back href=/zh/academy | academy hrefs=header:/zh/academy nav:/zh/academy main:/zh/academy
+[mobile/en] academy?track=javascript:alert(1) status=200 main current=["Teaching English"]
+[mobile/en] console errors=0 
+[desktop/zh] academy?track=mandarin status=200 main current=["華語教學"]
+[desktop/zh] academy?track=evil status=200 main current=["英文教學"]
+[desktop/zh] academy?track=core status=200 main current=["英文教學"]
+[desktop/zh] academy?track=javascript:alert(1) status=200 main current=["英文教學"]
+[desktop/zh] legacy /zh/academy/backward-design -> /zh/courses/backward-design/syllabus 200
+[desktop/zh] legacy /zh/academy/backward-design/m0 -> /zh/courses/backward-design/m0 200
+[desktop/zh] console errors=0 
+[desktop/en] first-visit backward-design visible keyword hits=0 dialogs=0 overflowX=0
+[mobile/zh] first-visit backward-design visible keyword hits=0 dialogs=0 overflowX=0
+[desktop/en] mandarin academy course links: /en/courses/backward-design/syllabus?track=mandarin /en/courses/teaching-present-perfect?track=mandarin /en/courses/backward-design?track=mandarin
+[mobile/zh] mandarin academy course links: /zh/courses/backward-design/syllabus?track=mandarin /zh/courses/teaching-present-perfect?track=mandarin /zh/courses/backward-design?track=mandarin
+[desktop/en] CLICK /en/courses/backward-design/syllabus?track=mandarin : no "Back to Academy" link; academy hrefs=header:/en/academy nav:/en/academy
+[mobile/zh] CLICK /zh/courses/backward-design/syllabus?track=mandarin : no "回到線上學院" link; academy hrefs=header:/zh/academy nav:/zh/academy
+[desktop/en] CLICK /en/courses/teaching-present-perfect?track=mandarin -> back href=/en/academy?track=mandarin -> landed /en/academy?track=mandarin
+[mobile/zh] CLICK /zh/courses/teaching-present-perfect?track=mandarin -> back href=/zh/academy?track=mandarin -> landed /zh/academy?track=mandarin
+[desktop/en] CLICK /en/courses/backward-design?track=mandarin -> back href=/en/academy?track=mandarin -> landed /en/academy?track=mandarin
+[desktop/en] ?track=mandarin -> back href=/en/academy?track=mandarin | academy hrefs=header:/en/academy nav:/en/academy main:/en/academy?track=mandarin
+[mobile/zh] CLICK /zh/courses/backward-design?track=mandarin -> back href=/zh/academy?track=mandarin -> landed /zh/academy?track=mandarin
+[desktop/en] ?track=evil -> back href=/en/academy | academy hrefs=header:/en/academy nav:/en/academy main:/en/academy
+[mobile/zh] ?track=mandarin -> back href=/zh/academy?track=mandarin | academy hrefs=header:/zh/academy nav:/zh/academy main:/zh/academy?track=mandarin
+[desktop/en] ?track=javascript:alert(1) -> back href=/en/academy | academy hrefs=header:/en/academy nav:/en/academy main:/en/academy
+[mobile/zh] ?track=evil -> back href=/zh/academy | academy hrefs=header:/zh/academy nav:/zh/academy main:/zh/academy
+[desktop/en] ?track=%2F%2Fevil.com -> back href=/en/academy | academy hrefs=header:/en/academy nav:/en/academy main:/en/academy
+[mobile/zh] ?track=javascript:alert(1) -> back href=/zh/academy | academy hrefs=header:/zh/academy nav:/zh/academy main:/zh/academy
+[desktop/en] ?track=%22%3E%3Cscript%3E -> back href=/en/academy | academy hrefs=header:/en/academy nav:/en/academy main:/en/academy
+[mobile/zh] ?track=%2F%2Fevil.com -> back href=/zh/academy | academy hrefs=header:/zh/academy nav:/zh/academy main:/zh/academy
+[desktop/en] ?track=english -> back href=/en/academy | academy hrefs=header:/en/academy nav:/en/academy main:/en/academy
+[mobile/zh] ?track=%22%3E%3Cscript%3E -> back href=/zh/academy | academy hrefs=header:/zh/academy nav:/zh/academy main:/zh/academy
+[desktop/en] ?track=core -> back href=/en/academy?track=core | academy hrefs=header:/en/academy nav:/en/academy main:/en/academy?track=core
+[mobile/zh] ?track=english -> back href=/zh/academy | academy hrefs=header:/zh/academy nav:/zh/academy main:/zh/academy
+[desktop/en] ?track=evil&track=mandarin -> back href=/en/academy | academy hrefs=header:/en/academy nav:/en/academy main:/en/academy
+[mobile/zh] ?track=core -> back href=/zh/academy?track=core | academy hrefs=header:/zh/academy nav:/zh/academy main:/zh/academy?track=core
+[desktop/en] ?track= -> back href=/en/academy | academy hrefs=header:/en/academy nav:/en/academy main:/en/academy
+[mobile/zh] ?track=evil&track=mandarin -> back href=/zh/academy | academy hrefs=header:/zh/academy nav:/zh/academy main:/zh/academy
+[desktop/en] ? -> back href=/en/academy | academy hrefs=header:/en/academy nav:/en/academy main:/en/academy
+[desktop/en] academy?track=mandarin status=200 main current=["Teaching Mandarin"]
+[mobile/zh] ?track= -> back href=/zh/academy | academy hrefs=header:/zh/academy nav:/zh/academy main:/zh/academy
+[desktop/en] academy?track=evil status=200 main current=["Teaching English"]
+[desktop/en] academy?track=core status=200 main current=["Teaching English"]
+[mobile/zh] ? -> back href=/zh/academy | academy hrefs=header:/zh/academy nav:/zh/academy main:/zh/academy
+[desktop/en] academy?track=javascript:alert(1) status=200 main current=["Teaching English"]
+[desktop/en] console errors=0 
+[mobile/zh] academy?track=mandarin status=200 main current=["華語教學"]
+[mobile/zh] academy?track=evil status=200 main current=["英文教學"]
+[mobile/zh] academy?track=core status=200 main current=["英文教學"]
+[mobile/zh] academy?track=javascript:alert(1) status=200 main current=["英文教學"]
+[mobile/zh] console errors=0 

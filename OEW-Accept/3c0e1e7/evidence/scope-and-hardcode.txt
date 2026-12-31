@@ -1,0 +1,18 @@
+$ git diff --stat origin/main...3c0e1e7
+ PROGRESS.md                                 | 15 +++++++
+ app/[locale]/academy/page.tsx               | 11 ++---
+ app/[locale]/courses/[courseId]/page.tsx    | 11 ++++-
+ components/navigation/BackToAcademyLink.tsx | 11 +++++
+ lib/course/routes.ts                        | 56 +++++++++++++++++++++++++
+ messages/en/navigation.ts                   | 10 ++++-
+ messages/zh/navigation.ts                   | 10 ++++-
+ tests/course-routes.test.ts                 | 65 +++++++++++++++++++++++++++++
+ 8 files changed, 180 insertions(+), 9 deletions(-)
+$ git diff --name-only 54b8b56 3c0e1e7 -- content lib/course/legacy-redirects.ts lib/course/catalog.ts
+(空＝未更動)
+$ git grep -nE courseId/course.id 比較與課程 id 字面值 -- app components lib
+3c0e1e7:app/[locale]/academy/page.tsx:62:              {course.id === firstCourse.id && (
+3c0e1e7:app/[locale]/courses/[courseId]/page.tsx:79:      {part?.courseId === course.courseId && (
+3c0e1e7:app/[locale]/micro-course/page.tsx:22:  const course = getCourse("teaching-present-perfect", locale);
+3c0e1e7:app/[locale]/micro-course/story/page.tsx:19:  const course = getCourse("teaching-present-perfect", locale);
+3c0e1e7:lib/course/catalog.ts:34:export const FLAGSHIP_COURSE_ID = "backward-design";

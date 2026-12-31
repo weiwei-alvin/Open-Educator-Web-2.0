@@ -1,0 +1,70 @@
+$ node --test course-routes+navigation  HEAD 54b8b56a1b2cb6e8236f6eb3f071b42ea421a2c2 Windows
+✔ a fixture course validates and goes live from the catalog alone (11.0154ms)
+✔ the flagship syllabus lives in its course file, joined to M0-M8 (4.2666ms)
+✔ a syllabus row naming no unit fails content validation (0.8017ms)
+✖ legacy flagship URLs redirect to real catalog routes (crawl) (208.9778ms)
+✔ no backward-design syllabus copy is hardcoded in UI messages (2.598ms)
+✔ learning_tutor recommends M1-M8 from the catalog syllabus (2.067ms)
+✔ nested pages still mark their top-level area (1.0793ms)
+✔ breadcrumbs name levels, not raw ids, and mark the current page (1.1728ms)
+✖ every breadcrumb href on every route resolves to a real page (crawl) (40.5475ms)
+✔ guidance state is separate and survives bad data (0.311ms)
+✔ spotlight tour auto-starts once and tracks separately from welcome (0.1671ms)
+✔ welcome tasks only point at real destinations (0.3193ms)
+✔ tour popover stays inside the viewport on every side (FIX-17) (0.38ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 11
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2140.1722
+
+✖ failing tests:
+
+test at tests\course-routes.test.ts:195:1
+✖ legacy flagship URLs redirect to real catalog routes (crawl) (208.9778ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+  +   '../lib/course\\legacy-redirects.ts'
+  -   '../lib/course/legacy-redirects.ts'
+    ]
+  
+      at TestContext.<anonymous> (<clone-root>/owe2/tests/course-routes.test.ts:248:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ '../lib/course\\legacy-redirects.ts' ],
+    expected: [ '../lib/course/legacy-redirects.ts' ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at tests\navigation.test.ts:61:1
+✖ every breadcrumb href on every route resolves to a real page (crawl) (40.5475ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(checked > 0)
+  
+      at TestContext.<anonymous> (<clone-root>/owe2/tests/navigation.test.ts:96:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
