@@ -1,0 +1,81 @@
+$ npm run build:agent
+HEAD 7c79cfd10aa903c7bd89a57d0bdba22d3b8d1ab9 node v22.23.2 Linux 2026-12-31T12:56:18Z
+
+> open-educator-web@0.1.0 build:agent
+> node agent/build.mjs
+
+Network: oew_micro_course
+Front agent: growth_companion
+Agents: 3
+Toolbox agents for website actions: 1, 1 of them added by this build for names agents list
+  - growth_companion: 1098 instruction chars (+0 CRUSE context added by the runtime); tools: [challenge_diagnoser, learning_tutor, website_open_unit]
+  - challenge_diagnoser: 796 instruction chars (+0 CRUSE context added by the runtime); tools: []
+  - learning_tutor: 2081 instruction chars (+0 CRUSE context added by the runtime); tools: []
+  - website_open_unit: toolbox agent for the website action open_unit (added)
+Website tools: each agent gets only the toolbox agents in its tools. On this site's page, it gets those the page registers as local-only. Called from another site, it gets none, because no bridge shares actions.
+Bridge: bridge/action-bridge.html (shares no actions)
+WARNING: No "cruse" block. The render_cruse tool and generative UI context will be off.
+OK: wrote these files:
+  - <clone-root>/r/public/oew_micro_course.network.json
+  - <clone-root>/r/public/agent-mcp.json
+  - <clone-root>/r/public/.well-known/nsdeploy.json
+  - <clone-root>/r/public/.well-known/nsdeploy-agent.json
+  - <clone-root>/r/public/bridge/action-bridge.html
+  - <clone-root>/r/public/bridge/agent-manifest.json
+Network: oew_micro_course
+Front agent: growth_companion
+Agents: 3
+Toolbox agents for website actions: 1, 1 of them added by this build for names agents list
+  - growth_companion: 1098 instruction chars (+0 CRUSE context added by the runtime); tools: [challenge_diagnoser, learning_tutor, website_open_unit]
+  - challenge_diagnoser: 796 instruction chars (+0 CRUSE context added by the runtime); tools: []
+  - learning_tutor: 2081 instruction chars (+0 CRUSE context added by the runtime); tools: []
+  - website_open_unit: toolbox agent for the website action open_unit (added)
+Website tools: each agent gets only the toolbox agents in its tools. On this site's page, it gets those the page registers as local-only. Called from another site, it gets none, because no bridge shares actions.
+Bridge: bridge/action-bridge.html (shares no actions)
+WARNING: No "cruse" block. The render_cruse tool and generative UI context will be off.
+OK: these files are up to date:
+  - <clone-root>/r/public/oew_micro_course.network.json
+  - <clone-root>/r/public/agent-mcp.json
+  - <clone-root>/r/public/.well-known/nsdeploy.json
+  - <clone-root>/r/public/.well-known/nsdeploy-agent.json
+  - <clone-root>/r/public/bridge/action-bridge.html
+  - <clone-root>/r/public/bridge/agent-manifest.json
+
+Network: teacher_ai
+Front agent: teacher_ai
+Agents: 1
+Toolbox agents for website actions: 1, 1 of them added by this build for names agents list
+  - teacher_ai: 989 instruction chars (+0 CRUSE context added by the runtime); tools: [http://localhost:3000/invite/oew_micro_course, website_open_oew_page]
+  - website_open_oew_page: toolbox agent for the website action open_oew_page (added)
+Website tools: each agent gets only the toolbox agents in its tools. On this site's page, it gets those the page registers as local-only. Called from another site, it gets none, because no bridge shares actions.
+Bridge: bridge/action-bridge.html (shares no actions)
+Partner tools: invite_oew_micro_course -> http://localhost:3000/invite/oew_micro_course ("Open Educator Web")
+  Before hosting: http://localhost:3000/invite/oew_micro_course works only on this machine. Put the partner's https network URL in tools and link_labels, and its origin in allowed_peers, then build again. The tool name comes from the URL's path, so change the "How to work" line if the build then warns about it.
+WARNING: No "cruse" block. The render_cruse tool and generative UI context will be off.
+OK: wrote these files:
+  - <clone-root>/r/dist/demo-caller/teacher_ai.network.json
+  - <clone-root>/r/dist/demo-caller/agent-mcp.json
+  - <clone-root>/r/dist/demo-caller/.well-known/nsdeploy.json
+  - <clone-root>/r/dist/demo-caller/.well-known/nsdeploy-agent.json
+  - <clone-root>/r/dist/demo-caller/bridge/action-bridge.html
+  - <clone-root>/r/dist/demo-caller/bridge/agent-manifest.json
+Network: teacher_ai
+Front agent: teacher_ai
+Agents: 1
+Toolbox agents for website actions: 1, 1 of them added by this build for names agents list
+  - teacher_ai: 989 instruction chars (+0 CRUSE context added by the runtime); tools: [http://localhost:3000/invite/oew_micro_course, website_open_oew_page]
+  - website_open_oew_page: toolbox agent for the website action open_oew_page (added)
+Website tools: each agent gets only the toolbox agents in its tools. On this site's page, it gets those the page registers as local-only. Called from another site, it gets none, because no bridge shares actions.
+Bridge: bridge/action-bridge.html (shares no actions)
+Partner tools: invite_oew_micro_course -> http://localhost:3000/invite/oew_micro_course ("Open Educator Web")
+  Before hosting: http://localhost:3000/invite/oew_micro_course works only on this machine. Put the partner's https network URL in tools and link_labels, and its origin in allowed_peers, then build again. The tool name comes from the URL's path, so change the "How to work" line if the build then warns about it.
+WARNING: No "cruse" block. The render_cruse tool and generative UI context will be off.
+OK: these files are up to date:
+  - <clone-root>/r/dist/demo-caller/teacher_ai.network.json
+  - <clone-root>/r/dist/demo-caller/agent-mcp.json
+  - <clone-root>/r/dist/demo-caller/.well-known/nsdeploy.json
+  - <clone-root>/r/dist/demo-caller/.well-known/nsdeploy-agent.json
+  - <clone-root>/r/dist/demo-caller/bridge/action-bridge.html
+  - <clone-root>/r/dist/demo-caller/bridge/agent-manifest.json
+
+[exit 0, 1s]

@@ -1,0 +1,22 @@
+[ACAD-03] untouched first visit: records=1 sheet={"example":"present-perfect","prefill":{},"answers":{"activities":"1. 讀一封近況信，圈出說經驗的句子。\n2. 兩人一組，看句型卡輪流問答。\n3. 收起句型卡，換一位同學再問答一次。\n4. 自己寫一段近況。"}}
+[ACAD-03] draft answers keys=topic,activities,next_step
+[ACAD-03] revisit (no track) record changes: .0.updated_at: "2026-12-31T13:01:37.901Z" -> "2026-12-31T13:01:38.793Z"
+[ACAD-03] revisit english record changes: .0.updated_at: "2026-12-31T13:01:38.793Z" -> "2026-12-31T13:01:39.714Z"
+[ACAD-03] revisit mandarin record changes: .0.updated_at: "2026-12-31T13:01:39.714Z" -> "2026-12-31T13:01:40.889Z"
+[ACAD-03] revisit core record changes: .0.updated_at: "2026-12-31T13:01:40.889Z" -> "2026-12-31T13:01:42.320Z"
+[ACAD-03] saved plan revisit mandarin plan saved=true plan identical=true changes: .0.updated_at: "2026-12-31T13:01:43.004Z" -> "2026-12-31T13:01:43.901Z"
+[ACAD-03] saved plan revisit core plan saved=true plan identical=true changes: .0.updated_at: "2026-12-31T13:01:43.901Z" -> "2026-12-31T13:01:44.789Z"
+[ACAD-03] switch option 0: topic="用現在完成式說自己的經驗" activities="1. 讀一封近況信，圈出說經驗的句子。 2. 兩人一組，看句型卡輪流問答。 3. 收起句型卡，換一位同學再問答一次。 4"
+[ACAD-03] switch option 1: topic="take、cost、spend、pay：花時間和" activities="1. 讀一封近況信，圈出說經驗的句子。 2. 兩人一組，看句型卡輪流問答。 3. 收起句型卡，換一位同學再問答一次。 4"
+[ACAD-03] switch option 2: topic="" activities="1. 讀一封近況信，圈出說經驗的句子。 2. 兩人一組，看句型卡輪流問答。 3. 收起句型卡，換一位同學再問答一次。 4"
+[main 38427e4] untouched first visit: records=1 sheet={"example":"present-perfect","prefill":{},"answers":{"activities":"1. 讀一封近況信，圈出說經驗的句子。\n2. 兩人一組，看句型卡輪流問答。\n3. 收起句型卡，換一位同學再問答一次。\n4. 自己寫一段近況。"}}
+[main 38427e4] draft answers keys=topic,activities,next_step
+[main 38427e4] revisit (no track) record changes: .0.updated_at: "2026-12-31T13:01:38.107Z" -> "2026-12-31T13:01:39.065Z"
+[main 38427e4] revisit english record changes: .0.updated_at: "2026-12-31T13:01:39.065Z" -> "2026-12-31T13:01:39.968Z"
+[main 38427e4] revisit mandarin record changes: .0.updated_at: "2026-12-31T13:01:39.968Z" -> "2026-12-31T13:01:41.155Z"
+[main 38427e4] revisit core record changes: .0.updated_at: "2026-12-31T13:01:41.155Z" -> "2026-12-31T13:01:42.295Z"
+[main 38427e4] saved plan revisit mandarin plan saved=true plan identical=true changes: .0.updated_at: "2026-12-31T13:01:42.935Z" -> "2026-12-31T13:01:43.954Z"
+[main 38427e4] saved plan revisit core plan saved=true plan identical=true changes: .0.updated_at: "2026-12-31T13:01:43.954Z" -> "2026-12-31T13:01:44.856Z"
+[main 38427e4] switch option 0: topic="用現在完成式說自己的經驗" activities="1. 讀一封近況信，圈出說經驗的句子。 2. 兩人一組，看句型卡輪流問答。 3. 收起句型卡，換一位同學再問答一次。 4"
+[main 38427e4] switch option 1: topic="take、cost、spend、pay：花時間和" activities="1. 讀一封近況信，圈出說經驗的句子。 2. 兩人一組，看句型卡輪流問答。 3. 收起句型卡，換一位同學再問答一次。 4"
+[main 38427e4] switch option 2: topic="" activities="1. 讀一封近況信，圈出說經驗的句子。 2. 兩人一組，看句型卡輪流問答。 3. 收起句型卡，換一位同學再問答一次。 4"

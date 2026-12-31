@@ -1,0 +1,25 @@
+$ npm run lint
+HEAD 7c79cfd10aa903c7bd89a57d0bdba22d3b8d1ab9 node v22.23.2 Linux 2026-12-31T12:56:02Z
+
+> open-educator-web@0.1.0 lint
+> eslint
+
+
+<clone-root>/r/app/[locale]/micro-course/page.tsx
+  29:7  warning  Do not include stylesheets manually. See: https://nextjs.org/docs/messages/no-css-tags  @next/next/no-css-tags
+
+<clone-root>/r/spikes/default-mode/tools/make-manifest.mjs
+  3:53  warning  'caller' is defined but never used  @typescript-eslint/no-unused-vars
+
+<clone-root>/r/spikes/default-mode/worker/src/index.js
+  179:1  warning  Assign object to a variable before exporting as module default  import/no-anonymous-default-export
+
+<clone-root>/r/workers/default-mode/src/index.js
+  187:1  warning  Assign object to a variable before exporting as module default  import/no-anonymous-default-export
+
+<clone-root>/r/workers/feedback/src/index.js
+  27:1  warning  Assign object to a variable before exporting as module default  import/no-anonymous-default-export
+
+✖ 5 problems (0 errors, 5 warnings)
+
+[exit 0, 16s]

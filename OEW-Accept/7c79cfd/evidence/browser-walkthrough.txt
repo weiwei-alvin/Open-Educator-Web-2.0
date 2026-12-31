@@ -1,0 +1,78 @@
+[academy/en] w=320 core overflowX=0 primary=See the 24-hour backward design syllabus => /en/courses/backward-design/syllabus?track=core | secondary=15-minute taster (English grammar example) => /en/courses/teaching-present-perfect?track=core | row=Cross-subject method · English grammar example Teaching the Present Perfect with Backward Design Draft pilot, not reviewed by experts | linksToTPP=2
+[academy/en] w=320 mandarin overflowX=0 primary=See the 24-hour backward design syllabus => /en/courses/backward-design/syllabus?track=mandarin | secondary=15-minute taster (English grammar example) => /en/courses/teaching-present-perfect?track=mandarin | row=Cross-subject method · English grammar example Teaching the Present Perfect with Backward Design Draft pilot, not reviewed by experts | linksToTPP=2
+[academy/en] w=320 (default) overflowX=0 primary=See the 24-hour backward design syllabus => /en/courses/backward-design/syllabus | secondary=Start with the 15-minute taster => /en/courses/teaching-present-perfect | row=First course Teaching the Present Perfect with Backward Design Draft pilot, not reviewed by experts | linksToTPP=2
+[academy/en] w=320 console errors=0
+[academy/en] w=344 core overflowX=0
+[academy/en] w=344 mandarin overflowX=0
+[academy/en] w=344 (default) overflowX=0
+[academy/en] w=344 console errors=0
+[academy/en] w=390 core overflowX=0
+[academy/en] w=390 ROUNDTRIP /en/courses/teaching-present-perfect?track=core -> /en/academy?track=core | first unit link on course page=/en/courses/teaching-present-perfect/unit-1
+[academy/en] w=390 ROUNDTRIP /en/courses/backward-design?track=core -> /en/academy?track=core | first unit link on course page=/en/courses/backward-design/m0
+[academy/en] w=390 mandarin overflowX=0
+[academy/en] w=390 ROUNDTRIP /en/courses/teaching-present-perfect?track=mandarin -> /en/academy?track=mandarin | first unit link on course page=/en/courses/teaching-present-perfect/unit-1
+[academy/en] w=390 ROUNDTRIP /en/courses/backward-design?track=mandarin -> /en/academy?track=mandarin | first unit link on course page=/en/courses/backward-design/m0
+[academy/en] w=390 (default) overflowX=0
+[academy/en] w=390 console errors=0
+[academy/en] w=1440 core overflowX=0 primary=See the 24-hour backward design syllabus => /en/courses/backward-design/syllabus?track=core | secondary=15-minute taster (English grammar example) => /en/courses/teaching-present-perfect?track=core | row=Cross-subject method · English grammar example Teaching the Present Perfect with Backward Design Draft pilot, not reviewed by experts | linksToTPP=2
+[academy/en] w=1440 ROUNDTRIP /en/courses/teaching-present-perfect?track=core -> /en/academy?track=core | first unit link on course page=/en/courses/teaching-present-perfect/unit-1
+[academy/en] w=1440 ROUNDTRIP /en/courses/backward-design?track=core -> /en/academy?track=core | first unit link on course page=/en/courses/backward-design/m0
+[academy/en] w=1440 mandarin overflowX=0 primary=See the 24-hour backward design syllabus => /en/courses/backward-design/syllabus?track=mandarin | secondary=15-minute taster (English grammar example) => /en/courses/teaching-present-perfect?track=mandarin | row=Cross-subject method · English grammar example Teaching the Present Perfect with Backward Design Draft pilot, not reviewed by experts | linksToTPP=2
+[academy/en] w=1440 ROUNDTRIP /en/courses/teaching-present-perfect?track=mandarin -> /en/academy?track=mandarin | first unit link on course page=/en/courses/teaching-present-perfect/unit-1
+[academy/en] w=1440 ROUNDTRIP /en/courses/backward-design?track=mandarin -> /en/academy?track=mandarin | first unit link on course page=/en/courses/backward-design/m0
+[academy/en] w=1440 (default) overflowX=0 primary=See the 24-hour backward design syllabus => /en/courses/backward-design/syllabus | secondary=Start with the 15-minute taster => /en/courses/teaching-present-perfect | row=First course Teaching the Present Perfect with Backward Design Draft pilot, not reviewed by experts | linksToTPP=2
+[academy/en] w=1440 console errors=0
+[academy/zh] w=320 core overflowX=0 primary=看逆向設計 24 小時大綱 => /zh/courses/backward-design/syllabus?track=core | secondary=15 分鐘體驗（以英文文法為例） => /zh/courses/teaching-present-perfect?track=core | row=跨科方法・英文文法範例 逆向設計——以現在完成式為例 試行草稿，未經專家審查 | linksToTPP=2
+[academy/zh] w=320 mandarin overflowX=0 primary=看逆向設計 24 小時大綱 => /zh/courses/backward-design/syllabus?track=mandarin | secondary=15 分鐘體驗（以英文文法為例） => /zh/courses/teaching-present-perfect?track=mandarin | row=跨科方法・英文文法範例 逆向設計——以現在完成式為例 試行草稿，未經專家審查 | linksToTPP=2
+[academy/zh] w=320 (default) overflowX=0 primary=看逆向設計 24 小時大綱 => /zh/courses/backward-design/syllabus | secondary=先上 15 分鐘體驗入口 => /zh/courses/teaching-present-perfect | row=第一堂課 逆向設計——以現在完成式為例 試行草稿，未經專家審查 | linksToTPP=2
+[academy/zh] w=320 console errors=0
+[academy/zh] w=344 core overflowX=0
+[academy/zh] w=344 mandarin overflowX=0
+[academy/zh] w=344 (default) overflowX=0
+[academy/zh] w=344 console errors=0
+[academy/zh] w=390 core overflowX=0
+[academy/zh] w=390 ROUNDTRIP /zh/courses/teaching-present-perfect?track=core -> /zh/academy?track=core | first unit link on course page=/zh/courses/teaching-present-perfect/unit-1
+[academy/zh] w=390 ROUNDTRIP /zh/courses/backward-design?track=core -> /zh/academy?track=core | first unit link on course page=/zh/courses/backward-design/m0
+[academy/zh] w=390 mandarin overflowX=0
+[academy/zh] w=390 ROUNDTRIP /zh/courses/teaching-present-perfect?track=mandarin -> /zh/academy?track=mandarin | first unit link on course page=/zh/courses/teaching-present-perfect/unit-1
+[academy/zh] w=390 ROUNDTRIP /zh/courses/backward-design?track=mandarin -> /zh/academy?track=mandarin | first unit link on course page=/zh/courses/backward-design/m0
+[academy/zh] w=390 (default) overflowX=0
+[academy/zh] w=390 console errors=0
+[academy/zh] w=1440 core overflowX=0 primary=看逆向設計 24 小時大綱 => /zh/courses/backward-design/syllabus?track=core | secondary=15 分鐘體驗（以英文文法為例） => /zh/courses/teaching-present-perfect?track=core | row=跨科方法・英文文法範例 逆向設計——以現在完成式為例 試行草稿，未經專家審查 | linksToTPP=2
+[academy/zh] w=1440 ROUNDTRIP /zh/courses/teaching-present-perfect?track=core -> /zh/academy?track=core | first unit link on course page=/zh/courses/teaching-present-perfect/unit-1
+[academy/zh] w=1440 ROUNDTRIP /zh/courses/backward-design?track=core -> /zh/academy?track=core | first unit link on course page=/zh/courses/backward-design/m0
+[academy/zh] w=1440 mandarin overflowX=0 primary=看逆向設計 24 小時大綱 => /zh/courses/backward-design/syllabus?track=mandarin | secondary=15 分鐘體驗（以英文文法為例） => /zh/courses/teaching-present-perfect?track=mandarin | row=跨科方法・英文文法範例 逆向設計——以現在完成式為例 試行草稿，未經專家審查 | linksToTPP=2
+[academy/zh] w=1440 ROUNDTRIP /zh/courses/teaching-present-perfect?track=mandarin -> /zh/academy?track=mandarin | first unit link on course page=/zh/courses/teaching-present-perfect/unit-1
+[academy/zh] w=1440 ROUNDTRIP /zh/courses/backward-design?track=mandarin -> /zh/academy?track=mandarin | first unit link on course page=/zh/courses/backward-design/m0
+[academy/zh] w=1440 (default) overflowX=0 primary=看逆向設計 24 小時大綱 => /zh/courses/backward-design/syllabus | secondary=先上 15 分鐘體驗入口 => /zh/courses/teaching-present-perfect | row=第一堂課 逆向設計——以現在完成式為例 試行草稿，未經專家審查 | linksToTPP=2
+[academy/zh] w=1440 console errors=0
+[unit-3 first load] main 38427e4 w=320 overflowX=0
+[unit-3 first load] main 38427e4 w=344 overflowX=0
+[unit-3 first load] main 38427e4 viewport=390 CLS x3=0.000,0.000,0.000
+[unit-3 first load] main 38427e4 viewport=1280 CLS x3=0.000,0.000,0.000
+[unit-3 first load] main 38427e4 JS off: textareas=11
+[unit-3 first load] ACAD-03 w=320 overflowX=0
+[unit-3 first load] ACAD-03 w=344 overflowX=0
+[unit-3 first load] ACAD-03 viewport=390 CLS x3=0.000,0.000,0.000
+[unit-3 first load] ACAD-03 viewport=1280 CLS x3=0.295,0.295,0.295
+[unit-3 first load] ACAD-03 JS off: textareas=0
+[worksheet/en] manual switch -> Example: Present perfect topic="Using the present perfect to talk about " next_step="" prediction=""
+[worksheet/en] manual switch -> Example: take, cost, spend, pay topic="take, cost, spend, pay: spending time an" next_step="" prediction=""
+[worksheet/en] manual switch -> Blank topic="" next_step="" prediction=""
+[worksheet/en] DRAFT revisit track=english fields=true example=true
+[worksheet/en] DRAFT revisit track=mandarin fields=true example=true
+[worksheet/en] DRAFT revisit track=core fields=true example=true
+[worksheet/en] DRAFT revisit track=history fields=true example=true
+[worksheet/en] DRAFT revisit track=evil fields=true example=true
+[worksheet/en] DRAFT revisit track=(none) fields=true example=true
+[worksheet/en] console errors=0 
+[worksheet/zh] manual switch -> 範例：現在完成式 topic="用現在完成式說自己的經驗" next_step="" prediction=""
+[worksheet/zh] manual switch -> 範例：take、cost、spend、pay topic="take、cost、spend、pay：花時間和花錢" next_step="" prediction=""
+[worksheet/zh] manual switch -> 空白 topic="" next_step="" prediction=""
+[worksheet/zh] DRAFT revisit track=english fields=true example=true
+[worksheet/zh] DRAFT revisit track=mandarin fields=true example=true
+[worksheet/zh] DRAFT revisit track=core fields=true example=true
+[worksheet/zh] DRAFT revisit track=history fields=true example=true
+[worksheet/zh] DRAFT revisit track=evil fields=true example=true
+[worksheet/zh] DRAFT revisit track=(none) fields=true example=true
+[worksheet/zh] console errors=0 

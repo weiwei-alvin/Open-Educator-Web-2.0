@@ -1,0 +1,217 @@
+$ node --test tests/worksheet.test.ts tests/course-content.test.ts tests/case-data.test.ts tests/languages.test.ts tests/academy-track.test.ts
+HEAD 7c79cfd10aa903c7bd89a57d0bdba22d3b8d1ab9 node v22.23.2 Linux 2026-12-31T12:56:01Z
+TAP version 13
+# Subtest: universal core is 15 disciplines and excludes language-cluster 06 and subject codes
+ok 1 - universal core is 15 disciplines and excludes language-cluster 06 and subject codes
+  ---
+  duration_ms: 1.484698
+  type: 'test'
+  ...
+# Subtest: clusters define language (active), humanities (planned), and stem (planned) with zero overlap
+ok 2 - clusters define language (active), humanities (planned), and stem (planned) with zero overlap
+  ---
+  duration_ms: 0.611669
+  type: 'test'
+  ...
+# Subtest: english track resolves to 21 disciplines in five domains with backward-compatible order
+ok 3 - english track resolves to 21 disciplines in five domains with backward-compatible order
+  ---
+  duration_ms: 0.255982
+  type: 'test'
+  ...
+# Subtest: mandarin track resolves to 23 disciplines with C09-C12 extending 13-17
+ok 4 - mandarin track resolves to 23 disciplines with C09-C12 extending 13-17
+  ---
+  duration_ms: 0.372474
+  type: 'test'
+  ...
+# Subtest: future history and math tracks attach cleanly via cluster without modifying page logic
+ok 5 - future history and math tracks attach cleanly via cluster without modifying page logic
+  ---
+  duration_ms: 0.691919
+  type: 'test'
+  ...
+# Subtest: all 35 registered disciplines have bilingual names and Chinese copy addresses teachers as 您
+ok 6 - all 35 registered disciplines have bilingual names and Chinese copy addresses teachers as 您
+  ---
+  duration_ms: 1.339818
+  type: 'test'
+  ...
+# Subtest: universal core view shows only 15 universal disciplines and no language or subject codes (ACAD-02)
+ok 7 - universal core view shows only 15 universal disciplines and no language or subject codes (ACAD-02)
+  ---
+  duration_ms: 0.807749
+  type: 'test'
+  ...
+# Subtest: navigation tour/help align with three-tier architecture and CSS fits long discipline codes (ACAD-02)
+ok 8 - navigation tour/help align with three-tier architecture and CSS fits long discipline codes (ACAD-02)
+  ---
+  duration_ms: 0.779499
+  type: 'test'
+  ...
+# Subtest: case numbers keep unit-one definitions everywhere
+ok 9 - case numbers keep unit-one definitions everywhere
+  ---
+  duration_ms: 5.644335
+  type: 'test'
+  ...
+# Subtest: the published course is valid
+ok 10 - the published course is valid
+  ---
+  duration_ms: 29.919673
+  type: 'test'
+  ...
+# Subtest: mistakes are rejected with their location
+ok 11 - mistakes are rejected with their location
+  ---
+  duration_ms: 98.589683
+  type: 'test'
+  ...
+# Subtest: block types for later tickets are accepted in units that are not open
+ok 12 - block types for later tickets are accepted in units that are not open
+  ---
+  duration_ms: 3.219226
+  type: 'test'
+  ...
+# Subtest: a missing English text shows the marked Chinese original
+ok 13 - a missing English text shows the marked Chinese original
+  ---
+  duration_ms: 2.924322
+  type: 'test'
+  ...
+# Subtest: each language stands alone and nothing is untranslated
+ok 14 - each language stands alone and nothing is untranslated
+  ---
+  duration_ms: 7.572709
+  type: 'test'
+  ...
+# Subtest: both languages use the same glossary terms
+ok 15 - both languages use the same glossary terms
+  ---
+  duration_ms: 1.691193
+  type: 'test'
+  ...
+# Subtest: case figures and review status stay as decided in SPEC §5.4
+ok 16 - case figures and review status stay as decided in SPEC §5.4
+  ---
+  duration_ms: 10.022893
+  type: 'test'
+  ...
+# Subtest: every option has its own feedback
+ok 17 - every option has its own feedback
+  ---
+  duration_ms: 1.587392
+  type: 'test'
+  ...
+# Subtest: unit 2 teaches the three stages, and its tutor never gives the answer away
+ok 18 - unit 2 teaches the three stages, and its tutor never gives the answer away
+  ---
+  duration_ms: 1.305569
+  type: 'test'
+  ...
+# Subtest: discipline codes and optional track fields validate against the academy registry
+ok 19 - discipline codes and optional track fields validate against the academy registry
+  ---
+  duration_ms: 25.393344
+  type: 'test'
+  ...
+# Subtest: Chinese text contains no English beyond proper names
+ok 20 - Chinese text contains no English beyond proper names
+  ---
+  duration_ms: 1.829541
+  type: 'test'
+  ...
+# Subtest: course Chinese may carry English teaching examples, never placeholders
+ok 21 - course Chinese may carry English teaching examples, never placeholders
+  ---
+  duration_ms: 37.889962
+  type: 'test'
+  ...
+# Subtest: English text contains no Chinese
+ok 22 - English text contains no Chinese
+  ---
+  duration_ms: 1.080337
+  type: 'test'
+  ...
+# Subtest: every Chinese string has an English translation
+ok 23 - every Chinese string has an English translation
+  ---
+  duration_ms: 1.269759
+  type: 'test'
+  ...
+# Subtest: both examples line up in both languages
+ok 24 - both examples line up in both languages
+  ---
+  duration_ms: 9.423991
+  type: 'test'
+  ...
+# Subtest: a blank worksheet is not criticised
+ok 25 - a blank worksheet is not criticised
+  ---
+  duration_ms: 0.292396
+  type: 'test'
+  ...
+# Subtest: misalignments are found in Chinese
+ok 26 - misalignments are found in Chinese
+  ---
+  duration_ms: 1.354406
+  type: 'test'
+  ...
+# Subtest: misalignments are found in English
+ok 27 - misalignments are found in English
+  ---
+  duration_ms: 0.371451
+  type: 'test'
+  ...
+# Subtest: reasonable wording is not flagged
+ok 28 - reasonable wording is not flagged
+  ---
+  duration_ms: 0.180497
+  type: 'test'
+  ...
+# Subtest: changing the topic while keeping the example's text is flagged once
+ok 29 - changing the topic while keeping the example's text is flagged once
+  ---
+  duration_ms: 0.636427
+  type: 'test'
+  ...
+# Subtest: the plan file has every field, says what is not the teacher's, and keeps line breaks
+ok 30 - the plan file has every field, says what is not the teacher's, and keeps line breaks
+  ---
+  duration_ms: 7.278458
+  type: 'test'
+  ...
+# Subtest: the portfolio files hold every record and the course progress
+ok 31 - the portfolio files hold every record and the course progress
+  ---
+  duration_ms: 4.971917
+  type: 'test'
+  ...
+# Subtest: a returning teacher is asked about the right thing
+ok 32 - a returning teacher is asked about the right thing
+  ---
+  duration_ms: 0.966939
+  type: 'test'
+  ...
+# Subtest: required blanks are listed, never a false pass (FIX-16)
+ok 33 - required blanks are listed, never a false pass (FIX-16)
+  ---
+  duration_ms: 0.463555
+  type: 'test'
+  ...
+# Subtest: worksheet picks matching track example, falls back safely, and preserves existing drafts (ACAD-03)
+ok 34 - worksheet picks matching track example, falls back safely, and preserves existing drafts (ACAD-03)
+  ---
+  duration_ms: 6.78051
+  type: 'test'
+  ...
+1..34
+# tests 34
+# suites 0
+# pass 34
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1703.217209
+[exit 0, 2s]

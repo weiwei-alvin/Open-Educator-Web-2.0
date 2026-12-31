@@ -1,0 +1,55 @@
+$ git diff --stat 38427e4fd0d56a9512910c2bf61f8bc4d32d7f84 7c79cfd10aa903c7bd89a57d0bdba22d3b8d1ab9
+ PROGRESS.md                                        | 14 +++++++
+ app/[locale]/academy/page.tsx                      |  7 +++-
+ app/[locale]/courses/[courseId]/[unitId]/page.tsx  | 19 ++++++----
+ components/worksheet/Worksheet.tsx                 | 14 ++++---
+ .../teaching-present-perfect/units/unit-3.json     |  2 +
+ lib/portfolio/worksheet.ts                         | 42 ++++++++++++++++++++-
+ messages/en/academy.ts                             |  8 +++-
+ messages/zh/academy.ts                             |  8 +++-
+ tests/course-content.test.ts                       |  5 ++-
+ tests/worksheet.test.ts                            | 44 +++++++++++++++++++++-
+ 10 files changed, 143 insertions(+), 20 deletions(-)
+[exit 0]
+
+$ git diff 38427e4fd0d56a9512910c2bf61f8bc4d32d7f84 7c79cfd10aa903c7bd89a57d0bdba22d3b8d1ab9 -- content/
+diff --git a/content/courses/teaching-present-perfect/units/unit-3.json b/content/courses/teaching-present-perfect/units/unit-3.json
+index 578203e..1ac2cf5 100644
+--- a/content/courses/teaching-present-perfect/units/unit-3.json
++++ b/content/courses/teaching-present-perfect/units/unit-3.json
+@@ -154,6 +154,7 @@
+           "examples": [
+             {
+               "id": "present-perfect",
++              "track": "english",
+               "label": {
+                 "zh": "現在完成式",
+                 "en": "Present perfect"
+@@ -207,6 +208,7 @@
+             },
+             {
+               "id": "take-cost",
++              "track": "english",
+               "label": {
+                 "zh": "take、cost、spend、pay",
+                 "en": "take, cost, spend, pay"
+[exit 0]
+
+$ git diff --stat 8951663 38427e4fd0d56a9512910c2bf61f8bc4d32d7f84
+[exit 0]
+
+$ git merge-base --is-ancestor 8951663 7c79cfd10aa903c7bd89a57d0bdba22d3b8d1ab9
+[exit 0]
+
+$ git merge-tree --write-tree --name-only 38427e4fd0d56a9512910c2bf61f8bc4d32d7f84 7c79cfd10aa903c7bd89a57d0bdba22d3b8d1ab9
+8a40c78c098a51689dd3671749b7ab70d3ca0ffd
+[exit 0]
+
+鎖定數據出現次數 38427e4fd0d56a9512910c2bf61f8bc4d32d7f84
+  24/28 46
+  9/28 33
+  32% 61
+鎖定數據出現次數 7c79cfd10aa903c7bd89a57d0bdba22d3b8d1ab9
+  24/28 46
+  9/28 33
+  32% 61
