@@ -1,0 +1,36 @@
+$ git diff --stat origin/main...0ad176d
+ PROGRESS.md                             | 16 +++++++++++
+ app/[locale]/academy/academy.module.css | 26 +++++++++++++++--
+ app/[locale]/academy/page.tsx           | 50 +++++++++++++++++++++++++--------
+ app/[locale]/academy/structure.ts       |  3 ++
+ lib/academy/registry.ts                 | 29 +++++++++++++++++++
+ messages/en/academy.ts                  | 10 +++++++
+ messages/en/navigation.ts               |  4 +--
+ messages/zh/academy.ts                  | 10 +++++++
+ messages/zh/navigation.ts               |  4 +--
+ tests/academy-track.test.ts             | 50 +++++++++++++++++++++++++++++++++
+ 10 files changed, 185 insertions(+), 17 deletions(-)
+[exit 0]
+
+$ git diff --name-only 54b8b56 0ad176d -- content lib/course
+[exit 0]
+
+$ git grep -nE 英文或華語專精|English or Mandarin specialization 0ad176d -- messages
+[exit 1]
+
+$ git grep -nE 英文或華語|共同核心加上|English or Mandarin|common core plus 0ad176d -- messages app components lib content
+[exit 1]
+
+$ git merge-tree --write-tree --name-only 3c0e1e7 0ad176d
+c0a75dd4849225ff25aae4698d234ac2d414622e
+PROGRESS.md
+app/[locale]/academy/page.tsx
+
+Auto-merging PROGRESS.md
+CONFLICT (content): Merge conflict in PROGRESS.md
+Auto-merging app/[locale]/academy/page.tsx
+CONFLICT (content): Merge conflict in app/[locale]/academy/page.tsx
+Auto-merging messages/en/navigation.ts
+Auto-merging messages/zh/navigation.ts
+[exit 1]
+

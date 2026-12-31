@@ -1,0 +1,60 @@
+[mobile/en] default codes(21)=01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 overflowX=0
+[desktop/zh] default codes(21)=01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 overflowX=0
+[mobile/en] CLICK core -> /en/academy?track=core tracks=["Teaching English /en/academy","Teaching Mandarin /en/academy?track=mandarin","Other subjects (common core)* /en/academy?track=core"]
+[mobile/en] core codes(15) exact15=true = 01 02 03 04 11 12 13 14 15 16 17 18 19 20 21
+[mobile/en] core row 11: 11 Curriculum Design First course Teaching the Present Perfect with Backward Design Draft pilot, not reviewed by experts Backward Design: Planning for Understanding and Transfer See the syllabus Draft pilot, not reviewed by experts
+[mobile/en] core sections: Foundations of Education rows=4 || Subject Education Specialization rows=0 EMPTY-NOTE: Cluster cores and subject specializations for other subjects will open here after research and expert review. You can start with the fifteen universal-core disciplines across the other four domains. Coming soon || Curriculum and Instruction rows=5 || Classroom and Educational Practice rows=3 || Teacher Professionalism and Educational Governance rows=3
+[mobile/en] core row status texts=["Coming soon","Draft pilot, not reviewed by experts"] rowsWithTierBadge=0 overflowX=0
+[desktop/zh] CLICK core -> /zh/academy?track=core tracks=["英文教學 /zh/academy","華語教學 /zh/academy?track=mandarin","其他科目（共同核心）* /zh/academy?track=core"]
+[desktop/zh] core codes(15) exact15=true = 01 02 03 04 11 12 13 14 15 16 17 18 19 20 21
+[desktop/zh] core row 11: 11 課程設計 第一堂課 逆向設計——以現在完成式為例 試行草稿，未經專家審查 逆向設計：從學習成果出發的教學設計 看課程大綱 試行草稿，未經專家審查
+[desktop/zh] core sections: 教育基礎 rows=4 || 學科教育專精 rows=0 EMPTY-NOTE: 其他科目的群組核心與單科專精將在完成研究與專家審查後陸續上架。您可以先從其他四個領域的十五科全學科共同核心開始探索。 即將開放 || 課程與教學 rows=5 || 課室與教育實踐 rows=3 || 教師專業與教育治理 rows=3
+[desktop/zh] core row status texts=["即將開放","試行草稿，未經專家審查"] rowsWithTierBadge=0 overflowX=0
+[mobile/en] INJECTED long codes: HUM-01: text=49.9px col=80px gapToName=38.1px lines=1 nameLeft=104.0 | STEM-01: text=54.1px col=80px gapToName=33.9px lines=1 nameLeft=104.0 | HIST-01: text=48.0px col=80px gapToName=40.0px lines=1 nameLeft=104.0 | MATH-01: text=55.6px col=80px gapToName=32.4px lines=1 nameLeft=104.0 | 01: text=14.9px col=80px gapToName=73.1px lines=1 nameLeft=104.0 | C12: text=23.5px col=80px gapToName=64.5px lines=1 nameLeft=104.0 overflowX=0
+[mobile/en] track=mandarin current=Teaching Mandarin* /en/academy?track=mandarin codes(23)=01 02 03 04 06 C01 C02 C03 C04 C05 C06 C07 C08 11 12 C09 C10 C11 18 C12 19 20 21 overflowX=0
+[mobile/en] track=evil current=Teaching English* /en/academy codes(21)=01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 overflowX=0
+[mobile/en] console errors=0 
+[desktop/zh] INJECTED long codes: HUM-01: text=55.8px col=80px gapToName=32.2px lines=1 nameLeft=680.6 | STEM-01: text=60.4px col=80px gapToName=27.6px lines=1 nameLeft=680.6 | HIST-01: text=53.5px col=80px gapToName=34.5px lines=1 nameLeft=680.6 | MATH-01: text=62.1px col=80px gapToName=25.9px lines=1 nameLeft=680.6 | 01: text=16.7px col=80px gapToName=71.3px lines=1 nameLeft=680.6 | C12: text=26.2px col=80px gapToName=61.8px lines=1 nameLeft=680.6 overflowX=0
+[desktop/zh] track=mandarin current=華語教學* /zh/academy?track=mandarin codes(23)=01 02 03 04 06 C01 C02 C03 C04 C05 C06 C07 C08 11 12 C09 C10 C11 18 C12 19 20 21 overflowX=0
+[desktop/zh] track=evil current=英文教學* /zh/academy codes(21)=01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 overflowX=0
+[desktop/zh] console errors=0 
+[desktop/en] default codes(21)=01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 overflowX=0
+[mobile/zh] default codes(21)=01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 overflowX=0
+[desktop/en] CLICK core -> /en/academy?track=core tracks=["Teaching English /en/academy","Teaching Mandarin /en/academy?track=mandarin","Other subjects (common core)* /en/academy?track=core"]
+[desktop/en] core codes(15) exact15=true = 01 02 03 04 11 12 13 14 15 16 17 18 19 20 21
+[desktop/en] core row 11: 11 Curriculum Design First course Teaching the Present Perfect with Backward Design Draft pilot, not reviewed by experts Backward Design: Planning for Understanding and Transfer See the syllabus Draft pilot, not reviewed by experts
+[desktop/en] core sections: Foundations of Education rows=4 || Subject Education Specialization rows=0 EMPTY-NOTE: Cluster cores and subject specializations for other subjects will open here after research and expert review. You can start with the fifteen universal-core disciplines across the other four domains. Coming soon || Curriculum and Instruction rows=5 || Classroom and Educational Practice rows=3 || Teacher Professionalism and Educational Governance rows=3
+[desktop/en] core row status texts=["Coming soon","Draft pilot, not reviewed by experts"] rowsWithTierBadge=0 overflowX=0
+[desktop/en] INJECTED long codes: HUM-01: text=49.9px col=80px gapToName=38.1px lines=1 nameLeft=680.6 | STEM-01: text=54.1px col=80px gapToName=33.9px lines=1 nameLeft=680.6 | HIST-01: text=48.0px col=80px gapToName=40.0px lines=1 nameLeft=680.6 | MATH-01: text=55.6px col=80px gapToName=32.4px lines=1 nameLeft=680.6 | 01: text=14.9px col=80px gapToName=73.1px lines=1 nameLeft=680.6 | C12: text=23.5px col=80px gapToName=64.5px lines=1 nameLeft=680.6 overflowX=0
+[desktop/en] track=mandarin current=Teaching Mandarin* /en/academy?track=mandarin codes(23)=01 02 03 04 06 C01 C02 C03 C04 C05 C06 C07 C08 11 12 C09 C10 C11 18 C12 19 20 21 overflowX=0
+[desktop/en] track=evil current=Teaching English* /en/academy codes(21)=01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 overflowX=0
+[desktop/en] console errors=0 
+[mobile/zh] CLICK core -> /zh/academy?track=core tracks=["英文教學 /zh/academy","華語教學 /zh/academy?track=mandarin","其他科目（共同核心）* /zh/academy?track=core"]
+[mobile/zh] core codes(15) exact15=true = 01 02 03 04 11 12 13 14 15 16 17 18 19 20 21
+[mobile/zh] core row 11: 11 課程設計 第一堂課 逆向設計——以現在完成式為例 試行草稿，未經專家審查 逆向設計：從學習成果出發的教學設計 看課程大綱 試行草稿，未經專家審查
+[mobile/zh] core sections: 教育基礎 rows=4 || 學科教育專精 rows=0 EMPTY-NOTE: 其他科目的群組核心與單科專精將在完成研究與專家審查後陸續上架。您可以先從其他四個領域的十五科全學科共同核心開始探索。 即將開放 || 課程與教學 rows=5 || 課室與教育實踐 rows=3 || 教師專業與教育治理 rows=3
+[mobile/zh] core row status texts=["即將開放","試行草稿，未經專家審查"] rowsWithTierBadge=0 overflowX=0
+[mobile/zh] INJECTED long codes: HUM-01: text=55.8px col=80px gapToName=32.2px lines=1 nameLeft=104.0 | STEM-01: text=60.4px col=80px gapToName=27.6px lines=1 nameLeft=104.0 | HIST-01: text=53.5px col=80px gapToName=34.5px lines=1 nameLeft=104.0 | MATH-01: text=62.1px col=80px gapToName=25.9px lines=1 nameLeft=104.0 | 01: text=16.7px col=80px gapToName=71.3px lines=1 nameLeft=104.0 | C12: text=26.2px col=80px gapToName=61.8px lines=1 nameLeft=104.0 overflowX=0
+[mobile/zh] track=mandarin current=華語教學* /zh/academy?track=mandarin codes(23)=01 02 03 04 06 C01 C02 C03 C04 C05 C06 C07 C08 11 12 C09 C10 C11 18 C12 19 20 21 overflowX=0
+[mobile/zh] track=evil current=英文教學* /zh/academy codes(21)=01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 overflowX=0
+[mobile/zh] console errors=0 
+[narrow/en] default codes(21)=01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 overflowX=39
+[narrow/zh] default codes(21)=01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 overflowX=0
+[narrow/zh] CLICK core -> /zh/academy?track=core tracks=["英文教學 /zh/academy","華語教學 /zh/academy?track=mandarin","其他科目（共同核心）* /zh/academy?track=core"]
+[narrow/zh] core codes(15) exact15=true = 01 02 03 04 11 12 13 14 15 16 17 18 19 20 21
+[narrow/zh] core row 11: 11 課程設計 第一堂課 逆向設計——以現在完成式為例 試行草稿，未經專家審查 逆向設計：從學習成果出發的教學設計 看課程大綱 試行草稿，未經專家審查
+[narrow/zh] core sections: 教育基礎 rows=4 || 學科教育專精 rows=0 EMPTY-NOTE: 其他科目的群組核心與單科專精將在完成研究與專家審查後陸續上架。您可以先從其他四個領域的十五科全學科共同核心開始探索。 即將開放 || 課程與教學 rows=5 || 課室與教育實踐 rows=3 || 教師專業與教育治理 rows=3
+[narrow/zh] core row status texts=["即將開放","試行草稿，未經專家審查"] rowsWithTierBadge=0 overflowX=0
+[narrow/zh] INJECTED long codes: HUM-01: text=55.8px col=80px gapToName=32.2px lines=1 nameLeft=104.0 | STEM-01: text=60.4px col=80px gapToName=27.6px lines=1 nameLeft=104.0 | HIST-01: text=53.5px col=80px gapToName=34.5px lines=1 nameLeft=104.0 | MATH-01: text=62.1px col=80px gapToName=25.9px lines=1 nameLeft=104.0 | 01: text=16.7px col=80px gapToName=71.3px lines=1 nameLeft=104.0 | C12: text=26.2px col=80px gapToName=61.8px lines=1 nameLeft=104.0 overflowX=0
+[narrow/en] CLICK core -> /en/academy?track=core tracks=["Teaching English /en/academy","Teaching Mandarin /en/academy?track=mandarin","Other subjects (common core)* /en/academy?track=core"]
+[narrow/en] core codes(15) exact15=true = 01 02 03 04 11 12 13 14 15 16 17 18 19 20 21
+[narrow/en] core row 11: 11 Curriculum Design First course Teaching the Present Perfect with Backward Design Draft pilot, not reviewed by experts Backward Design: Planning for Understanding and Transfer See the syllabus Draft pilot, not reviewed by experts
+[narrow/en] core sections: Foundations of Education rows=4 || Subject Education Specialization rows=0 EMPTY-NOTE: Cluster cores and subject specializations for other subjects will open here after research and expert review. You can start with the fifteen universal-core disciplines across the other four domains. Coming soon || Curriculum and Instruction rows=5 || Classroom and Educational Practice rows=3 || Teacher Professionalism and Educational Governance rows=3
+[narrow/en] core row status texts=["Coming soon","Draft pilot, not reviewed by experts"] rowsWithTierBadge=0 overflowX=39
+[narrow/en] INJECTED long codes: HUM-01: text=49.9px col=80px gapToName=38.1px lines=1 nameLeft=104.0 | STEM-01: text=54.1px col=80px gapToName=33.9px lines=1 nameLeft=104.0 | HIST-01: text=48.0px col=80px gapToName=40.0px lines=1 nameLeft=104.0 | MATH-01: text=55.6px col=80px gapToName=32.4px lines=1 nameLeft=104.0 | 01: text=14.9px col=80px gapToName=73.1px lines=1 nameLeft=104.0 | C12: text=23.5px col=80px gapToName=64.5px lines=1 nameLeft=104.0 overflowX=39
+[narrow/en] track=mandarin current=Teaching Mandarin* /en/academy?track=mandarin codes(23)=01 02 03 04 06 C01 C02 C03 C04 C05 C06 C07 C08 11 12 C09 C10 C11 18 C12 19 20 21 overflowX=39
+[narrow/zh] track=mandarin current=華語教學* /zh/academy?track=mandarin codes(23)=01 02 03 04 06 C01 C02 C03 C04 C05 C06 C07 C08 11 12 C09 C10 C11 18 C12 19 20 21 overflowX=0
+[narrow/en] track=evil current=Teaching English* /en/academy codes(21)=01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 overflowX=39
+[narrow/en] console errors=0 
+[narrow/zh] track=evil current=英文教學* /zh/academy codes(21)=01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 overflowX=0
+[narrow/zh] console errors=0 
