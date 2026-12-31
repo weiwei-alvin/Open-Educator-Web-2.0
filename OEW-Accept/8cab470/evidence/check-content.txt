@@ -1,0 +1,9 @@
+$ npm run check:content
+
+> open-educator-web@0.1.0 check:content
+> node scripts/check-content.ts
+
+content/courses/backward-design is valid
+content/courses/teaching-present-perfect is valid
+content/stories.json is valid
+EXIT=0

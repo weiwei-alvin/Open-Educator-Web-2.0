@@ -1,0 +1,46 @@
+$ git rev-parse 38427e4 8cab470
+38427e4fd0d56a9512910c2bf61f8bc4d32d7f84
+8cab470f6d9d3dfe05c4b65433a4da67f1b99932
+$ git diff --stat 38427e4..8cab470
+ PROGRESS.md                                        | 23 ++++++++
+ app/[locale]/academy/page.tsx                      |  7 ++-
+ app/[locale]/courses/[courseId]/[unitId]/page.tsx  | 12 ++--
+ app/[locale]/courses/[courseId]/page.tsx           | 11 ++--
+ app/[locale]/courses/[courseId]/syllabus/page.tsx  | 14 ++---
+ components/course/UnitPlayer.tsx                   |  6 +-
+ components/navigation/TrackLink.tsx                | 24 ++++++++
+ components/worksheet/Worksheet.tsx                 | 30 +++++++---
+ .../teaching-present-perfect/units/unit-3.json     |  2 +
+ lib/portfolio/worksheet.ts                         | 42 +++++++++++++-
+ messages/en/academy.ts                             |  8 ++-
+ messages/zh/academy.ts                             |  8 ++-
+ tests/course-content.test.ts                       |  5 +-
+ tests/course-routes.test.ts                        | 40 +++++++++++++
+ tests/worksheet.test.ts                            | 67 +++++++++++++++++++++-
+ 15 files changed, 264 insertions(+), 35 deletions(-)
+$ git diff --numstat 38427e4..8cab470 -- content/
+2	0	content/courses/teaching-present-perfect/units/unit-3.json
+$ git diff 38427e4..8cab470 -- content/courses/
+diff --git a/content/courses/teaching-present-perfect/units/unit-3.json b/content/courses/teaching-present-perfect/units/unit-3.json
+index 578203e..1ac2cf5 100644
+--- a/content/courses/teaching-present-perfect/units/unit-3.json
++++ b/content/courses/teaching-present-perfect/units/unit-3.json
+@@ -154,6 +154,7 @@
+           "examples": [
+             {
+               "id": "present-perfect",
++              "track": "english",
+               "label": {
+                 "zh": "現在完成式",
+                 "en": "Present perfect"
+@@ -207,6 +208,7 @@
+             },
+             {
+               "id": "take-cost",
++              "track": "english",
+               "label": {
+                 "zh": "take、cost、spend、pay",
+                 "en": "take, cost, spend, pay"
+$ RichField.tsx blob（基準／受審）
+f6e1543a35df63f548d109a98b3e9fb5af865b30
+f6e1543a35df63f548d109a98b3e9fb5af865b30

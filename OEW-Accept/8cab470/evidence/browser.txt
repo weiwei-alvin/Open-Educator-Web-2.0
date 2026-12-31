@@ -1,0 +1,123 @@
+chrome 159.0.8154.112
+## CLS (no input, 2.5s after load)
+base zh 1280 - normal cls [0, 0, 0] ta 11 ovf 0 err 0
+base zh 1280 - slow cls [0] ta 11 ovf 0 err 0
+base zh 1280 ?track=mandarin normal cls [0, 0, 0] ta 11 ovf 0 err 0
+base zh 1280 ?track=mandarin slow cls [0] ta 11 ovf 0 err 0
+base zh 1280 ?track=core normal cls [0, 0, 0] ta 11 ovf 0 err 0
+base zh 1280 ?track=core slow cls [0] ta 11 ovf 0 err 0
+base zh 390 - normal cls [0, 0, 0] ta 11 ovf 0 err 0
+base zh 390 - slow cls [0] ta 11 ovf 0 err 0
+base zh 390 ?track=mandarin normal cls [0, 0, 0] ta 11 ovf 0 err 0
+base zh 390 ?track=mandarin slow cls [0] ta 11 ovf 0 err 0
+base zh 390 ?track=core normal cls [0, 0, 0] ta 11 ovf 0 err 0
+base zh 390 ?track=core slow cls [0] ta 11 ovf 0 err 0
+prev zh 1280 - normal cls [0.3113, 0.3113, 0.3113] ta 11 ovf 0 err 0
+prev zh 1280 - slow cls [0.3113] ta 11 ovf 0 err 0
+prev zh 1280 ?track=mandarin normal cls [0.3113, 0.3113, 0.3113] ta 11 ovf 0 err 0
+prev zh 1280 ?track=mandarin slow cls [0.3113] ta 11 ovf 0 err 0
+prev zh 1280 ?track=core normal cls [0.3113, 0.3113, 0.3113] ta 11 ovf 0 err 0
+prev zh 1280 ?track=core slow cls [0.3113] ta 11 ovf 0 err 0
+prev zh 390 - normal cls [0.3673, 0.3673, 0.3673] ta 11 ovf 0 err 0
+prev zh 390 - slow cls [0.3673] ta 11 ovf 0 err 0
+prev zh 390 ?track=mandarin normal cls [0.3673, 0.3673, 0.3673] ta 11 ovf 0 err 0
+prev zh 390 ?track=mandarin slow cls [0.3673] ta 11 ovf 0 err 0
+prev zh 390 ?track=core normal cls [0.3673, 0.3673, 0.3673] ta 11 ovf 0 err 0
+prev zh 390 ?track=core slow cls [0.3673] ta 11 ovf 0 err 0
+head zh 1280 - normal cls [0, 0, 0] ta 11 ovf 0 err 0
+PASS CLS=0 zh1280 
+head zh 1280 - slow cls [0] ta 11 ovf 0 err 0
+PASS CLS=0 zh1280 slow 
+head en 1280 - normal cls [0.0489, 0.0489, 0.0489] ta 11 ovf 0 err 0
+FAIL CLS=0 en1280 [[0.0489, false, ["MAIN", "Tkw0gW_nav"]]]
+head en 1280 - slow cls [0.111] ta 11 ovf 0 err 0
+FAIL CLS=0 en1280 slow [[0.0914, false, ["MAIN", "wMXE7W_options"]], [0.0196, false, ["MAIN", "Tkw0gW_nav"]]]
+head zh 1280 ?track=mandarin normal cls [0, 0, 0] ta 11 ovf 0 err 0
+PASS CLS=0 zh1280?track=mandarin 
+head zh 1280 ?track=mandarin slow cls [0] ta 11 ovf 0 err 0
+PASS CLS=0 zh1280?track=mandarin slow 
+head en 1280 ?track=mandarin normal cls [0.0489, 0.0489, 0.0489] ta 11 ovf 0 err 0
+FAIL CLS=0 en1280?track=mandarin [[0.0489, false, ["MAIN", "Tkw0gW_nav"]]]
+head en 1280 ?track=mandarin slow cls [0.111] ta 11 ovf 0 err 0
+FAIL CLS=0 en1280?track=mandarin slow [[0.0914, false, ["MAIN", "wMXE7W_options"]], [0.0196, false, ["MAIN", "Tkw0gW_nav"]]]
+head zh 1280 ?track=core normal cls [0, 0, 0] ta 11 ovf 0 err 0
+PASS CLS=0 zh1280?track=core 
+head zh 1280 ?track=core slow cls [0] ta 11 ovf 0 err 0
+PASS CLS=0 zh1280?track=core slow 
+head en 1280 ?track=core normal cls [0.0489, 0.0489, 0.0489] ta 11 ovf 0 err 0
+FAIL CLS=0 en1280?track=core [[0.0489, false, ["MAIN", "Tkw0gW_nav"]]]
+head en 1280 ?track=core slow cls [0.111] ta 11 ovf 0 err 0
+FAIL CLS=0 en1280?track=core slow [[0.0914, false, ["MAIN", "wMXE7W_options"]], [0.0196, false, ["MAIN", "Tkw0gW_nav"]]]
+head zh 390 - normal cls [0, 0, 0] ta 11 ovf 0 err 0
+PASS CLS=0 zh390 
+head zh 390 - slow cls [0] ta 11 ovf 0 err 0
+PASS CLS=0 zh390 slow 
+head en 390 - normal cls [0.003, 0.003, 0.0031] ta 11 ovf 0 err 0
+FAIL CLS=0 en390 [[0.0031, false, ["LI", "A"]]]
+head en 390 - slow cls [0.0498] ta 11 ovf 0 err 0
+FAIL CLS=0 en390 slow [[0.0494, false, ["page-transition", "wMXE7W_start"]], [0.0004, false, ["#text", "#text"]]]
+head zh 390 ?track=mandarin normal cls [0, 0, 0] ta 11 ovf 0 err 0
+PASS CLS=0 zh390?track=mandarin 
+head zh 390 ?track=mandarin slow cls [0] ta 11 ovf 0 err 0
+PASS CLS=0 zh390?track=mandarin slow 
+head en 390 ?track=mandarin normal cls [0.003, 0.003, 0.003] ta 11 ovf 0 err 0
+FAIL CLS=0 en390?track=mandarin [[0.003, false, ["LI", "A"]]]
+head en 390 ?track=mandarin slow cls [0.0498] ta 11 ovf 0 err 0
+FAIL CLS=0 en390?track=mandarin slow [[0.0494, false, ["page-transition", "wMXE7W_start"]], [0.0004, false, ["#text", "#text"]]]
+head zh 390 ?track=core normal cls [0, 0, 0] ta 11 ovf 0 err 0
+PASS CLS=0 zh390?track=core 
+head zh 390 ?track=core slow cls [0] ta 11 ovf 0 err 0
+PASS CLS=0 zh390?track=core slow 
+head en 390 ?track=core normal cls [0.003, 0.0031, 0.003] ta 11 ovf 0 err 0
+FAIL CLS=0 en390?track=core [[0.003, false, ["LI", "A"]]]
+head en 390 ?track=core slow cls [0.0498] ta 11 ovf 0 err 0
+FAIL CLS=0 en390?track=core slow [[0.0494, false, ["page-transition", "wMXE7W_start"]], [0.0004, false, ["#text", "#text"]]]
+## No-JS
+PASS no-js zh 1280 visible textareas 11, main innerText 1027
+PASS no-js zh 390 visible textareas 11, main innerText 1027
+PASS no-js en 1280 visible textareas 11, main innerText 3162
+PASS no-js en 390 visible textareas 11, main innerText 3162
+## F-02 click paths
+PASS zh mandarin academy>course>unit-3 /zh/courses/teaching-present-perfect?track=mandarin > /zh/courses/teaching-present-perfect/unit-3?track=mandarin
+PASS zh mandarin course>u1>u2>u3 /zh/courses/teaching-present-perfect?track=mandarin > /zh/courses/teaching-present-perfect/unit-1?track=mandarin > /zh/courses/teaching-present-perfect/unit-2?track=mandarin > /zh/courses/teaching-present-perfect/unit-3?track=mandarin leaks=[] err=[]
+FAIL zh mandarin back>course>academy /zh/courses/teaching-present-perfect?track=mandarin ; /zh/academy
+INFO zh mandarin ResumeCard href ['/zh/courses/teaching-present-perfect/unit-3']
+FAIL zh mandarin syllabus>taster>unit-3 /zh/courses/backward-design/syllabus?track=mandarin links=12 bad=['/zh/courses/backward-design'] > /zh/courses/teaching-present-perfect/unit-3?track=mandarin err=[]
+PASS zh core academy>course>unit-3 /zh/courses/teaching-present-perfect?track=core > /zh/courses/teaching-present-perfect/unit-3?track=core
+PASS zh core course>u1>u2>u3 /zh/courses/teaching-present-perfect?track=core > /zh/courses/teaching-present-perfect/unit-1?track=core > /zh/courses/teaching-present-perfect/unit-2?track=core > /zh/courses/teaching-present-perfect/unit-3?track=core leaks=[] err=[]
+FAIL zh core back>course>academy /zh/courses/teaching-present-perfect?track=core ; /zh/academy
+INFO zh core ResumeCard href ['/zh/courses/teaching-present-perfect/unit-3']
+FAIL zh core syllabus>taster>unit-3 /zh/courses/backward-design/syllabus?track=core links=12 bad=['/zh/courses/backward-design'] > /zh/courses/teaching-present-perfect/unit-3?track=core err=[]
+PASS zh evil academy>course>unit-3 /zh/courses/teaching-present-perfect > /zh/courses/teaching-present-perfect/unit-3
+PASS zh evil course>u1>u2>u3 /zh/courses/teaching-present-perfect?track=evil > /zh/courses/teaching-present-perfect/unit-1 > /zh/courses/teaching-present-perfect/unit-2 > /zh/courses/teaching-present-perfect/unit-3 leaks=[] err=[]
+PASS zh evil back>course>academy /zh/courses/teaching-present-perfect ; /zh/academy
+INFO zh evil ResumeCard href ['/zh/courses/teaching-present-perfect/unit-3']
+PASS zh evil syllabus>taster>unit-3 /zh/courses/backward-design/syllabus links=12 bad=[] > /zh/courses/teaching-present-perfect/unit-3 err=[]
+PASS zh english academy>course>unit-3 /zh/courses/teaching-present-perfect > /zh/courses/teaching-present-perfect/unit-3
+PASS zh english course>u1>u2>u3 /zh/courses/teaching-present-perfect?track=english > /zh/courses/teaching-present-perfect/unit-1 > /zh/courses/teaching-present-perfect/unit-2 > /zh/courses/teaching-present-perfect/unit-3 leaks=[] err=[]
+PASS zh english back>course>academy /zh/courses/teaching-present-perfect ; /zh/academy
+INFO zh english ResumeCard href ['/zh/courses/teaching-present-perfect/unit-3']
+PASS zh english syllabus>taster>unit-3 /zh/courses/backward-design/syllabus links=12 bad=[] > /zh/courses/teaching-present-perfect/unit-3 err=[]
+PASS en mandarin academy>course>unit-3 /en/courses/teaching-present-perfect?track=mandarin > /en/courses/teaching-present-perfect/unit-3?track=mandarin
+PASS en mandarin course>u1>u2>u3 /en/courses/teaching-present-perfect?track=mandarin > /en/courses/teaching-present-perfect/unit-1?track=mandarin > /en/courses/teaching-present-perfect/unit-2?track=mandarin > /en/courses/teaching-present-perfect/unit-3?track=mandarin leaks=[] err=[]
+FAIL en mandarin back>course>academy /en/courses/teaching-present-perfect?track=mandarin ; /en/academy
+INFO en mandarin ResumeCard href ['/en/courses/teaching-present-perfect/unit-3']
+FAIL en mandarin syllabus>taster>unit-3 /en/courses/backward-design/syllabus?track=mandarin links=12 bad=['/en/courses/backward-design'] > /en/courses/teaching-present-perfect/unit-3?track=mandarin err=[]
+PASS en core academy>course>unit-3 /en/courses/teaching-present-perfect?track=core > /en/courses/teaching-present-perfect/unit-3?track=core
+PASS en core course>u1>u2>u3 /en/courses/teaching-present-perfect?track=core > /en/courses/teaching-present-perfect/unit-1?track=core > /en/courses/teaching-present-perfect/unit-2?track=core > /en/courses/teaching-present-perfect/unit-3?track=core leaks=[] err=[]
+FAIL en core back>course>academy /en/courses/teaching-present-perfect?track=core ; /en/academy
+INFO en core ResumeCard href ['/en/courses/teaching-present-perfect/unit-3']
+FAIL en core syllabus>taster>unit-3 /en/courses/backward-design/syllabus?track=core links=12 bad=['/en/courses/backward-design'] > /en/courses/teaching-present-perfect/unit-3?track=core err=[]
+PASS en evil academy>course>unit-3 /en/courses/teaching-present-perfect > /en/courses/teaching-present-perfect/unit-3
+PASS en evil course>u1>u2>u3 /en/courses/teaching-present-perfect?track=evil > /en/courses/teaching-present-perfect/unit-1 > /en/courses/teaching-present-perfect/unit-2 > /en/courses/teaching-present-perfect/unit-3 leaks=[] err=[]
+PASS en evil back>course>academy /en/courses/teaching-present-perfect ; /en/academy
+INFO en evil ResumeCard href ['/en/courses/teaching-present-perfect/unit-3']
+PASS en evil syllabus>taster>unit-3 /en/courses/backward-design/syllabus links=12 bad=[] > /en/courses/teaching-present-perfect/unit-3 err=[]
+PASS en english academy>course>unit-3 /en/courses/teaching-present-perfect > /en/courses/teaching-present-perfect/unit-3
+PASS en english course>u1>u2>u3 /en/courses/teaching-present-perfect?track=english > /en/courses/teaching-present-perfect/unit-1 > /en/courses/teaching-present-perfect/unit-2 > /en/courses/teaching-present-perfect/unit-3 leaks=[] err=[]
+PASS en english back>course>academy /en/courses/teaching-present-perfect ; /en/academy
+INFO en english ResumeCard href ['/en/courses/teaching-present-perfect/unit-3']
+PASS en english syllabus>taster>unit-3 /en/courses/backward-design/syllabus links=12 bad=[] > /en/courses/teaching-present-perfect/unit-3 err=[]
+## evil direct on every page: no href carries it
+evil sweep done (only failures listed)
+FAILURES 20

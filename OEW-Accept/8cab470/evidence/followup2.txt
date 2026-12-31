@@ -1,0 +1,10 @@
+en CLS base fonts on 0.0489
+en CLS base fonts blocked 0.0914
+en CLS head fonts on 0.0489
+en CLS head fonts blocked 0.0914
+mandarin course page /zh/courses/teaching-present-perfect?track=mandarin | ResumeCard 接著寫教案
+mandarin after click /zh/courses/teaching-present-perfect/unit-3 <-- track lost
+mandarin breadcrumb syllabus>course /zh/courses/backward-design
+core course page /zh/courses/teaching-present-perfect?track=core | ResumeCard 接著寫教案
+core after click /zh/courses/teaching-present-perfect/unit-3 <-- track lost
+core breadcrumb syllabus>course /zh/courses/backward-design

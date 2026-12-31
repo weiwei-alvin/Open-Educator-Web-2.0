@@ -1,0 +1,71 @@
+## EN CLS, three versions
+en unit-3 base 1280 normal [0.0489, 0.0489, 0.0489]
+en unit-3 base 1280 slow [0.111, 0.111]
+en unit-3 base 390 normal [0.003, 0.003, 0.003]
+en unit-3 base 390 slow [0.0498, 0.0498]
+en unit-3 prev 1280 normal [0.3538, 0.3538, 0.3538]
+en unit-3 prev 1280 slow [0.421, 0.421]
+en unit-3 prev 390 normal [0.3847, 0.3847, 0.3847]
+en unit-3 prev 390 slow [0.4159, 0.4159]
+en unit-3 head 1280 normal [0.0489, 0.0489, 0.0489]
+en unit-3 head 1280 slow [0.111, 0.111]
+en unit-3 head 390 normal [0.003, 0.003, 0.003]
+en unit-3 head 390 slow [0.0498, 0.0498]
+en library base 1280 normal [0.0444, 0.0444, 0.0444]
+en library base 1280 slow [0.0881, 0.0881]
+en library base 390 normal [0.0018, 0.0018, 0.0018]
+en library base 390 slow [0.01, 0.01]
+en library prev 1280 normal [0.0444, 0.0444, 0.0444]
+en library prev 1280 slow [0.0881, 0.0881]
+en library prev 390 normal [0.0018, 0.0018, 0.0018]
+en library prev 390 slow [0.01, 0.01]
+en library head 1280 normal [0.0444, 0.0444, 0.0444]
+en library head 1280 slow [0.0881, 0.0881]
+en library head 390 normal [0.0018, 0.0018, 0.0018]
+en library head 390 slow [0.01, 0.01]
+## links: every academy/course link with its location
+teaching-present-perfect ['other', 'English', '/en/courses/teaching-present-perfect']
+teaching-present-perfect ['主要選單', '▸ 線上學院（目前位置）', '/zh/academy']
+teaching-present-perfect ['您目前的位置', '課程', '/zh/academy']
+teaching-present-perfect ['main', '回到線上學院', '/zh/academy?track=mandarin']
+teaching-present-perfect ['main', '從第一單元開始', '/zh/courses/teaching-present-perfect/unit-1?track=mandarin']
+teaching-present-perfect ['main', '為什麼教了卻不會用？', '/zh/courses/teaching-present-perfect/unit-1?track=mandarin']
+teaching-present-perfect ['main', '逆向設計三階段', '/zh/courses/teaching-present-perfect/unit-2?track=mandarin']
+teaching-present-perfect ['main', '設計您自己的', '/zh/courses/teaching-present-perfect/unit-3?track=mandarin']
+syllabus ['other', 'English', '/en/courses/backward-design/syllabus']
+syllabus ['主要選單', '▸ 線上學院（目前位置）', '/zh/academy']
+syllabus ['您目前的位置', '課程', '/zh/academy']
+syllabus ['您目前的位置', '逆向設計：從學習成果出發的教學設計', '/zh/courses/backward-design']
+syllabus ['main', '從 M0 開始', '/zh/courses/backward-design/m0?track=mandarin']
+syllabus ['main', '開始這個模組', '/zh/courses/backward-design/m0?track=mandarin']
+syllabus ['main', '開始這個模組', '/zh/courses/backward-design/m1?track=mandarin']
+syllabus ['main', '開始這個模組', '/zh/courses/backward-design/m2?track=mandarin']
+syllabus ['main', '開始這個模組', '/zh/courses/backward-design/m3?track=mandarin']
+syllabus ['main', '開始這個模組', '/zh/courses/backward-design/m4?track=mandarin']
+syllabus ['main', '開始這個模組', '/zh/courses/backward-design/m5?track=mandarin']
+syllabus ['main', '開始這個模組', '/zh/courses/backward-design/m6?track=mandarin']
+syllabus ['main', '開始這個模組', '/zh/courses/backward-design/m7?track=mandarin']
+syllabus ['main', '開始這個模組', '/zh/courses/backward-design/m8?track=mandarin']
+syllabus ['main', '15 分鐘體驗入口：逆向設計——以現在完成式為例', '/zh/courses/teaching-present-perfect?track=mandarin']
+## UI back: unit-3 -> course -> "back to academy" click
+mandarin count 1
+mandarin /zh/academy?track=mandarin
+core count 1
+core /zh/academy?track=core
+## ResumeCard click after finishing units 1-2 is covered in browser.txt (INFO lines); visible label:
+## typing before hydration (scripts delayed 2s)
+base before 用現在完成式說自己的經驗 | after 用現在完成式說自己的經驗 | same node True | focus kept 
+prev n/a Page.wait_for_selector: Timeout 1500ms exceeded.
+Call log:
+  - waiting for locat
+head before 用現在完成式說自己的經驗 | after 用現在完成式說自己的經驗 | same node False | focus kept 
+## draft protection across ?track= on head
+?track=core 我的主題XYZ 預測ABC store identical except updated_at True
+- 我的主題XYZ 預測ABC store identical except updated_at True
+?track=evil 我的主題XYZ 預測ABC store identical except updated_at True
+?track=mandarin 我的主題XYZ 預測ABC store identical except updated_at True
+pageerrors []
+## untouched page: does a record appear (X-01), base vs head
+base records 756
+prev records 756
+head records 756

@@ -1,0 +1,10 @@
+base zh textarea 11 (in main 11 ) mainChars 1710 bailout 0 dupIds 0
+base en textarea 11 (in main 11 ) mainChars 5521 bailout 0 dupIds 0
+prev zh textarea 0 (in main 0 ) mainChars 83 bailout 0 dupIds 0
+prev en textarea 0 (in main 0 ) mainChars 255 bailout 0 dupIds 0
+head zh textarea 11 (in main 11 ) mainChars 1710 bailout 0 dupIds 0
+  ids ['difficulty', 'field-topic', 'field-outcome', 'field-evidence_task', 'field-attempt', 'field-accuracy', 'field-scaffold', 'field-parallel_task', 'field-next_step', 'field-prediction', 'field-compare_later']
+head en textarea 11 (in main 11 ) mainChars 5521 bailout 0 dupIds 0
+  ids ['difficulty', 'field-topic', 'field-outcome', 'field-evidence_task', 'field-attempt', 'field-accuracy', 'field-scaffold', 'field-parallel_task', 'field-next_step', 'field-prediction', 'field-compare_later']
+zh main text: base == head
+en main text: base == head
