@@ -2,12 +2,334 @@
   "id": "m5",
   "steps": [
     {
+      "id": "s54",
+      "title": {
+        "zh": "5.4 情境、角色與限制",
+        "en": "5.4 Situation, Role, and Constraints"
+      },
+      "minutes": 25,
+      "blocks": [
+        {
+          "id": "m5-obj-5-4",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：您能設計有挑戰性但公平的情境、角色與限制，讓任務既真實又可完成。\n\n本節約25分鐘（規劃值）：教學與拆解示範約占四成，引導練習與個人實作約占六成。",
+            "en": "Section goal: You can design challenging yet fair situations, roles, and constraints so tasks are both realistic and doable.\n\nAbout 25 minutes (planned value): instruction and worked demonstration take about forty percent; guided practice and individual work take about sixty percent."
+          },
+          "variant": "goal"
+        },
+        {
+          "id": "m5-s54-case",
+          "type": "text",
+          "body": {
+            "zh": "先走進這間教室：限制加得越多，學生越不敢開口\n\n為了讓訪談「更嚴謹」，老師加上層層限制：全程錄影公開播放、不得看任何筆記、不得停頓超過三秒、必須問滿五題。結果平常能聊的學生也僵住了，錄影裡多數時間是沉默與道歉。老師原本想測即時口語，測到的卻是公開露面的壓力與記憶負荷。限制本身不是壞事，問題在於限制與目標無關時，它製造的是障礙而不是判斷。這一節設計有挑戰性但公平的情境、角色與限制，練習保留目標挑戰、降低無關障礙。",
+            "en": "Step into this classroom: the more constraints added, the less students dare to speak\n\nTo make the interview “more rigorous,” the teacher layers on constraints: everything is video-recorded and shown publicly, no notes of any kind, no pause longer than three seconds, at least five questions required. Students who normally chat freely freeze; the recordings are mostly silence and apologies. The teacher meant to measure spontaneous speaking and instead measured the pressure of public exposure and memory load. Constraints are not bad in themselves; when they are unrelated to the target, they create barriers rather than judgment. This section designs challenging yet fair situations, roles, and constraints, practicing how to keep the target challenge and lower irrelevant barriers."
+          },
+          "variant": "scene"
+        },
+        {
+          "id": "m5-pkg-5-4-task",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "5.4 情境、角色與限制",
+            "en": "5.4 Situation, Role, and Constraints"
+          },
+          "body": {
+            "zh": "5.4 情境、角色與限制條件設計\n\n概念講解：任務限制（Constraints）與公平參與（Access）的原則是：保留與目標有關的挑戰，降低與目標無關的障礙。設計時把每個限制分成兩類——目標相關的挑戰，如資訊事前未知、必須當場判斷，拿掉就測不到能力；無關障礙，如公開露面、打字速度、器材操作，拿掉不影響能力判斷，卻能讓更多學生公平參與。\n調整的槓桿有五個：受眾（寫給誰，改變資訊取捨）、媒介（口說、書寫、錄音，改變可觀察的能力）、公開程度（全班發表、私下對談、只交教師）、資源（可查資料、提示量）、時間與分組。每次調整都要問兩個問題：目標能力還看得見嗎？調整後還能宣稱同一種能力嗎？換受眾通常不改變能力，換媒介卻常改變——把口說換成書寫，測到的就不再是即時口語。",
+            "en": "5.4 Designing Situation, Role, and Constraints\n\nConcept: the principle behind constraints and access is to keep challenges related to the goal and reduce barriers unrelated to it. When designing, sort each constraint into two kinds — goal-related challenges, such as information unknown in advance and judging on the spot, whose removal makes the ability unmeasurable; and irrelevant barriers, such as appearing in public, typing speed, or operating equipment, whose removal does not affect judging the ability but lets more students participate fairly.\nThere are five adjustment levers: audience (writing for whom changes information selection), medium (speaking, writing, recording changes which ability can be observed), degree of publicity (presenting to the class, private conversation, submitting only to the teacher), resources (references allowed, amount of prompting), and time and grouping. With every adjustment, ask two questions: is the target ability still visible? Can the same ability still be claimed after the adjustment? Changing audience usually does not change the ability; changing medium often does — replacing speaking with writing means spontaneous speaking is no longer what is measured."
+          }
+        },
+        {
+          "id": "m5-s54-core",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "5.4 情境、角色與限制",
+            "en": "5.4 Situation, Role, and Constraints"
+          },
+          "body": {
+            "zh": "好壞對照：弱的調整是為了公平，把關鍵決策也一起拿掉——給完整問句讓學生照讀，障礙沒了，能力也測不到了。較好的調整是保留未預演的對話、改為私下進行並由教師記錄：公開露面的障礙移除，即時回應的挑戰保留。\n常見錯誤：限制一視同仁卻造成不同障礙、調整後仍宣稱同一能力、把所有限制都當成嚴格的象徵。公平不是每個人條件完全相同，而是每個人都有機會展現目標能力。",
+            "en": "Strong vs. weak: a weak adjustment removes the key decision in the name of fairness — supplying complete question sentences to read aloud removes the barrier and the measurability together. A stronger adjustment keeps the unrehearsed conversation but moves it to a private setting recorded by the teacher: the public-appearance barrier is removed while the challenge of real-time response remains.\nCommon mistakes: identical constraints that create unequal barriers, still claiming the same ability after an adjustment, and treating every constraint as a symbol of rigor. Fairness is not identical conditions for everyone; it is everyone having a chance to show the target ability."
+          }
+        },
+        {
+          "id": "m5-pkg-5-4-demo",
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範：5.4 情境、角色與限制",
+            "en": "Demonstration: 5.4 Situation, Role, and Constraints"
+          },
+          "items": [
+            {
+              "id": "m5-pkg-5-4-demo-step-1",
+              "body": {
+                "zh": "示範：同一段採訪寫給新生要解釋活動；給幹部可聚焦分工。若目標為即時口語，可用私下現場訪談替代公開發表。",
+                "en": "Demonstration: The same interview written for new students needs to explain the activity; for club officers it can focus on division of labor. If the goal is spontaneous speaking, a private live interview can replace a public presentation."
+              }
+            },
+            {
+              "id": "m5-pkg-5-4-demo-step-2",
+              "body": {
+                "zh": "示範拆解：兩個調整示範了不同槓桿。換受眾：寫給新生要解釋術語與活動內容，寫給幹部可省略背景、聚焦分工與問題——資訊取捨改變，但採訪與摘要的能力不變。換公開程度：私下現場訪談替代公開發表，移除的是露面壓力，保留的是未預演、即時承接的挑戰，所以仍能判斷即時口語。對照之下，若改成只交文字稿，媒介改變，能力主張就必須跟著縮小。下面的判斷，請您先分清調整的是哪個槓桿，再問能力還看不看得見。",
+                "en": "Unpacking the demonstration: the two adjustments show different levers. Changing audience: writing for new students requires explaining terminology and activities, while writing for officers can omit background and focus on division of labor and problems — information selection changes, but the interviewing and summarizing abilities do not. Changing degree of publicity: a private live interview replacing a public presentation removes the pressure of appearing before others while keeping the unrehearsed, real-time challenge, so spontaneous speaking can still be judged. By contrast, submitting only a written transcript changes the medium, and the ability claim must shrink accordingly. In the judgment below, first identify which lever is being adjusted, then ask whether the ability is still visible."
+              }
+            },
+            {
+              "id": "m5-pkg-5-4-demo-step-3",
+              "body": {
+                "zh": "專家帶著想：把層層限制逐項鬆綁到公平",
+                "en": "Thinking with an expert: loosening the layered constraints until they are fair"
+              }
+            },
+            {
+              "id": "m5-pkg-5-4-demo-step-4",
+              "body": {
+                "zh": "問題原版的限制有四層：公開錄影、禁用筆記、停頓上限、題數下限。起疑的線索，是錄影裡的沉默與道歉——學生卡住的不是追問，而是露面與記憶。逐步改分三步：先把公開播放改成私下現場訪談，移除露面壓力；再允許看名詞表，移除詞彙障礙；最後保留真正製造判斷的限制——未預演、不可照讀問句。改完的好版本，學生仍須當場承接回答，能力主張沒有縮小。改過頭的反例，是把限制全拿掉，改成回家寫好逐字稿再交——壓力是沒了，即時口語也測不到了，主張必須跟著縮小。公平不是降低挑戰，而是讓挑戰只來自目標能力本身。",
+                "en": "The original version stacks four constraints: public video, no notes, a pause limit, and a minimum question count. The clue that raises doubt is the silence and apologies in the recordings — students are stuck not on follow-ups but on exposure and memory. The revision takes three steps: change public showing to a private live interview, removing exposure pressure; allow a noun list, removing the vocabulary barrier; then keep the constraints that truly create judgment — unrehearsed, and questions may not be read aloud. In the improved version students must still respond on the spot, and the ability claim does not shrink. The overdone version removes every constraint and lets students write a full script at home — pressure disappears, but spontaneous speaking can no longer be measured and the claim must shrink with it. Fairness is not lowering the challenge; it is letting the challenge come only from the target ability itself."
+              }
+            }
+          ]
+        },
+        {
+          "id": "m5-s54-compare",
+          "type": "compare",
+          "title": {
+            "zh": "正反例對照：製造判斷與製造障礙",
+            "en": "Contrast: creating judgment versus creating barriers"
+          },
+          "columns": [
+            {
+              "zh": "看似做到，其實還差一步",
+              "en": "Looks done, one step short"
+            },
+            {
+              "zh": "真正往前一步",
+              "en": "A real step further"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "限制",
+                "en": "Constraints"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "公開錄影、不得停頓、問滿五題，測到的是露面壓力。",
+                    "en": "Public video, no pauses, five questions minimum — what is measured is exposure pressure."
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "私下現場訪談、可看名詞表、不可照讀問句，保留未預演的承接挑戰。",
+                    "en": "A private live interview, noun list allowed, questions may not be read aloud — the unrehearsed follow-up challenge remains."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "受眾調整",
+                "en": "Audience adjustment"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "同一段採訪寫給所有人，資訊取捨無從判斷。",
+                    "en": "The same interview is written for everyone; information choices have no basis."
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "寫給新生要解釋活動，給幹部可聚焦分工，能力不變、取捨改變。",
+                    "en": "For new students, explain the activity; for officers, focus on division of labor — ability unchanged, choices changed."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m5-s54-main",
+          "type": "dialogue",
+          "title": {
+            "zh": "主元件：對話框——限制製造判斷，還是製造障礙",
+            "en": "Main widget: dialogue — do constraints create judgment or barriers?"
+          },
+          "lines": [
+            {
+              "id": "teacher-limits",
+              "speaker": {
+                "zh": "老師",
+                "en": "Teacher"
+              },
+              "text": {
+                "zh": "為了讓訪談「更嚴謹」：全程錄影公開播放、不得看任何筆記、不得停頓超過三秒、必須問滿五題。",
+                "en": "To make the interview “more rigorous”: video everything and play it publicly, no notes at all, no pause over three seconds, at least five questions."
+              },
+              "note": {
+                "zh": "公開錄影、不得停頓、問滿五題，測到的是露面壓力。",
+                "en": "Public video, no pauses, five questions minimum — what is measured is exposure pressure."
+              }
+            },
+            {
+              "id": "student-stuck",
+              "speaker": {
+                "zh": "學生",
+                "en": "Student"
+              },
+              "text": {
+                "zh": "平常能聊的學生也僵住了，錄影裡多數時間是沉默與道歉。",
+                "en": "Students who usually chat freely freeze; most of the video is silence and apologies."
+              },
+              "note": {
+                "zh": "限制與目標無關時，它製造的是障礙而不是判斷。",
+                "en": "When a constraint is unrelated to the goal, it creates a barrier rather than judgment."
+              }
+            },
+            {
+              "id": "teacher-adjust",
+              "speaker": {
+                "zh": "老師",
+                "en": "Teacher"
+              },
+              "text": {
+                "zh": "改成私下現場訪談、可看名詞表、不可照讀問句，保留未預演的承接挑戰。",
+                "en": "Change to a private live interview, noun list allowed, questions may not be read aloud — the unrehearsed follow-up challenge remains."
+              },
+              "note": {
+                "zh": "保留與目標有關的挑戰，降低與目標無關的障礙。",
+                "en": "Keep challenges related to the goal and reduce barriers unrelated to it."
+              }
+            },
+            {
+              "id": "audience-new",
+              "speaker": {
+                "zh": "新生讀者",
+                "en": "New-student reader"
+              },
+              "text": {
+                "zh": "寫給新生要解釋活動；給幹部可聚焦分工。",
+                "en": "For new students, explain the activity; for officers, focus on division of labor."
+              },
+              "note": {
+                "zh": "能力不變、取捨改變：換受眾通常不改變能力，換媒介卻常改變。",
+                "en": "Ability unchanged, choices changed: changing audience usually does not change the ability; changing medium often does."
+              }
+            }
+          ]
+        },
+        {
+          "id": "m5-pkg-5-4-judge",
+          "type": "reflection",
+          "prompt": {
+            "zh": "能否讓不願公開露面的學生只交文字稿，仍判定即時口語達標？請先獨立判斷。",
+            "en": "Can a student who does not want to appear in public submit only a written transcript and still be judged as meeting the standard for spontaneous speaking? Make your own judgment first."
+          },
+          "hint": {
+            "zh": "先記下您的判斷與線索，再讀下方解析。分開想：要免除的是公開露面，還是即時回應本身？",
+            "en": "Write down your judgment and the clues behind it before reading the analysis below. Separate the two: is what is being waived the public appearance, or the spontaneous response itself?"
+          }
+        },
+        {
+          "id": "m5-pkg-5-4-answer",
+          "type": "text",
+          "body": {
+            "zh": "參考解析（先完成上方判斷再讀）\n\n可免公開露面，改採私下對談並由教師記錄。單靠文字稿看不到臨場回應，應另外取證。",
+            "en": "Reference analysis (complete the judgment above before reading)\n\nThe public appearance can be waived: use a private conversation recorded by the teacher instead. A transcript alone does not show in-the-moment responses, so other evidence is needed.\n\nTake it back to your lesson plan (workbook task): Propose two workable versions, marking the ability that stays constant, the support that changes, and the possible cost. In the workbook, record your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example."
+          },
+          "variant": "note"
+        },
+        {
+          "id": "m5-check-5-4",
+          "type": "choice",
+          "prompt": {
+            "zh": "下列哪組限制最能服務「運用現在完成式報告經歷」的成果？",
+            "en": "Which constraints best serve the outcome of reporting experience with the present perfect?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "限時五分鐘且不得查任何資料",
+                "en": "Five minutes, no references allowed"
+              },
+              "feedback": {
+                "zh": "過緊的限制測到抗壓而非能力。",
+                "en": "Over-tight constraints measure stress, not ability."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "限二百字，須提三件近半年經歷",
+                "en": "At most two hundred words, three experiences from six months"
+              },
+              "feedback": {
+                "zh": "正確。限制聚焦任務並逼出目標運用。",
+                "en": "Correct. Constraints focus the task and elicit target use."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "字數與內容完全不限",
+                "en": "No limits on length or content"
+              },
+              "feedback": {
+                "zh": "太鬆使作品無法比較。",
+                "en": "Too loose makes products incomparable."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "必須使用十個生字",
+                "en": "Must use ten new words"
+              },
+              "feedback": {
+                "zh": "生字要求偏離時態成果。",
+                "en": "New-word demands drift from the tense outcome."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "限制要聚焦任務並逼出目標表現。",
+            "en": "Constraints should focus the task and elicit target performance."
+          },
+          "hint": {
+            "zh": "問：這個限制讓學生更展現成果，還是更焦慮？",
+            "en": "Ask whether the constraint reveals the outcome or just adds anxiety."
+          },
+          "explanation": {
+            "zh": "字數與經歷件數的限制直接服務成果，公平且可比較。",
+            "en": "Length and experience-count constraints serve the outcome directly and keep judging fair."
+          }
+        },
+        {
+          "id": "m5-task-5-4",
+          "type": "reflection",
+          "prompt": {
+            "zh": "請為您的任務寫情境、角色與三項限制，並逐項說明每項限制如何服務成果。",
+            "en": "Write the situation, role, and three constraints for your task, explaining how each constraint serves the outcome."
+          },
+          "hint": {
+            "zh": "刪掉任何只製造障礙的限制。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+            "en": "Delete any constraint that only creates obstacles. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+          }
+        }
+      ]
+    },
+    {
       "id": "s55",
       "title": {
         "zh": "5.5 整體規準與分析規準",
         "en": "5.5 Holistic and Analytic Rubrics"
       },
-      "minutes": 24,
+      "minutes": 26,
       "blocks": [
         {
           "id": "m5-obj-5-5",
@@ -159,6 +481,84 @@
           ]
         },
         {
+          "id": "m5-s55-main",
+          "type": "annotated-answer",
+          "title": {
+            "zh": "主元件：批註作答卷——樣本 B 的整體印象與分析面向",
+            "en": "Main widget: annotated answer — holistic impression versus analytic facets in sample B"
+          },
+          "intro": {
+            "zh": "先看校準材料樣本 B（只評記者），再逐行展開批註；您也可以在每行下方寫下自己的批註。",
+            "en": "Read calibration sample B first (assess only the interviewer), then open the annotation line by line; you can also write your own note under each line."
+          },
+          "lines": [
+            {
+              "id": "sample-open",
+              "label": {
+                "zh": "記者・開場提問",
+                "en": "Interviewer · opening question"
+              },
+              "text": {
+                "zh": "Interviewer: Have you ever helped at a shelter?",
+                "en": "Interviewer: Have you ever helped at a shelter?"
+              },
+              "annotation": {
+                "zh": "先用整體式看樣本 B，容易得到「對話順暢」的印象；整體評語可能是「對話尚可，資訊不足」。",
+                "en": "Viewed holistically, sample B easily gives an impression of a smooth conversation; a holistic comment might be “The conversation is passable, but the information is insufficient.”"
+              }
+            },
+            {
+              "id": "sample-guest",
+              "label": {
+                "zh": "受訪者・回答",
+                "en": "Guest · answer"
+              },
+              "text": {
+                "zh": "Guest: Yes. I helped a new volunteer last Saturday. We had a problem with a gate.",
+                "en": "Guest: Yes. I helped a new volunteer last Saturday. We had a problem with a gate."
+              },
+              "annotation": {
+                "zh": "受訪者給出新細節「門有問題」，也給出已結束的時間 last Saturday，兩個面向的證據同時出現。",
+                "en": "The guest offers a new detail, the gate problem, and a finished time, last Saturday; evidence for two facets appears at once."
+              }
+            },
+            {
+              "id": "sample-followup",
+              "label": {
+                "zh": "記者・追問",
+                "en": "Interviewer · follow-up"
+              },
+              "text": {
+                "zh": "Interviewer: What has happened to the gate last Saturday? Was it stuck or broken?",
+                "en": "Interviewer: What has happened to the gate last Saturday? Was it stuck or broken?"
+              },
+              "annotation": {
+                "zh": "承接面向有亮點，記者抓住了「門有問題」這個新細節並追問類型；時間視角面向卻有問題，has happened 與已結束的 last Saturday 不相配。",
+                "en": "Building on answers has a strength, as the interviewer catches the new detail about the gate problem and asks about its type, while time perspective has a problem, pairing has happened with the finished last Saturday."
+              }
+            },
+            {
+              "id": "sample-close",
+              "label": {
+                "zh": "受訪者・回應",
+                "en": "Guest · reply"
+              },
+              "text": {
+                "zh": "Guest: It was stuck.",
+                "en": "Guest: It was stuck."
+              },
+              "annotation": {
+                "zh": "分析式讓優勢與缺口同時可見，下一步回饋因此完全不同：肯定追問、修訂時態搭配。時間表達穩定、追問連結待修，下一步只練承接細節。",
+                "en": "The analytic view keeps strength and gap visible together, so the next feedback differs completely: affirm the follow-up, revise the tense pairing. Time expression is stable and follow-up linking needs work; the next step practices responding to details only."
+              }
+            }
+          ],
+          "note": {
+            "zh": "整體印象把兩者平均掉了；要安排分組補救，用分析式看面向，快速選示範可先整體判斷，再核對關鍵條件。",
+            "en": "The holistic impression averages the two away; use analytic facets for remediation, and for quickly selecting a demonstration, judge holistically first, then check key conditions."
+          }
+        },
+        {
           "id": "m5-pkg-5-5-judge",
           "type": "reflection",
           "prompt": {
@@ -266,7 +666,7 @@
         "zh": "5.6 四級表現描述",
         "en": "5.6 Four-Level Performance Descriptions"
       },
-      "minutes": 25,
+      "minutes": 22,
       "blocks": [
         {
           "id": "m5-obj-5-6",
@@ -525,7 +925,7 @@
         "zh": "5.7 作品校準與第二階段交付",
         "en": "5.7 Calibrating Work Samples and Stage Two Delivery"
       },
-      "minutes": 29,
+      "minutes": 26,
       "blocks": [
         {
           "id": "m5-obj-5-7",

@@ -1,4 +1,13 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
+最後更新：2027-01-01（球球：M5 主元件升級第一批 5.1–5.5，經 Composio 推 main）
+## 2027-01-01 球球：M5 主元件升級第一批（5.1–5.5，B 案）
+
+- **主元件**：5.1 flip-card（四判準翻面卡）、5.2 editable-worksheet（五個構成逐欄改寫）、5.3 timeline（GRASPS 六要素流程）、5.4 dialogue（限制製造判斷還是障礙）、5.5 annotated-answer（樣本 B 整體印象與分析面向）。每節在既有 compare 後加入一個依內容挑選的主元件，原文重用、section id 不變、中英同步，既有通用元件保留。
+- **檔案**：`content/courses/backward-design/units/m5.json`、`m5.part2.json`。m5.json 加入主元件後超過 100 KB 上限，將 5.4 移到 m5.part2.json 開頭（順序與 id 不變），兩檔分別約 81 KB 與 89 KB。
+- **分鐘數**：依認知負荷權重重分配 M5 分鐘數（26/28/27/25/26/22/26，總計仍 180；5.6、5.7 未加主元件，分鐘隨權重重分配）。
+- **驗證（本機）**：`npm test` 292/292（新增 M5 主元件測試 1 項；基準 291/291）、`npm run check:content` 通過、`npm run lint` 0 errors（5 既有 warnings）、`npx next typegen` 後 `npx tsc --noEmit` 0 errors。未驗證：真機、瀏覽器實拍、螢幕閱讀器。
+- **推送**：經 Composio MCP 的 GitHub 工具推上 main（Clay 指示所有外部 app 連接走 Composio，並授權執行 repo 測試）。
+
 最後更新：2027-01-01（小卡：大綱驗收七處修復，分支 `syllabus-acceptance-7`，本機 commit 未推送）
 ## 2027-01-01 小卡：大綱頁驗收七處修復（對照 OEW-Syllabus-Codex.md）
 
