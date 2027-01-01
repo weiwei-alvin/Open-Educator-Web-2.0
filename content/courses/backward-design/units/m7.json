@@ -412,6 +412,20 @@
             "zh": "用同一句能力描述貫穿三欄。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "Use the same capability statement across all three columns. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s71-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Martone, A., & Sireci, S. G. (2009). Evaluating alignment between curriculum, assessment, and instruction. *Review of Educational Research, 79*(4), 1332–1361.",
+          "supports": {
+            "zh": "想深讀看這篇：它比較評估課程、評量與教學對齊的方法，幫您審查三者是否指向同一項能力，而不只看表面主題相同。",
+            "en": "Read this next: it compares methods for evaluating alignment among curriculum, assessment, and instruction, helping you check that all three target the same capability, not just the same topic."
+          },
+          "url": "https://doi.org/10.3102/0034654309341375"
         }
       ]
     },
@@ -762,6 +776,20 @@
             "zh": "不要只圈相同關鍵字，要寫學生實際動作。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "Write learner actions, not only shared keywords. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s72-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Rothman, R., Slattery, J. B., Vranek, J. L., & Resnick, L. B. (2002). *Benchmarking and alignment of standards and testing* (CSE Technical Report 566). National Center for Research on Evaluation, Standards, and Student Testing.",
+          "supports": {
+            "zh": "想深讀看這篇：它以內容核心、表現核心、挑戰與平衡範圍檢查測驗是否對準標準，幫您核對評量動詞、情境與判準是否真的測到目標。",
+            "en": "Read this next: it checks test–standards alignment through content centrality, performance centrality, challenge, and balance and range, helping you verify that verbs, contexts, and criteria truly measure the goal."
+          },
+          "url": "https://eric.ed.gov/?id=ED466642"
         }
       ]
     },
@@ -1108,6 +1136,20 @@
             "zh": "活動可以換情境，但核心思考要相同。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "Contexts may change; core thinking must match. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s73-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Anderson, L. W. (2002). Curricular alignment: A re-examination. *Theory Into Practice, 41*(4), 255–260.",
+          "supports": {
+            "zh": "想深讀看這篇：它重新檢視目標、教學與評量的一致性，幫您由評量要求往前追，確認學生在活動中真的練過核心決策。",
+            "en": "Read this next: it re-examines consistency among objectives, instruction, and assessment, helping you trace backward from assessment demands to confirm students actually practised the core decisions."
+          },
+          "url": "https://doi.org/10.1207/s15430421tip4104_9"
         }
       ]
     }

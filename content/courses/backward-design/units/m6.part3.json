@@ -344,6 +344,20 @@
             "zh": "先固定目標，再調整資料、支援或呈現方式。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "Fix the goal first, then vary data, support, or product. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s67-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Tomlinson, C. A., Brighton, C., Hertberg, H., Callahan, C. M., Moon, T. R., Brimijoin, K., Conover, L. A., & Reynolds, T. (2003). Differentiating instruction in response to student readiness, interest, and learning profile in academically diverse classrooms: A review of literature. *Journal for the Education of the Gifted, 27*(2–3), 119–145.",
+          "supports": {
+            "zh": "想深讀看這篇：它回顧依準備度、興趣與學習方式調整教學的證據，幫您調整路徑與支援時，仍守住全班共同目標。",
+            "en": "Read this next: it reviews evidence for adjusting instruction by readiness, interest, and learning profile, helping you vary pathways and support while keeping a common goal."
+          },
+          "url": "https://doi.org/10.1177/016235320302700203"
         }
       ]
     },
@@ -762,6 +776,20 @@
               ]
             }
           ]
+        },
+        {
+          "id": "s68-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Boud, D., Keogh, R., & Walker, D. (Eds.). (1985). *Reflection: Turning experience into learning*. Kogan Page.",
+          "supports": {
+            "zh": "想深讀看這篇：它把反思寫成回到經驗、處理感受、重新評估的過程，幫您讓學生用證據修正下一步，而不只寫心得。",
+            "en": "Read this next: it frames reflection as returning to experience, attending to feelings, and re-evaluating, helping you use evidence to revise next steps rather than only writing impressions."
+          },
+          "url": "https://www.routledge.com/Reflection-Turning-Experience-into-Learning/Boud-Keogh-Walker/p/book/9781315059051"
         }
       ]
     }
