@@ -87,15 +87,15 @@
             {
               "citation": "Wiggins, G., & McTighe, J. (2005). *Understanding by design* (expanded 2nd ed.). ASCD.",
               "supports": {
-                "zh": "第二階段以可接受證據界定理解主張的框架（書目層級引用，未讀全文核對）。",
-                "en": "The Stage 2 framework of defining understanding claims through acceptable evidence (bibliography-level citation, full text not yet checked)."
+                "zh": "第二階段以可接受證據界定理解主張的框架（書目已核，章節對應為依公開目錄推論，2027-01-01；未讀全文，頁碼未核）。",
+                "en": "The Stage 2 framework of defining understanding claims through acceptable evidence (bibliography checked, chapter correspondence inferred from the public table of contents, 2027-01-01; full text not read, page numbers not verified)."
               }
             },
             {
-              "citation": "Black, P., & Wiliam, D. (1998). Inside the black box: Raising standards through classroom assessment. *Phi Delta Kappan, 80*(2), 139–148.",
+              "citation": "Black, P., & Wiliam, D. (1998). Inside the black box: Raising standards through classroom assessment. *Phi Delta Kappan, 80*(2), 139–144, 146–148.",
               "supports": {
-                "zh": "課堂評量證據用於調整教學的論述背景（書目層級引用，未讀全文核對）。",
-                "en": "Background on using classroom assessment evidence to adjust teaching (bibliography-level citation, full text not yet checked)."
+                "zh": "課堂評量證據用於調整教學的論述背景（公開版核對其定義，2027-01-01；未逐頁核對全文）。",
+                "en": "Background on using classroom assessment evidence to adjust teaching (definition checked in the public version, 2027-01-01; full text not checked page by page)."
               }
             }
           ],

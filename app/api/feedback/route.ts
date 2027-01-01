@@ -6,21 +6,12 @@ import { validateFeedback } from "@/lib/feedback/validate";
  * and the page says feedback cannot be sent right now. It never pretends to succeed.
  */
 
-// Basic in-memory rate limit: a handful of submissions per address per hour.
-// Serverless instances each keep their own count; this only slows down flooding.
-const WINDOW_MS = 60 * 60 * 1000;
-const MAX_PER_WINDOW = 5;
-const submissions = new Map<string, number[]>();
-
-function rateLimited(address: string, now: number): boolean {
-  const recent = (submissions.get(address) ?? []).filter((at) => now - at < WINDOW_MS);
-  if (recent.length >= MAX_PER_WINDOW) {
-    submissions.set(address, recent);
-    return true;
-  }
-  recent.push(now);
-  submissions.set(address, recent);
-  return false;
+// Rate limiting lives in the Worker (KV counters), so it holds across serverless instances.
+// We only pass a salted hash of the address; the Worker never sees the raw address.
+async function clientKey(address: string, secret: string): Promise<string> {
+  const data = new TextEncoder().encode(`${secret}:${address}`);
+  const digest = await crypto.subtle.digest("SHA-256", data);
+  return Array.from(new Uint8Array(digest), (b) => b.toString(16).padStart(2, "0")).join("");
 }
 
 export async function POST(request: Request) {
@@ -40,18 +31,26 @@ export async function POST(request: Request) {
     return Response.json({ error: "unavailable" }, { status: 503 });
   }
 
-  const address =
-    request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "unknown";
-  if (rateLimited(address, Date.now())) {
-    return Response.json({ error: "rate-limited" }, { status: 429 });
+  const secret = process.env.FEEDBACK_WORKER_SECRET;
+  if (!secret) {
+    return Response.json({ error: "unavailable" }, { status: 503 });
   }
+  const address = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim();
+  const headers: Record<string, string> = {
+    "content-type": "application/json",
+    "x-oew-feedback-secret": secret,
+  };
+  if (address) headers["x-oew-client"] = await clientKey(address, secret);
 
   try {
     const response = await fetch(workerUrl, {
       method: "POST",
-      headers: { "content-type": "application/json" },
+      headers,
       body: JSON.stringify({ ...result.value, receivedAt: new Date().toISOString() }),
     });
+    if (response.status === 429) {
+      return Response.json({ error: "rate-limited" }, { status: 429 });
+    }
     if (!response.ok) {
       return Response.json({ error: "unavailable" }, { status: 503 });
     }

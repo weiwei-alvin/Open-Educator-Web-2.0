@@ -85,6 +85,16 @@ export const practice: Translation<typeof source> = {
     again: "Start the next plan from what you want to change",
     experiment: "Look at the shared experiment",
   },
+  course: {
+    title: "Take your redesigned unit into the classroom",
+    intro: "This is the practice cycle for the unit you redesigned in this course: choose a day and really teach it, come back and report what students actually did, then write a three-sentence reflection. The whole cycle is saved in your portfolio.",
+    planTitle: "Your redesigned unit (final work)",
+    planBody: "Below is your final work, gathered automatically from what you wrote in each module. Take it into class; when you report back, compare what students actually did with what you expected.",
+    planOpen: "Back to M8 for the final assembly and pre/post contrast",
+    blockedWork: "First write your practice plan and final work in M8, so there is something of yours to try.",
+    blockedUnit: "First finish “{unit}”.",
+    afterAgain: "Revise from the evidence in M8, then try the next round",
+  },
   timeline: {
     title: "Timeline",
     intro: "In order of when you finished each thing, newest first. Unfinished drafts are not listed here.",

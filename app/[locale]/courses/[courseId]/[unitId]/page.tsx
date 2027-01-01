@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { AnalysisReport } from "@/components/course/AnalysisReport";
 import { CapstoneReport } from "@/components/course/CapstoneReport";
 import { DiagnosticReport } from "@/components/course/DiagnosticReport";
+import { PrePostReport } from "@/components/course/PrePostReport";
 import { UnitPlayer } from "@/components/course/UnitPlayer";
 import { BackToFlow } from "@/components/micro-course/BackToFlow";
 import { TrackLink } from "@/components/navigation/TrackLink";
@@ -60,7 +61,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function UnitPage({ params }: Props) {
   const { locale, courseId, data } = await load(params);
   if (!data) notFound();
-  const { unit, worksheet, unitIds, units, next, afterFinish, diagnosticUnit, analysisUnit } = data;
+  const { unit, worksheet, unitIds, units, next, afterFinish, diagnosticUnit, analysisUnit, prePost } = data;
   const { course: m, worksheet: worksheetMessages, microCourse, syllabus } =
     getMessages(locale);
   const backHref = data.hasSyllabus
@@ -99,6 +100,17 @@ export default async function UnitPage({ params }: Props) {
           courseId={courseId}
           unit={analysisUnit}
           messages={m.analysisReport}
+        />
+      );
+    }
+    if (panel === "prepost-contrast" && prePost) {
+      return (
+        <PrePostReport
+          key={panel}
+          courseId={courseId}
+          preUnit={prePost.preUnit}
+          postUnit={prePost.postUnit}
+          messages={m.prepost}
         />
       );
     }

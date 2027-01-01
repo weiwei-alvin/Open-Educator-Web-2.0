@@ -78,3 +78,20 @@ export function coursePart(courseId: string, segment: string) {
 }
 
 export const firstCoursePart = (segment: string) => coursePart(courses[0].id, segment);
+
+/**
+ * What a course's practice page needs (D-15). A worksheet course practices
+ * from its saved plan; a full course with a syllabus practices its own
+ * redesigned unit, so it needs every open module (for progress marks and
+ * the capstone pieces gathered from saved writing) and no worksheet.
+ */
+export function practicePart(courseId: string, segment: string) {
+  const sheet = coursePart(courseId, segment);
+  if (sheet) return { kind: "worksheet" as const, ...sheet };
+  const locale = isLocale(segment) ? segment : defaultLocale;
+  const course = getCourse(courseId, locale);
+  const units = course?.units.filter(({ status }) => status === "open") ?? [];
+  return course?.syllabus && units.length > 0
+    ? { kind: "course" as const, locale, courseId, title: course.title, units }
+    : undefined;
+}

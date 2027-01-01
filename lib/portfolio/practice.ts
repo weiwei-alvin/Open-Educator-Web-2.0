@@ -204,3 +204,79 @@ function readFields(data: unknown): PracticeFields {
     [...reportNames, ...reflectionNames].flatMap((name) => (typeof data[name] === "string" ? [[name, data[name]]] : [])),
   );
 }
+
+/**
+ * A whole course's own classroom practice (D-15), for a course whose plan is
+ * the teacher's redesigned unit rather than a worksheet: backward design
+ * takes its own unit into class, reports and reflects here, instead of
+ * sending the teacher to another course's practice page. The cycle, its
+ * fields and its guards are the same as a micro-course record's; only what
+ * counts as "ready" differs, and the caller works that out from saved
+ * progress (every open module finished, and the teacher's own redesigned
+ * work written) so stored data alone cannot skip ahead.
+ */
+export function coursePracticeReady(units: UnitMark[], ownWork: string): boolean {
+  return allFinished(units) && ownWork.trim() !== "";
+}
+
+export function coursePracticeState(practice: Practice | undefined, units: UnitMark[], ownWork: string): CourseState {
+  if (practice?.reflection.saved) return "reflected";
+  if (practice?.report.saved) return "reported";
+  if (practice) return "waiting";
+  if (coursePracticeReady(units, ownWork)) return "plan-done";
+  if (allFinished(units)) return "content-done";
+  return units.some(({ started, finished }) => started || finished) ? "learning" : "not-started";
+}
+
+/** Plan done -> waiting for the lesson. Unchanged unless ready and the date is real. */
+export function startCoursePractice(portfolio: Portfolio, courseId: string, ready: boolean, lessonOn: string, now = new Date()): Portfolio {
+  if (!ready || !isDay(lessonOn)) return portfolio;
+  const existing = portfolio.coursePractice[courseId];
+  const at = now.toISOString();
+  return {
+    ...portfolio,
+    coursePractice: {
+      ...portfolio.coursePractice,
+      [courseId]: existing
+        ? { ...existing, lesson_on: lessonOn }
+        : { started_at: at, lesson_on: lessonOn, report: emptyPart, reflection: emptyPart },
+    },
+  };
+}
+
+export function changeCoursePracticePart(portfolio: Portfolio, courseId: string, part: PartName, fields: PracticeFields): Portfolio {
+  const practice = portfolio.coursePractice[courseId];
+  if (!practice) return portfolio;
+  const { draft, saved } = practice[part];
+  return {
+    ...portfolio,
+    coursePractice: { ...portfolio.coursePractice, [courseId]: { ...practice, [part]: { draft: { ...draft, ...fields }, saved } } },
+  };
+}
+
+/** Hands in a part. Unchanged while not ready, incomplete, or a reflection before the report. */
+export function saveCoursePracticePart(portfolio: Portfolio, courseId: string, part: PartName, today: string, ready: boolean, now = new Date()): Portfolio {
+  const practice = portfolio.coursePractice[courseId];
+  if (!ready || !practice || partProblem(part, practice[part].draft, today)) return portfolio;
+  if (part === "reflection" && !practice.report.saved) return portfolio;
+  const at = now.toISOString();
+  const { draft } = practice[part];
+  return {
+    ...portfolio,
+    coursePractice: {
+      ...portfolio.coursePractice,
+      [courseId]: { ...practice, [part]: { draft, saved: { saved_at: at, fields: draft } } },
+    },
+  };
+}
+
+/** Stored course practice, shape-checked; readiness is re-derived from progress when used. */
+export function readCoursePractice(data: unknown): Record<string, Practice> {
+  if (!isObject(data)) return {};
+  return Object.fromEntries(
+    Object.entries(data).flatMap(([courseId, value]) => {
+      const practice = readPractice(value, true);
+      return practice ? [[courseId, practice]] : [];
+    }),
+  );
+}

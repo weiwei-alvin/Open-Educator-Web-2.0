@@ -32,6 +32,7 @@
 
 .notice {
   min-height: 1.5em;
+  margin-top: var(--space-3);
 }
 
 .thanks {

@@ -43,7 +43,7 @@ export const worksheet: Translation<typeof source> = {
       "topic-changed":
         "You changed the topic, but this box still has the example’s text. Rewrite it for your topic, or the plan will be about two different things.",
       "vague-outcome":
-        "You can’t see students “understand” or “know” something. Try saying what they will write, say or make.",
+        "You can’t see students “understand” or “know” something. Try saying what they will write, say, derive, argue or make.",
       "evidence-recognition":
         "The goal asks students to produce something, but the evidence only shows whether they can pick an answer. Picking the right one doesn’t mean they can use it.",
       "evidence-prompted":
@@ -53,7 +53,7 @@ export const worksheet: Translation<typeof source> = {
       "measure-no-number":
         "There is no number here, so it will be hard to tell later whether you got there. Write the share or number of students you hope to see.",
       "activities-recognition":
-        "The goal asks students to produce something, but the activities stop at choosing or filling in. Add one where students write or speak for themselves.",
+        "The goal asks students to produce something, but the activities stop at choosing or filling in. Add one where students write, speak, derive or argue for themselves.",
       "scaffold-missing":
         "You haven’t said when the prompts go away. If they are always there, you can’t tell what students can do alone.",
       "parallel-missing":
@@ -61,6 +61,29 @@ export const worksheet: Translation<typeof source> = {
       "parallel-same":
         "This is the same as your evidence task. A different topic shows whether students remember more than that one task.",
     },
+    reason: {
+      "topic-changed":
+        "Why this appeared: you changed the topic to “{words}”, but “{field}” still has the example’s text.",
+      "vague-outcome":
+        "Why this appeared: “{field}” says “{words}”, with no verb for what students will write, say, derive, argue or make.",
+      "evidence-recognition":
+        "Why this appeared: the goal says “{context}”, but the evidence only has “{words}” and no verb for students producing something themselves.",
+      "evidence-prompted": "Why this appeared: “{field}” mentions “{words}”.",
+      "measure-incomplete": "Why this appeared: “{field}” is still empty.",
+      "measure-no-number":
+        "Why this appeared: “{field}” says “{words}”, with no number or share in it.",
+      "activities-recognition":
+        "Why this appeared: the goal says “{context}”, but the activities only have “{words}” and no verb for students producing something themselves.",
+      "scaffold-missing":
+        "Why this appeared: the activities are written, but “{field}” is still empty.",
+      "parallel-missing": "Why this appeared: “{field}” is still empty.",
+      "parallel-same":
+        "Why this appeared: “{field}” has the same text as your evidence task: “{words}”.",
+    },
+    dismiss: "This reminder doesn’t apply",
+    dismissed:
+      "You have marked {n} reminder(s) as not applicable on this device, so the same trigger words will not show them again. The marks stay on this device, are never sent, and travel with your backup so these fixed rules can be calibrated later.",
+    restore: "Show all reminders again",
     go: "Go to “{field}”",
   },
   finish: {

@@ -989,16 +989,24 @@
      "id": "fix30-transfer-intro",
      "type": "text",
      "body": {
-      "zh": "模組後任務（另計時間，請記錄您實際花的分鐘數）：等值後測 B 卷約 12 分鐘；45 分鐘無提示遷移任務在後測之後進行。遷移任務規則：選一個您沒用逆向設計處理過的新單元，計時 45 分鐘，不使用 AI、不看範例與模板、不查本課程頁面，獨立寫出成果、證據與活動三者的對齊設計。寫完直接填在下方欄位，內容會進您的作品匣（期末作品「試教紀錄與修正報告」一併保存），不經 AI 處理。做不到完整沒關係，留下您真實的起點，之後對照規準再修。",
-      "en": "Post-module tasks (extra time; please record your actual minutes): post-test Form B takes about 12 minutes; the 45-minute unprompted transfer task follows it. Transfer rules: choose a new unit you have not designed backwards before, set a 45-minute timer, use no AI, no examples or templates, and do not consult course pages; independently write an aligned design of outcomes, evidence, and activities. Write it in the field below; it enters your portfolio (saved with the capstone trial-and-revision piece) and is not processed by AI. An incomplete attempt is fine; keep your real starting point and revise later against the rubric."
+      "zh": "模組後任務（另計時間，請記錄您實際花的分鐘數）：與 M0 平行設計的情境判斷後測約 12 分鐘（尚未經試測校準，不宣稱已等值）；45 分鐘無提示遷移任務在後測之後進行。遷移任務規則：選一個您沒用逆向設計處理過的新單元，計時 45 分鐘，不使用 AI、不看範例與模板、不查本課程頁面，獨立寫出成果、證據與活動三者的對齊設計。寫完直接填在下方欄位，內容會進您的作品匣（期末作品「試教紀錄與修正報告」一併保存），不經 AI 處理。做不到完整沒關係，留下您真實的起點，之後對照規準再修。",
+      "en": "Post-module tasks (extra time; please record your actual minutes): the scenario post-test, parallel by design to M0, takes about 12 minutes (not yet calibrated by piloting; equivalence is not claimed); the 45-minute unprompted transfer task follows it. Transfer rules: choose a new unit you have not designed backwards before, set a 45-minute timer, use no AI, no examples or templates, and do not consult course pages; independently write an aligned design of outcomes, evidence, and activities. Write it in the field below; it enters your portfolio (saved with the capstone trial-and-revision piece) and is not processed by AI. An incomplete attempt is fine; keep your real starting point and revise later against the rubric."
+     }
+    },
+    {
+     "id": "m8-posttest-intro",
+     "type": "text",
+     "body": {
+      "zh": "接下來是六題情境判斷後測，和您在 M0 做的六題一一對應：同一個判斷重點、換一個教學情境。請憑您現在的判斷作答，第一次選的答案會和 M0 的第一次判斷並排對照，讓您看見自己的判斷哪裡變了、哪裡還沒變。這裡不打總分，也不排名；題目是平行設計，尚未經試測校準，所以對照是給您自己看的線索，不是能力分數。",
+      "en": "Next are six scenario post-test items, paired one-to-one with the six you answered in M0: the same judgement focus in a different teaching situation. Answer with your judgement now; your first pick on each item will be shown beside your first M0 judgement, so you can see where your judgement has changed and where it has not. No total score and no ranking; the items are parallel by design and not yet calibrated by piloting, so the contrast is a clue for you, not an ability score."
      }
     },
     {
      "id": "m8-posttest-b-outcomes",
      "type": "choice",
      "prompt": {
-      "zh": "後測 B 卷 1（對照 M0 成果題）：哪一個學習成果的寫法最可驗證？",
-      "en": "Post-test Form B, item 1 (mirrors the M0 outcomes item): Which outcome is most checkable?"
+      "zh": "情境判斷後測 1/6：哪一個學習成果的寫法最可驗證？",
+      "en": "Scenario post-test 1/6: Which learning outcome is most verifiable?"
      },
      "options": [
       {
@@ -1008,8 +1016,8 @@
         "en": "Students appreciate the beauty of poetry."
        },
        "feedback": {
-        "zh": "再想一想：哪一項最直接對應題目要驗證的能力（B 卷「outcomes」題選項 A）",
-        "en": "Think again: which option most directly matches the ability being checked (Form B outcomes, option A)"
+        "zh": "欣賞之美看不見、量不到；哪一句寫的是學生能展現的行為？",
+        "en": "Appreciating beauty cannot be seen or checked; which statement describes behaviour students can show?"
        }
       },
       {
@@ -1019,8 +1027,8 @@
         "en": "Students can compare imagery in two poems and cite lines to support their judgement."
        },
        "feedback": {
-        "zh": "正是如此（B 卷「outcomes」題選項 B）",
-        "en": "Exactly (Form B outcomes, option B)"
+        "zh": "正是如此：主詞是學生、動作看得見，還要引用詩句支持判斷。",
+        "en": "Exactly: the subject is the student, the action is visible, and lines must be cited."
        }
       },
       {
@@ -1030,8 +1038,8 @@
         "en": "The teacher finishes teaching the poetry unit."
        },
        "feedback": {
-        "zh": "再想一想：哪一項最直接對應題目要驗證的能力（B 卷「outcomes」題選項 C）",
-        "en": "Think again: which option most directly matches the ability being checked (Form B outcomes, option C)"
+        "zh": "教師教完是進度，不是學生學會的證據。",
+        "en": "The teacher finishing is coverage, not evidence students learned."
        }
       },
       {
@@ -1041,15 +1049,15 @@
         "en": "Students become interested in poetry."
        },
        "feedback": {
-        "zh": "再想一想：哪一項最直接對應題目要驗證的能力（B 卷「outcomes」題選項 D）",
-        "en": "Think again: which option most directly matches the ability being checked (Form B outcomes, option D)"
+        "zh": "興趣是感受；哪一句能直接驗證學生做到什麼？",
+        "en": "Interest is a feeling; which statement directly verifies what students can do?"
        }
       }
      ],
      "answer": "b",
      "concept": {
-      "zh": "可驗證成果",
-      "en": "Checkable outcomes"
+      "zh": "學習成果設計",
+      "en": "Learning outcomes design"
      },
      "hint": {
       "zh": "看主詞是誰、動作看不看得見。",
@@ -1064,8 +1072,8 @@
      "id": "m8-posttest-b-understanding",
      "type": "choice",
      "prompt": {
-      "zh": "後測 B 卷 2（對照 M0 理解題）：學生背得出「了」的用法說明，也做對填空題。哪一項最能顯示他真正理解、能遷移？",
-      "en": "Post-test Form B, item 2 (mirrors the M0 understanding item): A student can recite the explanation of the particle le and answers fill-in items correctly. What best shows real understanding and transfer?"
+      "zh": "情境判斷後測 2/6：學生背得出「了」的用法說明，也做對填空題。哪一項最能顯示他真正理解、能遷移？",
+      "en": "Scenario post-test 2/6: A student can recite the explanation of the particle le and answers fill-in items correctly. What best shows real understanding and transfer?"
      },
      "options": [
       {
@@ -1075,8 +1083,8 @@
         "en": "Reciting the explanation faster."
        },
        "feedback": {
-        "zh": "再想一想：哪一項最直接對應題目要驗證的能力（B 卷「understanding」題選項 A）",
-        "en": "Think again: which option most directly matches the ability being checked (Form B understanding, option A)"
+        "zh": "背得更快，能顯示他在新情境自己運用嗎？",
+        "en": "Would reciting faster show he can use it on his own in a new situation?"
        }
       },
       {
@@ -1086,8 +1094,8 @@
         "en": "Choosing le unprompted in free conversation to talk about completed events."
        },
        "feedback": {
-        "zh": "正是如此（B 卷「understanding」題選項 B）",
-        "en": "Exactly (Form B understanding, option B)"
+        "zh": "正是如此：沒有提示、換了情境還能自己選擇使用，才顯示理解能遷移。",
+        "en": "Exactly: choosing it unprompted in a new situation shows transferable understanding."
        }
       },
       {
@@ -1097,8 +1105,8 @@
         "en": "Reading example sentences aloud after the teacher."
        },
        "feedback": {
-        "zh": "再想一想：哪一項最直接對應題目要驗證的能力（B 卷「understanding」題選項 C）",
-        "en": "Think again: which option most directly matches the ability being checked (Form B understanding, option C)"
+        "zh": "跟著念例句是模仿發音；哪一項能顯示他不用提示也會自己用「了」？",
+        "en": "Reading example sentences aloud imitates pronunciation; which option shows he can use le on his own without prompts?"
        }
       },
       {
@@ -1108,8 +1116,8 @@
         "en": "Scoring full marks on a fill-in quiz."
        },
        "feedback": {
-        "zh": "再想一想：哪一項最直接對應題目要驗證的能力（B 卷「understanding」題選項 D）",
-        "en": "Think again: which option most directly matches the ability being checked (Form B understanding, option D)"
+        "zh": "填空滿分顯示記得說明；哪一項更能顯示理解與遷移？",
+        "en": "A perfect fill-in score shows he remembers the explanation; which option better shows understanding and transfer?"
        }
       }
      ],
@@ -1131,8 +1139,8 @@
      "id": "m8-posttest-b-assessment",
      "type": "choice",
      "prompt": {
-      "zh": "後測 B 卷 3（對照 M0 評量題）：一位科學教師希望學生能夠分析實驗結果並提出解釋。以下哪一種評量最能直接驗證這項能力？",
-      "en": "Post-test Form B, item 3 (mirrors the M0 assessment item): A science teacher wants students to analyse experiment results and propose explanations. Which assessment checks this most directly?"
+      "zh": "情境判斷後測 3/6：一位科學教師希望學生能夠分析實驗結果並提出解釋。以下哪一種評量最能直接驗證這項能力？",
+      "en": "Scenario post-test 3/6: A science teacher wants students to analyse experiment results and propose explanations. Which assessment most directly verifies that ability?"
      },
      "options": [
       {
@@ -1142,8 +1150,8 @@
         "en": "Reciting the experiment steps from memory."
        },
        "feedback": {
-        "zh": "再想一想：哪一項最直接對應題目要驗證的能力（B 卷「assessment」題選項 A）",
-        "en": "Think again: which option most directly matches the ability being checked (Form B assessment, option A)"
+        "zh": "默寫步驟測的是記憶；題目要驗證的是分析結果並提出解釋。",
+        "en": "Reciting steps tests recall; the goal is analysing results and proposing explanations."
        }
       },
       {
@@ -1153,8 +1161,8 @@
         "en": "Listing the equipment used."
        },
        "feedback": {
-        "zh": "再想一想：哪一項最直接對應題目要驗證的能力（B 卷「assessment」題選項 B）",
-        "en": "Think again: which option most directly matches the ability being checked (Form B assessment, option B)"
+        "zh": "列出器材是回憶資訊；哪一項要求學生分析數據、提出解釋？",
+        "en": "Listing equipment is recalling information; which option asks students to analyse data and explain?"
        }
       },
       {
@@ -1164,8 +1172,8 @@
         "en": "Comparing two data sets, proposing an explanation, and pointing to evidence."
        },
        "feedback": {
-        "zh": "正是如此（B 卷「assessment」題選項 C）",
-        "en": "Exactly (Form B assessment, option C)"
+        "zh": "正是如此：評量直接讓學生比較數據、提出解釋並指出證據。",
+        "en": "Exactly: the assessment makes students compare data, explain, and point to evidence."
        }
       },
       {
@@ -1175,15 +1183,15 @@
         "en": "Completing the experiment record sheet."
        },
        "feedback": {
-        "zh": "再想一想：哪一項最直接對應題目要驗證的能力（B 卷「assessment」題選項 D）",
-        "en": "Think again: which option most directly matches the ability being checked (Form B assessment, option D)"
+        "zh": "完成紀錄表是整理程序；它能直接顯示分析與解釋的判斷嗎？",
+        "en": "Completing a record sheet organises procedure; can it directly show analytical judgement?"
        }
       }
      ],
      "answer": "c",
      "concept": {
-      "zh": "評量對應成果",
-      "en": "Assessment matching outcomes"
+      "zh": "評量設計",
+      "en": "Assessment design"
      },
      "hint": {
       "zh": "評量要求的動作，要和成果的動作一致。",
@@ -1198,8 +1206,8 @@
      "id": "m8-posttest-b-learning",
      "type": "choice",
      "prompt": {
-      "zh": "後測 B 卷 4（對照 M0 學習安排題）：最終任務是獨立向訪客介紹校園。哪一種安排最能幫助學生走到獨立？",
-      "en": "Post-test Form B, item 4 (mirrors the M0 learning-sequence item): The final task is independently introducing the campus to a visitor. Which sequence best leads to independence?"
+      "zh": "情境判斷後測 4/6：最終任務是獨立向訪客介紹校園。哪一種安排最能幫助學生走到獨立？",
+      "en": "Scenario post-test 4/6: The final task is independently introducing the campus to a visitor. Which arrangement best helps students reach independence?"
      },
      "options": [
       {
@@ -1209,8 +1217,8 @@
         "en": "Teach all sentence rules first, then introduce directly."
        },
        "feedback": {
-        "zh": "再想一想：哪一項最直接對應題目要驗證的能力（B 卷「learning」題選項 A）",
-        "en": "Think again: which option most directly matches the ability being checked (Form B learning, option A)"
+        "zh": "先講完規則再直接介紹，中間少了什麼逐步放手的安排？",
+        "en": "Teaching all the rules first, then introducing at once: what gradual release is missing?"
        }
       },
       {
@@ -1220,8 +1228,8 @@
         "en": "Start with models and frames, fade prompts gradually, then introduce independently."
        },
        "feedback": {
-        "zh": "正是如此（B 卷「learning」題選項 B）",
-        "en": "Exactly (Form B learning, option B)"
+        "zh": "正是如此：鷹架逐步撤除，學生才走向獨立介紹。",
+        "en": "Exactly: scaffolding that gradually fades is what moves students toward independence."
        }
       },
       {
@@ -1231,8 +1239,8 @@
         "en": "Provide a full script to read throughout."
        },
        "feedback": {
-        "zh": "再想一想：哪一項最直接對應題目要驗證的能力（B 卷「learning」題選項 C）",
-        "en": "Think again: which option most directly matches the ability being checked (Form B learning, option C)"
+        "zh": "全程照念講稿能走到獨立介紹嗎？想想提示該如何逐步撤除。",
+        "en": "Can reading a script the whole way lead to independent introduction? Think about how prompts should fade."
        }
       },
       {
@@ -1242,15 +1250,15 @@
         "en": "Confirm progress with a quiz every lesson."
        },
        "feedback": {
-        "zh": "再想一想：哪一項最直接對應題目要驗證的能力（B 卷「learning」題選項 D）",
-        "en": "Think again: which option most directly matches the ability being checked (Form B learning, option D)"
+        "zh": "小考確認進度，不等於練習獨立介紹；哪種安排有鷹架也有撤除？",
+        "en": "Quizzes check progress; they are not practice in introducing independently. Which arrangement scaffolds and then fades?"
        }
       }
      ],
      "answer": "b",
      "concept": {
-      "zh": "鷹架撤除",
-      "en": "Fading scaffolds"
+      "zh": "學習歷程設計",
+      "en": "Learning process design"
      },
      "hint": {
       "zh": "提示要怎麼變化，學生才走得到獨立？",
@@ -1265,8 +1273,8 @@
      "id": "m8-posttest-b-alignment",
      "type": "choice",
      "prompt": {
-      "zh": "後測 B 卷 5（對照 M0 對齊題）：學習目標是學生能向訪客介紹校園。哪一項活動與目標最不對齊？",
-      "en": "Post-test Form B, item 5 (mirrors the M0 alignment item): The goal is introducing the campus to a visitor. Which activity is least aligned?"
+      "zh": "情境判斷後測 5/6：學習目標是學生能向訪客介紹校園。哪一項活動與目標最不對齊？",
+      "en": "Scenario post-test 5/6: The learning goal is that students can introduce the campus to a visitor. Which activity aligns least with the goal?"
      },
      "options": [
       {
@@ -1276,8 +1284,8 @@
         "en": "Pairs take turns as visitor and guide."
        },
        "feedback": {
-        "zh": "再想一想：哪一項最直接對應題目要驗證的能力（B 卷「alignment」題選項 A）",
-        "en": "Think again: which option most directly matches the ability being checked (Form B alignment, option A)"
+        "zh": "輪流當訪客與導覽員正對準介紹目標；哪一項離這個目標最遠？",
+        "en": "Taking turns as visitor and guide fits the introduction goal; which option is furthest from it?"
        }
       },
       {
@@ -1287,8 +1295,8 @@
         "en": "Memorising and dictating English names of campus buildings."
        },
        "feedback": {
-        "zh": "正是如此（B 卷「alignment」題選項 B）",
-        "en": "Exactly (Form B alignment, option B)"
+        "zh": "正是如此：默寫建築名稱練的是記憶，與向訪客介紹的目標距離最遠。",
+        "en": "Exactly: dictating building names practises memory, furthest from introducing to a visitor."
        }
       },
       {
@@ -1298,8 +1306,8 @@
         "en": "Writing an introduction and giving peer feedback."
        },
        "feedback": {
-        "zh": "再想一想：哪一項最直接對應題目要驗證的能力（B 卷「alignment」題選項 C）",
-        "en": "Think again: which option most directly matches the ability being checked (Form B alignment, option C)"
+        "zh": "寫介紹詞並互相回饋，正對準介紹目標；再找最不對齊的一項。",
+        "en": "Writing an introduction and giving feedback fits the goal; look for the least aligned option."
        }
       },
       {
@@ -1309,15 +1317,15 @@
         "en": "Actually guiding a classmate along the route."
        },
        "feedback": {
-        "zh": "再想一想：哪一項最直接對應題目要驗證的能力（B 卷「alignment」題選項 D）",
-        "en": "Think again: which option most directly matches the ability being checked (Form B alignment, option D)"
+        "zh": "實際帶同學走一遍也在練習介紹；哪一項與目標最不對齊？",
+        "en": "Actually guiding a classmate also practises introducing; which option aligns least with the goal?"
        }
       }
      ],
      "answer": "b",
      "concept": {
-      "zh": "對齊審查",
-      "en": "Alignment review"
+      "zh": "教學對齊",
+      "en": "Teaching alignment"
      },
      "hint": {
       "zh": "哪一項活動練的動作，和目標要求的動作差最遠？",
@@ -1332,8 +1340,8 @@
      "id": "m8-posttest-b-evaluation",
      "type": "choice",
      "prompt": {
-      "zh": "後測 B 卷 6（對照 M0 修正題）：試教後學生介紹時頻頻卡住。下一步最有根據的做法是什麼？",
-      "en": "Post-test Form B, item 6 (mirrors the M0 revision item): After trial teaching, students keep stalling during introductions. What is the most evidence-based next step?"
+      "zh": "情境判斷後測 6/6：試教後學生介紹時頻頻卡住。下一步最有根據的做法是什麼？",
+      "en": "Scenario post-test 6/6: After trial teaching, students keep stalling during introductions. What is the best-grounded next step?"
      },
      "options": [
       {
@@ -1343,8 +1351,8 @@
         "en": "Repeat the same explanation more slowly."
        },
        "feedback": {
-        "zh": "再想一想：哪一項最直接對應題目要驗證的能力（B 卷「evaluation」題選項 A）",
-        "en": "Think again: which option most directly matches the ability being checked (Form B evaluation, option A)"
+        "zh": "再講慢一點之前，先弄清楚學生介紹時卡在哪一步了嗎？",
+        "en": "Before explaining again more slowly, do we know at which step their introductions stall?"
        }
       },
       {
@@ -1354,8 +1362,8 @@
         "en": "Analyse where they stall and their work to find whether it is vocabulary, sentence patterns, or organisation, then decide the revision."
        },
        "feedback": {
-        "zh": "正是如此（B 卷「evaluation」題選項 B）",
-        "en": "Exactly (Form B evaluation, option B)"
+        "zh": "正是如此：先從卡住的位置與作品找出困難來源，修正才有根據。",
+        "en": "Exactly: find the source of difficulty in where they stall and in their work first, so the fix has a basis."
        }
       },
       {
@@ -1365,8 +1373,8 @@
         "en": "Add more dictation practice."
        },
        "feedback": {
-        "zh": "再想一想：哪一項最直接對應題目要驗證的能力（B 卷「evaluation」題選項 C）",
-        "en": "Think again: which option most directly matches the ability being checked (Form B evaluation, option C)"
+        "zh": "增加默寫量，能對準介紹卡住的原因嗎？先看證據。",
+        "en": "Would more dictation address why introductions stall? Look at the evidence first."
        }
       },
       {
@@ -1376,15 +1384,15 @@
         "en": "Remind students to review at home."
        },
        "feedback": {
-        "zh": "再想一想：哪一項最直接對應題目要驗證的能力（B 卷「evaluation」題選項 D）",
-        "en": "Think again: which option most directly matches the ability being checked (Form B evaluation, option D)"
+        "zh": "提醒複習是猜測原因；哪一步先找出卡住的位置？",
+        "en": "Telling students to review guesses at the cause; which step first finds where they stall?"
        }
       }
      ],
      "answer": "b",
      "concept": {
-      "zh": "依證據修正",
-      "en": "Evidence-based revision"
+      "zh": "教學評估與修正",
+      "en": "Evaluation and revision"
      },
      "hint": {
       "zh": "先弄清楚卡在哪裡，再決定改什麼。",
@@ -1534,6 +1542,14 @@
        ]
       }
      ]
+    },
+    {
+     "id": "m8-posttest-outro",
+     "type": "text",
+     "body": {
+      "zh": "六題都答完後，完成這個模組，頁面下方就會出現您 M0 與 M8 的逐題對照。看完對照，請把您改造好的單元真的帶進教室：到本課程的實踐頁選一天試教，上完課回來回報學生實際的反應，再寫三句話反思，整段歷程會存進您的成長檔案。",
+      "en": "When you have answered all six and finished this module, your item-by-item M0 and M8 contrast appears below. After reading it, take your redesigned unit into a real classroom: choose a day on this course’s practice page, teach it, come back and report what students actually did, then write a three-sentence reflection. The whole cycle is saved in your portfolio."
+     }
     },
     {
      "id": "m8-transfer-task",

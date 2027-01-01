@@ -9,6 +9,7 @@
 import { getPublicTracks, type TrackDef } from "../academy/registry.ts";
 import { analysisSource } from "./analysis-report.ts";
 import { diagnosticSource } from "./diagnostic.ts";
+import { postItemId, preItemId, prePostConstructs, prePostSource } from "./prepost.ts";
 import { localize } from "./localize.ts";
 import { worksheetOf, type Course, type Syllabus, type Unit } from "./types.ts";
 
@@ -82,6 +83,20 @@ export const courseParams = (catalog: Course[]) =>
 /** Static params for the syllabus page; only courses declaring one get it. */
 export const syllabusParams = (catalog: Course[]) =>
   catalog.filter((course) => course.syllabus).map(({ id }) => ({ courseId: id }));
+
+/**
+ * Which courses get a practice page (D-15): a worksheet course practices
+ * from its saved plan, a full course with a syllabus practices its own
+ * redesigned unit. Anything else has nothing to take into the classroom yet.
+ */
+export const hasPractice = (course: Course) => {
+  const open = openUnits(course);
+  return open.length > 0 && (open.some((unit) => worksheetOf(unit)) || Boolean(course.syllabus));
+};
+
+/** Static params for the practice page. */
+export const practiceParams = (catalog: Course[]) =>
+  catalog.filter(hasPractice).map(({ id }) => ({ courseId: id }));
 
 /** Static params for the unit page; only open units get a page. */
 export const unitParams = (catalog: Course[]) =>
@@ -159,6 +174,13 @@ export function unitPageData(course: Course, unitId: string, locale: "zh" | "en"
         ? diagnosticSource(localize<Unit<string>>(open[0], locale))
         : undefined,
     analysisUnit: afterFinish.includes("analysis") ? analysisSource(full) : undefined,
+    /** Slim M0/M8 pair for the pre/post contrast; this unit is the post side (D-15). */
+    prePost: afterFinish.includes("prepost-contrast")
+      ? {
+          preUnit: prePostSource(localize<Unit<string>>(open[0], locale), prePostConstructs.map(preItemId)),
+          postUnit: prePostSource(full, prePostConstructs.map(postItemId)),
+        }
+      : undefined,
   };
 }
 

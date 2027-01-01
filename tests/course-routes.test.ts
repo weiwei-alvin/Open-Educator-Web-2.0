@@ -186,7 +186,9 @@ test("the flagship syllabus lives in its course file, joined to M0-M8", () => {
   assert.deepEqual(byId.m8, [
     "diagnostic-echo",
     "capstone",
-    { practiceCourseId: "teaching-present-perfect" },
+    "prepost-contrast",
+    // D-15: the flagship practices its own redesigned unit, not the taster.
+    { practiceCourseId: "backward-design" },
   ]);
   const m8 = unitPageData(flagship, "m8", "zh");
   assert.ok(m8?.diagnosticUnit, "echo reads the first unit");

@@ -29,6 +29,8 @@ export const common: Translation<typeof source> = {
     restore: "Restore backup",
     note: "The backup file holds all your records in this browser and is saved only to your device. Nothing is sent.",
     bad: "That file is not a backup of this site; nothing was restored.",
+    tooLarge: "That file is too large to be a backup of this site; nothing was restored. Please check you picked the backup file you exported earlier.",
+    badRecord: "Some records in that backup are damaged or in the wrong format, so to protect your existing data nothing was restored.",
     conflict: "Restoring will overwrite {n} of your existing records. Restore anyway? Cancelling leaves your records untouched.",
     restored: "Backup restored.",
     cancelled: "Restore cancelled; your records were not touched.",

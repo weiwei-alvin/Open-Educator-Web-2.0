@@ -76,6 +76,20 @@ export function timeline(portfolio: Portfolio, { practice: m, experiment, untitl
     ];
   });
 
+  // A whole course's own practice cycle (D-15), named by its course title.
+  const coursePractice = Object.entries(portfolio.coursePractice).flatMap(([courseId, practice]): TimelineItem[] => {
+    const about = m.course.title;
+    const item = (key: string, at: string | undefined, layer: Layer, title: string, facts: ReportFact[] = []): TimelineItem[] =>
+      at ? [{ key: `${courseId}-${key}`, at, layer, title, about, facts }] : [];
+    const report = practice.report.saved;
+    const reflection = practice.reflection.saved;
+    return [
+      ...item("practice", practice.started_at, "did", t.practice, [{ name: m.schedule.day, text: day(practice.lesson_on) }]),
+      ...item("report", report?.saved_at, "happened", t.report, report ? practiceFacts(report.fields, m, day) : []),
+      ...item("reflection", reflection?.saved_at, "thought", t.reflection, reflection ? reflectionFacts(reflection.fields, m) : []),
+    ];
+  });
+
   // Within one moment, the later step goes first, like the rest of the list.
-  return [...courses, ...experiments].reverse().sort((a, b) => Date.parse(b.at) - Date.parse(a.at));
+  return [...courses, ...experiments, ...coursePractice].reverse().sort((a, b) => Date.parse(b.at) - Date.parse(a.at));
 }

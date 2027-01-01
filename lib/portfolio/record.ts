@@ -3,7 +3,7 @@
  * Plain functions over plain data: nothing here touches storage or the network.
  */
 
-import { noteContentDone, readContentDone, readPractice, type ContentDone, type Practice, type UnitMark } from "./practice.ts";
+import { noteContentDone, readContentDone, readCoursePractice, readPractice, type ContentDone, type Practice, type UnitMark } from "./practice.ts";
 import { readExperiments, type ExperimentRecord } from "./experiment.ts";
 import { isDate, isObject, text } from "./read.ts";
 
@@ -108,9 +108,11 @@ export type Portfolio = {
   records: MicroCourseRecord[];
   /** Shared experiments the teacher joined, oldest first. Data saved before ticket 08 has none. */
   experiments: ExperimentRecord[];
+  /** A whole course's classroom practice by course id (D-15). Data saved before D-15 has none. */
+  coursePractice: Record<string, Practice>;
 };
 
-export const emptyPortfolio: Portfolio = { schema: SCHEMA, local_id: "", current: null, records: [], experiments: [] };
+export const emptyPortfolio: Portfolio = { schema: SCHEMA, local_id: "", current: null, records: [], experiments: [], coursePractice: {} };
 export const defaultSheet: Sheet = { example: "present-perfect", prefill: {}, answers: {} };
 export const defaultMicroCourse = "teaching-present-perfect/unit-1";
 
@@ -276,6 +278,7 @@ export function parsePortfolio(raw: string | null): Portfolio {
     current: records.some(({ id }) => id === data.current) ? (data.current as string) : null,
     records,
     experiments: readExperiments(data.experiments),
+    coursePractice: readCoursePractice(data.coursePractice),
   };
 }
 

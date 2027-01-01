@@ -91,7 +91,7 @@ export const learning: Translation<typeof source> = {
     written: "{n} pieces of writing",
     syllabus: "See the course overview",
     practice: "Trial-teaching report",
-    practiceNote: "After you try the redesigned unit in your classroom, write the result on the trial-teaching report page. That page needs a finished lesson plan first.",
+    practiceNote: "Take your redesigned unit into the classroom: choose a day, teach it, report what students actually did, then reflect.",
   },
   dimensions: {
     title: "Five kinds of progress",

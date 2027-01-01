@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { checkState, type Progress } from "@/lib/course/progress";
 import type { CheckBlock } from "@/lib/course/types";
 import type { Messages } from "@/lib/i18n";
@@ -27,6 +27,16 @@ export function Check({ block, progress, messages: m, onTry, onReveal }: Props) 
   const last = block.options.find(({ id }) => id === tries.at(-1));
   const answer = block.options.find(({ id }) => id === block.answer);
   const shown = solved ? block.answer : (picked ?? tries.at(-1));
+  const feedbackRef = useRef<HTMLDivElement>(null);
+  const wasOver = useRef(over);
+
+  // Solving or revealing unmounts the button that had focus; move focus to
+  // the explanation instead of dropping it on <body>. Only on the
+  // transition, so returning to an already-finished check steals nothing.
+  useEffect(() => {
+    if (over && !wasOver.current) feedbackRef.current?.focus();
+    wasOver.current = over;
+  }, [over]);
 
   function submit() {
     if (!picked || tries.includes(picked)) {
@@ -74,7 +84,15 @@ export function Check({ block, progress, messages: m, onTry, onReveal }: Props) 
           )}
         </div>
       )}
-      <div role="status" className={styles.feedback}>
+      {/* Always in the DOM so hint/explanation changes are announced (D-22). */}
+      <div
+        ref={feedbackRef}
+        tabIndex={-1}
+        role="status"
+        aria-live="polite"
+        aria-atomic="true"
+        className={styles.feedback}
+      >
         {asked && <p>{tries.includes(picked ?? "") ? m.pickAnother : m.pickFirst}</p>}
         {!asked && last && !over && (
           <>

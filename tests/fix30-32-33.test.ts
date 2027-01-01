@@ -90,10 +90,22 @@ test("FIX-32: no undefined T1/U1 codes on course pages; APA 7 citations unified"
   assert.ok(wiggins.length >= 4 && wiggins.every((c) => c === wiggins[0]));
 });
 
-test("FIX-32: method-card page check is honestly pending; two classes distinguished; case data unchanged", () => {
+test("FIX-32/D-13: method cards checked at public-source level only; two classes distinguished; case data unchanged", () => {
   const table = readFileSync("docs/backward-design/method-card-page-check.md", "utf8");
-  assert.match(table, /全部待核/);
-  assert.match(table, /不得宣稱已核/);
+  // All 9 method cards recorded; honesty boundary kept (no full-text claim).
+  for (const card of ["三格對齊檢查", "從終點往回設計", "可驗證成果四要素", "去提示三問",
+    "主張—證據—替代解釋三欄檢查", "真實任務四判準檢查", "思考外顯示範與鷹架撤除",
+    "沿核心能力追三格對齊", "試教與修正循環"]) {
+    assert.ok(table.includes(card), card);
+  }
+  assert.match(table, /不得宣稱已核全文/);
+  assert.match(table, /頁碼未核/);
+  // D-13 corrections: discontinuous pages and Perkins & Salomon publication year.
+  const text0 = allText(bd);
+  assert.ok(text0.includes("139–144, 146–148"));
+  assert.ok(!text0.includes("80*(2), 139–148"));
+  assert.ok(text0.includes("Salomon, G. (1994)"));
+  assert.ok(text0.includes("6452–6457"));
   const m0 = bd.units.find((u: Unit) => u.id === "m0");
   const opening = blocksOf(m0).find((b) => b.id === "m0-opening-case");
   assert.match(opening.dataNote?.zh ?? "", /案例甲/);
