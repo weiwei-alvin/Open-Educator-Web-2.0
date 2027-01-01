@@ -1,5 +1,11 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
+最後更新：2027-01-01（小卡：D-19 Supabase 帳號＋跨裝置同步，分支 `d19-supabase-sync`，本機 commit 未推送）
+## 2027-01-01 小卡：D-19 Supabase 同步（使用者裁示 Supabase，零成本免費層）
+
+- **做了什麼**：帳號頁 `/[locale]/account`（主選單「帳號」）＋ Email magic link／Google 登入＋手動與登入後自動同步；`lib/sync/` 三件（engine 純合併邏輯、client 免 SDK 走 Auth/PostgREST REST、run 編排）；`supabase/schema.sql` 一張 `sync_records` 鏡像本機 key-value 紀錄、RLS 預設拒絕只開放本人讀寫；本機寫入自動蓋時間戳，衝突較新者贏、平手雲端為準，刪除不同步防誤刪；session 與同步戳不離裝置、不進備份檔；未設定環境變數時帳號頁誠實顯示同步尚未開放，全站維持 local-first，登入是選擇非門票。中英同步、中文「您」。
+- **驗證（本機）**：`npm test` 272/272（含新 `tests/sync-supabase.test.ts` 6 項：未設定不啟用、session 不同步不進備份、首次上傳／下載、衝突規則、假 Supabase 全流程含第二次同步 no-op）、`npm run lint` 0 errors（5 既有 warnings）、`tsc --noEmit` 0 errors（worktree 缺 build 型別，以主 repo routes 型別補 account 後驗）。`npm run build` 受 worktree node_modules symlink 限制未跑，合併後主 repo 重跑。
+- **未驗證／下一步**：Supabase 專案尚未建立（需戴良維照 `docs/supabase-setup.md` 建免費專案、跑 schema、設 redirect URL 與 Vercel 環境變數）；RLS 他人讀不到、換裝置一致、真登入流程待專案建好後實測；Google provider 未開時按鈕會失敗，需開或移除二選一。推送待核准。
 最後更新：2027-01-01（Claude：SEO、legacy 封存、實機檢查紀錄，分支 `claude/project-thread-pe67lz`，已推送，草稿 PR 5）
 ## 2027-01-01 Claude：sitemap 與分享預覽＋legacy 封存把關＋檢查紀錄（分支 `claude/project-thread-pe67lz`，基於 `origin/main` `ca764dd`）
 

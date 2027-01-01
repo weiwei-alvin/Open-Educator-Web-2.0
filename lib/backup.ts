@@ -28,7 +28,10 @@ export type SiteBackup = {
 /** Largest backup file accepted, in bytes. Real backups are far smaller. */
 export const MAX_BACKUP_BYTES = 5 * 1024 * 1024;
 
-const isRecordKey = (key: string) => key.startsWith("oew:");
+// D-19: the sign-in session and sync stamps are device-local secrets /
+// bookkeeping; they never enter a backup file a teacher might share.
+const isRecordKey = (key: string) =>
+  key.startsWith("oew:") && key !== "oew:auth-session:v1" && key !== "oew:sync-meta:v1";
 
 export function makeSiteBackup(
   records: Record<string, string>,
