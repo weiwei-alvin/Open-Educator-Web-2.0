@@ -152,6 +152,38 @@
           ]
         },
         {
+          "id": "m4-s45-main",
+          "type": "flip-card",
+          "title": {
+            "zh": "主元件：先判斷，再翻面對照",
+            "en": "Main widget: judge first, then flip to compare"
+          },
+          "cards": [
+            {
+              "id": "c1",
+              "front": {
+                "zh": "回報：選擇題與訪談合成一個成績，選答佳遮蔽應用困難。",
+                "en": "Reporting: Multiple choice and interview merge into one mark; strong selection hides weak application."
+              },
+              "back": {
+                "zh": "分開回報：辨識穩定、產出待練，下一步只補追問產出。",
+                "en": "Report separately: recognition is stable, production needs work, so the next step targets follow-up production only."
+              }
+            },
+            {
+              "id": "c2",
+              "front": {
+                "zh": "選項設計：選項文法對錯分明，答錯只知道錯了，不知道迷思在哪。",
+                "en": "Option design: Options differ in obvious correctness; a wrong answer reveals nothing about the misconception."
+              },
+              "back": {
+                "zh": "兩選項文法都成立，差別在時間視角，答錯能定位迷思。",
+                "en": "Both options are grammatical and differ in time perspective, so errors locate the misconception."
+              }
+            }
+          ]
+        },
+        {
           "hint": {
             "en": "Please complete your answer first, then read the reference analysis below.",
             "zh": "請先完成作答，再往下看參考解析。"
@@ -404,6 +436,46 @@
           ]
         },
         {
+          "id": "m4-s46-main",
+          "type": "editable-worksheet",
+          "title": {
+            "zh": "主元件：可修改作業單——目標與評量配對",
+            "en": "Main widget: editable worksheet — mapping goals to assessment"
+          },
+          "fields": [
+            {
+              "id": "f1",
+              "label": {
+                "zh": "配對",
+                "en": "Matching"
+              },
+              "original": {
+                "zh": "成果要求溝通運用，評量全是選擇題，只因主題相同就宣稱對齊。",
+                "en": "The outcome requires communicative use and every assessment is multiple choice, yet alignment is claimed because the topic matches."
+              },
+              "hint": {
+                "zh": "辨識成果配選句取證，遷移目標配無句框對話，深度逐列相符。",
+                "en": "The recognition outcome is evidenced by sentence choice and the transfer goal by unframed dialogue, depth matching row by row."
+              }
+            },
+            {
+              "id": "f2",
+              "label": {
+                "zh": "盲區",
+                "en": "Blind spot"
+              },
+              "original": {
+                "zh": "詞形測了十次，獨立提問一次都沒有，表格看起來卻很滿。",
+                "en": "Word forms are tested ten times and independent questioning never, yet the table looks full."
+              },
+              "hint": {
+                "zh": "逐成果編號對照，圈出無人檢核的成果與無目標的評量。",
+                "en": "Number the outcomes, match each one, and circle unchecked outcomes and aimless assessments."
+              }
+            }
+          ]
+        },
+        {
           "hint": {
             "en": "Please complete your answer first, then read the reference analysis below.",
             "zh": "請先完成作答，再往下看參考解析。"
@@ -640,6 +712,46 @@
                   }
                 }
               ]
+            }
+          ]
+        },
+        {
+          "id": "m4-s47-main",
+          "type": "timeline",
+          "title": {
+            "zh": "主元件：評量藍圖時間軸",
+            "en": "Main widget: assessment blueprint timeline"
+          },
+          "items": [
+            {
+              "id": "t1",
+              "label": {
+                "zh": "內容",
+                "en": "Content"
+              },
+              "title": {
+                "zh": "真正往前一步",
+                "en": "A real step further"
+              },
+              "body": {
+                "zh": "「每週小考、期末考占全部。」時點很多，證據只有一種形式。\n\n逐成果安排診斷、形成、總結證據，寫清未達標行動與再取證時點。",
+                "en": "“Weekly quizzes; the final counts for everything.” Many time points, one evidence form.\n\nDiagnostic, formative, and summative evidence per outcome, with shortfall actions and re-gathering times stated."
+              }
+            },
+            {
+              "id": "t2",
+              "label": {
+                "zh": "衝突處理",
+                "en": "Conflicting evidence"
+              },
+              "title": {
+                "zh": "真正往前一步",
+                "en": "A real step further"
+              },
+              "body": {
+                "zh": "辨識全對但無法追問，平均成「大致達標」就結案。\n\n分開判讀：先練聽懂與追問，換新題複測，保留兩次紀錄。",
+                "en": "Perfect recognition but no follow-up is averaged into “roughly met” and closed.\n\nJudge separately: practice listening and follow-ups first, retest with new items, keep both records."
+              }
             }
           ]
         },

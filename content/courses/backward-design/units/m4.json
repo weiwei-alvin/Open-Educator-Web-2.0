@@ -317,6 +317,46 @@
           ]
         },
         {
+          "id": "m4-s41-main",
+          "type": "version-task",
+          "title": {
+            "zh": "主元件：主張版本切換——證據支持到哪裡",
+            "en": "Main widget: claim versions — how far the evidence reaches"
+          },
+          "versions": [
+            {
+              "id": "v1",
+              "label": {
+                "zh": "主張",
+                "en": "Claim"
+              },
+              "body": {
+                "zh": "「選擇題幾乎全對，所以學生會用現在完成式溝通。」主張遠大於證據。",
+                "en": "“Almost all multiple-choice answers are correct, so students can communicate with the present perfect.” The claim far exceeds the evidence."
+              },
+              "judgment": {
+                "zh": "「選擇題幾乎全對，支持學生能在這組選項中辨識句型；溝通運用尚待對話證據。」",
+                "en": "“Near-perfect multiple-choice results support recognition within these options; communicative use still needs dialogue evidence.”"
+              }
+            },
+            {
+              "id": "v2",
+              "label": {
+                "zh": "作品",
+                "en": "Work sample"
+              },
+              "body": {
+                "zh": "一份小組流暢訪談稿，推論每個人都會獨立提問。",
+                "en": "One fluent group script is used to infer that everyone can ask questions independently."
+              },
+              "judgment": {
+                "zh": "每人對不同回答補一個即時追問，留下可歸屬個人的證據。",
+                "en": "Each student adds an on-the-spot follow-up to a different answer, leaving evidence attributable to the individual."
+              }
+            }
+          ]
+        },
+        {
           "hint": {
             "en": "Please complete your answer first, then read the reference analysis below.",
             "zh": "請先完成作答，再往下看參考解析。"
@@ -565,6 +605,46 @@
                   }
                 }
               ]
+            }
+          ]
+        },
+        {
+          "id": "m4-s42-main",
+          "type": "timeline",
+          "title": {
+            "zh": "主元件：評量時機時間軸——工具相同，用途不同",
+            "en": "Main widget: assessment timing timeline — same tool, different use"
+          },
+          "items": [
+            {
+              "id": "t1",
+              "label": {
+                "zh": "出口票",
+                "en": "Exit ticket"
+              },
+              "title": {
+                "zh": "看似做到，其實還差一步",
+                "en": "Looks done, one step short"
+              },
+              "body": {
+                "zh": "收回來掃一眼就收進抽屜，隔天教學照舊。\n\n先定好判準：自造句少於半數，隔天先重教再撤句框。",
+                "en": "Collected, glanced at, and filed away; tomorrow’s teaching is unchanged.\n\nSet the rule first: if fewer than half compose their own sentence, reteach tomorrow before withdrawing frames."
+              }
+            },
+            {
+              "id": "t2",
+              "label": {
+                "zh": "期末測驗",
+                "en": "Final test"
+              },
+              "title": {
+                "zh": "看似做到，其實還差一步",
+                "en": "Looks done, one step short"
+              },
+              "body": {
+                "zh": "考完只回傳成績，錯誤類型無人整理。\n\n依錯誤類型安排補教，測驗同時具備總結與形成用途。",
+                "en": "Scores are returned and error types are never sorted.\n\nRemedial teaching is arranged by error type, so the test serves both summative and formative purposes."
+              }
             }
           ]
         },
@@ -821,6 +901,38 @@
           ]
         },
         {
+          "id": "m4-s43-main",
+          "type": "flip-card",
+          "title": {
+            "zh": "主元件：先判斷，再翻面對照",
+            "en": "Main widget: judge first, then flip to compare"
+          },
+          "cards": [
+            {
+              "id": "c1",
+              "front": {
+                "zh": "證據：「我很敢開口」自評四分半，推論追問品質良好。",
+                "en": "Evidence: A self-rating of 4.5 on “I dare to speak” is used to infer good follow-up quality."
+              },
+              "back": {
+                "zh": "現場錄音中，學生聽到細節後立即追問該事件。",
+                "en": "In a live recording, the student immediately follows up on the detail just heard."
+              }
+            },
+            {
+              "id": "c2",
+              "front": {
+                "zh": "逐字稿：只有逐字稿，卻宣稱學生反應速度與語調都達標。",
+                "en": "Transcript: With only a transcript, the teacher claims response speed and intonation both meet the standard."
+              },
+              "back": {
+                "zh": "逐字稿評追問是否接續話題；速度與語調另以音訊取證。",
+                "en": "The transcript judges whether follow-ups continue the topic; speed and intonation are evidenced with audio."
+              }
+            }
+          ]
+        },
+        {
           "hint": {
             "en": "Please complete your answer first, then read the reference analysis below.",
             "zh": "請先完成作答，再往下看參考解析。"
@@ -1069,6 +1181,46 @@
                   }
                 }
               ]
+            }
+          ]
+        },
+        {
+          "id": "m4-s44-main",
+          "type": "annotated-answer",
+          "title": {
+            "zh": "主元件：批註作答卷——效度檢查",
+            "en": "Main widget: annotated answer — validity check"
+          },
+          "lines": [
+            {
+              "id": "l1",
+              "label": {
+                "zh": "設計",
+                "en": "Design"
+              },
+              "text": {
+                "zh": "先讀兩頁艱深履歷再提問，閱讀慢的學生看起來不會說。",
+                "en": "Read a dense two-page résumé before questioning; slow readers look like weak speakers."
+              },
+              "annotation": {
+                "zh": "口頭情境加簡短詞卡，保留臨場追問，移除閱讀障礙。",
+                "en": "An oral scenario with brief word cards keeps on-the-spot follow-ups and removes the reading barrier."
+              }
+            },
+            {
+              "id": "l2",
+              "label": {
+                "zh": "取樣",
+                "en": "Sampling"
+              },
+              "text": {
+                "zh": "只採計事前背熟的一次對話，就宣布能力達標。",
+                "en": "One rehearsed dialogue is counted and ability is declared met."
+              },
+              "annotation": {
+                "zh": "換搭檔、換話題再取樣一次，註明情境範圍後再下判斷。",
+                "en": "Sample again with a different partner and topic, note the scope, then judge."
+              }
             }
           ]
         },
