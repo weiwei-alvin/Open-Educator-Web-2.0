@@ -7,7 +7,7 @@
         "zh": "6.4 示範與鷹架撤除",
         "en": "6.4 Modelling and Fading Scaffolds"
       },
-      "minutes": 20,
+      "minutes": 21,
       "blocks": [
         {
           "id": "m6-obj-6-4",
@@ -164,6 +164,106 @@
                   }
                 }
               ]
+            }
+          ]
+        },
+        {
+          "id": "m6-s64-main",
+          "type": "dialogue",
+          "title": {
+            "zh": "主元件：對話框——把判斷說出來，再一層層撤支援",
+            "en": "Main widget: dialogue — say the judgment aloud, then fade support layer by layer"
+          },
+          "lines": [
+            {
+              "id": "partner-answer",
+              "speaker": {
+                "zh": "受訪同學",
+                "en": "Interview partner"
+              },
+              "text": {
+                "zh": "I joined the club last Saturday.",
+                "en": "I joined the club last Saturday."
+              },
+              "note": {
+                "zh": "訊息先出現：last Saturday 指向某一次事件，不是至今的經驗。",
+                "en": "The clue comes first: “last Saturday” points to one specific event, not experience so far."
+              }
+            },
+            {
+              "id": "teacher-notice",
+              "speaker": {
+                "zh": "王老師（思考外顯）",
+                "en": "Teacher Wang (thinking aloud)"
+              },
+              "text": {
+                "zh": "我聽見 last Saturday，知道他說的是某一次。",
+                "en": "I heard “last Saturday,” so I know he is talking about one specific occasion."
+              },
+              "note": {
+                "zh": "示範第一個動作：指出注意到的訊息，再說出推論。",
+                "en": "First modelling move: name the clue you noticed, then state the inference."
+              }
+            },
+            {
+              "id": "teacher-change",
+              "speaker": {
+                "zh": "王老師（思考外顯）",
+                "en": "Teacher Wang (thinking aloud)"
+              },
+              "text": {
+                "zh": "我本來想再問有沒有做過，現在改問 What did you do there?",
+                "en": "I was going to ask whether he had done it before; now I will ask, “What did you do there?”"
+              },
+              "note": {
+                "zh": "改主意這一步最重要：它示範判斷如何被證據修正，而不是一次就答對。",
+                "en": "Changing your mind matters most: it shows judgment being revised by evidence, not being right first time."
+              }
+            },
+            {
+              "id": "student-try",
+              "speaker": {
+                "zh": "學生（持關鍵詞卡）",
+                "en": "Student (with keyword card)"
+              },
+              "text": {
+                "zh": "What did you do there?",
+                "en": "What did you do there?"
+              },
+              "note": {
+                "zh": "支援分層：完整問句、關鍵詞、無卡。先給時間線，再只留一個關鍵詞，每一層拿掉一樣東西。",
+                "en": "Support is layered: full question, keyword, no card. Give a timeline first, then only one keyword; each layer removes one thing."
+              }
+            },
+            {
+              "id": "teacher-evidence",
+              "speaker": {
+                "zh": "王老師",
+                "en": "Teacher Wang"
+              },
+              "text": {
+                "zh": "這次您自己選對了。換一個情境再做到一次，我就把關鍵詞也收走。",
+                "en": "You chose correctly yourself this time. Do it once more in a different situation and I will take the keyword away too."
+              },
+              "note": {
+                "zh": "撤除證據寫明：兩個不同情境都能切題，才降一級；撤除的節奏由證據決定，不由課表日期決定。",
+                "en": "State the fading evidence: only step down after success in two different situations; evidence sets the pace, not the timetable."
+              }
+            },
+            {
+              "id": "student-alone",
+              "speaker": {
+                "zh": "學生（無卡）",
+                "en": "Student (no card)"
+              },
+              "text": {
+                "zh": "對方回答一偏離預期，我先聽他剛說的新訊息，再決定下一句。",
+                "en": "When the answer goes somewhere unexpected, I first listen for the new information, then decide my next question."
+              },
+              "note": {
+                "zh": "學生模仿的是判斷，不是句型。記錄表現時，把當時仍在使用的支持一起記下。",
+                "en": "The student is imitating judgment, not a sentence pattern. Record the support still in use alongside the performance."
+              }
             }
           ]
         },
@@ -330,7 +430,7 @@
         "zh": "6.5 引導練習到獨立練習",
         "en": "6.5 From Guided to Independent Practice"
       },
-      "minutes": 20,
+      "minutes": 21,
       "blocks": [
         {
           "id": "m6-obj-6-5",
@@ -491,6 +591,80 @@
           ]
         },
         {
+          "id": "m6-s65-main",
+          "type": "version-task",
+          "title": {
+            "zh": "主元件：版本切換任務卡——一次只變一件事的斜坡",
+            "en": "Main widget: version-switching task card — a ramp that changes one thing at a time"
+          },
+          "versions": [
+            {
+              "id": "guided",
+              "label": {
+                "zh": "引導版：流程卡在手",
+                "en": "Guided: flow card in hand"
+              },
+              "body": {
+                "zh": "引導版給「經驗 → 哪一次 → 細節」流程卡，學生專心練每一步的問法，回饋對準追問有沒有接住對方的細節。",
+                "en": "The guided version gives an “experience → which occasion → detail” flow card; students practise each step while feedback targets whether follow-ups pick up the partner’s detail."
+              },
+              "judgment": {
+                "zh": "流程卡替學生承擔了順序決策；錯誤能被看見、被回饋、被立刻重做一次。",
+                "en": "The flow card carries the sequencing decision; errors can be seen, fed back, and redone at once."
+              }
+            },
+            {
+              "id": "no-card",
+              "label": {
+                "zh": "只撤提示：題材不變",
+                "en": "Remove prompts only: same material"
+              },
+              "body": {
+                "zh": "保留熟悉詞彙撤句框，獨立版只提供採訪目的，換同難度題材，學生決定問題。",
+                "en": "Keep familiar vocabulary and remove the sentence frame; the independent version gives only the interview purpose, with material of similar difficulty, and students decide the questions."
+              },
+              "judgment": {
+                "zh": "變的只有提示量，兩版表現可以比較，差距就是提示在幫的忙。",
+                "en": "Only the amount of prompting changes, so the two versions can be compared; the gap is what the prompts were doing."
+              }
+            },
+            {
+              "id": "new-topic",
+              "label": {
+                "zh": "只換主題：仍無提示",
+                "en": "Change topic only: still no prompts"
+              },
+              "body": {
+                "zh": "再保留無框、換新主題，詞彙難度不變，確認學生能自己組追問。",
+                "en": "Then keep it frameless and change the topic, with vocabulary difficulty unchanged, to check students can build follow-ups themselves."
+              },
+              "judgment": {
+                "zh": "同時撤支援、換主題、加生字，表現變差的原因根本分不出來。",
+                "en": "Removing support, changing topic, and adding new words at once makes any drop impossible to explain."
+              }
+            },
+            {
+              "id": "next-day",
+              "label": {
+                "zh": "隔日遷移：未見情境",
+                "en": "Next-day transfer: unseen situation"
+              },
+              "body": {
+                "zh": "最後隔日給一題未見情境的獨立遷移題，每一步都寫明回饋重點與通過證據。",
+                "en": "Finally, the next day, give an independent transfer task in an unseen situation, with the feedback focus and passing evidence written for each step."
+              },
+              "judgment": {
+                "zh": "獨立證據是隔日、未見情境仍做得到，不是同一天、同題型做對。",
+                "en": "Evidence of independence is still succeeding the next day in an unseen situation, not same-day success on the same task type."
+              }
+            }
+          ],
+          "note": {
+            "zh": "寫明每一版保留什麼資源、撤掉什麼決策，轉換依據才寫得出來；斜坡每一步只陡一點，滑下來也知道滑在哪一步。",
+            "en": "Write what resources each version keeps and what decisions it removes; each step of the ramp steepens slightly, so a slip shows exactly where it happened."
+          }
+        },
+        {
           "hint": {
             "en": "Record your judgment and the clues behind it before opening the analysis for this section. Consider: how many variables changed at once this time, which explanation must be ruled out, and what should be rechecked first?",
             "zh": "先記下您的判斷與線索，再開啟本節解析。想一想：這次同時改變了幾個變項？要排除哪個解釋，先複查什麼？"
@@ -598,7 +772,7 @@
         "zh": "6.6 形成性評量與回饋分支",
         "en": "6.6 Formative Assessment and Feedback Branches"
       },
-      "minutes": 20,
+      "minutes": 21,
       "blocks": [
         {
           "id": "m6-obj-6-6",
@@ -755,6 +929,76 @@
                   }
                 }
               ]
+            }
+          ]
+        },
+        {
+          "id": "m6-s66-main",
+          "type": "flip-card",
+          "title": {
+            "zh": "主元件：翻面卡——錯誤樣貌不同，分支就不同",
+            "en": "Main widget: flip cards — different error patterns, different branches"
+          },
+          "cards": [
+            {
+              "id": "form",
+              "front": {
+                "zh": "甲追問切題，卻動詞形式寫錯。下一輪練什麼？",
+                "en": "Student A follows up on topic but gets the verb form wrong. What should the next round practise?"
+              },
+              "back": {
+                "zh": "缺的是形式修正：對照時間線修正一次動詞再重說，用不同回答複測。",
+                "en": "What is missing is form repair: check the timeline, fix the verb once, say it again, and retest with a different answer."
+              },
+              "hint": {
+                "zh": "先分清錯法，再決定分支。",
+                "en": "Separate the error patterns before choosing a branch."
+              }
+            },
+            {
+              "id": "listening",
+              "front": {
+                "zh": "乙句型完全正確，問的卻是跟對方回答無關的固定題。下一輪練什麼？",
+                "en": "Student B’s sentence pattern is perfect, but the question is a fixed one unrelated to the answer. What should the next round practise?"
+              },
+              "back": {
+                "zh": "缺的是聆聽與判斷：先圈出對方一個新訊息再補問，用不同回答複測。",
+                "en": "What is missing is listening and judgment: circle one new piece of information from the partner, then ask about it, and retest with a different answer."
+              },
+              "hint": {
+                "zh": "同一個錯誤答案底下，可能藏著兩種完全不同的卡點。",
+                "en": "One wrong answer can hide two completely different sticking points."
+              }
+            },
+            {
+              "id": "repeat",
+              "front": {
+                "zh": "學生只重複原問，沒有往下追。分支怎麼寫？",
+                "en": "A student only repeats the original question without following up. How should the branch read?"
+              },
+              "back": {
+                "zh": "若學生只重複原問，先轉述一句；若切題但動詞有誤，畫時間線再試。分支寫成「若看到……就……再用……確認」。",
+                "en": "If a student only repeats the original question, have them restate one sentence first; if on topic but the verb is wrong, draw a timeline and try again. Write branches as “if you see …, then …, confirm with …”."
+              },
+              "hint": {
+                "zh": "每個錯誤選項或每種錯誤樣貌，背後是一種想法。",
+                "en": "Behind every wrong option or error pattern is one way of thinking."
+              }
+            },
+            {
+              "id": "ready",
+              "front": {
+                "zh": "學生切題、形式也對，還需要分支嗎？",
+                "en": "A student is on topic and the form is correct. Is a branch still needed?"
+              },
+              "back": {
+                "zh": "需要延伸分支：回饋讓學生看見目標、目前差距和能立即嘗試的下一步，還要留時間再次表現。沒有重試機會的回饋，只是通知。",
+                "en": "Yes, an extension branch: feedback shows the goal, the current gap, and a next step to try at once, with time to perform again. Feedback without a retry is only a notification."
+              },
+              "hint": {
+                "zh": "分支包含補教、練習或延伸，不只是補救。",
+                "en": "Branches include reteaching, practice, or extension, not only remediation."
+              }
             }
           ]
         },

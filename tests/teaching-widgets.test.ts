@@ -147,6 +147,43 @@ test("teaching widgets: M2 last three sections each carry a main widget plus gen
   }
 });
 
+test("teaching widgets: 5.6-6.3 each carry a main widget plus generic widgets", () => {
+  const mains: Record<string, [string, string]> = {
+    s56: ["m5", "version-task"],
+    s57: ["m5", "dialogue"],
+    s61: ["m6", "flip-card"],
+    s62: ["m6", "timeline"],
+    s63: ["m6", "editable-worksheet"],
+  };
+  for (const [id, [unitId, main]] of Object.entries(mains)) {
+    const unit = course.units.find((item) => item.id === unitId)!;
+    const found = unit.steps.find((item) => item.id === id)!.blocks.map((block) => block.type);
+    assert.ok(found.includes(main), `${id} main ${main}`);
+    assert.ok(found.includes("knowledge-card"), `${id} knowledge card`);
+    assert.ok(found.includes("step-reveal"), `${id} step reveal`);
+    assert.ok(found.includes("compare"), `${id} compare`);
+  }
+});
+
+test("teaching widgets: 6.4-6.8 each carry a main widget plus generic widgets", () => {
+  const mains: Record<string, string> = {
+    s64: "dialogue",
+    s65: "version-task",
+    s66: "flip-card",
+    s67: "editable-worksheet",
+    s68: "timeline",
+  };
+  const unit = course.units.find((item) => item.id === "m6")!;
+  for (const [id, main] of Object.entries(mains)) {
+    const found = unit.steps.find((item) => item.id === id)!.blocks.map((block) => block.type);
+    assert.ok(found.includes(main), `${id} main ${main}`);
+    assert.ok(found.includes("step-reveal"), `${id} step reveal`);
+    assert.ok(found.includes("compare"), `${id} compare`);
+    assert.ok(found.includes("choice"), `${id} inline question`);
+    if (id !== "s68") assert.ok(found.includes("knowledge-card"), `${id} knowledge card`);
+  }
+});
+
 test("teaching widgets: annotations, worksheet edits and version picks survive migration", () => {
   const unit = localizeCourse(course, "zh").units.find((item) => item.id === "m3")!;
   const saved = {

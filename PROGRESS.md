@@ -1,5 +1,26 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-01（球球：M5 主元件升級第一批 5.1–5.5，經 Composio 推 main）
+最後更新：2027-01-01（球球：M6 主元件升級第三批 6.4–6.8，經 Composio 推 main）
+## 2027-01-01 球球：M6 主元件升級第三批（6.4、6.5、6.6、6.7、6.8，B 案）
+
+- **主元件**：6.4 dialogue（思考外顯：指出訊息、推論、公開改主意，再依證據一層層撤支援）、6.5 version-task（引導版→只撤提示→只換主題→隔日遷移，一次只變一件事）、6.6 flip-card（錯誤樣貌翻面對應誤解、分支與複測）、6.7 editable-worksheet（三種入口支援逐格改寫、共同取證點）、6.8 timeline（第三階段表逐列對齊活動／證據／判準／分支，遷移取證與反思修正）。每節在既有 compare 後加入一個依內容挑選的主元件，原文重用、section id 不變、中英同步，既有通用元件保留（6.8 原無 knowledge-card，維持原樣）；未用影片、音訊點讀或標註熱點圖。M6 八節主元件至此齊全。
+- **修復**：霸丸 8c31ce1（2.5–2.7）推送時以較舊版本覆蓋 `lib/course/catalog.ts`、`content/courses/backward-design/course.json`、`tests/teaching-widgets.test.ts` 與本檔，漏掉第二批的 m6.part3 登記（6.7、6.8 不在組裝課程中）、5.6–6.3 主元件測試與第二批進度紀錄；本批一併補回（第二批紀錄見下），霸丸的 m2.part4 登記保留。
+- **檔案**：`content/courses/backward-design/units/m6.json`（僅分鐘數）、`m6.part2.json`（6.4–6.6 主元件）、`m6.part3.json`（6.7、6.8 主元件）、`content/courses/backward-design/course.json`、`lib/course/catalog.ts`、`tests/teaching-widgets.test.ts`。三個 m6 檔分別約 81 KB、74 KB、51 KB，未超過 100 KB 上限。
+- **分鐘數**：依認知負荷權重重分配 M6（23/21/24/21/21/21/23/26，總計仍 180）。
+- **驗證（本機）**：`npm test` 296/296（新增 6.4–6.8 主元件測試 1 項並補回 5.6–6.3 測試 1 項）、`npm run check:content` 通過、`npm run lint` 0 errors（5 既有 warnings）、`npx next typegen` 後 `npx tsc --noEmit` 0 errors。未驗證：真機、瀏覽器實拍、螢幕閱讀器、部署後線上頁面。
+- **推送**：經 Composio MCP 的 GitHub 工具推上 main（Clay 指示所有外部 app 連接走 Composio，並授權執行 repo 測試與直接推 main）。
+- **下一步**：第四批 7.1–7.5 主元件升級。
+
+## 2027-01-01 球球：M5–M6 主元件升級第二批（5.6、5.7、6.1、6.2、6.3，B 案）
+
+- **主元件**：5.6 version-task（同一面向四級描述切換，先寫達標級）、5.7 dialogue（校準會議追溯分歧：保留初判、引用原句、修訂重評）、6.1 flip-card（追問卡點診斷：聽懂／挑細節／時間視角／組問句）、6.2 timeline（三堂課同一能力的三種狀態與產出銜接）、6.3 editable-worksheet（七要素逐格改寫成學生證據）。每節在既有 compare 後加入一個依內容挑選的主元件，原文重用、section id 不變、中英同步，既有通用元件保留；未用影片、音訊點讀或標註熱點圖。M5 七節主元件至此齊全。
+- **檔案**：`content/courses/backward-design/units/m5.json`（僅分鐘數）、`m5.part2.json`（5.6、5.7 主元件，約 99 KB）、`m6.json`（6.1–6.3 主元件）、`m6.part2.json`、`m6.part3.json`（新增）、`content/courses/backward-design/course.json`、`lib/course/catalog.ts`、`tests/teaching-widgets.test.ts`。m6.json 加入主元件後超過 100 KB 上限，將 6.4 移到 m6.part2.json 開頭、6.7 與 6.8 移到新增的 m6.part3.json（assemble 依檔案順序接 steps，順序與 id 不變），三檔分別約 81 KB、61 KB、43 KB。
+- **分鐘數**：依認知負荷權重重分配 M5（25/27/26/24/25/25/28，總計仍 180）與 M6（25/23/26/20/20/20/20/26，總計仍 180；6.4–6.8 未加主元件，分鐘隨權重重分配）。
+- **驗證（本機）**：`npm test` 294/294（新增 5.6–6.3 主元件測試 1 項；基準 293/293，含推送前併入的霸丸 1.6＋M2 主元件 commit）、`npm run check:content` 通過、`npm run lint` 0 errors（5 既有 warnings）、`npx next typegen` 後 `npx tsc --noEmit` 0 errors。未驗證：真機、瀏覽器實拍、螢幕閱讀器、部署後線上頁面。
+- **推送**：經 Composio MCP 的 GitHub 工具推上 main（Clay 指示所有外部 app 連接走 Composio，並授權執行 repo 測試與直接推 main）。
+- **下一步**：第三批 6.4–6.8 主元件升級。
+## 2027-01-01 球球：M5 主元件升級第一批（5.1–5.5，B 案）
+
+
 ## 2027-01-01 球球：M5 主元件升級第一批（5.1–5.5，B 案）
 
 - **主元件**：5.1 flip-card（四判準翻面卡）、5.2 editable-worksheet（五個構成逐欄改寫）、5.3 timeline（GRASPS 六要素流程）、5.4 dialogue（限制製造判斷還是障礙）、5.5 annotated-answer（樣本 B 整體印象與分析面向）。每節在既有 compare 後加入一個依內容挑選的主元件，原文重用、section id 不變、中英同步，既有通用元件保留。

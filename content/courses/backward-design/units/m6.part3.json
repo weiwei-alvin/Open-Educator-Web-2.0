@@ -7,7 +7,7 @@
         "zh": "6.7 差異化而不降低目標",
         "en": "6.7 Differentiation Without Lowering the Goal"
       },
-      "minutes": 20,
+      "minutes": 23,
       "blocks": [
         {
           "id": "m6-obj-6-7",
@@ -166,6 +166,84 @@
               ]
             }
           ]
+        },
+        {
+          "id": "m6-s67-main",
+          "type": "editable-worksheet",
+          "title": {
+            "zh": "主元件：可修改作業單——三種入口支援，一個共同判準",
+            "en": "Main widget: editable worksheet — three entry supports, one shared criterion"
+          },
+          "intro": {
+            "zh": "左邊是把目標分級的寫法。逐格改寫：調整的是入口支援，共同判準不變，並寫明流動分組依什麼證據。",
+            "en": "Each field starts as a way of splitting the goal into levels. Rewrite field by field: adjust entry support, keep the shared criterion, and state what evidence moves students between groups."
+          },
+          "fields": [
+            {
+              "id": "full",
+              "label": {
+                "zh": "入口一：完整問句",
+                "en": "Entry 1: full questions"
+              },
+              "original": {
+                "zh": "程度較弱的一組照著完整問句卡念，句子正確就算做到。",
+                "en": "The weaker group reads full question cards aloud; correct sentences count as success."
+              },
+              "hint": {
+                "zh": "完整問句可作練習；逐項問：這項支援拿掉的是無關負荷，還是目標本身的決策？",
+                "en": "Full questions can be practice; ask of each support: does it remove irrelevant load, or the target decision itself?"
+              }
+            },
+            {
+              "id": "keyword",
+              "label": {
+                "zh": "入口二：關鍵詞",
+                "en": "Entry 2: keywords"
+              },
+              "original": {
+                "zh": "中間組固定拿關鍵詞卡，不依表現調整。",
+                "en": "The middle group always gets keyword cards, never adjusted by performance."
+              },
+              "hint": {
+                "zh": "入口支援分三種，學生依上一輪證據流動；分組流動，避免固定分組變成身分。",
+                "en": "Offer three entry supports and let students move by the latest evidence; fluid grouping stops groups becoming identities."
+              }
+            },
+            {
+              "id": "none",
+              "label": {
+                "zh": "入口三：無卡加挑戰",
+                "en": "Entry 3: no card, added challenge"
+              },
+              "original": {
+                "zh": "程度較好的一組自由訪談，判準另外算。",
+                "en": "The stronger group interviews freely, judged by separate criteria."
+              },
+              "hint": {
+                "zh": "進階者多處理一段含糊回答，提高的是判斷複雜度；兩組最後都要獨立接續一則未知訊息。",
+                "en": "Advanced students handle an extra ambiguous answer, raising judgment complexity; both groups must finally continue an unknown message independently."
+              }
+            },
+            {
+              "id": "criterion",
+              "label": {
+                "zh": "共同取證點",
+                "en": "Shared evidence point"
+              },
+              "original": {
+                "zh": "各組條件不同，錄音直接比較正確率。",
+                "en": "Groups work under different conditions and recordings are compared directly by accuracy."
+              },
+              "hint": {
+                "zh": "正式取證前安排共同、未給問句的短任務，並記錄仍使用的支持；公平是判準相同、條件透明。",
+                "en": "Before formal evidence, set a shared short task without given questions and record support still used; fairness means the same criterion with transparent conditions."
+              }
+            }
+          ],
+          "note": {
+            "zh": "差異在路上，不在終點：可以調整入口材料、練習資源、準備時間與挑戰複雜度，共同目標與判準保持不變。",
+            "en": "Difference lies in the route, not the destination: entry materials, practice resources, preparation time, and challenge complexity may change; the shared goal and criterion do not."
+          }
         },
         {
           "hint": {
@@ -420,6 +498,76 @@
                   }
                 }
               ]
+            }
+          ]
+        },
+        {
+          "id": "m6-s68-main",
+          "type": "timeline",
+          "title": {
+            "zh": "主元件：時間軸——第三階段表逐列對齊",
+            "en": "Main widget: timeline — aligning the Stage 3 plan row by row"
+          },
+          "items": [
+            {
+              "id": "row-activity",
+              "label": {
+                "zh": "每一列・活動與證據",
+                "en": "Each row · activity and evidence"
+              },
+              "title": {
+                "zh": "活動讓學生做什麼決策，留下什麼證據",
+                "en": "What decision the activity asks for, and what evidence it leaves"
+              },
+              "body": {
+                "zh": "第三階段表把活動、留下的證據、判準、可能的調整分支排在一起看；缺了證據與分支，表格就只是活動清單。每個活動旁邊寫它補哪個先備能力，寫不出來的活動先刪。",
+                "en": "The Stage 3 plan sets activity, evidence left behind, criterion, and possible adjustment branches side by side; without evidence and branches it is only an activity list. Note which prerequisite each activity builds; delete activities you cannot justify."
+              }
+            },
+            {
+              "id": "row-branch",
+              "label": {
+                "zh": "每一列・判準與分支",
+                "en": "Each row · criterion and branch"
+              },
+              "title": {
+                "zh": "用什麼判準看，證據不理想時走哪條分支",
+                "en": "Which criterion judges it, and which branch follows weak evidence"
+              },
+              "body": {
+                "zh": "逐列檢查四件事：活動讓學生做什麼決策、留下什麼證據、用什麼判準看、證據不理想時走哪條分支。四件事有一件寫不出來，那一列就還沒設計完。",
+                "en": "Check four things per row: the decision students make, the evidence left, the criterion used, and the branch if evidence is weak. If any one cannot be written, that row is not designed yet."
+              }
+            },
+            {
+              "id": "transfer",
+              "label": {
+                "zh": "遷移取證・未見情境",
+                "en": "Transfer evidence · unseen situation"
+              },
+              "title": {
+                "zh": "拿掉形式提示，保留真實需求",
+                "en": "Remove form prompts, keep the real need"
+              },
+              "body": {
+                "zh": "先練社團訪談，最後改為找活動搭檔；情境改用未見的志工經驗，任務期間不提供問句或時態標籤。變的是目的與對象，不變的是聽回答、抓細節、決定追問這一串決策。",
+                "en": "Practise club interviews first, then switch to finding an activity partner; use unseen volunteering experience with no given questions or tense labels. Purpose and partner change; listening, catching detail, and deciding follow-ups do not."
+              }
+            },
+            {
+              "id": "reflect",
+              "label": {
+                "zh": "反思修正・對照證據",
+                "en": "Reflection and revision · against evidence"
+              },
+              "title": {
+                "zh": "哪一句回答讓自己改變了下一個問題",
+                "en": "Which sentence changed your next question"
+              },
+              "body": {
+                "zh": "交件後請學生說明哪一句回答讓自己改變了下一個問題，對照規準圈出最弱一處並重做。反思不是寫感想，而是對照證據決定下一輪改什麼。",
+                "en": "After submitting, students explain which sentence changed their next question, circle the weakest point against the criteria, and redo it. Reflection is deciding what to change next from evidence, not writing impressions."
+              }
             }
           ]
         },
