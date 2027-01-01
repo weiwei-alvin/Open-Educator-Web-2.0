@@ -399,6 +399,20 @@
             "zh": "把題量、時間與語言負荷分開看。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "Separate volume, time, and language load. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s74-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Tekkumru-Kisa, M., Stein, M. K., & Schunn, C. (2015). A framework for analyzing cognitive demand and content-practices integration: Task analysis guide in science. *Journal of Research in Science Teaching, 52*(5), 659–685.",
+          "supports": {
+            "zh": "想深讀看這篇：它以具體任務範例分級認知要求，幫您看學生實際要做的思考種類，不被份量、速度或動詞名稱誤導。",
+            "en": "Read this next: it grades cognitive demand with concrete task examples, helping you see the kind of thinking students must actually do rather than being misled by volume, speed, or verb labels."
+          },
+          "url": "https://doi.org/10.1002/tea.21208"
         }
       ]
     },
@@ -734,6 +748,20 @@
             "zh": "每項活動都要回答服務哪個目標。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "Each activity must name the goal it serves. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s75-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "McDonnell, L. M. (1995). Opportunity to learn as a research concept and a policy instrument. *Educational Evaluation and Policy Analysis, 17*(3), 305–322.",
+          "supports": {
+            "zh": "想深讀看這篇：它把學習機會寫成可檢查的條件，幫您核對學生在評量前是否真的接觸並練習過要被評的內容。",
+            "en": "Read this next: it treats opportunity to learn as a checkable condition, helping you verify that students actually encountered and practised what will be assessed before the assessment."
+          },
+          "url": "https://doi.org/10.3102/01623737017003305"
         }
       ]
     }

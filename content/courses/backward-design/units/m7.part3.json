@@ -351,6 +351,20 @@
             "zh": "回饋先引證據，再給一個優先修正。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "Cite evidence first, then give one priority revision. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s76-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Nelson, M. M., & Schunn, C. D. (2009). The nature of feedback: How different types of peer feedback affect writing performance. *Instructional Science, 37*(4), 375–401.",
+          "supports": {
+            "zh": "想深讀看這篇：它拆解同儕回饋的組成，指出定位問題與提供解法如何影響理解與採用，幫您把意見寫到可行動。",
+            "en": "Read this next: it breaks peer feedback into features and shows how locating problems and offering solutions affect understanding and uptake, helping you write comments people can act on."
+          },
+          "url": "https://doi.org/10.1007/s11251-008-9053-x"
         }
       ]
     },
@@ -766,6 +780,20 @@
             "zh": "切換版本時問同一句：少了這項資源，還能不能取得關鍵證據？",
             "en": "When switching versions, ask the same question: without this resource, can key evidence still be obtained?"
           }
+        },
+        {
+          "id": "s77-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Collins, A., Joseph, D., & Bielaczyc, K. (2004). Design research: Theoretical and methodological issues. *Journal of the Learning Sciences, 13*(1), 15–42.",
+          "supports": {
+            "zh": "想深讀看這篇：它說明設計如何在真實情境中反覆修訂並留下紀錄，幫您保存版本與理由，讓每次調整都可追溯。",
+            "en": "Read this next: it explains how designs are iteratively revised in real settings with a documented trail, helping you keep versions and reasons so every change stays traceable."
+          },
+          "url": "https://doi.org/10.1207/s15327809jls1301_2"
         }
       ]
     }

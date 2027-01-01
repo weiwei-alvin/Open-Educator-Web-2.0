@@ -509,6 +509,20 @@
             "zh": "改變要小到一週內能觀察，又重要到值得檢驗。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "Make the change small enough to observe in a week and important enough to test. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s81-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Lewis, C. (2015). What is improvement science? Do we need it in education? *Educational Researcher, 44*(1), 54–61.",
+          "supports": {
+            "zh": "想深讀看這篇：它介紹以小步測試與實務量測累積改進知識的做法，幫您把實踐計畫收斂成一個可檢驗的改變。",
+            "en": "Read this next: it introduces building improvement knowledge through small tests and practical measurement, helping you narrow a practice plan to one testable change."
+          },
+          "url": "https://doi.org/10.3102/0013189X15570388"
         }
       ]
     },
