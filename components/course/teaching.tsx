@@ -67,6 +67,7 @@ export function Prose({ body }: { body?: string }) {
 
 /** 圖文區塊： title, optional illustration, body, optional highlighted line. */
 export function RichTextBlock({
+  locale = "zh",
   label,
   title,
   body,
@@ -76,6 +77,7 @@ export function RichTextBlock({
   ariaLabel,
   children,
 }: {
+  locale?: string;
   label: string;
   title?: string;
   ariaLabel?: string;
@@ -86,7 +88,7 @@ export function RichTextBlock({
   children?: ReactNode;
 }) {
   return (
-    <WidgetShell kind="richText" label={label} title={title} ariaLabel={ariaLabel}>
+    <WidgetShell kind="richText" locale={locale} label={label} title={title} ariaLabel={ariaLabel}>
       {image && (
         <figure className={styles.figure}>
           {/* Course illustrations are authored assets; plain img keeps static export simple. */}
@@ -105,12 +107,14 @@ export function RichTextBlock({
 
 /** 知識卡片： one point per card. */
 export function KnowledgeCard({
+  locale = "zh",
   label,
   title,
   body,
   points,
   ariaLabel,
 }: {
+  locale?: string;
   label: string;
   title: string;
   body: string;
@@ -118,7 +122,7 @@ export function KnowledgeCard({
   ariaLabel?: string;
 }) {
   return (
-    <WidgetShell kind="knowledge" label={label} title={title} ariaLabel={ariaLabel}>
+    <WidgetShell kind="knowledge" locale={locale} label={label} title={title} ariaLabel={ariaLabel}>
       <Prose body={body} />
       {points && points.length > 0 && (
         <ul className={styles.points}>
@@ -143,7 +147,7 @@ export type FlipCardData = {
 /** 翻面卡： recall first; the back is not rendered until flipped. */
 export function FlipCards({ locale = "zh", messages: m, title, cards, ariaLabel }: { locale?: string; messages: WidgetMessages; title?: string; cards: FlipCardData[]; ariaLabel?: string }) {
   return (
-    <WidgetShell kind="flip" label={m.flipCard} title={title} ariaLabel={ariaLabel}>
+    <WidgetShell kind="flip" locale={locale} label={m.flipCard} title={title} ariaLabel={ariaLabel}>
       <div className={styles.flipGrid}>
         {cards.map((card, index) => (
           <FlipCard key={card.id} locale={locale} messages={m} card={card} fallbackLabel={title ? `${title} ${index + 1}` : String(index + 1)} />
@@ -181,11 +185,13 @@ function FlipCard({ locale, messages: m, card, fallbackLabel }: { locale: string
 
 /** 對話框： speakers alternate sides in order of first appearance. */
 export function Dialogue({
+  locale = "zh",
   messages: m,
   title,
   lines,
   ariaLabel,
 }: {
+  locale?: string;
   messages: WidgetMessages;
   title?: string;
   ariaLabel?: string;
@@ -193,7 +199,7 @@ export function Dialogue({
 }) {
   const speakers = [...new Set(lines.map((line) => line.speaker))];
   return (
-    <WidgetShell kind="dialogue" label={m.dialogue} title={title} ariaLabel={ariaLabel}>
+    <WidgetShell kind="dialogue" locale={locale} label={m.dialogue} title={title} ariaLabel={ariaLabel}>
       <ol className={styles.dialogue}>
         {lines.map((line) => (
           <li key={line.id} className={speakers.indexOf(line.speaker) % 2 ? styles.bubbleOther : styles.bubbleSelf}>
@@ -239,7 +245,7 @@ export function StepReveal({
   const [shown, setShown] = useState(1);
   const all = shown >= items.length;
   return (
-    <WidgetShell kind="steps" label={m.stepReveal} title={title} ariaLabel={ariaLabel}>
+    <WidgetShell kind="steps" locale={locale} label={m.stepReveal} title={title} ariaLabel={ariaLabel}>
       <p role="status" className="muted small">
         {m.stepOf.replace("{n}", String(Math.min(shown, items.length))).replace("{m}", String(items.length))}
       </p>
@@ -284,11 +290,13 @@ export function StepReveal({
 
 /** 互動時間軸／流程圖： pick a node to read its detail. */
 export function Timeline({
+  locale = "zh",
   messages: m,
   title,
   items,
   ariaLabel,
 }: {
+  locale?: string;
   messages: WidgetMessages;
   title: string;
   ariaLabel?: string;
@@ -297,13 +305,13 @@ export function Timeline({
   const [active, setActive] = useState(items[0]?.id);
   const current = items.find((item) => item.id === active) ?? items[0];
   return (
-    <WidgetShell kind="timeline" label={m.timeline} title={title} ariaLabel={ariaLabel}>
+    <WidgetShell kind="timeline" locale={locale} label={m.timeline} title={title} ariaLabel={ariaLabel}>
       <ol className={styles.timeline}>
         {items.map((item) => (
           <li key={item.id}>
             <button
               type="button"
-              aria-label={`${item.label}（${title}）`}
+              aria-label={`${item.label}${punct(locale).open}${title}${punct(locale).close}`}
               aria-pressed={item.id === current?.id}
               className={item.id === current?.id ? styles.nodeActive : styles.node}
               onClick={() => setActive(item.id)}
@@ -324,9 +332,9 @@ export function Timeline({
 }
 
 /** 內嵌互動題外殼： the question itself stays the existing choice/sort/scale. */
-export function InlineQuiz({ messages: m, ariaLabel, children }: { messages: WidgetMessages; ariaLabel?: string; children: ReactNode }) {
+export function InlineQuiz({ locale = "zh", messages: m, ariaLabel, children }: { locale?: string; messages: WidgetMessages; ariaLabel?: string; children: ReactNode }) {
   return (
-    <WidgetShell kind="quiz" label={m.inlineQuiz} ariaLabel={ariaLabel}>
+    <WidgetShell kind="quiz" locale={locale} label={m.inlineQuiz} ariaLabel={ariaLabel}>
       {children}
     </WidgetShell>
   );
@@ -335,6 +343,7 @@ export function InlineQuiz({ messages: m, ariaLabel, children }: { messages: Wid
 /* Reserved media interface ------------------------------------------- */
 
 type MediaProps = {
+  locale?: string;
   messages: WidgetMessages;
   title: string;
   ariaLabel?: string;
@@ -353,9 +362,9 @@ function MediaFallback({ messages: m, caption, transcript }: Omit<MediaProps, "t
   );
 }
 
-export function AudioPlayer({ messages: m, title, ariaLabel, src, caption, transcript }: MediaProps) {
+export function AudioPlayer({ locale = "zh", messages: m, title, ariaLabel, src, caption, transcript }: MediaProps) {
   return (
-    <WidgetShell kind="media" label={title} ariaLabel={ariaLabel}>
+    <WidgetShell kind="media" locale={locale} label={title} ariaLabel={ariaLabel}>
       {src ? (
         <figure className={styles.figure}>
           <audio controls preload="metadata" aria-label={title} src={src} />
@@ -364,12 +373,13 @@ export function AudioPlayer({ messages: m, title, ariaLabel, src, caption, trans
       ) : (
         <MediaFallback messages={m} caption={caption} transcript={transcript} />
       )}
-      {src && transcript && <FoldBlock label={m.fold} title={title}><Prose body={transcript} /></FoldBlock>}
+      {src && transcript && <FoldBlock locale={locale} label={m.fold} title={title}><Prose body={transcript} /></FoldBlock>}
     </WidgetShell>
   );
 }
 
 export function HotspotImage({
+  locale = "zh",
   messages: m,
   title,
   ariaLabel,
@@ -381,7 +391,7 @@ export function HotspotImage({
   const [active, setActive] = useState<string>();
   const current = points.find((point) => point.id === active);
   return (
-    <WidgetShell kind="media" label={title} ariaLabel={ariaLabel}>
+    <WidgetShell kind="media" locale={locale} label={title} ariaLabel={ariaLabel}>
       {src ? (
         <figure className={`${styles.figure} ${styles.hotspot}`}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -393,7 +403,7 @@ export function HotspotImage({
               className={styles.hotspotPoint}
               style={{ left: `${point.x}%`, top: `${point.y}%` }}
               aria-pressed={point.id === active}
-              aria-label={`${point.label}（${title}）`}
+              aria-label={`${point.label}${punct(locale).open}${title}${punct(locale).close}`}
               onClick={() => setActive(point.id)}
             >
               +
@@ -441,7 +451,7 @@ export function AnnotatedAnswerSheet({
 }) {
   const [open, setOpen] = useState<string>();
   return (
-    <WidgetShell kind="annotated" label={m.annotatedAnswer} title={title} ariaLabel={ariaLabel}>
+    <WidgetShell kind="annotated" locale={locale} label={m.annotatedAnswer} title={title} ariaLabel={ariaLabel}>
       {intro && <Prose body={intro} />}
       <ol className={styles.answerLines}>
         {lines.map((line) => (
@@ -488,6 +498,7 @@ export function AnnotatedAnswerSheet({
 
 /** 可切換版本任務卡： one task, several versions, judgment per version. */
 export function VersionTaskCard({
+  locale = "zh",
   messages: m,
   title,
   versions,
@@ -496,6 +507,7 @@ export function VersionTaskCard({
   onPick,
   ariaLabel,
 }: {
+  locale?: string;
   messages: WidgetMessages;
   title: string;
   ariaLabel?: string;
@@ -506,13 +518,13 @@ export function VersionTaskCard({
 }) {
   const current = versions.find((version) => version.id === picked) ?? versions[0];
   return (
-    <WidgetShell kind="versionTask" label={m.versionTask} title={title} ariaLabel={ariaLabel}>
-      <div className={styles.timeline} role="group" aria-label={`${title}（${m.versionTask}）`}>
+    <WidgetShell kind="versionTask" locale={locale} label={m.versionTask} title={title} ariaLabel={ariaLabel}>
+      <div className={styles.timeline} role="group" aria-label={`${title}${punct(locale).open}${m.versionTask}${punct(locale).close}`}>
         {versions.map((version) => (
           <button
             key={version.id}
             type="button"
-            aria-label={`${version.label}（${title}）`}
+            aria-label={`${version.label}${punct(locale).open}${title}${punct(locale).close}`}
             aria-pressed={version.id === current?.id}
             className={version.id === current?.id ? styles.nodeActive : styles.node}
             onClick={() => onPick(version.id)}
@@ -535,6 +547,7 @@ export function VersionTaskCard({
 /** 可修改作業單： original text stays visible; the rewrite field starts
  * from the original and saves per field. */
 export function EditableWorksheet({
+  locale = "zh",
   messages: m,
   title,
   intro,
@@ -544,6 +557,7 @@ export function EditableWorksheet({
   onEdit,
   ariaLabel,
 }: {
+  locale?: string;
   messages: WidgetMessages;
   title: string;
   ariaLabel?: string;
@@ -554,7 +568,7 @@ export function EditableWorksheet({
   onEdit: (fieldId: string, text: string) => void;
 }) {
   return (
-    <WidgetShell kind="worksheet" label={m.editableWorksheet} title={title} ariaLabel={ariaLabel}>
+    <WidgetShell kind="worksheet" locale={locale} label={m.editableWorksheet} title={title} ariaLabel={ariaLabel}>
       {intro && <Prose body={intro} />}
       {fields.map((field) => (
         <div key={field.id} className={styles.worksheetField}>
@@ -564,7 +578,7 @@ export function EditableWorksheet({
           <label className={styles.annotateField}>
             <span>
               {m.rewriteHere}
-              <span className="visually-hidden">（{field.label}）</span>
+              <span className="visually-hidden">{punct(locale).open}{field.label}{punct(locale).close}</span>
             </span>
             <textarea
               rows={3}
@@ -582,6 +596,7 @@ export function EditableWorksheet({
 
 /** 28 人點陣圖： one dot per person; switching series re-highlights. */
 export function DotPlot({
+  locale = "zh",
   messages: m,
   title,
   total,
@@ -589,6 +604,7 @@ export function DotPlot({
   note,
   ariaLabel,
 }: {
+  locale?: string;
   messages: WidgetMessages;
   title: string;
   ariaLabel?: string;
@@ -599,13 +615,13 @@ export function DotPlot({
   const [active, setActive] = useState(series[0]?.id);
   const current = series.find((item) => item.id === active) ?? series[0];
   return (
-    <WidgetShell kind="dotPlot" label={m.dotPlot} title={title} ariaLabel={ariaLabel}>
-      <div className={styles.timeline} role="group" aria-label={`${title}（${m.dotPlot}）`}>
+    <WidgetShell kind="dotPlot" locale={locale} label={m.dotPlot} title={title} ariaLabel={ariaLabel}>
+      <div className={styles.timeline} role="group" aria-label={`${title}${punct(locale).open}${m.dotPlot}${punct(locale).close}`}>
         {series.map((item) => (
           <button
             key={item.id}
             type="button"
-            aria-label={`${item.label}（${title}）`}
+            aria-label={`${item.label}${punct(locale).open}${title}${punct(locale).close}`}
             aria-pressed={item.id === current?.id}
             className={item.id === current?.id ? styles.nodeActive : styles.node}
             onClick={() => setActive(item.id)}
@@ -634,12 +650,14 @@ export function DotPlot({
 
 /** 科目切換案例卡： same ruler, switch the subject. */
 export function SubjectCaseCard({
+  locale = "zh",
   messages: m,
   title,
   columns,
   subjects,
   ariaLabel,
 }: {
+  locale?: string;
   messages: WidgetMessages;
   title: string;
   ariaLabel?: string;
@@ -649,13 +667,13 @@ export function SubjectCaseCard({
   const [active, setActive] = useState(subjects[0]?.id);
   const current = subjects.find((subject) => subject.id === active) ?? subjects[0];
   return (
-    <WidgetShell kind="subjectCase" label={m.subjectCase} title={title} ariaLabel={ariaLabel}>
-      <div className={styles.timeline} role="group" aria-label={`${title}（${m.subjectCase}）`}>
+    <WidgetShell kind="subjectCase" locale={locale} label={m.subjectCase} title={title} ariaLabel={ariaLabel}>
+      <div className={styles.timeline} role="group" aria-label={`${title}${punct(locale).open}${m.subjectCase}${punct(locale).close}`}>
         {subjects.map((subject) => (
           <button
             key={subject.id}
             type="button"
-            aria-label={`${subject.label}（${title}）`}
+            aria-label={`${subject.label}${punct(locale).open}${title}${punct(locale).close}`}
             aria-pressed={subject.id === current?.id}
             className={subject.id === current?.id ? styles.nodeActive : styles.node}
             onClick={() => setActive(subject.id)}

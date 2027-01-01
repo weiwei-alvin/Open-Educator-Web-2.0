@@ -102,8 +102,8 @@ test("flip and step buttons carry distinguishing accessible names", () => {
   assert.match(teaching, /aria-label=\{`\$\{m\.restartSteps\}\$\{punct\(locale\)\.colon\}\$\{title\}`\}/);
   // Other repeated generic controls: annotation, node buttons, groups.
   assert.match(teaching, /aria-label=\{`\$\{m\.annotation\}\$\{punct\(locale\)\.colon\}/);
-  assert.match(teaching, /aria-label=\{`\$\{item\.label\}（\$\{title\}）`\}/);
-  assert.match(teaching, /role="group" aria-label=\{`\$\{title\}（\$\{m\.versionTask\}）`\}/);
+  assert.match(teaching, /aria-label=\{`\$\{item\.label\}\$\{punct\(locale\)\.open\}\$\{title\}\$\{punct\(locale\)\.close\}`\}/);
+  assert.match(teaching, /role="group" aria-label=\{`\$\{title\}\$\{punct\(locale\)\.open\}\$\{m\.versionTask\}\$\{punct\(locale\)\.close\}`\}/);
   // BlockView supplies per-card labels from the front text / glossary term.
   const blockView = read("components/course/BlockView.tsx");
   assert.match(blockView, /label: cardLabel\(card\.front\)/);

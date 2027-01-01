@@ -9,6 +9,7 @@
  */
 import { useState, type ReactNode } from "react";
 import { paragraphs } from "@/lib/course/paragraphs";
+import { punct } from "@/lib/punct";
 import styles from "./BlockView.module.css";
 
 /** Body text split into paragraphs, with an optional reply to an earlier choice. */
@@ -32,6 +33,7 @@ export function RichProse({ body, reply }: { body?: string; reply?: string }) {
  * done the work that unlocks it, then opens and closes by hand.
  */
 export function GatedReveal({
+  locale = "zh",
   id,
   locked,
   lockedText,
@@ -40,6 +42,7 @@ export function GatedReveal({
   label,
   children,
 }: {
+  locale?: string;
   id: string;
   locked: boolean;
   lockedText: string;
@@ -64,7 +67,7 @@ export function GatedReveal({
       <button
         type="button"
         className="btn-secondary"
-        aria-label={label ? `${shown ? hideText : showText}：${label}` : undefined}
+        aria-label={label ? `${shown ? hideText : showText}${punct(locale).colon}${label}` : undefined}
         aria-expanded={shown}
         aria-controls={panelId}
         onClick={() => setExpanded(!shown)}

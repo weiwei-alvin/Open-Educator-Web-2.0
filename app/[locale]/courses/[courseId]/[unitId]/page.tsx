@@ -100,6 +100,7 @@ export default async function UnitPage({ params }: Props) {
       return (
         <AnalysisReport
           key={panel}
+          locale={locale}
           courseId={courseId}
           unit={analysisUnit}
           messages={m.analysisReport}

@@ -1,5 +1,14 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-01（霸丸：修三項小問題——英文首頁 go wrong、深讀星號斜體、英文全形冒號，經 Composio 推 main）
+最後更新：2027-01-01（霸丸：收尾全形標點——primitives／teaching aria-label 改走 locale 標點，經 Composio 推 main）
+## 2027-01-01 霸丸：收尾全形標點（小卡派工）
+
+- **primitives／teaching aria-label**：上一件留待後續的寫死全形括號／冒號全數改走 `lib/punct.ts`：`GatedReveal` 冒號，時間軸／熱點／版本卡／點陣圖／科目卡的節點與 group 括號、可修改作業單隱藏欄位名括號；`RichTextBlock`／`KnowledgeCard`／`Dialogue`／`Timeline`／`InlineQuiz`／媒體／版本／作業單／點陣／科目等元件補 `locale` 傳遞（含 `WidgetShell` 標籤冒號），`BlockView` 逐一傳入，中文維持全形、英文半形。
+- **順手掃全站同類**：`BlockView` rubric／scale／sort 的「｜」、播放器「（已完成）」、結業報告編輯 aria-label 與「、」列舉、分析報告「、」與括號（含下載檔）、M0 診斷「M4、M5」與習慣列舉、我的學習／作品集／練習的單元冒號、課程大綱能力證據／模組冒號與列舉，皆改走 locale 標點。內容檔與中文文案不動（`NewSectionExample` 中文範例、能力對照表中文域名稱維持原樣）。
+- **測試**：`tests/small-fixes.test.ts` 新增全站掃描，鎖定 components／app 不再寫死全形標點（註解與中英冒號解析除外）；a11y 測試的時間軸／版本卡斷言同步改驗 locale 括號，意圖不變。
+- **核對**：開工與推送前拉最新 main `325e80f`（修三項小問題），無他人新 commit，未覆蓋他人工作；內容檔未動，part 登記不變。
+- **驗證（本機）**：`npm test` 315/315、`npm run check:content` 通過、`npm run lint` 0 errors（5 既有 warnings）、`npx next typegen` 後 `npx tsc --noEmit` 0 errors。未驗證：部署後線上頁面、螢幕閱讀器（實作與驗收分開）。
+- **推送**：經霸丸自己的 Composio 連接推上 main（Dave 同意處理此 repo；所有連接走 Composio、用霸丸自己的連接）。
+
 ## 2027-01-01 霸丸：修三項小問題（小卡派工）
 
 - **英文首頁「gowrong」**：首頁主題把「wrong」紅筆圈起（`MarkedTopic`，inline-block 會吃掉前面的空格），英文版圈起的字加上 `margin-inline-start` 保留字距，讀作「go wrong」；中文稿紙版不變。

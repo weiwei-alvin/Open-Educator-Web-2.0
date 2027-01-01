@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { punct } from "@/lib/punct";
 import { Fragment, useMemo, useSyncExternalStore } from "react";
 import { read, subscribe } from "@/lib/browser-store";
 import { conceptMarks, parseProgress, progressKey, understood } from "@/lib/course/progress";
@@ -139,7 +140,7 @@ export function Portfolio({ part, messages: m, worksheet: w, experiment, practic
               <li key={unit.id}>
                 <p>
                   <Link href={courseUnitHref(locale, flagshipCourse.id, unit.id)}>
-                    {unit.label}：{unit.title}
+                    {unit.label}{punct(locale).colon}{unit.title}
                   </Link>{" "}
                   <StatusTag>{m.flagship.status[status]}</StatusTag>
                 </p>

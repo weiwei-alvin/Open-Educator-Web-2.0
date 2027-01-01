@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { punct } from "@/lib/punct";
 import { useState, useSyncExternalStore } from "react";
 import { read, subscribe } from "@/lib/browser-store";
 import { buildCapstone } from "@/lib/course/capstone";
@@ -116,7 +117,7 @@ export function CoursePractice({ locale, courseId, units, pieceTitles, messages:
             {unfinished.map((unit) => (
               <li key={unit.id}>
                 <Link href={`${course}/${unit.id}`}>
-                  {m.course.blockedUnit.replace("{unit}", `${unit.label}：${unit.title}`)}
+                  {m.course.blockedUnit.replace("{unit}", `${unit.label}${punct(locale).colon}${unit.title}`)}
                 </Link>
               </li>
             ))}

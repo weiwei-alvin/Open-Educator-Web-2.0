@@ -20,7 +20,7 @@ type Props = {
 export function DiagnosticReport({ locale = "zh", courseId, unit, messages: m, mode }: Props) {
   const p = punct(locale);
   const { progress } = useProgress(courseId, unit);
-  const d = buildDiagnostic(unit, progress);
+  const d = buildDiagnostic(unit, progress, locale);
   const hasData = Boolean(d.initialJudgment || d.goal || d.groups.some((group) => group.average !== null));
 
   if (!hasData) {

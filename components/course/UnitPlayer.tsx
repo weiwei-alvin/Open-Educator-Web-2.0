@@ -195,7 +195,7 @@ export function UnitPlayer({ locale = "zh", courseId, unit, loadUnit, unitIds, m
               <li key={id}>
                 <button
                   type="button"
-                  aria-label={`${index + 1} ${title}${index < progress.reached || progress.finished ? `（${m.doneStep}）` : ""}`}
+                  aria-label={`${index + 1} ${title}${index < progress.reached || progress.finished ? `${punct(locale).open}${m.doneStep}${punct(locale).close}` : ""}`}
                   aria-current={!progress.finished && index === progress.step ? "step" : undefined}
                   onClick={() => goTo(index)}
                 >

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { punct } from "@/lib/punct";
 import { TrackLink } from "@/components/navigation/TrackLink";
 import { notFound } from "next/navigation";
 import { Icon } from "@/components/Icon";
@@ -254,12 +255,12 @@ export default async function SyllabusPage({ params }: Props) {
                 <li key={c.competencyId}>
                   {localize(c.label, lang)}
                   <br />
-                  {m.competencyEvidence}：{localize(c.evidenceHint, lang)}
+                  {m.competencyEvidence}{punct(lang).colon}{localize(c.evidenceHint, lang)}
                   {modules.length > 0 && (
                     <>
                       <br />
-                      {m.competencyModules}：
-                      {modules.map((mod) => mod.label).join("、")}
+                      {m.competencyModules}{punct(lang).colon}
+                      {modules.map((mod) => mod.label).join(punct(lang).join)}
                     </>
                   )}
                   <br />
@@ -292,7 +293,7 @@ export default async function SyllabusPage({ params }: Props) {
           {view.modules.map((mod) => (
             <li key={mod.unitId}>
               <span className={styles.code}>{mod.label}</span>
-              {mod.name}：{mod.question}
+              {mod.name}{punct(lang).colon}{mod.question}
             </li>
           ))}
         </ol>

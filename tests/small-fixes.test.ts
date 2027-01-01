@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import { test } from "node:test";
 import { citationParts } from "../lib/course/citation.ts";
 import { loadCourse } from "../lib/course/load.ts";
@@ -61,4 +61,30 @@ test("English punctuation is halfwidth, Chinese keeps fullwidth", () => {
 test("English home topic keeps the word gap before the circled word", () => {
   const css = readFileSync("components/MarkedTopic.module.css", "utf8");
   assert.match(css, /\.ruled \.marked \{[^}]*margin-inline-start/);
+});
+
+test("no hardcoded fullwidth punctuation in component/interface code", () => {
+  const files: string[] = [];
+  const walk = (dir: string) => {
+    for (const entry of readdirSync(dir, { withFileTypes: true })) {
+      const path = `${dir}/${entry.name}`;
+      if (entry.isDirectory()) walk(path);
+      else if (/\.(tsx|ts)$/.test(entry.name)) files.push(path);
+    }
+  };
+  walk("components");
+  walk("app");
+  const offenders: string[] = [];
+  for (const file of files) {
+    if (file.endsWith("NewSectionExample.tsx")) continue;
+    readFileSync(file, "utf8").split("\n").forEach((line, index) => {
+      const code = line.replace(/\/\*.*?\*\//g, "").trim();
+      if (code.startsWith("*") || code.startsWith("//") || code.startsWith("/*")) return;
+      if (/split\(\/\[/.test(line)) return; // parsing both colon forms
+      // Locale-conditional punctuation and the punct helper itself are fine.
+      if (/locale ===|lang ===|punct\(/.test(line)) return;
+      if (/[（）：｜、]/.test(code)) offenders.push(`${file}:${index + 1}: ${line.trim()}`);
+    });
+  }
+  assert.deepEqual(offenders, []);
 });

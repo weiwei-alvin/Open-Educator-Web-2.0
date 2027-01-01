@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { punct } from "@/lib/punct";
 import { useMemo, type ReactNode } from "react";
 import type { Course, WorksheetBlock } from "@/lib/course/types";
 import { formatDay } from "@/lib/download";
@@ -204,7 +205,7 @@ export function MyLearning(props: Props) {
         {flagship.started && flagship.next && (
           <p>
             <Link href={moduleHref(flagship.next.unit.id)}>
-              {fill(m.flagship.continueNext, { module: `${flagship.next.unit.label}：${flagship.next.unit.title}` })}
+              {fill(m.flagship.continueNext, { module: `${flagship.next.unit.label}${punct(locale).colon}${flagship.next.unit.title}` })}
             </Link>
           </p>
         )}
@@ -213,7 +214,7 @@ export function MyLearning(props: Props) {
             <li key={unit.id}>
               <span>
                 <Link href={moduleHref(unit.id)}>
-                  {unit.label}：{unit.title}
+                  {unit.label}{punct(locale).colon}{unit.title}
                 </Link>
               </span>
               <span className={styles.state}>

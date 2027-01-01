@@ -1,4 +1,5 @@
 import { checkState, type Progress } from "./progress.ts";
+import { punct } from "../punct.ts";
 import { isCheck, type Block, type Unit } from "./types.ts";
 
 /**
@@ -10,7 +11,7 @@ import { isCheck, type Block, type Unit } from "./types.ts";
 const focusModules: Record<string, string> = {
   outcomes: "M2",
   understanding: "M3",
-  assessment: "M4、M5",
+  assessment: "M4{join}M5",
   learning: "M6",
   alignment: "M7",
   evaluation: "M8",
@@ -32,7 +33,7 @@ export type Diagnostic = {
   goal: string;
 };
 
-export function buildDiagnostic(unit: Unit<string>, progress: Progress): Diagnostic {
+export function buildDiagnostic(unit: Unit<string>, progress: Progress, locale = "zh"): Diagnostic {
   const blocks = new Map<string, Block<string>>();
   for (const step of unit.steps) for (const block of step.blocks) blocks.set(block.id, block);
 
@@ -64,7 +65,7 @@ export function buildDiagnostic(unit: Unit<string>, progress: Progress): Diagnos
         | "correct"
         | "unclear"
         | "unanswered",
-      focus: focusModules[group.id] ?? "",
+      focus: (focusModules[group.id] ?? "").replace("{join}", punct(locale).join),
     };
   });
 
@@ -84,7 +85,7 @@ export function buildDiagnostic(unit: Unit<string>, progress: Progress): Diagnos
     habits: [
       { label: "habit-start", value: choiceLabel("m0-habit-start") },
       { label: "habit-timing", value: choiceLabel("m0-habit-timing") },
-      { label: "habit-success", value: multiLabels("m0-habit-success").join("、") },
+      { label: "habit-success", value: multiLabels("m0-habit-success").join(punct(locale).join) },
     ],
     groups,
     focus: [...new Set(focus)],
