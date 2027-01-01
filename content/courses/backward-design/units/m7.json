@@ -282,6 +282,14 @@
                 "zh": "三階段設計與對齊審查的架構背景（書目已核，章節對應為依公開目錄推論，2027-01-01；未讀全文，頁碼未核）。",
                 "en": "Framework background for three-stage design and alignment review (bibliography checked, chapter correspondence inferred from the public table of contents, 2027-01-01; full text not read, page numbers not verified)."
               }
+            },
+            {
+              "citation": "Cohen, S. A. (1987). Instructional alignment: Searching for a magic bullet. *Educational Researcher, 16*(8), 16–20.",
+              "url": "https://doi.org/10.3102/0013189X016008016",
+              "supports": {
+                "zh": "想深讀看這篇：對齊研究的早期經典，說明目標、教學與評量對準時學習效果為什麼差這麼多。",
+                "en": "For deeper reading: an early classic of alignment research on why outcomes differ so much when goals, instruction, and assessment line up."
+              }
             }
           ],
           "when": [

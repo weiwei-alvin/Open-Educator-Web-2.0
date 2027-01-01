@@ -1,5 +1,13 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-01（球球：修還原備份鍵盤焦點不可見＋repo homepage/description 改 Cloudflare，經 Composio 推 main）
+最後更新：2027-01-01（霸丸：Backward Design 深讀清單九卡補齊，經 Composio 推 main）
+## 2027-01-01 霸丸：Backward Design 深讀清單（小卡派工）
+
+- **深讀條目**：9 張方法卡（M0–M8 各一）各在 `sources` 末尾補一條「想深讀看這篇」：M0 Hattie & Timperley (2007)、M1 Richards (2013)、M2 Krathwohl (2002)、M3 Barnett & Ceci (2002)、M4 Kane (2013)、M5 Gulikers et al. (2004)、M6 van de Pol et al. (2010)、M7 Cohen (1987)、M8 Black & Wiliam (2009)，皆附 DOI 公開連結（`sources[].url`）與一句話推薦理由，中英同步、中文「您」。九條文獻標題／作者／年份／期刊卷期頁碼／DOI 經公開來源查證（2027-01-01），待補 0 條；未逐一實際開啟 DOI 連結、未讀全文，supports 只寫推薦理由。
+- **檔案**：`units/m0.part2.json`、`m1.part4.json`、`m2.json`、`m3.json`（維持原 1 空格縮排）、`m4.json`、`m5.json`、`m6.part2.json`、`m7.json`、`m8.json`（各 +8 行，皆未超過 100,000 bytes）、`docs/backward-design/method-card-page-check.md`（新增深讀清單核對表）。不需改程式，schema／types／BlockView 已支援 `sources[].url`；part 登記不變。
+- **核對**：開工與推送前 pull，main 停在 `0f8e110`（球球焦點修復）；course.json 與 catalog.ts part 登記未動、既有測試未覆蓋。
+- **驗證（本機）**：`npm test` 303/303、`npm run check:content` 通過、`npm run lint` 0 errors（5 既有 warnings）、`npx next typegen` 後 `npx tsc --noEmit` 0 errors。未驗證：DOI 連結逐一開啟、部署後線上頁面、螢幕閱讀器（實作與驗收分開）。
+- **推送**：經霸丸自己的 Composio 連接推上 main（Dave 同意處理此 repo；所有連接走 Composio、用霸丸自己的連接）。
+
 ## 2027-01-01 球球：還原備份焦點可見＋repo metadata 改 Cloudflare（小卡派工，驗收回報修復）
 
 - **焦點修復**：首頁 Tab 第 4 下焦點落在頁首「還原備份」的隱藏 file input（`visually-hidden` 1px 裁切盒仍在 Tab 順序內，全域 `:focus-visible` 外框被裁掉，看不到焦點）。修法：`components/BackupMenu.tsx` 的 file input 加 `tabIndex={-1}` 與 `aria-hidden`，鍵盤焦點只落在可見的「還原備份」按鈕上，外框用全域 `:focus-visible`（3px `--ink`＋雙色 ring），與「我的學習」等既有控制項一致。全站檢查同類控制項：僅有兩個 file input，另一處 `components/course/CapstoneReport.tsx` 結業報告還原原本是 label 包 `hidden` input，鍵盤根本到不了；改為可見 `btn-secondary` 按鈕開啟同樣移出 Tab 順序的 input，並在選檔後清空 value（可重選同一檔案）。其餘自訂控制項（radio/checkbox 原生 input、summary、academy 搜尋、rich editor）皆有全域或既有 `:focus-visible` 樣式；`outline: none` 僅用於程式移焦的標題／dialog 容器／main，非 Tab 停靠點，未動。

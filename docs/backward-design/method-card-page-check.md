@@ -130,3 +130,25 @@ DOI（與既有 APA 7 統一格式一致），已核 DOI 只記在本表。
 - 兩班案例區分：M0 陳老師班為案例甲（30 位，4/30），M2–M8 貫穿案例為
   案例乙（28 位，24/28、9/28 位嘗試使用超過一次、嘗試使用的 32% 用對），
   M0 案例註記明寫兩班不同、數字不可混算；案例數據本身未更動。
+
+## 深讀清單（霸丸，2027-01-01）
+
+小卡派工：每張方法卡補一條「想深讀看這篇」，真實 paper 附公開連結
+（DOI），一句話說明為什麼讀它。九條皆經公開來源查證標題／作者／
+年份／期刊卷期頁碼／DOI（2027-01-01），待補 0 條；未逐一實際開啟
+DOI 連結、未讀全文，supports 只寫推薦理由，不宣稱核對內文主張。
+
+| 模組 | 方法卡 | 深讀文獻 | DOI |
+|---|---|---|---|
+| M0 | 三格對齊檢查 | Hattie & Timperley (2007). The power of feedback. *Review of Educational Research, 77*(1), 81–112. | 10.3102/003465430298487 |
+| M1 | 從終點往回設計 | Richards (2013). Curriculum approaches in language teaching: Forward, central, and backward design. *RELC Journal, 44*(1), 5–33. | 10.1177/0033688212473293 |
+| M2 | 可驗證成果四要素 | Krathwohl (2002). A revision of Bloom's taxonomy: An overview. *Theory Into Practice, 41*(4), 212–218. | 10.1207/s15430421tip4104_2 |
+| M3 | 去提示三問 | Barnett & Ceci (2002). When and where do we apply what we learn? A taxonomy for far transfer. *Psychological Bulletin, 128*(4), 612–637. | 10.1037/0033-2909.128.4.612 |
+| M4 | 主張—證據—替代解釋 | Kane (2013). Validating the interpretations and uses of test scores. *Journal of Educational Measurement, 50*(1), 1–73. | 10.1111/jedm.12000 |
+| M5 | 真實任務四判準 | Gulikers, Bastiaens, & Kirschner (2004). A five-dimensional framework for authentic assessment. *Educational Technology Research and Development, 52*(3), 67–86. | 10.1007/BF02504676 |
+| M6 | 思考外顯示範與鷹架撤除 | van de Pol, Volman, & Beishuizen (2010). Scaffolding in teacher–student interaction: A decade of research. *Educational Psychology Review, 22*(3), 271–296. | 10.1007/s10648-010-9127-6 |
+| M7 | 沿核心能力追三格對齊 | Cohen (1987). Instructional alignment: Searching for a magic bullet. *Educational Researcher, 16*(8), 16–20. | 10.3102/0013189X016008016 |
+| M8 | 試教與修正循環 | Black & Wiliam (2009). Developing the theory of formative assessment. *Educational Assessment, Evaluation and Accountability, 21*(1), 5–31. | 10.1007/s11092-008-9068-5 |
+
+套用位置：各卡 `sources` 末尾新增一條（含 `url`），中英同步、
+中文「您」；九檔皆未超過 100,000 bytes。
