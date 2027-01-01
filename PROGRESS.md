@@ -1,6 +1,6 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
-最後更新：2027-01-01（Claude：微課程聊天英文模式修復，分支 `claude/project-thread-ijbywm`，本機 commit 未推送）
+最後更新：2027-01-01（Claude：微課程聊天英文模式修復，分支 `claude/project-thread-ijbywm`，已推送，草稿 PR）
 ## 2027-01-01 Claude：微課程聊天英文模式修復（分支 `claude/project-thread-ijbywm`，基於 `origin/main` `89c9303`）
 
 - **做了什麼**：
@@ -9,7 +9,7 @@
   - `agent/oew/oew_micro_course.hocon`：加語言硬規則（英文提問全英文回覆、只附 /en/ 網址、委派時 request 用老師的語言）。`agent/build.mjs` 的模組表改為中英名稱、說明與網址並列。
 - **驗證（本機）**：`npm test` 269/269、`npm run lint` 0 錯誤（5 個既有警告）、`npm run build`、`tsc --noEmit` 通過；新增 `agent/tests/chat-language.e2e.mjs`，真 Chrome 中英共 4 項通過（假模型）。
 - **未驗證**：真模型（Llama 3.3）是否每次遵守英文與 /en/ 規則、公開站、其他 e2e。做的人不驗自己，待獨立驗收。
-- **下一步**：戴良維核准推送與開 PR；部署後用英文頁實測真模型。
+- **下一步**：獨立驗收並合併；部署後用英文頁實測真模型。
 最後更新：2027-01-01（Claude：SEO、legacy 封存、實機檢查紀錄，分支 `claude/project-thread-pe67lz`，已推送，草稿 PR 5）
 ## 2027-01-01 Claude：sitemap 與分享預覽＋legacy 封存把關＋檢查紀錄（分支 `claude/project-thread-pe67lz`，基於 `origin/main` `ca764dd`）
 
