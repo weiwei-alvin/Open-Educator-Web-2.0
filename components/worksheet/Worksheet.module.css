@@ -98,3 +98,5 @@
   line-height: 1.7;
 }
 .richEditor:focus { outline: 2px solid currentColor; outline-offset: 1px; }
+.reason { margin-top: var(--space-1); }
+.checkActions { display: flex; flex-wrap: wrap; gap: 0 var(--space-3); }

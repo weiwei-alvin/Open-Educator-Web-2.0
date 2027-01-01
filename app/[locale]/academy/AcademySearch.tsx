@@ -49,6 +49,9 @@ export function AcademySearch({
     if (browse) browse.hidden = Boolean(query.trim());
   }, [query]);
 
+  const [announced, setAnnounced] = useState<{ turn: number; text: string }>({ turn: 0, text: "" });
+  const firstCount = useRef(true);
+
   const results = useMemo(() => {
     const found = searchAcademy(entries, query, kind);
     // Default view (nothing typed, all kinds): open courses, paths and
@@ -59,6 +62,24 @@ export function AcademySearch({
     }
     return found;
   }, [entries, query, kind]);
+
+  // Announce the result count once typing pauses, not on every keystroke
+  // (D-22). The first render is skipped: nothing changed yet.
+  useEffect(() => {
+    if (firstCount.current) {
+      firstCount.current = false;
+      return;
+    }
+    const timer = setTimeout(
+      () =>
+        setAnnounced((prev) => ({
+          turn: prev.turn + 1,
+          text: copy.results.replace("{count}", String(results.length)),
+        })),
+      600,
+    );
+    return () => clearTimeout(timer);
+  }, [results.length, query, kind, copy.results]);
 
   return (
     <section className={styles.search} aria-label={copy.label}>
@@ -119,8 +140,11 @@ export function AcademySearch({
           </button>
         ))}
       </div>
-      <p className={styles.searchCount} role="status">
+      <p className={styles.searchCount}>
         {copy.results.replace("{count}", String(results.length))}
+      </p>
+      <p className="visually-hidden" role="status" aria-live="polite" aria-atomic="true">
+        <span key={announced.turn}>{announced.text}</span>
       </p>
       {results.length === 0 ? (
         <p className={styles.emptyDomain}>{copy.empty}</p>

@@ -7,6 +7,7 @@ import { formatDay } from "@/lib/download";
 import type { RoundState } from "@/lib/experiment/round";
 import type { Messages } from "@/lib/i18n";
 import {
+  courseModules,
   courseOverview,
   dimensions,
   lastPlace,
@@ -20,8 +21,8 @@ import {
   type Round,
   type Suggestion,
 } from "@/lib/learning/engine";
-import { syllabusHref, unitHref } from "@/lib/course/routes";
-import { flagshipState } from "@/lib/learning/flagship";
+import { practiceHref, syllabusHref, unitHref } from "@/lib/course/routes";
+import { flagshipEntry } from "@/lib/learning/flagship";
 import type { Locale } from "@/lib/locale";
 import type { Level } from "@/lib/portfolio/experiment";
 import type { CourseState } from "@/lib/portfolio/practice";
@@ -67,12 +68,20 @@ export function MyLearning(props: Props) {
   if (!ready || !today || !roundToday) return <p role="status">{m.loading}</p>;
 
   const examples = examplesOf(block);
-  const learning: Learning = { course, progress, portfolio, examples, rounds, today, roundToday };
+  const flagshipCourseEntry = flagshipEntry(flagshipCourse, flagshipProgress);
+  const learning: Learning = {
+    courses: [{ course, progress, kind: "micro" }, flagshipCourseEntry],
+    portfolio,
+    examples,
+    rounds,
+    today,
+    roundToday,
+  };
   const pending = pendingReports(learning);
   const tasks = suggestions(learning);
   const overview = courseOverview(learning);
   const counts = dimensions(learning);
-  const flagship = flagshipState(flagshipCourse, flagshipProgress);
+  const flagship = courseModules(flagshipCourseEntry);
   const moduleHref = (id: string) => unitHref(locale, flagshipCourse.id, id);
 
   const day = (value: string) => formatDay(value, locale);
@@ -216,7 +225,7 @@ export function MyLearning(props: Props) {
           ))}
         </ol>
         <p className="prose">
-          <Link href={`${courseHref}/practice`}>{m.flagship.practice}</Link>
+          <Link href={practiceHref(locale, flagshipCourse.id)}>{m.flagship.practice}</Link>
           {locale === "zh" ? "。" : ". "}
           {m.flagship.practiceNote}
         </p>

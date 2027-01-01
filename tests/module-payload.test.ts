@@ -108,6 +108,7 @@ test("playerMessages carries every player key and nothing else", () => {
     "analysisReport",
     "capstone",
     "practiceReport",
+    "prepost",
   ];
   assert.deepEqual(
     Object.keys(picked).sort(),

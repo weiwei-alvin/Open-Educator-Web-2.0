@@ -2,12 +2,21 @@
 
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { Suspense, useMemo, useState } from "react";
+import { Suspense, useMemo, useState, useSyncExternalStore } from "react";
+import { read, subscribe, write } from "@/lib/browser-store";
 import type { Unit, WorksheetBlock } from "@/lib/course/types";
 import { download, fileDate, formatDate } from "@/lib/download";
 import type { Messages } from "@/lib/i18n";
 import type { Locale } from "@/lib/locale";
-import { checkSheet } from "@/lib/portfolio/checks";
+import {
+  CALIBRATION_KEY,
+  calibrationSummary,
+  dismissCheck,
+  emptyCalibration,
+  parseCalibration,
+  visibleChecks,
+} from "@/lib/portfolio/check-calibration";
+import { checkSheet, type Check } from "@/lib/portfolio/checks";
 import { planMarkdown } from "@/lib/portfolio/export";
 import {
   changedSincePlan,
@@ -58,6 +67,12 @@ export function Worksheet({ locale, courseId, units, block, closing, messages: m
   const marks = useUnitMarks(courseId, units.map(({ id }) => id));
   const [checking, setChecking] = useState(false);
   const [problem, setProblem] = useState("");
+  // Screen-reader announcements (D-22): set only when the teacher presses
+  // check/finish. The visible results keep updating live while typing,
+  // but they are not a live region, so typing is never interrupted.
+  const [announcement, setAnnouncement] = useState<{ turn: number; text: string }>({ turn: 0, text: "" });
+  const announce = (text: string) =>
+    setAnnouncement((prev) => ({ turn: prev.turn + 1, text }));
   const examples = useMemo(() => examplesOf(block), [block]);
   const initialSheet = useMemo(() => initialSheetForTrack(block, track), [block, track]);
 
@@ -65,7 +80,18 @@ export function Worksheet({ locale, courseId, units, block, closing, messages: m
   const sheet = activeSheetForTrack(record, block, track);
   const plan = planNow(sheet, examples);
   const label = (field: SheetField) => block.fields.find(({ id }) => id === field)?.label ?? field;
-  const checks = checking ? checkSheet(sheet, examples) : [];
+  // "This reminder doesn't apply" marks live only in this browser (D-17).
+  const calibrationRaw = useSyncExternalStore(subscribe, () => read(CALIBRATION_KEY), () => null);
+  const calibration = useMemo(() => parseCalibration(calibrationRaw), [calibrationRaw]);
+  const dismissedTotal = calibrationSummary(calibration).total;
+  const checks = checking ? visibleChecks(checkSheet(sheet, examples), calibration) : [];
+  const reason = (check: Check) =>
+    m.check.reason[check.id]
+      .replace("{field}", label(check.field))
+      .replace("{words}", check.matched.join(locale === "zh" ? "、" : ", "))
+      .replace("{context}", (check.context ?? []).join(locale === "zh" ? "、" : ", "));
+  const dismiss = (check: Check) =>
+    write(CALIBRATION_KEY, JSON.stringify(dismissCheck(calibration, check)));
   const missingRequired = checking ? missingFields(plan.fields) : [];
   const saved = record?.plan;
   const locked = record !== undefined && isLocked(record);
@@ -85,12 +111,31 @@ export function Worksheet({ locale, courseId, units, block, closing, messages: m
   function finish() {
     const missing = missingFields(plan.fields);
     if (!record || missing.length > 0) {
-      setProblem(m.finish.missing.replace("{fields}", missing.map(label).join(locale === "zh" ? "、" : ", ")));
+      const text = m.finish.missing.replace("{fields}", missing.map(label).join(locale === "zh" ? "、" : ", "));
+      setProblem(text);
+      announce(text);
       focus(missing[0]);
       return;
     }
     setProblem("");
-    updatePortfolio((stored) => savePlan(stored, record.id, examples, new Date(), marks));
+    const now = new Date();
+    updatePortfolio((stored) => savePlan(stored, record.id, examples, now, marks));
+    announce(`${m.finish.saved} ${m.finish.savedAt.replace("{date}", formatDate(now.toISOString(), locale))}`);
+  }
+
+  function runCheck() {
+    setChecking(true);
+    const found = checkSheet(sheet, examples);
+    const missing = missingFields(plan.fields);
+    const summary =
+      found.length > 0 || missing.length > 0
+        ? m.check.found.replace("{n}", String(found.length + missing.length))
+        : m.check.clear;
+    announce(
+      missing.length > 0
+        ? `${summary} ${m.check.missingRequired.replace("{fields}", missing.map(label).join(locale === "zh" ? "、" : ", "))}`
+        : summary,
+    );
   }
 
   function another() {
@@ -110,8 +155,15 @@ export function Worksheet({ locale, courseId, units, block, closing, messages: m
   return (
     <>
       <div className={`screen-only ${styles.sheet}`}>
-        <p className={`${styles.notice} small`} role={cannotSave ? "alert" : undefined}>
+        <p
+          className={`${styles.notice} small`}
+          role={cannotSave ? "alert" : undefined}
+          aria-live={cannotSave ? "assertive" : undefined}
+        >
           {cannotSave ? m.cannotSave : m.privacy}
+        </p>
+        <p className="visually-hidden" role="status" aria-live="polite" aria-atomic="true">
+          <span key={announcement.turn}>{announcement.text}</span>
         </p>
         {locked && <p className="prose">{m.finish.locked}</p>}
 
@@ -227,11 +279,11 @@ export function Worksheet({ locale, courseId, units, block, closing, messages: m
             <h2 id="check-title">{m.check.title}</h2>
             <p className="muted small prose">{m.check.note}</p>
             <div className={buttons.actions}>
-              <button type="button" className={buttons.quiet} onClick={() => setChecking(true)}>
+              <button type="button" className={buttons.quiet} onClick={runCheck}>
                 {m.check.button}
               </button>
             </div>
-            <div role="status" className="stack">
+            <div className="stack">
               {checking && (
                 <p className="prose">
                   {checks.length > 0 || missingRequired.length > 0
@@ -249,15 +301,35 @@ export function Worksheet({ locale, courseId, units, block, closing, messages: m
               )}
               {checks.length > 0 && (
                 <ul className={styles.checks}>
-                  {checks.map(({ id, field }) => (
-                    <li key={id}>
-                      <p>{m.check.items[id]}</p>
-                      <button type="button" className={styles.go} onClick={() => focus(field)}>
-                        {m.check.go.replace("{field}", label(field))}
-                      </button>
+                  {checks.map((check) => (
+                    <li key={check.id}>
+                      <p>{m.check.items[check.id]}</p>
+                      <p className={`muted small ${styles.reason}`}>{reason(check)}</p>
+                      <div className={styles.checkActions}>
+                        <button type="button" className={styles.go} onClick={() => focus(check.field)}>
+                          {m.check.go.replace("{field}", label(check.field))}
+                        </button>
+                        <button type="button" className={styles.go} onClick={() => dismiss(check)}>
+                          {m.check.dismiss}
+                        </button>
+                      </div>
                     </li>
                   ))}
                 </ul>
+              )}
+              {checking && dismissedTotal > 0 && (
+                <div>
+                  <p className="muted small prose">
+                    {m.check.dismissed.replace("{n}", String(dismissedTotal))}
+                  </p>
+                  <button
+                    type="button"
+                    className={styles.go}
+                    onClick={() => write(CALIBRATION_KEY, JSON.stringify(emptyCalibration))}
+                  >
+                    {m.check.restore}
+                  </button>
+                </div>
               )}
             </div>
           </section>
@@ -288,7 +360,7 @@ export function Worksheet({ locale, courseId, units, block, closing, messages: m
                 {m.file.print}
               </button>
             </div>
-            <div role="status" className="stack prose">
+            <div className="stack prose">
               {problem && <p>{problem}</p>}
               {saved && !problem && (
                 <>

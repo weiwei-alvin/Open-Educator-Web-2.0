@@ -10,7 +10,7 @@ import { flagshipState } from "@/lib/learning/flagship";
 import { download, fileDate, formatDate, formatDay } from "@/lib/download";
 import type { Messages } from "@/lib/i18n";
 import { portfolioJson, portfolioMarkdown, type ProgressLine } from "@/lib/portfolio/export";
-import { courseState } from "@/lib/portfolio/practice";
+import { coursePracticeState, courseState } from "@/lib/portfolio/practice";
 import { changedSincePlan, removeRecord, setCurrent, type MicroCourseRecord } from "@/lib/portfolio/record";
 import { practiceFacts, reflectionFacts, timeline } from "@/lib/portfolio/timeline";
 import { examplesOf, planNow } from "@/lib/portfolio/worksheet";
@@ -33,6 +33,18 @@ export function Portfolio({ part, messages: m, worksheet: w, experiment, practic
   const flagshipUnits = useMemo(() => flagshipCourse.units.filter(({ status }) => status === "open"), [flagshipCourse]);
   const flagshipProgress = useCourseProgress(flagshipCourse.id, flagshipUnits);
   const flagship = flagshipState(flagshipCourse, flagshipProgress);
+  const flagshipPractice = portfolio.coursePractice[flagshipCourse.id];
+  const flagshipMarks = flagship.modules.map(({ unit, status }) => ({
+    id: unit.id,
+    started: status !== "not-started",
+    finished: status === "done",
+  }));
+  const flagshipOwnWork = [
+    flagshipProgress[flagshipUnits[flagshipUnits.length - 1]?.id]?.reflections["m8-task-8-1"],
+    flagship.works.find(({ id }) => id === "trial-revision")?.text,
+  ]
+    .filter(Boolean)
+    .join("\n\n");
   if (!ready) return <p role="status">{m.loading}</p>;
 
   const examples = examplesOf(block);
@@ -149,8 +161,25 @@ export function Portfolio({ part, messages: m, worksheet: w, experiment, practic
               </li>
             ))}
           </ol>
+          <h3>{m.flagship.practice}</h3>
           <p>
-            <Link href={`/${locale}/courses/${courseId}/practice`}>{m.flagship.practice}</Link>
+            <StatusTag>{p.states.names[coursePracticeState(flagshipPractice, flagshipMarks, flagshipOwnWork)]}</StatusTag>
+          </p>
+          {flagshipPractice && (
+            <dl className={styles.facts}>
+              <Fact name={p.schedule.day} text={day(flagshipPractice.lesson_on)} />
+              {flagshipPractice.report.saved &&
+                practiceFacts(flagshipPractice.report.saved.fields, p, day).map((fact) => (
+                  <Fact key={fact.name} name={fact.name} text={fact.text} />
+                ))}
+              {flagshipPractice.reflection.saved &&
+                reflectionFacts(flagshipPractice.reflection.saved.fields, p).map((fact) => (
+                  <Fact key={fact.name} name={fact.name} text={fact.text} />
+                ))}
+            </dl>
+          )}
+          <p>
+            <Link href={`/${locale}/courses/${flagshipCourse.id}/practice`}>{m.flagship.practice}</Link>
           </p>
         </section>
       )}

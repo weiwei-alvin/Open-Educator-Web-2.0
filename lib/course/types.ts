@@ -128,15 +128,17 @@ export type Step<L> = { id: string; title: L; /** Suggested minutes for this ste
 /**
  * Extra panels shown after a unit is finished, declared in the course
  * file so the generic unit route needs no per-course code (FIX-25).
- * "diagnostic" reads this unit, "diagnostic-echo" and "capstone" read
- * the whole course, "analysis" reads this unit, and a practice entry
- * links to another catalog course's classroom-practice page.
+ * "diagnostic" reads this unit, "diagnostic-echo", "capstone" and
+ * "prepost-contrast" read the whole course, "analysis" reads this unit,
+ * and a practice entry links to a catalog course's classroom-practice
+ * page (the course's own, for a full course; D-15).
  */
 export type AfterFinish =
   | "diagnostic"
   | "diagnostic-echo"
   | "analysis"
   | "capstone"
+  | "prepost-contrast"
   | { practiceCourseId: string };
 
 export type Unit<L> = {

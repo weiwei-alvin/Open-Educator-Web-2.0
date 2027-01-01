@@ -1,5 +1,26 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
+最後更新：2027-01-01（小卡：D-13 方法卡原典核對，分支 `d13-method-cards`，基於 `origin/main` `445098a`，本機 commit 未推送）
+## 2027-01-01 小卡：D-13 方法卡原典核對（9 卡 16 條來源主張，公開來源層級）
+
+- **做了什麼**：`docs/backward-design/method-card-page-check.md` 由舊表（3 卡 5 列、全部待核）擴為 9 卡 16 列逐項紀錄（主張／出處／核對方式／章節或頁碼結果／狀態／日期），核對來源為出版社目錄（Pearson UbD 目錄）、大學圖書館書目、期刊公開摘要／開放版、作者公開稿與出版紀錄；分級標示書目已核、章節對應已核（目錄）、章節對應為推論、頁碼已核、未核，不宣稱專家逐頁核對。
+- **更正兩處書目錯誤**（課程 JSON 中英同步）：Black & Wiliam (1998) 頁碼 139–148 → 139–144, 146–148（不連續，M0／M4）；Perkins & Salomon 1992 → 1994 並補編者 Husén & Postlethwaite、Vol. 11、pp. 6452–6457（1992 為作者稿日期，M3），其主張中未核到的「提示撤除」改標本課程教學推論。Biggs (1996) DOI 10.1007/BF00138871、Wood et al. (1976) DOI 10.1111/j.1469-7610.1976.tb00381.x 已核，只記核對表、頁面未附；其餘出處未查證到 DOI，不臆造。
+- **頁面標示**：16 條 method-card `supports`（m0、m1.part4、m2–m8）由「書目層級引用，未讀全文核對」升級為實際核對層級＋日期；推論對應的 6 條 UbD 主張明標推論；三本書保留「未讀全文，頁碼未核」。
+- **驗證（本機）**：`npm run check:content` 通過、`npm test` 231/231、`npm run lint` 0 errors（5 個既有 warnings）、`npx next typegen && npx tsc --noEmit` 0 errors。`tests/fix30-32-33.test.ts` 同步更新鎖定（9 卡齊全、誠實邊界、兩處更正）。
+- **未驗證／下一步**：三本書（UbD／Brookhart／Wiliam）全文頁碼未核、6 條章節對應為推論（M8「依學習證據修正設計」最弱）、期刊論文未逐頁核對、5 種出處 DOI 待查；需專家持書逐項定位後才可標「已核」並把頁碼寫入頁面。推送待戴良維核准。
+最後更新：2027-01-01（小卡：`D-22` aria-live 無障礙，分支 `d22-aria-live`，本機 commit 未推送）
+## 2027-01-01 小卡：`D-22` aria-live 無障礙（分支 `d22-aria-live`，基於 `origin/main` `445098a`）
+
+- **現況查證**：全 repo 明寫 `aria-live` 為 0 處；四個目標元件原本已有 `role="status"`（隱含 polite），但有三個真問題：回饋表單完成訊息是新插入節點（多半不播報）、工作表檢查／已儲存狀態會在打字時跟著變（播報干擾）、答對／看解答與表單送出後焦點掉到 `<body>`。
+- **做了什麼**（無新文案，播報文字全用既有中英訊息，中英同步、中文「您」不變）：
+  - `components/course/Check.tsx`：回饋區明寫 `aria-live="polite" aria-atomic="true"`（常駐 DOM，提示／解析變化即播報）；答對或看解答的當下把焦點移到解析區（僅轉換時，回到已完成題目不搶焦點）。
+  - `components/worksheet/Worksheet.tsx`：新增 visually-hidden polite live region，只在按下「檢查」／「完成」時播報一次摘要（檢查結果數＋必填缺漏／已儲存時間／缺欄位）；可見結果區移除 `role="status"`，打字時照舊即時更新但不播報。無法儲存（cannotSave）明寫 `aria-live="assertive"`（role=alert）。
+  - `app/[locale]/academy/AcademySearch.tsx`：結果數改 visually-hidden polite live region，停打 600ms 後播報一次（不逐鍵播報、首屏不播報）；可見計數移除 `role="status"`。
+  - `components/feedback/FeedbackForm.tsx`：單一常駐 polite live region 跨越表單卸載，成功感謝／錯誤皆播報；成功後焦點移至感謝訊息；送出中按鈕改 `aria-disabled`（＋handler 防重送），不再用 `disabled` 把焦點丟掉。`.notice` 補 `margin-top` 維持原間距。
+  - 新增 `tests/aria-live.test.ts`（靜態結構檢查 4 項，比照 `reading-page.test.ts` 模式）。
+- **驗證（本機）**：`npm test` 235/235（含新增 4 項）、`npm run lint` 0 errors（5 個既有 warnings）、`npx next typegen && npx tsc --noEmit` 0 errors。
+- **未驗證**：螢幕閱讀器實測（NVDA／JAWS／VoiceOver）未做，播報時機與焦點移動僅依 ARIA 慣例實作；鍵盤實走、CI、部署未做。本分支僅本機 commit，**未推送**，待戴良維核准。其他既有 `role="status"`（BlockView、UnitPlayer、Practice 等）不在本票範圍，未動。
+
 最後更新：2027-01-01（小卡：手機版首頁雙門堆疊＋漢堡選單，分支 `fix-mobile-home`，本機 commit 未推送）
 ## 2027-01-01 小卡：手機版首頁修復（雙門上下堆疊、標題縮小、漢堡選單、44px 觸控目標；分支 `fix-mobile-home`，基於 `origin/main` `9f3bf2f`）
 
@@ -443,3 +464,10 @@ pages.dev。刪舊單檔課程 JSON ×2 與 app/icon.svg，四支測試改 loadC
 驗證：npm test 241/241、lint 0 errors、build:agent 產 manifest 無範本值。
 未驗證／待辦：Worker 尚未部署（部署需核准，部署後 ALLOWED_ORIGINS 才生效，
 線上 403 在部署前仍在）；真模型品質；示範呼叫端網域待部署後加入 allowlist。
+- 2027-01-01（小卡）：D-17 工作表檢查校準（分支 `d17-checks-calibration`，基於 origin/main `445098a`，worktree `~/workspace/projects/oew-d17-wt`，本機 commit、未推送、未部署，主 worktree 未動）。
+  - 保留 `lib/portfolio/checks.ts` 固定 Regex 規則、不建 AI 評分；每條提醒帶觸發文字（`matched`，跨欄位衝突另帶 `context`），工作表逐條顯示「觸發原因」，中英同步、中文全「您」。
+  - 行動動詞庫擴充跨學科：朗讀／複述／改寫／翻譯／辯論、史料比對／考證／論證／引用史料、推導／證明／計算／列式／作圖、實驗／測量／提出假設／記錄數據／分析等，英文同步（derive／argue／prove／calculate／measure／analyze 等）；形近詞（說明書／計算機／實驗室／身分證明）不算產出。
+  - 老師可標「這項提醒不適用」（`lib/portfolio/check-calibration.ts`）：標記只存本機瀏覽器 `oew:check-calibration:v1`、不送出，相同觸發文字不再顯示、觸發改變再出現，畫面顯示已標總數可恢復全部；標記隨站台備份匯出供之後校準回看（依規則計數），不自動停用規則、不影響其他老師。校準紀錄 `docs/checks-calibration.md`。
+  - 誤報案例集 `tests/checks-calibration.test.ts`：英文／華語／歷史／數學／科學各中英一份好教案共 10 份，誤報 0/10（0%，手寫案例集、非課堂證據）；明顯問題 12 份全抓到且各只觸發對應一條；另有跨學科動詞正例、形近詞反例、觸發文字與不適用標記測試。
+  - 驗證：`npm test` 237/237（基線 231＋新增 6）；`npm run lint` 0 錯誤（5 既有警告，非本批檔案，改後檔案另跑 targeted eslint 通過）；`npx tsc --noEmit` 通過（先 `npx next typegen` 補產生路由型別，否則新 worktree 缺 `.next/types` 會誤報 PageProps）。
+  - 未驗證：真瀏覽器／手機畫面與不適用標記的 IndexedDB 實際保存、真人教師試用與真實誤報率、專家審查。下一步：獨立驗收後等戴良維核准推送。

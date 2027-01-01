@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { makeSiteBackup, parseSiteBackup, planRestore } from "@/lib/backup";
+import { makeSiteBackup, MAX_BACKUP_BYTES, planRestoreFromFile } from "@/lib/backup";
 import { exportRecords, write } from "@/lib/browser-store";
 import { CONTENT_VERSION } from "@/lib/course/content-version";
 import { download, fileDate } from "@/lib/download";
@@ -25,12 +25,18 @@ export function BackupMenu({ messages: m }: { messages: Messages["common"]["back
   }
 
   async function restore(file: File) {
-    const backup = parseSiteBackup(await file.text());
-    if (!backup) {
-      setNote(m.bad);
+    // Refuse an oversized file before reading it; a malformed backup is
+    // refused whole by planRestoreFromFile, so nothing is written.
+    if (file.size > MAX_BACKUP_BYTES) {
+      setNote(m.tooLarge);
       return;
     }
-    const plan = planRestore(await exportRecords(), backup);
+    const result = planRestoreFromFile(await exportRecords(), await file.text());
+    if (!result.ok) {
+      setNote(result.error === "too-large" ? m.tooLarge : result.error === "bad-record" ? m.badRecord : m.bad);
+      return;
+    }
+    const { plan } = result;
     if (plan.conflicts.length > 0 && !window.confirm(m.conflict.replace("{n}", String(plan.conflicts.length)))) {
       setNote(m.cancelled);
       return;

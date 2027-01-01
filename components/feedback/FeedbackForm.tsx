@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type SubmitEvent } from "react";
+import { useEffect, useRef, useState, type SubmitEvent } from "react";
 import type { Messages } from "@/lib/i18n";
 import styles from "./FeedbackForm.module.css";
 
@@ -14,9 +14,17 @@ type Status = "idle" | "sending" | "done";
 export function FeedbackForm({ messages: m, locale }: Props) {
   const [status, setStatus] = useState<Status>("idle");
   const [notice, setNotice] = useState("");
+  const noticeRef = useRef<HTMLParagraphElement>(null);
+
+  // The form unmounts on success; move focus to the thanks message instead
+  // of dropping it on <body> (D-22).
+  useEffect(() => {
+    if (status === "done") noticeRef.current?.focus();
+  }, [status]);
 
   async function handleSubmit(event: SubmitEvent<HTMLFormElement>) {
     event.preventDefault();
+    if (status === "sending") return;
     const data = new FormData(event.currentTarget);
     const payload = {
       unclear: String(data.get("unclear") ?? ""),
@@ -55,15 +63,11 @@ export function FeedbackForm({ messages: m, locale }: Props) {
     }
   }
 
-  if (status === "done") {
-    return (
-      <p role="status" className={styles.thanks}>
-        {notice}
-      </p>
-    );
-  }
-
+  // One live region that exists from the first render and survives the
+  // form unmounting, so the thanks/error text is actually announced (D-22).
   return (
+    <>
+    {status !== "done" && (
     <form className={styles.form} onSubmit={handleSubmit}>
       <div className={styles.field}>
         <label htmlFor="feedback-unclear">{m.questions.unclear}</label>
@@ -96,12 +100,23 @@ export function FeedbackForm({ messages: m, locale }: Props) {
         </p>
       </div>
       <p className={styles.disclosure}>{m.disclosure}</p>
-      <button type="submit" disabled={status === "sending"}>
+      {/* aria-disabled, not disabled: disabling the focused button would
+          drop keyboard focus to <body> while sending (D-22). */}
+      <button type="submit" aria-disabled={status === "sending"}>
         {status === "sending" ? m.sending : m.submit}
       </button>
-      <p role="status" className={styles.notice}>
-        {notice}
-      </p>
     </form>
+    )}
+    <p
+      ref={noticeRef}
+      tabIndex={-1}
+      role="status"
+      aria-live="polite"
+      aria-atomic="true"
+      className={status === "done" ? styles.thanks : styles.notice}
+    >
+      {notice}
+    </p>
+    </>
   );
 }

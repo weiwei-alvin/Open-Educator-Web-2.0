@@ -1752,15 +1752,15 @@
       {
        "citation": "Wiggins, G., & McTighe, J. (2005). *Understanding by design* (expanded 2nd ed.). ASCD.",
        "supports": {
-        "zh": "目標、證據與學習經驗三階段對齊的架構出自此書；書目層級引用，未讀全文核對。",
-        "en": "The three-stage alignment of goals, evidence and learning experiences comes from this book; bibliography-level citation, full text not yet checked."
+        "zh": "目標、證據與學習經驗三階段對齊的架構出自此書；書目與章節對應已以公開目錄核對，2027-01-01；未讀全文，頁碼未核。",
+        "en": "The three-stage alignment of goals, evidence and learning experiences comes from this book; bibliography and chapter correspondence checked against the public table of contents, 2027-01-01; full text not read, page numbers not verified."
        }
       },
       {
-       "citation": "Black, P., & Wiliam, D. (1998). Inside the black box: Raising standards through classroom assessment. *Phi Delta Kappan, 80*(2), 139–148.",
+       "citation": "Black, P., & Wiliam, D. (1998). Inside the black box: Raising standards through classroom assessment. *Phi Delta Kappan, 80*(2), 139–144, 146–148.",
        "supports": {
-        "zh": "課堂證據用於調整教學的形成性評量觀點；書目層級引用，未讀全文核對。",
-        "en": "The formative view of using classroom evidence to adjust teaching; bibliography-level citation, full text not yet checked."
+        "zh": "課堂證據用於調整教學的形成性評量觀點（公開版核對其定義，2027-01-01；未逐頁核對全文）。",
+        "en": "The formative view of using classroom evidence to adjust teaching (definition checked in the public version, 2027-01-01; full text not checked page by page)."
        }
       }
      ],

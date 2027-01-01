@@ -31,16 +31,24 @@ const at = (day: number, hour = 9) => new Date(2027, 0, day, hour);
 const iso = (day: number, hour?: number) => at(day, hour).toISOString();
 const done = (day: number): Progress => ({ ...emptyProgress, finished: true, finishedAt: iso(day), savedAt: iso(day) });
 const stopped = (step: number, day?: number): Progress => ({ ...emptyProgress, step, reached: step, savedAt: day ? iso(day) : undefined });
+const baseProgress = { "unit-1": emptyProgress, "unit-2": emptyProgress };
 const base: Learning = {
-  course: closed,
-  progress: { "unit-1": emptyProgress, "unit-2": emptyProgress },
+  courses: [{ course: closed, progress: baseProgress, kind: "micro" }],
   portfolio: emptyPortfolio,
   examples: {},
   rounds: [{ id: "round-1", startsOn: "2027-01-04" }],
   today: "2027-01-05",
   roundToday: "2027-01-05",
 };
-const make = (change: Partial<Learning>): Learning => ({ ...base, ...change, progress: { ...base.progress, ...change.progress } });
+/** Shorthand for these tests: course/progress replace the micro course entry. */
+const make = (change: Partial<Learning> & { course?: Course<string>; progress?: Record<string, Progress> }): Learning => {
+  const { course, progress, ...rest } = change;
+  return {
+    ...base,
+    ...rest,
+    courses: [{ course: course ?? closed, progress: { ...baseProgress, ...progress }, kind: "micro" }],
+  };
+};
 const names = (learning: Learning) => suggestions(learning).map((item) => (item.task === "unit" ? `${item.unit.id}:${item.is}` : item.task));
 
 const marks: UnitMark[] = [{ id: "unit-1", started: true, finished: true, finishedAt: iso(1) }];

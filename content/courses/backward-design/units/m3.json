@@ -387,15 +387,15 @@
       {
        "citation": "Wiggins, G., & McTighe, J. (2005). *Understanding by design* (expanded 2nd ed.). ASCD.",
        "supports": {
-        "zh": "第一階段區分知識、理解與遷移，以及評量證據層次的核心框架（書目層級引用，未讀全文核對；原典頁碼待專家核對）。",
-        "en": "The Stage 1 distinction among knowledge, understanding, and transfer, and the core framework for evidence levels (bibliography-level citation, full text not yet checked; page numbers await expert verification)."
+        "zh": "第一階段區分知識、理解與遷移，以及評量證據層次的核心框架（書目已核，章節對應為依公開目錄推論，2027-01-01；未讀全文，頁碼未核）。",
+        "en": "The Stage 1 distinction among knowledge, understanding, and transfer, and the core framework for evidence levels (bibliography checked, chapter correspondence inferred from the public table of contents, 2027-01-01; full text not read, page numbers not verified)."
        }
       },
       {
-       "citation": "Perkins, D. N., & Salomon, G. (1992). Transfer of learning. In *International encyclopedia of education* (2nd ed.). Pergamon Press.",
+       "citation": "Perkins, D. N., & Salomon, G. (1994). Transfer of learning. In T. Husén & T. N. Postlethwaite (Eds.), *International encyclopedia of education* (2nd ed., Vol. 11, pp. 6452–6457). Pergamon Press.",
        "supports": {
-        "zh": "區分近遷移與遠遷移的理論背景，說明遷移需要情境抽象與提示撤除（書目層級引用，未讀全文核對；原典頁碼待專家核對）。",
-        "en": "The theoretical background distinguishing near and far transfer, and why transfer requires abstraction across situations and prompt withdrawal (bibliography-level citation, full text not yet checked; page numbers await expert verification)."
+        "zh": "區分近遷移與遠遷移的理論背景，並指出高路遷移需刻意抽象（提示撤除為本課程的教學推論；作者公開稿與出版書目核對，2027-01-01，未讀正式版全文逐頁核對）。",
+        "en": "The theoretical background distinguishing near and far transfer, and why high-road transfer requires deliberate abstraction (prompt withdrawal is this course's teaching inference; author's public manuscript and publication record checked 2027-01-01, published full text not checked page by page)."
        }
       }
      ],

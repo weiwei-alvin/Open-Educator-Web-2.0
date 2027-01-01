@@ -551,15 +551,15 @@
       {
        "citation": "Wiggins, G., & McTighe, J. (2005). *Understanding by design* (expanded 2nd ed.). ASCD.",
        "supports": {
-        "zh": "依學習證據修正設計的架構出自此書；本課程未讀全文核對，屬書目層級引用。",
-        "en": "The framework for revising design from learning evidence comes from this book; cited at bibliography level, full text not yet checked."
+        "zh": "依學習證據修正設計的架構出自此書；書目已核，章節對應為依公開目錄推論，2027-01-01；未讀全文，頁碼未核。",
+        "en": "The framework for revising design from learning evidence comes from this book; bibliography checked, chapter correspondence inferred from the public table of contents, 2027-01-01; full text not read, page numbers not verified."
        }
       },
       {
        "citation": "Wiliam, D. (2011). *Embedded formative assessment*. Solution Tree Press.",
        "supports": {
-        "zh": "形成性回饋嵌入學習歷程的作法出自此書；本課程未讀全文核對，屬書目層級引用。",
-        "en": "Embedding formative feedback in the learning sequence comes from this book; cited at bibliography level, full text not yet checked."
+        "zh": "形成性回饋嵌入學習歷程的作法出自此書；書目與章節對應已以公開目錄核對，2027-01-01；未讀全文，頁碼未核。",
+        "en": "Embedding formative feedback in the learning sequence comes from this book; bibliography and chapter correspondence checked against the public table of contents, 2027-01-01; full text not read, page numbers not verified."
        }
       }
      ],
@@ -1333,14 +1333,15 @@
   }
  ],
  "closing": {
-  "zh": "期末任務組裝與自評已經存在這台裝置。下一輪，從修正報告開始設計新單元。",
-  "en": "Your assembled final task and self-check are saved on this device. Next round, start designing the new unit from your revision report."
+  "zh": "期末任務組裝與自評已經存在這台裝置。下一步，把您改造好的單元帶進教室試一次，再回來回報與反思。",
+  "en": "Your assembled final task and self-check are saved on this device. Next, take your redesigned unit into the classroom once, then come back to report and reflect."
  },
  "afterFinish": [
   "diagnostic-echo",
   "capstone",
+  "prepost-contrast",
   {
-   "practiceCourseId": "teaching-present-perfect"
+   "practiceCourseId": "backward-design"
   }
  ]
 }

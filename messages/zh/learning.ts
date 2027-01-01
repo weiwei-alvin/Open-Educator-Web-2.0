@@ -88,7 +88,7 @@ export const learning = {
     written: "已寫下 {n} 處",
     syllabus: "看課程總覽",
     practice: "試教回報",
-    practiceNote: "把重新設計的單元帶進教室試過之後，到試教回報頁寫下結果。回報頁需要先有一份完成的教案。",
+    practiceNote: "把您重新設計的單元帶進教室：選一天試教，回來回報學生實際的反應，再寫反思。",
   },
   dimensions: {
     title: "五種進度",

@@ -3,22 +3,15 @@
 import Link from "next/link";
 import { useState } from "react";
 import type { Messages } from "@/lib/i18n";
-import { fileDate, formatDate, formatDay } from "@/lib/download";
+import { fileDate, formatDay } from "@/lib/download";
 import {
-  changedSincePart,
   changePart,
-  comparedOptions,
-  countNames,
   courseState,
-  followedOptions,
   neededUnits,
   partProblem,
-  reflectionNames,
-  reportNames,
   savePart,
   startPractice,
   type PartName,
-  type PracticeField,
 } from "@/lib/portfolio/practice";
 import { nextTry, setCurrent, startRecord } from "@/lib/portfolio/record";
 import { activeRecord } from "@/lib/portfolio/resume";
@@ -30,11 +23,10 @@ import portfolioStyles from "../portfolio/Portfolio.module.css";
 import { updatePortfolio, usePortfolio } from "../portfolio/usePortfolio";
 import sheet from "../worksheet/Worksheet.module.css";
 import styles from "./Practice.module.css";
+import { PartForm } from "./PartForm";
 import { StateSteps } from "./StateSteps";
 
 type Props = { part: CoursePart; messages: Messages["practice"]; planned: string; resume: Messages["worksheet"]["resume"]; cannotSaveText: string };
-
-const namesOf: Record<PartName, readonly PracticeField[]> = { report: reportNames, reflection: reflectionNames };
 
 /** The rest of the course after the plan: choose a day, report, reflect. One page, unlocked in order. */
 export function Practice({ part, messages: m, planned, resume, cannotSaveText }: Props) {
@@ -156,12 +148,22 @@ export function Practice({ part, messages: m, planned, resume, cannotSaveText }:
         </section>
       )}
 
-      {record && practice && (
-        <>
-          {partForm("report", record.id)}
-          {partForm("reflection", record.id)}
-        </>
-      )}
+      {record && practice && (["report", "reflection"] as const).map((name) => (
+        <PartForm
+          key={name}
+          name={name}
+          practice={practice}
+          messages={m}
+          locale={locale}
+          today={today}
+          problem={problem?.at === name ? problem.text : null}
+          onChange={(field, value) => {
+            setProblem(null);
+            updatePortfolio((stored) => changePart(stored, record.id, name, { [field]: value }));
+          }}
+          onFinish={() => finish(record.id, name)}
+        />
+      ))}
 
       {record && state === "reflected" && (
         <section className={`stack prose ${sheet.block}`} aria-labelledby="after-title">
@@ -190,100 +192,4 @@ export function Practice({ part, messages: m, planned, resume, cannotSaveText }:
     </div>
   );
 
-  function partForm(name: PartName, id: string) {
-    if (!practice) return null;
-    const { draft, saved } = practice[name];
-    const locked = name === "reflection" && !practice.report.saved;
-    const text = m[name];
-    return (
-      <fieldset className={sheet.start} disabled={locked}>
-        <section className={sheet.group} aria-labelledby={`${name}-title`}>
-          <h2 id={`${name}-title`}>{text.title}</h2>
-          <p className="prose">{locked ? m.reflection.locked : text.body}</p>
-          {!locked && namesOf[name].map((field) => input(field, name, id, draft[field] ?? ""))}
-          {!locked && (
-            <>
-              {name === "report" && !saved && <p className="prose">{m.report.lock}</p>}
-              <div className={buttons.actions}>
-                <button type="button" className={buttons.main} onClick={() => finish(id, name)}>
-                  {saved ? text.again : text.button}
-                </button>
-              </div>
-            </>
-          )}
-          <div role="status" className="stack prose">
-            {problem?.at === name && <p>{problem.text}</p>}
-            {saved && problem?.at !== name && (
-              <>
-                <p>
-                  <strong>{m.saved}</strong> {m.savedAt.replace("{date}", formatDate(saved.saved_at, locale))}
-                </p>
-                {changedSincePart(practice[name]) && <p>{m.changed}</p>}
-              </>
-            )}
-          </div>
-        </section>
-      </fieldset>
-    );
-  }
-
-  function input(field: PracticeField, name: PartName, id: string, value: string) {
-    const { label, hint }: { label: string; hint?: string } = m.fields[field];
-    const common = {
-      id: `field-${field}`,
-      autoComplete: "off",
-      "aria-describedby": hint ? `hint-${field}` : undefined,
-      value,
-      onChange: (event: { target: { value: string } }) => {
-        setProblem(null);
-        updatePortfolio((stored) => changePart(stored, id, name, { [field]: event.target.value }));
-      },
-    };
-    const options =
-      field === "followed"
-        ? followedOptions.map((option) => [option, m.followed[option]])
-        : field === "compared"
-          ? comparedOptions.map((option) => [option, m.compared[option]])
-          : null;
-    if (options) {
-      return (
-        <fieldset key={field} className={sheet.start}>
-          <legend>{label}</legend>
-          <div className={sheet.options}>
-            {options.map(([option, text], i) => (
-              <label key={option}>
-                {/* The first one carries the field's id, so a message can move focus here. */}
-                <input
-                  id={i === 0 ? common.id : undefined}
-                  type="radio"
-                  name={field}
-                  value={option}
-                  checked={value === option}
-                  onChange={common.onChange}
-                />
-                <span>{text}</span>
-              </label>
-            ))}
-          </div>
-        </fieldset>
-      );
-    }
-    return (
-      <div key={field} className={sheet.field}>
-        <label htmlFor={common.id}>{label}</label>
-        {hint && (
-          <p id={`hint-${field}`} className="muted small">
-            {hint}
-          </p>
-        )}
-        {field === "taught_on" ? (
-          <input {...common} type="date" max={today} className={`${experiment.input} ${styles.date}`} />
-        ) : countNames.some((count) => count === field) ? (
-          <input {...common} type="text" inputMode="numeric" className={`${experiment.input} ${experiment.number}`} />
-        ) : (
-          <textarea {...common} rows={2} />
-        )}
-      </div>
-    );
-  }
 }
