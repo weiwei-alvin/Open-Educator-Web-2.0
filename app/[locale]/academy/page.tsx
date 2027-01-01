@@ -15,6 +15,7 @@ import { defaultLocale, isLocale } from "@/lib/locale";
 import { AcademySearch } from "./AcademySearch";
 import styles from "./academy.module.css";
 import { getPublicTracks } from "./structure";
+import { pageMetadata } from "@/lib/seo";
 
 const catalog = catalogJson as AcademyCatalog;
 const LAYER_ORDER: Layer[] = ["universal", "cluster", "subject"];
@@ -28,7 +29,9 @@ const DISCIPLINE_SYNONYMS: Record<string, string> = {
 };
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/academy">): Promise<Metadata> {
-  return { title: getMessages((await params).locale).academy.title };
+  const { locale } = await params;
+  const { common, academy: m } = getMessages(locale);
+  return pageMetadata({ locale, path: "/academy", siteName: common.siteName, title: m.title, description: m.intro });
 }
 
 /**

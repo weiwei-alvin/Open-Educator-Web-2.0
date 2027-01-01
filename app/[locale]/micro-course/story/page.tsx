@@ -5,11 +5,20 @@ import { getCourse } from "@/lib/course/catalog";
 import { getMessages } from "@/lib/i18n";
 import { isLocale } from "@/lib/locale";
 import { getStory } from "@/lib/story/catalog";
+import { pageMetadata } from "@/lib/seo";
 
 type Props = PageProps<"/[locale]/micro-course/story">;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  return { title: getMessages((await params).locale).microCourse.story.title };
+  const { locale } = await params;
+  const { common, microCourse } = getMessages(locale);
+  return pageMetadata({
+    locale,
+    path: "/micro-course/story",
+    siteName: common.siteName,
+    title: microCourse.story.title,
+    description: microCourse.intro,
+  });
 }
 
 /** One approved account, word for word. Without one this page does not exist and nothing links to it. */

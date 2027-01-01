@@ -10,6 +10,7 @@ import { rounds } from "@/lib/experiment/round";
 import { fontVariables } from "@/lib/fonts";
 import { getMessages } from "@/lib/i18n";
 import { defaultLocale, htmlLang, isLocale, locales } from "@/lib/locale";
+import { siteUrl } from "@/lib/seo";
 import "../globals.css";
 
 export const dynamicParams = false;
@@ -23,6 +24,7 @@ export const viewport: Viewport = { themeColor: "#fbfcfa" };
 export async function generateMetadata({ params }: LayoutProps<"/[locale]">): Promise<Metadata> {
   const { siteName, siteDescription } = getMessages((await params).locale).common;
   return {
+    metadataBase: new URL(siteUrl),
     title: { default: siteName, template: `%s | ${siteName}` },
     description: siteDescription,
     manifest: "/manifest.webmanifest",

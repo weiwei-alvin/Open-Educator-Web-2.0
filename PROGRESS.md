@@ -1,5 +1,18 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
+最後更新：2027-01-01（Claude：SEO、legacy 封存、實機檢查紀錄，分支 `claude/project-thread-pe67lz`，已推送，草稿 PR 5）
+## 2027-01-01 Claude：sitemap 與分享預覽＋legacy 封存把關＋檢查紀錄（分支 `claude/project-thread-pe67lz`，基於 `origin/main` `ca764dd`）
+
+- **做了什麼**：
+  - 新增 `lib/seo.ts`、`app/sitemap.ts`、`app/robots.ts`；18 個頁面的 metadata 改由 `pageMetadata` 產生（說明、canonical、hreflang、Open Graph、Twitter card）。說明文字沿用各頁既有前言，未新寫文案。分享圖中英各一張在 `assets/brand/og/`，由 `agent/build.mjs` 複製到 `public/og/`。
+  - sitemap 列 50 個網址，由課程目錄推導，新課上架會自動列入。成長檔案、我的學習、課堂回報、實驗回報不列，因為從搜尋進來的人看到的是空頁。
+  - 網域寫在 `lib/seo.ts` 的 `siteUrl`（目前取自 GitHub repo 首頁欄位），換網域只改這一行。
+  - `docs/legacy-1.0/INDEX.md` 加封存說明；`tests/seo.test.ts` 檢查網站不引用該目錄、索引與檔案一致（613 份）。
+  - 新增 `docs/device-check.md`，更新 `docs/keyboard-walkthrough.md`。
+- **驗證（本機）**：`npm test`、`npm run lint`（0 錯誤、5 個既有警告）、`npm run build` 通過；正式建置版逐頁抓 50 個 sitemap 網址，標籤齊全、canonical 一致、分享圖可讀。
+- **發現、未修**：DEV-01（建議 P1）帶 `#節次` 重新整理會清空該單元作答，見 `docs/device-check.md`。
+- **未驗證**：公開站、LINE／Facebook 實際預覽、CI、部署、實體裝置、螢幕閱讀器。做的人不驗自己，待獨立驗收。
+- **下一步**：獨立驗收 PR 5；修 DEV-01。遠端分支 7 條已核准刪除，尚未執行（GitHub 403）。
 最後更新：2027-01-01（小卡：D-13 方法卡原典核對，分支 `d13-method-cards`，基於 `origin/main` `445098a`，本機 commit 未推送）
 ## 2027-01-01 小卡：D-13 方法卡原典核對（9 卡 16 條來源主張，公開來源層級）
 

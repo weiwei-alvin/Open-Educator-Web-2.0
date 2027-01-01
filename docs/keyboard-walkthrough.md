@@ -4,6 +4,9 @@
 （子代理無瀏覽器操作權），下表「預期」來自原生 HTML 元素行為與下列程式碼
 依據；真機（Chrome + 鍵盤、螢幕閱讀器）驗證仍待辦，驗完請在本檔補日期與結果。
 
+Claude：2027-01-01 以無頭 Chromium 送真實鍵盤事件走過下表，結果見文末「瀏覽器實測」。
+實體鍵盤與螢幕閱讀器仍未驗證，待辦表在 `docs/device-check.md`。
+
 範圍：`components/course/UnitPlayer.tsx`、`BlockView.tsx`、`Check.tsx`、
 `primitives.tsx`、`Restart.tsx`、`StepTimer.tsx`。
 
@@ -38,3 +41,20 @@ Enter／Space 啟動、方向鍵在 radio 群組內移動，皆為瀏覽器原�
 - 檢核題原生 radio 的方向鍵／Space 行為與螢幕閱讀器標籤（多題同頁 name 不互指）。
 - Escape 關抽屜後焦點確實回到開關（程式碼已寫，未實測）。
 - NVDA／VoiceOver 播報 role="status" 回饋的實際情形。
+
+## 瀏覽器實測（Claude，2027-01-01，無頭 Chromium，非真機）
+
+| 項目 | 結果 |
+| --- | --- |
+| Tab 依 DOM 順序、無正值 tabindex | PASS |
+| 每個停留點都有可見焦點框（單元一第一節全部停留點） | PASS |
+| Enter 換節後焦點在新節 h2 | PASS |
+| 一般選擇題 Space 選定、方向鍵移動 | PASS |
+| 檢核題方向鍵只挑選、Enter 確認才有回饋（role="status"） | PASS |
+| 看解析後焦點回到該題 fieldset（答錯 2 次後） | PASS |
+| 重新開始先聚焦「保留進度」，Enter 即取消 | PASS |
+| 手機步驟抽屜 Enter 展開、Escape 關閉且焦點回開關 | PASS |
+| 反思框 Enter 換行 | PASS |
+| 作答與反思在帶 `#節次` 的網址重新整理後仍在 | **FAIL**（`docs/device-check.md` DEV-01） |
+
+未測：詞彙卡、分類與量表、計時器、專注模式、擋下時焦點（目前為開放模式）、螢幕閱讀器播報。

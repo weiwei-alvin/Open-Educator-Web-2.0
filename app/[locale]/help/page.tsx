@@ -6,9 +6,12 @@ import styles from "./help.module.css";
 import { ReplayGuide } from "@/components/navigation/WelcomeGuide";
 import { getMessages } from "@/lib/i18n";
 import { toLocale } from "@/lib/locale";
+import { pageMetadata } from "@/lib/seo";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/help">): Promise<Metadata> {
-  return { title: getMessages((await params).locale).navigation.help.title };
+  const { locale } = await params;
+  const { common, navigation: { help: m } } = getMessages(locale);
+  return pageMetadata({ locale, path: "/help", siteName: common.siteName, title: m.title, description: m.intro });
 }
 
 const sectionPaths = ["/about", "/", "/micro-course", "/academy", "/pathway", "/portfolio"];

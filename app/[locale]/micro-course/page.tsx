@@ -10,9 +10,12 @@ import { localize } from "@/lib/course/localize";
 import { getMessages } from "@/lib/i18n";
 import { isLocale } from "@/lib/locale";
 import { getStory } from "@/lib/story/catalog";
+import { pageMetadata } from "@/lib/seo";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/micro-course">): Promise<Metadata> {
-  return { title: getMessages((await params).locale).microCourse.title };
+  const { locale } = await params;
+  const { common, microCourse: m } = getMessages(locale);
+  return pageMetadata({ locale, path: "/micro-course", siteName: common.siteName, title: m.title, description: m.intro });
 }
 
 export default async function MicroCoursePage({ params }: PageProps<"/[locale]/micro-course">) {

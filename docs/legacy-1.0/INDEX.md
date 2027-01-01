@@ -1,5 +1,7 @@
 # OEW 1.0 文檔搬移索引（legacy-1.0）
 
+> **封存，不是現行文件。** 現行規格看根目錄 `SPEC.md`、`PROGRESS.md`，能力架構看 `research/competency/`。本目錄只供查考來源，不作為實作或內容依據；要採用時，先移到正式位置並記入 `PROGRESS.md`。網站程式與課程內容不得引用本目錄，`tests/seo.test.ts` 會檢查這點，也會檢查下方清單與實際檔案一致。（Claude，2027-01-01）
+
 - 來源：`weiwei-alvin/Open-Educator-Web`（公開 repo）main `a9176e8e85cba7cefdc66123acf20bccb4c8453b`，2026-12-30 搬移。
 - 範圍：md／csv／json／txt 文檔，排除程式碼、圖片二進位、node_modules、.git。
 - 總數 621 份（13.28 MB）；搬入 616 份（13.24 MB）；去重跳過 5 份。

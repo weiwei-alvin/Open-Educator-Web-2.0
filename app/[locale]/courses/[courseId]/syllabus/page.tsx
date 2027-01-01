@@ -8,6 +8,7 @@ import { courseHref, syllabusParams, syllabusView, unitHref } from "@/lib/course
 import { getMessages } from "@/lib/i18n";
 import { isLocale, defaultLocale } from "@/lib/locale";
 import styles from "./syllabus.module.css";
+import { pageMetadata } from "@/lib/seo";
 
 /**
  * The generic syllabus page (FIX-25): any catalog course that declares a
@@ -29,7 +30,14 @@ function load(locale: string, courseId: string) {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, courseId } = await params;
-  return { title: load(locale, courseId)?.title };
+  const view = load(locale, courseId);
+  return pageMetadata({
+    locale,
+    path: `/courses/${courseId}/syllabus`,
+    siteName: getMessages(locale).common.siteName,
+    title: view?.title,
+    description: view?.syllabus.intro,
+  });
 }
 
 export default async function SyllabusPage({ params }: Props) {

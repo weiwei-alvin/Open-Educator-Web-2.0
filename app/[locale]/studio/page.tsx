@@ -6,9 +6,12 @@ import { currentRound } from "@/lib/experiment/round";
 import { getMessages } from "@/lib/i18n";
 import { toLocale } from "@/lib/locale";
 import styles from "./studio.module.css";
+import { pageMetadata } from "@/lib/seo";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/studio">): Promise<Metadata> {
-  return { title: getMessages((await params).locale).studio.title };
+  const { locale } = await params;
+  const { common, studio: m } = getMessages(locale);
+  return pageMetadata({ locale, path: "/studio", siteName: common.siteName, title: m.title, description: m.intro });
 }
 
 export default async function StudioPage({ params }: PageProps<"/[locale]/studio">) {
