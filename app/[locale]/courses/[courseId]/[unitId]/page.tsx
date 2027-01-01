@@ -21,6 +21,7 @@ import {
 } from "@/lib/course/routes";
 import { getMessages } from "@/lib/i18n";
 import { defaultLocale, isLocale } from "@/lib/locale";
+import { punct } from "@/lib/punct";
 import { pageMetadata } from "@/lib/seo";
 
 /**
@@ -75,6 +76,7 @@ export default async function UnitPage({ params }: Props) {
       return (
         <DiagnosticReport
           key={panel}
+          locale={locale}
           courseId={courseId}
           unit={diagnosticUnit}
           messages={m.diagnostic}
@@ -86,6 +88,7 @@ export default async function UnitPage({ params }: Props) {
       return (
         <DiagnosticReport
           key={panel}
+          locale={locale}
           courseId={courseId}
           unit={diagnosticUnit}
           messages={m.diagnostic}
@@ -147,7 +150,7 @@ export default async function UnitPage({ params }: Props) {
         <p className="small">
           <TrackLink href={backHref}>{backLabel}</TrackLink>
         </p>
-        <h1>{data.hasSyllabus ? `${unit.label}：${unit.title}` : unit.title}</h1>
+        <h1>{data.hasSyllabus ? `${unit.label}${punct(locale).colon}${unit.title}` : unit.title}</h1>
         {(data.hasSyllabus || worksheet) && <p className="prose">{unit.summary}</p>}
         <p>
           <StatusTag>{m.reviewStatus[data.reviewStatus]}</StatusTag>
@@ -178,7 +181,7 @@ export default async function UnitPage({ params }: Props) {
             next
               ? {
                   href: unitHref(locale, courseId, next.id),
-                  title: data.hasSyllabus ? `${next.label}：${next.title}` : next.title,
+                  title: data.hasSyllabus ? `${next.label}${punct(locale).colon}${next.title}` : next.title,
                 }
               : data.hasSyllabus
                 ? { href: backHref, title: backLabel }

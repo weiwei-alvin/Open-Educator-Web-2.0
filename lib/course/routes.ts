@@ -11,6 +11,7 @@ import { analysisSource } from "./analysis-report.ts";
 import { diagnosticSource } from "./diagnostic.ts";
 import { postItemId, preItemId, prePostConstructs, prePostSource } from "./prepost.ts";
 import { localize } from "./localize.ts";
+import { punct } from "../punct.ts";
 import { worksheetOf, type Course, type Syllabus, type Unit } from "./types.ts";
 
 export const courseHref = (locale: string, courseId: string) =>
@@ -268,7 +269,7 @@ export function courseCrumbLabels(
     labels[course.id] = localize<string>(course.title, locale);
     for (const unit of course.units) {
       labels[unit.id] =
-        `${localize<string>(unit.label, locale)}：${localize<string>(unit.title, locale)}`;
+        `${localize<string>(unit.label, locale)}${punct(locale).colon}${localize<string>(unit.title, locale)}`;
     }
   }
   return labels;

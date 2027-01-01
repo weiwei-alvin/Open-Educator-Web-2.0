@@ -36,7 +36,9 @@
   line-height: var(--line);
 }
 .marked { position: relative; }
-.ruled .marked { display: inline-block; line-height: 1; }
+/* inline-block can swallow the space before it ("go wrong" read as
+   "gowrong" on the English home page); keep a visible word gap. */
+.ruled .marked { display: inline-block; line-height: 1; margin-inline-start: 0.14em; }
 .marked svg {
   position: absolute;
   inset: 4%;

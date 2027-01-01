@@ -9,6 +9,7 @@ import { noteFinishedPlans } from "@/lib/portfolio/practice";
 import { updatePortfolio } from "../portfolio/usePortfolio";
 import { FocusToggle } from "../CalmControls";
 import { minutesLeft, stepMinutesLeft } from "@/lib/preferences";
+import { punct } from "@/lib/punct";
 import { BlockView } from "./BlockView";
 import { StepTimer } from "./StepTimer";
 import { Concepts } from "./Concepts";
@@ -284,7 +285,7 @@ export function UnitPlayer({ locale = "zh", courseId, unit, loadUnit, unitIds, m
               <button
                 type="button"
                 className="btn-secondary"
-                aria-label={`${m.back}：${fullUnit.steps[progress.step - 1].title}`}
+                aria-label={`${m.back}${punct(locale).colon}${fullUnit.steps[progress.step - 1].title}`}
                 onClick={() => goTo(progress.step - 1)}
               >
                 {m.back}
@@ -293,7 +294,7 @@ export function UnitPlayer({ locale = "zh", courseId, unit, loadUnit, unitIds, m
             <button
               type="button"
               className="btn-primary" onClick={forward}
-              aria-label={isLast ? `${m.finish}：${fullUnit.title}` : `${m.next}：${fullUnit.steps[progress.step + 1].title}`}
+              aria-label={isLast ? `${m.finish}${punct(locale).colon}${fullUnit.title}` : `${m.next}${punct(locale).colon}${fullUnit.steps[progress.step + 1].title}`}
               disabled={!stepReady}
             >
               {isLast ? m.finish : m.next}

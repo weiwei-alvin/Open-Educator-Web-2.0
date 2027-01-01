@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { checkState, type Progress } from "@/lib/course/progress";
 import type { CheckBlock } from "@/lib/course/types";
 import type { Messages } from "@/lib/i18n";
+import { punct } from "@/lib/punct";
 import styles from "./BlockView.module.css";
 
 import buttons from "./UnitPlayer.module.css";
@@ -18,7 +19,7 @@ type Props = {
 };
 
 /** A check question with the tutor beside it: hints first, the explanation after that. */
-export function Check({ block, progress, messages: m, onTry, onReveal }: Props) {
+export function Check({ locale, block, progress, messages: m, onTry, onReveal }: Props) {
   const { tries, solved, revealed, canReveal } = checkState(block, progress);
   // Picking is not answering: arrow keys move through radios, and each move would count as a try.
   const [picked, setPicked] = useState<string>();
@@ -74,11 +75,11 @@ export function Check({ block, progress, messages: m, onTry, onReveal }: Props) 
       })}
       {!over && (
         <div className={`${buttons.actions} ${styles.submit}`}>
-          <button type="button" className={buttons.main} aria-label={`${m.submit}：${block.prompt}`} onClick={submit}>
+          <button type="button" className={buttons.main} aria-label={`${m.submit}${punct(locale).colon}${block.prompt}`} onClick={submit}>
             {m.submit}
           </button>
           {canReveal && (
-            <button type="button" className={buttons.quiet} aria-label={`${m.reveal}：${block.prompt}`} onClick={onReveal}>
+            <button type="button" className={buttons.quiet} aria-label={`${m.reveal}${punct(locale).colon}${block.prompt}`} onClick={onReveal}>
               {m.reveal}
             </button>
           )}

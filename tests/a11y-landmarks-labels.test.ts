@@ -95,24 +95,24 @@ test("exactly one banner and one contentinfo landmark, on the site header/footer
 test("flip and step buttons carry distinguishing accessible names", () => {
   const teaching = read("components/course/teaching.tsx");
   // Flip button name includes the card's own question label.
-  assert.match(teaching, /aria-label=\{`\$\{flipped \? m\.flipHide : m\.flipShow\}：\$\{card\.label \?\? fallbackLabel\}`\}/);
+  assert.match(teaching, /aria-label=\{`\$\{flipped \? m\.flipHide : m\.flipShow\}\$\{punct\(locale\)\.colon\}\$\{card\.label \?\? fallbackLabel\}`\}/);
   // Step controls include the step-reveal title.
-  assert.match(teaching, /aria-label=\{`\$\{m\.nextStep\}：\$\{title\}/);
-  assert.match(teaching, /aria-label=\{`\$\{m\.showAllSteps\}：\$\{title\}`\}/);
-  assert.match(teaching, /aria-label=\{`\$\{m\.restartSteps\}：\$\{title\}`\}/);
+  assert.match(teaching, /aria-label=\{`\$\{m\.nextStep\}\$\{punct\(locale\)\.colon\}\$\{title\}/);
+  assert.match(teaching, /aria-label=\{`\$\{m\.showAllSteps\}\$\{punct\(locale\)\.colon\}\$\{title\}`\}/);
+  assert.match(teaching, /aria-label=\{`\$\{m\.restartSteps\}\$\{punct\(locale\)\.colon\}\$\{title\}`\}/);
   // Other repeated generic controls: annotation, node buttons, groups.
-  assert.match(teaching, /aria-label=\{`\$\{m\.annotation\}：/);
+  assert.match(teaching, /aria-label=\{`\$\{m\.annotation\}\$\{punct\(locale\)\.colon\}/);
   assert.match(teaching, /aria-label=\{`\$\{item\.label\}（\$\{title\}）`\}/);
   assert.match(teaching, /role="group" aria-label=\{`\$\{title\}（\$\{m\.versionTask\}）`\}/);
   // BlockView supplies per-card labels from the front text / glossary term.
   const blockView = read("components/course/BlockView.tsx");
   assert.match(blockView, /label: cardLabel\(card\.front\)/);
-  assert.match(blockView, /label: `\$\{term\.name\}（\$\{term\.term\}）`/);
+  assert.match(blockView, /label: `\$\{term\.name\}\$\{punct\(locale\)\.open\}\$\{term\.term\}\$\{punct\(locale\)\.close\}`/);
 });
 
 test("regions get section context so repeated titles and labels differ", () => {
   const teaching = read("components/course/teaching.tsx");
-  assert.match(teaching, /aria-label=\{ariaLabel \?\? \(title \? `\$\{label\}：\$\{title\}` : label\)\}/);
+  assert.match(teaching, /aria-label=\{ariaLabel \?\? \(title \? `\$\{label\}\$\{punct\(locale\)\.colon\}\$\{title\}` : label\)\}/);
   const blockView = read("components/course/BlockView.tsx");
   // "Your work" and inline-quiz regions include the block's prompt;
   // titled widgets include context, kind and title.
@@ -126,5 +126,5 @@ test("regions get section context so repeated titles and labels differ", () => {
   assert.match(player, /siblings\.length < 2/);
   // The player's own next/back buttons name their destination section,
   // so they differ from a step-reveal "Next step" on the same page.
-  assert.match(player, /aria-label=\{isLast \? `\$\{m\.finish\}：\$\{fullUnit\.title\}` : `\$\{m\.next\}：\$\{fullUnit\.steps\[progress\.step \+ 1\]\.title\}`\}/);
+  assert.match(player, /aria-label=\{isLast \? `\$\{m\.finish\}\$\{punct\(locale\)\.colon\}\$\{fullUnit\.title\}` : `\$\{m\.next\}\$\{punct\(locale\)\.colon\}\$\{fullUnit\.steps\[progress\.step \+ 1\]\.title\}`\}/);
 });

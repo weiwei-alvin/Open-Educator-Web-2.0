@@ -1,5 +1,14 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-01（霸丸：Backward Design 深讀擴大最後一批 8.7–8.8，62/62 全覆蓋，經 Composio 推 main）
+最後更新：2027-01-01（霸丸：修三項小問題——英文首頁 go wrong、深讀星號斜體、英文全形冒號，經 Composio 推 main）
+## 2027-01-01 霸丸：修三項小問題（小卡派工）
+
+- **英文首頁「gowrong」**：首頁主題把「wrong」紅筆圈起（`MarkedTopic`，inline-block 會吃掉前面的空格），英文版圈起的字加上 `margin-inline-start` 保留字距，讀作「go wrong」；中文稿紙版不變。
+- **深讀星號未渲染**：citation 裡的 `*期刊／書名*` 原本原樣顯示星號。新增 `lib/course/citation.ts` 把星號段拆成斜體，`BlockView` 的深讀（62 節）與方法卡來源（全站 citation 共 87 處星號段）都改用 `CitationText` 渲染，內容檔不動；未成對的星號維持原樣。
+- **英文全形冒號**：課程播放路徑寫死的「：」改走既有 `lib/punct.ts`（FIX-18）：單元頁 H1 與下一單元標題、麵包屑單元名、Scale 等級列、M0 診斷報告（含下載檔）、方法卡／翻面卡／分步／批註／摺疊與播放器／Check 的 aria-label；中文維持全形。未涵蓋：`primitives.tsx` GatedReveal 與時間軸／版本卡等 aria-label 仍有寫死全形括號／冒號（螢幕閱讀器用、非 M0 可見文字），待後續 locale 傳遞一併處理。
+- **核對**：開工拉最新 main `f0f2137`（深讀 62/62 收尾）；推送前核對遠端已進芋圓 OPT-01 `9c2e07b`（agent/build.mjs＋docs，與本批檔案無重疊），在其上推送，未覆蓋他人工作；part 登記與既有測試已核對。內容檔未動，part 登記不變。
+- **驗證（本機）**：`npm test` 314/314（新增 `tests/small-fixes.test.ts` 4 項；a11y 測試的冒號斷言同步改驗 locale 冒號，意圖不變）、`npm run check:content` 通過、`npm run lint` 0 errors（5 既有 warnings）、`npx next typegen` 後 `npx tsc --noEmit` 0 errors。未驗證：部署後線上頁面、真瀏覽器／手機畫面、螢幕閱讀器（實作與驗收分開）。
+- **推送**：經霸丸自己的 Composio 連接推上 main（Dave 同意處理此 repo；所有連接走 Composio、用霸丸自己的連接）。
+
 ## 2027-01-01 霸丸：Backward Design 深讀擴大最後一批（小卡派工）
 
 - **最後一批兩節**：8.7 Paulson, Paulson & Meyer (1991)、8.8 Grossman & Salas (2011)，各在節末補一條 `deep-read`「想深讀看這篇」，附公開連結（ASCD 期刊 PDF／DOI）與一句話推薦理由，中英同步、中文「您」、不塞全文、不計分鐘。兩條文獻標題／作者／年份／期刊卷期頁碼／連結經公開來源查證（2027-01-01），待補 0 條；未讀全文，supports 只寫推薦理由。累計完成 62/62 節，深讀擴大全覆蓋收尾。

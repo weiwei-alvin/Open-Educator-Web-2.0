@@ -6,6 +6,8 @@ import { isCheck, type Block, type CaseBlock, type ChoiceBlock, type MethodCardB
 import type { PlayerMessages } from "@/lib/course/player-messages";
 import { Check } from "./Check";
 import { splitExtended } from "@/lib/course/cognitive-load";
+import { citationParts } from "@/lib/course/citation";
+import { punct } from "@/lib/punct";
 import { AnnotatedPair, ArtifactField, GatedReveal, RichProse } from "./primitives";
 import {
   AnnotatedAnswerSheet, AudioPlayer, Dialogue, DotPlot, EditableWorksheet, FlipCards, FoldBlock,
@@ -53,9 +55,9 @@ export function BlockView({ locale, block, context, progress, messages, onChoose
   switch (block.type) {
     case "text": {
       if (isReferenceAnswer(block.id)) {
-        return <ReferenceAnswer block={block} context={context} progress={progress} messages={messages} />;
+        return <ReferenceAnswer locale={locale} block={block} context={context} progress={progress} messages={messages} />;
       }
-      return <TextBody block={block} context={context} progress={progress} messages={messages} />;
+      return <TextBody locale={locale} block={block} context={context} progress={progress} messages={messages} />;
     }
     case "case":
       return <Case block={block} />;
@@ -123,22 +125,22 @@ export function BlockView({ locale, block, context, progress, messages, onChoose
       );
     }
     case "scale":
-      return <InlineQuiz messages={messages.widgets} ariaLabel={region(context, messages.widgets.inlineQuiz, block.prompt)}><Scale block={block} progress={progress} onChoose={onChoose} /></InlineQuiz>;
+      return <InlineQuiz messages={messages.widgets} ariaLabel={region(context, messages.widgets.inlineQuiz, block.prompt)}><Scale locale={locale} block={block} progress={progress} onChoose={onChoose} /></InlineQuiz>;
     case "multi":
       return <InlineQuiz messages={messages.widgets} ariaLabel={region(context, messages.widgets.inlineQuiz, block.prompt)}><Multi block={block} picked={progress.choices[block.id]} onChoose={(value) => onChoose(block.id, value)} /></InlineQuiz>;
     case "sort":
       return <InlineQuiz messages={messages.widgets} ariaLabel={region(context, messages.widgets.inlineQuiz, block.prompt)}><Sort block={block} progress={progress} messages={messages} onChoose={onChoose} /></InlineQuiz>;
     case "glossary":
-      return <Glossary block={block} context={context} messages={messages} />;
+      return <Glossary locale={locale} block={block} context={context} messages={messages} />;
     case "method-card":
       return (
-        <FoldBlock label={messages.extendedReading} title={block.name} context={context}>
-          <MethodCard block={block} messages={messages} />
+        <FoldBlock locale={locale} label={messages.extendedReading} title={block.name} context={context}>
+          <MethodCard locale={locale} block={block} messages={messages} />
         </FoldBlock>
       );
     case "deep-read":
       return (
-        <FoldBlock label={messages.extendedReading} title={block.title} context={context}>
+        <FoldBlock locale={locale} label={messages.extendedReading} title={block.title} context={context}>
           <DeepRead block={block} messages={messages} />
         </FoldBlock>
       );
@@ -147,6 +149,7 @@ export function BlockView({ locale, block, context, progress, messages, onChoose
     case "flip-card":
       return (
         <FlipCards
+          locale={locale}
           messages={messages.widgets}
           title={block.title}
           ariaLabel={region(context, messages.widgets.flipCard, block.title)}
@@ -162,7 +165,7 @@ export function BlockView({ locale, block, context, progress, messages, onChoose
     case "dialogue":
       return <Dialogue messages={messages.widgets} title={block.title} lines={block.lines} ariaLabel={region(context, messages.widgets.dialogue, block.title)} />;
     case "step-reveal":
-      return <StepReveal messages={messages.widgets} title={block.title} items={block.items} ariaLabel={region(context, messages.widgets.stepReveal, block.title)} />;
+      return <StepReveal locale={locale} messages={messages.widgets} title={block.title} items={block.items} ariaLabel={region(context, messages.widgets.stepReveal, block.title)} />;
     case "timeline":
       return <Timeline messages={messages.widgets} title={block.title} items={block.items} ariaLabel={region(context, messages.widgets.timeline, block.title)} />;
     case "media":
@@ -171,6 +174,7 @@ export function BlockView({ locale, block, context, progress, messages, onChoose
     case "annotated-answer":
       return (
         <AnnotatedAnswerSheet
+          locale={locale}
           messages={messages.widgets}
           title={block.title}
           ariaLabel={region(context, messages.widgets.annotatedAnswer, block.title)}
@@ -223,11 +227,11 @@ function cardLabel(front: string): string {
   return label.length > 60 ? `${label.slice(0, 60)}…` : label;
 }
 
-function TextBody({ block, context, progress, messages }: { block: TextBlock<string>; context?: string; progress: Progress; messages: PlayerMessages }) {
+function TextBody({ locale, block, context, progress, messages }: { locale: string; block: TextBlock<string>; context?: string; progress: Progress; messages: PlayerMessages }) {
   const reply = block.byChoice?.options[progress.choices[block.byChoice.choice]];
   const { core, extended } = splitExtended(block.body);
   const extendedFold = extended.length ? (
-    <FoldBlock label={messages.widgets.fold} title={messages.extendedReading} context={context}>
+    <FoldBlock locale={locale} label={messages.widgets.fold} title={messages.extendedReading} context={context}>
       <RichProse body={extended.join("\n\n")} />
     </FoldBlock>
   ) : undefined;
@@ -237,7 +241,7 @@ function TextBody({ block, context, progress, messages }: { block: TextBlock<str
       <RichTextBlock
         label={label}
         title={block.title}
-        ariaLabel={context ? `${context}${block.title && !context.startsWith(block.title) ? `｜${block.title}` : ""}｜${label}` : undefined}
+        ariaLabel={context ? `${context}${block.title && !context.startsWith(block.title) ? `${locale === "en" ? " | " : "｜"}${block.title}` : ""}${locale === "en" ? " | " : "｜"}${label}` : undefined}
         body={core.join("\n\n")}
         image={block.image}
         highlight={block.highlight}
@@ -275,11 +279,13 @@ export function canOpenReferenceAnswer(id: string, progress: Progress, open: boo
 }
 
 function ReferenceAnswer({
+  locale,
   block,
   context,
   progress,
   messages,
 }: {
+  locale: string;
   block: TextBlock<string>;
   context?: string;
   progress: Progress;
@@ -295,7 +301,7 @@ function ReferenceAnswer({
       hideText={m.hide}
       label={context}
     >
-      <TextBody block={block} context={context} progress={progress} messages={messages} />
+      <TextBody locale={locale} block={block} context={context} progress={progress} messages={messages} />
     </GatedReveal>
   );
 }
@@ -358,7 +364,18 @@ function Choice({ block, picked, messages, onChoose }: ChoiceProps) {
   );
 }
 
-function MethodCard({ block, messages }: { block: MethodCardBlock<string>; messages: PlayerMessages }) {
+/** Citation with *journal/book titles* rendered as italics. */
+function CitationText({ citation }: { citation: string }) {
+  return (
+    <>
+      {citationParts(citation).map((part, index) =>
+        part.italic ? <em key={index}>{part.text}</em> : <span key={index}>{part.text}</span>,
+      )}
+    </>
+  );
+}
+
+function MethodCard({ locale, block, messages }: { locale: string; block: MethodCardBlock<string>; messages: PlayerMessages }) {
   const m = messages.method;
   const list = (items: string[]) => (
     <ul className={styles.list}>
@@ -373,18 +390,18 @@ function MethodCard({ block, messages }: { block: MethodCardBlock<string>; messa
       <StepReveal
         messages={messages.widgets}
         title={block.name}
-        ariaLabel={`${messages.widgets.stepReveal}：${block.name}`}
+        ariaLabel={`${messages.widgets.stepReveal}${punct(locale).colon}${block.name}`}
         items={block.how.map((item, index) => ({ id: `${block.id}-how-${index}`, body: item }))}
       />
       <h4>{m.why}</h4>
       <p>{block.why}</p>
-      <FoldBlock label={messages.widgets.fold} title={m.when} context={block.name}>{list(block.when)}</FoldBlock>
-      <FoldBlock label={messages.widgets.fold} title={m.notWhen} context={block.name}>{list(block.notWhen)}</FoldBlock>
+      <FoldBlock locale={locale} label={messages.widgets.fold} title={m.when} context={block.name}>{list(block.when)}</FoldBlock>
+      <FoldBlock locale={locale} label={messages.widgets.fold} title={m.notWhen} context={block.name}>{list(block.notWhen)}</FoldBlock>
       <h4>{m.sources}</h4>
       <ul className={styles.list}>
         {block.sources.map(({ citation, supports, url }) => (
           <li key={citation}>
-            <span lang="en">{url ? <a href={url}>{citation}</a> : citation}</span>
+            <span lang="en">{url ? <a href={url}><CitationText citation={citation} /></a> : <CitationText citation={citation} />}</span>
             <br />
             {supports}
           </li>
@@ -400,7 +417,7 @@ function DeepRead({ block, messages }: { block: DeepReadBlock<string>; messages:
     <section className="stack prose" aria-labelledby={`title-${block.id}`}>
       <h3 id={`title-${block.id}`}>{block.title}</h3>
       <p>
-        <span lang="en"><a href={block.url}>{block.citation}</a></span>
+        <span lang="en"><a href={block.url}><CitationText citation={block.citation} /></a></span>
       </p>
       <p>{block.supports}</p>
       <p className="muted small">{messages.method.note}</p>
@@ -408,7 +425,7 @@ function DeepRead({ block, messages }: { block: DeepReadBlock<string>; messages:
   );
 }
 
-function Scale({ block, progress, onChoose }: { block: ScaleBlock<string>; progress: Progress; onChoose: Props["onChoose"] }) {
+function Scale({ locale, block, progress, onChoose }: { locale: string; block: ScaleBlock<string>; progress: Progress; onChoose: Props["onChoose"] }) {
   const total = block.groups.reduce((sum, group) => sum + group.items.length, 0);
   const done = block.groups.flatMap((group) => group.items).filter((item) => progress.choices[`${block.id}:${item.id}`]).length;
   return (
@@ -417,7 +434,7 @@ function Scale({ block, progress, onChoose }: { block: ScaleBlock<string>; progr
       {block.note && <p className="muted small">{block.note}</p>}
       <ol className={styles.levels}>
         {block.levels.map((level, index) => (
-          <li key={level}>{index + 1}：{level}</li>
+          <li key={level}>{index + 1}{punct(locale).colon}{level}</li>
         ))}
       </ol>
       <p role="status" className="muted small">{done} / {total}</p>
@@ -507,18 +524,19 @@ function Sort({ block, progress, messages, onChoose }: { block: SortBlock<string
   );
 }
 
-function Glossary({ block, context, messages }: { block: GlossaryBlock<string>; context?: string; messages: PlayerMessages }) {
+function Glossary({ locale, block, context, messages }: { locale: string; block: GlossaryBlock<string>; context?: string; messages: PlayerMessages }) {
   const m = messages.glossary;
   return (
     <div className="stack">
       {block.note && <p className="muted small">{block.note}</p>}
       <FlipCards
+        locale={locale}
         messages={messages.widgets}
         title={block.title}
-        ariaLabel={context ? `${context}｜${messages.widgets.flipCard}｜${block.title}` : undefined}
+        ariaLabel={context ? `${context}${locale === "en" ? " | " : "｜"}${messages.widgets.flipCard}${locale === "en" ? " | " : "｜"}${block.title}` : undefined}
         cards={block.terms.map((term) => ({
           id: term.id,
-          label: `${term.name}（${term.term}）`,
+          label: `${term.name}${punct(locale).open}${term.term}${punct(locale).close}`,
           front: (
             <p>
               <span lang="en">{term.term}</span> {term.name}

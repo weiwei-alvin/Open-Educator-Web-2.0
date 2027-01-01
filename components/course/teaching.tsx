@@ -18,6 +18,7 @@
 import { useState, type ReactNode } from "react";
 import { paragraphs } from "@/lib/course/paragraphs";
 import type { Messages } from "@/lib/i18n";
+import { punct } from "@/lib/punct";
 import styles from "./teaching.module.css";
 
 export type WidgetMessages = Messages["course"]["widgets"];
@@ -28,11 +29,13 @@ export function WidgetShell({
   label,
   title,
   ariaLabel,
+  locale = "zh",
   children,
 }: {
   kind: string;
   label: string;
   title?: string;
+  locale?: string;
   /**
    * Distinguishing accessible name for the region. Callers pass the
    * section context plus the block's own title/prompt, because several
@@ -44,7 +47,7 @@ export function WidgetShell({
   children: ReactNode;
 }) {
   return (
-    <section className={`${styles.shell} ${styles[kind] ?? ""}`} aria-label={ariaLabel ?? (title ? `${label}：${title}` : label)}>
+    <section className={`${styles.shell} ${styles[kind] ?? ""}`} aria-label={ariaLabel ?? (title ? `${label}${punct(locale).colon}${title}` : label)}>
       <p className={styles.kind}>{label}</p>
       {title && <h3 className={styles.title}>{title}</h3>}
       {children}
@@ -138,19 +141,19 @@ export type FlipCardData = {
 };
 
 /** 翻面卡： recall first; the back is not rendered until flipped. */
-export function FlipCards({ messages: m, title, cards, ariaLabel }: { messages: WidgetMessages; title?: string; cards: FlipCardData[]; ariaLabel?: string }) {
+export function FlipCards({ locale = "zh", messages: m, title, cards, ariaLabel }: { locale?: string; messages: WidgetMessages; title?: string; cards: FlipCardData[]; ariaLabel?: string }) {
   return (
     <WidgetShell kind="flip" label={m.flipCard} title={title} ariaLabel={ariaLabel}>
       <div className={styles.flipGrid}>
         {cards.map((card, index) => (
-          <FlipCard key={card.id} messages={m} card={card} fallbackLabel={title ? `${title} ${index + 1}` : String(index + 1)} />
+          <FlipCard key={card.id} locale={locale} messages={m} card={card} fallbackLabel={title ? `${title} ${index + 1}` : String(index + 1)} />
         ))}
       </div>
     </WidgetShell>
   );
 }
 
-function FlipCard({ messages: m, card, fallbackLabel }: { messages: WidgetMessages; card: FlipCardData; fallbackLabel: string }) {
+function FlipCard({ locale, messages: m, card, fallbackLabel }: { locale: string; messages: WidgetMessages; card: FlipCardData; fallbackLabel: string }) {
   const [flipped, setFlipped] = useState(false);
   const panelId = `flip-${card.id}`;
   return (
@@ -162,7 +165,7 @@ function FlipCard({ messages: m, card, fallbackLabel }: { messages: WidgetMessag
         className="btn-secondary"
         aria-expanded={flipped}
         aria-controls={panelId}
-        aria-label={`${flipped ? m.flipHide : m.flipShow}：${card.label ?? fallbackLabel}`}
+        aria-label={`${flipped ? m.flipHide : m.flipShow}${punct(locale).colon}${card.label ?? fallbackLabel}`}
         onClick={() => setFlipped(!flipped)}
       >
         {flipped ? m.flipHide : m.flipShow}
@@ -205,14 +208,14 @@ export function Dialogue({
 }
 
 /** 摺疊區塊： read or judge first, expand when ready. */
-export function FoldBlock({ label, title, context, children }: { label: string; title: string; context?: string; children: ReactNode }) {
+export function FoldBlock({ locale = "zh", label, title, context, children }: { locale?: string; label: string; title: string; context?: string; children: ReactNode }) {
   return (
     <details className={styles.fold}>
       <summary>
         <span className={styles.kind}>{label}</span> {title}
         {/* Several folds share a title ("Extended reading"); the hidden
             context keeps each summary's accessible name distinct. */}
-        {context && <span className="visually-hidden">（{context}）</span>}
+        {context && <span className="visually-hidden">{punct(locale).open}{context}{punct(locale).close}</span>}
       </summary>
       <div className={styles.foldBody}>{children}</div>
     </details>
@@ -221,11 +224,13 @@ export function FoldBlock({ label, title, context, children }: { label: string; 
 
 /** 分步展示： one action at a time, with show-all for review. */
 export function StepReveal({
+  locale = "zh",
   messages: m,
   title,
   items,
   ariaLabel,
 }: {
+  locale?: string;
   messages: WidgetMessages;
   title: string;
   ariaLabel?: string;
@@ -257,18 +262,18 @@ export function StepReveal({
             <button
               type="button"
               className="btn-secondary"
-              aria-label={`${m.nextStep}：${title}${items[shown]?.title ? `（${items[shown].title}）` : ""}`}
+              aria-label={`${m.nextStep}${punct(locale).colon}${title}${items[shown]?.title ? `${punct(locale).open}${items[shown].title}${punct(locale).close}` : ""}`}
               onClick={() => setShown(shown + 1)}
             >
               {m.nextStep}
             </button>
-            <button type="button" className="btn-secondary" aria-label={`${m.showAllSteps}：${title}`} onClick={() => setShown(items.length)}>
+            <button type="button" className="btn-secondary" aria-label={`${m.showAllSteps}${punct(locale).colon}${title}`} onClick={() => setShown(items.length)}>
               {m.showAllSteps}
             </button>
           </>
         )}
         {all && items.length > 1 && (
-          <button type="button" className="btn-secondary" aria-label={`${m.restartSteps}：${title}`} onClick={() => setShown(1)}>
+          <button type="button" className="btn-secondary" aria-label={`${m.restartSteps}${punct(locale).colon}${title}`} onClick={() => setShown(1)}>
             {m.restartSteps}
           </button>
         )}
@@ -414,6 +419,7 @@ export function HotspotImage({
 /** 可批註作答卷： student work line by line, authored annotation per line,
  * plus the teacher's own annotation saved per line. */
 export function AnnotatedAnswerSheet({
+  locale = "zh",
   messages: m,
   title,
   intro,
@@ -423,6 +429,7 @@ export function AnnotatedAnswerSheet({
   onAnnotate,
   ariaLabel,
 }: {
+  locale?: string;
   messages: WidgetMessages;
   title: string;
   ariaLabel?: string;
@@ -446,7 +453,7 @@ export function AnnotatedAnswerSheet({
                 <button
                   type="button"
                   className="btn-secondary"
-                  aria-label={`${m.annotation}：${line.label ?? line.text.slice(0, 40)}`}
+                  aria-label={`${m.annotation}${punct(locale).colon}${line.label ?? line.text.slice(0, 40)}`}
                   aria-expanded={open === line.id}
                   aria-controls={`annotation-${line.id}`}
                   onClick={() => setOpen(open === line.id ? undefined : line.id)}
@@ -463,7 +470,7 @@ export function AnnotatedAnswerSheet({
             <label className={styles.annotateField}>
               <span>
                 {m.yourAnnotation}
-                <span className="visually-hidden">（{line.label ?? line.text.slice(0, 40)}）</span>
+                <span className="visually-hidden">{punct(locale).open}{line.label ?? line.text.slice(0, 40)}{punct(locale).close}</span>
               </span>
               <textarea
                 rows={2}
