@@ -429,6 +429,20 @@
             "zh": "先寫學生責任如何增加，再寫教師支援如何減少。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "First state how learner responsibility grows, then how support decreases. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s64-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Collins, A., Brown, J. S., & Holum, A. (1991). Cognitive apprenticeship: Making thinking visible. *American Educator, 15*(3), 6–11, 38–46.",
+          "supports": {
+            "zh": "想深讀看這篇：它提出示範、教練、鷹架的認知學徒制，幫您把專家思考說出來示範，再逐步撤除支持讓學生接手。",
+            "en": "Read this next: it presents cognitive apprenticeship through modelling, coaching, and scaffolding, helping you make expert thinking visible, then fade support as students take over."
+          },
+          "url": "https://www.aft.org/ae/winter1991/collins_brown_holum"
         }
       ]
     },
@@ -771,6 +785,20 @@
             "zh": "獨立題要換情境，不要只換數字或人名。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "Change the context, not only numbers or names. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s65-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Rosenshine, B. (2012). Principles of instruction: Research-based strategies that all teachers should know. *American Educator, 36*(1), 12–19, 39.",
+          "supports": {
+            "zh": "想深讀看這篇：它以研究證據排定引導練習、檢查理解到獨立練習的順序，幫您判斷學生成功率夠高時才放手獨立做。",
+            "en": "Read this next: it sequences guided practice, checking understanding, and independent practice from research evidence, helping you release students only when success rates are high."
+          },
+          "url": "https://eric.ed.gov/?id=EJ971753"
         }
       ]
     },
@@ -1109,6 +1137,20 @@
             "zh": "錯誤選項要來自學生真實可能的想法。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "Base distractors on plausible learner thinking. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s66-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Wiliam, D., & Thompson, M. (2008). Integrating assessment with instruction: What will it take to make it work? In C. A. Dwyer (Ed.), *The future of assessment: Shaping teaching and learning* (pp. 53–82). Lawrence Erlbaum Associates.",
+          "supports": {
+            "zh": "想深讀看這篇：它把形成性評量定義為依證據調整下一步教學，幫您設計回饋分支，讓不同證據走向不同後續活動。",
+            "en": "Read this next: it defines formative assessment as adjusting next steps from evidence, helping you design feedback branches where different evidence leads to different follow-up."
+          },
+          "url": "https://discovery.ucl.ac.uk/id/eprint/10001162/1/Wiliam2006Integrating.pdf"
         }
       ]
     }

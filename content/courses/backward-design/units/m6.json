@@ -768,6 +768,20 @@
             "zh": "每階段只新增一層主要困難。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "Add only one main layer of difficulty per stage. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s62-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Merrill, M. D. (2002). First principles of instruction. *Educational Technology Research and Development, 50*(3), 43–59.",
+          "supports": {
+            "zh": "想深讀看這篇：它把教學排序收斂為以完整任務為中心、由簡單到複雜推進，幫您檢查學習順序是否先看見終點再逐步拆解重組。",
+            "en": "Read this next: it centers instruction on whole tasks progressing from simple to complex, helping you check whether your sequence shows the destination first, then decomposes and recombines."
+          },
+          "url": "https://doi.org/10.1007/BF02505024"
         }
       ]
     },
@@ -1159,6 +1173,20 @@
             "zh": "每一格都寫學生實際做了什麼。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "In each cell, write what learners actually do. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s63-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Wiggins, G., & McTighe, J. (2005). *Understanding by design* (expanded 2nd ed.). ASCD.",
+          "supports": {
+            "zh": "想深讀看這篇：WHERETO 七要素出自本書第三階段，幫您逐項檢查每一格是否有學生產出的證據，而不只是教師做了什麼。",
+            "en": "Read this next: the WHERETO elements come from this book's Stage 3, helping you check each element for evidence of student production, not just teacher activity."
+          },
+          "url": "https://eric.ed.gov/?id=ED509029"
         }
       ]
     }
