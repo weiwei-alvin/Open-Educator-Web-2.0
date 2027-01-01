@@ -28,19 +28,22 @@
    Email 連結就能用；頁面上的 Google 按鈕在未開時會失敗，
    要嘛開、要嘛之後把按鈕拿掉，二選一。
 3. Authentication → URL Configuration：
-   - Site URL：`https://open-educator-web-2-0.vercel.app`
+   - Site URL：`https://open-educator-web-2-0.pages.dev`（2027-01-01 搬 Cloudflare）
    - Redirect URLs 加：
-     `https://open-educator-web-2-0.vercel.app/zh/account`
-     `https://open-educator-web-2-0.vercel.app/en/account`
+     `https://open-educator-web-2-0.pages.dev/zh/account`
+     `https://open-educator-web-2-0.pages.dev/en/account`
+     （Vercel 備援站也要登入的話，再加 vercel.app 的同兩行）
      （本機測試再加 `http://localhost:3000/zh/account`）
 
 ## 4. 把金鑰給網站
 
 1. Project Settings → API：複製 Project URL 與 `anon` public key。
    （`service_role` key 不要給任何人、不要放進網站。）
-2. Vercel 專案 → Settings → Environment Variables，加：
+2. Cloudflare Pages 專案 `open-educator-web-2-0` → Settings →
+   Environment variables，加（Production）：
    - `NEXT_PUBLIC_SUPABASE_URL` = Project URL
    - `NEXT_PUBLIC_SUPABASE_ANON_KEY` = anon key
+   （這兩個是 build 時寫進網頁的，加完要重新部署才生效。）
 3. 重新部署（或等下一次推送自動部署）後，帳號頁就會開放登入。
 
 ## 5. 驗證（做完告訴小卡，一起驗）

@@ -42,13 +42,12 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/academy"
  * course links so worksheet examples keep their context (ACAD-01/03) —
  * it no longer filters or labels this page.
  */
-export default async function AcademyPage({
-  params,
-  searchParams,
-}: PageProps<"/[locale]/academy"> & { searchParams: Promise<{ track?: string }> }) {
+export default async function AcademyPage({ params }: PageProps<"/[locale]/academy">) {
   const { locale } = await params;
+  // ?track= is read in the browser by AcademySearch (static export has no
+  // server searchParams); links below stay plain and gain the query there.
   const publicTracks = getPublicTracks();
-  const trackQuery = normalizeAcademyTrack((await searchParams).track, publicTracks);
+  const trackQuery = normalizeAcademyTrack(undefined, publicTracks);
   const { academy: m, common, course: courseMessages } = getMessages(locale);
   const other = getMessages(locale === "zh" ? "en" : "zh").academy;
   const language = isLocale(locale) ? locale : defaultLocale;

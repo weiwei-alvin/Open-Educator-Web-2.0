@@ -1,13 +1,14 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import {
   searchAcademy,
   type SearchEntry,
   type SearchKind,
   type SearchKindFilter,
 } from "@/lib/academy/search";
+import { withTrackQuery } from "@/lib/course/routes";
 import styles from "./academy.module.css";
 
 export type AcademySearchCopy = {
@@ -37,6 +38,11 @@ export function AcademySearch({
   copy: AcademySearchCopy;
 }) {
   const [query, setQuery] = useState("");
+  const track = useSyncExternalStore(
+    () => () => {},
+    () => new URLSearchParams(window.location.search).get("track"),
+    () => null,
+  );
   const [text, setText] = useState("");
   const [kind, setKind] = useState<SearchKindFilter>("all");
   const composing = useRef(false);
@@ -154,7 +160,7 @@ export function AcademySearch({
             <li key={`${entry.kind}-${entry.id}`} className={styles.result}>
               <span className={styles.resultKind}>{copy.kinds[entry.kind as SearchKind]}</span>
               <div className={styles.resultBody}>
-                <Link className={styles.resultTitle} href={entry.href}>
+                <Link className={styles.resultTitle} href={withTrackQuery(entry.href, track)}>
                   {entry.title}
                 </Link>
                 <p className={styles.resultSubtitle}>{entry.subtitle}</p>

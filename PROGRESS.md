@@ -1,5 +1,12 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
+最後更新：2027-01-01（小卡：搬 Cloudflare Pages，分支 `cloudflare-migrate`）
+## 2027-01-01 小卡：搬 Cloudflare Pages（使用者裁示，Vercel 保留備援不刪）
+
+- **評估**：站幾乎全靜態，唯一伺服器功能是回饋 POST 代理；不用 OpenNext，改 Next 靜態輸出（`OEW_STATIC_EXPORT=1`）＋ Pages Function `functions/api/feedback.js`（同 `/api/feedback` 合約，env `FEEDBACK_WORKER_URL`/`FEEDBACK_WORKER_SECRET` 在 Pages 設定）。`npm run build:cloudflare`（`scripts/build-cloudflare.mjs`）把 Vercel 專用 `app/api` 暫移出、輸出 `out/`、產生 `_redirects`（`/`→`/zh`、legacy 課程 308）與 `_headers`（agent 檔 CORS、sandbox CSP）。
+- **配合修改**：學院頁 `?track=` 改前端讀（靜態頁無 server searchParams，連結仍帶 track）；robots/sitemap `force-static`；`lib/seo.ts` siteUrl 改 `https://open-educator-web-2-0.pages.dev`；Worker `ALLOWED_ORIGINS` 加新網域（需重新部署 Worker 才生效）；`docs/supabase-setup.md` Site URL／Redirect／環境變數改 Cloudflare。
+- **驗證（本機）**：`build:cloudflare` 成功全靜態（無 dynamic 路由）、`npm test` 272/272、lint 0 errors（5 既有 warnings）。
+- **未驗證**：Pages 正式部署與全路由、回饋 Function 實送、Worker 新 origin 部署、Supabase redirect 實測。
 最後更新：2027-01-01（小卡：D-19 Supabase 帳號＋跨裝置同步，分支 `d19-supabase-sync`，本機 commit 未推送）
 ## 2027-01-01 小卡：D-19 Supabase 同步（使用者裁示 Supabase，零成本免費層）
 
