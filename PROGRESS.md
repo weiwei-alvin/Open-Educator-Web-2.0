@@ -1,5 +1,13 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-01（霸丸：清無障礙舊詞，region 名稱拿掉元件種類詞，經 Composio 推 main）
+最後更新：2027-01-01（球球：英文投稿文案定版草稿，經 Composio 推 main）
+## 2027-01-01 球球：英文投稿文案定版草稿（小卡派工）
+
+- **文案**：新增 `docs/submission/submission-copy-en.md`，把 FIX-23 英文草稿整理成定版草稿：一言、短版（約 60 字）、長版（約 220 字）、評審走查路徑（公開 URL、免登入免金鑰）、誠實狀態段。照實標示：試行草稿未經專家審查、pilot 進行中不宣稱成效／社群／跨站寫入、回饋後端未接線送出回 unavailable、示範呼叫端未公開部署（同意卡截圖／零請求紀錄／邀請摘要待蒐集）、check_site 檔案面 22/22 PASS 但 P1 環境限制未完成不宣稱通過、YouTube 待錄、登入與書庫未實作。
+- **更正舊狀態**：公開 agent-manifest 2027-01-01 實抓，`llm_router`／`byok_router` 已為正式網址（localhost 範本值已消失），`agent_mcp.available` 仍為 false；文案與 OPT-05 清單同步照實更新。OPT-05 清單另更新 runtime（check_site 實跑結果）與截圖（judge-walk 11 張已入 repo）兩列的過期狀態。
+- **待定**：戴良維最後確認措辭、YouTube 錄製、示範呼叫端部署後補證據、check_site P1–P6 重跑、README 英文完整版。
+- **核對**：開工拉最新 main `f1ea55a`，內容檔未動，part 登記不變。
+- **驗證（本機）**：`npm test` 321/321、`npm run check:content` 通過、lint 0 errors（6 warnings）、`next typegen` 後 `tsc --noEmit` 0 errors。未驗證：部署後線上頁面（實作與驗收分開）。
+- **推送**：經 Composio 推 main（小卡派工，Clay 授權球球接小卡派工並直接推 main）。
 ## 2027-01-01 霸丸：清無障礙舊詞（小卡派工）
 
 - **清理**：紅字標籤移除後仍留在 aria-label／region 名稱的元件種類詞全數拿掉——知識卡、內嵌互動題、可批註作答卷、可修改作業單、分步展示、翻面卡、對話、對照表、流程、您的作品、點陣圖、科目切換案例、摺疊區塊，以及文字區塊的原理／本節目標／收束／提醒；中英同步（Knowledge card、Inline question、Annotated answer sheet、Editable worksheet、Step by step、Flip cards、Dialogue、Comparison、Process、Your work、Dot plot、Subject cases、Folded section、Principle／Section goal／Wrap-up／Note）。舊詞同時從 messages 的 widgets 刪除，不再有文案可引用。
