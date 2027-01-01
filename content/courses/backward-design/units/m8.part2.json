@@ -1425,6 +1425,20 @@
             "zh": "保留一項失敗或未解問題，誠實說明下一步。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "Keep one failure or unresolved issue and state the next step honestly. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s87-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Paulson, F. L., Paulson, P. R., & Meyer, C. A. (1991). What makes a portfolio a portfolio? *Educational Leadership, 48*(5), 60–63.",
+          "supports": {
+            "zh": "想深讀看這篇：這篇經典短文把作品集定義為有目的的蒐集，須含選件判準與自我反思證據，提醒您期末十件要呈現努力與進展的故事，而不是檔案目錄。",
+            "en": "Read this next: this classic short piece defines a portfolio as a purposeful collection that must include selection criteria and evidence of self-reflection, reminding you that your final ten pieces should tell a story of effort and progress, not serve as a file catalogue."
+          },
+          "url": "https://files.ascd.org/staticfiles/ascd/pdf/journals/ed_lead/el_199102_paulson.pdf"
         }
       ]
     }

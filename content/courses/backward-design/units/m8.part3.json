@@ -1032,6 +1032,20 @@
               ]
             }
           ]
+        },
+        {
+          "id": "s88-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Grossman, R., & Salas, E. (2011). The transfer of training: What really matters. *International Journal of Training and Development, 15*(2), 103–120.",
+          "supports": {
+            "zh": "想深讀看這篇：這篇回顧指出遷移最靠實際施作機會、支持與追蹤，提醒您把四週追蹤先排定並誠實標示待完成，計畫才不會被誤寫成成效。",
+            "en": "Read this next: this review shows transfer depends most on opportunity to perform, support, and follow-up, reminding you to schedule the four-week follow-up in advance and label it honestly as pending so a plan is never mistaken for impact."
+          },
+          "url": "https://doi.org/10.1111/j.1468-2419.2011.00373.x"
         }
       ]
     }
