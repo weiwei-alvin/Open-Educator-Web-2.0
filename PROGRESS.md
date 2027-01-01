@@ -1,12 +1,10 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-01（霸丸：Backward Design 深讀擴大第九批 6.2–6.6，經 Composio 推 main）
-## 2027-01-01 霸丸：Backward Design 深讀擴大第九批（小卡派工）
+最後更新：2027-01-01（球球：OPT-05 walkthrough 已核准並推 main，經 Composio）
+## 2027-01-01 球球：OPT-05 walkthrough（小卡派工，小艾老師核准）
 
-- **第九批五節**：6.2 Merrill (2002)、6.3 Wiggins & McTighe (2005)、6.4 Collins, Brown & Holum (1991)、6.5 Rosenshine (2012)、6.6 Wiliam & Thompson (2008)，各在節末補一條 `deep-read`「想深讀看這篇」，附 DOI／公開連結與一句話推薦理由，中英同步、中文「您」、不塞全文、不計分鐘。五條文獻標題／作者／年份／期刊卷期頁碼或出版社／連結經公開來源查證（2027-01-01），待補 0 條；未讀全文，supports 只寫推薦理由。6.3 Wiggins 引用與全站既有寫法一致。累計完成 45/62 節，剩 17 節待後續批次。
-- **檔案**：`units/m6.json` 83,316、`units/m6.part2.json` 77,122 bytes，皆未超過 100,000 bytes 上限，part 登記不變。`tests/deep-read.test.ts` 擴大覆蓋至 0.1–6.6。
-- **核對**：開工拉最新 main `4114275`（第八批）；推送前再拉併入球球 `bb6d176`（OPT-05）並核對 part 登記、共用檔案與既有測試，未覆蓋他人工作。
-- **驗證（本機）**：`npm test` 310/310、`npm run check:content` 通過、`npm run lint` 0 errors（5 既有 warnings）、`npx next typegen` 後 `npx tsc --noEmit` 0 errors。未驗證：部署後線上頁面、螢幕閱讀器（實作與驗收分開）。
-- **推送**：經霸丸自己的 Composio 連接推上 main（Dave 同意處理此 repo；所有連接走 Composio、用霸丸自己的連接）。
+- **evidence/judge-walk**：新增 `evidence/judge-walk/README.md`（先前草稿，經小卡回報、小艾老師核准後推）：評審走查路徑（首頁→學院／大綱→模組互動→微課程同意卡→agent-manifest）、證據清單九項（截圖六類、同意前零請求、邀請走完、check_site 頁面檢查、YouTube）、誠實標示（試行草稿、回饋未接線、manifest localhost 待正式值）。清單項目本身尚未蒐集完成。
+- **核對**：推前 pull 最新 main `bb6d176`，無新 commit，part 登記與既有測試未動，未覆蓋他人工作。
+- **推送**：經 Composio MCP 的 GitHub 工具推上 main。
 
 ## 2027-01-01 球球：OPT-05 投稿包與文件一致（小卡派工）
 
