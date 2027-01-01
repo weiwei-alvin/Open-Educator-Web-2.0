@@ -7,7 +7,7 @@
         "zh": "5.4 情境、角色與限制",
         "en": "5.4 Situation, Role, and Constraints"
       },
-      "minutes": 25,
+      "minutes": 24,
       "blocks": [
         {
           "id": "m5-obj-5-4",
@@ -329,7 +329,7 @@
         "zh": "5.5 整體規準與分析規準",
         "en": "5.5 Holistic and Analytic Rubrics"
       },
-      "minutes": 26,
+      "minutes": 25,
       "blocks": [
         {
           "id": "m5-obj-5-5",
@@ -666,7 +666,7 @@
         "zh": "5.6 四級表現描述",
         "en": "5.6 Four-Level Performance Descriptions"
       },
-      "minutes": 22,
+      "minutes": 25,
       "blocks": [
         {
           "id": "m5-obj-5-6",
@@ -818,6 +818,80 @@
           ]
         },
         {
+          "id": "m5-s56-main",
+          "type": "version-task",
+          "title": {
+            "zh": "主元件：版本切換任務卡——同一面向的四級描述",
+            "en": "Main widget: version-switching task card — four levels of one dimension"
+          },
+          "versions": [
+            {
+              "id": "level-3",
+              "label": {
+                "zh": "3 達標（先寫這一級）",
+                "en": "3 Meeting the standard (write this first)"
+              },
+              "body": {
+                "zh": "承接回答：追問與剛提及的事件直接相關。這是本次教學期望學生做到的樣子，先寫它，再向上寫延伸、向下寫部分做到與尚未展現。",
+                "en": "Building on answers: the follow-up is directly related to the event just mentioned. This is what this teaching expects students to achieve; write it first, then extending above and partial and not-yet-shown below."
+              },
+              "judgment": {
+                "zh": "判準線索：追問接的是「剛提及的事件」，不是大主題，也不是態度或長度。",
+                "en": "Distinguishing clue: the follow-up connects to “the event just mentioned,” not the general topic, attitude, or length."
+              }
+            },
+            {
+              "id": "level-4",
+              "label": {
+                "zh": "4 延伸",
+                "en": "4 Extending"
+              },
+              "body": {
+                "zh": "承接回答：抓住新細節並查清未明資訊或歧義。延伸級不是完美無缺，也不是數量更多，而是品質上多一層：能處理歧義、能自我修正、能遷移到新情境。",
+                "en": "Building on answers: catches new details and clears up unclear information or ambiguity. The extending level is neither flawlessness nor greater quantity, but an added layer of quality: handling ambiguity, self-correcting, transferring to a new situation."
+              },
+              "judgment": {
+                "zh": "從 3 到 4，多的是查清歧義，而不是問更多問題。",
+                "en": "From 3 to 4, what is added is clearing up ambiguity, not asking more questions."
+              }
+            },
+            {
+              "id": "level-2",
+              "label": {
+                "zh": "2 部分做到",
+                "en": "2 Partial"
+              },
+              "body": {
+                "zh": "承接回答：問題僅與大主題相關。只問大主題，沒有引用對方剛說出的細節。",
+                "en": "Building on answers: the question is related only to the general topic. It asks about the general topic without quoting the detail the partner just gave."
+              },
+              "judgment": {
+                "zh": "從 3 到 2，差別是追問從「剛提及的事件」退到「大主題」——相鄰等級之間有一個看得見的差別線索。",
+                "en": "From 3 to 2, the follow-up retreats from “the event just mentioned” to “the general topic” — one visible distinguishing clue between adjacent levels."
+              }
+            },
+            {
+              "id": "level-1",
+              "label": {
+                "zh": "1 待建立",
+                "en": "1 To be established"
+              },
+              "body": {
+                "zh": "承接回答：有機會卻改問無關問題，完全未接續對方的回答。",
+                "en": "Building on answers: has the opportunity but asks an unrelated question instead, not building on the answer at all."
+              },
+              "judgment": {
+                "zh": "缺證據另記「待補」，不要把缺件當成最低級——沒交摘要是證據不足，不是能力證明為零。",
+                "en": "Record missing evidence separately as “to be supplied”; do not treat missing work as the lowest level — a missing summary is insufficient evidence, not proof of zero ability."
+              }
+            }
+          ],
+          "note": {
+            "zh": "切換四級時只看同一面向：每一級都是同一面向的可觀察樣貌，級距差在可見線索，不是形容詞強弱。",
+            "en": "Switch between the four levels watching one dimension only: every level is an observable appearance of the same facet, and gaps differ in visible clues, not adjective strength."
+          }
+        },
+        {
           "id": "m5-pkg-5-6-judge",
           "type": "reflection",
           "prompt": {
@@ -925,7 +999,7 @@
         "zh": "5.7 作品校準與第二階段交付",
         "en": "5.7 Calibrating Work Samples and Stage Two Delivery"
       },
-      "minutes": 26,
+      "minutes": 28,
       "blocks": [
         {
           "id": "m5-obj-5-7",
@@ -1040,6 +1114,106 @@
                   }
                 }
               ]
+            }
+          ]
+        },
+        {
+          "id": "m5-s57-main",
+          "type": "dialogue",
+          "title": {
+            "zh": "主元件：對話框——校準會議上追溯分歧",
+            "en": "Main widget: dialogue — tracing disagreement in a calibration meeting"
+          },
+          "lines": [
+            {
+              "id": "rater-a-initial",
+              "speaker": {
+                "zh": "甲老師",
+                "en": "Teacher A"
+              },
+              "text": {
+                "zh": "我先獨立判讀：這段訪談的承接做到三級，追問接上了同一次事件。",
+                "en": "I judged independently first: building on answers here meets level 3; the follow-up continues the same event."
+              },
+              "note": {
+                "zh": "校準第一步：獨立判讀，先不討論，保留原判。",
+                "en": "Calibration step one: judge independently, do not discuss first, keep the original judgment."
+              }
+            },
+            {
+              "id": "rater-b-initial",
+              "speaker": {
+                "zh": "乙老師",
+                "en": "Teacher B"
+              },
+              "text": {
+                "zh": "我堅持只有二級。提到同一話題不算承接，必須利用對方剛說出的新訊息。",
+                "en": "I hold at level 2. Mentioning the same topic is not building on an answer; the follow-up must use the new information just given."
+              },
+              "note": {
+                "zh": "兩人對「承接」的理解根本不同——問題不在誰評錯，而在規準描述沒有把「承接」說到可以一致使用的程度。",
+                "en": "The two understand “building on answers” differently — the problem is not who marked wrong, but that the descriptor does not define it clearly enough for consistent use."
+              }
+            },
+            {
+              "id": "facilitator-evidence",
+              "speaker": {
+                "zh": "校準主持",
+                "en": "Calibration facilitator"
+              },
+              "text": {
+                "zh": "先不要平均或投票。請各自引用原句作為證據，指出差異出現在哪個面向、描述的哪個詞。",
+                "en": "Do not average or vote yet. Each of you, quote the original sentence as evidence and point to which dimension, and which word in the descriptor, the difference comes from."
+              },
+              "note": {
+                "zh": "引用原句、比對差異出現的面向，再診斷來源：證據不足、描述模糊、未公告的要求，或光暈效應。",
+                "en": "Quote original sentences, compare where the difference appears, then diagnose the source: insufficient evidence, vague descriptors, unannounced requirements, or the halo effect."
+              }
+            },
+            {
+              "id": "rater-a-quote",
+              "speaker": {
+                "zh": "甲老師",
+                "en": "Teacher A"
+              },
+              "text": {
+                "zh": "我引的原句是追問同一次餵狗活動的那一句；我把「接續具體事件」讀成三級。",
+                "en": "The sentence I quote is the follow-up about the same dog-feeding event; I read “continues a specific event” as level 3."
+              },
+              "note": {
+                "zh": "差異追溯到描述的詞，而不是改分數不改描述。",
+                "en": "Trace the difference to a word in the descriptor, rather than changing scores without changing descriptors."
+              }
+            },
+            {
+              "id": "rater-b-quote",
+              "speaker": {
+                "zh": "乙老師",
+                "en": "Teacher B"
+              },
+              "text": {
+                "zh": "我引的是同一句，但它沒有處理任何未明資訊；若四級寫「查清歧義」，這一句還沒到。",
+                "en": "I quote the same sentence, but it clears up no unclear information; if level 4 says “clears up ambiguity,” this sentence is not there yet."
+              },
+              "note": {
+                "zh": "警戒光暈效應：文法漂亮的樣本，承接未必最強；面向分開評，正是為了擋住互相污染。",
+                "en": "Guard against the halo effect: the sample with polished grammar may not build on answers most strongly; scoring dimensions separately blocks this cross-contamination."
+              }
+            },
+            {
+              "id": "facilitator-revise",
+              "speaker": {
+                "zh": "校準主持",
+                "en": "Calibration facilitator"
+              },
+              "text": {
+                "zh": "那就修訂描述，把模糊詞換成可觀察行為，再用修訂後的描述重評，並保留初判與修訂紀錄。",
+                "en": "Then revise the descriptor, replacing vague words with observable behaviour, rescore with the revised descriptor, and keep the initial judgments and revision record."
+              },
+              "note": {
+                "zh": "校準紀錄應包含初判、差異、修訂與重評結果，這些正是第二階段交付的一部分。",
+                "en": "Calibration records should include the initial judgment, the differences, the revision, and the rescoring result; these are part of the stage two deliverable."
+              }
             }
           ]
         },
