@@ -17,5 +17,9 @@ export const syllabus: Translation<typeof source> = {
   competencyModules: "Practised in",
   viewModules: "View course modules",
   allModulesOpen: "Every module below is open; tap one to start.",
+  metaLine: "{modules} modules · about {hours} hours for the full course",
+  metaWeeks: "suggested {weeks} weeks",
+  cloAll: "See all {n} course learning outcomes",
+  guidingQuestions: "Guiding question for each module",
   capstoneAll: "View all {n} deliverables",
 };

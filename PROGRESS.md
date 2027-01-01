@@ -1,4 +1,16 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
+最後更新：2027-01-01（小卡：大綱驗收七處修復，分支 `syllabus-acceptance-7`，本機 commit 未推送）
+## 2027-01-01 小卡：大綱頁驗收七處修復（對照 OEW-Syllabus-Codex.md）
+
+- **摘要精簡**：首屏只留課名、兩句成果、單行修課資訊、主要入口＋「查看課程模組」；四句長 intro 移到「課程資訊」展開區保留全文，試行聲明縮為一句。
+- **先備前置**：新增 `prerequisites` 欄位（先備與適用：初階至中階、具備基本教學經驗、帶一份正在教的教材），顯示在首屏入口下方，中英同步。
+- **數量資料計算**：模組數與總時數由模組資料計算（9 個模組 · 約 24 小時），週數為唯一宣告數字（`weeks: 8`，缺值省略該段與分隔符）；刪除寫死的 `meta`／`cloDetailsLabel`／`capstoneDetailsLabel` 與 facts 的學習時數，CLO／期末展開標籤的 N 由資料計算，模組標題與試行聲明不再寫死數量。
+- **評量證據展開區**：新增獨立展開區「評量證據：怎麼知道您學會了？」（模組產出累積、試教學生學習證據、規準自評修正紀錄，明說不打分不排名）；CLO 展開區改為獨立區塊，與能力對照、評量證據、課程資訊可同時打開（原生 details）。
+- **引導問題保留詳細課綱**：模組列維持兩行不放引導問題，新增「各模組的引導問題」展開區逐模組保留原文；模組目錄區移除 reveal 動畫，錨點跳轉不會被浮現動畫藏住。
+- **桌面寬度間距**：大綱頁主內容置中最大 960px、連續正文最大 42rem、區塊間距 32px、手機左右留白 16px。
+- **390 首屏截圖**：build:cloudflare 後 headless Chromium 390×844 實拍，首屏無捲動可見課名、成果、計算數量、雙入口、先備、試行聲明；模組目錄圖為同寬高視窗截圖裁切（錨點跳轉在 headless 截圖為空白，DOM 與高視窗圖證明目錄可見，真機錨點未驗）。截圖在 `~/workspace/your_files/oew-2.0/screenshots/syllabus-390-first-screen.png` 與 `syllabus-390-modules.png`。
+- **驗證（本機）**：npm test 289/289（新增 `tests/syllabus-acceptance.test.ts` 6 項鎖定七處）、lint 0 errors（5 既有 warnings）、tsc 0 errors、check:content 通過、build:cloudflare 成功。未驗證：真機、鍵盤焦點實測、320px、螢幕閱讀器。推送待戴良維核准。
+
 最後更新：2027-01-01（小卡：大綱照 Codex 規格包補齊，分支 `syllabus-codex`，本機 commit 未推送）
 ## 2027-01-01 小卡：大綱頁照 OEW-Syllabus-Codex.md 規格補齊
 

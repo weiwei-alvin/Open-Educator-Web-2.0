@@ -19,5 +19,9 @@ export const syllabus = {
   competencyModules: "在這些模組練習",
   viewModules: "查看課程模組",
   allModulesOpen: "以下模組都已開放，可直接點選進入。",
+  metaLine: "{modules} 個模組 · 完整課程約 {hours} 小時",
+  metaWeeks: "建議 {weeks} 週",
+  cloAll: "查看全部 {n} 項完整課程學習成果",
+  guidingQuestions: "各模組的引導問題",
   capstoneAll: "查看全部 {n} 項交付內容",
 };

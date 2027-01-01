@@ -216,3 +216,15 @@ a.moduleLink:hover .moduleName { text-decoration: underline; }
   .section h2 { font-size: clamp(1.375rem, 6vw, 1.5rem); }
   .section { margin-top: 2rem; }
 }
+
+/* Acceptance fixes 2027-01-01: concise summary, desktop measure.
+   Spec: main content centred at most 960px, continuous prose at most
+   42rem, sections 32px apart, mobile side padding 16px. */
+.syllabusPage { max-width: 960px; gap: 2rem; }
+.syllabusPage .section { margin-top: 0; padding-top: 2rem; }
+.outcome, .prerequisites, .prose { max-width: 42rem; }
+.prerequisites { margin: 0; color: var(--color-text-muted); }
+.prose { margin: 0 0 var(--space-2); line-height: 1.6; }
+@media (max-width: 640px) {
+  .syllabusPage { padding-inline: 16px; }
+}

@@ -61,6 +61,16 @@ export default async function SyllabusPage({ params }: Props) {
   const s = view.syllabus;
   const lang = isLocale(locale) ? locale : defaultLocale;
   const competencies = competenciesForCourse(courseId);
+  // Counts come from the data, never from copy (Codex syllabus spec):
+  // module count and total hours are computed, weeks is the only
+  // declared number, and a missing optional part drops its separator.
+  const totalHours = view.modules.reduce((sum, mod) => sum + mod.hours, 0);
+  const metaLine = [
+    m.metaLine
+      .replace("{modules}", String(view.modules.length))
+      .replace("{hours}", String(totalHours)),
+    ...(s.weeks ? [m.metaWeeks.replace("{weeks}", String(s.weeks))] : []),
+  ].join(" · ");
 
   const groups = (s.moduleGroups ?? [])
     .map((group) => ({
@@ -105,13 +115,12 @@ export default async function SyllabusPage({ params }: Props) {
   };
 
   return (
-    <div className="page">
+    <div className={`page ${styles.syllabusPage}`}>
       <header className={styles.opening}>
         <p className={styles.eyebrow}>{s.eyebrow}</p>
         <h1>{view.title}</h1>
-        <p className={styles.openingQuestion}>{s.intro}</p>
         {s.outcome && <p className={styles.outcome}>{s.outcome}</p>}
-        {s.meta && <p className={styles.meta}>{s.meta}</p>}
+        <p className={styles.meta}>{metaLine}</p>
         <p className="action-row">
           {view.firstOpenUnitId && (
             <TrackLink
@@ -126,6 +135,7 @@ export default async function SyllabusPage({ params }: Props) {
             {m.viewModules}
           </a>
         </p>
+        {s.prerequisites && <p className={styles.prerequisites}>{s.prerequisites}</p>}
         <p className={styles.statusLine}>
           <StatusTag>{s.status ?? courseMessages.reviewStatus[view.reviewStatus]}</StatusTag>
         </p>
@@ -174,7 +184,7 @@ export default async function SyllabusPage({ params }: Props) {
         </section>
       )}
 
-      <section id="modules" className={`${styles.section} ${styles.modules} reveal`} aria-labelledby="modules-heading">
+      <section id="modules" className={`${styles.section} ${styles.modules}`} aria-labelledby="modules-heading">
         <h2 id="modules-heading">{s.modulesHeading}</h2>
         <p>{s.modulesIntro}</p>
         {view.modules.every((mod) => mod.open) && <p className={styles.note}>{m.allModulesOpen}</p>}
@@ -213,8 +223,10 @@ export default async function SyllabusPage({ params }: Props) {
             <li key={item}>{item}</li>
           ))}
         </ul>
-        <details className={styles.details}>
-          <summary id="clo-heading">{s.cloDetailsLabel ?? s.cloHeading}</summary>
+      </section>
+
+      <details className={`${styles.section} ${styles.details}`}>
+          <summary id="clo-heading">{m.cloAll.replace("{n}", String(s.clo.length))}</summary>
           <p>{s.cloIntro}</p>
           <ol className={styles.list}>
             {s.clo.map((item, index) => (
@@ -224,8 +236,7 @@ export default async function SyllabusPage({ params }: Props) {
               </li>
             ))}
           </ol>
-        </details>
-      </section>
+      </details>
 
       {competencies.length > 0 && (
         <details className={`${styles.section} ${styles.details}`}>
@@ -263,8 +274,33 @@ export default async function SyllabusPage({ params }: Props) {
         </details>
       )}
 
+      {s.assessment && s.assessmentHeading && (
+        <details className={`${styles.section} ${styles.details}`}>
+          <summary id="assessment-heading">{s.assessmentHeading}</summary>
+          {s.assessmentIntro && <p>{s.assessmentIntro}</p>}
+          <ul className={styles.list}>
+            {s.assessment.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+        </details>
+      )}
+
+      <details className={`${styles.section} ${styles.details}`}>
+        <summary id="guiding-questions-heading">{m.guidingQuestions}</summary>
+        <ol className={styles.list}>
+          {view.modules.map((mod) => (
+            <li key={mod.unitId}>
+              <span className={styles.code}>{mod.label}</span>
+              {mod.name}：{mod.question}
+            </li>
+          ))}
+        </ol>
+      </details>
+
       <details className={`${styles.section} ${styles.details}`}>
         <summary>{m.courseInfo}</summary>
+        <p className={styles.prose}>{s.intro}</p>
         <dl className={styles.facts}>
           {s.facts.map((fact) => (
             <div key={fact.label} className={styles.fact}>
