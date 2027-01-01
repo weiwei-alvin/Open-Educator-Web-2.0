@@ -685,7 +685,7 @@
         "zh": "1.6 適用情境、限制與您的分析報告",
         "en": "1.6 Where it fits, its limits, and your analysis report"
       },
-      "minutes": 25,
+      "minutes": 27,
       "blocks": [
         {
           "id": "m1-contexts",
@@ -1000,6 +1000,65 @@
               ]
             }
           ]
+        },
+        {
+          "id": "m1-s16-versions",
+          "type": "version-task",
+          "title": {
+            "zh": "同一個方法，三種規模：切換看看您該用哪一種",
+            "en": "One method, three scales: switch and see which fits you"
+          },
+          "versions": [
+            {
+              "id": "full",
+              "label": {
+                "zh": "完整三階段",
+                "en": "Full three stages"
+              },
+              "body": {
+                "zh": "學期課程規劃或多堂課的教學單元：終點表現明確、您能決定評量方式，而且學生「認得卻不會用」的落差反覆出現。完整走三階段，前期設計時間換後面的對準。",
+                "en": "Semester planning or a multi-lesson unit: the end performance is clear, you can decide the assessment, and the gap of recognising without using keeps recurring. Walk all three stages; front-loaded design time buys alignment later."
+              },
+              "judgment": {
+                "zh": "這是完整版的適用情境：落差反覆出現，值得前期投資。您的改造單元就是這一類。",
+                "en": "This is where the full version fits: a recurring gap makes the front-loaded effort pay. Your redesign unit is this kind."
+              }
+            },
+            {
+              "id": "micro",
+              "label": {
+                "zh": "微型版",
+                "en": "Micro version"
+              },
+              "body": {
+                "zh": "九十分鐘個別指導、十五分鐘微型教學、臨時補救或考前複習：一句終點、一項證據、一個活動。例如 20 分鐘考前訂正課，終點是「學生能在混合題目中自己判斷用哪個方法」，證據是無提示混合練習的作答。",
+                "en": "Ninety-minute tutoring, fifteen-minute micro-teaching, ad-hoc remediation or exam review: one end point, one piece of evidence, one activity. For a 20-minute correction lesson, the end point is that students can judge which method to use in mixed problems, and the evidence is their unprompted mixed practice."
+              },
+              "judgment": {
+                "zh": "課時短，完整流程過重；微型版保留的正是逆向設計的校準，只是規模縮小。為一堂訂正課寫兩小時表格，是成本與情境不配。",
+                "en": "Time is short and the full process is too heavy; the micro version keeps exactly the calibration of backward design, at a smaller scale. Spending two hours on tables for one correction lesson mismatches cost and situation."
+              }
+            },
+            {
+              "id": "constraints-first",
+              "label": {
+                "zh": "先處理限制",
+                "en": "Constraints first"
+              },
+              "body": {
+                "zh": "目標與考試被外部完全定死時，先在能動的範圍內對準：核心成果與證據照定，同時在教案留一欄「課堂上出現的意外學習」，期末一併記錄。",
+                "en": "When goals and the exam are fully fixed externally, align within the room available: still fix core outcomes and evidence, and keep a plan column for unexpected learning in class, recorded at term's end."
+              },
+              "judgment": {
+                "zh": "外部限制先於方法選擇。框架與開放並存，方法有邊界才可信；把目標寫死到每分鐘、擋回學生的好問題，是把工具用成牢籠。",
+                "en": "External constraints precede method choice. Structure and openness can coexist, and a method with boundaries is trustworthy; fixing goals to the minute and turning away a student's good question uses the tool as a cage."
+              }
+            }
+          ],
+          "note": {
+            "zh": "先判情境，再選規模：代價就排時間，能力就練，情境不適合就縮小使用範圍，不要整套丟掉。",
+            "en": "Judge the situation before choosing the scale: schedule time for costs, practise skills, shrink the scope for poor fit — do not discard the whole approach."
+          }
         },
         {
           "id": "m1-myths-2",

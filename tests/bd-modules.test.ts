@@ -119,7 +119,7 @@ test("M0 answers gather into a diagnostic file and survive a reload", () => {
 test("M1 foundations: six sections, traps, terms, stage cards, report gathering", () => {
   const course = load();
   const m1 = course.units[1];
-  assert.deepEqual(m1.steps.map((step) => step.minutes), [17, 20, 18, 23, 17, 25]);
+  assert.deepEqual(m1.steps.map((step) => step.minutes), [16, 20, 17, 23, 17, 27]);
   const blocks = m1.steps.flatMap((step) => step.blocks);
   assert.equal(blocks.filter((block) => block.id.startsWith("m1-detective-")).length, 5);
   const glossary = blocks.filter((block) => block.type === "glossary");

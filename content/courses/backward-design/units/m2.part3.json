@@ -1,0 +1,545 @@
+{
+  "id": "m2",
+  "steps": [
+    {
+      "id": "s23",
+      "title": {
+        "en": "2.3 Knowledge, skills, understanding, and transfer",
+        "zh": "2.3 知識、技能、理解與遷移"
+      },
+      "minutes": 27,
+      "blocks": [
+        {
+          "id": "m2-obj-2-3",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：您能把單元目標分類為知識、技能、理解或遷移，並說明分類如何影響教學與評量。\n\n概念講解：分類不是貼標籤比賽，而是決定練習與證據的工具：知識靠回憶練習，技能靠反覆操作，理解靠解釋與舉例，遷移靠新情境的獨立表現。分錯類，練習就練錯東西。好例子：您能指出每個目標屬哪一類，並說出它需要什麼證據。壞例子：八個目標全標成理解，證據卻只有選擇題。示範拆解：分類時先看表現核心——回憶、熟練、解釋、還是新情境運用；核心定了，類別就定了，不要看動詞表面猜。",
+            "en": "Section goal: You can classify unit goals as knowledge, skills, understanding, or transfer, and explain how the classification affects teaching and assessment.\n\nConcept: classification is not a labelling contest; it is the tool that decides practice and evidence: knowledge needs recall practice, skills repeated operation, understanding explanation and examples, transfer independent performance in new situations. Misclassify, and practice trains the wrong thing. Good example: you can name each goal's type and the evidence it needs. Poor example: eight goals all labelled understanding, with only multiple choice as evidence. Worked breakdown: look at the core of the performance first — recall, fluency, explanation, or use in a new situation; once the core is set, the category follows. Do not guess from the verb's surface."
+          },
+          "variant": "goal"
+        },
+        {
+          "id": "m2-concept-2-3",
+          "type": "knowledge-card",
+          "title": {
+            "en": "2.3 Knowledge, skills, understanding, and transfer",
+            "zh": "2.3 知識、技能、理解與遷移"
+          },
+          "body": {
+            "zh": "知識是可回憶的事實與術語，技能是經練習而流暢的程序，理解是能解釋、預測與舉例的掌握，遷移則是在新情境中獨立運用。四類目標需要不同的練習與證據，不能用同一種測驗全部取代。分類的目的不是貼標籤，而是避免只教記憶卻宣稱達成理解。\n\n概念講解：四類目標最容易混的是理解與遷移：理解是在熟悉範圍內解釋得通，遷移是到陌生情境還做得出來；前者證明「懂了」，後者證明「能用」。好例子：學生解釋時態差別是理解，訪談新同學時自己選對時態是遷移，教師分開記錄、不互相冒充。壞例子：學生填空全對就宣稱能遷移，或背出定義就宣稱已理解。示範拆解：判斷時問兩件事：情境是不是新的？支持拿掉了嗎？兩者皆是，才往遷移那格放；要解釋理由的放理解；比速度與熟練的放技能；純回憶的放知識。",
+            "en": "Knowledge consists of recallable facts and terms, skills are procedures made fluent through practice, understanding is grasp shown by explaining, predicting, and exemplifying, and transfer is independent use in a new situation. The four kinds of goals need different practice and evidence and cannot all be replaced by one test type. Classification is not labeling for its own sake; it prevents teaching only recall while claiming understanding.\n\nConcept: understanding and transfer are the easiest pair to confuse: understanding explains coherently within familiar ground; transfer still performs in unfamiliar situations. One proves “got it”, the other “can use it”. Good example: explaining tense differences is understanding, choosing the right tense while interviewing a new classmate is transfer, recorded separately without impersonation. Poor example: perfect fill-in scores declared as transfer, or a recited definition declared as understanding. Worked breakdown: ask two things — is the situation new, and has support been removed? Both yes points to transfer; explaining reasons points to understanding; speed and fluency to skills; pure recall to knowledge."
+          }
+        },
+        {
+          "id": "s23-scene",
+          "type": "text",
+          "body": {
+            "zh": "示範情境：貫穿案例乙的證據攤開來看：選擇題 24/28 答對，自由寫作只有 9/28 位嘗試使用超過一次，嘗試使用的 32% 用對。同一個句型，三種表現，指向四類目標的不同層次——知識站穩了，技能在提示下可用，理解與遷移還沒跟上。這一節把知識、技能、理解、遷移四類分清，因為類別分錯，評量就測錯東西。\n\n本節時間分配（規劃值）：教學講解與專家拆解約佔四成，引導練習與您的個人實作約佔六成；您可以隨時停下，進度會保留。",
+            "en": "Illustrative scenario: lay out running Case B's evidence — 24/28 correct on multiple choice, only 9/28 trying the form more than once in free writing, 32% of attempts correct. One form, three performances, pointing to different levels among four goal types: knowledge is secure, skill works with prompts, understanding and transfer have not caught up. This section separates knowledge, skills, understanding and transfer, because misclassifying the type means assessing the wrong thing.\n\nTime split for this section (planned values): teaching and worked breakdown about 40%, guided practice and your own work about 60%. You may stop at any point; your progress is kept."
+          },
+          "variant": "scene"
+        },
+        {
+          "id": "s23-core",
+          "type": "knowledge-card",
+          "title": {
+            "en": "2.3 Knowledge, skills, understanding, and transfer",
+            "zh": "2.3 知識、技能、理解與遷移"
+          },
+          "body": {
+            "zh": "四類目標各有判準。知識：能回憶與辨認，證據是說得出、選得出。技能：在熟悉情境中熟練執行，證據是做得順、做得準。理解：能說明原理與界線、判斷新例子，證據是講得清為什麼。遷移：在陌生情境自己選用，證據是無提示下用對、用得適切。平常失效，是把四類混寫成一團，再用單一評量宣稱全部達成——選擇題答對，就宣稱學生會遷移。原理是：每一類需要不同證據，證據層次不能向上冒充。\n\n邊界是：四類不是高低貴賤，知識是地基，沒有知識的遷移是空中樓閣；也不是每單元四類都要拉滿，依單元性質配置，但宣稱哪一類，就要拿出哪一類的證據。",
+            "en": "Each of the four types has its criterion. Knowledge: recall and recognition, evidenced by stating and selecting. Skills: fluent execution in familiar situations, evidenced by smooth, accurate doing. Understanding: explaining principles and boundaries and judging new examples, evidenced by saying why. Transfer: self-selected use in unfamiliar situations, evidenced by correct, appropriate use without prompts. The usual failure mixes all four together, then claims all are achieved from a single assessment — multiple choice correct, therefore transfer achieved. The principle: each type needs different evidence, and evidence cannot impersonate a higher layer.\n\nThe boundary: the four types are not ranks of worth — knowledge is the foundation, and transfer without it is a castle in the air. Nor must every unit max out all four; configure by unit nature, but whichever type you claim, produce that type's evidence."
+          }
+        },
+        {
+          "id": "s23-worked",
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範：2.3 知識、技能、理解與遷移",
+            "en": "Demonstration: 2.3 Knowledge, skills, understanding, and transfer"
+          },
+          "items": [
+            {
+              "id": "s23-worked-step-1",
+              "body": {
+                "zh": "專家帶著想：拿到一項目標，我先問它要求學生做什麼。「背出過去分詞」是知識，起疑線索是動詞背出。「完成十題填空」是技能，情境熟悉、有提示。「說明為什麼追問時間要換過去式」是理解，要講原理。「訪談中自己切換時態」是遷移，情境陌生、自己決定。逐步檢查示範目標表：八項目標裡六項是知識與技能，理解一項，遷移掛零——這正是案例乙落差的來源：教與測都停在下兩層，終點卻宣稱遷移。",
+                "en": "Thinking it through: given a goal, I first ask what it requires students to do. “Recite past participles” is knowledge — the clue is the verb recite. “Complete ten gap-fills” is skill: familiar situation, prompts present. “Explain why asking about time switches to past tense” is understanding: principles must be stated. “Switch tenses independently in an interview” is transfer: unfamiliar situation, self-decided. Checking the illustrative goal table step by step: of eight goals, six are knowledge and skills, one understanding, transfer zero — exactly the source of Case B's gap: teaching and testing stay in the lower two layers while the end point claims transfer."
+              }
+            },
+            {
+              "id": "s23-worked-step-2",
+              "body": {
+                "zh": "改過頭的反例是：把所有目標都改寫成遷移、取消知識技能——學生地基未穩就被丟進陌生情境，只會集體當機。",
+                "en": "The over-corrected counterexample rewrites every goal as transfer and cancels knowledge and skills — students thrown into unfamiliar situations before the foundation sets simply freeze."
+              }
+            }
+          ]
+        },
+        {
+          "id": "s23-pair",
+          "type": "compare",
+          "title": {
+            "zh": "四類目標的判準與證據",
+            "en": "Criteria and evidence for the four goal types"
+          },
+          "columns": [
+            {
+              "zh": "判準",
+              "en": "Criterion"
+            },
+            {
+              "zh": "相配的證據",
+              "en": "Matching evidence"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "知識",
+                "en": "Knowledge"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "能回憶與辨認",
+                    "en": "Recall and recognition"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "說得出、選得出正確形式",
+                    "en": "State and select the correct form"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "技能",
+                "en": "Skills"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "熟悉情境熟練執行",
+                    "en": "Fluent execution when familiar"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "有提示下做得順又準",
+                    "en": "Smooth, accurate work with prompts"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "理解",
+                "en": "Understanding"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "說明原理與界線",
+                    "en": "Explain principles and boundaries"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "判斷新例子並講清為什麼",
+                    "en": "Judge new examples and say why"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "遷移",
+                "en": "Transfer"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "陌生情境自己選用",
+                    "en": "Self-selected use when unfamiliar"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "無提示用對且適切",
+                    "en": "Correct, appropriate use without prompts"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m2-s23-annotated",
+          "type": "annotated-answer",
+          "title": {
+            "zh": "同一份證據，三種表現：逐行看它證明到哪一層",
+            "en": "One body of evidence, three performances: see line by line how far each proves"
+          },
+          "intro": {
+            "zh": "貫穿案例乙的證據攤開來看：同一個句型，三種表現。先看每一行，再展開批註判斷它屬於知識、技能、理解還是遷移；您也可以在每行下方寫下自己的批註。",
+            "en": "The evidence from the running case laid out: one pattern, three performances. Read each line, then open the annotation to judge whether it belongs to knowledge, skills, understanding or transfer; you can also write your own note under each line."
+          },
+          "lines": [
+            {
+              "id": "recognition",
+              "label": {
+                "zh": "選擇題表現",
+                "en": "Multiple-choice performance"
+              },
+              "text": {
+                "zh": "選擇題 24/28 答對。",
+                "en": "24/28 correct on multiple choice."
+              },
+              "annotation": {
+                "zh": "這證明知識站穩了：能回憶與辨認、選得出正確形式。它證明不了學生會自己選用，更證明不了遷移。",
+                "en": "This proves knowledge is secure: recall and recognition, selecting the correct form. It does not prove students can choose it themselves, let alone transfer."
+              }
+            },
+            {
+              "id": "attempts",
+              "label": {
+                "zh": "自由寫作：嘗試次數",
+                "en": "Free writing: attempts"
+              },
+              "text": {
+                "zh": "自由寫作只有 9/28 位嘗試使用超過一次。",
+                "en": "In free writing, only 9/28 students attempted to use it more than once."
+              },
+              "annotation": {
+                "zh": "技能在提示下可用，不等於無提示時會主動選用。多數人迴避使用，缺的是理解與遷移的橋，不是再多背一次規則。",
+                "en": "A skill usable with prompts is not yet chosen unprompted. Most students avoid using it; what is missing is the bridge of understanding and transfer, not another round of memorising the rule."
+              }
+            },
+            {
+              "id": "accuracy",
+              "label": {
+                "zh": "自由寫作：用對比例",
+                "en": "Free writing: accuracy"
+              },
+              "text": {
+                "zh": "嘗試使用的 32% 用對。",
+                "en": "Of those who attempted it, 32% used it correctly."
+              },
+              "annotation": {
+                "zh": "32% 是嘗試使用的比例中用對的部分，不是全班比例。證據層次不同，結論完全不同：選擇題測辨識，自由寫作測自主使用，差距正是設計要處理的落差。",
+                "en": "The 32% is the correct share among attempts, not of the whole class. Different evidence levels give entirely different conclusions: multiple choice measures recognition, free writing measures independent use, and the gap is exactly what the design must address."
+              }
+            }
+          ],
+          "note": {
+            "zh": "目標若只寫內容，這個落差永遠不會被看見。四類目標需要不同的練習與證據，不能用同一種測驗全部取代。",
+            "en": "If goals state only content, this gap never becomes visible. The four goal types need different practice and evidence; no single test can stand in for all of them."
+          }
+        },
+        {
+          "id": "s23-terms",
+          "type": "glossary",
+          "title": {
+            "zh": "成果模組術語（點開看白話解釋）",
+            "en": "Outcomes module terms (open each for a plain explanation)"
+          },
+          "note": {
+            "zh": "四類目標與穩定編號會在後面模組反覆使用，先建立白話版本。",
+            "en": "The four goal types and stable numbering recur later; start with plain versions."
+          },
+          "terms": [
+            {
+              "id": "transfer",
+              "term": "Transfer",
+              "name": {
+                "zh": "遷移",
+                "en": "Transfer"
+              },
+              "plain": {
+                "zh": "在陌生情境中，自己選用學過的東西並用對。",
+                "en": "In an unfamiliar situation, choosing what was learned and using it well."
+              },
+              "example": {
+                "zh": "無提示訪談中自己切換時態追問。",
+                "en": "Switching tenses independently to follow up in an unprompted interview."
+              },
+              "confusion": {
+                "zh": "換人名地點但保留句型框，只是近似練習。",
+                "en": "Changing names and places while keeping the frame is only near practice."
+              },
+              "later": {
+                "zh": "模組三與模組五",
+                "en": "Modules 3 and 5"
+              }
+            },
+            {
+              "id": "observable",
+              "term": "Observable",
+              "name": {
+                "zh": "可觀察",
+                "en": "Observable"
+              },
+              "plain": {
+                "zh": "第三人看文字就能判定學生做到沒有。",
+                "en": "A third person can judge attainment from the wording alone."
+              },
+              "example": {
+                "zh": "寫出判斷並引用兩處依據。",
+                "en": "Write a judgement citing two pieces of evidence."
+              },
+              "confusion": {
+                "zh": "可觀察不等於寫成數字配額。",
+                "en": "Observable does not mean numeric quotas."
+              },
+              "later": {
+                "zh": "模組四",
+                "en": "Module 4"
+              }
+            },
+            {
+              "id": "stable-numbering",
+              "term": "Stable Numbering",
+              "name": {
+                "zh": "穩定編號",
+                "en": "Stable numbering"
+              },
+              "plain": {
+                "zh": "成果編號一旦給出不重排，新增往後加。",
+                "en": "Outcome numbers never reshuffle once assigned; additions append."
+              },
+              "example": {
+                "zh": "刪除的編號留註記，永不回收。",
+                "en": "Deleted numbers keep a note and are never recycled."
+              },
+              "confusion": {
+                "zh": "編號穩定不等於內容不能修訂。",
+                "en": "Stable numbers do not freeze content."
+              },
+              "later": {
+                "zh": "模組七與模組八",
+                "en": "Modules 7 and 8"
+              }
+            }
+          ]
+        },
+        {
+          "id": "m2-example-2-3",
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範：2.3 知識、技能、理解與遷移",
+            "en": "Demonstration: 2.3 Knowledge, skills, understanding, and transfer"
+          },
+          "items": [
+            {
+              "id": "m2-example-2-3-step-1",
+              "body": {
+                "zh": "示範與常見錯誤：正例：記住不規則動詞變化是知識，快速造出正確句子是技能，解釋為何此處不用過去式是理解，在訪談新同學時自然談經驗是遷移。常見錯誤：學生填空全對，教師便宣稱已能遷移。歷史課背年代與用證據論證因果，也分屬不同層次。",
+                "en": "Worked example and common errors: Positive example: recalling irregular verb forms is knowledge, quickly producing correct sentences is a skill, explaining why the past simple does not fit here is understanding, and naturally discussing experience while interviewing a new classmate is transfer. Common error: declaring transfer achieved because fill-in exercises are all correct. In history, recalling dates and arguing causation from evidence are likewise different levels."
+              }
+            },
+            {
+              "id": "m2-example-2-3-step-2",
+              "body": {
+                "zh": "概念講解：正例把同一個主題的四層排成階梯：記住變化、造出句子、解釋選擇、訪談中自然使用——每一層都比上一層少一點支持、多一點自主。常見錯誤是跳級宣稱：最低層的證據拿來證明最高層。好例子：歷史課分開看背年代（知識）與用證據論證因果（理解到遷移），報告時不混為一談。壞例子：年代背得熟，就寫學生已具備歷史思維。示範拆解：拿您的單元照階梯寫四句，一層一句；寫不出某一層，通常表示那一層還沒被設計進去，而不是學生不行。",
+                "en": "Concept: the positive example arranges one topic's four layers as a staircase: recall forms, produce sentences, explain choices, use naturally in an interview — each step less support, more independence. The common error is claiming a higher step from lower evidence. Good example: a history class separates recalling dates (knowledge) from arguing causation with evidence (understanding towards transfer) and reports them apart. Poor example: fluent date recall written up as historical thinking. Worked breakdown: write four sentences for your unit, one per layer, staircase-style; a layer you cannot write usually means it has not been designed in yet — not that students cannot do it."
+              }
+            }
+          ]
+        },
+        {
+          "id": "model-compare",
+          "type": "compare",
+          "title": {
+            "zh": "現在完成式：三種目標寫法",
+            "en": "Present perfect: three ways to write the goal"
+          },
+          "columns": [
+            {
+              "zh": "內容寫法",
+              "en": "Content version"
+            },
+            {
+              "zh": "成果寫法",
+              "en": "Result version"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "目標句",
+                "en": "Goal sentence"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "教完現在完成式句型與規則",
+                    "en": "Finish teaching the structure and rules"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "學生能依表達目的，在過去式與現在完成式之間做選擇",
+                    "en": "Students choose between past simple and present perfect according to purpose"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "主詞",
+                "en": "Subject"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "老師",
+                    "en": "The teacher"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "學生",
+                    "en": "The students"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "下一步",
+                "en": "Next step"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "排進度、講規則",
+                    "en": "Schedule pacing and explain rules"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "設計證據：什麼表現證明會選",
+                    "en": "Design evidence: what performance proves they can choose"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "model-note",
+          "type": "text",
+          "body": {
+            "zh": "注意最後一列：成果寫法自然把您推向證據設計。案例裡選擇題 24/28 正確，自由寫作裡嘗試使用的只有 32% 用對，僅 9/28 位嘗試使用超過一次——目標若只寫內容，這個落差永遠不會被看見。\n\n概念講解：這組數字示範的是「證據層次不同，結論完全不同」：選擇題測辨識，自由寫作測自主使用，兩者差距正是設計要處理的落差。好判讀：把每個數字綁回它測的層次——辨識大致沒問題，自主使用明顯不足——下一步就知道要補無提示練習。壞判讀：只挑好看的數字報告，或把不同層次的數字平均成一個分數。示範拆解：目標若只寫內容，這個落差永遠不會被看見，因為沒有任何一項證據被要求去測自主使用；成果寫法先行，證據才會被設計出來，落差才有機會被發現與修補。",
+            "en": "Notice the last row: the result version naturally pushes you towards evidence design. In the case, 24/28 answered multiple choice correctly, but only 32% of attempts in free writing were correct, and only 9 of 28 students tried using it more than once. With a content-only goal, that gap stays invisible.\n\nConcept: these figures show how different evidence layers yield entirely different conclusions: multiple choice measures recognition, free writing measures independent use, and the gap between them is exactly what design must address. Good reading: tie each figure back to its layer — recognition broadly fine, independent use clearly insufficient — and the next step, unprompted practice, is obvious. Poor reading: reporting only the flattering figure, or averaging figures from different layers into one score. Worked breakdown: with a content-only goal this gap never surfaces, because no evidence is ever required to measure independent use; outcome-first writing is what gets evidence designed, and only then can the gap be found and repaired."
+          },
+          "variant": "note"
+        },
+        {
+          "id": "m2-check-2-3",
+          "type": "choice",
+          "prompt": {
+            "en": "A student explains the difference in time meaning between the present perfect and past simple and gives a new example. Which goal type is mainly shown?",
+            "zh": "學生能說明現在完成式與過去式在時間意義上的差別，並舉新例子，這主要展現哪一類目標？"
+          },
+          "options": [
+            {
+              "feedback": {
+                "en": "This is more than recalling facts; it includes explanation.",
+                "zh": "不只是回憶事實，還包含解釋。"
+              },
+              "id": "a",
+              "label": {
+                "en": "Knowledge",
+                "zh": "知識"
+              }
+            },
+            {
+              "feedback": {
+                "en": "The focus is not procedural speed or fluency.",
+                "zh": "重點不在程序速度或流暢度。"
+              },
+              "id": "b",
+              "label": {
+                "en": "Skill",
+                "zh": "技能"
+              }
+            },
+            {
+              "feedback": {
+                "en": "Correct. Explanation and a new example show grasp of meaning.",
+                "zh": "正確，解釋與新例子顯示掌握意義。"
+              },
+              "id": "c",
+              "label": {
+                "en": "Understanding",
+                "zh": "理解"
+              }
+            },
+            {
+              "feedback": {
+                "en": "Independent use in a genuinely new situation has not yet been shown.",
+                "zh": "尚未在真實新情境中獨立運用。"
+              },
+              "id": "d",
+              "label": {
+                "en": "Transfer",
+                "zh": "遷移"
+              }
+            }
+          ],
+          "answer": "c",
+          "concept": {
+            "en": "Criteria for the four goal types",
+            "zh": "四類目標的判準"
+          },
+          "hint": {
+            "en": "Ask whether the core performance is recall, fluency, explanation, or use in a new situation.",
+            "zh": "請看表現核心是回憶、熟練、解釋，還是新情境運用。"
+          },
+          "explanation": {
+            "en": "Explaining a distinction and generating a new example shows grasp of conceptual relations, which is evidence of understanding.",
+            "zh": "能解釋差別並生成新例子，表示學生掌握概念關係，這正是理解的證據。"
+          }
+        },
+        {
+          "id": "s23-judge",
+          "type": "reflection",
+          "prompt": {
+            "zh": "幫別人修半成品：目標表八項全是背誦與填空，終點卻寫「學生能自由運用」。請指出錯位，並建議補哪兩類目標各一項。",
+            "en": "Help repair someone else's draft: all eight goals are recitation and gap-fill, yet the end point claims “students use it freely”. Name the misalignment and suggest one goal to add in each of two missing types."
+          },
+          "hint": {
+            "zh": "先寫您自己的判斷，寫完才會打開參考解析。兩三句即可。",
+            "en": "Write your own judgement first; the reference analysis opens only after you write. Two or three sentences are enough."
+          }
+        },
+        {
+          "id": "s23-answer",
+          "type": "text",
+          "body": {
+            "zh": "參考解析：錯位在目標全停知識技能層，終點宣稱的自由運用屬於遷移層，中間沒有橋。補理解一項：「說明經驗與過去事件的時間差別並判斷新例子」；補遷移一項：「無提示訪談中自己選用時態並追問」。改過頭的修法是刪光背誦填空——地基抽掉，遷移無從發生；要補的是上層，不是砍下層。",
+            "en": "Reference analysis: the misalignment is that all goals sit at knowledge and skill level while the claimed free use belongs to transfer, with no bridge between. Add one understanding goal — “explain the time difference between experience and past events and judge new examples” — and one transfer goal — “choose tenses independently and ask follow-ups in an unprompted interview”. The over-corrected fix deletes all recitation and gap-fill — remove the foundation and transfer cannot happen; add the upper layers, do not cut the lower ones."
+          },
+          "variant": "note"
+        },
+        {
+          "id": "m2-task-2-3",
+          "type": "reflection",
+          "prompt": {
+            "en": "List eight goals for your unit, tag each with one of the four types, and write one matching form of assessment evidence for each type.",
+            "zh": "請列出您單元的八項目標，逐項標記四類中的一類，並為每一類寫一種相配的評量證據。"
+          },
+          "hint": {
+            "en": "If one type is empty, check whether the unit stops at recall. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on.",
+            "zh": "若某一類完全空白，請檢查單元是否只停留在記憶層次。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。"
+          }
+        }
+      ]
+    }
+  ]
+}

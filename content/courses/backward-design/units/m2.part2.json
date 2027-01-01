@@ -7,7 +7,7 @@
         "en": "2.4 The two dimensions of the revised Bloom taxonomy",
         "zh": "2.4 修訂版布魯姆的兩向度"
       },
-      "minutes": 22,
+      "minutes": 23,
       "blocks": [
         {
           "id": "m2-obj-2-4",
@@ -156,6 +156,65 @@
           ]
         },
         {
+          "id": "m2-s24-versions",
+          "type": "version-task",
+          "title": {
+            "zh": "同一個動詞，三個位置：切換看看差別在哪",
+            "en": "One verb, three positions: switch and see where the difference lies"
+          },
+          "versions": [
+            {
+              "id": "analyse-concept",
+              "label": {
+                "zh": "分析課文段落",
+                "en": "Analyse paragraph structure"
+              },
+              "body": {
+                "zh": "目標：學生能分析課文段落如何組織。認知歷程是分析，知識對象是段落組織的概念。",
+                "en": "Goal: students can analyse how the paragraphs of a text are organised. The cognitive process is analyse, and the knowledge object is the concept of paragraph organisation."
+              },
+              "judgment": {
+                "zh": "位置是分析 × 概念知識。證據要看學生能不能拆出段落之間的關係，而不是背出段落大意。",
+                "en": "The position is analyse × conceptual knowledge. Evidence must show whether students can unpack relationships between paragraphs, not recite paragraph summaries."
+              }
+            },
+            {
+              "id": "analyse-metacognitive",
+              "label": {
+                "zh": "分析自己的出錯步驟",
+                "en": "Analyse one's own error steps"
+              },
+              "body": {
+                "zh": "目標：學生能分析自己造句常錯的步驟，找出最常出錯的一步。動詞同樣是分析，對象卻是自己的認知歷程。",
+                "en": "Goal: students can analyse the steps where their own sentence-making usually goes wrong and find the most frequent one. The verb is still analyse, but the object is their own cognitive process."
+              },
+              "judgment": {
+                "zh": "位置是分析 × 後設認知知識。只看動詞會把兩項目標放進同一格；難度與證據完全不同，教學安排也天差地遠。",
+                "en": "The position is analyse × metacognitive knowledge. Judging by verb alone puts both goals in one cell; difficulty, evidence and teaching arrangements are entirely different."
+              }
+            },
+            {
+              "id": "evaluate-metacognitive",
+              "label": {
+                "zh": "評鑑自己的複習方法",
+                "en": "Evaluate one's own review method"
+              },
+              "body": {
+                "zh": "目標：學生能評鑑自己的複習方法是否有效。這項目標曾被放在記憶 × 事實格。",
+                "en": "Goal: students can evaluate whether their own review method works. This goal was once placed in the remember × factual cell."
+              },
+              "judgment": {
+                "zh": "定位錯誤：歷程不是記憶而是評鑑，學生要判斷方法有效與否；知識不是事實而是後設認知，對象是自己的學習歷程。正確位置是評鑑 × 後設認知。",
+                "en": "The placement is wrong: the process is not remember but evaluate, since students judge whether the method works; the knowledge is not factual but metacognitive, since the object is their own learning process. The correct position is evaluate × metacognitive."
+              }
+            }
+          ],
+          "note": {
+            "zh": "目標的位置由兩向度交叉決定：認知歷程回答「怎麼想」，知識向度回答「想什麼」。把六項目標放進表格，擁擠與空白一目了然。",
+            "en": "A goal's position is set by the crossing of two dimensions: cognitive process answers how students think, knowledge dimension answers what they think about. Place six goals in the table and crowding and gaps become visible at a glance."
+          }
+        },
+        {
           "id": "m2-example-2-4",
           "type": "step-reveal",
           "title": {
@@ -287,7 +346,7 @@
         "en": "2.5 Rewriting observable objectives",
         "zh": "2.5 可觀察目標的改寫"
       },
-      "minutes": 24,
+      "minutes": 22,
       "blocks": [
         {
           "id": "m2-obj-2-5",
@@ -630,7 +689,7 @@
         "en": "2.6 Prioritization and trimming",
         "zh": "2.6 優先順序與刪減"
       },
-      "minutes": 21,
+      "minutes": 20,
       "blocks": [
         {
           "id": "m2-obj-2-6",
@@ -910,7 +969,7 @@
         "en": "2.7 Common errors and stable numbering of the outcome table",
         "zh": "2.7 常見錯誤與成果表的穩定編號"
       },
-      "minutes": 35,
+      "minutes": 32,
       "blocks": [
         {
           "id": "m2-obj-2-7",
