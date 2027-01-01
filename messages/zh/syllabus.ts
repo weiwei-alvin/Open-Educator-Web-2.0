@@ -17,4 +17,7 @@ export const syllabus = {
     "下面是這門課實際教到的能力，依站上 15 個能力領域分類。這是試行對照，尚未經專家審查；它只幫您看見這門課在練什麼，不代表等級，也不因完成模組自動升級。",
   competencyEvidence: "什麼算證據",
   competencyModules: "在這些模組練習",
+  viewModules: "查看課程模組",
+  allModulesOpen: "以下模組都已開放，可直接點選進入。",
+  capstoneAll: "查看全部 {n} 項交付內容",
 };

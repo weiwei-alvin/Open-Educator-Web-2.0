@@ -1,4 +1,11 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
+最後更新：2027-01-01（小卡：大綱照 Codex 規格包補齊，分支 `syllabus-codex`，本機 commit 未推送）
+## 2027-01-01 小卡：大綱頁照 OEW-Syllabus-Codex.md 規格補齊
+
+- **做了什麼**：對照使用者上傳規格包與已上線重排版，補缺口——首屏主要入口旁加「查看課程模組」頁內錨點（#modules，scroll-margin 防固定頁首遮擋，15 分鐘體驗保留在學習路線列）；學習路線改兩行（第一行名稱·時數、第二行適合情境）；模組整列單一連結（編號＋標題／時數·產出，產出缺失不留孤立分隔符），全開放時目錄上方說明一次；期末作品移到模組之後、完整課綱資料之前，展開標籤改「查看全部 N 項交付內容」（N 由資料計算）；手機 H1 28–32px、區塊標題 22–24px、區塊間距 32px、模組列上下內距 12px。中英同步。
+- **驗證（本機）**：npm test 283/283、lint 0 errors（5 既有 warnings）、tsc 0 errors。build:cloudflare 受 worktree node_modules symlink 限制未跑（Turbopack 找不到 next），合併後主 repo 重跑；390×844 首屏截圖與真機未驗證。
+- **未驗證／下一步**：手機首屏、320px、鍵盤焦點實測；推送待戴良維核准。
+
 最後更新：2027-01-01（小卡：大綱頁重排，分支 `syllabus-redesign`，本機 commit 未推送）
 ## 2027-01-01 小卡：大綱頁 syllabus 重排（先選怎麼學，再決定讀多深）
 

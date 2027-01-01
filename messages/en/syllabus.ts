@@ -15,4 +15,7 @@ export const syllabus: Translation<typeof source> = {
     "These are the competencies this course actually teaches, grouped by the site's 15 competency domains. This is a pilot mapping, not yet expert-reviewed; it only helps you see what the course practises. It is not a level, and finishing a module never upgrades it automatically.",
   competencyEvidence: "What counts as evidence",
   competencyModules: "Practised in",
+  viewModules: "View course modules",
+  allModulesOpen: "Every module below is open; tap one to start.",
+  capstoneAll: "View all {n} deliverables",
 };

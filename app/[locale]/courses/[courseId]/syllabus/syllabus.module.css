@@ -201,3 +201,18 @@ a.moduleLink:hover .moduleName { text-decoration: underline; }
 .moduleName { flex: 1; }
 .moduleMeta { margin: 0; color: var(--color-text-muted); font-size: var(--text-small); }
 .details summary { font-size: 1.05rem; display: flex; align-items: center; }
+
+/* Codex syllabus spec 2027-01-01: mobile-first sizing and row layout */
+.modules { scroll-margin-top: 5rem; }
+.routeLink { display: grid; gap: 0.15rem; justify-content: stretch; padding: 0.75rem 0.2rem; }
+.routeName { white-space: normal; }
+.routeIntent { color: var(--color-text-muted); }
+.moduleRow { padding: 0; }
+.moduleLink { display: grid; gap: 0.15rem; padding: 0.75rem 0.2rem; font-weight: 400; }
+.moduleHead { display: flex; gap: 0.6rem; align-items: baseline; font-weight: 600; }
+a.moduleLink:hover .moduleName { text-decoration: underline; }
+@media (max-width: 640px) {
+  .opening h1 { font-size: clamp(1.75rem, 8vw, 2rem); }
+  .section h2 { font-size: clamp(1.375rem, 6vw, 1.5rem); }
+  .section { margin-top: 2rem; }
+}

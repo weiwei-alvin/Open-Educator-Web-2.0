@@ -73,26 +73,36 @@ export default async function SyllabusPage({ params }: Props) {
   const groupedIds = new Set(groups.flatMap((g) => g.modules.map((mod) => mod.unitId)));
   const ungrouped = view.modules.filter((mod) => !groupedIds.has(mod.unitId));
 
-  const moduleRow = (mod: (typeof view.modules)[number]) => (
-    <li key={mod.unitId} className={styles.moduleRow}>
-      {mod.open ? (
-        <TrackLink className={styles.moduleLink} href={unitHref(locale, courseId, mod.unitId)}>
+  const moduleRow = (mod: (typeof view.modules)[number]) => {
+    const inner = (
+      <>
+        <span className={styles.moduleHead}>
           <span className={styles.code}>{mod.label.replace(/^模組\s*|^Module\s*/, "")}</span>
           <span className={styles.moduleName}>{mod.name}</span>
-          <span aria-hidden="true" className={styles.chevron}>›</span>
-        </TrackLink>
-      ) : (
-        <p className={styles.moduleLink}>
-          <span className={styles.code}>{mod.label.replace(/^模組\s*|^Module\s*/, "")}</span>
-          <span className={styles.moduleName}>{mod.name}</span>
-          <StatusTag>{m.opening}</StatusTag>
-        </p>
-      )}
-      <p className={styles.moduleMeta}>
-        {mod.hours} {m.hoursUnit} · {mod.output}
-      </p>
-    </li>
-  );
+          {mod.open ? (
+            <span aria-hidden="true" className={styles.chevron}>›</span>
+          ) : (
+            <StatusTag>{m.opening}</StatusTag>
+          )}
+        </span>
+        <span className={styles.moduleMeta}>
+          {mod.hours} {m.hoursUnit}
+          {mod.output && <> · {mod.output}</>}
+        </span>
+      </>
+    );
+    return (
+      <li key={mod.unitId} className={styles.moduleRow}>
+        {mod.open ? (
+          <TrackLink className={styles.moduleLink} href={unitHref(locale, courseId, mod.unitId)}>
+            {inner}
+          </TrackLink>
+        ) : (
+          <p className={styles.moduleLink}>{inner}</p>
+        )}
+      </li>
+    );
+  };
 
   return (
     <div className="page">
@@ -112,12 +122,9 @@ export default async function SyllabusPage({ params }: Props) {
               <Icon name="arrow" size={18} />
             </TrackLink>
           )}
-          {s.taster && (
-            <TrackLink className="btn-secondary" href={courseHref(locale, s.taster.courseId)}>
-              {s.taster.label}
-              <Icon name="arrow" size={18} />
-            </TrackLink>
-          )}
+          <a className="btn-secondary" href="#modules">
+            {m.viewModules}
+          </a>
         </p>
         <p className={styles.statusLine}>
           <StatusTag>{s.status ?? courseMessages.reviewStatus[view.reviewStatus]}</StatusTag>
@@ -137,11 +144,11 @@ export default async function SyllabusPage({ params }: Props) {
                   : undefined;
               const row = (
                 <>
-                  <span className={styles.routeIntent}>{entry.intent ?? entry.detail}</span>
                   <span className={styles.routeName}>
                     {entry.name} · {entry.hours}
                     {href && <span aria-hidden="true" className={styles.chevron}>›</span>}
                   </span>
+                  <span className={styles.routeIntent}>{entry.intent ?? entry.detail}</span>
                 </>
               );
               return (
@@ -167,9 +174,10 @@ export default async function SyllabusPage({ params }: Props) {
         </section>
       )}
 
-      <section className={`${styles.section} reveal`} aria-labelledby="modules-heading">
+      <section id="modules" className={`${styles.section} ${styles.modules} reveal`} aria-labelledby="modules-heading">
         <h2 id="modules-heading">{s.modulesHeading}</h2>
         <p>{s.modulesIntro}</p>
+        {view.modules.every((mod) => mod.open) && <p className={styles.note}>{m.allModulesOpen}</p>}
         {groups.map((group) => (
           <div key={group.heading} className={styles.moduleGroup}>
             <h3>{group.heading}</h3>
@@ -181,6 +189,22 @@ export default async function SyllabusPage({ params }: Props) {
           <ol className={styles.moduleRows}>{ungrouped.map(moduleRow)}</ol>
         )}
       </section>
+
+      {s.capstone && (
+        <section className={`${styles.section} reveal`} aria-labelledby="capstone-heading">
+          <h2 id="capstone-heading">{s.capstoneHeading}</h2>
+          {s.capstoneLead && <p>{s.capstoneLead}</p>}
+          <details className={styles.details}>
+            <summary>{m.capstoneAll.replace("{n}", String(s.capstone.length))}</summary>
+            <p>{s.capstoneIntro}</p>
+            <ol className={styles.list}>
+              {s.capstone.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ol>
+          </details>
+        </section>
+      )}
 
       <section className={`${styles.section} reveal`} aria-labelledby="transfer-heading">
         <h2 id="transfer-heading">{s.transferHeading}</h2>
@@ -237,22 +261,6 @@ export default async function SyllabusPage({ params }: Props) {
             })}
           </ul>
         </details>
-      )}
-
-      {s.capstone && (
-        <section className={`${styles.section} reveal`} aria-labelledby="capstone-heading">
-          <h2 id="capstone-heading">{s.capstoneHeading}</h2>
-          {s.capstoneLead && <p>{s.capstoneLead}</p>}
-          <details className={styles.details}>
-            <summary>{s.capstoneDetailsLabel ?? s.capstoneHeading}</summary>
-            <p>{s.capstoneIntro}</p>
-            <ol className={styles.list}>
-              {s.capstone.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ol>
-          </details>
-        </section>
       )}
 
       <details className={`${styles.section} ${styles.details}`}>
