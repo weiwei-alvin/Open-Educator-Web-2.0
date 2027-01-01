@@ -297,6 +297,53 @@
           ]
         },
         {
+          "id": "m0-s03-worksheet",
+          "type": "editable-worksheet",
+          "title": {
+            "zh": "把示範教案攤開改：目標、練習、證據三格",
+            "en": "Mark up the sample plan: goal, practice, evidence"
+          },
+          "intro": {
+            "zh": "每一欄先看教案原版，再在改寫欄把這一格改到與另外兩格對準同一件事。先想好證據格，再回頭改練習格。",
+            "en": "Read the original in each row, then rewrite that box so all three point at the same thing. Decide the evidence box first, then go back and adjust practice."
+          },
+          "fields": [
+            {
+              "id": "goal",
+              "label": {
+                "zh": "目標",
+                "en": "Goal"
+              },
+              "original": {
+                "zh": "學生能理解現在完成式。",
+                "en": "Students will understand the present perfect."
+              }
+            },
+            {
+              "id": "practice",
+              "label": {
+                "zh": "練習",
+                "en": "Practice"
+              },
+              "original": {
+                "zh": "講解規則、複習過去分詞、文法競賽、完成文法選擇題：看關鍵字選形式。",
+                "en": "Explain the rule, review participles, run a grammar contest, complete multiple-choice items: choose forms from keywords."
+              }
+            },
+            {
+              "id": "evidence",
+              "label": {
+                "zh": "證據",
+                "en": "Evidence"
+              },
+              "original": {
+                "zh": "課堂參與率、學習單平均正確率、學生滿意度、完成預定教學進度；當堂獨立口語表達與獨立寫作未測量。",
+                "en": "Participation rate, worksheet accuracy, student satisfaction, and finishing the planned progress; independent speaking and writing in class were not measured."
+              }
+            }
+          ]
+        },
+        {
           "id": "s03-method",
           "type": "method-card",
           "name": {
@@ -899,6 +946,61 @@
           ]
         },
         {
+          "id": "m0-s04-versions",
+          "type": "version-task",
+          "title": {
+            "zh": "單元選得剛剛好：三種選法切換看",
+            "en": "Choosing a just-right unit: switch between three choices"
+          },
+          "versions": [
+            {
+              "id": "version-1",
+              "label": {
+                "zh": "選過大",
+                "en": "Too large"
+              },
+              "body": {
+                "zh": "改造「現在完成式」整冊文法，或下學期才教的詩詞單元，因為最有興趣。",
+                "en": "Redesign the whole present-perfect grammar book, or a poetry unit taught next term because it is the most interesting."
+              },
+              "judgment": {
+                "zh": "範圍大到不知從哪下手，或課程期間教不到：改造無法試教、無法蒐集學生證據，只剩紙上設計。",
+                "en": "Too large to know where to start, or not taught during the course: the redesign cannot be tried or gather student evidence, so it stays on paper."
+              }
+            },
+            {
+              "id": "version-2",
+              "label": {
+                "zh": "剛剛好",
+                "en": "Just right"
+              },
+              "body": {
+                "zh": "選三至五堂課內完成、近期即將教授的單元，有明確教學對象，能取得學生學習證據，也能在課程期間安排實踐。",
+                "en": "Choose a unit finished in three to five lessons and taught soon, with a clear group of students, obtainable learning evidence, and time to practise during the course."
+              },
+              "judgment": {
+                "zh": "真實、可教、可觀察：終點表現寫得出來、學生想得起來、實踐日期排得進去。",
+                "en": "Real, teachable, observable: the final performance can be stated, the students can be pictured, and a practice date fits."
+              }
+            },
+            {
+              "id": "version-3",
+              "label": {
+                "zh": "選過小",
+                "en": "Too small"
+              },
+              "body": {
+                "zh": "只改造下週一堂社團介紹課，一堂課就結束。",
+                "en": "Redesign only next week’s single club-introduction lesson, over in one period."
+              },
+              "judgment": {
+                "zh": "小到看不出設計全貌：範圍太小，看不出目標、證據與活動之間的設計問題。",
+                "en": "Too small to see the whole design: the scope cannot reveal how goal, evidence and activities relate."
+              }
+            }
+          ]
+        },
+        {
           "id": "s04-judge",
           "type": "reflection",
           "prompt": {
@@ -1220,6 +1322,65 @@
                   }
                 }
               ]
+            }
+          ]
+        },
+        {
+          "id": "m0-s05-annotated",
+          "type": "annotated-answer",
+          "title": {
+            "zh": "一份診斷檔案的批註：誠實快照長什麼樣",
+            "en": "Annotating a diagnostic file: what an honest snapshot looks like"
+          },
+          "intro": {
+            "zh": "逐行展開批註，看診斷檔案的每一欄要留下什麼；您也可以寫下自己的批註。",
+            "en": "Open the annotation line by line to see what each part of the diagnostic file should keep; you can add your own notes."
+          },
+          "lines": [
+            {
+              "id": "original-plan",
+              "label": {
+                "zh": "原始教案",
+                "en": "Original plan"
+              },
+              "text": {
+                "zh": "照原樣保存，缺口看得見，不先整理成漂亮版本。",
+                "en": "Kept as it was, gaps visible, not tidied into a polished version first."
+              },
+              "annotation": {
+                "zh": "快照不覆蓋，就是把起點釘住；之後的修訂另外寫，課程結束時才有辦法誠實對照改變。",
+                "en": "A snapshot that is never overwritten pins down the starting point; revisions are written separately, so change can be compared honestly at the end."
+              }
+            },
+            {
+              "id": "initial-hypothesis",
+              "label": {
+                "zh": "初始假設",
+                "en": "Initial hypothesis"
+              },
+              "text": {
+                "zh": "「學生程度不好，所以學不會。」",
+                "en": "“The students are weak, so they cannot learn it.”"
+              },
+              "annotation": {
+                "zh": "「程度不好」是標籤不是原因，難以檢驗。要寫成現象、原因猜測與待蒐集證據，才知道後面要蒐集什麼來支持或推翻它。",
+                "en": "“Weak students” is a label, not a cause, and cannot be tested. Write the phenomenon, a guessed cause and the evidence still to gather, so later work knows what would support or overturn it."
+              }
+            },
+            {
+              "id": "personal-goal",
+              "label": {
+                "zh": "個人學習目標",
+                "en": "Personal learning goal"
+              },
+              "text": {
+                "zh": "完成這門課後，我希望自己能夠＿＿，使我的學生能夠＿＿，而我將透過＿＿判斷是否有所改善。",
+                "en": "After this course, I hope I can ____, so that my students can ____, and I will judge improvement through ____."
+              },
+              "annotation": {
+                "zh": "目標句型把教師的改變、學生的表現與判斷證據綁在一起；最後一個模組會再次顯示這一句。",
+                "en": "The sentence frame binds the teacher’s change, the students’ performance and the judging evidence together; the final module shows this sentence again."
+              }
             }
           ]
         },

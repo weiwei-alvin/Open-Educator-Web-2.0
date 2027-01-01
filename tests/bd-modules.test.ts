@@ -64,7 +64,7 @@ test("remaining minutes use each step's own estimate", () => {
 test("M0 diagnostic: five sections, 18 self-ratings, 6 scenarios, fictional case labelled", () => {
   const course = load();
   const m0 = course.units[0];
-  assert.deepEqual(m0.steps.map((step) => step.minutes), [11, 16, 13, 9, 11]);
+  assert.deepEqual(m0.steps.map((step) => step.minutes), [12, 15, 13, 9, 11]);
   const blocks = m0.steps.flatMap((step) => step.blocks);
   const scale = blocks.find((block) => block.type === "scale");
   assert.ok(scale?.type === "scale");

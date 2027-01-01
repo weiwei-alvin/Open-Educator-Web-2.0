@@ -24,7 +24,7 @@
         "zh": "0.1 看見最終成果",
         "en": "0.1 See the final outcome"
       },
-      "minutes": 11,
+      "minutes": 12,
       "blocks": [
         {
           "id": "m0-opening-case",
@@ -251,6 +251,65 @@
           ]
         },
         {
+          "id": "m0-s01-annotated",
+          "type": "annotated-answer",
+          "title": {
+            "zh": "陳老師班的作答卷：熱鬧之後，留下什麼",
+            "en": "Teacher Chen’s class answer sheet: what remains after the lively lesson"
+          },
+          "intro": {
+            "zh": "先看作答，再逐行展開批註；您也可以在每行下方寫下自己的批註。示範案例甲的數字不變：課堂練習平均正確率 92%，兩週後 30 位只有 4 位能無提示適切使用。",
+            "en": "Read the work first, then open the annotation line by line; you can also write your own note under each line. Case A figures stay as they are: 92% average practice accuracy, and two weeks later only 4 of 30 use the form appropriately without prompts."
+          },
+          "lines": [
+            {
+              "id": "in-class-practice",
+              "label": {
+                "zh": "課堂練習",
+                "en": "In-class practice"
+              },
+              "text": {
+                "zh": "學生投入、即時答題競賽熱烈，課堂練習平均正確率 92%，下課還有人說今天的英文課非常有趣。",
+                "en": "Students are engaged, the live quiz game is lively, average practice accuracy is 92%, and some students say the English lesson was great fun."
+              },
+              "annotation": {
+                "zh": "題幹給了關鍵字、規則剛講完：這證明有提示時選得出正確形式，還不能證明離開提示會自己決定用不用。",
+                "en": "The stems give keywords and the rule was just taught: this shows choosing the right form with prompts, not yet deciding independently whether to use it."
+              }
+            },
+            {
+              "id": "two-weeks-writing",
+              "label": {
+                "zh": "兩週後經驗短文",
+                "en": "Experience writing two weeks later"
+              },
+              "text": {
+                "zh": "請學生用英文寫一篇介紹自己人生經驗的短文，全班 30 位只有 4 位能在沒有提示的情況下，正確且適切地使用現在完成式。",
+                "en": "Asked to write in English about their own life experiences, only 4 of 30 students use the present perfect correctly and appropriately with no prompts."
+              },
+              "annotation": {
+                "zh": "這才是接近終點表現的證據：自己想起來、自己決定用不用、還用得對。兩種證據量到的不是同一件事。",
+                "en": "This is evidence close to the final performance: recalling it, deciding whether to use it, and using it well. The two kinds of evidence do not measure the same thing."
+              }
+            },
+            {
+              "id": "yesterday-sentence",
+              "label": {
+                "zh": "短文裡的句子",
+                "en": "A sentence from the writing"
+              },
+              "text": {
+                "zh": "不少短文整篇躲回過去式，或寫出「Yesterday I have visited…」這類句子。",
+                "en": "Many pieces retreat into the past tense throughout, or produce sentences like “Yesterday I have visited…”"
+              },
+              "annotation": {
+                "zh": "落差不在學生不努力，而在練習一直留著扶手：先看見終點表現，才知道中間少了哪一段練習。",
+                "en": "The gap is not a lack of effort; practice kept the handrail on. Seeing the final performance first shows which stretch of practice is missing."
+              }
+            }
+          ]
+        },
+        {
           "id": "m0-initial-reason",
           "type": "reflection",
           "prompt": {
@@ -473,7 +532,7 @@
         "zh": "0.2 認識自己的備課習慣",
         "en": "0.2 Know your planning habits"
       },
-      "minutes": 16,
+      "minutes": 15,
       "blocks": [
         {
           "id": "m0-habit-start",
@@ -769,6 +828,60 @@
                   }
                 }
               ]
+            }
+          ]
+        },
+        {
+          "id": "m0-s02-flip",
+          "type": "flip-card",
+          "title": {
+            "zh": "四種備課起點：先猜盲點，再翻面",
+            "en": "Four planning starting points: guess the blind spot, then flip"
+          },
+          "cards": [
+            {
+              "id": "textbook",
+              "front": {
+                "zh": "教材：從課本頁次出發，最容易忽略什麼？",
+                "en": "Textbook: beginning from textbook pages, what is most easily missed?"
+              },
+              "back": {
+                "zh": "學生最後要做到什麼",
+                "en": "What students will finally do"
+              }
+            },
+            {
+              "id": "activity",
+              "front": {
+                "zh": "活動：從好玩的遊戲出發，最容易忽略什麼？",
+                "en": "Activity: beginning from an enjoyable game, what is most easily missed?"
+              },
+              "back": {
+                "zh": "活動為哪個成果服務",
+                "en": "Which outcome the activity serves"
+              }
+            },
+            {
+              "id": "exam",
+              "front": {
+                "zh": "考試：從題型出發，最容易忽略什麼？",
+                "en": "Exam: beginning from item types, what is most easily missed?"
+              },
+              "back": {
+                "zh": "題型之外的真實運用",
+                "en": "Real use beyond item types"
+              }
+            },
+            {
+              "id": "outcome",
+              "front": {
+                "zh": "成果：從最終表現出發，還要核對什麼？",
+                "en": "Outcome: beginning from the final performance, what must still be checked?"
+              },
+              "back": {
+                "zh": "仍須核對課綱與課時限制",
+                "en": "Must still check curriculum and time limits"
+              }
             }
           ]
         },
