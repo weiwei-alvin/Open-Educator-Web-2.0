@@ -221,6 +221,20 @@
       "en": "If the concept is only a noun title, rewrite it as a phrase expressing a relationship. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on.",
       "zh": "若概念只是名詞標題，請改寫成帶關係的短語。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。"
      }
+    },
+    {
+     "id": "s33-deep-read",
+     "type": "deep-read",
+     "title": {
+      "zh": "想深讀看這篇",
+      "en": "Further reading"
+     },
+     "citation": "Meyer, J. H. F., & Land, R. (2005). Threshold concepts and troublesome knowledge (2): Epistemological considerations and a conceptual framework for teaching and learning. *Higher Education, 49*(3), 373–388.",
+     "supports": {
+      "zh": "想深讀看這篇：門檻概念說明少數核心想法一旦跨過就會改變您看整個學科的方式，幫您分辨單元主題與真正可遷移的核心概念。",
+      "en": "Read this next: threshold concepts show how a few core ideas, once grasped, transform how you see a whole subject, helping you distinguish a unit topic from a genuinely transferable core concept."
+     },
+     "url": "https://doi.org/10.1007/s10734-004-6779-5"
     }
    ]
   },
@@ -513,6 +527,20 @@
       "en": "After writing, ask whether students could support or challenge the sentence with examples. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on.",
       "zh": "寫完後自問學生能否用例子支持或反駁這句話。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。"
      }
+    },
+    {
+     "id": "s34-deep-read",
+     "type": "deep-read",
+     "title": {
+      "zh": "想深讀看這篇",
+      "en": "Further reading"
+     },
+     "citation": "Wiggins, G., & McTighe, J. (2005). *Understanding by design* (expanded 2nd ed.). ASCD.",
+     "supports": {
+      "zh": "想深讀看這篇：第六章 Crafting understandings 示範如何把核心理解寫成完整、可辯論的主張，幫您讓「學生將理解……」的敘述能真正引導評量。",
+      "en": "Read this next: Chapter 6, Crafting understandings, shows how to write enduring understandings as complete, debatable claims, helping your 'students will understand…' statements actually guide assessment."
+     },
+     "url": "https://eric.ed.gov/?id=ED509029"
     }
    ]
   },
@@ -736,6 +764,20 @@
       "en": "If a question can be answered with one definition, it is probably not essential. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on.",
       "zh": "若問題能用一句定義答完，它多半不是核心問題。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。"
      }
+    },
+    {
+     "id": "s35-deep-read",
+     "type": "deep-read",
+     "title": {
+      "zh": "想深讀看這篇",
+      "en": "Further reading"
+     },
+     "citation": "McTighe, J., & Wiggins, G. (2013). *Essential questions: Opening doors to student understanding*. ASCD.",
+     "supports": {
+      "zh": "想深讀看這篇：它系統說明核心問題如何設計與嵌入探究，幫您寫出開放、反覆出現、能陪學生走完整個單元的問題。",
+      "en": "Read this next: it systematically explains how to design essential questions and embed them in inquiry, helping you write open, recurring questions that carry students through a whole unit."
+     },
+     "url": "https://www.ascd.org/books/essential-questions"
     }
    ]
   },
@@ -1024,6 +1066,20 @@
       "en": "Imagine the moment students genuinely need this ability outside school. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on.",
       "zh": "試著想像學生在校外真正需要這項能力的時刻。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。"
      }
+    },
+    {
+     "id": "s36-deep-read",
+     "type": "deep-read",
+     "title": {
+      "zh": "想深讀看這篇",
+      "en": "Further reading"
+     },
+     "citation": "Lobato, J. (2006). Alternative perspectives on the transfer of learning: History, issues, and challenges for future research. *Journal of the Learning Sciences, 15*(4), 431–449.",
+     "supports": {
+      "zh": "想深讀看這篇：它整理遷移的不同理解方式，幫您把長期遷移目標寫成學生在新情境中自己看出關聯、獨立運用的表現。",
+      "en": "Read this next: it maps alternative views of transfer, helping you frame long-term transfer goals as students noticing connections and acting independently in new situations."
+     },
+     "url": "https://doi.org/10.1207/s15327809jls1504_1"
     }
    ]
   },
@@ -1381,6 +1437,20 @@
        ]
       }
      ]
+    },
+    {
+     "id": "s37-deep-read",
+     "type": "deep-read",
+     "title": {
+      "zh": "想深讀看這篇",
+      "en": "Further reading"
+     },
+     "citation": "Posner, G. J., Strike, K. A., Hewson, P. W., & Gertzog, W. A. (1982). Accommodation of a scientific conception: Toward a theory of conceptual change. *Science Education, 66*(2), 211–227.",
+     "supports": {
+      "zh": "想深讀看這篇：概念改變理論說明學生放棄舊規則需要哪些條件，幫您預判迷思概念並設計能讓錯誤規則現形的探題。",
+      "en": "Read this next: conceptual change theory explains what it takes for students to abandon an old rule, helping you anticipate misconceptions and design probes that make faulty rules visible."
+     },
+     "url": "https://doi.org/10.1002/sce.3730660207"
     }
    ]
   }
