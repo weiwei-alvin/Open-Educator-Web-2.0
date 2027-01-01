@@ -320,6 +320,20 @@
             "zh": "刪掉任何只製造障礙的限制。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "Delete any constraint that only creates obstacles. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s54-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Haladyna, T. M., & Downing, S. M. (2004). Construct-irrelevant variance in high-stakes testing. *Educational Measurement: Issues and Practice, 23*(1), 17–27.",
+          "supports": {
+            "zh": "想深讀看這篇：它定義構念無關變異，說明與目標無關的障礙如何污染分數詮釋，幫您逐項判斷每個限制是目標挑戰還是無關障礙。",
+            "en": "Read this next: it defines construct-irrelevant variance and shows how barriers unrelated to the target contaminate score interpretation, helping you judge each constraint as target challenge or irrelevant barrier."
+          },
+          "url": "https://doi.org/10.1111/j.1745-3992.2004.tb00149.x"
         }
       ]
     },
@@ -657,6 +671,20 @@
             "zh": "面向不宜過多，否則批改無法持續。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "Keep dimensions few enough to sustain marking. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s55-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Jonsson, A., & Svingby, G. (2007). The use of scoring rubrics: Reliability, validity and educational consequences. *Educational Research Review, 2*(2), 130–144.",
+          "supports": {
+            "zh": "想深讀看這篇：它回顧 75 項規準研究，指出分析式、切合任務並附範例的規準最能提升評分一致性，幫您依評量目的選整體或分析形式。",
+            "en": "Read this next: reviewing 75 rubric studies, it finds analytic, task-specific rubrics with exemplars best improve scoring consistency, helping you choose holistic or analytic form by assessment purpose."
+          },
+          "url": "https://doi.org/10.1016/j.edurev.2007.05.002"
         }
       ]
     },
@@ -990,412 +1018,20 @@
             "zh": "每級用學生實際表現的動詞開頭。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "Begin each level with verbs describing actual performance. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
-        }
-      ]
-    },
-    {
-      "id": "s57",
-      "title": {
-        "zh": "5.7 作品校準與第二階段交付",
-        "en": "5.7 Calibrating Work Samples and Stage Two Delivery"
-      },
-      "minutes": 28,
-      "blocks": [
-        {
-          "id": "m5-obj-5-7",
-          "type": "text",
-          "body": {
-            "zh": "本節目標：您能用作品樣本校準規準判斷，並彙整第二階段交付成果。\n\n概念講解：評分校準（Calibration）是用真實或示範作品，檢驗規準描述是否能被一致使用，並修訂到可用為止。校準的目的不是求評閱者意見一致，而是讓規準本身變得清楚：若兩人看同一份作品給出不同等級，先查規準，再查人。\n校準程序有六步：獨立判讀（先不討論，保留原判）；引用原句作為證據；比對差異出現的面向；診斷差異來源——證據不足、描述模糊、評閱者加入未公告的要求，或單一亮點造成的光暈效應；修訂描述，把模糊詞換成可觀察行為；用修訂後的描述重評，並保留初判與修訂紀錄。樣本選擇要涵蓋不同等級；若樣本全擠在同一級，規準的級距可能太窄或太寬，需要調整描述而不是硬分高下。\n\n5.7 使用學生作品校準評分標準\n\n本節任務：請您用兩份示範作品試評、比對參考理由、修訂描述，交付 階段 2。\n建議 30 分鐘：閱讀示範 4 分鐘、情境判斷 4 分鐘、個人設計 19 分鐘、比對修訂 3 分鐘。\n\n本節約25分鐘（規劃值）：教學與拆解示範約占四成，引導練習與個人實作約占六成。",
-            "en": "Section goal: You can calibrate rubric judgements with work samples and assemble the stage two deliverable.\n\nConcept: calibration uses real or demonstration work to test whether rubric descriptors can be applied consistently, and revises them until they can. Its purpose is not to make raters agree, but to make the rubric itself clear: if two people give different levels to the same work, check the rubric first, then the people.\nCalibration has six steps: judge independently (no discussion first, keep the original judgment); quote original sentences as evidence; compare where the differences appear; diagnose the source of difference — insufficient evidence, vague descriptors, a rater adding unannounced requirements, or a halo effect from a single strength; revise the descriptors, replacing vague words with observable behavior; then rescore with the revised descriptors, keeping records of the initial judgment and the revision. Samples should span different levels; if samples all cluster in one level, the rubric's gaps may be too narrow or too wide, and the descriptors need adjustment rather than forced ranking.\n\n5.7 Calibrating Scoring Standards with Student Work\n\nYour task: Use two demonstration pieces to trial-score, compare against the reference reasoning, revise the descriptors, and deliver Stage 2.\nSuggested time: 30 minutes — 4 minutes reading the demonstration, 4 minutes making a situational judgment, 19 minutes on your own design, and 3 minutes comparing and revising.\n\nAbout 25 minutes (planned value): instruction and worked demonstration take about forty percent; guided practice and individual work take about sixty percent."
-          },
-          "variant": "goal"
         },
         {
-          "id": "m5-s57-case",
-          "type": "text",
-          "body": {
-            "zh": "先走進這間教室：兩位老師評同一位學生，一個二級一個三級\n\n校準會議上，兩位老師對同一段訪談給出不同等級：一位說承接做到三級，另一位堅持只有二級。爭論了十分鐘，才發現兩人對「承接」的理解根本不同——一位認為提到同一話題就算，另一位要求必須利用對方剛說出的新訊息。問題不在誰評錯，而在規準描述沒有把「承接」說到可以一致使用的程度。若直接平均或投票，描述的問題會被藏起來，下次還會再發生。這一節用作品樣本校準規準，練習保留初判、引用原句、修訂描述再重評。",
-            "en": "Step into this classroom: two teachers rate the same student, one at level two and one at level three\n\nAt the calibration meeting, two teachers assign different levels to the same interview: one says the responding facet meets level three, the other insists on level two. After ten minutes of debate they discover their understandings of “responding” differ entirely — one counts mentioning the same topic, the other requires using the new information the partner just offered. The problem is not who marked wrong; the descriptor never defined “responding” well enough for consistent use. Averaging or voting would hide the descriptor’s problem, and it would recur next time. This section calibrates rubrics with work samples, practicing keeping initial judgments, citing original sentences, revising descriptors, and re-rating."
-          },
-          "variant": "scene"
-        },
-        {
-          "id": "m5-s57-core",
-          "type": "knowledge-card",
+          "id": "s56-deep-read",
+          "type": "deep-read",
           "title": {
-            "zh": "5.7 作品校準與第二階段交付",
-            "en": "5.7 Calibrating Work Samples and Stage Two Delivery"
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
           },
-          "body": {
-            "zh": "好壞對照：弱的校準是大家先討論出共識再評分，或用平均分掩蓋分歧——規準的問題被藏起來，下次還會再發生。較好的校準保留獨立初判，逐項引用原句比對，差異追溯到描述的哪個詞，修訂後重評確認。\n常見錯誤：改分數不改描述、樣本只選優秀作品、校準時加入事前未公告的要求。校準紀錄應包含初判、差異、修訂與重評結果，這些正是第二階段交付的一部分。",
-            "en": "Strong vs. weak: weak calibration discusses to consensus before scoring, or averages scores to hide disagreement — the rubric's problem is concealed and will recur. Stronger calibration keeps independent initial judgments, compares them item by item with quoted sentences, traces differences to specific words in the descriptors, and confirms by rescoring after revision.\nCommon mistakes: changing scores without changing descriptors, selecting only excellent work as samples, and adding unannounced requirements during calibration. Calibration records should include the initial judgment, the differences, the revision, and the rescoring result; these are part of the stage two deliverable."
-          }
-        },
-        {
-          "id": "m5-pkg-5-7-demo",
-          "type": "step-reveal",
-          "title": {
-            "zh": "示範：5.7 作品校準與第二階段交付",
-            "en": "Demonstration: 5.7 Calibrating Work Samples and Stage Two Delivery"
+          "citation": "Brookhart, S. M., & Chen, F. (2015). The quality and effectiveness of descriptive rubrics. *Educational Review, 67*(3), 343–368.",
+          "supports": {
+            "zh": "想深讀看這篇：它綜整描述式規準的研究，強調清楚聚焦的判準與可觀察的等級描述，幫您檢查四級描述是否真能區分品質差異。",
+            "en": "Read this next: it synthesizes research on descriptive rubrics, stressing clear focused criteria and observable level descriptions, helping you check whether your four levels truly distinguish quality."
           },
-          "items": [
-            {
-              "id": "m5-pkg-5-7-demo-step-1",
-              "body": {
-                "zh": "示範：兩人對同一位學生評為二級和三級，先指出「承接」究竟要求提到同一話題，還是必須利用對方剛說出的新訊息。校準材料（只評記者）：\n樣本 A\n- Interviewer: Have you ever helped at a shelter?\n- Guest: Yes. I fed the dogs last Saturday.\n- Interviewer: What did you do after you fed them?\n- Guest: I cleaned the bowls.\n\n樣本 B\n- Interviewer: Have you ever helped at a shelter?\n- Guest: Yes. I helped a new volunteer last Saturday. We had a problem with a gate.\n- Interviewer: What has happened to the gate last Saturday? Was it stuck or broken?\n- Guest: It was stuck.\n先為兩段各引一句證據，記錄時間視角與承接的初判。若與參考判斷不同，先比較對規準的理解。規準描述可保留，但不合併計算。示範拆解：操作順序是先獨立、後比對。",
-                "en": "Demonstration: Two raters give the same student level 2 and level 3. First pin down whether \"building on an answer\" requires mentioning the same topic, or must use the new information the other person has just given.\n\nCalibration material (assess only the interviewer):\nSample A\n- Interviewer: Have you ever helped at a shelter?\n- Guest: Yes. I fed the dogs last Saturday.\n- Interviewer: What did you do after you fed them?\n- Guest: I cleaned the bowls.\n\nSample B\n- Interviewer: Have you ever helped at a shelter?\n- Guest: Yes. I helped a new volunteer last Saturday. We had a problem with a gate.\n- Interviewer: What has happened to the gate last Saturday? Was it stuck or broken?\n- Guest: It was stuck.\n\nFirst quote one sentence of evidence from each sample and record your initial judgment of time perspective and building on answers."
-              }
-            },
-            {
-              "id": "m5-pkg-5-7-demo-step-2",
-              "body": {
-                "zh": "第一步，為 A、B 各圈一句原句，分別就時間視角與承接寫下初判，不要先看參考解析。第二步，注意兩份樣本都沒有摘要，摘要忠實度只能標「待補」，不能因為對話好就推定摘要也好。第三步，警戒光暈效應：文法漂亮的樣本，承接未必最強；時態有誤的樣本，追問可能很出色——面向分開評，正是為了擋住這種互相污染。若您的初判與參考不同，先比對雙方對「承接」「歧義」等詞的理解，差異多半出在描述，而不是誰評錯。改過頭的反例提醒\n\n改完的好版本，初判、差異、修訂與重評都有紀錄，成為第二階段交付的一部分。改過頭的反例，是為了讓判斷完全一致，把規準寫成逐字對照表——任何沒寫進表格的表現都無法評，教師的專業判斷被表格取代。",
-                "en": "If it differs from the reference judgment, first compare how the rubric was understood. The rubric descriptors may be kept, but no merged number is calculated.\n\nUnpacking the demonstration: the order of operations is independent first, comparison second. Step one: circle one original sentence from each of A and B and write initial judgments for time perspective and building on answers separately, without reading the reference analysis first. Step two: note that neither sample has a summary, so summary fidelity can only be marked \"to be supplied\"; a good dialogue does not imply a good summary. Step three: guard against the halo effect — the sample with polished grammar may not build on answers most strongly, and the sample with a tense error may follow up excellently; scoring dimensions separately exists precisely to block this cross-contamination. If your initial judgment differs from the reference, first compare how each side understands words like \"building on\" and \"ambiguity\"; the difference usually lies in the descriptors, not in who scored wrong.\n\nA warning about going too far\n\nIn the improved version, initial judgments, differences, revision, and re-rating are all recorded as part of the Stage 2 deliverable. The overdone version, chasing perfect agreement, turns the rubric into a word-by-word lookup table — any performance not in the table cannot be judged, and professional judgment is replaced by the table."
-              }
-            }
-          ]
-        },
-        {
-          "id": "m5-s57-compare",
-          "type": "compare",
-          "title": {
-            "zh": "正反例對照：藏起分歧與追溯分歧",
-            "en": "Contrast: hiding disagreement versus tracing it"
-          },
-          "columns": [
-            {
-              "zh": "看似做到，其實還差一步",
-              "en": "Looks done, one step short"
-            },
-            {
-              "zh": "真正往前一步",
-              "en": "A real step further"
-            }
-          ],
-          "rows": [
-            {
-              "label": {
-                "zh": "處理",
-                "en": "Handling"
-              },
-              "cells": [
-                {
-                  "text": {
-                    "zh": "先討論出共識再評分，或平均兩個等級，描述問題被藏起來。",
-                    "en": "Discuss to consensus before rating, or average the two levels; the descriptor problem is hidden."
-                  },
-                  "mismatch": true
-                },
-                {
-                  "text": {
-                    "zh": "保留獨立初判，逐項引用原句，差異追溯到描述的哪個詞。",
-                    "en": "Keep independent initial judgments, cite original sentences item by item, and trace the difference to a word in the descriptor."
-                  }
-                }
-              ]
-            },
-            {
-              "label": {
-                "zh": "樣本",
-                "en": "Samples"
-              },
-              "cells": [
-                {
-                  "text": {
-                    "zh": "只選優秀作品校準，級距是否可用無從檢驗。",
-                    "en": "Calibrate only on excellent work; whether level gaps work stays untested."
-                  },
-                  "mismatch": true
-                },
-                {
-                  "text": {
-                    "zh": "樣本涵蓋不同等級；多數擠在同一級時，調整描述而不是硬分高下。",
-                    "en": "Samples span levels; when most crowd into one level, adjust descriptors instead of forcing distinctions."
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "m5-s57-main",
-          "type": "dialogue",
-          "title": {
-            "zh": "主元件：對話框——校準會議上追溯分歧",
-            "en": "Main widget: dialogue — tracing disagreement in a calibration meeting"
-          },
-          "lines": [
-            {
-              "id": "rater-a-initial",
-              "speaker": {
-                "zh": "甲老師",
-                "en": "Teacher A"
-              },
-              "text": {
-                "zh": "我先獨立判讀：這段訪談的承接做到三級，追問接上了同一次事件。",
-                "en": "I judged independently first: building on answers here meets level 3; the follow-up continues the same event."
-              },
-              "note": {
-                "zh": "校準第一步：獨立判讀，先不討論，保留原判。",
-                "en": "Calibration step one: judge independently, do not discuss first, keep the original judgment."
-              }
-            },
-            {
-              "id": "rater-b-initial",
-              "speaker": {
-                "zh": "乙老師",
-                "en": "Teacher B"
-              },
-              "text": {
-                "zh": "我堅持只有二級。提到同一話題不算承接，必須利用對方剛說出的新訊息。",
-                "en": "I hold at level 2. Mentioning the same topic is not building on an answer; the follow-up must use the new information just given."
-              },
-              "note": {
-                "zh": "兩人對「承接」的理解根本不同——問題不在誰評錯，而在規準描述沒有把「承接」說到可以一致使用的程度。",
-                "en": "The two understand “building on answers” differently — the problem is not who marked wrong, but that the descriptor does not define it clearly enough for consistent use."
-              }
-            },
-            {
-              "id": "facilitator-evidence",
-              "speaker": {
-                "zh": "校準主持",
-                "en": "Calibration facilitator"
-              },
-              "text": {
-                "zh": "先不要平均或投票。請各自引用原句作為證據，指出差異出現在哪個面向、描述的哪個詞。",
-                "en": "Do not average or vote yet. Each of you, quote the original sentence as evidence and point to which dimension, and which word in the descriptor, the difference comes from."
-              },
-              "note": {
-                "zh": "引用原句、比對差異出現的面向，再診斷來源：證據不足、描述模糊、未公告的要求，或光暈效應。",
-                "en": "Quote original sentences, compare where the difference appears, then diagnose the source: insufficient evidence, vague descriptors, unannounced requirements, or the halo effect."
-              }
-            },
-            {
-              "id": "rater-a-quote",
-              "speaker": {
-                "zh": "甲老師",
-                "en": "Teacher A"
-              },
-              "text": {
-                "zh": "我引的原句是追問同一次餵狗活動的那一句；我把「接續具體事件」讀成三級。",
-                "en": "The sentence I quote is the follow-up about the same dog-feeding event; I read “continues a specific event” as level 3."
-              },
-              "note": {
-                "zh": "差異追溯到描述的詞，而不是改分數不改描述。",
-                "en": "Trace the difference to a word in the descriptor, rather than changing scores without changing descriptors."
-              }
-            },
-            {
-              "id": "rater-b-quote",
-              "speaker": {
-                "zh": "乙老師",
-                "en": "Teacher B"
-              },
-              "text": {
-                "zh": "我引的是同一句，但它沒有處理任何未明資訊；若四級寫「查清歧義」，這一句還沒到。",
-                "en": "I quote the same sentence, but it clears up no unclear information; if level 4 says “clears up ambiguity,” this sentence is not there yet."
-              },
-              "note": {
-                "zh": "警戒光暈效應：文法漂亮的樣本，承接未必最強；面向分開評，正是為了擋住互相污染。",
-                "en": "Guard against the halo effect: the sample with polished grammar may not build on answers most strongly; scoring dimensions separately blocks this cross-contamination."
-              }
-            },
-            {
-              "id": "facilitator-revise",
-              "speaker": {
-                "zh": "校準主持",
-                "en": "Calibration facilitator"
-              },
-              "text": {
-                "zh": "那就修訂描述，把模糊詞換成可觀察行為，再用修訂後的描述重評，並保留初判與修訂紀錄。",
-                "en": "Then revise the descriptor, replacing vague words with observable behaviour, rescore with the revised descriptor, and keep the initial judgments and revision record."
-              },
-              "note": {
-                "zh": "校準紀錄應包含初判、差異、修訂與重評結果，這些正是第二階段交付的一部分。",
-                "en": "Calibration records should include the initial judgment, the differences, the revision, and the rescoring result; these are part of the stage two deliverable."
-              }
-            }
-          ]
-        },
-        {
-          "id": "m5-pkg-5-7-judge",
-          "type": "reflection",
-          "prompt": {
-            "zh": "開啟校準材料的 A、B 樣本，分別判斷時間視角及追問品質，逐項記錄原句，再讀解答。請先獨立判斷。",
-            "en": "Open calibration samples A and B, judge time perspective and follow-up quality separately for each, record the original sentences item by item, and only then read the answer. Make your own judgment first."
-          },
-          "hint": {
-            "zh": "先記下您的初判與引用的原句，再讀下方解析。兩個面向分開判，不要讓一個面向的表現影響另一個。",
-            "en": "Write down your initial judgment and the sentences you quoted before reading the analysis below. Judge the two dimensions separately; do not let performance in one dimension influence the other."
-          }
-        },
-        {
-          "id": "m5-pkg-5-7-answer",
-          "type": "text",
-          "body": {
-            "zh": "參考解析（先完成上方判斷再讀）\n\n若認為 A 的語法漂亮就應全部最高，請重新核對追問的具體程度。若 B 時態有誤，仍應獨立辨認其追問優點。\n\n校準參考與修訂示範：A 的時間視角 3，從經驗切換至某次餵狗活動；承接 3，續問同一次事件但沒有處理明顯歧義。B 的時間視角 2，將 has happened 與已結束的 last Saturday 配用，可改成 What happened to the gate last Saturday? 承接 4，追問門的故障類型。兩份均無摘要，只能標待補。若把 A 的承接評為 4，可能是「未明資訊」範圍太廣。修訂四級為「指出前句中至少兩種合理解讀，提出問題區分它們」，再評 A 為 3、B 為 4。也可接受其他有依據的修訂，但要保留初判。各面向分列回饋，不合併計算。",
-            "en": "Reference analysis (complete the judgment above before reading)\n\nIf you think A's polished grammar should earn the highest level everywhere, recheck how specific the follow-up questions are. If B's tense is wrong, still recognize the strength of its follow-up independently.\n\nCalibration reference and revision example: A's time perspective is level 3, switching from experience to one specific dog-feeding occasion; building on answers is level 3, continuing with the same event but not addressing any clear ambiguity. B's time perspective is level 2, pairing has happened with the finished last Saturday; it could be changed to \"What happened to the gate last Saturday?\" Building on answers is level 4, following up on the type of gate failure. Neither sample has a summary, so that can only be marked \"to be supplied.\" If you rated A's building on answers as level 4, the scope of \"unclear information\" may be too broad. Revise level 4 to \"identifies at least two reasonable readings of the previous sentence and asks a question that distinguishes them,\" then rate A as 3 and B as 4. Other well-grounded revisions are also acceptable, but keep your initial judgment. Feedback is given separately by dimension; no merged number is calculated.\n\nTake it back to your lesson plan (workbook task): Keep your first scoring, the differences, the revised descriptors, and the re-scored result, and record the trial-scoring disagreements and changes in the workbook. Merge the M4 blueprint, the task, and the rubric into Stage 2. In the workbook, record your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example."
-          },
-          "variant": "note"
-        },
-        {
-          "id": "m5-check-5-7",
-          "type": "choice",
-          "prompt": {
-            "zh": "校準時多數作品擠在同一級，最合理的下一步是？",
-            "en": "During calibration most samples cluster in one level. The soundest next step is?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": {
-                "zh": "直接使用規準結算成績",
-                "en": "Use the rubric to settle grades at once"
-              },
-              "feedback": {
-                "zh": "未校準的規準結算成績不公平。",
-                "en": "Settling grades with an uncalibrated rubric is unfair."
-              }
-            },
-            {
-              "id": "b",
-              "label": {
-                "zh": "修訂等級描述，拉開可觀察級距後再評",
-                "en": "Revise level descriptions to widen observable gaps, then rescore"
-              },
-              "feedback": {
-                "zh": "正確。校準的目的正是發現並修正描述問題。",
-                "en": "Correct. Calibration exists to find and fix description problems."
-              }
-            },
-            {
-              "id": "c",
-              "label": {
-                "zh": "刪除所有作品樣本",
-                "en": "Delete all work samples"
-              },
-              "feedback": {
-                "zh": "樣本是校準依據，不能刪除。",
-                "en": "Samples are the calibration basis."
-              }
-            },
-            {
-              "id": "d",
-              "label": {
-                "zh": "改用學生自評",
-                "en": "Switch to student self-ratings"
-              },
-              "feedback": {
-                "zh": "自評不能取代規準校準。",
-                "en": "Self-ratings cannot replace rubric calibration."
-              }
-            }
-          ],
-          "answer": "b",
-          "concept": {
-            "zh": "校準發現問題，修訂描述再驗證。",
-            "en": "Calibration finds problems; revise descriptions and retest."
-          },
-          "hint": {
-            "zh": "擠在同一級代表級距出了什麼問題？",
-            "en": "What does clustering say about level gaps?"
-          },
-          "explanation": {
-            "zh": "作品擠在同一級顯示描述級距不足，應修訂後重新試評。",
-            "en": "Clustering shows insufficient gaps between descriptions; revise and rescore."
-          }
-        },
-        {
-          "id": "m5-output",
-          "type": "reflection",
-          "prompt": {
-            "zh": "為您選定的單元寫完整第二階段設計表：表現任務六要素（目標、角色、對象、情境、產出、標準）逐項寫清，規準分面向寫做到與還沒做到的描述，並註明形成性證據如何銜接。這是期末任務「表現任務」與「評量規準」的正式版本，存在這台裝置。請彙整第二階段交付：評量藍圖、表現任務、規準與至少三份作品的校準紀錄，並註明修訂了什麼。",
-            "en": "Write the full stage-two design table for your unit: the six task elements (goal, role, audience, situation, product, standards) item by item, rubric descriptions of “there” and “not yet” by aspect, and how formative evidence connects. This is the formal version of the final task pieces “performance task” and “rubric”, kept on this device. Assemble the stage two deliverable: blueprint, performance task, rubric, and calibration notes for at least three samples, noting revisions made."
-          },
-          "hint": {
-            "zh": "限制要寫合理：時間、字數、可用資源。限制太嚴，任務會壓垮學生。 交付前逐項對照成果編號，確認證據完整。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
-            "en": "Keep constraints reasonable: time, length, resources. Overly strict constraints crush students. Before delivery, check every item against outcome numbers for completeness. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
-          }
-        },
-        {
-          "id": "fix30-rubric-m5",
-          "type": "compare",
-          "title": {
-            "zh": "本模組作品規準與範例對照（以下範例皆為示範，不是真實學員作品）",
-            "en": "Module work rubric and example contrast (all examples below are illustrative, not real learner work)"
-          },
-          "columns": [
-            {
-              "zh": "合格範例（示範）",
-              "en": "Meeting example (illustrative)"
-            },
-            {
-              "zh": "尚未合格範例（示範）",
-              "en": "Not-yet-meeting example (illustrative)"
-            }
-          ],
-          "rows": [
-            {
-              "label": {
-                "zh": "情境與用途真實",
-                "en": "Situation and purpose are real"
-              },
-              "cells": [
-                {
-                  "text": {
-                    "zh": "示範：寫信向交換學生報告近況，讀者與用途都存在。",
-                    "en": "Example: Writing to an exchange student about recent life, with a real reader and purpose."
-                  }
-                },
-                {
-                  "text": {
-                    "zh": "示範：購物故事包裝的拼寫測驗。",
-                    "en": "Example: A spelling test wrapped in a shopping story."
-                  }
-                }
-              ]
-            },
-            {
-              "label": {
-                "zh": "規準寫表現不寫分數",
-                "en": "Rubric describes performance, not scores"
-              },
-              "cells": [
-                {
-                  "text": {
-                    "zh": "示範：能依對方回答追問並用對時態，寫成可觀察的描述。",
-                    "en": "Example: Follows up on the partner’s answer with appropriate tense, described observably."
-                  }
-                },
-                {
-                  "text": {
-                    "zh": "示範：表現優良給 90 分。",
-                    "en": "Example: Good performance earns 90 points."
-                  }
-                }
-              ]
-            },
-            {
-              "label": {
-                "zh": "範例經校準",
-                "en": "Examples are calibrated"
-              },
-              "cells": [
-                {
-                  "text": {
-                    "zh": "示範：合格與尚未合格範例逐項對照規準，差異指得出來。",
-                    "en": "Example: Meeting and not-yet examples are compared criterion by criterion, with differences pointed out."
-                  }
-                },
-                {
-                  "text": {
-                    "zh": "示範：只放一份滿分作品，沒有對照。",
-                    "en": "Example: Only one top sample, with no contrast."
-                  }
-                }
-              ]
-            }
-          ]
+          "url": "https://doi.org/10.1080/00131911.2014.929565"
         }
       ]
     }

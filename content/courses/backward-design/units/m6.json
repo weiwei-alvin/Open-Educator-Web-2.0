@@ -431,6 +431,20 @@
             "zh": "先問學生在表現當下必須同時做什麼，再往回拆。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "Ask what learners must do simultaneously during performance, then work backward. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s61-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Jonassen, D. H., Tessmer, M., & Hannum, W. H. (1999). *Task analysis methods for instructional design*. Lawrence Erlbaum Associates.",
+          "supports": {
+            "zh": "想深讀看這篇：它是任務分析方法的手冊，說明如何把最終表現拆成子任務與先備條件，幫您從成功者的決策反推學生缺的知識、技能與誤解。",
+            "en": "Read this next: this handbook of task analysis methods shows how to decompose final performance into subtasks and prerequisites, helping you work backward from expert decisions to missing knowledge, skills, and misconceptions."
+          },
+          "url": "https://www.routledge.com/Task-Analysis-Methods-for-Instructional-Design/Jonassen-Tessmer-Hannum/p/book/9780805830866"
         }
       ]
     },

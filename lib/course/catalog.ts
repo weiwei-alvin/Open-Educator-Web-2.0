@@ -15,6 +15,7 @@ import bdM4 from "@/content/courses/backward-design/units/m4.json";
 import bdM4Part2 from "@/content/courses/backward-design/units/m4.part2.json";
 import bdM5 from "@/content/courses/backward-design/units/m5.json";
 import bdM5Part2 from "@/content/courses/backward-design/units/m5.part2.json";
+import bdM5Part3 from "@/content/courses/backward-design/units/m5.part3.json";
 import bdM6 from "@/content/courses/backward-design/units/m6.json";
 import bdM6Part2 from "@/content/courses/backward-design/units/m6.part2.json";
 import bdM6Part3 from "@/content/courses/backward-design/units/m6.part3.json";
@@ -54,7 +55,7 @@ const assemble = (manifest: unknown, parts: unknown[]) =>
   assembleCourse(manifest as CourseManifest, parts as UnitPart[]);
 export const courses: Course[] = [
   assemble(ppManifest, [ppUnit1, ppUnit2, ppUnit3]),
-  assemble(bdManifest, [bdM0, bdM0Part2, bdM1, bdM1Part4, bdM1Part2, bdM1Part3, bdM2, bdM2Part3, bdM2Part2, bdM2Part4, bdM3, bdM3Part2, bdM4, bdM4Part2, bdM5, bdM5Part2, bdM6, bdM6Part2, bdM6Part3, bdM7, bdM7Part2, bdM7Part3, bdM8, bdM8Part2, bdM8Part3]),
+  assemble(bdManifest, [bdM0, bdM0Part2, bdM1, bdM1Part4, bdM1Part2, bdM1Part3, bdM2, bdM2Part3, bdM2Part2, bdM2Part4, bdM3, bdM3Part2, bdM4, bdM4Part2, bdM5, bdM5Part2, bdM5Part3, bdM6, bdM6Part2, bdM6Part3, bdM7, bdM7Part2, bdM7Part3, bdM8, bdM8Part2, bdM8Part3]),
 ];
 
 export function getCourse(id: string, locale: string): Course<string> | undefined {
