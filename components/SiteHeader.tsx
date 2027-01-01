@@ -1,5 +1,6 @@
 "use client";
 
+import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { punct } from "@/lib/punct";
 import { usePathname } from "next/navigation";
@@ -9,6 +10,7 @@ import { htmlLang, switchLocalePath, type Locale } from "@/lib/locale";
 import { currentArea } from "@/lib/navigation";
 import { useLocalToday, useToday } from "./experiment/useToday";
 import { BackupMenu } from "./BackupMenu";
+import { Icon } from "./Icon";
 import { usePortfolio } from "./portfolio/usePortfolio";
 import styles from "./SiteHeader.module.css";
 
@@ -22,7 +24,7 @@ const other = {
 
 type Props = {
   locale: Locale;
-  messages: Pick<Messages["common"], "siteName" | "navLabel" | "nav" | "pending" | "backup"> & { currentHere: string };
+  messages: Pick<Messages["common"], "siteName" | "navLabel" | "menuButton" | "nav" | "pending" | "backup"> & { currentHere: string };
   rounds: Round[];
 };
 
@@ -34,6 +36,26 @@ export function SiteHeader({ locale, messages, rounds }: Props) {
   const roundToday = useToday();
   const here = currentArea(pathname, locale);
   const due = today && roundToday ? pendingReports({ portfolio, rounds, today, roundToday }).filter((item) => item.due).length : 0;
+  // The menu remembers which page it was opened on, so navigating (or
+  // switching language) always starts with it closed.
+  const [openOnPath, setOpenOnPath] = useState<string | null>(null);
+  const menuOpen = openOnPath !== null && openOnPath === pathname;
+  const setMenuOpen = useCallback((open: boolean) => setOpenOnPath(open ? pathname : null), [pathname]);
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
+
+  // Esc closes the phone menu and returns focus to its button.
+  useEffect(() => {
+    if (!menuOpen) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        setMenuOpen(false);
+        menuButtonRef.current?.focus();
+      }
+    };
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [menuOpen, setMenuOpen]);
+
   return (
     <header className={styles.header}>
       <div className={styles.inner}>
@@ -51,14 +73,29 @@ export function SiteHeader({ locale, messages, rounds }: Props) {
         >
           {target.name}
         </Link>
-        <nav aria-label={messages.navLabel} className={styles.nav}>
+        <button
+          type="button"
+          ref={menuButtonRef}
+          className={styles.menuButton}
+          aria-label={messages.menuButton}
+          aria-expanded={menuOpen}
+          aria-controls="site-nav"
+          onClick={() => setMenuOpen(!menuOpen)}
+        >
+          <Icon name={menuOpen ? "close" : "menu"} size={24} />
+        </button>
+        <nav
+          id="site-nav"
+          aria-label={messages.navLabel}
+          className={menuOpen ? `${styles.nav} ${styles.navOpen}` : styles.nav}
+        >
           <ul>
             {areas.map((area) => {
               const href = area === "home" ? `/${locale}` : `/${locale}/${area}`;
               const isHere = here === area;
               return (
                 <li key={area}>
-                  <Link href={href} aria-current={isHere ? "page" : undefined} data-tour={area === "help" || area === "pathway" ? area : undefined}>
+                  <Link href={href} aria-current={isHere ? "page" : undefined} data-tour={area === "help" || area === "pathway" ? area : undefined} onClick={() => setMenuOpen(false)}>
                     {isHere && <span aria-hidden="true">▸ </span>}
                     {messages.nav[area]}
                     {isHere && <span className="visually-hidden">{punct(locale).open}{messages.currentHere}{punct(locale).close}</span>}

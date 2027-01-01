@@ -6,6 +6,7 @@ export const common: Translation<typeof source> = {
   siteDescription: "A professional growth and training space for every educator.",
   skipToContent: "Skip to main content",
   navLabel: "Main menu",
+  menuButton: "Menu",
   nav: {
     home: "Home",
     pathway: "My Learning",

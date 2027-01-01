@@ -10,6 +10,9 @@
   cursor: pointer;
 }
 .toggle:hover { text-decoration: underline; }
+@media (max-width: 61.99rem) {
+  .toggle { min-width: var(--target); padding-inline: var(--space-1); }
+}
 .panel {
   position: absolute;
   top: 100%;

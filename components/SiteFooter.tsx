@@ -10,7 +10,7 @@ export function SiteFooter({ messages, locale }: { messages: Messages["common"];
         <p className={styles.mission}>{messages.footer.mission}</p>
         <p className="muted small">{messages.footer.preview}</p>
         <p>
-          <Link href={`/${locale}/feedback`}>{messages.footer.feedback}</Link>
+          <Link href={`/${locale}/feedback`} className={styles.feedbackLink}>{messages.footer.feedback}</Link>
         </p>
         <p>
           <MotionToggle label={messages.footer.motionOff} />

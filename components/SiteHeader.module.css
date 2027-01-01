@@ -27,10 +27,54 @@
 .inner a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
 .nav { grid-column: 1 / -1; }
 .nav ul { display: flex; flex-wrap: wrap; column-gap: var(--space-3); }
+/* Phones/tablets (2027-01-01 ruling): the nav collapses behind a
+   hamburger button instead of scrolling sideways. Desktop (>= 62rem)
+   never shows the button and always shows the nav row. */
+.menuButton { display: none; }
 @media (max-width: 61.99rem) {
-  .nav { overflow-x: auto; scrollbar-width: thin; }
-  .nav ul { flex-wrap: nowrap; }
+  .inner {
+    grid-template-columns: minmax(0, 1fr) auto auto auto;
+    column-gap: 0.25rem;
+    padding-inline: 0.75rem;
+  }
+  .brand { font-size: 1rem; gap: var(--space-1); white-space: nowrap; min-width: 0; }
+  .logo { width: 26px; height: 26px; }
+  .language {
+    min-width: var(--target);
+    justify-content: center;
+    padding-inline: 0.25rem;
+  }
+  .menuButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--target);
+    height: var(--target);
+    min-width: var(--target);
+    min-height: var(--target);
+    padding: 0;
+    border: 1px solid var(--color-line-strong);
+    border-radius: var(--radius);
+    background: var(--color-bg);
+    color: inherit;
+    cursor: pointer;
+  }
+  .nav { display: none; }
+  .navOpen {
+    display: block;
+    margin-top: var(--space-1);
+    padding-block: var(--space-1) var(--space-2);
+    border-top: 1px solid var(--color-line);
+  }
+  .nav ul { flex-direction: column; flex-wrap: nowrap; column-gap: 0; }
   .nav li { flex: 0 0 auto; }
+  .nav a {
+    display: flex;
+    width: 100%;
+    min-width: var(--target);
+    min-height: var(--target);
+    padding-inline: 0.75rem;
+  }
 }
 .nav a { font-size: var(--text-small); }
 .nav a[aria-current="page"] {

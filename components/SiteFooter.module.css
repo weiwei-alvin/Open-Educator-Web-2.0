@@ -7,3 +7,13 @@
   gap: var(--space-1);
 }
 .mission { font-family: var(--font-title); font-weight: var(--weight-title); font-size: var(--text-h3); }
+/* ST-07: the feedback link was 85x23 on phones; give it a 44px target. */
+@media (max-width: 61.99rem) {
+  .feedbackLink {
+    display: inline-flex;
+    align-items: center;
+    min-width: var(--target);
+    min-height: var(--target);
+    padding-inline: 0.25rem;
+  }
+}

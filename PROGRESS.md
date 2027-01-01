@@ -1,5 +1,17 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
+最後更新：2027-01-01（小卡：手機版首頁雙門堆疊＋漢堡選單，分支 `fix-mobile-home`，本機 commit 未推送）
+## 2027-01-01 小卡：手機版首頁修復（雙門上下堆疊、標題縮小、漢堡選單、44px 觸控目標；分支 `fix-mobile-home`，基於 `origin/main` `9f3bf2f`）
+
+- **背景**：使用者 2027-01-01 手機截圖回報首頁雙門（「這一輪，我們一起試」「我的課堂卡住了」）左右並排太擠；追加裁示導覽列改漢堡選單收起（取代橫向捲動）。此裁示取代 `FIX-17` 手機雙門並排版面。
+- **做了什麼**：
+  - `app/[locale]/home.module.css`（≤40rem）：雙門改單欄上下堆疊、全寬，門內字級恢復好讀大小（標題 1.5rem、內文 1rem）；首頁標題縮為 `clamp(1.5rem, 6.5vw, 1.75rem)`；hero 壓縮與雙門上移順序保留。桌面（≥62rem）雙門並排不變，雙門文案未改，中英共用同一元件同步。
+  - `components/SiteHeader.tsx`／`.module.css`（≤61.99rem）：新增漢堡按鈕（44×44、`aria-expanded`／`aria-controls="site-nav"`、`aria-label` 選單/Menu），點開展開、再點／選項目／換頁收起，`Esc` 收起並回焦點按鈕，鍵盤 Enter/Space 可操作；展開項目上下排列、全寬 44px 高，目前頁面 `▸`＋底線標示保留；移除舊導覽橫向捲動。桌面導覽不變（按鈕隱藏、導覽列照舊）。手機 header 品牌字級與間距壓縮避免溢出，語言連結補 `min-width: var(--target)`。
+  - `components/Icon.tsx` 新增 `menu`／`close` 圖示；`messages/{zh,en}/common.ts` 新增 `menuButton`（選單／Menu），`app/[locale]/layout.tsx` 傳入。
+  - `ST-07` 觸控目標：導覽連結展開後 366×44（原 30–38px 寬）；`components/SiteFooter.tsx`／`.module.css` 頁尾「給我們回饋」手機版補 `min-height/min-width: var(--target)`（量測 93×44，原 85×23）；`components/BackupMenu.module.css` 手機版切換鈕補 `min-width: var(--target)`。
+- **驗證（本機）**：`npm test` 231/231、`npm run lint` 0 errors（5 個既有 warnings）、`npm run build` 通過。本機 `next start`＋headless Chromium（CDP）量測：390×844 中英首頁雙門皆 x=0、寬 390 上下堆疊（中文 y=331／1271、英文 y=358／1322），無水平溢出（scrollWidth=390），標題 25.35px；漢堡鈕 44×44、收起時導覽 `display:none`、展開 9 項目各 366×44 直排，`Esc` 收起且焦點回按鈕，Enter 開、Space 收，點「線上學院」跳轉後選單自動收起且目前位置標示正確；頁尾回饋連結中文 93×44、英文 131×44。1280 寬中英雙門仍並排（x=0／633、同 y）、漢堡鈕隱藏、導覽照舊顯示、無水平溢出。截圖目視檢查手機首頁與展開選單正常。
+- **未驗證**：實體手機（iOS Safari／Android Chrome）實測、CI、部署。推送待戴良維核准。
+
 最後更新：2027-01-01（小卡：學院搜尋修復，分支 `fix-academy-search`，本機 commit 未推送）
 ## 2027-01-01 小卡：學院搜尋「沒辦法用」修復（分支 `fix-academy-search`，基於 `acad-hist-merge`）
 

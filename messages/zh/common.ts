@@ -3,6 +3,7 @@ export const common = {
   siteDescription: "給所有教育工作者的專業成長與培訓空間。",
   skipToContent: "跳到主要內容",
   navLabel: "主要選單",
+  menuButton: "選單",
   nav: {
     home: "首頁",
     pathway: "我的學習",
