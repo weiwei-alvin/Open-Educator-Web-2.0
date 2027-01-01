@@ -7,7 +7,7 @@
         "zh": "8.4 匿名學生作品分析",
         "en": "8.4 Analysing Anonymous Learner Work"
       },
-      "minutes": 22,
+      "minutes": 25,
       "blocks": [
         {
           "id": "m8-obj-8-4",
@@ -154,6 +154,84 @@
           ]
         },
         {
+          "id": "m8-s84-main",
+          "type": "annotated-answer",
+          "title": {
+            "zh": "主元件：批註作答卷——從一句結論改到模式與份數",
+            "en": "Main widget: annotated answer — from one conclusion to patterns and counts"
+          },
+          "intro": {
+            "zh": "逐行看這份分析：先判斷每一行缺了什麼，再展開批註；您也可以在每行下方寫下自己的批註。",
+            "en": "Read this analysis line by line: judge what each line is missing, then open the annotation; you can also write your own note under each line."
+          },
+          "lines": [
+            {
+              "id": "conclusion",
+              "label": {
+                "zh": "分析・結論",
+                "en": "Analysis · conclusion"
+              },
+              "text": {
+                "zh": "「這班學生寫作很弱，需要加強練習。」",
+                "en": "“This class writes weakly and needs more practice.”"
+              },
+              "annotation": {
+                "zh": "結論沒有模式與份數，無法決定加強什麼。逐份批改看見的是個人，分類看見的才是教學要處理的模式。",
+                "en": "The conclusion has no patterns or counts, so what to strengthen is undecidable. Marking one by one shows individuals; sorting shows the patterns teaching must address."
+              }
+            },
+            {
+              "id": "evidence",
+              "label": {
+                "zh": "分析・附證據",
+                "en": "Analysis · attached evidence"
+              },
+              "text": {
+                "zh": "附了三份具名作品照片。",
+                "en": "Photos of three named students' work are attached."
+              },
+              "annotation": {
+                "zh": "具名展示作品違反匿名與隱私。先移除姓名與可識別資訊，引用片段也要改寫到無法反推身分；分享與展示仍要遵守學校與家長的規範。",
+                "en": "Displaying named work violates anonymity and privacy. Remove names and identifying details first, rewrite quoted excerpts so identity cannot be inferred, and keep sharing within school and parent norms."
+              }
+            },
+            {
+              "id": "patterns",
+              "label": {
+                "zh": "改寫・匿名分類",
+                "en": "Rewrite · anonymous sorting"
+              },
+              "text": {
+                "zh": "「匿名分類二十一份作品，九份只寫主張無證據連結，七份證據與主張無關，兩份完整但用詞不精確。」",
+                "en": "“Sorting twenty-one anonymous pieces, nine state claims without evidence linking, seven use evidence irrelevant to the claim, and two are complete but imprecise.”"
+              },
+              "annotation": {
+                "zh": "兩種模式附上份數，少數但重要的例外也保留：例外可能顯示判準有漏洞，或某類學生需要不同的支援，不能丟掉。",
+                "en": "Two patterns carry counts, and the small but important exception is kept: exceptions may reveal a gap in the criteria or a group needing different support, so they are not discarded."
+              }
+            },
+            {
+              "id": "adjustment",
+              "label": {
+                "zh": "改寫・對應調整",
+                "en": "Rewrite · matched adjustments"
+              },
+              "text": {
+                "zh": "「下一輪先補連結與挑細節。」",
+                "en": "“Next round reteaches linking and detail-picking first.”"
+              },
+              "annotation": {
+                "zh": "每種模式對應一個教學調整：主張無證據的先補連結句型，證據無關的先練挑細節。分類分得再漂亮，沒有對應調整就只是整理。",
+                "en": "Each pattern maps to one teaching adjustment: linking frames for claims without evidence, detail-picking practice for irrelevant evidence. However neat the sorting, without matched adjustments it is only tidying."
+              }
+            }
+          ],
+          "note": {
+            "zh": "分析的對象是設計，不是學生本人；這條界線守住，證據才會誠實。",
+            "en": "The object of analysis is the design, not the student; hold that line and the evidence stays honest."
+          }
+        },
+        {
           "id": "s84-judge",
           "type": "reflection",
           "prompt": {
@@ -261,7 +339,7 @@
         "zh": "8.5 提出兩種解釋",
         "en": "8.5 Considering Two Explanations"
       },
-      "minutes": 22,
+      "minutes": 24,
       "blocks": [
         {
           "id": "m8-obj-8-5",
@@ -408,6 +486,60 @@
           ]
         },
         {
+          "id": "m8-s85-main",
+          "type": "flip-card",
+          "title": {
+            "zh": "主元件：兩種解釋翻面卡——先提出競爭解釋，再翻面看分辨證據",
+            "en": "Main widget: two-explanations flip cards — propose competing explanations, then flip for discriminating evidence"
+          },
+          "cards": [
+            {
+              "id": "confidence",
+              "front": {
+                "zh": "自由寫作只有 9/28 位嘗試使用超過一次，嘗試使用的 32% 用對。解釋一：學生不敢寫，信心不足。若成立，接下來應該看到什麼？",
+                "en": "In free writing only 9 of 28 tried the form more than once, and 32% of attempts were correct. Explanation one: students fear writing and lack confidence. If true, what should you see next?"
+              },
+              "back": {
+                "zh": "給句型支援後，嘗試應該明顯增加。林老師安排鼓勵活動與分享成功作品後，嘗試人數還是差不多——這個結果讓信心解釋站不住，或至少不完整。",
+                "en": "With sentence-frame support, attempts should rise clearly. After encouragement activities and success sharing, attempts barely moved — that result weakens the confidence explanation, or shows it is at least incomplete."
+              }
+            },
+            {
+              "id": "timing",
+              "front": {
+                "zh": "同一結果，解釋二：學生不知道什麼時候該用這個時態，寫了怕錯，乾脆避開。若成立，接下來應該看到什麼？",
+                "en": "Same result, explanation two: students do not know when to use this tense, fear error, and avoid it. If true, what should you see next?"
+              },
+              "back": {
+                "zh": "學生在辨認題上也會選錯時機。信心與判斷是兩種完全不同的解釋，補法也不同；預測不同，檢查方法就不同，證據才能分辨。",
+                "en": "Students would also choose the wrong moment on recognition items. Confidence and judgement are entirely different explanations with different remedies; different predictions mean different checks, so evidence can discriminate."
+              }
+            },
+            {
+              "id": "prompt",
+              "front": {
+                "zh": "學生未說明證據關係。可能是概念未懂，也可能是題目未要求說明——用什麼小檢查分辨？",
+                "en": "Students omit evidence links. Either the concept is unclear, or the prompt never asked for explanation — what small check discriminates?"
+              },
+              "back": {
+                "zh": "用一次追問分辨：概念未懂預測換個問法仍說不清；題目未要求說明預測一追問就說得出來。成本低、證據直接，修正因此不會下錯藥。",
+                "en": "One follow-up question discriminates: an unclear concept predicts students still cannot explain when asked differently; a prompt that never asked predicts they explain as soon as they are asked. Low cost, direct evidence, no wrong medicine."
+              }
+            },
+            {
+              "id": "fluency",
+              "front": {
+                "zh": "訪談錄音不流暢。練習不夠之外，還有什麼解釋？分辨證據看哪裡？",
+                "en": "Interview recordings are not fluent. Beyond too little practice, what other explanation is there, and where does discriminating evidence sit?"
+              },
+              "back": {
+                "zh": "活動只練肯定回答，學生接不住意外回應，不流暢來自應變缺口。看錄音卡住的位置：多卡在對方回答偏離預期之後，支持應變解釋；連固定句也卡，才支持練習量解釋。",
+                "en": "Activities practised only affirmative answers, so students cannot handle unexpected replies; disfluency comes from a responsiveness gap. Look at where recordings stall: after answers leave the expected path supports responsiveness; stalling even on fixed lines supports practice volume."
+              }
+            }
+          ]
+        },
+        {
           "id": "s85-judge",
           "type": "reflection",
           "prompt": {
@@ -515,7 +647,7 @@
         "zh": "8.6 依證據修正與版本更新",
         "en": "8.6 Evidence-Based Revision and Versioning"
       },
-      "minutes": 24,
+      "minutes": 26,
       "blocks": [
         {
           "id": "m8-obj-8-6",
@@ -660,6 +792,80 @@
               ]
             }
           ]
+        },
+        {
+          "id": "m8-s86-main",
+          "type": "version-task",
+          "title": {
+            "zh": "主元件：版本切換任務卡——三層大改、最小有效修正與版本紀錄",
+            "en": "Main widget: version-switching task card — three-layer overhaul, smallest effective revision, and the version record"
+          },
+          "versions": [
+            {
+              "id": "overhaul",
+              "label": {
+                "zh": "原版修正：三層一起大改",
+                "en": "Original revision: all three layers overhauled"
+              },
+              "body": {
+                "zh": "試教證據顯示學生追問切題率低，目標降低、評量改成選擇題、活動全部重排。下一輪作品整齊多了，但目標降了，整齊是要求變低，還是學生真的進步？",
+                "en": "Trial evidence shows low rates of apt follow-ups, so the goal is lowered, assessment becomes multiple choice, and every activity is rearranged. Next round's work is tidier, but with the goal lowered, is tidiness progress or just lower demands?"
+              },
+              "judgment": {
+                "zh": "修正與證據的關係斷了：同時改太多地方，下一次結果仍無法告訴您什麼有效。",
+                "en": "The link between revision and evidence is broken: changing too much at once means the next result still cannot tell you what worked."
+              }
+            },
+            {
+              "id": "activity",
+              "label": {
+                "zh": "新版：只改活動層一項",
+                "en": "New version: one activity-layer change"
+              },
+              "body": {
+                "zh": "回到證據：追問不切題多發生在接不住回答，屬活動層問題。舊版只練肯定回答，新版新增抽卡接話練習，目標與評量不變，預期下一輪切題追問比例上升。",
+                "en": "Return to the evidence: off-target follow-ups mostly follow unhandled answers, an activity-layer problem. The old version practised only affirmative answers; the new version adds card-draw response practice, goal and assessment unchanged, expecting a higher share of apt follow-ups next round."
+              },
+              "judgment": {
+                "zh": "順序由小到大：先活動、後證據、最後才動目標。改變小、對準病因，效果可歸因，舊設計有效的部分也保留下來。",
+                "en": "Order runs small to large: activities first, then evidence, goals last. A small change aimed at the cause keeps effects attributable and preserves what already worked."
+              }
+            },
+            {
+              "id": "too-small",
+              "label": {
+                "zh": "改過頭：只改標點與一分鐘",
+                "en": "Overcorrection: one punctuation mark and one minute"
+              },
+              "body": {
+                "zh": "每次只改一個標點、調整一分鐘，證據明明指向整層問題卻不敢動。",
+                "en": "Each time only one punctuation mark changes and one minute shifts, while evidence pointing at a whole layer goes unaddressed."
+              },
+              "judgment": {
+                "zh": "最小修正不等於敷衍：證據顯示整層設計錯誤，就要果斷改那一層。紀律在於對準證據，不在於改得小。",
+                "en": "Smallest revision is not tokenism: if evidence indicts a whole layer, revise that layer decisively. The discipline is aiming at evidence, not changing little."
+              }
+            },
+            {
+              "id": "record",
+              "label": {
+                "zh": "版本紀錄：四欄寫清",
+                "en": "Version record: four fields"
+              },
+              "body": {
+                "zh": "舊版本是什麼、新版本改了什麼、依據哪份證據、預期看到什麼變化。修正前先保存舊版本，不要直接覆蓋。",
+                "en": "What the old version was, what the new version changed, which evidence it rests on, and what change is expected. Save the old version before revising; do not overwrite it."
+              },
+              "judgment": {
+                "zh": "紀錄齊全，下一次結果才能告訴您修正是否有效；紀錄缺漏，設計就只能憑記憶演進。",
+                "en": "With a complete record, the next result can tell you whether the revision worked; with gaps, the design can only evolve from memory."
+              }
+            }
+          ],
+          "note": {
+            "zh": "修正的勇氣不在改得多，而在改得準。",
+            "en": "The courage of revision lies not in changing much, but in changing precisely."
+          }
         },
         {
           "id": "guided-text",
@@ -832,7 +1038,7 @@
         "zh": "8.7 期末十件彙整與回看起點",
         "en": "8.7 Final Portfolio of Ten and Revisiting the Start"
       },
-      "minutes": 22,
+      "minutes": 23,
       "blocks": [
         {
           "id": "m8-obj-8-7",
@@ -975,6 +1181,106 @@
                   }
                 }
               ]
+            }
+          ]
+        },
+        {
+          "id": "m8-s87-main",
+          "type": "timeline",
+          "title": {
+            "zh": "主元件：期末十件證據鏈——逐件寫證明、限制與連結",
+            "en": "Main widget: the ten-piece evidence chain — proof, limits, and links, piece by piece"
+          },
+          "items": [
+            {
+              "id": "start",
+              "label": {
+                "zh": "起點",
+                "en": "Start"
+              },
+              "title": {
+                "zh": "原始教案與問題分析",
+                "en": "Original plan and problem analysis"
+              },
+              "body": {
+                "zh": "證明您從哪個問題出發；限制是當時還沒經過試教檢驗；連結到下一件的預期成果——問題如何被改寫成成果。",
+                "en": "Proves which problem you started from; its limit is that trial teaching had not yet tested it; it links to the expected outcomes next — how the problem was rewritten as outcomes."
+              }
+            },
+            {
+              "id": "outcomes",
+              "label": {
+                "zh": "成果",
+                "en": "Outcomes"
+              },
+              "title": {
+                "zh": "預期學習成果、長期遷移目標、核心理解與核心問題",
+                "en": "Expected outcomes, long-term transfer goals, enduring understandings and essential questions"
+              },
+              "body": {
+                "zh": "證明設計的終點是什麼；限制是尚未有學生證據支持；連結到表現任務——成果要用什麼證據來證明。",
+                "en": "Proves what the design's endpoint is; its limit is that no learner evidence supports it yet; it links to the performance task — what evidence will prove the outcomes."
+              }
+            },
+            {
+              "id": "evidence",
+              "label": {
+                "zh": "證據",
+                "en": "Evidence"
+              },
+              "title": {
+                "zh": "表現任務、評量規準與形成性評量",
+                "en": "Performance task, rubric, and formative assessment"
+              },
+              "body": {
+                "zh": "證明學生要交什麼、做到什麼樣算好；限制是規準還沒被真實作品校準；連結到學習活動——活動要讓學生練到任務要求的能力。",
+                "en": "Proves what students submit and what counts as good; its limit is that the rubric is not yet calibrated by real work; it links to learning activities, which must practise what the task demands."
+              }
+            },
+            {
+              "id": "activities",
+              "label": {
+                "zh": "活動",
+                "en": "Activities"
+              },
+              "title": {
+                "zh": "完整學習活動、教學流程與對齊檢核表",
+                "en": "Full learning activities, teaching flow, and alignment checklist"
+              },
+              "body": {
+                "zh": "證明目標、評量與活動三格是否對齊；限制是紙上對齊不等於課堂成立；連結到試教紀錄——真實課堂來檢驗這張表。",
+                "en": "Proves whether goals, assessment, and activities align; its limit is that alignment on paper is not alignment in class; it links to trial records, where the real classroom tests the table."
+              }
+            },
+            {
+              "id": "trial",
+              "label": {
+                "zh": "試教",
+                "en": "Trial"
+              },
+              "title": {
+                "zh": "試教紀錄、作品分析與修正報告",
+                "en": "Trial records, work analysis, and revision report"
+              },
+              "body": {
+                "zh": "試教紀錄證明活動層缺口，限制是單班單次，連結到修正報告的改動。保留失敗紀錄與學生證據，讀者才看得見設計如何被證據推動。",
+                "en": "Trial records prove an activity-layer gap, limited to one class and one round, linking to the revision report's change. Keep failure records and learner evidence so readers see the design being moved by evidence."
+              }
+            },
+            {
+              "id": "revisit",
+              "label": {
+                "zh": "回看",
+                "en": "Revisit"
+              },
+              "title": {
+                "zh": "回看起點：初始理解與現在的判斷",
+                "en": "Revisiting the start: initial understanding versus present judgement"
+              },
+              "body": {
+                "zh": "對照起點模組的初始理解，具體指出哪個想法被證據改變了。十件齊全不等於十件都強，待補就標待補；改變本身就是學習證據。",
+                "en": "Contrast the opening module's initial understanding and name exactly which idea evidence changed. Ten complete pieces are not ten strong pieces; mark pending pieces as pending. The change itself is learning evidence."
+              }
             }
           ]
         },

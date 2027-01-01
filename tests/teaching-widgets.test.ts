@@ -222,6 +222,67 @@ test("teaching widgets: 7.6-8.3 each carry a main widget plus generic widgets", 
   }
 });
 
+test("teaching widgets: 8.4-8.8 each carry a main widget plus generic widgets", () => {
+  const mains: Record<string, string> = {
+    s84: "annotated-answer",
+    s85: "flip-card",
+    s86: "version-task",
+    s87: "timeline",
+    s88: "editable-worksheet",
+  };
+  const unit = course.units.find((item) => item.id === "m8")!;
+  for (const [id, main] of Object.entries(mains)) {
+    const found = unit.steps.find((item) => item.id === id)!.blocks.map((block) => block.type);
+    assert.ok(found.includes(main), `${id} main ${main}`);
+    assert.ok(found.includes("knowledge-card"), `${id} knowledge card`);
+    assert.ok(found.includes("step-reveal"), `${id} step reveal`);
+    assert.ok(found.includes("compare"), `${id} compare`);
+    assert.ok(found.includes("choice"), `${id} inline question`);
+  }
+});
+
+test("teaching widgets: M5-M8 all 30 sections carry a custom main widget", () => {
+  const mains: Record<string, Record<string, string>> = {
+    m5: {
+      s51: "flip-card", s52: "editable-worksheet", s53: "timeline", s54: "dialogue",
+      s55: "annotated-answer", s56: "version-task", s57: "dialogue",
+    },
+    m6: {
+      s61: "flip-card", s62: "timeline", s63: "editable-worksheet", s64: "dialogue",
+      s65: "version-task", s66: "flip-card", s67: "editable-worksheet", s68: "timeline",
+    },
+    m7: {
+      s71: "timeline", s72: "editable-worksheet", s73: "dialogue", s74: "flip-card",
+      s75: "annotated-answer", s76: "dialogue", s77: "version-task",
+    },
+    m8: {
+      s81: "editable-worksheet", s82: "annotated-answer", s83: "flip-card",
+      s84: "annotated-answer", s85: "flip-card", s86: "version-task",
+      s87: "timeline", s88: "editable-worksheet",
+    },
+  };
+  let checked = 0;
+  for (const [unitId, sections] of Object.entries(mains)) {
+    const unit = course.units.find((item) => item.id === unitId)!;
+    assert.equal(unit.steps.length, Object.keys(sections).length, `${unitId} section count`);
+    for (const [id, main] of Object.entries(sections)) {
+      const step = unit.steps.find((item) => item.id === id)!;
+      const mainBlock = step.blocks.find((block) => block.id === `${unitId}-${id}-main`);
+      assert.ok(mainBlock, `${id} main block registered`);
+      assert.equal(mainBlock.type, main, `${id} main ${main}`);
+      const found = step.blocks.map((block) => block.type);
+      assert.ok(found.includes("step-reveal"), `${id} step reveal`);
+      assert.ok(found.includes("compare"), `${id} compare`);
+      assert.ok(found.includes("choice"), `${id} inline question`);
+      if (id !== "s68" && id !== "s77") {
+        assert.ok(found.includes("knowledge-card"), `${id} knowledge card`);
+      }
+      checked++;
+    }
+  }
+  assert.equal(checked, 30, "M5-M8 total sections checked");
+});
+
 test("teaching widgets: annotations, worksheet edits and version picks survive migration", () => {
   const unit = localizeCourse(course, "zh").units.find((item) => item.id === "m3")!;
   const saved = {

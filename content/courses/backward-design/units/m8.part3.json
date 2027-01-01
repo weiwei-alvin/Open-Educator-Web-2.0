@@ -7,7 +7,7 @@
         "zh": "8.8 跨單元遷移與四週追蹤",
         "en": "8.8 Transfer Across Units and Four-Week Follow-Up"
       },
-      "minutes": 56,
+      "minutes": 57,
       "blocks": [
         {
           "id": "m8-obj-8-8",
@@ -150,6 +150,95 @@
                   }
                 }
               ]
+            }
+          ]
+        },
+        {
+          "id": "m8-s88-main",
+          "type": "editable-worksheet",
+          "title": {
+            "zh": "主元件：可修改作業單——遷移計畫與四週追蹤逐欄排定",
+            "en": "Main widget: editable worksheet — scheduling the transfer plan and four-week follow-up field by field"
+          },
+          "intro": {
+            "zh": "先看每欄的原版狀態，再逐欄改寫：計畫、執行、結果三種狀態分開標示，不互相冒充。",
+            "en": "Read each field's original state, then rewrite field by field: plan, execution, and results are labelled apart and never impersonate one another."
+          },
+          "fields": [
+            {
+              "id": "new-unit",
+              "label": {
+                "zh": "新單元三者對齊",
+                "en": "Alignment in the new unit"
+              },
+              "original": {
+                "zh": "照範例換名詞，上一單元活動原樣搬過來。",
+                "en": "The example with nouns swapped, last unit's activities carried over unchanged."
+              },
+              "hint": {
+                "zh": "換全新主題、撤除模板與協助，獨立寫出新單元的成果、證據、活動順序與三者對齊。遷移帶走的是原則與工具，不是活動本身。",
+                "en": "On a wholly new topic, without templates or help, independently write the new unit's outcomes, evidence, activity order, and their alignment. Transfer carries principles and tools, not the activities themselves."
+              }
+            },
+            {
+              "id": "tool",
+              "label": {
+                "zh": "帶走的一個工具",
+                "en": "One tool to carry"
+              },
+              "original": {
+                "zh": "核心理解寫法、對齊矩陣、觀察指標全部帶走。",
+                "en": "Enduring-understanding writing, the alignment matrix, and observation indicators all carried at once."
+              },
+              "hint": {
+                "zh": "選工具依卡點選一個，不要全帶：目標不可驗證先帶核心理解寫法，活動與評量脫節先帶對齊矩陣，憑印象修正先帶觀察指標與分母。",
+                "en": "Choose one tool by your sticking point, not all of them: unverifiable goals, carry core-understanding writing; activities detached from assessment, carry the alignment matrix; revising by impression, carry observation indicators and denominators."
+              }
+            },
+            {
+              "id": "date",
+              "label": {
+                "zh": "四週追蹤日期",
+                "en": "Four-week follow-up date"
+              },
+              "original": {
+                "zh": "寫完計畫就結束，追蹤沒有日期。",
+                "en": "Ends when the plan is written; follow-up has no date."
+              },
+              "hint": {
+                "zh": "課程結束前就排定日期：四週後挑一個新單元獨立設計一次，就是遷移的證據；到時回來填，證據鏈才算閉合。",
+                "en": "Schedule the date before the course ends: four weeks later, designing one new unit independently is the evidence of transfer; return then to complete it, and only then does the evidence chain close."
+              }
+            },
+            {
+              "id": "indicator",
+              "label": {
+                "zh": "指標與分母",
+                "en": "Indicators and denominator"
+              },
+              "original": {
+                "zh": "「四週後效果良好」，沒有指標也沒有分母。",
+                "en": "“Four-week results good,” with no indicator and no denominator."
+              },
+              "hint": {
+                "zh": "先寫明指標、分母與要保存的作品類型，以相同指標檢查作品。「我已排定追蹤」是事實，「學生將長期進步」是預測，兩者不能混寫。",
+                "en": "State the indicators, denominator, and work samples to keep in advance, and check work with the same indicators. “I have scheduled follow-up” is a fact; “students will improve long-term” is a prediction; the two must not be mixed."
+              }
+            },
+            {
+              "id": "status",
+              "label": {
+                "zh": "狀態標示",
+                "en": "State labels"
+              },
+              "original": {
+                "zh": "「已完成跨單元遷移」，但新單元下個月才教。",
+                "en": "“Cross-unit transfer completed,” but the new unit is taught next month."
+              },
+              "hint": {
+                "zh": "誠實標示三種狀態：遷移計畫已完成，課堂執行待進行，四週追蹤已排定日期與指標、待回填。把待完成寫成已完成，是整門課最後、也最容易犯的證據錯誤。",
+                "en": "Label the three states honestly: transfer plan completed, classroom execution pending, four-week follow-up scheduled with date and indicators, to be completed later. Writing pending as done is the course's last and easiest evidence error."
+              }
             }
           ]
         },
