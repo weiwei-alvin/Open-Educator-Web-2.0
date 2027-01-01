@@ -27,7 +27,12 @@ test("SOP v2.0 (supersedes FIX-13 block cap): every M3-M7 section carries the te
       // compare) replaces the FIX-13 seven-block cap: sections now run
       // 9-22 blocks, each with at least one compare contrast.
       assert.ok(step.blocks.length >= 8, `${unit.id} ${step.id} has ${step.blocks.length} blocks`);
-      assert.ok(step.blocks.some((block) => block.type === "compare"), `${step.id} compare`);
+      // Contrast may be presented as a compare table or, in M3, as a
+      // version-switch / subject-switch card carrying the same rows.
+      assert.ok(
+        step.blocks.some((block) => ["compare", "version-task", "subject-case"].includes(block.type)),
+        `${step.id} compare`,
+      );
       // Section goal, one check question, one practical reflection.
       assert.equal(ids.filter((id) => id.startsWith(`${unit.id}-obj-`)).length, 1, `${step.id} obj`);
       assert.equal(ids.filter((id) => id.startsWith(`${unit.id}-check-`)).length, 1, `${step.id} check`);

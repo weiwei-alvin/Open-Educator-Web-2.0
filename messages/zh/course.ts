@@ -97,6 +97,17 @@ export const course = {
     empty: "尚未留下診斷檔案。先完成第一個模組，這裡就會出現您的起點。",
   },
   extendedReading: "延伸閱讀（想深入再展開）",
+  widgets: {
+    scene: "情境", principle: "原理", demo: "示範拆解", goal: "本節目標", closing: "收束", note: "提醒",
+    knowledgeCard: "知識卡", flipCard: "翻面卡（先回想，再翻面）", flipShow: "翻面看答案", flipHide: "翻回正面",
+    dialogue: "對話", compare: "對照表", fold: "摺疊區塊", stepReveal: "分步展示", timeline: "流程",
+    inlineQuiz: "內嵌互動題", writing: "您的作品",
+    stepOf: "第 {n} 步，共 {m} 步", nextStep: "下一步", showAllSteps: "全部展開", restartSteps: "重新一步步看",
+    annotatedAnswer: "可批註作答卷", annotation: "批註", yourAnnotation: "您的批註（存在這台裝置）",
+    versionTask: "任務版本切換", editableWorksheet: "可修改作業單", originalText: "原文", rewriteHere: "在這裡標記與改寫",
+    dotPlot: "點陣圖", subjectCase: "科目切換案例", peopleOf: "{count}／{total} 人",
+    mediaPending: "影音素材尚未上架，先讀文字說明。",
+  },
   glossary: { example: "教學實例：", confusion: "容易混淆：", later: "之後深化：" },
   analysisReport: {
     title: "原始教案問題分析報告",

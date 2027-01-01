@@ -3,11 +3,15 @@
 import { openAccess } from "@/lib/course/access";
 import { rubricKey, rubricMark, type Progress } from "@/lib/course/progress";
 import { isCheck, type Block, type CaseBlock, type ChoiceBlock, type MethodCardBlock, type GlossaryBlock, type MultiBlock, type ScaleBlock, type SortBlock, type TextBlock } from "@/lib/course/types";
-import type { Messages } from "@/lib/i18n";
 import type { PlayerMessages } from "@/lib/course/player-messages";
 import { Check } from "./Check";
 import { splitExtended } from "@/lib/course/cognitive-load";
 import { AnnotatedPair, ArtifactField, GatedReveal, RichProse } from "./primitives";
+import {
+  AnnotatedAnswerSheet, AudioPlayer, Dialogue, DotPlot, EditableWorksheet, FlipCards, FoldBlock,
+  HotspotImage, InlineQuiz, KnowledgeCard, Prose, RichTextBlock, StepReveal, SubjectCaseCard,
+  Timeline, VersionTaskCard, WidgetShell,
+} from "./teaching";
 import styles from "./BlockView.module.css";
 
 type Props = {
@@ -18,42 +22,54 @@ type Props = {
   /** key is the block id, or block:item for scale and sort answers. */
   onChoose: (key: string, option: string) => void;
   onWrite: (text: string) => void;
+  /** Save writing under an explicit key (annotations, worksheet fields). */
+  onWriteKey?: (key: string, text: string) => void;
   onTry: (option: string) => void;
   onReveal: () => void;
 };
 
 /** Types without a case here are rejected in open units by lib/course/validate.ts. */
-export function BlockView({ locale, block, progress, messages, onChoose, onWrite, onTry, onReveal }: Props) {
+export function BlockView({ locale, block, progress, messages, onChoose, onWrite, onWriteKey, onTry, onReveal }: Props) {
   switch (block.type) {
     case "text": {
       if (isReferenceAnswer(block.id)) {
-        return <ReferenceAnswer block={block} progress={progress} messages={messages.referenceAnswer} />;
+        return <ReferenceAnswer block={block} progress={progress} messages={messages} />;
       }
-      return <TextBody block={block} progress={progress} extendedLabel={messages.extendedReading} />;
+      return <TextBody block={block} progress={progress} messages={messages} />;
     }
     case "case":
       return <Case block={block} />;
     case "choice":
       if (isCheck(block)) {
-        return <Check locale={locale} block={block} progress={progress} messages={messages.tutor} onTry={onTry} onReveal={onReveal} />;
+        return (
+          <InlineQuiz messages={messages.widgets}>
+            <Check locale={locale} block={block} progress={progress} messages={messages.tutor} onTry={onTry} onReveal={onReveal} />
+          </InlineQuiz>
+        );
       }
       return (
+        <InlineQuiz messages={messages.widgets}>
         <Choice
           block={block}
           picked={progress.choices[block.id]}
           messages={messages}
           onChoose={(option) => onChoose(block.id, option)}
         />
+        </InlineQuiz>
       );
     case "compare":
-      return <AnnotatedPair id={block.id} title={block.title} columns={block.columns} rows={block.rows} sampleNote={messages.sampleNote} />;
+      return (
+        <WidgetShell kind="compare" label={messages.widgets.compare}>
+          <AnnotatedPair id={block.id} title={block.title} columns={block.columns} rows={block.rows} sampleNote={messages.sampleNote} />
+        </WidgetShell>
+      );
     case "reflection": {
       // FIX-15: the rubric check lives in the task hint, but the
       // 做到 / 還沒做到 mark itself is pickable and saved to progress.
       const hasRubric = block.hint.includes("規準對照") || block.hint.includes("Rubric check");
       const mark = rubricMark(progress, block.id);
       return (
-        <div className="stack">
+        <WidgetShell kind="writing" label={messages.widgets.writing}>
           <ArtifactField
             id={block.id}
             label={block.prompt}
@@ -83,40 +99,119 @@ export function BlockView({ locale, block, progress, messages, onChoose, onWrite
               ))}
             </fieldset>
           )}
-        </div>
+        </WidgetShell>
       );
     }
     case "scale":
-      return <Scale block={block} progress={progress} onChoose={onChoose} />;
+      return <InlineQuiz messages={messages.widgets}><Scale block={block} progress={progress} onChoose={onChoose} /></InlineQuiz>;
     case "multi":
-      return <Multi block={block} picked={progress.choices[block.id]} onChoose={(value) => onChoose(block.id, value)} />;
+      return <InlineQuiz messages={messages.widgets}><Multi block={block} picked={progress.choices[block.id]} onChoose={(value) => onChoose(block.id, value)} /></InlineQuiz>;
     case "sort":
-      return <Sort block={block} progress={progress} messages={messages} onChoose={onChoose} />;
+      return <InlineQuiz messages={messages.widgets}><Sort block={block} progress={progress} messages={messages} onChoose={onChoose} /></InlineQuiz>;
     case "glossary":
-      return <Glossary block={block} messages={messages.glossary} />;
+      return <Glossary block={block} messages={messages} />;
     case "method-card":
       return (
-        <details className={styles.extended}>
-          <summary>{messages.extendedReading}：{block.name}</summary>
-          <MethodCard block={block} messages={messages.method} />
-        </details>
+        <FoldBlock label={messages.extendedReading} title={block.name}>
+          <MethodCard block={block} messages={messages} />
+        </FoldBlock>
       );
+    case "knowledge-card":
+      return <KnowledgeCard label={messages.widgets.knowledgeCard} title={block.title} body={block.body} points={block.points} />;
+    case "flip-card":
+      return (
+        <FlipCards
+          messages={messages.widgets}
+          title={block.title}
+          cards={block.cards.map((card) => ({
+            id: card.id,
+            front: <Prose body={card.front} />,
+            back: <Prose body={card.back} />,
+            hint: card.hint,
+          }))}
+        />
+      );
+    case "dialogue":
+      return <Dialogue messages={messages.widgets} title={block.title} lines={block.lines} />;
+    case "step-reveal":
+      return <StepReveal messages={messages.widgets} title={block.title} items={block.items} />;
+    case "timeline":
+      return <Timeline messages={messages.widgets} title={block.title} items={block.items} />;
+    case "media":
+      if (block.kind === "audio") return <AudioPlayer messages={messages.widgets} {...block} />;
+      return <HotspotImage messages={messages.widgets} {...block} />;
+    case "annotated-answer":
+      return (
+        <AnnotatedAnswerSheet
+          messages={messages.widgets}
+          title={block.title}
+          intro={block.intro}
+          lines={block.lines}
+          note={block.note}
+          annotations={Object.fromEntries(block.lines.map((line) => [line.id, progress.reflections[`${block.id}:${line.id}`] ?? ""]))}
+          onAnnotate={(lineId, text) => onWriteKey?.(`${block.id}:${lineId}`, text)}
+        />
+      );
+    case "version-task":
+      return (
+        <VersionTaskCard
+          messages={messages.widgets}
+          title={block.title}
+          versions={block.versions}
+          note={block.note}
+          picked={progress.choices[block.id]}
+          onPick={(versionId) => onChoose(block.id, versionId)}
+        />
+      );
+    case "editable-worksheet":
+      return (
+        <EditableWorksheet
+          messages={messages.widgets}
+          title={block.title}
+          intro={block.intro}
+          fields={block.fields}
+          note={block.note}
+          values={Object.fromEntries(block.fields.map((field) => [field.id, progress.reflections[`${block.id}:${field.id}`] ?? field.original]))}
+          onEdit={(fieldId, text) => onWriteKey?.(`${block.id}:${fieldId}`, text)}
+        />
+      );
+    case "dot-plot":
+      return <DotPlot messages={messages.widgets} title={block.title} total={block.total} series={block.series} note={block.note} />;
+    case "subject-case":
+      return <SubjectCaseCard messages={messages.widgets} title={block.title} columns={block.columns} subjects={block.subjects} />;
     default:
       return null;
   }
 }
 
-function TextBody({ block, progress, extendedLabel }: { block: TextBlock<string>; progress: Progress; extendedLabel?: string }) {
+function TextBody({ block, progress, messages }: { block: TextBlock<string>; progress: Progress; messages: PlayerMessages }) {
   const reply = block.byChoice?.options[progress.choices[block.byChoice.choice]];
   const { core, extended } = splitExtended(block.body);
+  const extendedFold = extended.length ? (
+    <FoldBlock label={messages.widgets.fold} title={messages.extendedReading}>
+      <RichProse body={extended.join("\n\n")} />
+    </FoldBlock>
+  ) : undefined;
+  if (block.variant || block.title || block.image || block.highlight) {
+    const label = block.variant ? messages.widgets[block.variant] : messages.widgets.note;
+    return (
+      <RichTextBlock
+        label={label}
+        title={block.title}
+        body={core.join("\n\n")}
+        image={block.image}
+        highlight={block.highlight}
+        reply={reply}
+      >
+        {extendedFold}
+      </RichTextBlock>
+    );
+  }
   if (!extended.length) return <RichProse body={block.body} reply={reply} />;
   return (
     <div className="stack">
       <RichProse body={core.join("\n\n")} reply={reply} />
-      <details className={styles.extended}>
-        <summary>{extendedLabel}</summary>
-        <RichProse body={extended.join("\n\n")} />
-      </details>
+      {extendedFold}
     </div>
   );
 }
@@ -142,12 +237,13 @@ export function canOpenReferenceAnswer(id: string, progress: Progress, open: boo
 function ReferenceAnswer({
   block,
   progress,
-  messages: m,
+  messages,
 }: {
   block: TextBlock<string>;
   progress: Progress;
-  messages: Messages["course"]["referenceAnswer"];
+  messages: PlayerMessages;
 }) {
+  const m = messages.referenceAnswer;
   return (
     <GatedReveal
       id={block.id}
@@ -156,7 +252,7 @@ function ReferenceAnswer({
       showText={m.show}
       hideText={m.hide}
     >
-      <TextBody block={block} progress={progress} />
+      <TextBody block={block} progress={progress} messages={messages} />
     </GatedReveal>
   );
 }
@@ -219,7 +315,8 @@ function Choice({ block, picked, messages, onChoose }: ChoiceProps) {
   );
 }
 
-function MethodCard({ block, messages: m }: { block: MethodCardBlock<string>; messages: Messages["course"]["method"] }) {
+function MethodCard({ block, messages }: { block: MethodCardBlock<string>; messages: PlayerMessages }) {
+  const m = messages.method;
   const list = (items: string[]) => (
     <ul className={styles.list}>
       {items.map((item) => (
@@ -230,17 +327,15 @@ function MethodCard({ block, messages: m }: { block: MethodCardBlock<string>; me
   return (
     <section className={`stack prose ${styles.method}`} aria-labelledby={`title-${block.id}`}>
       <h3 id={`title-${block.id}`}>{block.name}</h3>
-      <ol className={styles.list}>
-        {block.how.map((item) => (
-          <li key={item}>{item}</li>
-        ))}
-      </ol>
+      <StepReveal
+        messages={messages.widgets}
+        title={block.name}
+        items={block.how.map((item, index) => ({ id: `${block.id}-how-${index}`, body: item }))}
+      />
       <h4>{m.why}</h4>
       <p>{block.why}</p>
-      <h4>{m.when}</h4>
-      {list(block.when)}
-      <h4>{m.notWhen}</h4>
-      {list(block.notWhen)}
+      <FoldBlock label={messages.widgets.fold} title={m.when}>{list(block.when)}</FoldBlock>
+      <FoldBlock label={messages.widgets.fold} title={m.notWhen}>{list(block.notWhen)}</FoldBlock>
       <h4>{m.sources}</h4>
       <ul className={styles.list}>
         {block.sources.map(({ citation, supports, url }) => (
@@ -355,27 +450,31 @@ function Sort({ block, progress, messages, onChoose }: { block: SortBlock<string
   );
 }
 
-function Glossary({ block, messages: m }: { block: GlossaryBlock<string>; messages: Messages["course"]["glossary"] }) {
+function Glossary({ block, messages }: { block: GlossaryBlock<string>; messages: PlayerMessages }) {
+  const m = messages.glossary;
   return (
-    <section className="stack" aria-labelledby={`title-${block.id}`}>
-      <h3 id={`title-${block.id}`} className={styles.prompt}>{block.title}</h3>
+    <div className="stack">
       {block.note && <p className="muted small">{block.note}</p>}
-      <div className={styles.glossary}>
-        {block.terms.map((term) => (
-          <details key={term.id} className={styles.term}>
-            <summary>
-              <span lang="en">{term.term}</span>
-              <span>{term.name}</span>
-            </summary>
+      <FlipCards
+        messages={messages.widgets}
+        title={block.title}
+        cards={block.terms.map((term) => ({
+          id: term.id,
+          front: (
+            <p>
+              <span lang="en">{term.term}</span> {term.name}
+            </p>
+          ),
+          back: (
             <div className="stack prose">
               <p>{term.plain}</p>
               {term.example && <p><strong>{m.example}</strong>{term.example}</p>}
               {term.confusion && <p><strong>{m.confusion}</strong>{term.confusion}</p>}
               {term.later && <p className="muted small"><strong>{m.later}</strong>{term.later}</p>}
             </div>
-          </details>
-        ))}
-      </div>
-    </section>
+          ),
+        }))}
+      />
+    </div>
   );
 }

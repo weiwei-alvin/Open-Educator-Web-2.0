@@ -48,6 +48,33 @@ lint 規則本身有測試證明會攔：`tests/content-lint.test.ts`。
 公開頁面）。既有區塊型別也走同一批原語渲染（`BlockView.tsx` 的 text、
 reflection、compare 與參考解析），所以新節和舊節行為一致。
 
+## 教學元件庫（teaching widgets）
+
+課程頁元件在 `components/course/teaching.tsx`，內容以區塊型別佈置，
+不改教學內容本意、id 不變（作答靠 id 對回去）：
+
+| 元件 | 區塊型別／呈現 | 用法 |
+|---|---|---|
+| 圖文區塊 | `text`＋`variant`（scene/principle/demo/goal/closing/note）＋可選 `title`/`image`/`highlight` | 情境、目標、收束 |
+| 知識卡片 | `knowledge-card` | 一卡一個重點 |
+| 翻面卡 | `flip-card`；`glossary` 也以翻面卡呈現 | 先回想再翻面 |
+| 對話框 | `dialogue` | 角色氣泡 |
+| 對照表 | `compare` | 雙欄對照 |
+| 摺疊區塊 | 長文延伸閱讀、`method-card`、參考解析 | 先判斷再展開 |
+| 分步展示 | `step-reveal`；`method-card` 的 how 也分步 | 一次一個動作 |
+| 時間軸／流程 | `timeline` | 階段、順序、週次 |
+| 內嵌互動題 | `choice`/`sort`/`multi`/`scale` | 段落中作答回饋 |
+| 可批註作答卷 | `annotated-answer` | 逐行批註＋老師自寫批註（存本機） |
+| 可切換版本任務卡 | `version-task` | 同一任務多版本切換比較 |
+| 可修改作業單 | `editable-worksheet` | 原文可見、欄位可標記改寫（存本機） |
+| 點陣圖 | `dot-plot` | 一人一點；比例非人數者不得畫成人數 |
+| 科目切換案例卡 | `subject-case` | 同一把尺換科目 |
+| 音訊／熱點圖（預留） | `media` kind `audio`/`hotspot` | 無素材時只顯示文字說明，不假裝播放器；影片不做 |
+
+M3 已依此佈置（3.1：批註作答卷、28 人點陣圖、科目切換、版本切換、
+作業單改寫；手機首屏只放標題／目標／開場提問／小宇作答）。
+其他節用通用元件逐節佈置中。
+
 中文稱呼老師一律用「您」。
 
 ## MDX 管線評估（結論：不採用）

@@ -97,6 +97,17 @@ export const course: Translation<typeof source> = {
     empty: "No diagnostic file yet. Finish the first module and your starting point will appear here.",
   },
   extendedReading: "Extended reading (open when you want more)",
+  widgets: {
+    scene: "Scene", principle: "Principle", demo: "Worked example", goal: "Section goal", closing: "Wrap-up", note: "Note",
+    knowledgeCard: "Knowledge card", flipCard: "Flip cards (recall first, then flip)", flipShow: "Flip to see the answer", flipHide: "Flip back",
+    dialogue: "Dialogue", compare: "Comparison", fold: "Folded section", stepReveal: "Step by step", timeline: "Process",
+    inlineQuiz: "Inline question", writing: "Your work",
+    stepOf: "Step {n} of {m}", nextStep: "Next step", showAllSteps: "Show all steps", restartSteps: "Walk through again",
+    annotatedAnswer: "Annotated answer sheet", annotation: "Annotation", yourAnnotation: "Your annotation (kept on this device)",
+    versionTask: "Task versions", editableWorksheet: "Editable worksheet", originalText: "Original", rewriteHere: "Mark up and rewrite here",
+    dotPlot: "Dot plot", subjectCase: "Subject cases", peopleOf: "{count} of {total} people",
+    mediaPending: "Media is not published yet; read the text for now.",
+  },
   glossary: { example: "Example: ", confusion: "Easy to confuse: ", later: "Deepened later: " },
   analysisReport: {
     title: "Problem analysis of your original lesson plan",

@@ -186,6 +186,29 @@ function referenceErrors(course: Course, registry?: ValidationRegistry): string[
             }
           }
         }
+        {
+          const items: { id: string }[] | undefined =
+            block.type === "flip-card" ? block.cards
+            : block.type === "dialogue" || block.type === "annotated-answer" ? block.lines
+            : block.type === "step-reveal" || block.type === "timeline" ? block.items
+            : block.type === "media" ? (block.points ?? [])
+            : block.type === "version-task" ? block.versions
+            : block.type === "editable-worksheet" ? block.fields
+            : block.type === "dot-plot" ? block.series
+            : block.type === "subject-case" ? block.subjects
+            : undefined;
+          if (items) {
+            const ids = items.map((item) => item.id);
+            ids.forEach((id, i) => {
+              if (ids.indexOf(id) !== i) errors.push(`${here}: duplicate id "${id}"`);
+            });
+          }
+        }
+        if (block.type === "dot-plot") {
+          for (const item of block.series) {
+            if (item.count > block.total) errors.push(`${here}.series.${item.id}.count: ${item.count} exceeds total ${block.total}`);
+          }
+        }
         if (block.type === "glossary") {
           const ids = block.terms.map((term) => term.id);
           ids.forEach((id, o) => {

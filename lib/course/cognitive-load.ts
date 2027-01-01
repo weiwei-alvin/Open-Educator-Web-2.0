@@ -43,6 +43,17 @@ const ACTIVITY_MINUTES: Record<string, number> = {
   sort: 2.5,
   scale: 4,
   case: 1,
+  "knowledge-card": 0.5,
+  "flip-card": 1.5,
+  dialogue: 1,
+  "step-reveal": 1.5,
+  timeline: 1,
+  media: 1,
+  "annotated-answer": 2,
+  "version-task": 1.5,
+  "editable-worksheet": 2.5,
+  "dot-plot": 1,
+  "subject-case": 1.5,
 };
 
 function zhChars(value: unknown): number {

@@ -30,50 +30,10 @@
      "id": "m3-obj-3-1",
      "type": "text",
      "body": {
-      "zh": "本節目標：您能說明記憶、理解與遷移如何互相支撐，並為三者各設計一種證據。\n\n本模組貫穿案例的數字（選擇題 24/28、自由寫作 9/28 位嘗試使用超過一次、嘗試使用的 32% 用對）為示範彙總資料，不是真實班級紀錄。\n\n本節約25分鐘（規劃值）：教學與拆解示範約占四成，引導練習與個人實作約占六成。",
+      "zh": "本節目標：您能說明記憶、理解與遷移如何互相支撐，並為三者各設計一種證據。",
       "en": "Section goal: You can explain how memory, understanding, and transfer support one another and design one form of evidence for each.\n\nThe figures in this module's running case (24/28 on multiple choice, 9 of 28 trying the form more than once in free writing, 32% of attempts correct) are illustrative aggregate data, not records of a real class.\n\nAbout 25 minutes (planned value): instruction and worked demonstration take about forty percent; guided practice and individual work take about sixty percent."
-     }
-    },
-    {
-     "id": "m3-s31-case",
-     "type": "case",
-     "body": [
-      {
-       "zh": "先走進這間教室：明明考很高，為什麼一寫就空白？上完一週的現在完成式之後，班上剛考完單元小考，老師也收了一篇沒有句型提示的週末短文。結果讓人很挫敗：選擇題多數學生都能選出正確的動詞變化與 already／since；但寫滿八句話的自由短文裡，只有不到三分之一的人主動用了兩次以上現在完成式；在所有實際嘗試使用該結構的句子中，大約每三次只有一次用對。",
-       "en": "Step into this classroom: the test scores are high, so why does writing go blank? After a week on the present perfect, the class has just finished a unit quiz, and the teacher has also collected a weekend composition with no sentence-pattern prompts. The result is frustrating: on multiple choice, most students can choose the correct verb form and already/since; but in eight-sentence free compositions, fewer than a third voluntarily use the present perfect more than once; and among all sentences that actually attempt the structure, only about one in three is correct."
-      },
-      {
-       "zh": "打開作答卷，兩個孩子的畫面特別讓人印象深刻。小宇選擇題拿滿分：看到題幹出現 since 2022，一秒選出 has lived。但翻開他的週末短文，第一句寫著 “Yesterday I have visited my grandma in Tainan.”，後面七句全部安全地用過去式寫完，連一次經驗也沒提。小晴筆記抄得最整齊，下課問她規則，她倒背如流：「have 或 has 加過去分詞，表示經驗、持續或剛完成。」但當同學問她 “Have you ever tried stinky tofu?”，她笑著回：“Yes, I eat it last week with my dad.”",
-       "en": "Two students stand out in the papers. Xiaoyu scored full marks on multiple choice: seeing since 2022 in the stem, he chose has lived in a second. But his weekend composition opens with “Yesterday I have visited my grandma in Tainan,” and the remaining seven sentences are all safely in the past tense, with no experience mentioned at all. Xiaoqing has the neatest notes and recites the rule flawlessly after class: “have or has plus the past participle, for experience, continuation, or just-completed actions.” Yet when a classmate asks, “Have you ever tried stinky tofu?” she smiles and replies, “Yes, I eat it last week with my dad.”"
-      }
-     ],
-     "figures": [
-      {
-       "value": "24/28",
-       "label": {
-        "zh": "單元選擇題答對",
-        "en": "Correct on the unit multiple-choice quiz"
-       }
-      },
-      {
-       "value": "9/28",
-       "label": {
-        "zh": "自由寫作嘗試使用超過一次",
-        "en": "Tried the form more than once in free writing"
-       }
-      },
-      {
-       "value": "32%",
-       "label": {
-        "zh": "嘗試使用的用對比例",
-        "en": "Share of attempts used correctly"
-       }
-      }
-     ],
-     "dataNote": {
-      "zh": "貫穿案例乙・示範彙總資料，非真實班級紀錄；與 M0 陳老師班案例甲不同班、數字不可混算。選擇題 24/28 答對、自由寫作 9/28 位嘗試使用超過一次、嘗試使用的 32% 用對。",
-      "en": "Running Case B, illustrative aggregate data, not a real class record; a different class from Case A (Teacher Chen) in M0, and the figures must not be combined. 24/28 correct on multiple choice, 9 of 28 trying the form more than once in free writing, 32% of attempts correct."
-     }
+     },
+     "variant": "goal"
     },
     {
      "id": "m3-s31-warmup",
@@ -130,6 +90,106 @@
      ]
     },
     {
+     "id": "m3-s31-case",
+     "type": "annotated-answer",
+     "title": {
+      "zh": "小宇與小晴的作答卷",
+      "en": "Xiaoyu’s and Xiaoqing’s answer sheets"
+     },
+     "intro": {
+      "zh": "先看作答，再逐行展開批註；您也可以在每行下方寫下自己的批註。",
+      "en": "Read the work first, then open the annotation line by line; you can also write your own note under each line."
+     },
+     "lines": [
+      {
+       "id": "xiaoyu-quiz",
+       "label": {
+        "zh": "小宇・選擇題",
+        "en": "Xiaoyu · multiple choice"
+       },
+       "text": {
+        "zh": "選擇題拿滿分：看到題幹出現 since 2022，一秒選出 has lived。",
+        "en": "Full marks on multiple choice: seeing since 2022 in the stem, he chose has lived in a second."
+       },
+       "annotation": {
+        "zh": "題幹給了關鍵字，提示留得很多：這證明他會找線索選形式，還不能證明他會自己決定用哪個時態。",
+        "en": "The stem gives the keyword — heavy prompting. This shows he can find clues and pick a form, not yet that he can decide the tense himself."
+       }
+      },
+      {
+       "id": "xiaoyu-writing",
+       "label": {
+        "zh": "小宇・週末短文",
+        "en": "Xiaoyu · weekend composition"
+       },
+       "text": {
+        "zh": "第一句寫著 “Yesterday I have visited my grandma in Tainan.”，後面七句全部安全地用過去式寫完，連一次經驗也沒提。",
+        "en": "His composition opens with “Yesterday I have visited my grandma in Tainan,” and the remaining seven sentences are all safely in the past tense, with no experience mentioned at all."
+       },
+       "annotation": {
+        "zh": "沒有提示時，yesterday 和現在完成式撞在一起，之後整篇躲回過去式：選擇題的滿分沒有跟著他走進自由寫作。",
+        "en": "Without prompts, yesterday collides with the present perfect, and the rest retreats into the past tense: the quiz full marks did not follow him into free writing."
+       }
+      },
+      {
+       "id": "xiaoqing-rule",
+       "label": {
+        "zh": "小晴・背規則",
+        "en": "Xiaoqing · reciting the rule"
+       },
+       "text": {
+        "zh": "筆記抄得最整齊，下課問她規則，她倒背如流：「have 或 has 加過去分詞，表示經驗、持續或剛完成。」",
+        "en": "She has the neatest notes and recites the rule flawlessly: “have or has plus the past participle, for experience, continuation, or just-completed actions.”"
+       },
+       "annotation": {
+        "zh": "規則背得出來是記憶證據；能不能在對話裡自己選用，是另一種證據。",
+        "en": "Reciting the rule is recall evidence; choosing the form herself in conversation is a different kind of evidence."
+       }
+      },
+      {
+       "id": "xiaoqing-reply",
+       "label": {
+        "zh": "小晴・回答同學",
+        "en": "Xiaoqing · answering a classmate"
+       },
+       "text": {
+        "zh": "同學問她 “Have you ever tried stinky tofu?”，她笑著回：“Yes, I eat it last week with my dad.”",
+        "en": "A classmate asks, “Have you ever tried stinky tofu?” She smiles and replies, “Yes, I eat it last week with my dad.”"
+       },
+       "annotation": {
+        "zh": "經驗問題需要先接住「至今的經驗」，再切回過去式說那一次；她直接跳到 last week，時間視角沒有切換。",
+        "en": "An experience question asks her to hold “experience up to now” first, then switch to the past for that one time; she jumps straight to last week without switching viewpoint."
+       }
+      }
+     ],
+     "note": {
+      "zh": "貫穿案例乙・示範彙總資料，非真實班級紀錄；與 M0 陳老師班案例甲不同班、數字不可混算。選擇題 24/28 答對、自由寫作 9/28 位嘗試使用超過一次、嘗試使用的 32% 用對。",
+      "en": "Running Case B, illustrative aggregate data, not a real class record; a different class from Case A (Teacher Chen) in M0, and the figures must not be combined. 24/28 correct on multiple choice, 9 of 28 trying the form more than once in free writing, 32% of attempts correct."
+     }
+    },
+    {
+     "id": "m3-s31-data-note",
+     "type": "text",
+     "variant": "note",
+     "body": {
+      "zh": "本模組貫穿案例的數字（選擇題 24/28、自由寫作 9/28 位嘗試使用超過一次、嘗試使用的 32% 用對）為示範彙總資料，不是真實班級紀錄。\n\n本節約25分鐘（規劃值）：教學與拆解示範約占四成，引導練習與個人實作約占六成。",
+      "en": "The running-case figures"
+     }
+    },
+    {
+     "id": "m3-s31-scene",
+     "type": "text",
+     "variant": "scene",
+     "title": {
+      "zh": "明明考很高，為什麼一寫就空白？",
+      "en": "High test scores — so why does writing go blank?"
+     },
+     "body": {
+      "zh": "先走進這間教室：明明考很高，為什麼一寫就空白？上完一週的現在完成式之後，班上剛考完單元小考，老師也收了一篇沒有句型提示的週末短文。結果讓人很挫敗：選擇題多數學生都能選出正確的動詞變化與 already／since；但寫滿八句話的自由短文裡，只有不到三分之一的人主動用了兩次以上現在完成式；在所有實際嘗試使用該結構的句子中，大約每三次只有一次用對。",
+      "en": "Step into this classroom: the test scores are high, so why does writing go blank? After a week on the present perfect, the class has just finished a unit quiz, and the teacher has also collected a weekend composition with no sentence-pattern prompts. The result is frustrating: on multiple choice, most students can choose the correct verb form and already/since; but in eight-sentence free compositions, fewer than a third voluntarily use the present perfect more than once; and among all sentences that actually attempt the structure, only about one in three is correct."
+     }
+    },
+    {
      "id": "m3-s31-warmup-reply",
      "type": "text",
      "byChoice": {
@@ -152,19 +212,67 @@
         "en": "Excellent — that is exactly the tool this section gives you. No guessing by feel: shortly we will bring out three measuring rules and check which layer each item actually measures."
        }
       }
+     },
+     "variant": "note"
+    },
+    {
+     "id": "m3-s31-dot-plot",
+     "type": "dot-plot",
+     "title": {
+      "zh": "28 人點陣圖：同一個班，兩種證據",
+      "en": "28-person dot plot: one class, two kinds of evidence"
+     },
+     "total": 28,
+     "series": [
+      {
+       "id": "quiz",
+       "label": {
+        "zh": "選擇題答對",
+        "en": "Correct on multiple choice"
+       },
+       "count": 24,
+       "note": {
+        "zh": "24/28 位在單元選擇題答對。",
+        "en": "24 of 28 students answered the unit multiple-choice quiz correctly."
+       }
+      },
+      {
+       "id": "writing",
+       "label": {
+        "zh": "自由寫作嘗試使用超過一次",
+        "en": "Tried the form more than once in free writing"
+       },
+       "count": 9,
+       "note": {
+        "zh": "只有 9/28 位在自由寫作嘗試使用超過一次。嘗試使用的句子中，32% 用對——32% 是嘗試次數的比例，不是學生比例，所以不畫成人數點。",
+        "en": "Only 9 of 28 tried the form more than once in free writing. Of the attempts made, 32% were correct — 32% is a share of attempts, not of students, so it is not plotted as people."
+       }
+      }
+     ],
+     "note": {
+      "zh": "貫穿案例乙・示範彙總資料，非真實班級紀錄；與 M0 陳老師班案例甲不同班、數字不可混算。選擇題 24/28 答對、自由寫作 9/28 位嘗試使用超過一次、嘗試使用的 32% 用對。",
+      "en": "Running Case B, illustrative aggregate data, not a real class record; a different class from Case A (Teacher Chen) in M0, and the figures must not be combined. 24/28 correct on multiple choice, 9 of 28 trying the form more than once in free writing, 32% of attempts correct."
      }
     },
     {
+     "id": "m3-pkg-3-1-task",
+     "type": "knowledge-card",
+     "title": {
+      "zh": "講透概念：分清記憶、理解、遷移的「三把尺」",
+      "en": "The concept in full: three measuring rules for recall, understanding, and transfer"
+     },
      "body": {
       "zh": "講透概念：分清記憶、理解、遷移的「三把尺」\n\n先打破一個常見誤解：記憶不是壞事。談到「從記憶走向理解與遷移」，很多老師會以為自己在被責備：「是不是以後不要再背規則、不要再出選擇題了？」並不是。如果一個孩子連 have 加過去分詞的基本結構、不規則動詞變化都要邊寫邊查字典，他的大腦工作記憶馬上就被塞滿，根本沒有餘力去想「我這句話是在講經驗，還是在講過去發生的某一件事？」換句話說，記憶是地基，理解是樑柱，遷移才是真的能搬進去住的房子。真正的問題從來不是「我們教了記憶」，而是我們常常把地基當成了整棟房子——只考了記憶，卻在心裡默認「選擇題考到 24/28，代表學生已經住進房子裡了」。等到有一天換成寫作或對話，才發現房子根本沒蓋起來。",
       "en": "The concept in full: three measuring rules for recall, understanding, and transfer\n\nFirst, a common misunderstanding: memory is not the enemy. Hearing “from recall toward understanding and transfer,” many teachers feel scolded: “Should we stop memorizing rules and giving multiple choice?” Not at all. If a child must look up the basic have-plus-participle structure and irregular verb forms while writing, working memory fills up at once, leaving no capacity to think, “Am I talking about experience, or about one past event?” In other words, recall is the foundation, understanding the beams, and transfer the house you can actually move into. The real problem is never that we taught recall; it is that we often mistake the foundation for the whole house — testing only recall while quietly assuming that 24/28 on multiple choice means students already live in the house. When writing or dialogue arrives, we discover the house was never built."
-     },
-     "id": "m3-pkg-3-1-task",
-     "type": "text"
+     }
     },
     {
      "id": "m3-s31-core-2",
-     "type": "text",
+     "type": "knowledge-card",
+     "title": {
+      "en": "3.1 Memory, understanding, and transfer",
+      "zh": "3.1 記憶、理解與遷移"
+     },
      "body": {
       "zh": "那怎麼分？別看「題型」，要看這「三把尺」。很多人以為選擇題等於記憶、簡答題等於理解、寫作文或做專題等於遷移。其實這個判斷很容易被騙——如果作文題目寫著「請照課本範例，寫出三句 I have been to…」，就算形式是作文，學生依然只是在填空；反過來說，如果一題選擇題給了全新的對話脈絡、兩個文法都對的選項，要學生判斷哪一句才符合當下語氣，它測的反而可能是理解甚至遷移。真正可靠的方法，是拿三把尺去量這道任務：一、提示留多少？題目有沒有先幫學生把公式、句型框、關鍵字、該用哪個章節的方法標出來？二、情境有多陌生？這題是跟課本幾乎長得一樣的舊臉孔，還是學生沒背過、條件稍有改變的新問題？三、誰在做選擇？決定「現在要用這個方法，還是換另一個方法」的人，是出題的老師，還是學生自己？",
       "en": "So how do we tell them apart? Do not look at item format; use the three measuring rules. Many assume multiple choice means recall, short answer means understanding, and essays or projects mean transfer. That judgment is easily fooled: if an essay prompt says “following the textbook example, write three sentences beginning I have been to…,” the form is an essay but students are still filling blanks; conversely, a multiple-choice item with a brand-new dialogue context and two grammatical options, asking which fits the tone, may measure understanding or even transfer. The reliable method is to measure the task with three rules. One: how much prompting remains? Has the item already marked out the formula, sentence frame, keywords, or chapter method? Two: how unfamiliar is the situation — a near-copy of the textbook, or a new problem students have not memorized, with conditions slightly changed? Three: who makes the choice — the teacher who wrote the item, or the student, deciding whether to use this method or another?"
@@ -272,7 +380,11 @@
     },
     {
      "id": "m3-s31-core-3",
-     "type": "text",
+     "type": "knowledge-card",
+     "title": {
+      "en": "3.1 Memory, understanding, and transfer",
+      "zh": "3.1 記憶、理解與遷移"
+     },
      "body": {
       "zh": "不只英文：這三把尺在每個科目都成立。不管您教哪一科，只要學生出現「考卷會寫、生活或素養題不會」，幾乎都是同樣的落差。英文課背出 have 加過去分詞、看到 since 選出完成式，是記憶；說明為什麼問完經驗後追問時間要切回過去式，是理解；沒有指定時態，在陌生訪談中自己切換兩種時態，是遷移。數學課背出三角形面積公式並算出標好底和高的題目，是記憶；解釋為什麼兩塊不同的三角形面積相等、指出拿斜邊當高錯在哪，是理解；面對沒有輔助線、沒有提示章節的複合空間規劃題，自己決定拆解方式，是遷移。歷史課記住條約年份與條款，是記憶；解釋兩份同時期報紙為何有相反評論，是理解；面對課本沒出現過的新史料，獨立辨別作者意圖並提出有證據的判斷，是遷移。",
       "en": "Not only English: the three rules hold in every subject. Whatever you teach, “can do it on the test, cannot do it in life or literacy items” is almost always the same gap. In English, reciting have plus participle and choosing the perfect when seeing since is recall; explaining why a follow-up about time switches back to the past tense is understanding; switching tenses independently in an unfamiliar interview with no tense specified is transfer. In mathematics, reciting the triangle area formula and computing a labeled problem is recall; explaining why two different triangles have equal area and where using the hypotenuse as height goes wrong is understanding; facing a composite space-planning problem with no auxiliary lines and no chapter hint, and deciding how to decompose it, is transfer. In history, remembering a treaty’s year and clauses is recall; explaining why two contemporary newspapers comment oppositely is understanding; facing a source absent from the textbook, independently discerning authorial intent and making an evidenced judgment, is transfer."
@@ -280,7 +392,7 @@
     },
     {
      "id": "m3-s31-cross-subject",
-     "type": "compare",
+     "type": "subject-case",
      "title": {
       "zh": "跨科對照：同一把尺，三個科目",
       "en": "Across subjects: one ruler, three subjects"
@@ -295,64 +407,55 @@
        "en": "Transfer evidence"
       }
      ],
-     "rows": [
+     "subjects": [
       {
+       "id": "subject-1",
        "label": {
         "zh": "英文",
         "en": "English"
        },
        "cells": [
         {
-         "text": {
-          "zh": "背出 have 加過去分詞；說明問完經驗後追問時間為何切回過去式。",
-          "en": "Recite have plus participle; explain why a time follow-up after an experience question switches to the past tense."
-         }
+         "zh": "背出 have 加過去分詞；說明問完經驗後追問時間為何切回過去式。",
+         "en": "Recite have plus participle; explain why a time follow-up after an experience question switches to the past tense."
         },
         {
-         "text": {
-          "zh": "沒有指定時態，在陌生社團訪談中自己切換完成式與過去式並自然追問。",
-          "en": "With no tense specified, switch between perfect and past in an unfamiliar club interview and follow up naturally."
-         }
+         "zh": "沒有指定時態，在陌生社團訪談中自己切換完成式與過去式並自然追問。",
+         "en": "With no tense specified, switch between perfect and past in an unfamiliar club interview and follow up naturally."
         }
        ]
       },
       {
+       "id": "subject-2",
        "label": {
         "zh": "數學",
         "en": "Mathematics"
        },
        "cells": [
         {
-         "text": {
-          "zh": "背出面積公式算標好底高的題目；解釋兩三角形面積為何相等。",
-          "en": "Recite the area formula for a labeled problem; explain why two triangles have equal area."
-         }
+         "zh": "背出面積公式算標好底高的題目；解釋兩三角形面積為何相等。",
+         "en": "Recite the area formula for a labeled problem; explain why two triangles have equal area."
         },
         {
-         "text": {
-          "zh": "面對未畫輔助線、未提示章節的複合空間題，自己決定拆解與求面積方式。",
-          "en": "Facing a composite space problem with no auxiliary lines or chapter hint, decide the decomposition and area method independently."
-         }
+         "zh": "面對未畫輔助線、未提示章節的複合空間題，自己決定拆解與求面積方式。",
+         "en": "Facing a composite space problem with no auxiliary lines or chapter hint, decide the decomposition and area method independently."
         }
        ]
       },
       {
+       "id": "subject-3",
        "label": {
         "zh": "歷史",
         "en": "History"
        },
        "cells": [
         {
-         "text": {
-          "zh": "記住條約年份與條款；解釋兩份報紙評論為何相反。",
-          "en": "Remember treaty years and clauses; explain why two newspapers comment oppositely."
-         }
+         "zh": "記住條約年份與條款；解釋兩份報紙評論為何相反。",
+         "en": "Remember treaty years and clauses; explain why two newspapers comment oppositely."
         },
         {
-         "text": {
-          "zh": "面對課本外的新史料，獨立辨別作者意圖、查驗說法並提出有證據的判斷。",
-          "en": "Facing a new source outside the textbook, independently discern intent, verify claims, and make an evidenced judgment."
-         }
+         "zh": "面對課本外的新史料，獨立辨別作者意圖、查驗說法並提出有證據的判斷。",
+         "en": "Facing a new source outside the textbook, independently discern intent, verify claims, and make an evidenced judgment."
         }
        ]
       }
@@ -508,110 +611,109 @@
     },
     {
      "id": "m3-pkg-3-1-demo",
-     "type": "text",
-     "body": {
-      "zh": "專家帶著想：把一份「假遷移」作業一步步改到位\n\n現在先別急著寫您自己的教案，跟我一起看一位老師原本設計的課堂作業——老實說，這份作業看起來非常活潑、學生也玩得很開心。原始作業（課本口語活動改編）：「兩人一組，請用現在完成式，模仿課本對話，把人名和城市換成自己去過的地方，完成四句問答並上台念出來：A: Have you ever been to ______? B: Yes, I have. I have been to ______. A: When did you go there? …」\n\n第一步：我看到哪三個起疑的線索？如果直接拿這份作業當作「學生已經會遷移」的證據，用去提示三問一量，心裡立刻響起三個警鈴。警鈴一，提示留太多：題幹直接寫了「請用現在完成式」，底下還把完整句首印出來，學生照空格填城市名稱就好。警鈴二，情境太熟悉：從台北換成高雄、從小明換成小華，看起來像真實生活，句子骨架跟課本一模一樣。警鈴三，決定權在老師：連什麼時候問 When did you go there? 都排好順序印在紙上，學生沒練到聽到回答後自己決定要不要切回過去式追問。\n\n第二步：一步步改成三層證據。記憶版保留當暖身：寫出 be、go、eat、see 的過去分詞，並完成五題標示 since／for 的動詞變化填空——提示多、熟面孔、老師決定，是合格的記憶證據，但不可拿去宣稱會遷移。理解版：給一段日記，裡面有兩處時態用錯，請圈出來，用一句白話寫出混淆了什麼時間線索，並幫忙改對——拿掉句框、局部新情境、學生要辨錯說明，是合格的理解證據。遷移版是黃金平衡：班上要選出一位「暑假旅遊分享王」，請在不帶講稿的情況下隨機訪問一位不熟的同學，從「這輩子的特別經驗」和「那一次發生的細節」兩件事下手，問出至少三個全班會好奇的問題，再寫兩句推薦介紹——拿掉文法名稱與句型框、陌生互動、學生自己選時態與追問，是合格的遷移證據。\n\n改過頭的反例也要看清楚：「寫一篇一百五十字短文介紹最難忘的一次旅行。」提示拿掉了，但任務目的根本不需要談至今的經驗，學生整篇合法地用過去式寫完，零錯誤、卻也零證據證明會用現在完成式。遷移版與改過頭反例之間那條細線在於：壞的提示是給形式提示，直接告訴學生用哪個句型；好的設計是拿掉形式提示，但保留語用需求，讓學生非得交代過去至今的經驗與那一次的具體細節，才會自然覺得需要切換兩種時態。",
-      "en": "Thinking with an expert: revising a “fake transfer” assignment step by step\n\nDo not rush to your own lesson plan yet; look with me at a teacher’s original assignment — honestly, it looks lively and students enjoy it. The original (adapted from a textbook speaking activity): “In pairs, using the present perfect, imitate the textbook dialogue, replacing names and cities with places you have been, complete four exchanges and read them aloud: A: Have you ever been to ______? B: Yes, I have. I have been to ______. A: When did you go there? …”\n\nStep one: which three clues raise doubt? If this assignment were taken as proof of transfer, the three prompt-removal questions ring three alarms. Alarm one, too much prompting: the stem says “using the present perfect” and prints the full sentence opening; students only fill in city names. Alarm two, too familiar a situation: Taipei becomes Kaohsiung and Xiaoming becomes Xiaohua, which looks like real life while the sentence skeleton is identical to the textbook. Alarm three, decisions belong to the teacher: even when to ask “When did you go there?” is printed in order, so students never practice deciding, after hearing an answer, whether to switch back to the past tense.\n\nStep two: revise into three layers of evidence. The recall version stays as a warm-up: write the participles of be, go, eat, see and complete five verb-form blanks marked with since/for — heavy prompting, familiar format, teacher-decided: valid recall evidence, but no basis for claiming transfer. The understanding version: a diary passage with two tense errors; circle them, state in plain words which time clue was confused, and correct them — frame removed, partly new situation, students must spot and explain: valid understanding evidence. The transfer version is the golden balance: the class will choose a “summer travel storyteller”; without notes, interview an unfamiliar classmate at random, working from “special experiences in your life so far” and “the details of that one time,” ask at least three questions the class would be curious about, then write two sentences recommending them — grammar names and frames removed, unfamiliar interaction, students choose tense and follow-ups: valid transfer evidence.\n\nThe overdone counterexample matters too: “Write a 150-word composition about your most unforgettable trip.” Prompting is gone, but the task purpose never requires talking about experience up to now; students can legally write the whole piece in the past tense — zero errors, and zero evidence of the present perfect. The fine line between the transfer version and the overdone one: bad prompting gives form prompts, telling students which pattern to use; good design removes form prompts but keeps the pragmatic need, so students must convey both experience up to now and the details of that one time, and naturally feel the need to switch tenses."
-     }
+     "type": "step-reveal",
+     "title": {
+      "zh": "專家帶著想：把一份「假遷移」作業一步步改到位",
+      "en": "Thinking with an expert: revising a “fake transfer” assignment step by step"
+     },
+     "items": [
+      {
+       "id": "m3-pkg-3-1-demo-step-1",
+       "body": {
+        "zh": "現在先別急著寫您自己的教案，跟我一起看一位老師原本設計的課堂作業——老實說，這份作業看起來非常活潑、學生也玩得很開心。原始作業（課本口語活動改編）：「兩人一組，請用現在完成式，模仿課本對話，把人名和城市換成自己去過的地方，完成四句問答並上台念出來：A: Have you ever been to ______? B: Yes, I have. I have been to ______. A: When did you go there? …」",
+        "en": "Do not rush to your own lesson plan yet; look with me at a teacher’s original assignment — honestly, it looks lively and students enjoy it. The original (adapted from a textbook speaking activity): “In pairs, using the present perfect, imitate the textbook dialogue, replacing names and cities with places you have been, complete four exchanges and read them aloud: A: Have you ever been to ______? B: Yes, I have. I have been to ______. A: When did you go there? …”"
+       }
+      },
+      {
+       "id": "m3-pkg-3-1-demo-step-2",
+       "body": {
+        "zh": "第一步：我看到哪三個起疑的線索？如果直接拿這份作業當作「學生已經會遷移」的證據，用去提示三問一量，心裡立刻響起三個警鈴。警鈴一，提示留太多：題幹直接寫了「請用現在完成式」，底下還把完整句首印出來，學生照空格填城市名稱就好。警鈴二，情境太熟悉：從台北換成高雄、從小明換成小華，看起來像真實生活，句子骨架跟課本一模一樣。警鈴三，決定權在老師：連什麼時候問 When did you go there? 都排好順序印在紙上，學生沒練到聽到回答後自己決定要不要切回過去式追問。",
+        "en": "Step one: which three clues raise doubt? If this assignment were taken as proof of transfer, the three prompt-removal questions ring three alarms. Alarm one, too much prompting: the stem says “using the present perfect” and prints the full sentence opening; students only fill in city names. Alarm two, too familiar a situation: Taipei becomes Kaohsiung and Xiaoming becomes Xiaohua, which looks like real life while the sentence skeleton is identical to the textbook. Alarm three, decisions belong to the teacher: even when to ask “When did you go there?” is printed in order, so students never practice deciding, after hearing an answer, whether to switch back to the past tense."
+       }
+      },
+      {
+       "id": "m3-pkg-3-1-demo-step-3",
+       "body": {
+        "zh": "第二步：一步步改成三層證據。記憶版保留當暖身：寫出 be、go、eat、see 的過去分詞，並完成五題標示 since／for 的動詞變化填空——提示多、熟面孔、老師決定，是合格的記憶證據，但不可拿去宣稱會遷移。理解版：給一段日記，裡面有兩處時態用錯，請圈出來，用一句白話寫出混淆了什麼時間線索，並幫忙改對——拿掉句框、局部新情境、學生要辨錯說明，是合格的理解證據。遷移版是黃金平衡：班上要選出一位「暑假旅遊分享王」，請在不帶講稿的情況下隨機訪問一位不熟的同學，從「這輩子的特別經驗」和「那一次發生的細節」兩件事下手，問出至少三個全班會好奇的問題，再寫兩句推薦介紹——拿掉文法名稱與句型框、陌生互動、學生自己選時態與追問，是合格的遷移證據。",
+        "en": "Step two: revise into three layers of evidence. The recall version stays as a warm-up: write the participles of be, go, eat, see and complete five verb-form blanks marked with since/for — heavy prompting, familiar format, teacher-decided: valid recall evidence, but no basis for claiming transfer. The understanding version: a diary passage with two tense errors; circle them, state in plain words which time clue was confused, and correct them — frame removed, partly new situation, students must spot and explain: valid understanding evidence. The transfer version is the golden balance: the class will choose a “summer travel storyteller”; without notes, interview an unfamiliar classmate at random, working from “special experiences in your life so far” and “the details of that one time,” ask at least three questions the class would be curious about, then write two sentences recommending them — grammar names and frames removed, unfamiliar interaction, students choose tense and follow-ups: valid transfer evidence."
+       }
+      },
+      {
+       "id": "m3-pkg-3-1-demo-step-4",
+       "body": {
+        "zh": "改過頭的反例也要看清楚：「寫一篇一百五十字短文介紹最難忘的一次旅行。」提示拿掉了，但任務目的根本不需要談至今的經驗，學生整篇合法地用過去式寫完，零錯誤、卻也零證據證明會用現在完成式。遷移版與改過頭反例之間那條細線在於：壞的提示是給形式提示，直接告訴學生用哪個句型；好的設計是拿掉形式提示，但保留語用需求，讓學生非得交代過去至今的經驗與那一次的具體細節，才會自然覺得需要切換兩種時態。",
+        "en": "The overdone counterexample matters too: “Write a 150-word composition about your most unforgettable trip.” Prompting is gone, but the task purpose never requires talking about experience up to now; students can legally write the whole piece in the past tense — zero errors, and zero evidence of the present perfect. The fine line between the transfer version and the overdone one: bad prompting gives form prompts, telling students which pattern to use; good design removes form prompts but keeps the pragmatic need, so students must convey both experience up to now and the details of that one time, and naturally feel the need to switch tenses."
+       }
+      }
+     ]
     },
     {
      "id": "m3-s31-worked-compare",
-     "type": "compare",
+     "type": "version-task",
      "title": {
       "zh": "三層版本與改過頭反例",
       "en": "Three versions and the overdone counterexample"
      },
-     "columns": [
+     "versions": [
       {
-       "zh": "題目設計",
-       "en": "Task design"
-      },
-      {
-       "zh": "判斷結果",
-       "en": "Judgment"
-      }
-     ],
-     "rows": [
-      {
+       "id": "version-1",
        "label": {
         "zh": "記憶版（保留當暖身）",
         "en": "Recall version (kept as warm-up)"
        },
-       "cells": [
-        {
-         "text": {
-          "zh": "寫出過去分詞，完成五題標示 since／for 的填空。",
-          "en": "Write participles and complete five blanks marked since/for."
-         }
-        },
-        {
-         "text": {
-          "zh": "合格的記憶證據：打地基用，不可宣稱會遷移。",
-          "en": "Valid recall evidence: foundation work, no transfer claim."
-         }
-        }
-       ]
+       "body": {
+        "zh": "寫出過去分詞，完成五題標示 since／for 的填空。",
+        "en": "Write participles and complete five blanks marked since/for."
+       },
+       "judgment": {
+        "zh": "合格的記憶證據：打地基用，不可宣稱會遷移。",
+        "en": "Valid recall evidence: foundation work, no transfer claim."
+       }
       },
       {
+       "id": "version-2",
        "label": {
         "zh": "理解版",
         "en": "Understanding version"
        },
-       "cells": [
-        {
-         "text": {
-          "zh": "圈出日記中兩處時態錯誤，寫出混淆的時間線索並改對。",
-          "en": "Circle two tense errors in a diary, state the confused time clue, and correct them."
-         }
-        },
-        {
-         "text": {
-          "zh": "合格的理解證據：能證明懂原理和界線。",
-          "en": "Valid understanding evidence: shows grasp of principle and boundaries."
-         }
-        }
-       ]
+       "body": {
+        "zh": "圈出日記中兩處時態錯誤，寫出混淆的時間線索並改對。",
+        "en": "Circle two tense errors in a diary, state the confused time clue, and correct them."
+       },
+       "judgment": {
+        "zh": "合格的理解證據：能證明懂原理和界線。",
+        "en": "Valid understanding evidence: shows grasp of principle and boundaries."
+       }
       },
       {
+       "id": "version-3",
        "label": {
         "zh": "遷移版（黃金平衡）",
         "en": "Transfer version (golden balance)"
        },
-       "cells": [
-        {
-         "text": {
-          "zh": "不帶講稿隨機訪問不熟同學，問經驗與細節，再寫推薦介紹。",
-          "en": "Without notes, interview an unfamiliar classmate about experience and details, then write a recommendation."
-         }
-        },
-        {
-         "text": {
-          "zh": "合格的遷移證據：語言決定權交還學生。",
-          "en": "Valid transfer evidence: language decisions return to students."
-         }
-        }
-       ]
+       "body": {
+        "zh": "不帶講稿隨機訪問不熟同學，問經驗與細節，再寫推薦介紹。",
+        "en": "Without notes, interview an unfamiliar classmate about experience and details, then write a recommendation."
+       },
+       "judgment": {
+        "zh": "合格的遷移證據：語言決定權交還學生。",
+        "en": "Valid transfer evidence: language decisions return to students."
+       }
       },
       {
+       "id": "version-4",
        "label": {
         "zh": "改過頭的反例",
         "en": "Overdone counterexample"
        },
-       "cells": [
-        {
-         "text": {
-          "zh": "寫一篇短文介紹最難忘的一次旅行，目的不需要談至今經驗。",
-          "en": "Write a composition about an unforgettable trip; the purpose never requires experience up to now."
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "失效的遷移證據：整篇可用過去式合法寫完，零證據。",
-          "en": "Failed transfer evidence: the whole piece can legally use the past tense, yielding zero evidence."
-         }
-        }
-       ]
+       "body": {
+        "zh": "寫一篇短文介紹最難忘的一次旅行，目的不需要談至今經驗。",
+        "en": "Write a composition about an unforgettable trip; the purpose never requires experience up to now."
+       },
+       "judgment": {
+        "zh": "失效的遷移證據：整篇可用過去式合法寫完，零證據。",
+        "en": "Failed transfer evidence: the whole piece can legally use the past tense, yielding zero evidence."
+       }
       }
      ]
     },
@@ -834,11 +936,50 @@
     },
     {
      "id": "m3-s31-bridge-case",
-     "type": "text",
-     "body": {
-      "zh": "引導過渡練習：先幫林老師修半成品\n\n在動筆改您自己的單元之前，先幫林老師體檢一份作業單。林老師的〈社團英語訪談〉評量作業單：任務說明是「請兩兩一組錄製一段九十秒的社團訪談影片，主題是介紹您的社團」；評分規定是「影片中至少要出現三次現在完成式，未達三次扣一格表現」；執行方式是「上週已發放對話模板，學生可以先在家寫好台詞、背熟或看著手機念完交件」。請在下方判斷欄用去提示三問找出最影響推論效度的兩個漏洞，並改寫出一條不規定出現幾次、卻能測出獨立選用的訪談追問規則。",
-      "en": "Guided bridge: help Teacher Lin revise a draft first\n\nBefore revising your own unit, examine Teacher Lin’s worksheet. The Club English Interview assessment sheet says: task — “In pairs, record a ninety-second club interview video introducing your club”; scoring rule — “the present perfect must appear at least three times in the video, or one performance band is deducted”; procedure — “a dialogue template was handed out last week; students may write lines at home, memorize them, or read from their phones.” In the judgment box below, use the three prompt-removal questions to find the two flaws that most damage inference, and rewrite one interview follow-up rule that does not prescribe a count yet measures independent selection."
-     }
+     "type": "editable-worksheet",
+     "title": {
+      "zh": "先幫林老師修半成品：〈社團英語訪談〉作業單標記改寫",
+      "en": "Help Teacher Lin first: mark up and rewrite the Club English Interview sheet"
+     },
+     "intro": {
+      "zh": "在動筆改您自己的單元之前，先體檢這份作業單。每一欄先看原文，再在改寫欄標記與改寫；下方判斷欄用去提示三問找出最影響推論效度的兩個漏洞，並改寫出一條不規定出現幾次、卻能測出獨立選用的訪談追問規則。",
+      "en": "Before revising your own unit, examine this sheet. Read each original, then mark up and rewrite it; in the judgment box below, use the three prompt-removal questions to find the two flaws that most damage inference, and rewrite one follow-up rule that does not prescribe a count yet measures independent selection."
+     },
+     "fields": [
+      {
+       "id": "task",
+       "label": {
+        "zh": "任務說明",
+        "en": "Task"
+       },
+       "original": {
+        "zh": "請兩兩一組錄製一段九十秒的社團訪談影片，主題是介紹您的社團。",
+        "en": "In pairs, record a ninety-second club interview video introducing your club."
+       }
+      },
+      {
+       "id": "scoring",
+       "label": {
+        "zh": "評分規定",
+        "en": "Scoring rule"
+       },
+       "original": {
+        "zh": "影片中至少要出現三次現在完成式，未達三次扣一格表現。",
+        "en": "The present perfect must appear at least three times in the video, or one performance band is deducted."
+       }
+      },
+      {
+       "id": "procedure",
+       "label": {
+        "zh": "執行方式",
+        "en": "Procedure"
+       },
+       "original": {
+        "zh": "上週已發放對話模板，學生可以先在家寫好台詞、背熟或看著手機念完交件。",
+        "en": "A dialogue template was handed out last week; students may write lines at home, memorize them, or read from their phones."
+       }
+      }
+     ]
     },
     {
      "hint": {
@@ -858,7 +999,8 @@
       "en": "Reference analysis (read only after completing the judgment above)\n\nFlaw one: rehearsed scripts mask independent ability. When students write lines in advance, memorize them, or read from phones, the video proves at most scripted reading and pronunciation fluency; it cannot show whether they switch tense when an unprepared answer arrives. Flaw two: a form quota replaces pragmatic judgment. Requiring at least three present-perfect uses looks like it prevents avoidance, but it merely replaces “judging when to use it” with “counting to three,” and students may force the form where it does not belong.\n\nTwo acceptable revisions. Spoken version: keep sixty seconds of prepared topic, but in the final thirty seconds the teacher or a random classmate draws an unseen club situation — for example, a new student who has never joined worries about keeping up; share experience accumulated so far and how last year’s welcome event helped someone get started — requiring two unscripted responses. Low-pressure version for shy classes: the interviewee holds only a key-facts card with no full sentences; after listening, the interviewer must ask one live follow-up about how many times so far and one about the most memorable occasion."
      },
      "id": "m3-pkg-3-1-answer",
-     "type": "text"
+     "type": "text",
+     "variant": "note"
     },
     {
      "id": "m3-s31-examples-cal",
@@ -939,7 +1081,8 @@
      "body": {
       "zh": "收束與下一節預告：做到這裡，您已經擁有比「多出二十題」更有力的診斷眼鏡——下次看一份考卷或活動時，只要拿出「提示留多少、情境多陌生、誰在做選擇」這三把尺，就能立刻看見它真正測到哪裡。下一節 3.2《理解的六個面向》，我們會把中間那層理解再拆開得更細，帶您用六個不同角度找到看不見的理解證據。本節約二十五分鐘（規劃值）。",
       "en": "Closing and preview: you now hold a stronger diagnostic lens than “twenty more exercises” — next time you look at a test or activity, the three rules of prompting, unfamiliarity, and who chooses will show at once what it really measures. In section 3.2, the six facets of understanding, we open up the middle layer further and find invisible evidence of understanding from six angles. This section takes about twenty-five minutes (planned value)."
-     }
+     },
+     "variant": "closing"
     }
    ]
   },
@@ -949,7 +1092,7 @@
     "en": "3.2 The six facets of understanding",
     "zh": "3.2 理解的六個面向"
    },
-   "minutes": 21,
+   "minutes": 22,
    "blocks": [
     {
      "id": "m3-obj-3-2",
@@ -957,7 +1100,8 @@
      "body": {
       "zh": "本節目標：您能辨認理解六面向，並為單元挑選至少三個面向設計相配證據。\n\n本節約30分鐘（規劃值）：教學與拆解示範約占四成，引導練習與個人實作約占六成。",
       "en": "Section goal: You can identify the six facets of understanding and design matching evidence for at least three facets in your unit.\n\nAbout 30 minutes (planned value): instruction and worked demonstration take about forty percent; guided practice and individual work take about sixty percent."
-     }
+     },
+     "variant": "goal"
     },
     {
      "id": "m3-s32-case",
@@ -965,31 +1109,139 @@
      "body": {
       "zh": "先走進這間教室：一份訪談心得，全班都寫「我學到很多」\n\n訪談活動結束後，老師請學生寫三句心得。收回來的紙條幾乎長得一樣：「我學到很多英文。」「訪談很有趣。」「我覺得自己進步了。」老師原本想用這張紙條證明學生「理解了時態的用法」，讀完卻發現：沒有一句話提到學生為什麼在某處換了時態，也沒有一句指出受訪者哪句話讓自己改變了追問。活動明明做完了，理解的證據卻不在紙上。問題不在學生不認真，而在老師只給了一個籠統的提問，學生自然只回籠統的感受。這一節要拆的，就是怎樣把「理解」拆成看得見的六種動作。",
       "en": "Step into this classroom: every interview reflection says “I learned a lot”\n\nAfter the interview activity, the teacher asks for three sentences of reflection. The slips that come back all look alike: “I learned a lot of English.” “The interview was fun.” “I think I improved.” The teacher had hoped these slips would prove students understood how the tense works, yet not one sentence says why a student switched tense at a particular point, or which remark from the interviewee changed their follow-up question. The activity happened, but the evidence of understanding is not on the paper. The problem is not lazy students; the prompt was vague, so the answers are vague feelings. This section unpacks how to split “understanding” into six visible moves."
-     }
+     },
+     "variant": "scene"
     },
     {
+     "id": "m3-pkg-3-2-task",
+     "type": "knowledge-card",
+     "title": {
+      "zh": "3.2｜UbD 理解的六個面向",
+      "en": "3.2 | The Six Facets of Understanding in UbD"
+     },
      "body": {
       "zh": "3.2｜UbD 理解的六個面向\n\n概念講解（理解的六個面向 Six Facets of Understanding）：理解不只一種長相。六個面向是六個找證據的角度，沒有固定先後，也不必每一課全用。\n- 解釋（Explanation）：說明因果與原理——為什麼會這樣、證據是什麼。只複述結論，不算解釋。\n- 詮釋（Interpretation）：讀出意義——這段話、這個現象在情境中代表什麼，言外之意是什麼。詮釋必須有文本或情境線索支撐。\n- 應用（Application）：在新情境中用所學解決問題，自己選擇方法並調整。\n- 觀點（Perspective）：看出預設並比較立場——這個說法站在哪裡、漏看了什麼、換個角度會如何。只寫「我的看法」而沒有比較對象，不算觀點。\n- 同理（Empathy）：站進他人的處境，理解其感受與理由。同理不等於同意，也不等於同情；更不是憑空猜測對方心情。\n- 自我認識（Self-Knowledge）：察覺自己的盲點、習慣與限制，並說出調整方法。只寫心得感想、沒有具體證據，不算自我認識。\n挑面向的原則：從核心理解倒推，挑能服務它的面向，至少包含一個要學生產出或行動的面向；其餘面向捨棄時，要能說出理由。判斷題目是否真的測到某面向，看學生答案裡有沒有那個面向獨有的動作。",
       "en": "3.2 | The Six Facets of Understanding in UbD\n\nConcept (Six Facets of Understanding): understanding does not have only one appearance. The six facets are six angles for looking for evidence; they have no fixed order, and no lesson needs all six.\n- Explanation: stating cause and principle — why something is so, and what the evidence is. Restating a conclusion is not explanation.\n- Interpretation: reading meaning — what a passage or phenomenon signifies in context, including what is implied. Interpretation must be supported by textual or situational clues.\n- Application: using what was learned to solve a problem in a new situation, choosing and adapting the method oneself.\n- Perspective: seeing assumptions and comparing standpoints — where a claim stands, what it overlooks, and how it looks from another angle. Writing \"my opinion\" with nothing to compare against is not perspective.\n- Empathy: stepping into another person's situation to understand their feelings and reasons. Empathy is neither agreement nor sympathy, and it is not guessing at someone's mood from nothing.\n- Self-knowledge: noticing one's own blind spots, habits, and limits, and stating how to adjust. A reflective diary entry with no concrete evidence is not self-knowledge.\nChoosing facets: work backward from the enduring understanding and pick the facets that serve it, including at least one that requires students to produce or act; for the facets you drop, be able to say why. To judge whether a task really measures a facet, look for that facet's distinctive move in the student's answer."
-     },
-     "id": "m3-pkg-3-2-task",
-     "type": "text"
+     }
     },
     {
      "id": "m3-s32-core",
-     "type": "text",
+     "type": "knowledge-card",
+     "title": {
+      "en": "3.2 The six facets of understanding",
+      "zh": "3.2 理解的六個面向"
+     },
      "body": {
       "zh": "好壞對照：弱的設計是六個面向各湊一題，題目只換動詞——例如寫「請同理主角」，實際只要求複述情節。較好的設計先問「這個單元的理解長什麼樣」，再選兩三個面向，每個面向設計一份看得見獨有動作的證據。\n常見錯誤：把同理寫成猜測心情、把觀點寫成表態、把自我認識寫成反省心得。修正方法相同：要求學生引用線索，並把判斷過程寫出來。",
       "en": "Strong vs. weak: a weak design collects one item per facet, changing only the verb — for example, \"empathize with the protagonist\" while actually requiring only a plot summary. A stronger design first asks what understanding looks like in this unit, then selects two or three facets and designs evidence in which each facet's distinctive move is visible.\nCommon mistakes: writing empathy as mood-guessing, perspective as taking a stance, and self-knowledge as a reflection essay. The fix is the same in each case: require students to cite clues and show their reasoning."
      }
     },
     {
+     "id": "m3-s32-facets",
+     "type": "flip-card",
+     "title": {
+      "zh": "六個面向：先猜證據，再翻面",
+      "en": "Six facets: guess the evidence, then flip"
+     },
+     "cards": [
+      {
+       "id": "explain",
+       "front": {
+        "zh": "解釋：在訪談裡，什麼動作能證明這個面向？",
+        "en": "Explain: in an interview, what action would prove this facet?"
+       },
+       "back": {
+        "zh": "說明時態選擇",
+        "en": "Explain the tense choice"
+       }
+      },
+      {
+       "id": "interpret",
+       "front": {
+        "zh": "詮釋：在訪談裡，什麼動作能證明這個面向？",
+        "en": "Interpret: in an interview, what action would prove this facet?"
+       },
+       "back": {
+        "zh": "解讀語氣",
+        "en": "Interpret tone"
+       }
+      },
+      {
+       "id": "apply",
+       "front": {
+        "zh": "應用：在訪談裡，什麼動作能證明這個面向？",
+        "en": "Apply: in an interview, what action would prove this facet?"
+       },
+       "back": {
+        "zh": "現場追問",
+        "en": "Follow up on the spot"
+       }
+      },
+      {
+       "id": "perspective",
+       "front": {
+        "zh": "觀點：在訪談裡，什麼動作能證明這個面向？",
+        "en": "Perspective: in an interview, what action would prove this facet?"
+       },
+       "back": {
+        "zh": "比較記者與朋友的問法",
+        "en": "Compare how a reporter and a friend ask"
+       }
+      },
+      {
+       "id": "empathize",
+       "front": {
+        "zh": "同理：在訪談裡，什麼動作能證明這個面向？",
+        "en": "Empathize: in an interview, what action would prove this facet?"
+       },
+       "back": {
+        "zh": "替不願透露細節的同學改題",
+        "en": "Rework the question for a classmate who does not want to share details"
+       }
+      },
+      {
+       "id": "self-knowledge",
+       "front": {
+        "zh": "自知：在訪談裡，什麼動作能證明這個面向？",
+        "en": "Self-knowledge: in an interview, what action would prove this facet?"
+       },
+       "back": {
+        "zh": "指出自己何時過度依賴時間副詞",
+        "en": "Notice when you over-rely on time adverbs"
+       }
+      }
+     ]
+    },
+    {
      "id": "m3-pkg-3-2-demo",
-     "type": "text",
-     "body": {
-      "zh": "示範：以訪談看六面向\n以訪談為例，依序可請學生說明時態選擇、解讀語氣、現場追問、比較記者與朋友的問法、替不願透露細節的同學改題、指出自己何時過度依賴時間副詞。\n\n示範拆解：六個動作各對一個面向——說明時態選擇是解釋（說出理由），解讀語氣是詮釋（由線索讀出意義），現場追問是應用（當場選用所學），比較記者與朋友的問法是觀點（比較兩種立場的預設），替同學改題是同理（先理解對方不願透露的處境，再調整問法），指出自己依賴時間副詞是自我認識（察覺自己的習慣）。注意同一場訪談可以同時產出多個面向的證據，但每個面向都要有自己的線索：語氣客氣，不自動證明同理；問得出追問，也不自動證明能解釋理由。\n\n專家帶著想：從一份「六面向全包」作業改起\n\n問題原版是這樣的：老師在學習單上列了六題，依序寫「解釋時態、詮釋語氣、應用訪談、寫出觀點、同理受訪者、反省自己」，每題留兩行。起疑的線索在學生的答案裡：六題的回答幾乎可以互換位置——「我覺得訪談很重要」放在哪一題都不違和。也就是說，題目換了動詞，學生要做的動作卻沒有換。逐步改的方法，是先回到核心理解，只挑三個真正服務它的面向，再為每個面向寫出獨有動作：解釋要說出理由，詮釋要引用線索，同理要先理解處境再改題。改完的好版本，答案之間不能互換，每一格都看得出學生做了哪個動作。改過頭的反例，則是堅持每一課都要六面向齊全、逐項打勾——面向變成收集清單，學生忙著湊滿六格，反而沒有一格寫得深入。面向是找證據的角度，不是每課必交的作業種類。",
-      "en": "Demonstration: The Six Facets Through an Interview\nUsing an interview as the example, students could in turn explain their tense choices, interpret tone, ask follow-up questions on the spot, compare how a reporter and a friend would ask, rework a question for a classmate who does not wish to share details, and identify when they over-rely on time adverbs.\n\nUnpacking the demonstration: each of the six moves matches one facet — explaining tense choices is explanation (giving reasons), interpreting tone is interpretation (reading meaning from clues), asking follow-ups on the spot is application (using learning in the moment), comparing how a reporter and a friend ask is perspective (comparing the assumptions of two standpoints), reworking a question for a classmate is empathy (understanding why they do not wish to share, then adjusting), and noticing one's reliance on time adverbs is self-knowledge (recognizing one's own habit). Note that one interview can yield evidence for several facets at once, but each facet needs its own clue: a polite tone does not by itself prove empathy, and producing a follow-up does not by itself prove the student can explain the reason.\n\nThinking with an expert: revising a worksheet that claims all six facets\n\nThe original version lists six items — explain the tense, interpret the tone, apply the interview, state a perspective, empathize, reflect — each with two blank lines. The clue that raises doubt is in the answers: the six responses could swap places and still fit. The verbs changed, but the move students had to make did not. The step-by-step fix starts from the enduring understanding, keeps only the three facets that serve it, and writes a distinctive move for each: explanation gives reasons, interpretation cites clues, empathy understands the situation before reworking the question. In the improved version the answers can no longer be swapped; each box shows which move the student made. The overdone version insists on all six facets in every lesson, ticked off one by one — the facets become a collection checklist, and students fill six boxes shallowly instead of one deeply. Facets are angles for finding evidence, not homework categories owed every lesson."
-     }
+     "type": "step-reveal",
+     "title": {
+      "zh": "示範：以訪談看六面向",
+      "en": "Demonstration: The Six Facets Through an Interview"
+     },
+     "items": [
+      {
+       "id": "m3-pkg-3-2-demo-step-1",
+       "body": {
+        "zh": "示範拆解：六個動作各對一個面向——說明時態選擇是解釋（說出理由），解讀語氣是詮釋（由線索讀出意義），現場追問是應用（當場選用所學），比較記者與朋友的問法是觀點（比較兩種立場的預設），替同學改題是同理（先理解對方不願透露的處境，再調整問法），指出自己依賴時間副詞是自我認識（察覺自己的習慣）。注意同一場訪談可以同時產出多個面向的證據，但每個面向都要有自己的線索：語氣客氣，不自動證明同理；問得出追問，也不自動證明能解釋理由。",
+        "en": "Unpacking the demonstration: each of the six moves matches one facet — explaining tense choices is explanation (giving reasons), interpreting tone is interpretation (reading meaning from clues), asking follow-ups on the spot is application (using learning in the moment), comparing how a reporter and a friend ask is perspective (comparing the assumptions of two standpoints), reworking a question for a classmate is empathy (understanding why they do not wish to share, then adjusting), and noticing one's reliance on time adverbs is self-knowledge (recognizing one's own habit). Note that one interview can yield evidence for several facets at once, but each facet needs its own clue: a polite tone does not by itself prove empathy, and producing a follow-up does not by itself prove the student can explain the reason."
+       }
+      },
+      {
+       "id": "m3-pkg-3-2-demo-step-2",
+       "body": {
+        "zh": "專家帶著想：從一份「六面向全包」作業改起",
+        "en": "Thinking with an expert: revising a worksheet that claims all six facets"
+       }
+      },
+      {
+       "id": "m3-pkg-3-2-demo-step-3",
+       "body": {
+        "zh": "問題原版是這樣的：老師在學習單上列了六題，依序寫「解釋時態、詮釋語氣、應用訪談、寫出觀點、同理受訪者、反省自己」，每題留兩行。起疑的線索在學生的答案裡：六題的回答幾乎可以互換位置——「我覺得訪談很重要」放在哪一題都不違和。也就是說，題目換了動詞，學生要做的動作卻沒有換。逐步改的方法，是先回到核心理解，只挑三個真正服務它的面向，再為每個面向寫出獨有動作：解釋要說出理由，詮釋要引用線索，同理要先理解處境再改題。改完的好版本，答案之間不能互換，每一格都看得出學生做了哪個動作。改過頭的反例，則是堅持每一課都要六面向齊全、逐項打勾——面向變成收集清單，學生忙著湊滿六格，反而沒有一格寫得深入。面向是找證據的角度，不是每課必交的作業種類。",
+        "en": "The original version lists six items — explain the tense, interpret the tone, apply the interview, state a perspective, empathize, reflect — each with two blank lines. The clue that raises doubt is in the answers: the six responses could swap places and still fit. The verbs changed, but the move students had to make did not. The step-by-step fix starts from the enduring understanding, keeps only the three facets that serve it, and writes a distinctive move for each: explanation gives reasons, interpretation cites clues, empathy understands the situation before reworking the question. In the improved version the answers can no longer be swapped; each box shows which move the student made. The overdone version insists on all six facets in every lesson, ticked off one by one — the facets become a collection checklist, and students fill six boxes shallowly instead of one deeply. Facets are angles for finding evidence, not homework categories owed every lesson."
+       }
+      }
+     ]
     },
     {
      "id": "m3-s32-compare",
@@ -1071,7 +1323,8 @@
       "zh": "參考解析（先完成上方判斷再讀）\n\n前者偏同理，後者偏觀點。要求引用受訪者原話，並接受多種有根據的解釋。只寫「他很害羞」缺少線索。"
      },
      "id": "m3-pkg-3-2-answer",
-     "type": "text"
+     "type": "text",
+     "variant": "note"
     },
     {
      "id": "m3-check-3-2",

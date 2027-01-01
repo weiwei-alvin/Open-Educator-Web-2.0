@@ -258,6 +258,17 @@ export function migrateProgress(saved: unknown, unit: Unit<string>, open: boolea
           progress.choices[`${block.id}:${item.id}`] = value as string;
         }
       }
+    } else if (block.type === "annotated-answer" || block.type === "editable-worksheet") {
+      const items = block.type === "annotated-answer" ? block.lines : block.fields;
+      for (const item of items) {
+        const text = savedReflections[`${block.id}:${item.id}`];
+        if (typeof text === "string") progress.reflections[`${block.id}:${item.id}`] = text;
+      }
+    } else if (block.type === "version-task") {
+      const picked = savedChoices[block.id];
+      if (block.versions.some((version) => version.id === picked)) {
+        progress.choices[block.id] = picked as string;
+      }
     } else if (block.type === "reflection") {
       const text = savedReflections[block.id];
       if (typeof text === "string") progress.reflections[block.id] = text;
@@ -279,7 +290,7 @@ export function migrateProgress(saved: unknown, unit: Unit<string>, open: boolea
     }
   }
   for (const [key, value] of Object.entries(savedReflections)) {
-    if (typeof value === "string" && !known.has(key)) {
+    if (typeof value === "string" && !known.has(key) && !known.has(key.split(":")[0])) {
       orphaned.reflections = { ...orphaned.reflections, [key]: value };
     }
   }

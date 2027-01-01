@@ -328,6 +328,39 @@
                       },
                       {
                         "$ref": "#/$defs/knowledge-node"
+                      },
+                      {
+                        "$ref": "#/$defs/knowledge-card"
+                      },
+                      {
+                        "$ref": "#/$defs/flip-card"
+                      },
+                      {
+                        "$ref": "#/$defs/dialogue"
+                      },
+                      {
+                        "$ref": "#/$defs/step-reveal"
+                      },
+                      {
+                        "$ref": "#/$defs/timeline"
+                      },
+                      {
+                        "$ref": "#/$defs/media"
+                      },
+                      {
+                        "$ref": "#/$defs/annotated-answer"
+                      },
+                      {
+                        "$ref": "#/$defs/version-task"
+                      },
+                      {
+                        "$ref": "#/$defs/editable-worksheet"
+                      },
+                      {
+                        "$ref": "#/$defs/dot-plot"
+                      },
+                      {
+                        "$ref": "#/$defs/subject-case"
                       }
                     ]
                   }
@@ -430,6 +463,42 @@
               "additionalProperties": {
                 "$ref": "#/$defs/localized"
               }
+            }
+          }
+        },
+        "variant": {
+          "enum": [
+            "scene",
+            "principle",
+            "demo",
+            "goal",
+            "closing",
+            "note"
+          ]
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "highlight": {
+          "$ref": "#/$defs/localized"
+        },
+        "image": {
+          "type": "object",
+          "required": [
+            "src",
+            "alt"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "src": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "alt": {
+              "$ref": "#/$defs/localized"
+            },
+            "caption": {
+              "$ref": "#/$defs/localized"
             }
           }
         }
@@ -1223,6 +1292,574 @@
               },
               "later": {
                 "$ref": "#/$defs/localized"
+              }
+            }
+          }
+        }
+      }
+    },
+    "knowledge-card": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "title",
+        "body"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "knowledge-card"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "body": {
+          "$ref": "#/$defs/localized"
+        },
+        "points": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/localized"
+          }
+        }
+      }
+    },
+    "flip-card": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "cards"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "flip-card"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "cards": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "front",
+              "back"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "front": {
+                "$ref": "#/$defs/localized"
+              },
+              "back": {
+                "$ref": "#/$defs/localized"
+              },
+              "hint": {
+                "$ref": "#/$defs/localized"
+              }
+            }
+          }
+        }
+      }
+    },
+    "dialogue": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "lines"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "dialogue"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "lines": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "speaker",
+              "text"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "speaker": {
+                "$ref": "#/$defs/localized"
+              },
+              "text": {
+                "$ref": "#/$defs/localized"
+              },
+              "note": {
+                "$ref": "#/$defs/localized"
+              }
+            }
+          }
+        }
+      }
+    },
+    "step-reveal": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "title",
+        "items"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "step-reveal"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "items": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "body"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "title": {
+                "$ref": "#/$defs/localized"
+              },
+              "body": {
+                "$ref": "#/$defs/localized"
+              }
+            }
+          }
+        }
+      }
+    },
+    "timeline": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "title",
+        "items"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "timeline"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "items": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "label",
+              "body"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "label": {
+                "$ref": "#/$defs/localized"
+              },
+              "title": {
+                "$ref": "#/$defs/localized"
+              },
+              "body": {
+                "$ref": "#/$defs/localized"
+              }
+            }
+          }
+        }
+      }
+    },
+    "media": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "kind",
+        "title"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "media"
+        },
+        "kind": {
+          "enum": [
+            "audio",
+            "hotspot"
+          ]
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "src": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "poster": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "caption": {
+          "$ref": "#/$defs/localized"
+        },
+        "transcript": {
+          "$ref": "#/$defs/localized"
+        },
+        "points": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "x",
+              "y",
+              "label",
+              "body"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "x": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              },
+              "y": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              },
+              "label": {
+                "$ref": "#/$defs/localized"
+              },
+              "body": {
+                "$ref": "#/$defs/localized"
+              }
+            }
+          }
+        }
+      }
+    },
+    "annotated-answer": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "title",
+        "lines"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "annotated-answer"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "intro": {
+          "$ref": "#/$defs/localized"
+        },
+        "note": {
+          "$ref": "#/$defs/localized"
+        },
+        "lines": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "text"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "label": {
+                "$ref": "#/$defs/localized"
+              },
+              "text": {
+                "$ref": "#/$defs/localized"
+              },
+              "annotation": {
+                "$ref": "#/$defs/localized"
+              }
+            }
+          }
+        }
+      }
+    },
+    "version-task": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "title",
+        "versions"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "version-task"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "note": {
+          "$ref": "#/$defs/localized"
+        },
+        "versions": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "label",
+              "body"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "label": {
+                "$ref": "#/$defs/localized"
+              },
+              "body": {
+                "$ref": "#/$defs/localized"
+              },
+              "judgment": {
+                "$ref": "#/$defs/localized"
+              }
+            }
+          }
+        }
+      }
+    },
+    "editable-worksheet": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "title",
+        "fields"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "editable-worksheet"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "intro": {
+          "$ref": "#/$defs/localized"
+        },
+        "note": {
+          "$ref": "#/$defs/localized"
+        },
+        "fields": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "label",
+              "original"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "label": {
+                "$ref": "#/$defs/localized"
+              },
+              "original": {
+                "$ref": "#/$defs/localized"
+              },
+              "hint": {
+                "$ref": "#/$defs/localized"
+              }
+            }
+          }
+        }
+      }
+    },
+    "dot-plot": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "title",
+        "total",
+        "series"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "dot-plot"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "note": {
+          "$ref": "#/$defs/localized"
+        },
+        "total": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "series": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "label",
+              "count"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "label": {
+                "$ref": "#/$defs/localized"
+              },
+              "count": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "note": {
+                "$ref": "#/$defs/localized"
+              }
+            }
+          }
+        }
+      }
+    },
+    "subject-case": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "title",
+        "columns",
+        "subjects"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "subject-case"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "columns": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "$ref": "#/$defs/localized"
+          }
+        },
+        "subjects": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "label",
+              "cells"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "label": {
+                "$ref": "#/$defs/localized"
+              },
+              "cells": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 2,
+                "items": {
+                  "$ref": "#/$defs/localized"
+                }
               }
             }
           }

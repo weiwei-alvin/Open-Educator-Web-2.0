@@ -1,0 +1,78 @@
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { test } from "node:test";
+import { loadCourse } from "../lib/course/load.ts";
+import { localizeCourse } from "../lib/course/localize.ts";
+import { migrateProgress } from "../lib/course/progress.ts";
+import { validateCourse } from "../lib/course/validate.ts";
+
+const course = loadCourse("backward-design");
+const m3 = course.units.find((unit) => unit.id === "m3")!;
+const step = (id: string) => m3.steps.find((item) => item.id === id)!;
+const types = (id: string) => step(id).blocks.map((block) => block.type);
+
+test("teaching widgets: M3 arrangement, 3.1 five widgets and no video", () => {
+  assert.deepEqual(validateCourse(course), []);
+  const s31 = types("s31");
+  for (const type of ["annotated-answer", "dot-plot", "subject-case", "version-task", "editable-worksheet"]) {
+    assert.ok(s31.includes(type), `3.1 has ${type}`);
+  }
+  assert.ok(!JSON.stringify(course).includes('"kind": "video"'), "no video media");
+  const teaching = readFileSync(new URL("../components/course/teaching.tsx", import.meta.url), "utf8");
+  assert.ok(!teaching.includes("VideoPlayer"), "video component removed");
+  for (const name of ["RichTextBlock", "KnowledgeCard", "FlipCards", "Dialogue", "FoldBlock", "StepReveal", "Timeline", "InlineQuiz", "AudioPlayer", "HotspotImage", "AnnotatedAnswerSheet", "VersionTaskCard", "EditableWorksheet", "DotPlot", "SubjectCaseCard"]) {
+    assert.ok(teaching.includes(`function ${name}`) || teaching.includes(`as ${name}`), `library has ${name}`);
+  }
+});
+
+test("teaching widgets: 3.1 mobile first screen order is goal, opening question, Xiaoyu answer", () => {
+  const first = step("s31").blocks.slice(0, 3);
+  assert.deepEqual(first.map((block) => block.id), ["m3-obj-3-1", "m3-s31-warmup", "m3-s31-case"]);
+  assert.equal(first[0].type === "text" && first[0].variant, "goal");
+  assert.equal(first[2].type, "annotated-answer");
+});
+
+test("teaching widgets: 28-person dot plot keeps case definitions", () => {
+  const dot = step("s31").blocks.find((block) => block.type === "dot-plot");
+  assert.ok(dot?.type === "dot-plot");
+  assert.equal(dot.total, 28);
+  assert.deepEqual(dot.series.map((item) => item.count), [24, 9]);
+  assert.match(dot.series[1].note!.zh, /32% 是嘗試次數的比例，不是學生比例/);
+});
+
+test("teaching widgets: 3.2-3.7 each carry a main widget plus generic widgets", () => {
+  const mains: Record<string, string> = {
+    s32: "flip-card",
+    s33: "version-task",
+    s34: "editable-worksheet",
+    s35: "version-task",
+    s36: "timeline",
+    s37: "annotated-answer",
+  };
+  for (const [id, main] of Object.entries(mains)) {
+    const found = types(id);
+    assert.ok(found.includes(main), `${id} main ${main}`);
+    assert.ok(found.includes("knowledge-card"), `${id} knowledge card`);
+    assert.ok(found.includes("step-reveal"), `${id} step reveal`);
+    assert.ok(found.includes("choice"), `${id} inline question`);
+    assert.ok(found.includes("reflection"), `${id} writing`);
+  }
+});
+
+test("teaching widgets: annotations, worksheet edits and version picks survive migration", () => {
+  const unit = localizeCourse(course, "zh").units.find((item) => item.id === "m3")!;
+  const saved = {
+    step: 0,
+    reached: 0,
+    choices: { "m3-s31-worked-compare": "version-3" },
+    reflections: {
+      "m3-s31-case:xiaoyu-writing": "我的批註",
+      "m3-s31-bridge-case:scoring": "改寫後的評分規定",
+    },
+    finished: false,
+  };
+  const restored = migrateProgress(saved, unit, false);
+  assert.equal(restored.choices["m3-s31-worked-compare"], "version-3");
+  assert.equal(restored.reflections["m3-s31-case:xiaoyu-writing"], "我的批註");
+  assert.equal(restored.reflections["m3-s31-bridge-case:scoring"], "改寫後的評分規定");
+});

@@ -55,6 +55,7 @@ const playerKeys = [
   "focusMode",
   "glossary",
   "extendedReading",
+  "widgets",
   "loadingStep",
   "loadFailed",
   "retryLoad",

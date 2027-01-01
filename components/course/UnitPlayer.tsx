@@ -259,6 +259,9 @@ export function UnitPlayer({ locale = "zh", courseId, unit, loadUnit, unitIds, m
               onWrite={(text) =>
                 update({ reflections: { ...progress.reflections, [block.id]: text } })
               }
+              onWriteKey={(key, text) =>
+                update({ reflections: { ...progress.reflections, [key]: text } })
+              }
               onTry={(option) => isCheck(block) && update(tryAnswer(progress, block, option))}
               onReveal={() => {
                 if (!isCheck(block)) return;

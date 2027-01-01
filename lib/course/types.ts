@@ -6,7 +6,14 @@ export type ReviewStatus = "draft-pilot" | "community" | "peer-tested" | "verifi
 type Of<T extends string, Fields> = { id: string; type: T } & Fields;
 
 /** L is Localized as authored, or string once one language has been picked. */
+export type TextVariant = "scene" | "principle" | "demo" | "goal" | "closing" | "note";
 export type TextBlock<L> = Of<"text", {
+  /** Teaching-widget presentation: scene/principle/demo/goal/closing/note. */
+  variant?: TextVariant;
+  title?: L;
+  /** Optional illustration for a rich-text (圖文) block. */
+  image?: { src: string; alt: L; caption?: L };
+  highlight?: L;
   body?: L;
   /** Shows a different text for each option the teacher picked in an earlier choice. */
   byChoice?: { choice: string; options: Record<string, L> };
@@ -80,6 +87,81 @@ export type MethodCardBlock<L> = Of<"method-card", {
   notWhen: L[];
 }>;
 
+/** One point on one card: a rule, a term, or a worked example. */
+export type KnowledgeCardBlock<L> = Of<"knowledge-card", {
+  title: L;
+  body: L;
+  points?: L[];
+}>;
+/** Recall first, then flip: front is the prompt, back is the answer. */
+export type FlipCardBlock<L> = Of<"flip-card", {
+  title?: L;
+  cards: { id: string; front: L; back: L; hint?: L }[];
+}>;
+/** Conversation bubbles; speakers alternate sides in order of first appearance. */
+export type DialogueBlock<L> = Of<"dialogue", {
+  title?: L;
+  lines: { id: string; speaker: L; text: L; note?: L }[];
+}>;
+/** Reveal one step at a time so each action gets full attention. */
+export type StepRevealBlock<L> = Of<"step-reveal", {
+  title: L;
+  items: { id: string; title?: L; body: L }[];
+}>;
+/** Ordered nodes (stages, weeks, a process); picking a node shows its detail. */
+export type TimelineBlock<L> = Of<"timeline", {
+  title: L;
+  items: { id: string; label: L; title?: L; body: L }[];
+}>;
+/**
+ * Reserved media interface: audio / hotspot image. Content may
+ * declare it before assets exist; without `src` the player shows the
+ * caption/transcript only and never a fake player.
+ */
+export type MediaBlock<L> = Of<"media", {
+  kind: "audio" | "hotspot";
+  title: L;
+  src?: string;
+  poster?: string;
+  caption?: L;
+  transcript?: L;
+  points?: { id: string; x: number; y: number; label: L; body: L }[];
+}>;
+
+/** Student work line by line; each line can carry an authored annotation and the teacher's own note. */
+export type AnnotatedAnswerBlock<L> = Of<"annotated-answer", {
+  title: L;
+  intro?: L;
+  lines: { id: string; label?: L; text: L; annotation?: L }[];
+  note?: L;
+}>;
+/** The same task in several versions; switching shows what each version can prove. */
+export type VersionTaskBlock<L> = Of<"version-task", {
+  title: L;
+  versions: { id: string; label: L; body: L; judgment?: L }[];
+  note?: L;
+}>;
+/** A worksheet the teacher marks up and rewrites in place; edits save per field. */
+export type EditableWorksheetBlock<L> = Of<"editable-worksheet", {
+  title: L;
+  intro?: L;
+  fields: { id: string; label: L; original: L; hint?: L }[];
+  note?: L;
+}>;
+/** One dot per person; series switch which count is highlighted. */
+export type DotPlotBlock<L> = Of<"dot-plot", {
+  title: L;
+  total: number;
+  series: { id: string; label: L; count: number; note?: L }[];
+  note?: L;
+}>;
+/** The same ruler in several subjects; switching subjects swaps the case. */
+export type SubjectCaseBlock<L> = Of<"subject-case", {
+  title: L;
+  columns: [L, L];
+  subjects: { id: string; label: L; cells: [L, L] }[];
+}>;
+
 /** Shown by its own page, not by the player, so it must be the only block in an open unit. */
 export type WorksheetBlock<L> = Of<"worksheet", {
   title: L;
@@ -106,7 +188,18 @@ export type RenderedBlock<L> =
   | MultiBlock<L>
   | SortBlock<L>
   | GlossaryBlock<L>
-  | MethodCardBlock<L>;
+  | MethodCardBlock<L>
+  | KnowledgeCardBlock<L>
+  | FlipCardBlock<L>
+  | DialogueBlock<L>
+  | StepRevealBlock<L>
+  | TimelineBlock<L>
+  | MediaBlock<L>
+  | AnnotatedAnswerBlock<L>
+  | VersionTaskBlock<L>
+  | EditableWorksheetBlock<L>
+  | DotPlotBlock<L>
+  | SubjectCaseBlock<L>;
 
 export type Block<L> = RenderedBlock<L> | WorksheetBlock<L> | FutureBlock<L>;
 
@@ -121,6 +214,17 @@ export const renderedTypes: readonly string[] = [
   "sort",
   "glossary",
   "method-card",
+  "knowledge-card",
+  "flip-card",
+  "dialogue",
+  "step-reveal",
+  "timeline",
+  "media",
+  "annotated-answer",
+  "version-task",
+  "editable-worksheet",
+  "dot-plot",
+  "subject-case",
 ] satisfies RenderedBlock<unknown>["type"][];
 
 export type Step<L> = { id: string; title: L; /** Suggested minutes for this step, when the module is timed. */ minutes?: number; blocks: Block<L>[] };
