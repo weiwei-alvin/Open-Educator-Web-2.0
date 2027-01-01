@@ -285,21 +285,36 @@ export type Syllabus<L> = {
   /** Overrides the review-status tag when the course says more. */
   status?: L;
   intro: L;
+  /** One concrete takeaway shown on the first screen. */
+  outcome?: L;
+  /** One-line scale summary (modules · hours · weeks). */
+  meta?: L;
   facts: { label: L; value: L }[];
   transferHeading: L;
   transfer: L[];
   cloHeading: L;
+  cloDetailsLabel?: L;
   cloIntro: L;
   clo: L[];
   modulesHeading: L;
   modulesIntro: L;
   modules: SyllabusModule<L>[];
+  moduleGroups?: { heading: L; summary: L; unitIds: string[] }[];
   capstoneHeading?: L;
   capstoneIntro?: L;
   capstone?: L[];
+  capstoneLead?: L;
+  capstoneDetailsLabel?: L;
   entriesHeading?: L;
   entriesIntro?: L;
-  entries?: { name: L; detail: L; hours: L }[];
+  entries?: {
+    name: L;
+    detail: L;
+    hours: L;
+    intent?: L;
+    unitId?: string;
+    courseId?: string;
+  }[];
   /** Start-button label; defaults to the generic UI label. */
   startLabel?: L;
   /** A shorter taster course in the catalog, linked from the entries. */

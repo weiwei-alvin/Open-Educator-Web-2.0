@@ -190,6 +190,15 @@
               },
               "hours": {
                 "$ref": "#/$defs/localized"
+              },
+              "intent": {
+                "$ref": "#/$defs/localized"
+              },
+              "unitId": {
+                "type": "string"
+              },
+              "courseId": {
+                "type": "string"
               }
             }
           }
@@ -214,6 +223,47 @@
           }
         },
         "note": {
+          "$ref": "#/$defs/localized"
+        },
+        "outcome": {
+          "$ref": "#/$defs/localized"
+        },
+        "meta": {
+          "$ref": "#/$defs/localized"
+        },
+        "cloDetailsLabel": {
+          "$ref": "#/$defs/localized"
+        },
+        "moduleGroups": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "heading",
+              "summary",
+              "unitIds"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "heading": {
+                "$ref": "#/$defs/localized"
+              },
+              "summary": {
+                "$ref": "#/$defs/localized"
+              },
+              "unitIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "capstoneLead": {
+          "$ref": "#/$defs/localized"
+        },
+        "capstoneDetailsLabel": {
           "$ref": "#/$defs/localized"
         }
       }

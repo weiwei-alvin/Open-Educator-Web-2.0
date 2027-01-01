@@ -166,3 +166,38 @@
   background: var(--color-bg);
   padding: var(--space-2) var(--space-3);
 }
+
+/* 2027-01-01 redesign: first screen, routes, roadmap rows */
+.openingQuestion { font-size: 1.05rem; }
+.outcome { font-weight: 600; }
+.meta { color: var(--color-text-muted); font-variant-numeric: tabular-nums lining-nums; }
+.statusLine { margin: 0; }
+.routes { list-style: none; margin: 0; padding: 0; display: grid; }
+.route { border-top: 1px solid var(--color-line); }
+.route:last-child { border-bottom: 1px solid var(--color-line); }
+.routeLink {
+  display: flex; flex-wrap: wrap; gap: 0.25rem 1rem;
+  justify-content: space-between; align-items: baseline;
+  min-height: var(--target); padding: 0.7rem 0.2rem; margin: 0;
+  color: inherit; text-decoration: none;
+}
+a.routeLink:hover .routeName { text-decoration: underline; }
+.routeIntent { flex: 1 1 12rem; }
+.routeName { font-weight: 600; white-space: nowrap; }
+.routeTaster { margin: 0 0 0.7rem; padding-left: 0.2rem; }
+.routeTaster a { display: inline-flex; align-items: center; gap: 0.35rem; min-height: var(--target); }
+.chevron { margin-left: 0.4rem; color: var(--color-text-muted); }
+.moduleGroup { display: grid; gap: 0.3rem; margin-top: var(--space-2); }
+.moduleGroup h3 { margin: 0; }
+.groupSummary { color: var(--color-text-muted); margin: 0; }
+.moduleRows { list-style: none; margin: 0; padding: 0; display: grid; }
+.moduleRow { border-top: 1px solid var(--color-line); padding: 0.45rem 0.2rem 0.6rem; }
+.moduleLink {
+  display: flex; gap: 0.6rem; align-items: baseline;
+  min-height: var(--target); margin: 0;
+  color: inherit; text-decoration: none; font-weight: 600;
+}
+a.moduleLink:hover .moduleName { text-decoration: underline; }
+.moduleName { flex: 1; }
+.moduleMeta { margin: 0; color: var(--color-text-muted); font-size: var(--text-small); }
+.details summary { font-size: 1.05rem; display: flex; align-items: center; }

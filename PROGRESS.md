@@ -1,4 +1,11 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
+最後更新：2027-01-01（小卡：大綱頁重排，分支 `syllabus-redesign`，本機 commit 未推送）
+## 2027-01-01 小卡：大綱頁 syllabus 重排（先選怎麼學，再決定讀多深）
+
+- **做了什麼**：首屏成果句＋「9 個模組 · 24 小時 · 8 週」＋雙入口（從 M0 開始／先體驗 15 分鐘）＋試行草稿標示；三路線（完整學習／教案改造／問題導向微學習）移上方單列可點選，微學習列下露現在完成式體驗；九模組四分組路線圖（看懂原教案的問題 M0–M1／決定學生要學會什麼 M2–M3／設計證據與學習歷程 M4–M6／帶回課堂驗證 M7–M8），每模組兩行（標題連結＋時數·產出），不再重複開放狀態與引導問題；白話成果顯示三項，8 項 CLO 收「查看 8 項完整課程學習成果」；能力對照標題改「這門課練到哪些教師能力？」，展開先能力名、證據、模組，編號殿後；期末先一句成果，10 項收「查看期末作品的 10 個部分」；課程 facts 收「課程資訊」摺疊。文案在 course.json（outcome/meta/moduleGroups/intent 等新欄位，types＋schema 同步），中英同步、中文「您」。
+- **驗證（本機）**：npm test 278/278、lint 0 errors（5 既有 warnings）、check:content 通過、tsc 0 errors。build:cloudflare 受 worktree node_modules symlink 限制未跑（Turbopack 找不到 next），合併後主 repo 重跑。
+- **未驗證／下一步**：真瀏覽器／手機首屏與摺疊互動未走查；推送待戴良維核准，推 main 後 Pages 自動部署再驗線上。
+
 
 最後更新：2027-01-01（小卡：Supabase 環境變數上 Pages＋env inline 修復，分支 `fix-supabase-env-inline`，本機 commit 未推送）
 ## 2027-01-01 小卡：Supabase 設定上 Cloudflare Pages＋修瀏覽器讀不到 env

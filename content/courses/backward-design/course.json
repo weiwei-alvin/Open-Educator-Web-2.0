@@ -23,6 +23,14 @@
    "zh": "為什麼學生上課時聽得懂，回家卻不會做？這門課帶您重新思考教學設計的起點：先想清楚學生最後要做到什麼，再決定用什麼證據判斷，最後才安排活動。您會以自己的真實教材為基礎，完成設計、實踐、評估與修正的完整歷程。這門教授逆向設計的課程，本身就是逆向設計的示範。",
    "en": "Why do students seem to understand in class, then cannot do the work at home? This course rethinks where lesson design begins: decide what students should finally be able to do, choose the evidence that would show it, and only then plan activities. You will work from your own real materials through design, teaching, assessment and revision. A course that teaches backward design should itself be a demonstration of it."
   },
+  "outcome": {
+   "zh": "帶一份您正在教的教材進來。您會重新設計學習目標、評量與活動，最後帶走一份經過試教與修正的教案。",
+   "en": "Bring a unit you are teaching now. You will redesign its goals, assessment and activities, and leave with a lesson plan you have taught and revised."
+  },
+  "meta": {
+   "zh": "9 個模組 · 完整課程約 24 小時 · 建議 8 週",
+   "en": "9 modules · about 24 hours for the full course · suggested 8 weeks"
+  },
   "facts": [
    {
     "label": {
@@ -334,17 +342,17 @@
    }
   ],
   "entriesHeading": {
-   "zh": "三種入口，同一門課",
-   "en": "Three ways in, one course"
+   "zh": "如果您現在想……",
+   "en": "If right now you want to…"
   },
   "entriesIntro": {
-   "zh": "同一批學習內容，可以用三種方式進入：",
-   "en": "The same learning materials can be entered three ways:"
+   "zh": "依您手上的時間和問題，選一個入口：",
+   "en": "Choose an entry that fits your time and your question:"
   },
   "entries": [
    {
     "name": {
-     "zh": "完整課程",
+     "zh": "完整學習",
      "en": "Full course"
     },
     "detail": {
@@ -354,12 +362,17 @@
     "hours": {
      "zh": "24 小時",
      "en": "24 hours"
-    }
+    },
+    "intent": {
+     "zh": "從頭學會設計一個完整單元",
+     "en": "Learn to design a complete unit from the start"
+    },
+    "unitId": "m0"
    },
    {
     "name": {
-     "zh": "自主改造",
-     "en": "Self-directed redesign"
+     "zh": "教案改造",
+     "en": "Redesign your plan"
     },
     "detail": {
      "zh": "您已有教案，希望快速改造。",
@@ -368,7 +381,12 @@
     "hours": {
      "zh": "3–6 小時",
      "en": "3–6 hours"
-    }
+    },
+    "intent": {
+     "zh": "拿手上的教案直接改",
+     "en": "Redesign the lesson plan already in your hands"
+    },
+    "unitId": "m0"
    },
    {
     "name": {
@@ -382,7 +400,12 @@
     "hours": {
      "zh": "15–45 分鐘",
      "en": "15–45 minutes"
-    }
+    },
+    "intent": {
+     "zh": "先解決眼前的一個教學問題",
+     "en": "Solve one teaching problem in front of you first"
+    },
+    "courseId": "teaching-present-perfect"
    }
   ],
   "startLabel": {
@@ -392,13 +415,84 @@
   "taster": {
    "courseId": "teaching-present-perfect",
    "label": {
-    "zh": "15 分鐘體驗入口：逆向設計——以現在完成式為例",
-    "en": "15-minute taster: backward design through the present perfect"
+    "zh": "先體驗 15 分鐘：以現在完成式為例",
+    "en": "Try 15 minutes first: the present perfect example"
    }
   },
   "note": {
    "zh": "這裡不顯示分數、等級或排名。您看到的是自己的證據、規準描述與下一步。",
    "en": "No scores, levels or rankings are shown here. You see your own evidence, rubric descriptions and next steps."
+  },
+  "cloDetailsLabel": {
+   "zh": "查看 8 項完整課程學習成果",
+   "en": "See all 8 course learning outcomes"
+  },
+  "moduleGroups": [
+   {
+    "heading": {
+     "zh": "看懂原教案的問題",
+     "en": "See the problem in your current plan"
+    },
+    "summary": {
+     "zh": "找出學生卡在哪裡，檢查原本的設計",
+     "en": "Find where students get stuck and examine the original design"
+    },
+    "unitIds": [
+     "m0",
+     "m1"
+    ]
+   },
+   {
+    "heading": {
+     "zh": "決定學生要學會什麼",
+     "en": "Decide what students should learn"
+    },
+    "summary": {
+     "zh": "寫出學習成果、核心理解與遷移目標",
+     "en": "Write learning outcomes, enduring understandings and transfer goals"
+    },
+    "unitIds": [
+     "m2",
+     "m3"
+    ]
+   },
+   {
+    "heading": {
+     "zh": "設計證據與學習歷程",
+     "en": "Design evidence and the learning journey"
+    },
+    "summary": {
+     "zh": "串起評量、表現任務與教學活動",
+     "en": "Connect assessment, performance tasks and learning activities"
+    },
+    "unitIds": [
+     "m4",
+     "m5",
+     "m6"
+    ]
+   },
+   {
+    "heading": {
+     "zh": "帶回課堂驗證",
+     "en": "Take it back to the classroom"
+    },
+    "summary": {
+     "zh": "檢查對齊、試教，再依證據修正",
+     "en": "Check alignment, teach it, then revise from evidence"
+    },
+    "unitIds": [
+     "m7",
+     "m8"
+    ]
+   }
+  ],
+  "capstoneLead": {
+   "zh": "最後您會完成一份經試教修正的單元教案。",
+   "en": "You will finish with a unit plan you have taught and revised."
+  },
+  "capstoneDetailsLabel": {
+   "zh": "查看期末作品的 10 個部分",
+   "en": "See the 10 parts of the final work"
   }
  },
  "unitFiles": [

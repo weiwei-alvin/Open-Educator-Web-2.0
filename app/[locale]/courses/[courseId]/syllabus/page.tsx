@@ -20,6 +20,13 @@ import { localize } from "@/lib/course/localize";
  * The generic syllabus page (FIX-25): any catalog course that declares a
  * syllabus in its course file gets this page; there is no per-course
  * syllabus route or copy left in the UI messages.
+ *
+ * Reading order (2027-01-01 redesign): first screen says what the
+ * teacher takes away and offers two entries; the three learning routes
+ * come next as single comparable rows; the modules are a scannable
+ * roadmap in four groups; formal detail (CLOs, competency mapping,
+ * capstone parts, course facts) stays on the page inside disclosures
+ * whose headings answer why to open them.
  */
 export const dynamicParams = false;
 
@@ -55,12 +62,46 @@ export default async function SyllabusPage({ params }: Props) {
   const lang = isLocale(locale) ? locale : defaultLocale;
   const competencies = competenciesForCourse(courseId);
 
+  const groups = (s.moduleGroups ?? [])
+    .map((group) => ({
+      ...group,
+      modules: group.unitIds
+        .map((unitId) => view.modules.find((mod) => mod.unitId === unitId))
+        .filter((mod) => mod !== undefined),
+    }))
+    .filter((group) => group.modules.length > 0);
+  const groupedIds = new Set(groups.flatMap((g) => g.modules.map((mod) => mod.unitId)));
+  const ungrouped = view.modules.filter((mod) => !groupedIds.has(mod.unitId));
+
+  const moduleRow = (mod: (typeof view.modules)[number]) => (
+    <li key={mod.unitId} className={styles.moduleRow}>
+      {mod.open ? (
+        <TrackLink className={styles.moduleLink} href={unitHref(locale, courseId, mod.unitId)}>
+          <span className={styles.code}>{mod.label.replace(/^模組\s*|^Module\s*/, "")}</span>
+          <span className={styles.moduleName}>{mod.name}</span>
+          <span aria-hidden="true" className={styles.chevron}>›</span>
+        </TrackLink>
+      ) : (
+        <p className={styles.moduleLink}>
+          <span className={styles.code}>{mod.label.replace(/^模組\s*|^Module\s*/, "")}</span>
+          <span className={styles.moduleName}>{mod.name}</span>
+          <StatusTag>{m.opening}</StatusTag>
+        </p>
+      )}
+      <p className={styles.moduleMeta}>
+        {mod.hours} {m.hoursUnit} · {mod.output}
+      </p>
+    </li>
+  );
+
   return (
     <div className="page">
       <header className={styles.opening}>
         <p className={styles.eyebrow}>{s.eyebrow}</p>
         <h1>{view.title}</h1>
-        <p>{s.intro}</p>
+        <p className={styles.openingQuestion}>{s.intro}</p>
+        {s.outcome && <p className={styles.outcome}>{s.outcome}</p>}
+        {s.meta && <p className={styles.meta}>{s.meta}</p>}
         <p className="action-row">
           {view.firstOpenUnitId && (
             <TrackLink
@@ -71,76 +112,95 @@ export default async function SyllabusPage({ params }: Props) {
               <Icon name="arrow" size={18} />
             </TrackLink>
           )}
+          {s.taster && (
+            <TrackLink className="btn-secondary" href={courseHref(locale, s.taster.courseId)}>
+              {s.taster.label}
+              <Icon name="arrow" size={18} />
+            </TrackLink>
+          )}
+        </p>
+        <p className={styles.statusLine}>
           <StatusTag>{s.status ?? courseMessages.reviewStatus[view.reviewStatus]}</StatusTag>
         </p>
-        <dl className={styles.facts}>
-          {s.facts.map((fact) => (
-            <div key={fact.label} className={styles.fact}>
-              <dt>{fact.label}</dt>
-              <dd>{fact.value}</dd>
-            </div>
-          ))}
-        </dl>
       </header>
 
-      <section className={`${styles.section} reveal`} aria-labelledby="transfer-heading">
-        <h2 id="transfer-heading">{s.transferHeading}</h2>
-        <ul className={styles.list}>
-          {s.transfer.map((item) => (
-            <li key={item}>{item}</li>
-          ))}
-        </ul>
-      </section>
-
-      <details className={`${styles.section} ${styles.details}`}>
-        <summary id="clo-heading">{s.cloHeading}</summary>
-        <p>{s.cloIntro}</p>
-        <ol className={styles.list}>
-          {s.clo.map((item, index) => (
-            <li key={item}>
-              <span className={styles.code}>CLO-{String(index + 1).padStart(2, "0")}</span>
-              {item}
-            </li>
-          ))}
-        </ol>
-      </details>
+      {s.entries && (
+        <section className={`${styles.section} reveal`} aria-labelledby="entries-heading">
+          <h2 id="entries-heading">{s.entriesHeading}</h2>
+          <p>{s.entriesIntro}</p>
+          <ul className={styles.routes}>
+            {s.entries.map((entry) => {
+              const href = entry.unitId
+                ? unitHref(locale, courseId, entry.unitId)
+                : entry.courseId
+                  ? courseHref(locale, entry.courseId)
+                  : undefined;
+              const row = (
+                <>
+                  <span className={styles.routeIntent}>{entry.intent ?? entry.detail}</span>
+                  <span className={styles.routeName}>
+                    {entry.name} · {entry.hours}
+                    {href && <span aria-hidden="true" className={styles.chevron}>›</span>}
+                  </span>
+                </>
+              );
+              return (
+                <li key={entry.name} className={styles.route}>
+                  {href ? (
+                    <TrackLink className={styles.routeLink} href={href}>{row}</TrackLink>
+                  ) : (
+                    <p className={styles.routeLink}>{row}</p>
+                  )}
+                  {entry.courseId && s.taster && (
+                    <p className={styles.routeTaster}>
+                      <TrackLink href={courseHref(locale, s.taster.courseId)}>
+                        {s.taster.label}
+                        <Icon name="arrow" size={16} />
+                      </TrackLink>
+                    </p>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+          {s.note && <p className={styles.note}>{s.note}</p>}
+        </section>
+      )}
 
       <section className={`${styles.section} reveal`} aria-labelledby="modules-heading">
         <h2 id="modules-heading">{s.modulesHeading}</h2>
         <p>{s.modulesIntro}</p>
-        <ol className={styles.moduleCards}>
-          {view.modules.map((mod, index) => (
-            <li
-              key={mod.unitId}
-              className={`${styles.moduleCard} reveal`}
-              style={{ "--reveal-delay": `${index * 60}ms` } as React.CSSProperties}
-            >
-              <p className={styles.moduleHead}>
-                <span className={styles.code}>{mod.label}</span>
-                <span className={styles.hours}>
-                  {mod.hours} {m.hoursUnit}
-                </span>
-              </p>
-              <h3>{mod.name}</h3>
-              <p className={styles.moduleQuestion}>{mod.question}</p>
-              <p className={styles.moduleOutput}>
-                <span>{m.output}</span>
-                {mod.output}
-              </p>
-              {mod.open ? (
-                <p className="action-row">
-                  <TrackLink className="btn-secondary" href={unitHref(locale, courseId, mod.unitId)}>
-                    {m.startModule}
-                    <Icon name="arrow" size={18} />
-                  </TrackLink>
-                  <StatusTag>{m.openNow}</StatusTag>
-                </p>
-              ) : (
-                <StatusTag>{m.opening}</StatusTag>
-              )}
-            </li>
+        {groups.map((group) => (
+          <div key={group.heading} className={styles.moduleGroup}>
+            <h3>{group.heading}</h3>
+            <p className={styles.groupSummary}>{group.summary}</p>
+            <ol className={styles.moduleRows}>{group.modules.map(moduleRow)}</ol>
+          </div>
+        ))}
+        {ungrouped.length > 0 && (
+          <ol className={styles.moduleRows}>{ungrouped.map(moduleRow)}</ol>
+        )}
+      </section>
+
+      <section className={`${styles.section} reveal`} aria-labelledby="transfer-heading">
+        <h2 id="transfer-heading">{s.transferHeading}</h2>
+        <ul className={styles.list}>
+          {s.transfer.slice(0, 3).map((item) => (
+            <li key={item}>{item}</li>
           ))}
-        </ol>
+        </ul>
+        <details className={styles.details}>
+          <summary id="clo-heading">{s.cloDetailsLabel ?? s.cloHeading}</summary>
+          <p>{s.cloIntro}</p>
+          <ol className={styles.list}>
+            {s.clo.map((item, index) => (
+              <li key={item}>
+                <span className={styles.code}>CLO-{String(index + 1).padStart(2, "0")}</span>
+                {item}
+              </li>
+            ))}
+          </ol>
+        </details>
       </section>
 
       {competencies.length > 0 && (
@@ -157,9 +217,7 @@ export default async function SyllabusPage({ params }: Props) {
               );
               return (
                 <li key={c.competencyId}>
-                  <span className={styles.code}>{c.competencyId}</span>
                   {localize(c.label, lang)}
-                  {domain && <>（{domain.code} {localize(domain.name, lang)}）</>}
                   <br />
                   {m.competencyEvidence}：{localize(c.evidenceHint, lang)}
                   {modules.length > 0 && (
@@ -169,6 +227,11 @@ export default async function SyllabusPage({ params }: Props) {
                       {modules.map((mod) => mod.label).join("、")}
                     </>
                   )}
+                  <br />
+                  <span className={styles.code}>
+                    {c.competencyId}
+                    {domain && <> · {domain.code} {localize(domain.name, lang)}</>}
+                  </span>
                 </li>
               );
             })}
@@ -177,41 +240,32 @@ export default async function SyllabusPage({ params }: Props) {
       )}
 
       {s.capstone && (
-        <details className={`${styles.section} ${styles.details}`}>
-          <summary id="capstone-heading">{s.capstoneHeading}</summary>
-          <p>{s.capstoneIntro}</p>
-          <ol className={styles.list}>
-            {s.capstone.map((item) => (
-              <li key={item}>{item}</li>
-            ))}
-          </ol>
-        </details>
-      )}
-
-      {s.entries && (
-        <section className={`${styles.section} reveal`} aria-labelledby="entries-heading">
-          <h2 id="entries-heading">{s.entriesHeading}</h2>
-          <p>{s.entriesIntro}</p>
-          <div className={styles.entries}>
-            {s.entries.map((entry) => (
-              <article key={entry.name} className={styles.entry}>
-                <h3>{entry.name}</h3>
-                <p className={styles.entryHours}>{entry.hours}</p>
-                <p>{entry.detail}</p>
-              </article>
-            ))}
-          </div>
-          {s.taster && (
-            <p className="action-row">
-              <TrackLink className="btn-secondary" href={courseHref(locale, s.taster.courseId)}>
-                {s.taster.label}
-                <Icon name="arrow" size={18} />
-              </TrackLink>
-            </p>
-          )}
-          {s.note && <p className={styles.note}>{s.note}</p>}
+        <section className={`${styles.section} reveal`} aria-labelledby="capstone-heading">
+          <h2 id="capstone-heading">{s.capstoneHeading}</h2>
+          {s.capstoneLead && <p>{s.capstoneLead}</p>}
+          <details className={styles.details}>
+            <summary>{s.capstoneDetailsLabel ?? s.capstoneHeading}</summary>
+            <p>{s.capstoneIntro}</p>
+            <ol className={styles.list}>
+              {s.capstone.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ol>
+          </details>
         </section>
       )}
+
+      <details className={`${styles.section} ${styles.details}`}>
+        <summary>{m.courseInfo}</summary>
+        <dl className={styles.facts}>
+          {s.facts.map((fact) => (
+            <div key={fact.label} className={styles.fact}>
+              <dt>{fact.label}</dt>
+              <dd>{fact.value}</dd>
+            </div>
+          ))}
+        </dl>
+      </details>
     </div>
   );
 }
