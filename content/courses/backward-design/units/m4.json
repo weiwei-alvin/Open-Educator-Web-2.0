@@ -463,6 +463,20 @@
             "zh": "用「若學生能……並說明……，我便有理由相信……」的句式。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "Use the frame: If students can ... and explain ..., I have reason to believe .... Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s41-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "National Research Council. (2001). *Knowing what students know: The science and design of educational assessment* (J. W. Pellegrino, N. Chudowsky, & R. Glaser, Eds.). National Academies Press.",
+          "supports": {
+            "zh": "想深讀看這篇：它把評量建立在「認知—觀察—詮釋」三角上，幫您先想清楚要推論什麼學習，再決定什麼才算證據。",
+            "en": "Read this next: it grounds assessment in the cognition-observation-interpretation triangle, helping you decide what learning you want to infer before deciding what counts as evidence."
+          },
+          "url": "https://doi.org/10.17226/10019"
         }
       ]
     },
@@ -755,6 +769,20 @@
             "zh": "若寫不出決定，該評量可能只是例行公事。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "If you cannot name a decision, the assessment may be mere routine. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s42-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Black, P., & Wiliam, D. (1998). Assessment and classroom learning. *Assessment in Education: Principles, Policy & Practice, 5*(1), 7–74.",
+          "supports": {
+            "zh": "想深讀看這篇：這篇經典回顧說明形成性評量如何真正改變教學，幫您分辨診斷、形成與總結評量各自的用途與時機。",
+            "en": "Read this next: this classic review shows how formative assessment actually changes teaching, helping you distinguish the purposes and timing of diagnostic, formative, and summative assessment."
+          },
+          "url": "https://doi.org/10.1080/0969595980050102"
         }
       ]
     },
@@ -1039,6 +1067,20 @@
             "zh": "把每項證據標記為直接或間接，再看結論是否站得住。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "Label each piece direct or indirect, then check whether the conclusion holds. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s43-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Luce, C., & Kirnan, J. P. (2016). Using indirect vs. direct measures in the summative assessment of student learning in higher education. *Journal of the Scholarship of Teaching and Learning, 16*(4), 75–91.",
+          "supports": {
+            "zh": "想深讀看這篇：實證顯示學生自評的間接證據常高估學習，幫您判斷何時必須看學生實際作品這種直接證據。",
+            "en": "Read this next: its evidence shows indirect self-report measures often overstate learning, helping you judge when you need direct evidence from students' actual work."
+          },
+          "url": "https://doi.org/10.14434/josotl.v16i4.19371"
         }
       ]
     },
@@ -1331,6 +1373,20 @@
             "zh": "逐題問：答錯可能還因為什麼？ 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "For each item ask: what else could cause a wrong answer? Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s44-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Messick, S. (1995). Validity of psychological assessment: Validation of inferences from persons' responses and performances as scientific inquiry into score meaning. *American Psychologist, 50*(9), 741–749.",
+          "supports": {
+            "zh": "想深讀看這篇：它把效度定義為對分數詮釋與用途的整體論證，幫您檢查證據是否足以支持您想下的結論。",
+            "en": "Read this next: it defines validity as an overall argument about score interpretation and use, helping you check whether your evidence is sufficient for the conclusion you want to draw."
+          },
+          "url": "https://doi.org/10.1037/0003-066X.50.9.741"
         }
       ]
     }

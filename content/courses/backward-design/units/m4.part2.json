@@ -282,6 +282,20 @@
             "zh": "寫下每項證據的邊界，避免過度宣稱。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "State each piece of evidence's limits to avoid overclaiming. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s45-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Linn, R. L., Baker, E. L., & Dunbar, S. B. (1991). Complex, performance-based assessment: Expectations and validation criteria. *Educational Researcher, 20*(8), 15–21.",
+          "supports": {
+            "zh": "想深讀看這篇：它提出判斷表現評量的八項準則，幫您在傳統測驗與表現任務之間做有依據的取捨。",
+            "en": "Read this next: it proposes eight criteria for judging performance assessment, helping you choose between traditional tests and performance tasks on solid grounds."
+          },
+          "url": "https://doi.org/10.3102/0013189X020008015"
         }
       ]
     },
