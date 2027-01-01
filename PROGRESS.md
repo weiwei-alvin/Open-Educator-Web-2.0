@@ -6,7 +6,7 @@
 - **評估**：站幾乎全靜態，唯一伺服器功能是回饋 POST 代理；不用 OpenNext，改 Next 靜態輸出（`OEW_STATIC_EXPORT=1`）＋ Pages Function `functions/api/feedback.js`（同 `/api/feedback` 合約，env `FEEDBACK_WORKER_URL`/`FEEDBACK_WORKER_SECRET` 在 Pages 設定）。`npm run build:cloudflare`（`scripts/build-cloudflare.mjs`）把 Vercel 專用 `app/api` 暫移出、輸出 `out/`、產生 `_redirects`（`/`→`/zh`、legacy 課程 308）與 `_headers`（agent 檔 CORS、sandbox CSP）。
 - **配合修改**：學院頁 `?track=` 改前端讀（靜態頁無 server searchParams，連結仍帶 track）；robots/sitemap `force-static`；`lib/seo.ts` siteUrl 改 `https://open-educator-web-2-0.pages.dev`；Worker `ALLOWED_ORIGINS` 加新網域（需重新部署 Worker 才生效）；`docs/supabase-setup.md` Site URL／Redirect／環境變數改 Cloudflare。
 - **驗證（本機）**：`build:cloudflare` 成功全靜態（無 dynamic 路由）、`npm test` 272/272、lint 0 errors（5 既有 warnings）。
-- **未驗證**：Pages 正式部署與全路由、回饋 Function 實送、Worker 新 origin 部署、Supabase redirect 實測。
+- **部署驗證（2027-01-01）**：Pages 專案 `open-educator-web-2-0`（Git 連接，推 main 自動部署，NODE_VERSION=22）已上線 https://open-educator-web-2-0.pages.dev ；`/` 302→`/zh`、中英首頁／學院／大綱／m0／說明／回饋／帳號／成長檔案／agent-manifest／robots／sitemap 全 200、legacy 308 正確。Worker ALLOWED_ORIGINS 已加新網域並實測 `/default/status` 回 agent（secret 未動）。回饋 Function 有回應但 Pages env 未設 `FEEDBACK_WORKER_URL`/`FEEDBACK_WORKER_SECRET`，誠實回 unavailable（同 D-09 密鑰設定待辦）。舊 `open-educator-web.pages.dev` 仍轉 Vercel 備援，未改指新站。Supabase redirect 待戴良維設定實測。
 最後更新：2027-01-01（小卡：D-19 Supabase 帳號＋跨裝置同步，分支 `d19-supabase-sync`，本機 commit 未推送）
 ## 2027-01-01 小卡：D-19 Supabase 同步（使用者裁示 Supabase，零成本免費層）
 
