@@ -757,6 +757,20 @@
             "en": "If your peer asks what evidence to look for, the rewrite is still not specific enough. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on.",
             "zh": "若同儕追問要看什麼證據，表示改寫仍不夠具體。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。"
           }
+        },
+        {
+          "id": "s25-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Harden, R. M. (2002). Learning outcomes and instructional objectives: Is there a difference? *Medical Teacher, 24*(2), 151–155.",
+          "supports": {
+            "zh": "想深讀看這篇：它區分學習成果與教學目標在具體程度與可觀察性上的差別，幫您把模糊目標改寫成學生最後能被看見、被評量的表現。",
+            "en": "Read this next: it distinguishes learning outcomes from instructional objectives in specificity and observability, helping you rewrite vague goals as performances that can finally be seen and assessed."
+          },
+          "url": "https://doi.org/10.1080/0142159022020687"
         }
       ]
     },
@@ -1096,6 +1110,20 @@
             "en": "After trimming, check whether the saved time truly returns to practice and feedback. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on.",
             "zh": "刪減後檢查省下的時間是否真的回到練習與回饋。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。"
           }
+        },
+        {
+          "id": "s26-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Bzowyckyj, A., Bradley, B., Cawley, P., Nuziale, B., & White, S. (2021). Adapting a national framework to inform curricular redesign focused on enhancing student clinical competency. *Pharmacy, 9*(2), 89.",
+          "supports": {
+            "zh": "想深讀看這篇：它示範如何用分層判準重新排定課程主題的優先順序，幫您在時間被砍時先保核心、再刪減次要內容，而不是平均縮水。",
+            "en": "Read this next: it shows how tiered criteria can reprioritize curriculum topics, helping you protect the core and trim the peripheral when time is cut instead of shrinking everything evenly."
+          },
+          "url": "https://doi.org/10.3390/pharmacy9020089"
         }
       ]
     }
