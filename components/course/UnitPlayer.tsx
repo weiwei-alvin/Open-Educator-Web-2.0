@@ -246,11 +246,12 @@ export function UnitPlayer({ locale = "zh", courseId, unit, loadUnit, unitIds, m
               )}
             </p>
           )}
-          {step.blocks.map((block) => (
+          {step.blocks.map((block, blockIndex) => (
             <BlockView
               key={block.id}
               locale={locale}
               block={block}
+              context={blockContext(step.title, step.blocks, blockIndex, locale)}
               progress={progress}
               messages={m}
               onChoose={(key, option) =>
@@ -280,11 +281,21 @@ export function UnitPlayer({ locale = "zh", courseId, unit, loadUnit, unitIds, m
           ) : null}
           <div className={styles.actions}>
             {progress.step > 0 && (
-              <button type="button" className="btn-secondary" onClick={() => goTo(progress.step - 1)}>
+              <button
+                type="button"
+                className="btn-secondary"
+                aria-label={`${m.back}：${fullUnit.steps[progress.step - 1].title}`}
+                onClick={() => goTo(progress.step - 1)}
+              >
                 {m.back}
               </button>
             )}
-            <button type="button" className="btn-primary" onClick={forward} disabled={!stepReady}>
+            <button
+              type="button"
+              className="btn-primary" onClick={forward}
+              aria-label={isLast ? `${m.finish}：${fullUnit.title}` : `${m.next}：${fullUnit.steps[progress.step + 1].title}`}
+              disabled={!stepReady}
+            >
               {isLast ? m.finish : m.next}
             </button>
             <p role="status">{problem}</p>
@@ -303,4 +314,28 @@ export function UnitPlayer({ locale = "zh", courseId, unit, loadUnit, unitIds, m
       </div>
     </div>
   );
+}
+
+/**
+ * Accessible-name context for one block: the section title, plus an
+ * ordinal when sibling blocks share a type and title/prompt (for
+ * example the two knowledge cards in 5.1, both titled "5.1 真實評量",
+ * or the two "Your work" reflections). BlockView prepends this to
+ * region names so a screen-reader region list can tell them apart.
+ */
+function blockContext(
+  stepTitle: string,
+  blocks: Unit<string>["steps"][number]["blocks"],
+  index: number,
+  locale: string,
+): string {
+  const signature = (block: (typeof blocks)[number]) => {
+    const named = block as { title?: string; prompt?: string; name?: string; variant?: string };
+    return `${block.type}:${named.title ?? named.prompt ?? named.name ?? named.variant ?? ""}`;
+  };
+  const mine = signature(blocks[index]);
+  const siblings = blocks.filter((block) => signature(block) === mine);
+  if (siblings.length < 2) return stepTitle;
+  const ordinal = siblings.indexOf(blocks[index]) + 1;
+  return locale === "en" ? `${stepTitle} (${ordinal} of ${siblings.length})` : `${stepTitle}（${ordinal}／${siblings.length}）`;
 }

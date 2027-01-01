@@ -27,15 +27,24 @@ export function WidgetShell({
   kind,
   label,
   title,
+  ariaLabel,
   children,
 }: {
   kind: string;
   label: string;
   title?: string;
+  /**
+   * Distinguishing accessible name for the region. Callers pass the
+   * section context plus the block's own title/prompt, because several
+   * widgets on one page share a title (two knowledge cards both titled
+   * with the section name) or a generic label ("Your work"), and a
+   * screen-reader region list must tell them apart.
+   */
+  ariaLabel?: string;
   children: ReactNode;
 }) {
   return (
-    <section className={`${styles.shell} ${styles[kind] ?? ""}`} aria-label={title ?? label}>
+    <section className={`${styles.shell} ${styles[kind] ?? ""}`} aria-label={ariaLabel ?? (title ? `${label}：${title}` : label)}>
       <p className={styles.kind}>{label}</p>
       {title && <h3 className={styles.title}>{title}</h3>}
       {children}
@@ -61,10 +70,12 @@ export function RichTextBlock({
   image,
   highlight,
   reply,
+  ariaLabel,
   children,
 }: {
   label: string;
   title?: string;
+  ariaLabel?: string;
   body?: string;
   image?: { src: string; alt: string; caption?: string };
   highlight?: string;
@@ -72,7 +83,7 @@ export function RichTextBlock({
   children?: ReactNode;
 }) {
   return (
-    <WidgetShell kind="richText" label={label} title={title}>
+    <WidgetShell kind="richText" label={label} title={title} ariaLabel={ariaLabel}>
       {image && (
         <figure className={styles.figure}>
           {/* Course illustrations are authored assets; plain img keeps static export simple. */}
@@ -95,14 +106,16 @@ export function KnowledgeCard({
   title,
   body,
   points,
+  ariaLabel,
 }: {
   label: string;
   title: string;
   body: string;
   points?: string[];
+  ariaLabel?: string;
 }) {
   return (
-    <WidgetShell kind="knowledge" label={label} title={title}>
+    <WidgetShell kind="knowledge" label={label} title={title} ariaLabel={ariaLabel}>
       <Prose body={body} />
       {points && points.length > 0 && (
         <ul className={styles.points}>
@@ -115,22 +128,29 @@ export function KnowledgeCard({
   );
 }
 
-export type FlipCardData = { id: string; front: ReactNode; back: ReactNode; hint?: string };
+export type FlipCardData = {
+  id: string;
+  front: ReactNode;
+  back: ReactNode;
+  hint?: string;
+  /** Short name of this card's question, for the flip button's aria-label. */
+  label?: string;
+};
 
 /** 翻面卡： recall first; the back is not rendered until flipped. */
-export function FlipCards({ messages: m, title, cards }: { messages: WidgetMessages; title?: string; cards: FlipCardData[] }) {
+export function FlipCards({ messages: m, title, cards, ariaLabel }: { messages: WidgetMessages; title?: string; cards: FlipCardData[]; ariaLabel?: string }) {
   return (
-    <WidgetShell kind="flip" label={m.flipCard} title={title}>
+    <WidgetShell kind="flip" label={m.flipCard} title={title} ariaLabel={ariaLabel}>
       <div className={styles.flipGrid}>
-        {cards.map((card) => (
-          <FlipCard key={card.id} messages={m} card={card} />
+        {cards.map((card, index) => (
+          <FlipCard key={card.id} messages={m} card={card} fallbackLabel={title ? `${title} ${index + 1}` : String(index + 1)} />
         ))}
       </div>
     </WidgetShell>
   );
 }
 
-function FlipCard({ messages: m, card }: { messages: WidgetMessages; card: FlipCardData }) {
+function FlipCard({ messages: m, card, fallbackLabel }: { messages: WidgetMessages; card: FlipCardData; fallbackLabel: string }) {
   const [flipped, setFlipped] = useState(false);
   const panelId = `flip-${card.id}`;
   return (
@@ -142,6 +162,7 @@ function FlipCard({ messages: m, card }: { messages: WidgetMessages; card: FlipC
         className="btn-secondary"
         aria-expanded={flipped}
         aria-controls={panelId}
+        aria-label={`${flipped ? m.flipHide : m.flipShow}：${card.label ?? fallbackLabel}`}
         onClick={() => setFlipped(!flipped)}
       >
         {flipped ? m.flipHide : m.flipShow}
@@ -160,14 +181,16 @@ export function Dialogue({
   messages: m,
   title,
   lines,
+  ariaLabel,
 }: {
   messages: WidgetMessages;
   title?: string;
+  ariaLabel?: string;
   lines: { id: string; speaker: string; text: string; note?: string }[];
 }) {
   const speakers = [...new Set(lines.map((line) => line.speaker))];
   return (
-    <WidgetShell kind="dialogue" label={m.dialogue} title={title}>
+    <WidgetShell kind="dialogue" label={m.dialogue} title={title} ariaLabel={ariaLabel}>
       <ol className={styles.dialogue}>
         {lines.map((line) => (
           <li key={line.id} className={speakers.indexOf(line.speaker) % 2 ? styles.bubbleOther : styles.bubbleSelf}>
@@ -182,11 +205,14 @@ export function Dialogue({
 }
 
 /** 摺疊區塊： read or judge first, expand when ready. */
-export function FoldBlock({ label, title, children }: { label: string; title: string; children: ReactNode }) {
+export function FoldBlock({ label, title, context, children }: { label: string; title: string; context?: string; children: ReactNode }) {
   return (
     <details className={styles.fold}>
       <summary>
         <span className={styles.kind}>{label}</span> {title}
+        {/* Several folds share a title ("Extended reading"); the hidden
+            context keeps each summary's accessible name distinct. */}
+        {context && <span className="visually-hidden">（{context}）</span>}
       </summary>
       <div className={styles.foldBody}>{children}</div>
     </details>
@@ -198,15 +224,17 @@ export function StepReveal({
   messages: m,
   title,
   items,
+  ariaLabel,
 }: {
   messages: WidgetMessages;
   title: string;
+  ariaLabel?: string;
   items: { id: string; title?: string; body: ReactNode }[];
 }) {
   const [shown, setShown] = useState(1);
   const all = shown >= items.length;
   return (
-    <WidgetShell kind="steps" label={m.stepReveal} title={title}>
+    <WidgetShell kind="steps" label={m.stepReveal} title={title} ariaLabel={ariaLabel}>
       <p role="status" className="muted small">
         {m.stepOf.replace("{n}", String(Math.min(shown, items.length))).replace("{m}", String(items.length))}
       </p>
@@ -226,16 +254,21 @@ export function StepReveal({
       <div className={styles.stepControls}>
         {!all && (
           <>
-            <button type="button" className="btn-secondary" onClick={() => setShown(shown + 1)}>
+            <button
+              type="button"
+              className="btn-secondary"
+              aria-label={`${m.nextStep}：${title}${items[shown]?.title ? `（${items[shown].title}）` : ""}`}
+              onClick={() => setShown(shown + 1)}
+            >
               {m.nextStep}
             </button>
-            <button type="button" className="btn-secondary" onClick={() => setShown(items.length)}>
+            <button type="button" className="btn-secondary" aria-label={`${m.showAllSteps}：${title}`} onClick={() => setShown(items.length)}>
               {m.showAllSteps}
             </button>
           </>
         )}
         {all && items.length > 1 && (
-          <button type="button" className="btn-secondary" onClick={() => setShown(1)}>
+          <button type="button" className="btn-secondary" aria-label={`${m.restartSteps}：${title}`} onClick={() => setShown(1)}>
             {m.restartSteps}
           </button>
         )}
@@ -249,20 +282,23 @@ export function Timeline({
   messages: m,
   title,
   items,
+  ariaLabel,
 }: {
   messages: WidgetMessages;
   title: string;
+  ariaLabel?: string;
   items: { id: string; label: string; title?: string; body: string }[];
 }) {
   const [active, setActive] = useState(items[0]?.id);
   const current = items.find((item) => item.id === active) ?? items[0];
   return (
-    <WidgetShell kind="timeline" label={m.timeline} title={title}>
+    <WidgetShell kind="timeline" label={m.timeline} title={title} ariaLabel={ariaLabel}>
       <ol className={styles.timeline}>
         {items.map((item) => (
           <li key={item.id}>
             <button
               type="button"
+              aria-label={`${item.label}（${title}）`}
               aria-pressed={item.id === current?.id}
               className={item.id === current?.id ? styles.nodeActive : styles.node}
               onClick={() => setActive(item.id)}
@@ -283,9 +319,9 @@ export function Timeline({
 }
 
 /** 內嵌互動題外殼： the question itself stays the existing choice/sort/scale. */
-export function InlineQuiz({ messages: m, children }: { messages: WidgetMessages; children: ReactNode }) {
+export function InlineQuiz({ messages: m, ariaLabel, children }: { messages: WidgetMessages; ariaLabel?: string; children: ReactNode }) {
   return (
-    <WidgetShell kind="quiz" label={m.inlineQuiz}>
+    <WidgetShell kind="quiz" label={m.inlineQuiz} ariaLabel={ariaLabel}>
       {children}
     </WidgetShell>
   );
@@ -296,6 +332,7 @@ export function InlineQuiz({ messages: m, children }: { messages: WidgetMessages
 type MediaProps = {
   messages: WidgetMessages;
   title: string;
+  ariaLabel?: string;
   src?: string;
   caption?: string;
   transcript?: string;
@@ -311,9 +348,9 @@ function MediaFallback({ messages: m, caption, transcript }: Omit<MediaProps, "t
   );
 }
 
-export function AudioPlayer({ messages: m, title, src, caption, transcript }: MediaProps) {
+export function AudioPlayer({ messages: m, title, ariaLabel, src, caption, transcript }: MediaProps) {
   return (
-    <WidgetShell kind="media" label={title}>
+    <WidgetShell kind="media" label={title} ariaLabel={ariaLabel}>
       {src ? (
         <figure className={styles.figure}>
           <audio controls preload="metadata" aria-label={title} src={src} />
@@ -330,6 +367,7 @@ export function AudioPlayer({ messages: m, title, src, caption, transcript }: Me
 export function HotspotImage({
   messages: m,
   title,
+  ariaLabel,
   src,
   caption,
   transcript,
@@ -338,7 +376,7 @@ export function HotspotImage({
   const [active, setActive] = useState<string>();
   const current = points.find((point) => point.id === active);
   return (
-    <WidgetShell kind="media" label={title}>
+    <WidgetShell kind="media" label={title} ariaLabel={ariaLabel}>
       {src ? (
         <figure className={`${styles.figure} ${styles.hotspot}`}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -350,7 +388,7 @@ export function HotspotImage({
               className={styles.hotspotPoint}
               style={{ left: `${point.x}%`, top: `${point.y}%` }}
               aria-pressed={point.id === active}
-              aria-label={point.label}
+              aria-label={`${point.label}（${title}）`}
               onClick={() => setActive(point.id)}
             >
               +
@@ -383,9 +421,11 @@ export function AnnotatedAnswerSheet({
   note,
   annotations,
   onAnnotate,
+  ariaLabel,
 }: {
   messages: WidgetMessages;
   title: string;
+  ariaLabel?: string;
   intro?: string;
   lines: { id: string; label?: string; text: string; annotation?: string }[];
   note?: string;
@@ -394,7 +434,7 @@ export function AnnotatedAnswerSheet({
 }) {
   const [open, setOpen] = useState<string>();
   return (
-    <WidgetShell kind="annotated" label={m.annotatedAnswer} title={title}>
+    <WidgetShell kind="annotated" label={m.annotatedAnswer} title={title} ariaLabel={ariaLabel}>
       {intro && <Prose body={intro} />}
       <ol className={styles.answerLines}>
         {lines.map((line) => (
@@ -406,6 +446,7 @@ export function AnnotatedAnswerSheet({
                 <button
                   type="button"
                   className="btn-secondary"
+                  aria-label={`${m.annotation}：${line.label ?? line.text.slice(0, 40)}`}
                   aria-expanded={open === line.id}
                   aria-controls={`annotation-${line.id}`}
                   onClick={() => setOpen(open === line.id ? undefined : line.id)}
@@ -420,7 +461,10 @@ export function AnnotatedAnswerSheet({
               </>
             )}
             <label className={styles.annotateField}>
-              <span>{m.yourAnnotation}</span>
+              <span>
+                {m.yourAnnotation}
+                <span className="visually-hidden">（{line.label ?? line.text.slice(0, 40)}）</span>
+              </span>
               <textarea
                 rows={2}
                 value={annotations[line.id] ?? ""}
@@ -443,9 +487,11 @@ export function VersionTaskCard({
   note,
   picked,
   onPick,
+  ariaLabel,
 }: {
   messages: WidgetMessages;
   title: string;
+  ariaLabel?: string;
   versions: { id: string; label: string; body: string; judgment?: string }[];
   note?: string;
   picked?: string;
@@ -453,12 +499,13 @@ export function VersionTaskCard({
 }) {
   const current = versions.find((version) => version.id === picked) ?? versions[0];
   return (
-    <WidgetShell kind="versionTask" label={m.versionTask} title={title}>
-      <div className={styles.timeline} role="group" aria-label={title}>
+    <WidgetShell kind="versionTask" label={m.versionTask} title={title} ariaLabel={ariaLabel}>
+      <div className={styles.timeline} role="group" aria-label={`${title}（${m.versionTask}）`}>
         {versions.map((version) => (
           <button
             key={version.id}
             type="button"
+            aria-label={`${version.label}（${title}）`}
             aria-pressed={version.id === current?.id}
             className={version.id === current?.id ? styles.nodeActive : styles.node}
             onClick={() => onPick(version.id)}
@@ -488,9 +535,11 @@ export function EditableWorksheet({
   note,
   values,
   onEdit,
+  ariaLabel,
 }: {
   messages: WidgetMessages;
   title: string;
+  ariaLabel?: string;
   intro?: string;
   fields: { id: string; label: string; original: string; hint?: string }[];
   note?: string;
@@ -498,7 +547,7 @@ export function EditableWorksheet({
   onEdit: (fieldId: string, text: string) => void;
 }) {
   return (
-    <WidgetShell kind="worksheet" label={m.editableWorksheet} title={title}>
+    <WidgetShell kind="worksheet" label={m.editableWorksheet} title={title} ariaLabel={ariaLabel}>
       {intro && <Prose body={intro} />}
       {fields.map((field) => (
         <div key={field.id} className={styles.worksheetField}>
@@ -506,7 +555,10 @@ export function EditableWorksheet({
           <p className="muted small">{m.originalText}</p>
           <Prose body={field.original} />
           <label className={styles.annotateField}>
-            <span>{m.rewriteHere}</span>
+            <span>
+              {m.rewriteHere}
+              <span className="visually-hidden">（{field.label}）</span>
+            </span>
             <textarea
               rows={3}
               value={values[field.id] ?? field.original}
@@ -528,9 +580,11 @@ export function DotPlot({
   total,
   series,
   note,
+  ariaLabel,
 }: {
   messages: WidgetMessages;
   title: string;
+  ariaLabel?: string;
   total: number;
   series: { id: string; label: string; count: number; note?: string }[];
   note?: string;
@@ -538,12 +592,13 @@ export function DotPlot({
   const [active, setActive] = useState(series[0]?.id);
   const current = series.find((item) => item.id === active) ?? series[0];
   return (
-    <WidgetShell kind="dotPlot" label={m.dotPlot} title={title}>
-      <div className={styles.timeline} role="group" aria-label={title}>
+    <WidgetShell kind="dotPlot" label={m.dotPlot} title={title} ariaLabel={ariaLabel}>
+      <div className={styles.timeline} role="group" aria-label={`${title}（${m.dotPlot}）`}>
         {series.map((item) => (
           <button
             key={item.id}
             type="button"
+            aria-label={`${item.label}（${title}）`}
             aria-pressed={item.id === current?.id}
             className={item.id === current?.id ? styles.nodeActive : styles.node}
             onClick={() => setActive(item.id)}
@@ -576,21 +631,24 @@ export function SubjectCaseCard({
   title,
   columns,
   subjects,
+  ariaLabel,
 }: {
   messages: WidgetMessages;
   title: string;
+  ariaLabel?: string;
   columns: [string, string];
   subjects: { id: string; label: string; cells: [string, string] }[];
 }) {
   const [active, setActive] = useState(subjects[0]?.id);
   const current = subjects.find((subject) => subject.id === active) ?? subjects[0];
   return (
-    <WidgetShell kind="subjectCase" label={m.subjectCase} title={title}>
-      <div className={styles.timeline} role="group" aria-label={title}>
+    <WidgetShell kind="subjectCase" label={m.subjectCase} title={title} ariaLabel={ariaLabel}>
+      <div className={styles.timeline} role="group" aria-label={`${title}（${m.subjectCase}）`}>
         {subjects.map((subject) => (
           <button
             key={subject.id}
             type="button"
+            aria-label={`${subject.label}（${title}）`}
             aria-pressed={subject.id === current?.id}
             className={subject.id === current?.id ? styles.nodeActive : styles.node}
             onClick={() => setActive(subject.id)}

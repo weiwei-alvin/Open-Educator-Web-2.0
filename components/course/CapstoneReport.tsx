@@ -68,7 +68,7 @@ export function CapstoneReport({ courseId, locale, unitIds, messages: m }: Props
             {piece.status === "missing" ? m.missing : m.draft}
             {" · "}
             {m.from} {piece.from.map((id) => id.toUpperCase()).join("、")}{" "}
-            <Link href={unitHref(locale, courseId, piece.from[0])}>{m.edit}</Link>
+            <Link href={unitHref(locale, courseId, piece.from[0])} aria-label={`${m.edit}：${m.pieces[piece.id as keyof typeof m.pieces]}`}>{m.edit}</Link>
             {piece.text && <p style={{ whiteSpace: "pre-wrap" }}>{piece.text}</p>}
           </li>
         ))}

@@ -57,22 +57,20 @@ export function SiteHeader({ locale, messages, rounds }: Props) {
   }, [menuOpen, setMenuOpen]);
 
   return (
-    <header className={styles.header}>
+    <header className={styles.header} role="banner">
       <div className={styles.inner}>
         <Link href={`/${locale}`} className={styles.brand} translate="no">
           {/* eslint-disable-next-line @next/next/no-img-element -- static brand mark from the icon pack */}
           <img src="/logo/oew.svg" width={40} height={40} alt="" className={styles.logo} />
           {messages.siteName}
         </Link>
-        <BackupMenu messages={messages.backup} />
-        <Link
-          href={switchLocalePath(pathname, target.locale)}
-          hrefLang={htmlLang[target.locale]}
-          lang={htmlLang[target.locale]}
-          className={styles.language}
-        >
-          {target.name}
-        </Link>
+        {/* DOM order matches the visual order (brand, nav, backup,
+            language) so the Tab sequence reads the same way the header
+            looks. The menu button sits before the nav it controls; on
+            desktop it is display:none, so Tab goes brand -> nav ->
+            backup -> language. Grid placement in SiteHeader.module.css
+            keeps the phone top row (brand, backup, language, menu)
+            unchanged. No positive tabIndex anywhere. */}
         <button
           type="button"
           ref={menuButtonRef}
@@ -113,6 +111,17 @@ export function SiteHeader({ locale, messages, rounds }: Props) {
             })}
           </ul>
         </nav>
+        <div className={styles.backup}>
+          <BackupMenu messages={messages.backup} />
+        </div>
+        <Link
+          href={switchLocalePath(pathname, target.locale)}
+          hrefLang={htmlLang[target.locale]}
+          lang={htmlLang[target.locale]}
+          className={styles.language}
+        >
+          {target.name}
+        </Link>
       </div>
     </header>
   );

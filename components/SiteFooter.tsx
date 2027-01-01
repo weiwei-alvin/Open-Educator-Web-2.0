@@ -5,7 +5,7 @@ import styles from "./SiteFooter.module.css";
 
 export function SiteFooter({ messages, locale }: { messages: Messages["common"]; locale: string }) {
   return (
-    <footer className={styles.footer}>
+    <footer className={styles.footer} role="contentinfo">
       <div className={styles.inner}>
         <p className={styles.mission}>{messages.footer.mission}</p>
         <p className="muted small">{messages.footer.preview}</p>

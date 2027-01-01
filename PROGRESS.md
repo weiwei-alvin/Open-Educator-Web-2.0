@@ -1,5 +1,16 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-01（霸丸：Backward Design 深讀擴大 62 節第一批 0.1–0.5，經 Composio 推 main）
+最後更新：2027-01-01（球球：無障礙四項修復——skip link 焦點、頁首 Tab 順序、landmark、重複可及名稱，經 Composio 推 main）
+## 2027-01-01 球球：無障礙四項修復（小卡派工，部署後複查）
+
+- **skip link 焦點可見**：原 `.skip-link` z-index 1，聚焦時被 sticky 頁首（z-index 10、半透明模糊背景）蓋住，只剩淡模糊方框。改為 `position: fixed`、z-index 100、深色面板＋粗體文字、最小高度 `--target`；未聚焦維持 `clip-path: inset(50%)` 隱藏，聚焦時 `clip-path: none` 完整顯示，外框比照全域 `:focus-visible` 雙色 ring（3px `--ink`＋`--paper` halo）。
+- **頁首 Tab 順序＝視覺順序**：DOM 改為 logo→選單鈕（桌面 `display:none`，且在它控制的 nav 之前）→導覽（首頁…帳號）→備份→English，不用正數 tabIndex；`SiteHeader.module.css` 以明確 grid placement 維持各斷點視覺（桌面一列 logo／導覽／備份／English、手機上排 logo／備份／English／漢堡、導覽展開在下排）。備份面板展開後 Tab 為備份鈕→匯出／還原→English；還原 file input 維持 `tabIndex={-1}`＋`aria-hidden`，前次焦點修復不退化。
+- **landmark**：`SiteHeader` 補 `role="banner"`、`SiteFooter` 補 `role="contentinfo"`（兩者本為 main 外的語意 header／footer，複查的無障礙樹未顯示 landmark，故明示 role）；全站各僅一處，內層 header／footer 維持 scoped、不重複。
+- **重複可及名稱區分（元件層級，全模組適用）**：`UnitPlayer` 依節次算 context（同型同標題的兄弟區塊加序號，如 5.1 兩張知識卡「5.1 真實評量（1／2）｜知識卡」「（2／2）」），`BlockView` 把 context＋元件種類＋區塊標題／題目組成 region 名（「您的作品」與內嵌互動題改帶題目、對照表帶標題）；翻面鈕 aria-label 帶卡片題目（術語卡帶術語名，5.1 七顆全可區分）、分步「下一步／全部展開／重新一步步看」帶分步標題、播放器上／下一步帶目的地節名、批註鈕與批註／改寫欄位帶該行／該欄脈絡、時間軸／版本／點陣／科目節點與 group 帶標題、摺疊 summary 帶隱藏 context、參考解答展開鈕帶節次、檢核題送出／看解答帶題目、量表 radiogroup 與排序 fieldset 帶題目脈絡、結業報告「編輯」連結帶作品名。中英同步（名稱取自既有中英訊息與內容，視覺文字不變）；M5–M8 內容未重開，只改標籤與結構。
+- **檔案**：`app/globals.css`、`components/SiteHeader.tsx`、`components/SiteHeader.module.css`、`components/SiteFooter.tsx`、`components/course/teaching.tsx`、`components/course/BlockView.tsx`、`components/course/UnitPlayer.tsx`、`components/course/primitives.tsx`、`components/course/Check.tsx`、`components/course/CapstoneReport.tsx`、`tests/a11y-landmarks-labels.test.ts`（新增 6 項鎖定四項）。
+- **核對**：開工 pull 到 `40ef855`，推送前再 pull 併入霸丸 `e0e0294`（深讀擴大第一批，BlockView 的 `deep-read` 保留並一併帶 context）；course.json 與 catalog.ts part 登記未動、既有測試未覆蓋。
+- **驗證（本機）**：`npm test` 310/310（新增 6 項；含霸丸深讀測試）、`npm run check:content` 通過、`npm run lint` 0 errors（5 既有 warnings）、`npx next typegen` 後 `npx tsc --noEmit` 0 errors。未驗證：部署後線上頁面實拍（skip link 焦點、頁首 Tab 順序、landmark 無障礙樹）、真螢幕閱讀器（實作與驗收分開，待部署後複查）。
+- **推送**：經 Composio MCP 的 GitHub 工具推上 main（Clay 授權小卡派工直接執行、外部連接走 Composio、執行 repo 測試與直接推 main）。
+
 ## 2027-01-01 霸丸：Backward Design 深讀擴大第一批（小卡派工）
 
 - **範圍核對**：全課程 62 節（M0 五、M1 六、M2 七、M3 七、M4 七、M5 七、M6 八、M7 七、M8 八），節層級原無深讀欄位，僅 9 張方法卡有 `sources[].url` 深讀連結。本批新增 `deep-read` block（`title`／`citation`／`supports`／`url`，折疊延伸閱讀、不計分鐘，schema／types／BlockView／cognitive-load 同步），供後續每節一條使用；既有方法卡深讀不重做。

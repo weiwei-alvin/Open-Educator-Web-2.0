@@ -4,7 +4,7 @@
   margin-inline: auto;
   padding: var(--space-1) var(--gutter);
   display: grid;
-  grid-template-columns: 1fr auto auto;
+  grid-template-columns: minmax(0, 1fr) auto auto;
   align-items: center;
   column-gap: var(--space-3);
 }
@@ -25,7 +25,14 @@
   text-decoration: none;
 }
 .inner a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
-.nav { grid-column: 1 / -1; }
+/* DOM order is brand, menu button, nav, backup, language (Tab order
+   matches the desktop visual order); explicit grid placement keeps
+   each breakpoint's visual layout as before. */
+.brand { grid-column: 1; grid-row: 1; }
+.backup { grid-column: 2; grid-row: 1; display: inline-flex; align-items: center; }
+.language { grid-column: 3; grid-row: 1; }
+.menuButton { grid-column: 4; grid-row: 1; }
+.nav { grid-column: 1 / -1; grid-row: 2; }
 .nav ul { display: flex; flex-wrap: wrap; column-gap: var(--space-3); }
 /* Phones/tablets (2027-01-01 ruling): the nav collapses behind a
    hamburger button instead of scrolling sideways. Desktop (>= 62rem)
@@ -97,6 +104,8 @@
 @media (min-width: 62rem) {
   .inner { grid-template-columns: 1fr auto auto auto; }
   .nav { grid-column: 2; grid-row: 1; }
+  .backup { grid-column: 3; }
+  .language { grid-column: 4; }
 }
 
 .header { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--color-bg) 92%, transparent); backdrop-filter: blur(8px); }

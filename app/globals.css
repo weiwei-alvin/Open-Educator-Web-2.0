@@ -59,15 +59,38 @@ a, button { touch-action: manipulation; }
 /* Read out, not shown. */
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
+/* The skip link must sit above the sticky header (z-index 10, blurred
+   translucent background): underneath it, the focused link showed only
+   as a faint blurred box with unreadable text. Fixed positioning also
+   keeps it in view when focus returns to it after scrolling. */
 .skip-link {
-  position: absolute;
-  z-index: 1;
+  position: fixed;
+  z-index: 100;
   inset: var(--space-1) auto auto var(--space-1);
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target);
   padding: var(--space-1) var(--space-2);
   background: var(--color-panel);
   color: var(--color-on-panel);
+  font-weight: 700;
+  text-decoration: none;
 }
 .skip-link:not(:focus) { clip-path: inset(50%); }
+.skip-link:focus {
+  clip-path: none;
+  width: auto;
+  height: auto;
+  overflow: visible;
+  white-space: normal;
+}
+/* Same two-tone ring as the global :focus-visible, stated here so the
+   dark skip-link panel keeps a readable outline of its own. */
+.skip-link:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px var(--paper), 0 0 0 7px var(--paper);
+}
 main:focus { outline: none; box-shadow: none; }
 
 /* A page with a paper version prints that version only. */

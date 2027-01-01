@@ -37,6 +37,7 @@ export function GatedReveal({
   lockedText,
   showText,
   hideText,
+  label,
   children,
 }: {
   id: string;
@@ -44,6 +45,8 @@ export function GatedReveal({
   lockedText: string;
   showText: string;
   hideText: string;
+  /** Context that distinguishes this reveal button from others on the page. */
+  label?: string;
   children: ReactNode;
 }) {
   const [expanded, setExpanded] = useState(false);
@@ -61,6 +64,7 @@ export function GatedReveal({
       <button
         type="button"
         className="btn-secondary"
+        aria-label={label ? `${shown ? hideText : showText}：${label}` : undefined}
         aria-expanded={shown}
         aria-controls={panelId}
         onClick={() => setExpanded(!shown)}

@@ -74,11 +74,11 @@ export function Check({ block, progress, messages: m, onTry, onReveal }: Props) 
       })}
       {!over && (
         <div className={`${buttons.actions} ${styles.submit}`}>
-          <button type="button" className={buttons.main} onClick={submit}>
+          <button type="button" className={buttons.main} aria-label={`${m.submit}：${block.prompt}`} onClick={submit}>
             {m.submit}
           </button>
           {canReveal && (
-            <button type="button" className={buttons.quiet} onClick={onReveal}>
+            <button type="button" className={buttons.quiet} aria-label={`${m.reveal}：${block.prompt}`} onClick={onReveal}>
               {m.reveal}
             </button>
           )}
