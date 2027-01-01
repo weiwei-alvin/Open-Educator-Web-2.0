@@ -88,6 +88,14 @@ export type MethodCardBlock<L> = Of<"method-card", {
 }>;
 
 /** One point on one card: a rule, a term, or a worked example. */
+/** One further-reading reference per section; folded optional reading, not counted in minutes. */
+export type DeepReadBlock<L> = Of<"deep-read", {
+  title: L;
+  /** `citation` is the original reference, shown as is in both languages. */
+  citation: string;
+  supports: L;
+  url: string;
+}>;
 export type KnowledgeCardBlock<L> = Of<"knowledge-card", {
   title: L;
   body: L;
@@ -189,6 +197,7 @@ export type RenderedBlock<L> =
   | SortBlock<L>
   | GlossaryBlock<L>
   | MethodCardBlock<L>
+  | DeepReadBlock<L>
   | KnowledgeCardBlock<L>
   | FlipCardBlock<L>
   | DialogueBlock<L>
@@ -214,6 +223,7 @@ export const renderedTypes: readonly string[] = [
   "sort",
   "glossary",
   "method-card",
+  "deep-read",
   "knowledge-card",
   "flip-card",
   "dialogue",

@@ -523,6 +523,20 @@
               }
             }
           ]
+        },
+        {
+          "id": "s01-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Soderstrom, N. C., & Bjork, R. A. (2015). Learning versus performance: An integrative review. *Perspectives on Psychological Science, 10*(2), 176–199.",
+          "supports": {
+            "zh": "想深讀看這篇：它區分課堂當下的表現與長期保留、遷移的學習，正好說明為什麼 92% 的即時正確率推論不到兩週後的獨立使用，幫您把終點證據定在拿掉提示之後。",
+            "en": "Read this next: it separates performance during a lesson from learning shown by long-term retention and transfer, which is why 92% immediate accuracy does not imply independent use two weeks later — and why your end-point evidence should come after the prompts are removed."
+          },
+          "url": "https://doi.org/10.1177/1745691615569000"
         }
       ]
     },
@@ -1607,6 +1621,20 @@
             "en": "Reference analysis: the blind spot is that when the activity comes first, the goal must fit the game; students may leave happy without moving towards any nameable performance. The question to add: “When this game ends, what should students be able to do that they could not do at the start?” If it can be answered, the game is a tool; if not, change the game or its rules. The over-corrected response is telling the teacher to cancel all games — engagement is a real asset; the problem is not the game but the missing end point it should serve."
           },
           "variant": "note"
+        },
+        {
+          "id": "s02-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Westerman, D. A. (1991). Expert and novice teacher decision making. *Journal of Teacher Education, 42*(4), 292–305.",
+          "supports": {
+            "zh": "想深讀看這篇：它比較專家與新手教師在備課、教學與反思三階段的決策，幫您看清自己的備課起點如何默默決定後面的選擇。",
+            "en": "Read this next: it compares expert and novice teachers' decisions across planning, teaching and reflection, helping you see how your planning starting point quietly shapes every later choice."
+          },
+          "url": "https://doi.org/10.1177/002248719104200407"
         }
       ]
     }

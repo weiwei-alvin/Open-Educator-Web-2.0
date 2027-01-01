@@ -2,7 +2,7 @@
 
 import { openAccess } from "@/lib/course/access";
 import { rubricKey, rubricMark, type Progress } from "@/lib/course/progress";
-import { isCheck, type Block, type CaseBlock, type ChoiceBlock, type MethodCardBlock, type GlossaryBlock, type MultiBlock, type ScaleBlock, type SortBlock, type TextBlock } from "@/lib/course/types";
+import { isCheck, type Block, type CaseBlock, type ChoiceBlock, type MethodCardBlock, type DeepReadBlock, type GlossaryBlock, type MultiBlock, type ScaleBlock, type SortBlock, type TextBlock } from "@/lib/course/types";
 import type { PlayerMessages } from "@/lib/course/player-messages";
 import { Check } from "./Check";
 import { splitExtended } from "@/lib/course/cognitive-load";
@@ -114,6 +114,12 @@ export function BlockView({ locale, block, progress, messages, onChoose, onWrite
       return (
         <FoldBlock label={messages.extendedReading} title={block.name}>
           <MethodCard block={block} messages={messages} />
+        </FoldBlock>
+      );
+    case "deep-read":
+      return (
+        <FoldBlock label={messages.extendedReading} title={block.title}>
+          <DeepRead block={block} messages={messages} />
         </FoldBlock>
       );
     case "knowledge-card":
@@ -347,6 +353,19 @@ function MethodCard({ block, messages }: { block: MethodCardBlock<string>; messa
         ))}
       </ul>
       <p className="muted small">{m.note}</p>
+    </section>
+  );
+}
+
+function DeepRead({ block, messages }: { block: DeepReadBlock<string>; messages: PlayerMessages }) {
+  return (
+    <section className="stack prose" aria-labelledby={`title-${block.id}`}>
+      <h3 id={`title-${block.id}`}>{block.title}</h3>
+      <p>
+        <span lang="en"><a href={block.url}>{block.citation}</a></span>
+      </p>
+      <p>{block.supports}</p>
+      <p className="muted small">{messages.method.note}</p>
     </section>
   );
 }

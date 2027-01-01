@@ -373,6 +373,9 @@
                         "$ref": "#/$defs/method-card"
                       },
                       {
+                        "$ref": "#/$defs/deep-read"
+                      },
+                      {
                         "$ref": "#/$defs/worksheet"
                       },
                       {
@@ -1924,6 +1927,40 @@
               }
             }
           }
+        }
+      }
+    },
+    "deep-read": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "title",
+        "citation",
+        "supports",
+        "url"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "deep-read"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "citation": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "supports": {
+          "$ref": "#/$defs/localized"
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https://"
         }
       }
     }

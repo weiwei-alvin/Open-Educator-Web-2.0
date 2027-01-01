@@ -28,7 +28,7 @@ export function splitExtended(body: string | undefined): { core: string[]; exten
  * Planned minutes per step, re-estimated from content (D-14): reading
  * load from the Chinese text length plus a fixed allowance per
  * interactive block. Folded supplementary blocks (method cards,
- * glossary) are optional extended reading and do not count. The raw
+ * glossary, deep-read) are optional extended reading and do not count. The raw
  * estimate is then scaled inside each module so module totals stay at
  * the planned workload (24 hours for the whole course, including
  * offline practice); the per-step split follows the content instead
@@ -69,7 +69,7 @@ function zhChars(value: unknown): number {
 export function stepWeight(blocks: { type: string }[]): number {
   let weight = 0;
   for (const block of blocks) {
-    if (block.type === "method-card" || block.type === "glossary") continue;
+    if (block.type === "method-card" || block.type === "glossary" || block.type === "deep-read") continue;
     weight += zhChars(block) / 300 + (ACTIVITY_MINUTES[block.type] ?? 0);
   }
   return weight;

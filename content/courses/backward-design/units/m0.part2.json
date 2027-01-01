@@ -628,6 +628,20 @@
             "en": "Summary: engagement and learning outcomes need separate observation; different assessments provide different kinds of evidence; and teachers need to check that the evidence collected answers the original teaching question. How to build effective teaching design begins in the next module.\n\nConcept: engagement, practice performance, and independent application are three different layers, to be observed separately. Engagement answers “were students involved?”, practice answers “can they do it with support?”, independent application answers “can they still do it without support, in a new situation?”. Good example: a teacher records three columns — who was engaged today, who answered practice correctly, who used it unprompted — and the comparison shows exactly which layer has the problem. Poor example: recording only “great atmosphere, students were happy”, leaving no data to explain weak writing the next week. Worked breakdown: recall a recent lesson you judged successful and sort its evidence into the three layers; whichever layer is empty is the design gap to fill first in the next module."
           },
           "variant": "note"
+        },
+        {
+          "id": "s03-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Biggs, J. (1996). Enhancing teaching through constructive alignment. *Higher Education, 32*(3), 347–364.",
+          "supports": {
+            "zh": "想深讀看這篇：它是建構對齊的原始論述，說明目標、教學活動與評量如何指向同一個表現，幫您用三格對齊檢查一堂看似成功的課。",
+            "en": "Read this next: the original statement of constructive alignment, showing how objectives, teaching activities and assessment can point at the same performance — the lens for checking a lesson that only looks successful."
+          },
+          "url": "https://doi.org/10.1007/BF00138871"
         }
       ]
     },
@@ -1084,6 +1098,20 @@
               }
             }
           ]
+        },
+        {
+          "id": "s04-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Kennedy, M. M. (2016). How does professional development improve teaching? *Review of Educational Research, 86*(4), 945–980.",
+          "supports": {
+            "zh": "想深讀看這篇：它檢視教師專業發展如何真正改變課堂實踐，提醒您選一個真實、可教、可觀察的單元來改造，而不是停在紙上設計。",
+            "en": "Read this next: it reviews how teacher professional development actually changes classroom practice, a reminder to choose a real, teachable, observable unit to redesign rather than leaving the work on paper."
+          },
+          "url": "https://doi.org/10.3102/0034654315626800"
         }
       ]
     },
@@ -1513,6 +1541,20 @@
               ]
             }
           ]
+        },
+        {
+          "id": "s05-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Larrivee, B. (2000). Transforming teaching practice: Becoming the critically reflective teacher. *Reflective Practice, 1*(3), 293–307.",
+          "supports": {
+            "zh": "想深讀看這篇：它提出批判反思教師的框架，幫您把診斷檔案的快照與初始假設寫成日後能檢驗、能推翻的紀錄，而不是感覺。",
+            "en": "Read this next: its framework for the critically reflective teacher helps you turn your diagnostic snapshot and initial hypothesis into a record you can later test and overturn, rather than a feeling."
+          },
+          "url": "https://doi.org/10.1080/713693162"
         }
       ]
     }

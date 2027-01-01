@@ -1,5 +1,14 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-01（霸丸：Backward Design 深讀清單九卡補齊，經 Composio 推 main）
+最後更新：2027-01-01（霸丸：Backward Design 深讀擴大 62 節第一批 0.1–0.5，經 Composio 推 main）
+## 2027-01-01 霸丸：Backward Design 深讀擴大第一批（小卡派工）
+
+- **範圍核對**：全課程 62 節（M0 五、M1 六、M2 七、M3 七、M4 七、M5 七、M6 八、M7 七、M8 八），節層級原無深讀欄位，僅 9 張方法卡有 `sources[].url` 深讀連結。本批新增 `deep-read` block（`title`／`citation`／`supports`／`url`，折疊延伸閱讀、不計分鐘，schema／types／BlockView／cognitive-load 同步），供後續每節一條使用；既有方法卡深讀不重做。
+- **第一批五節**：0.1 Soderstrom & Bjork (2015)、0.2 Westerman (1991)、0.3 Biggs (1996)、0.4 Kennedy (2016)、0.5 Larrivee (2000)，各在節末補一條「想深讀看這篇」，附 DOI 公開連結與一句話推薦理由，中英同步、中文「您」。五條文獻標題／作者／年份／期刊卷期頁碼／DOI 經公開來源查證（2027-01-01），待補 0 條；Biggs DOI 連結抓取器重導向失敗未實際開啟，其餘 DOI 已開啟核對，未讀全文，supports 只寫推薦理由。剩 57 節待後續批次。
+- **檔案**：`lib/course/types.ts`、`lib/course/cognitive-load.ts`、`components/course/BlockView.tsx`、`content/course.schema.json`、`units/m0.json`（87,006 bytes）、`units/m0.part2.json`（88,744 bytes）、`tests/deep-read.test.ts`（新增 1 項）。part 登記不變，course.json 與 catalog.ts 未動。
+- **核對**：開工 pull，main 停在 `40ef855`（九卡深讀）；推送前再核對遠端與 part 登記、既有測試，未覆蓋他人工作。
+- **驗證（本機）**：`npm test` 304/304（新增深讀測試 1 項；基準 303/303）、`npm run check:content` 通過、`npm run lint` 0 errors（5 既有 warnings）、`npx next typegen` 後 `npx tsc --noEmit` 0 errors。未驗證：Biggs DOI 實際開啟、部署後線上頁面、螢幕閱讀器（實作與驗收分開）。
+- **推送**：經霸丸自己的 Composio 連接推上 main（Dave 同意處理此 repo；所有連接走 Composio、用霸丸自己的連接）。
+
 ## 2027-01-01 霸丸：Backward Design 深讀清單（小卡派工）
 
 - **深讀條目**：9 張方法卡（M0–M8 各一）各在 `sources` 末尾補一條「想深讀看這篇」：M0 Hattie & Timperley (2007)、M1 Richards (2013)、M2 Krathwohl (2002)、M3 Barnett & Ceci (2002)、M4 Kane (2013)、M5 Gulikers et al. (2004)、M6 van de Pol et al. (2010)、M7 Cohen (1987)、M8 Black & Wiliam (2009)，皆附 DOI 公開連結（`sources[].url`）與一句話推薦理由，中英同步、中文「您」。九條文獻標題／作者／年份／期刊卷期頁碼／DOI 經公開來源查證（2027-01-01），待補 0 條；未逐一實際開啟 DOI 連結、未讀全文，supports 只寫推薦理由。
