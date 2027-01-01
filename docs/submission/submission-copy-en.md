@@ -96,4 +96,3 @@ with their source honestly labelled there.
 - <2 分鐘 YouTube 錄製與連結補上。
 - 示範呼叫端部署核准後，補同意卡截圖、同意前零請求紀錄、邀請走完摘要。
 - check_site P1–P6 在能直連公開站的 Chrome 機器重跑。
-- README 英文完整版（目前主要中文，僅首段英文簡介）。

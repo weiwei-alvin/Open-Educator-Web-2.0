@@ -1,5 +1,13 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-01（球球：英文投稿文案定版草稿，經 Composio 推 main）
+最後更新：2027-01-01（球球：README 英文完整版，經 Composio 推 main）
+## 2027-01-01 球球：README 英文完整版（小卡派工）
+
+- **README**：新增 `README.en.md` 完整英文版，與中文 `README.md` 互連（中文版頂部加語言連結），章節對應中文版：目前狀態、啟動、目錄、介面文字、課程、微課程、示範呼叫端、我的學習。
+- **誠實標示**：試行草稿未經專家審查、不宣稱成效；回饋後端未接線送出回 unavailable、`agent_mcp.available` 仍為 false、示範呼叫端未公開部署、check_site 檔案面 22/22 PASS 但 P1 環境限制未完成不宣稱通過、YouTube 待錄、登入與書庫未實作。
+- **清單**：OPT-05 英文材料列更新為文案定版草稿＋README 英文完整版完成；submission-copy-en 待定事項移除 README 一項。
+- **核對**：開工拉最新 main `d6e3939`，內容檔未動，part 登記不變。
+- **驗證（本機）**：`npm test` 321/321、`npm run check:content` 通過、lint 0 errors（6 warnings）、`next typegen` 後 `tsc --noEmit` 0 errors。未驗證：部署後線上頁面（實作與驗收分開）。
+- **推送**：經 Composio 推 main（小卡派工，Clay 授權球球接小卡派工並直接推 main）。
 ## 2027-01-01 球球：英文投稿文案定版草稿（小卡派工）
 
 - **文案**：新增 `docs/submission/submission-copy-en.md`，把 FIX-23 英文草稿整理成定版草稿：一言、短版（約 60 字）、長版（約 220 字）、評審走查路徑（公開 URL、免登入免金鑰）、誠實狀態段。照實標示：試行草稿未經專家審查、pilot 進行中不宣稱成效／社群／跨站寫入、回饋後端未接線送出回 unavailable、示範呼叫端未公開部署（同意卡截圖／零請求紀錄／邀請摘要待蒐集）、check_site 檔案面 22/22 PASS 但 P1 環境限制未完成不宣稱通過、YouTube 待錄、登入與書庫未實作。

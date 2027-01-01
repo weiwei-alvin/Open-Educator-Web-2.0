@@ -1,4 +1,6 @@
 # Open-Educator-Web-2.0
+
+繁體中文 | [English](README.en.md)
 Open Educator Web 2.0 — Next.js + Cloudflare Pages（Vercel 備援）+ Supabase. A professional growth and training space for every educator: real courses, shared experiments, and a private growth portfolio.
 
 
