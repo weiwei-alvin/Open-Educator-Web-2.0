@@ -2,12 +2,266 @@
   "id": "m8",
   "steps": [
     {
+      "id": "s84",
+      "title": {
+        "zh": "8.4 匿名學生作品分析",
+        "en": "8.4 Analysing Anonymous Learner Work"
+      },
+      "minutes": 22,
+      "blocks": [
+        {
+          "id": "m8-obj-8-4",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：完成本節後，您能在保護隱私下分析匿名作品，找出共同模式與教學含義。\n\n本節建議時間 30 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
+            "en": "Section goal: By the end, you can analyse anonymous learner work while protecting privacy and identifying patterns with teaching implications.\n\nSuggested time for this section: 30 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
+          },
+          "variant": "goal"
+        },
+        {
+          "id": "s84-scene",
+          "type": "text",
+          "body": {
+            "zh": "先走進這間教室：試教後收回二十八份短文，陳老師逐份批改，越改越灰心：錯誤五花八門，好像每個人卡的地方都不同。她在紀錄上寫「學生程度落差大」，決定下一堂全部重教。隔天她把作品匿名攤開分類，才發現其實只有兩種主要模式：一種是只寫主張、沒有證據連結；另一種是證據有了，卻選了跟主張無關的細節。還有兩份是例外，寫得完整但用詞不精確。逐份批改看見的是個人，分類看見的才是教學要處理的模式。",
+            "en": "Step into this classroom: after trial teaching, twenty-eight short texts come back and Teacher Chen marks them one by one, growing disheartened; errors are everywhere, everyone seemingly stuck somewhere different. She writes 'wide ability gaps' and decides to reteach everything next lesson. The next day she spreads the work out anonymously and sorts it, finding only two main patterns: claims with no evidence linking, and evidence present but irrelevant to the claim, plus two exceptions that are complete yet imprecise in wording. Marking one by one shows individuals; sorting shows the patterns teaching must address."
+          },
+          "variant": "scene"
+        },
+        {
+          "id": "m8-concept-8-4",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "8.4 匿名學生作品分析",
+            "en": "8.4 Analysing Anonymous Learner Work"
+          },
+          "body": {
+            "zh": "作品分析應先移除姓名與可識別資訊，再依判準分類強項、常見錯誤與少數但重要的例外。分析重點是模式而非評價個別學生，結論要回到教學設計哪裡需要調整。引用作品片段時也要避免能反推出身分的細節。\n\n概念講解：作品分析依序五步：先匿名移除可識別資訊，再依判準逐份分類，接著數跨作品的共同模式，特別留意少數但重要的例外，最後把模式翻譯成教學調整。例外不能丟掉——它可能顯示判準有漏洞，或某類學生需要不同的支援。引用作品片段時，細節要改寫到無法反推身分。\n\n匿名作品分析的原理，是先保護隱私、再找模式。去掉姓名與可辨識資訊，分析時對事不對人，也避免您被對學生的既有印象牽著走。分類時看三件事：做到什麼、卡在哪裡、卡點對應哪個先備能力；模式要附份數與分母，例外也要保留，例外常常提醒您模式的邊界。邊界是：匿名不是把作品當無主物隨意公開，分享與展示仍要遵守學校與家長的規範；分析結論也要回到教學調整，分類分得再漂亮，沒有對應調整就只是整理。",
+            "en": "Remove names and identifying details before sorting work by strengths, common errors, and important exceptions against criteria. Focus on patterns rather than judging individuals, and connect conclusions to design adjustments. Quoted excerpts must not reveal identity.\n\nConcept in depth: work analysis proceeds in five steps — anonymise by removing identifying information, classify each piece against the criteria, count patterns across pieces, attend to the few but important exceptions, and finally translate patterns into teaching adjustments. Exceptions must not be discarded: they may reveal a hole in the criteria or a group of students needing different support. When quoting excerpts, alter details so identity cannot be inferred.\n\nThe principle of anonymous work analysis is privacy first, patterns second. Removing names and identifying details keeps analysis on the work, not the person, and stops prior impressions of students steering you. Sort by three things: what was achieved, where it stalled, and which prerequisite the stall maps to; report patterns with counts and denominators, and keep exceptions, which often mark a pattern's boundary. The boundary: anonymity does not make work ownerless for public display, and sharing still follows school and parent norms; conclusions must also return to teaching adjustments, since beautiful sorting without adjustment is mere tidying."
+          }
+        },
+        {
+          "id": "m8-example-8-4",
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範：8.4 匿名學生作品分析",
+            "en": "Demonstration: 8.4 Analysing Anonymous Learner Work"
+          },
+          "items": [
+            {
+              "id": "m8-example-8-4-step-1",
+              "body": {
+                "zh": "示範與常見錯誤：正例：教師匿名整理二十份作品，發現多數能選證據但不會說明關係，決定補上連結示範。常見錯誤：公開點名最弱作品並逐句批評，學生只記得羞辱而非判準。對比可見，正例用模式改進教學，錯誤做法傷害信任。",
+                "en": "Worked example and common errors: Positive example: twenty anonymous pieces show most learners select evidence but cannot explain links, so the teacher adds modelling. Common error: publicly naming and criticising the weakest work, damaging trust. Pattern analysis improves teaching safely."
+              }
+            },
+            {
+              "id": "m8-example-8-4-step-2",
+              "body": {
+                "zh": "好壞對照拆解：正例從二十份匿名作品讀出模式——多數能選證據、不能說明關係——修正因此對準「連結示範」這一個環節。常見錯誤公開點名最弱作品逐句批評，學生記住的是羞辱與防衛，下次作品只會更保守，您也讀不到真實模式。分析的對象是設計，不是學生本人；這條界線守住，證據才會誠實。",
+                "en": "Good versus weak, broken down: the good example reads a pattern from twenty anonymised pieces — most students can select evidence but cannot explain the relationship — so the revision targets exactly one link, the linking demonstration. The common error publicly names the weakest work and criticises it sentence by sentence; students remember shame and defensiveness, write more cautiously next time, and you can no longer read real patterns. The object of analysis is the design, not the student; hold that line and the evidence stays honest."
+              }
+            },
+            {
+              "id": "m8-example-8-4-step-3",
+              "body": {
+                "zh": "原版分析只有「程度落差大」。我起疑的線索是：這句話無法決定下一堂教什麼，而且逐份批改的印象被少數醒目錯誤放大。逐步改：先匿名分類至少十份，寫出兩種模式與份數，再留一種例外，最後替每種模式對應一個教學調整，例如主張無證據的先補連結句型，證據無關的先練挑細節。改完的好版本，下一堂的補教有明確對象。改過頭的反例是把作品切成二十個細分類別，每類只有一兩份，模式消失，調整也無從下手，分析變成編目。",
+                "en": "The original analysis said only 'wide ability gaps'. My clue: that sentence cannot decide what to teach next, and one-by-one marking let a few striking errors inflate the impression. The revision: sort at least ten anonymous pieces, name two patterns with counts, keep one exception, and match each pattern to a teaching adjustment, linking frames for claims without evidence, detail-picking practice for irrelevant evidence. In the improved version, next lesson's reteaching has clear targets. The overdone version slices work into twenty fine categories of one or two pieces each; patterns vanish, adjustments have nowhere to start, and analysis becomes cataloguing."
+              }
+            }
+          ]
+        },
+        {
+          "id": "s84-compare",
+          "type": "compare",
+          "title": {
+            "zh": "作品分析對照",
+            "en": "Work analysis compared"
+          },
+          "columns": [
+            {
+              "zh": "看似做到、其實還差一步",
+              "en": "Looks done, actually a step short"
+            },
+            {
+              "zh": "真正對準的做法",
+              "en": "Truly aligned practice"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "分析單位",
+                "en": "Unit of analysis"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "逐份批改看個人",
+                    "en": "Marking individuals one by one"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "匿名分類看模式與份數",
+                    "en": "Anonymous sorting for patterns and counts"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "結論寫法",
+                "en": "Conclusions"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "程度落差大",
+                    "en": "Wide ability gaps"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "兩種模式、一種例外、對應調整",
+                    "en": "Two patterns, one exception, matched adjustments"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "隱私處理",
+                "en": "Privacy"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "帶姓名公開討論錯誤",
+                    "en": "Discussing errors publicly with names"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "去識別後分析，分享守規範",
+                    "en": "De-identified analysis, sharing within norms"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s84-judge",
+          "type": "reflection",
+          "prompt": {
+            "zh": "先幫別人修半成品：一份分析寫著「這班學生寫作很弱，需要加強練習」，附了三份具名作品照片。請您指出兩個問題，並改寫分析的開頭。",
+            "en": "First repair someone else's draft: an analysis reads, 'This class writes weakly and needs more practice', with photos of three named students' work. Name two problems and rewrite its opening."
+          },
+          "hint": {
+            "zh": "先寫下您的判斷與線索，寫完再讀下方參考解析。",
+            "en": "Write your judgement and clues first, then read the reference answer below."
+          }
+        },
+        {
+          "id": "s84-answer",
+          "type": "text",
+          "body": {
+            "zh": "參考解析：問題一是結論沒有模式與份數，無法決定加強什麼；問題二是具名展示作品，違反匿名與隱私。合格開頭例如：「匿名分類二十一份作品，九份只寫主張無證據連結，七份證據與主張無關，兩份完整但用詞不精確；下一輪先補連結與挑細節。」解析是示範判斷，您自己的分類在節尾唯一任務完成。",
+            "en": "Reference answer: first, the conclusion has no patterns or counts, so what to strengthen is undecidable; second, named work is displayed, violating anonymity and privacy. A sound opening: 'Sorting twenty-one anonymous pieces, nine state claims without evidence linking, seven use evidence irrelevant to the claim, and two are complete but imprecise; next round reteaches linking and detail-picking first.' This demonstrates judgement; your own sorting belongs in the single task at the end of this section."
+          },
+          "variant": "note"
+        },
+        {
+          "id": "m8-check-8-4",
+          "type": "choice",
+          "prompt": {
+            "zh": "作品分析最應關注什麼？",
+            "en": "What should work analysis focus on most?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "找出表現最差的學生",
+                "en": "Finding the weakest learner"
+              },
+              "feedback": {
+                "zh": "點名個人無助於改進設計且傷害信任。",
+                "en": "Singling out individuals harms trust and design learning."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "跨作品的共同模式與教學含義",
+                "en": "Patterns across work and their teaching implications"
+              },
+              "feedback": {
+                "zh": "正確，模式能指出下一步教學調整。",
+                "en": "Correct. Patterns point to next teaching adjustments."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "字跡是否整齊",
+                "en": "Handwriting neatness"
+              },
+              "feedback": {
+                "zh": "字跡通常不是核心能力證據。",
+                "en": "Handwriting is usually not core capability evidence."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "作品長度排序",
+                "en": "Ranking by length"
+              },
+              "feedback": {
+                "zh": "長度不能代表品質。",
+                "en": "Length does not represent quality."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "匿名分析重在模式、判準與教學調整。",
+            "en": "Anonymous analysis focuses on patterns, criteria, and teaching adjustments."
+          },
+          "hint": {
+            "zh": "請您問多份作品共同告訴您什麼。",
+            "en": "Ask what many pieces collectively tell you."
+          },
+          "explanation": {
+            "zh": "共同模式能顯示設計支持不足之處，而非個別學生問題。",
+            "en": "Shared patterns reveal design support gaps, not individual faults."
+          }
+        },
+        {
+          "id": "m8-task-8-4",
+          "type": "reflection",
+          "prompt": {
+            "zh": "請您匿名分類至少十份作品，寫出兩種模式、一種例外與對應教學調整。",
+            "en": "Anonymously sort at least ten pieces, noting two patterns, one exception, and teaching adjustments."
+          },
+          "hint": {
+            "zh": "先移除可識別資訊，再依判準分類。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+            "en": "Remove identifiers before sorting by criteria. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+          }
+        }
+      ]
+    },
+    {
       "id": "s85",
       "title": {
         "zh": "8.5 提出兩種解釋",
         "en": "8.5 Considering Two Explanations"
       },
-      "minutes": 23,
+      "minutes": 22,
       "blocks": [
         {
           "id": "m8-obj-8-5",
@@ -261,7 +515,7 @@
         "zh": "8.6 依證據修正與版本更新",
         "en": "8.6 Evidence-Based Revision and Versioning"
       },
-      "minutes": 26,
+      "minutes": 24,
       "blocks": [
         {
           "id": "m8-obj-8-6",
@@ -578,7 +832,7 @@
         "zh": "8.7 期末十件彙整與回看起點",
         "en": "8.7 Final Portfolio of Ten and Revisiting the Start"
       },
-      "minutes": 24,
+      "minutes": 22,
       "blocks": [
         {
           "id": "m8-obj-8-7",

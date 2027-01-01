@@ -1,5 +1,15 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-01（球球：M7 主元件升級第四批 7.1–7.5，經 Composio 推 main）
+最後更新：2027-01-01（球球：M7–M8 主元件升級第五批 7.6–8.3，經 Composio 推 main）
+## 2027-01-01 球球：M7–M8 主元件升級第五批（7.6、7.7、8.1、8.2、8.3，B 案）
+
+- **主元件**：7.6 dialogue（感覺回饋改成位置／證據／改法，作者保留判斷，單人標示模擬審查）、7.7 version-task（原計畫／35 分鐘無錄音壓力測試／只剩一堂 A3 45 分鐘／v1–v2 版本紀錄切換，保住關鍵證據）、8.1 editable-worksheet（五項清單收斂成不變項／唯一改變／假設／觀察／調整條件逐欄改寫）、8.2 annotated-answer（「八成表現很好」逐行核查分母 24 到課 21 繳交、指標判準與三份未達標困難）、8.3 flip-card（模擬／微型／真實試教結論先判斷再翻面，結論不超過證據）。每節在既有 compare 後加入一個依內容挑選的主元件，原文重用、section id 不變、中英同步，既有通用元件保留（7.7 原無 knowledge-card，維持原樣）；未用影片、音訊點讀或標註熱點圖。M7 七節主元件至此齊全。
+- **檔案**：`content/courses/backward-design/units/m7.json`（僅分鐘數）、`m7.part2.json`（7.6、7.7 移出）、`m7.part3.json`（新增，7.6、7.7 主元件）、`m8.json`（8.1–8.3 主元件，8.4 移出）、`m8.part2.json`（8.4 移入開頭）、`m8.part3.json`（僅分鐘數）、`content/courses/backward-design/course.json`、`lib/course/catalog.ts`（登記 m7.part3）、`tests/teaching-widgets.test.ts`。m7.part2.json 原 94,895 bytes，加主元件前將 7.6、7.7 整節移到新增 m7.part3.json；m8.json 加主元件後 104,286 bytes 超過 100,000 上限，將 8.4 整節移到 m8.part2.json 開頭（assemble 依檔案順序接 steps，順序與 id 不變）。各檔 75,201／50,332／53,333／87,500／70,396／50,840 bytes。
+- **分鐘數**：依認知負荷權重重分配 M7（16/18/15/17/17/16/21，總計仍 120）與 M8（35/29/30/22/22/24/22/56，總計仍 240；8.4–8.8 未加主元件，分鐘隨權重重分配）。
+- **核對**：開工 pull 後 main 停在第四批 14a11dc，m6.part3 登記（course.json、catalog.ts）、前四批主元件測試、PROGRESS 前四批紀錄皆完好，未再被覆蓋。7.6–8.3 原皆為通用版，無客製主元件，無跳過。
+- **驗證（本機）**：`npm test` 298/298（新增 7.6–8.3 主元件測試 1 項）、`npm run check:content` 通過、`npm run lint` 0 errors（5 既有 warnings）、`npx next typegen` 後 `npx tsc --noEmit` 0 errors。未驗證：真機、瀏覽器實拍、螢幕閱讀器、部署後線上頁面。
+- **推送**：經 Composio MCP 的 GitHub 工具推上 main（Clay 指示所有外部 app 連接走 Composio，並授權執行 repo 測試與直接推 main）。
+- **下一步**：第六批 8.4、8.5、8.6、8.7、8.8 主元件升級（最後一批；6.8 與 7.7 原無 knowledge-card）。
+
 ## 2027-01-01 球球：M7 主元件升級第四批（7.1、7.2、7.3、7.4、7.5，B 案）
 
 - **主元件**：7.1 timeline（沿同一能力追目標／評量／活動三格動詞，橫讀找缺口、直讀看集中）、7.2 editable-worksheet（動詞／情境／產出／判準／判斷單位五項逐欄改寫，含 24/28 與 9/28、32% 證據落差）、7.3 dialogue（接住否定回答 No, I haven't. 改換方向追問，補練同決策換話題）、7.4 flip-card（層次與難度先判斷再翻面：標分析的辨認題、比較報導的負荷、繁瑣冒充高層次、聽速無關困難）、7.5 annotated-answer（四十五分鐘活動表逐行批註保留／縮短／刪除與時間等額交換）。每節在既有 compare 後加入一個依內容挑選的主元件，原文重用、section id 不變、中英同步，既有通用元件保留；未用影片、音訊點讀或標註熱點圖。

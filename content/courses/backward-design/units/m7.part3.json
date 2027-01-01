@@ -1,0 +1,773 @@
+{
+  "id": "m7",
+  "steps": [
+    {
+      "id": "s76",
+      "title": {
+        "zh": "7.6 同儕審查與單人示範",
+        "en": "7.6 Peer Review and Solo Demonstration"
+      },
+      "minutes": 16,
+      "blocks": [
+        {
+          "id": "m7-obj-7-6",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：完成本節後，您能依審查規程給出證據導向的回饋，並清楚標示單人示範的限制。\n\n本節建議時間 20 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
+            "en": "Section goal: By the end, you can give evidence-based review feedback and clearly label the limits of a solo demonstration.\n\nSuggested time for this section: 20 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
+          },
+          "variant": "goal"
+        },
+        {
+          "id": "s76-scene",
+          "type": "text",
+          "body": {
+            "zh": "先走進這間教室：同儕審查時，一位老師看完同事的教案，寫下回饋：「內容豐富，但感覺不太順，建議再調整一下。」同事看完點點頭，回家把活動順序換了換，核心缺口原封不動。另一位老師獨自備課，沒有同事可問，她自己把教案讀了兩遍，覺得沒問題就送出，評量當天才發現活動沒練到核心動作。兩種情況表面不同，病因相同：回饋沒有指向證據與位置，審查就只剩感覺；單人審查若不標示限制，更容易把自己的盲點當成通過。",
+            "en": "Step into this classroom: in peer review, a teacher reads a colleague's plan and writes, 'Rich content, but it feels a bit off; consider adjusting.' The colleague nods, goes home, reshuffles the activity order, and the core gap survives untouched. Another teacher plans alone with no colleague to ask, reads her plan twice, finds no problem, and submits; on assessment day she discovers activities never practised the core move. The situations differ, the cause is the same: feedback pointing at no evidence or location leaves review as mere feeling, and solo review without stated limits mistakes blind spots for a pass."
+          },
+          "variant": "scene"
+        },
+        {
+          "id": "m7-pkg-7-6-task",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "7.6 同儕審查與單人示範",
+            "en": "7.6 Peer Review and Solo Demonstration"
+          },
+          "body": {
+            "zh": "概念｜同儕審查（Peer Review）：作者先提出一個希望獲得回饋的問題。審查者指出具體位置、可能影響及可行修改；作者記下接受、調整或保留的理由。\n\n概念講解：同儕審查有固定規程。作者先提出一個希望獲得回饋的問題，審查範圍因此聚焦；審查者指出具體位置、可能影響與可行修改，三者缺一，意見就無法行動；作者記下接受、調整或保留的理由——審查不是命令，作者保留判斷，但要說得出理由。單人進行時只能做模擬審查，必須清楚標示，不能計為真實互評。\n\n好壞對照：好的意見像「第 2 堂只讓甲發問，乙的個人證據會空白，建議換角後各留一題」。不夠好的意見是「內容豐富，但感覺不太順」——作者不知道改哪裡、為什麼改。\n\n同儕審查的原理，是用外部視角補自己的盲點，而回饋要能行動，必須包含三件事：指出位置、引用證據、提出可執行的改法。規程的作用是讓審查不靠交情與感覺：先沿核心能力追三格對齊，再逐項寫證據導向的建議，最後由作者決定採納與否並記錄理由。單人進行時，誠實標示模擬性質不是示弱，而是讓讀者知道這份結論少了外部視角，強度有限。邊界是：審查者提建議，作者做決定；把審查變成替別人重寫教案，既越界，也讓作者失去判斷練習。",
+            "en": "Your task in this section: provide a peer review form and a record of responses; if you are working alone, you may use a clearly labelled demonstration review, which does not count as real peer review.\n\nConcept | Peer Review: the author first raises one question they want feedback on. The reviewer points to a specific place, its likely effect, and a feasible change; the author records reasons for accepting, adapting, or keeping the original.\n\nConcept in depth: peer review follows a fixed protocol. The author first poses one question they want feedback on, which focuses the review; the reviewer names a specific location, its likely impact, and a feasible change — missing any one, the comment cannot be acted on; the author records reasons for accepting, adapting, or keeping the original. Review is not a command: the author keeps judgment but must be able to state reasons. Working alone allows only simulated review, clearly labelled, never counted as real peer review.\n\nGood versus weak: a good comment reads, \"In lesson 2 only partner A asks questions, so B's individual evidence stays blank; let each keep one question after switching roles.\" A weak comment is \"Rich content, but it doesn't quite flow\" — the author cannot tell what to change or why.\n\nThe principle of peer review is borrowing an outside view for your blind spots, and actionable feedback needs three things: a location, cited evidence, and an executable change. A protocol keeps review from depending on goodwill and feelings: trace the core ability across the three cells first, then write evidence-based suggestions, then let the author decide and record reasons. Working solo, honestly labelling the simulation is not weakness; it tells readers the conclusion lacks an outside view and carries limited strength. The boundary: reviewers suggest, authors decide; rewriting someone else's plan crosses the line and steals the author's judgement practice."
+          }
+        },
+        {
+          "id": "m7-pkg-7-6-demo",
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範",
+            "en": "Demonstration"
+          },
+          "items": [
+            {
+              "id": "m7-pkg-7-6-demo-step-1",
+              "body": {
+                "zh": "「第 2 堂只讓甲發問，乙的個人證據會空白。建議換角後各留一題。」作者改為每輪均換角，保留個別紀錄。",
+                "en": "\"In Lesson 2 only Student A asks questions, so Student B's individual evidence will be blank. After swapping roles, keep one question from each.\" The author changed the plan so roles swap every round, with individual records kept."
+              }
+            },
+            {
+              "id": "m7-pkg-7-6-demo-step-2",
+              "body": {
+                "zh": "單人練習錯例 v1（虛構練習材料）：目標是每人能針對陌生回答追問。教師講述 10 分鐘，全班跟讀 10 分鐘，甲照稿訪問乙 10 分鐘，製作海報 12 分鐘，收件 3 分鐘。每組只評一張海報的美觀。請在閱讀修訂示範前，寫一條對齊缺口、一份 45 分鐘替代方案，以及一條給作者的具體建議。",
+                "en": "Flawed example v1 for solo practice (fictional practice material): the objective is for each student to ask follow-up questions in response to an unfamiliar answer. The teacher lectures for 10 minutes, the whole class reads aloud in unison for 10 minutes, Student A interviews Student B from a script for 10 minutes, students make a poster for 12 minutes, and work is collected in 3 minutes. Each group is assessed only on the attractiveness of one poster. Before reading the revised version, write one alignment gap, one 45-minute alternative plan, and one concrete suggestion for the author."
+              }
+            },
+            {
+              "id": "m7-pkg-7-6-demo-step-3",
+              "body": {
+                "zh": "示範拆解：示範意見有三段：位置「第 2 堂只讓甲發問」、影響「乙的個人證據會空白」、修改「換角後各留一題」。作者的回應也不是全盤接受，而是改為每輪均換角、保留個別紀錄——接受了問題，調整了做法。",
+                "en": "Demonstration breakdown: the model comment has three parts — location, \"in lesson 2 only partner A asks\"; impact, \"B's individual evidence stays blank\"; change, \"each keeps one question after switching roles.\" The author's response is not wholesale acceptance either: switch roles every round and keep individual records — accepting the problem, adapting the method."
+              }
+            },
+            {
+              "id": "m7-pkg-7-6-demo-step-4",
+              "body": {
+                "zh": "讀單人練習錯例 v1 時，請用同樣方法：先圈目標的動詞，再逐項活動問學生在做什麼決策、留下什麼證據、證據評的是不是目標。先自己寫一條缺口、一份替代方案與一條具體建議，再往下讀修訂示範。",
+                "en": "Read the solo practice flawed example v1 the same way: circle the goal's verb, then ask of each activity what decision students make, what evidence remains, and whether that evidence assesses the goal. Write one gap, one alternative plan, and one concrete suggestion yourself before reading the revision demonstration."
+              }
+            },
+            {
+              "id": "m7-pkg-7-6-demo-step-5",
+              "body": {
+                "zh": "原版回饋只有感覺句。我起疑的線索是：同事照著改了，卻改不到缺口，因為回饋沒說缺口在哪。逐步改：把「感覺不太順」改寫成位置加證據加改法——「活動欄三項都是跟讀與填空，評量要的即時追問沒有練習機會；建議把第二項換成持卡輪流問答，並在撤卡後加一次回饋。」單人示範則在標題與結論標明模擬審查、未經同儕核對。改完的好版本，作者看完就知道改哪裡、為什麼。改過頭的反例是審查者把整份教案重寫一遍交回去，作者照單全收，下次備課還是看不見自己的缺口，審查反而養成依賴。",
+                "en": "The original feedback was a feeling sentence. My clue: the colleague revised as advised yet missed the gap, because the feedback never said where it was. The revision rewrites 'feels a bit off' as location plus evidence plus change: 'All three activities are reading and blanks, so the assessed real-time follow-up has no practice opportunity; replace the second with card-supported turn-taking and add feedback after cards are removed.' Solo demonstration labels itself simulated review, unchecked by peers, in title and conclusion. In the improved version the author knows what to change and why. The overdone version has the reviewer rewrite the whole plan; the author accepts it wholesale and still cannot see her own gaps next time, so review breeds dependence."
+              }
+            }
+          ]
+        },
+        {
+          "id": "s76-compare",
+          "type": "compare",
+          "title": {
+            "zh": "同儕審查對照",
+            "en": "Peer review compared"
+          },
+          "columns": [
+            {
+              "zh": "看似做到、其實還差一步",
+              "en": "Looks done, actually a step short"
+            },
+            {
+              "zh": "真正對準的做法",
+              "en": "Truly aligned practice"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "回饋內容",
+                "en": "Feedback content"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "感覺不太順，建議調整",
+                    "en": "Feels off, consider adjusting"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "位置、證據、可執行改法",
+                    "en": "Location, evidence, executable change"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "審查依據",
+                "en": "Review basis"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "交情與整體印象",
+                    "en": "Goodwill and overall impression"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "沿核心能力追三格對齊",
+                    "en": "Trace the core ability across three cells"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "單人進行",
+                "en": "Working solo"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "自己看過就當通過",
+                    "en": "Self-read counts as a pass"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "標示模擬性質與結論限制",
+                    "en": "Label the simulation and its limits"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m7-s76-main",
+          "type": "dialogue",
+          "title": {
+            "zh": "主元件：對話框——把感覺回饋改成位置、證據與改法",
+            "en": "Main widget: dialogue — turning a feeling into location, evidence, and a fix"
+          },
+          "lines": [
+            {
+              "id": "feeling",
+              "speaker": {
+                "zh": "審查者（原版）",
+                "en": "Reviewer (original)"
+              },
+              "text": {
+                "zh": "「內容豐富，但感覺不太順，建議再調整一下。」",
+                "en": "“Rich content, but it does not quite flow; please adjust it.”"
+              },
+              "note": {
+                "zh": "同事照著改了活動順序，核心缺口原封不動：回饋沒說缺口在哪。",
+                "en": "The colleague reordered activities and the core gap stayed untouched: the feedback never said where the gap was."
+              }
+            },
+            {
+              "id": "author-question",
+              "speaker": {
+                "zh": "作者",
+                "en": "Author"
+              },
+              "text": {
+                "zh": "「請幫我看：每位學生都有個人證據嗎？」",
+                "en": "“Please check for me: does every student have individual evidence?”"
+              },
+              "note": {
+                "zh": "作者先提出一個希望獲得回饋的問題，審查範圍因此聚焦。",
+                "en": "The author first poses the question they want feedback on, so the review stays focused."
+              }
+            },
+            {
+              "id": "evidence",
+              "speaker": {
+                "zh": "審查者（改版）",
+                "en": "Reviewer (revised)"
+              },
+              "text": {
+                "zh": "「第 2 堂只讓甲發問，乙的個人證據會空白。建議換角後各留一題。」",
+                "en": "“In lesson 2 only partner A asks questions, so partner B’s individual evidence will be blank. Swap roles and keep one question each.”"
+              },
+              "note": {
+                "zh": "三段齊全：位置「第 2 堂只讓甲發問」、影響「乙的個人證據會空白」、修改「換角後各留一題」。",
+                "en": "All three parts are present: location, impact, and a feasible fix."
+              }
+            },
+            {
+              "id": "author-decision",
+              "speaker": {
+                "zh": "作者",
+                "en": "Author"
+              },
+              "text": {
+                "zh": "「接受問題，調整做法：每輪均換角，保留個別紀錄。」",
+                "en": "“I accept the problem and adjust the approach: swap roles every round and keep individual records.”"
+              },
+              "note": {
+                "zh": "審查不是命令；作者記下接受、調整或保留的理由，保留判斷。",
+                "en": "Review is not a command; the author records reasons for accepting, adjusting, or keeping, and retains judgment."
+              }
+            },
+            {
+              "id": "solo",
+              "speaker": {
+                "zh": "單人備課者",
+                "en": "Solo planner"
+              },
+              "text": {
+                "zh": "「本份為模擬同儕審查，尚待真實同儕回饋。」",
+                "en": "“This is a simulated peer review, pending real peer feedback.”"
+              },
+              "note": {
+                "zh": "單人只能做模擬審查，標題與結論都要標示，不能計為真實互評。",
+                "en": "Solo work is only a simulated review; label it in title and conclusion, never count it as real peer review."
+              }
+            }
+          ]
+        },
+        {
+          "hint": {
+            "en": "Record your judgment and the clues behind it before reading the analysis below. Hint: point to a specific place, its likely effect, and a feasible change; solo practice must be labelled as simulated.",
+            "zh": "先記下您的判斷與線索，再讀下方解析。提示：指出具體位置、可能影響及可行修改；單人練習須標示模擬。"
+          },
+          "id": "m7-pkg-7-6-judge",
+          "prompt": {
+            "en": "Judge independently first: turn \"the content is rich, but it doesn't quite flow\" into an actionable suggestion.",
+            "zh": "請先獨立判斷：把「內容豐富，但感覺不太順」改成可行動的建議。"
+          },
+          "type": "reflection"
+        },
+        {
+          "body": {
+            "zh": "參考解析（先完成上方判斷再讀）\n\n例如「第 3 堂先做獨立訪談才示範追問，初學者缺少練習。把示範移到第 2 堂並加一次試問。」單人練習須標示模擬。\n\n解析延伸：依規程完成一次審查，意見逐條寫位置、影響與可行修改，作者回應逐條寫接受、調整或保留的理由。若為單人進行，標題與結論都要標示模擬性質，真實互評保留為待辦事項。",
+            "en": "Reference analysis (complete the judgment above before reading)\n\nFor example: \"In Lesson 3 the independent interview comes before follow-up questioning is demonstrated, so beginners lack practice. Move the demonstration to Lesson 2 and add one trial question.\" Solo practice must be labelled as simulated.\n\nTake it back to your lesson plan (workbook task): exchange anonymised lesson plans and complete the review and the author's response. If no peer is available, use the flawed example in the appendix and keep real peer review as a pending task. In the workbook, fill in: your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nExtending the analysis: complete one review by the protocol — each comment stating location, impact, and a feasible change; each author response stating reasons to accept, adapt, or keep. If you work alone, label the simulation in both title and conclusion, and keep real peer review as a pending item."
+          },
+          "id": "m7-pkg-7-6-answer",
+          "type": "text",
+          "variant": "note"
+        },
+        {
+          "id": "m7-check-7-6",
+          "type": "choice",
+          "prompt": {
+            "zh": "單人完成審查示範時應如何標示？",
+            "en": "How should a solo review demonstration be labelled?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "已通過同儕審查",
+                "en": "Passed peer review"
+              },
+              "feedback": {
+                "zh": "沒有真實同儕參與，不能這樣宣稱。",
+                "en": "Without real peers, this claim is false."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "模擬同儕審查，尚待真實同儕回饋",
+                "en": "Simulated peer review, awaiting real peer feedback"
+              },
+              "feedback": {
+                "zh": "正確，標示清楚證據等級與限制。",
+                "en": "Correct. It states evidence level and limits clearly."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "專家認證完成",
+                "en": "Expert certified"
+              },
+              "feedback": {
+                "zh": "單人示範不等於專家認證。",
+                "en": "Solo demonstration is not expert certification."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "無需標示",
+                "en": "No label needed"
+              },
+              "feedback": {
+                "zh": "不標示會誤導讀者判斷證據強度。",
+                "en": "No label misleads readers about evidence strength."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "模擬審查必須與真實同儕審查清楚區分。",
+            "en": "Simulated review must be distinguished from real peer review."
+          },
+          "hint": {
+            "zh": "請您檢查是否真有外部視角參與。",
+            "en": "Check whether an outside perspective actually participated."
+          },
+          "explanation": {
+            "zh": "誠實標示能保留示範價值，同時避免誇大結論。",
+            "en": "Honest labelling preserves value without overstating conclusions."
+          }
+        },
+        {
+          "id": "m7-task-7-6",
+          "type": "reflection",
+          "prompt": {
+            "zh": "請您依規程完成一次審查；若為單人進行，請在標題與結論中標示模擬性質。",
+            "en": "Complete one protocol-based review; if solo, label its simulated nature in title and conclusion."
+          },
+          "hint": {
+            "zh": "回饋先引證據，再給一個優先修正。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+            "en": "Cite evidence first, then give one priority revision. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s77",
+      "title": {
+        "zh": "7.7 時間、資源與版本保存",
+        "en": "7.7 Time, Resources, Feasibility, and Versions"
+      },
+      "minutes": 21,
+      "blocks": [
+        {
+          "id": "m7-obj-7-7",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：完成本節後，您能檢查計畫的時間與資源可行性，並保存可追溯的設計版本。\n\n概念｜可行性（Feasibility）・版本修訂（Revision）：時間核算要含換組、發材料、收件及重試。完成後以一個真實限制壓力測試，檢查備案還能否提供關鍵證據。\n概念講解：對齊的設計還要上得了課。可行性檢查算時間帳：不只活動本身，換組、發材料、收件、重試與緩衝都要計入；查資源：設備、材料與人力是否真的存在；備案則要回答「少了某項資源時，還能不能取得關鍵證據」。版本保存讓修訂可追溯：v1 與 v2 並存，逐項寫改了什麼、為什麼改、依據什麼證據。覆蓋舊版，等於銷毀自己判斷演進的紀錄。\n\n好壞對照：好的時間帳含轉換與重試，備案保住個人證據。不夠好的計畫只加總活動分鐘，時間不足時先砍練習與回饋，留下講解與裝飾。\n\n本節建議時間 15 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。\n\n可行性檢查的原理，是在計畫階段就把時間與資源當成真實限制來算：每項活動的分鐘加轉換時間、設備與材料是否取得、評閱量是否承擔得起。刪減時依價值排序，先刪與目標關係最弱的，保住核心動作的練習與證據蒐集；證據形式可以降級，例如錄音改成教師逐人記錄關鍵句，但不能消失。版本保存則是把每次修改與理由寫下來，讓未來的您看得懂當時的判斷。邊界是：紀錄不必繁瑣，一行日期、改了什麼、為什麼，就足夠；完全不記，修正就變成憑感覺重來。\n\n本節任務：完成下方同一份聚焦作品的兩個欄位。",
+            "en": "Section goal: By the end, you can check time and resource feasibility and keep traceable design versions.\n\nYour task in this section: check the total time, resources, and backup plans, and keep the versions before and after revision together with the alignment matrix.\n\nConcept | Feasibility and Revision: time accounting must include regrouping, handing out materials, collecting work, and retries. When finished, stress-test the plan against one real constraint and check whether the backup plan can still provide the key evidence.\nConcept in depth: an aligned design must also be teachable. Feasibility checking keeps a time account — not only activities themselves, but regrouping, handing out materials, collecting work, retries, and buffers; checks resources — whether equipment, materials, and people actually exist; and asks of every backup plan whether key evidence can still be collected without a given resource. Version keeping makes revision traceable: v1 and v2 coexist, each change recording what changed, why, and on what evidence. Overwriting the old version destroys the record of how your judgment evolved.\n\nGood versus weak: a good time account includes transitions and retries, and its backup preserves individual evidence. A weak plan only sums activity minutes, and when time runs short cuts practice and feedback first, keeping explanation and decoration.\n\nSuggested time for this section: 15 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section.\n\nThe principle of feasibility checking is treating time and resources as real constraints at planning stage: activity minutes plus transitions, whether equipment and materials are obtainable, and whether marking load is bearable. Cut by value, weakest link to the goal first, protecting core-move practice and evidence collection; evidence may downgrade in form, recordings becoming the teacher's per-student key-sentence notes, but it must not vanish. Version keeping records each change and its reason so your future self can read the judgement. The boundary: records need not be elaborate, since one line of date, change, and reason suffices; no record at all turns revision into starting over by feel.\n\nYour task: complete the two fields of the same focused work below."
+          },
+          "variant": "goal"
+        },
+        {
+          "id": "s77-scene",
+          "type": "text",
+          "body": {
+            "zh": "先走進這間教室：第三堂課只剩三十五分鐘，錄音設備也借不到。原計畫是六對學生輪流訪談錄音、互評、自評、交件，現在全部擠不進去。老師站在教室門口快速決定：取消互評與自評，先把訪談做完再說。訪談是做完了，但沒有錄音、沒有互評紀錄、沒有自評，她手上只剩印象，下一輪修正無從下手。更糟的是，她事後想不起自己改了什麼、為什麼改，教案版本停在第一版，證據與決定一起消失。時間與資源的壓力不會消失，差別只在您事先決定好先保什麼。",
+            "en": "Step into this classroom: lesson three has thirty-five minutes left and no recording equipment can be borrowed. The plan, six pairs interviewing on record, peer review, self-assessment, submission, no longer fits. At the door the teacher decides fast: cancel peer and self review, just finish the interviews. The interviews happen, but with no recordings, no peer records, and no self-assessment, she holds only impressions and the next revision has nothing to stand on. Worse, she later cannot recall what she changed or why; the plan stays at version one while evidence and decisions vanish together. Time and resource pressure will not disappear; the difference is deciding beforehand what to protect first."
+          },
+          "variant": "scene"
+        },
+        {
+          "id": "m7-pkg-7-7-demo",
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範",
+            "en": "Demonstration"
+          },
+          "items": [
+            {
+              "id": "m7-pkg-7-7-demo-step-1",
+              "body": {
+                "zh": "12 人分成六對，同步練習可省課堂時間，但一位教師不能同時評六對。可另留短片段分批評或安排輪站。",
+                "en": "Twelve students in six pairs practising at the same time saves class time, but one teacher cannot assess six pairs at once. Keep short excerpts to assess in batches, or arrange rotating stations."
+              }
+            },
+            {
+              "id": "m7-pkg-7-7-demo-step-2",
+              "body": {
+                "zh": "示範拆解：12 人分成六對同步練習，省的是課堂時間，瓶頸卻在評量：一位教師不能同時聽六對。解法不是放棄個人證據，而是改變取證方式——留短片段分批評，或安排輪站讓教師逐對觀察。取捨的原則是：可以改取證的安排，不能改要證明的本事。",
+                "en": "Demonstration breakdown: twelve students in six pairs practising simultaneously saves class time, but the bottleneck is assessment — one teacher cannot hear six pairs at once. The answer is not abandoning individual evidence but changing how it is collected: keep short clips to review in batches, or run stations so the teacher observes pair by pair. The principle: you may change the evidence-collection arrangement, not the capability to be proven."
+              }
+            },
+            {
+              "id": "m7-pkg-7-7-demo-step-3",
+              "body": {
+                "zh": "壓力測試請這樣做：拿掉一項真實限制（時間變少、設備不在、少一位協同教師），檢查備案是否還能提供關鍵證據。備案若保不住證據，就要縮小目標並明說，而不是假裝計畫照常成立。",
+                "en": "Pressure-test this way: remove one real constraint — less time, no equipment, one fewer co-teacher — and check whether the backup still yields key evidence. If it cannot, shrink the goal and say so plainly rather than pretending the plan still holds."
+              }
+            },
+            {
+              "id": "m7-pkg-7-7-demo-step-4",
+              "body": {
+                "zh": "原版計畫時間排滿、證據全靠錄音。我起疑的線索是：轉換時間沒算，設備沒有備案，刪減順序也沒先定，壓力一來先刪掉的正是證據。逐步改：先逐項估算活動與轉換時間，標出低價值項目；再定刪減順序與證據備案，錄音改教師記錄加學生自評單；最後建立版本紀錄，寫明這次改了什麼、理由與預期。改完的好版本在三十五分鐘內仍保住個別證據。改過頭的反例是把可行性檢查做成龐大試算表，每分鐘、每件材料都建檔，維護紀錄的時間超過備課本身，最後整套制度被棄用，回到憑感覺。",
+                "en": "The original plan packed the time and staked all evidence on recordings. My clues: transitions were uncounted, equipment had no backup, and no cutting order was set, so under pressure evidence was deleted first. The revision: estimate each activity and transition, mark low-value items, set the cutting order and an evidence backup, teacher notes plus student self-assessment sheets replacing recordings, and start a version record stating what changed, why, and what is expected. The improved version still protects individual evidence within thirty-five minutes. The overdone version builds a vast spreadsheet of every minute and material until maintaining records costs more than planning, the system is abandoned, and feel takes over again."
+              }
+            }
+          ]
+        },
+        {
+          "id": "s77-compare",
+          "type": "compare",
+          "title": {
+            "zh": "可行性與版本對照",
+            "en": "Feasibility and versions"
+          },
+          "columns": [
+            {
+              "zh": "看似做到、其實還差一步",
+              "en": "Looks done, actually a step short"
+            },
+            {
+              "zh": "真正對準的做法",
+              "en": "Truly aligned practice"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "時間估算",
+                "en": "Time estimates"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "只算活動，不算轉換",
+                    "en": "Activities only, no transitions"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "活動加轉換一起估",
+                    "en": "Activities plus transitions"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "刪減順序",
+                "en": "Cutting order"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "壓力來了先刪證據",
+                    "en": "Evidence cut first under pressure"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "先刪低價值，保核心與證據",
+                    "en": "Cut low value first, protect core and evidence"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "版本紀錄",
+                "en": "Version records"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "改了什麼事後想不起",
+                    "en": "Changes forgotten afterwards"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "日期、改動、理由一行記清",
+                    "en": "Date, change, and reason in one line"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "hint": {
+            "en": "Record your judgment and the clues behind it before reading the analysis below. Hint: count instructions, transitions, individual notes, and feedback in the time account, and mark anything not observed as still to be collected.",
+            "zh": "先記下您的判斷與線索，再讀下方解析。提示：把指令、換場、個人簡記與回饋都算進時間帳，未觀察到的項目註明待補。"
+          },
+          "id": "m7-pkg-7-7-judge",
+          "prompt": {
+            "en": "Judge independently first: Lesson 3 has only 35 minutes left and no recording equipment. How can individual evidence be preserved?",
+            "zh": "請先獨立判斷：第三堂只剩 35 分鐘又無錄音設備，如何保存個別證據？"
+          },
+          "type": "reflection"
+        },
+        {
+          "body": {
+            "zh": "參考解析（先完成上方判斷再讀）\n\n六對依序每對 3 分鐘現場互換角色共 18 分鐘；指令 3、換場 5、個人簡記 5、回饋 4。以觀察表留證，未觀察項註待補。\n\n修訂 v2（對照 7.6 錯例 v1）：K1 對應活動 A1、證據 E1——跟讀未顯示時間判斷，改用選句與理由；S1 對應 A2、E2——乙沒有機會，加入交換角色和重試；長期遷移目標 對應 A3、E3——去掉腳本，改為逐人未知情境訪談；核心理解 對應 A1 與 A3、E4——用個人摘要解釋決策，取代美觀評分。若只能留一堂，採用 A3 的 45 分鐘配置，先確認 A1、A2 所需能力已具備，否則應縮小目標。單人模擬不能代替真實同儕審查。交接 M8：假設撤除完整問句後，學生會更常利用回答中的細節；只改問句提示量，用難度相近的兩輪任務，分別紀錄每人是否有效承接、可觀察人數及缺測原因，保留未改善的樣本，另記話題與練習順序可能造成的影響。這是待驗假設。",
+            "en": "Reference analysis (complete the judgment above before reading)\n\nThe six pairs take turns, 3 minutes per pair swapping roles live, for 18 minutes in total; instructions 3, transitions 5, individual notes 5, feedback 4. Keep evidence with an observation form, and mark anything not observed as still to be collected.\n\nRevised version v2 (against the flawed example v1 in 7.6): K1 maps to activity A1 and evidence E1 — reading aloud in unison did not show time judgment, so it is replaced by choosing a sentence and giving reasons; S1 maps to A2 and E2 — Student B had no opportunity, so role-swapping and retries are added; the long-term transfer goal maps to A3 and E3 — the script is removed and replaced by an individual interview in an unseen situation; the enduring understanding maps to A1 and A3 with evidence E4 — an individual summary explaining decisions replaces assessment of attractiveness. If only one lesson can be kept, use the 45-minute arrangement of A3, first confirming that the abilities A1 and A2 build are already in place; otherwise narrow the objective. Solo simulation cannot replace real peer review. Handover to M8: the hypothesis is that after complete question prompts are withdrawn, students will more often use details from the answer; change only the amount of question prompting, use two rounds of tasks of similar difficulty, record for each student whether they picked up the answer effectively, how many students could be observed, and reasons for missing data, keep samples that did not improve, and note possible effects of topic and practice order. This is a hypothesis still to be tested.\n\nTake it back to your lesson plan (workbook task): submit the matrix, the time account, resource backup plans, and the differences between v1 and v2, and choose one change to observe in M8. In the workbook, fill in: your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example; for the module outcome, also fill in the objective ID, corresponding evidence ID, corresponding activity ID, cognitive demand and amount of prompting, gaps and fixes, peer or simulated comments and the author's response, the time account and backup plans, reasons for moving from v1 to v2, and the single M8 change with its observation indicator."
+          },
+          "id": "m7-pkg-7-7-answer",
+          "type": "text",
+          "variant": "note"
+        },
+        {
+          "id": "m7-check-7-7",
+          "type": "choice",
+          "prompt": {
+            "zh": "時間不足時應優先保留什麼？",
+            "en": "When time is short, what should be protected first?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "裝飾性活動",
+                "en": "Decorative activities"
+              },
+              "feedback": {
+                "zh": "裝飾不累積核心能力，應先刪減。",
+                "en": "Decoration does not build core capability."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "核心思考練習與回饋",
+                "en": "Core thinking practice and feedback"
+              },
+              "feedback": {
+                "zh": "正確，這兩者直接支持目標表現。",
+                "en": "Correct. These directly support goal performance."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "重複講解同一內容",
+                "en": "Repeating the same explanation"
+              },
+              "feedback": {
+                "zh": "重複講解通常不如練習與回饋有效。",
+                "en": "Repetition is usually weaker than practice with feedback."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "更長的活動說明",
+                "en": "Longer activity instructions"
+              },
+              "feedback": {
+                "zh": "說明變長不能替代學習機會。",
+                "en": "Longer instructions cannot replace learning opportunities."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "可行性取捨要保護核心思考與回饋。",
+            "en": "Feasibility trade-offs protect core thinking and feedback."
+          },
+          "hint": {
+            "zh": "請您問哪一項被刪會直接傷害目標表現。",
+            "en": "Ask what removal would directly harm goal performance."
+          },
+          "explanation": {
+            "zh": "核心練習與回饋是能力形成的必要條件，應優先保留。",
+            "en": "Core practice and feedback are necessary for capability growth."
+          }
+        },
+        {
+          "id": "m7-output",
+          "type": "reflection",
+          "prompt": {
+            "zh": "同一份聚焦作品欄位一（也是期末任務「教學對齊檢核表」與教案修訂版，存在這台裝置）：為您的單元做對齊檢核表，目標逐列、證據與活動填入、標出無效活動與學習缺口；同時估算每項活動與轉換時間、刪減低價值項目、寫修訂決定與可行性檢查，並建立含修改理由的版本紀錄。",
+            "en": "Field one of the same focused work (also the final-task piece “teaching alignment checklist” plus the revised plan, kept on this device): build the alignment checklist for your unit with goals row by row, evidence and activities filled in, ineffective activities and gaps marked; also estimate activity and transition times, cut low-value items, write revision decisions and the feasibility check, and start a version record with reasons."
+          },
+          "hint": {
+            "zh": "目標不動，改證據與活動；每個修訂寫一句理由。",
+            "en": "Keep the goal; change evidence and activities. Give one reason per revision."
+          }
+        },
+        {
+          "id": "m7-task-7-7",
+          "type": "reflection",
+          "prompt": {
+            "zh": "同一份聚焦作品欄位二（與上方欄位一是同一份作品，不是另一份作業）：請您估算每項活動與轉換時間，刪減低價值項目，並建立含修改理由的版本紀錄。",
+            "en": "Field two of the same focused work (one work with field one above, not another assignment): Estimate activity and transition time, cut low-value items, and create a version record with reasons."
+          },
+          "hint": {
+            "zh": "版本紀錄寫日期、改動、理由與證據。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+            "en": "Record date, change, reason, and evidence. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+          }
+        },
+        {
+          "id": "fix30-rubric-m7",
+          "type": "compare",
+          "title": {
+            "zh": "本模組作品規準與範例對照（以下範例皆為示範，不是真實學員作品）",
+            "en": "Module work rubric and example contrast (all examples below are illustrative, not real learner work)"
+          },
+          "columns": [
+            {
+              "zh": "合格範例（示範）",
+              "en": "Meeting example (illustrative)"
+            },
+            {
+              "zh": "尚未合格範例（示範）",
+              "en": "Not-yet-meeting example (illustrative)"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "對齊矩陣完整",
+                "en": "Alignment matrix is complete"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "示範：每個成果都對到證據與活動，缺口明標待補。",
+                    "en": "Example: Every outcome maps to evidence and activities; gaps are marked."
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "示範：目標、評量、活動各寫各的，沒有對照。",
+                    "en": "Example: Goals, assessment, and activities are written separately with no mapping."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "缺口有修正",
+                "en": "Gaps are fixed"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "示範：跟讀不能證明時間判斷，改為選句並說明理由。",
+                    "en": "Example: Reading aloud cannot show time judgement, so it becomes sentence choice with reasons."
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "示範：發現缺口但保留原活動不改。",
+                    "en": "Example: A gap is found but the activity stays unchanged."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "時間算得出來",
+                "en": "Time adds up"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "示範：各段分鐘加總不超過課時，換場與回饋都計入。",
+                    "en": "Example: Segment minutes sum within the lesson, including transitions and feedback."
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "示範：活動很多，時間之後再說。",
+                    "en": "Example: Many activities; time will be sorted out later."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m7-s77-main",
+          "type": "version-task",
+          "title": {
+            "zh": "主元件：版本切換任務卡——同一計畫在三種限制下保住證據",
+            "en": "Main widget: version-switching task card — keeping evidence under three constraints"
+          },
+          "versions": [
+            {
+              "id": "full",
+              "label": {
+                "zh": "原計畫：時間與設備齊全",
+                "en": "Original plan: full time and equipment"
+              },
+              "body": {
+                "zh": "六對學生輪流訪談錄音、互評、自評、交件。時間帳要含換組、發材料、收件、重試與緩衝，不只活動本身。",
+                "en": "Six pairs take turns interviewing with recordings, peer review, self-review, and submission. The time budget must include regrouping, materials, collection, retries, and buffer — not only the activities."
+              },
+              "judgment": {
+                "zh": "判準：活動加轉換一起估；12 人六對同步練習省課堂時間，但一位教師不能同時評六對。",
+                "en": "Criterion: estimate activities plus transitions together; six pairs working simultaneously save class time, but one teacher cannot assess six pairs at once."
+              }
+            },
+            {
+              "id": "pressure",
+              "label": {
+                "zh": "壓力測試：只剩 35 分鐘、無錄音設備",
+                "en": "Stress test: 35 minutes left, no recording equipment"
+              },
+              "body": {
+                "zh": "六對依序每對 3 分鐘現場互換角色共 18 分鐘；指令 3、換場 5、個人簡記 5、回饋 4。以觀察表留證，未觀察項註待補。",
+                "en": "Six pairs in sequence, 3 minutes each swapping roles on site, 18 minutes total; instructions 3, transitions 5, individual notes 5, feedback 4. Keep evidence on an observation sheet and mark unobserved items as pending."
+              },
+              "judgment": {
+                "zh": "先刪低價值，保核心思考練習與回饋；證據形式可以降級——錄音改教師記錄加學生自評單——但不能消失。",
+                "en": "Cut low-value items first and protect core thinking practice and feedback; evidence may be downgraded — recording becomes teacher notes plus student self-review — but must not disappear."
+              }
+            },
+            {
+              "id": "one-lesson",
+              "label": {
+                "zh": "只剩一堂：採用 A3 的 45 分鐘配置",
+                "en": "One lesson only: adopt the A3 45-minute configuration"
+              },
+              "body": {
+                "zh": "若只能留一堂，採用 A3 的 45 分鐘配置，先確認 A1、A2 所需能力已具備，否則應縮小目標並明說。",
+                "en": "If only one lesson remains, adopt the A3 45-minute configuration, first confirming the abilities from A1 and A2 are in place; otherwise shrink the goal and say so."
+              },
+              "judgment": {
+                "zh": "備案保不住關鍵證據時，縮小目標，而不是假裝計畫照常成立。",
+                "en": "When the fallback cannot preserve key evidence, shrink the goal rather than pretend the plan still holds."
+              }
+            },
+            {
+              "id": "version-log",
+              "label": {
+                "zh": "版本紀錄：v1 與 v2 並存",
+                "en": "Version log: v1 and v2 side by side"
+              },
+              "body": {
+                "zh": "修訂 v2 對照 7.6 錯例 v1：跟讀改選句與理由、乙加入交換角色和重試、去掉腳本改逐人未知情境訪談、個人摘要解釋決策取代美觀評分。",
+                "en": "Revision v2 against the 7.6 flawed v1: choral reading becomes sentence selection with reasons, partner B gains role swaps and retries, scripts are dropped for individual unknown-situation interviews, and a personal summary explaining decisions replaces beauty scoring."
+              },
+              "judgment": {
+                "zh": "一行日期、改動、理由與證據；覆蓋舊版，等於銷毀自己判斷演進的紀錄。",
+                "en": "One line of date, change, reason, and evidence; overwriting the old version destroys the record of how your judgment evolved."
+              }
+            }
+          ],
+          "note": {
+            "zh": "切換版本時問同一句：少了這項資源，還能不能取得關鍵證據？",
+            "en": "When switching versions, ask the same question: without this resource, can key evidence still be obtained?"
+          }
+        }
+      ]
+    }
+  ]
+}
