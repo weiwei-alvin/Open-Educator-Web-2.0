@@ -1,5 +1,11 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-01（球球：README 英文完整版，經 Composio 推 main）
+最後更新：2027-01-01（球球：示範呼叫端部署準備，經 Composio 推 main）
+## 2027-01-01 球球：示範呼叫端部署準備（小卡派工，只準備不部署）
+
+- **準備文件**：新增 `docs/demo-caller-deploy-prep.md`——設定核對（wrangler、建置環境變數、CORS headers、Worker ALLOWED_ORIGINS 已含 oew-demo-caller.pages.dev、免金鑰）、同意卡流程、核准後部署步驟、judge-walk 三缺項（同意卡截圖／同意前零請求／邀請走完摘要）部署後蒐集方法。未部署、未填假 id／金鑰、證據未預先勾選。
+- **建置核對（本機）**：以正式三值（OEW_ORIGIN／CALLER_ORIGIN／DEFAULT_MODE_URL）實跑 `npm run build:agent` 成功，產物 config.js 指向主站 invite、manifest llm_router 指向正式 Worker，無 localhost 設定值。
+- **清單**：OPT-05 公開 URL 列加註部署準備完成、仍待核准部署。
+- **待辦**：戴良維核准部署後照準備文件 §4 執行並蒐集 §5 證據。
 ## 2027-01-01 球球：README 英文完整版（小卡派工）
 
 - **README**：新增 `README.en.md` 完整英文版，與中文 `README.md` 互連（中文版頂部加語言連結），章節對應中文版：目前狀態、啟動、目錄、介面文字、課程、微課程、示範呼叫端、我的學習。

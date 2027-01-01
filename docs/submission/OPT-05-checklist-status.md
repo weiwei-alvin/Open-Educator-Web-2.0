@@ -6,7 +6,7 @@
 
 | 項目 | 狀態 | 證據 |
 |---|---|---|
-| 公開 URL | 完成（主站）；示範呼叫端未公開 | 主站 https://open-educator-web-2-0.pages.dev 已上線（PROGRESS.md 2027-01-01 部署驗證，推 main 自動部署）；英文首頁 /en/ 實際抓取正常。示範呼叫端 https://oew-demo-caller.pages.dev 依 FIX-22 仍待核准部署，英文首頁亦明寫「The cross-site demo caller is not publicly deployed yet」。Vercel 為備援。 |
+| 公開 URL | 完成（主站）；示範呼叫端未公開 | 主站 https://open-educator-web-2-0.pages.dev 已上線（PROGRESS.md 2027-01-01 部署驗證，推 main 自動部署）；英文首頁 /en/ 實際抓取正常。示範呼叫端 https://oew-demo-caller.pages.dev 依 FIX-22 仍待核准部署（部署準備已完成：`docs/demo-caller-deploy-prep.md`，球球 2027-01-01；只準備未部署），英文首頁亦明寫「The cross-site demo caller is not publicly deployed yet」。Vercel 為備援。 |
 | `.json` agent 描述 | 部分（正式值已上） | https://open-educator-web-2-0.pages.dev/agent-manifest.json 公開可達（2027-01-01 實抓），含 network `oew_micro_course`、front_man `growth_companion`、中英 description 與 sample_queries。`llm_router.base_url` 與 `byok_router` 已為正式網址（localhost 範本值已消失，OPT-01 部署預設）；`agent_mcp.available: false` 仍待。產生邏輯在 `agent/build.mjs`。 |
 | runtime | 部分 | 官方 runtime 原樣放在 `agent/vendor/agentic-web/` 未改動；manifest 標 `self_contained_runtime: true`。官方 check_site 2027-01-01 實跑中英微課程頁：檔案面各 22 項全 PASS，頁面檢查 P1 因本機環境 TLS／proxy 限制 FAIL、P2–P6 未檢查（`evidence/check-site-20270101/`），未過不宣稱通過，待能直連公開站的 Chrome 機器重跑。 |
 | 介面 | 完成（主站）；回饋後端未接線 | 中英雙語站上線，Backward Design 九模組與微課程入口可用。回饋 Worker 未部署、Pages env 未設 `FEEDBACK_WORKER_URL`，回饋送出誠實回 unavailable（PROGRESS.md 2027-01-01；`workers/feedback/wrangler.jsonc` 已標明未部署未接線）。登入與書庫連線未實作，頁面標「即將開放／規劃中」（README.md）。 |
