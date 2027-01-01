@@ -35,7 +35,7 @@ export const home: Translation<typeof source> = {
       { name: "Learning Tutor", detail: "Teaches with examples and practice inside the course; it does not write your lesson plan." },
     ],
     control: "You stay in control: no connection before consent, teaching judgments are yours, and sharing is your choice.",
-    status: "The cross-site demo caller is not publicly deployed yet; you can try the same micro-course flow on this site first.",
+    status: "The cross-site demo caller is live at oew-demo-caller.pages.dev: a separate site that invites OEW only after you agree on the consent card.",
     link: "Try it on this site",
   },
   experiment: {

@@ -14,7 +14,7 @@ Honest status — what is not finished yet:
 
 - **Feedback backend not wired.** The feedback form exists, but its Worker is not deployed and `FEEDBACK_WORKER_URL` is not set, so submitting honestly returns "unavailable".
 - **Agent manifest.** The public description at <https://open-educator-web-2-0.pages.dev/agent-manifest.json> carries production router URLs, but `agent_mcp.available` is still `false`.
-- **Demo caller not publicly deployed.** The cross-site demo caller (`oew-demo-caller`) still awaits deployment approval, so the consent-card screenshot, the pre-consent zero-request network record, and a completed invite-and-handback summary are not yet collected.
+- **Demo caller live.** The cross-site demo caller is deployed at https://oew-demo-caller.pages.dev (2027-01-01); consent-card and pre-consent zero-request evidence collected locally against the deployed build, a completed invite-and-handback summary is not yet collected.
 - **Official conformance check incomplete.** Running the official `check_site.mjs` on 2027-01-01, all 22 file-side checks passed for both the English and Chinese micro-course pages. The page check (P1) failed in our local environment with a TLS/proxy limitation and P2–P6 were not checked, so we do not claim the official check has passed; it still needs a rerun from a machine that can connect directly to the public site. Full output is in `evidence/check-site-20270101/`.
 - **Video not recorded yet.** The under-two-minute YouTube walkthrough is still to be recorded; there is no link yet.
 - **Login and library not implemented.** Records live in the browser, with export and restore.

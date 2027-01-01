@@ -1,6 +1,6 @@
 # 示範呼叫端（oew-demo-caller）部署準備
 
-狀態（2027-01-01，球球整理）：**核准已取得、部署嘗試受阻、尚未部署**。小卡轉達小艾老師核准部署；球球以正式三值建置成功，但 Composio Cloudflare API 回 400 認證格式錯誤（Invalid format for X-Auth-Key header），本機亦無 Cloudflare／wrangler 憑證，未繞道部署。修復連線或改由有憑證的機器部署後，照 §4.4–§5 驗證與蒐集證據。
+狀態（2027-01-01，小卡部署）：**已部署上線 https://oew-demo-caller.pages.dev**。球球經 Composio 部署受阻（Cloudflare 認證格式錯誤）後，小艾老師裁示由小卡部署；小卡以 Cloudflare 連接器建 Pages 專案 `oew-demo-caller`（連同一 GitHub repo、build `npm run build:agent`、destination `dist/demo-caller`、正式三值＋NODE_VERSION=22 環境變數、preview 部署關閉、path filter `agent/*`），觸發 production 部署（id `1626e1ad-06f4-4120-bb70-dd9e8565aac1`）。驗證：首頁 200、config.js 指向主站 invite、agent-manifest 200 且 llm_router 指向正式 Worker；同意流程以同一建置產物本機 headless 走完四題固定問題，同意卡顯示送出全文與資料路徑，同意前外部請求 0（39 請求全為本站；線上瀏覽器因 VM proxy 無法直連，線上同意後邀請走完＋交回摘要尚未蒐集）。
 本文件把部署前置、同意卡流程與證據蒐集步驟做齊，核准後照 §4 執行。
 
 ## 1. 是什麼

@@ -44,7 +44,7 @@ export const about: Translation<typeof source> = {
       "Interoperable: a teacher’s own AI can invite an OEW agent, with no new tool and no new sign-up.",
       "Teacher in control: no connection before consent, the teacher sees what would be sent first, and nothing is sent without agreement.",
     ],
-    status: "Three agents can be tried on this site now. The cross-site demo caller is not publicly deployed yet; this status will be updated when it is.",
+    status: "Three agents can be tried on this site now. The cross-site demo caller is live at oew-demo-caller.pages.dev and invites OEW only after consent.",
   },
   roster: {
     heading: "Eighteen AI agents",

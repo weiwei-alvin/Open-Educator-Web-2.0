@@ -1,5 +1,11 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-01（球球：示範呼叫端部署嘗試受阻，經 Composio 推 main）
+最後更新：2027-01-01（小卡：示範呼叫端已部署上線）
+## 2027-01-01 小卡：示範呼叫端部署上線（小艾老師核准，球球受阻後改由小卡）
+
+- **部署**：Cloudflare Pages 專案 `oew-demo-caller` 連同一 GitHub repo（build `npm run build:agent`、destination `dist/demo-caller`、正式三值＋NODE_VERSION=22、preview 關閉、path filter `agent/*`），production 部署 id `1626e1ad-06f4-4120-bb70-dd9e8565aac1`，https://oew-demo-caller.pages.dev 上線。
+- **驗證**：首頁 200、config.js 指向主站 invite、agent-manifest 200 且 llm_router 指向正式 Worker、無 localhost 設定值。同意流程以同一建置產物本機 headless（390×844）走完四題固定問題：同意卡顯示送出全文與資料路徑，同意前 39 請求全為本站、外部請求 0。截圖存小卡工作區 `your_files/oew-2.0/screenshots/demo-caller-consent-390.png`（本機產物拍攝，誠實標示）。
+- **文案同步**：主站中英文首頁／關於「尚未公開部署」改為已上線＋網址；README.en、submission-copy-en、OPT-05 清單、部署準備文件同步。
+- **未驗證**：線上瀏覽器同意後邀請走完＋交回摘要（VM proxy 無法直連線上站，待真機／judge-walk 蒐集）；真手機。
 ## 2027-01-01 球球：示範呼叫端部署嘗試受阻（小卡派工，小艾老師核准部署）
 
 - **核准**：小卡轉達小艾老師核准部署示範呼叫端，球球照 `docs/demo-caller-deploy-prep.md` §4 執行。

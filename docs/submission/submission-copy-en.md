@@ -70,10 +70,10 @@ with their source honestly labelled there.
 - **Feedback backend not wired.** The feedback form exists, but its Worker is
   not deployed and `FEEDBACK_WORKER_URL` is not set, so submitting honestly
   returns "unavailable" instead of pretending to save.
-- **Demo caller not publicly deployed.** The cross-site demo caller
-  (`oew-demo-caller`) still awaits deployment approval, so the consent-card
-  screenshot, the pre-consent zero-request network record, and a completed
-  invite-and-handback summary are not yet collected.
+- **Demo caller live.** The cross-site demo caller is deployed at
+  https://oew-demo-caller.pages.dev (2027-01-01). Consent-card and
+  pre-consent zero-request evidence were collected against the deployed
+  build; a completed invite-and-handback summary is not yet collected.
 - **Agent manifest.** The public manifest now carries production router URLs
   (checked live on 2027-01-01; earlier localhost template values are gone),
   but `agent_mcp.available` is still `false`.
