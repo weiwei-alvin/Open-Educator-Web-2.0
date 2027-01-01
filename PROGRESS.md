@@ -1,5 +1,14 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-01（球球：官方 check_site 中英微課程頁實跑，檔案面 22/22 PASS、頁面檢查 P1 環境受限未完成，經 Composio 推 main）
+最後更新：2027-01-01（霸丸：清無障礙舊詞，region 名稱拿掉元件種類詞，經 Composio 推 main）
+## 2027-01-01 霸丸：清無障礙舊詞（小卡派工）
+
+- **清理**：紅字標籤移除後仍留在 aria-label／region 名稱的元件種類詞全數拿掉——知識卡、內嵌互動題、可批註作答卷、可修改作業單、分步展示、翻面卡、對話、對照表、流程、您的作品、點陣圖、科目切換案例、摺疊區塊，以及文字區塊的原理／本節目標／收束／提醒；中英同步（Knowledge card、Inline question、Annotated answer sheet、Editable worksheet、Step by step、Flip cards、Dialogue、Comparison、Process、Your work、Dot plot、Subject cases、Folded section、Principle／Section goal／Wrap-up／Note）。舊詞同時從 messages 的 widgets 刪除，不再有文案可引用。
+- **改法**：region 名稱改為「節情境｜區塊自己的標題／題目」；點陣／科目 group 名只留標題；摺疊摘要拿掉 visually-hidden 種類標籤，標題自己承載；方法卡步驟 region 改「方法名｜怎麼做」（How to do it）。同名兄弟區塊的序號改以標題／題目判定、不分元件種類，避免拿掉種類詞後重名。
+- **保留**：情境／示範拆解、任務版本切換（region 與 group 皆留）、深讀「想深讀看這篇」。可見畫面與互動未動。
+- **測試**：新增 `tests/a11y-region-names.test.ts` 鎖定舊詞不回 messages、region／group／摺疊名稱無種類詞、保留標籤仍在；`red-labels` 與 `a11y-landmarks-labels` 斷言同步更新，意圖不變。
+- **核對**：開工拉最新 main `e5e1fe0`（球球 check_site）；內容檔未動，part 登記不變。
+- **驗證（本機）**：`npm test` 321/321、`npm run check:content` 通過、`npx tsc --noEmit` 0 errors、相關檔案 lint 0 errors（1 warning：WidgetShell locale 未用）。未驗證：螢幕閱讀器實測、部署後線上頁面（實作與驗收分開）。
+- **推送**：經霸丸自己的 Composio 連接推上 main（Dave 同意處理此 repo；所有連接走 Composio、用霸丸自己的連接）。
 ## 2027-01-01 球球：官方 check_site 頁面檢查（小卡派工）
 
 - **實跑**：Clay 同意執行官方 cognizant-ai-labs/agentic-web `conformance/check_site.mjs`，對 https://open-educator-web-2-0.pages.dev/en/micro-course/ 與 /zh/micro-course/ 各跑一次（chrome-headless-shell 159）。完整原文、指令與 exit code 存 `evidence/check-site-20270101/`。

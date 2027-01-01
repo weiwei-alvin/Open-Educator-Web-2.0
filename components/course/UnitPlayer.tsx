@@ -332,7 +332,7 @@ function blockContext(
 ): string {
   const signature = (block: (typeof blocks)[number]) => {
     const named = block as { title?: string; prompt?: string; name?: string; variant?: string };
-    return `${block.type}:${named.title ?? named.prompt ?? named.name ?? named.variant ?? ""}`;
+    return named.title ?? named.prompt ?? named.name ?? named.variant ?? block.type;
   };
   const mine = signature(blocks[index]);
   const siblings = blocks.filter((block) => signature(block) === mine);

@@ -34,15 +34,16 @@ export function WidgetShell({
   children,
 }: {
   kind: string;
-  label: string;
+  label?: string;
   title?: string;
   locale?: string;
   /**
    * The red kind label is hidden by default: most widgets explain
    * themselves through their title and controls, and a red tag on
    * every block is noise. Only labels a teacher needs to recognise
-   * the block's role opt in (scene/demo marking, the version task).
-   * The label always stays in the region's accessible name.
+   * the block's role opt in (scene/demo marking, the version task),
+   * and only those kept labels join the region's accessible name;
+   * other regions are named by section context plus title/prompt.
    */
   showLabel?: boolean;
   /**
@@ -56,8 +57,8 @@ export function WidgetShell({
   children: ReactNode;
 }) {
   return (
-    <section className={`${styles.shell} ${styles[kind] ?? ""}`} aria-label={ariaLabel ?? (title ? `${label}${punct(locale).colon}${title}` : label)}>
-      {showLabel && <p className={styles.kind}>{label}</p>}
+    <section className={`${styles.shell} ${styles[kind] ?? ""}`} aria-label={ariaLabel ?? title ?? label}>
+      {showLabel && label && <p className={styles.kind}>{label}</p>}
       {title && <h3 className={styles.title}>{title}</h3>}
       {children}
     </section>
@@ -88,7 +89,7 @@ export function RichTextBlock({
   children,
 }: {
   locale?: string;
-  label: string;
+  label?: string;
   title?: string;
   ariaLabel?: string;
   showLabel?: boolean;
@@ -119,21 +120,19 @@ export function RichTextBlock({
 /** 知識卡片： one point per card. */
 export function KnowledgeCard({
   locale = "zh",
-  label,
   title,
   body,
   points,
   ariaLabel,
 }: {
   locale?: string;
-  label: string;
   title: string;
   body: string;
   points?: string[];
   ariaLabel?: string;
 }) {
   return (
-    <WidgetShell kind="knowledge" locale={locale} label={label} title={title} ariaLabel={ariaLabel}>
+    <WidgetShell kind="knowledge" locale={locale} title={title} ariaLabel={ariaLabel}>
       <Prose body={body} />
       {points && points.length > 0 && (
         <ul className={styles.points}>
@@ -158,7 +157,7 @@ export type FlipCardData = {
 /** 翻面卡： recall first; the back is not rendered until flipped. */
 export function FlipCards({ locale = "zh", messages: m, title, cards, ariaLabel }: { locale?: string; messages: WidgetMessages; title?: string; cards: FlipCardData[]; ariaLabel?: string }) {
   return (
-    <WidgetShell kind="flip" locale={locale} label={m.flipCard} title={title} ariaLabel={ariaLabel}>
+    <WidgetShell kind="flip" locale={locale} title={title} ariaLabel={ariaLabel}>
       <div className={styles.flipGrid}>
         {cards.map((card, index) => (
           <FlipCard key={card.id} locale={locale} messages={m} card={card} fallbackLabel={title ? `${title} ${index + 1}` : String(index + 1)} />
@@ -197,20 +196,18 @@ function FlipCard({ locale, messages: m, card, fallbackLabel }: { locale: string
 /** 對話框： speakers alternate sides in order of first appearance. */
 export function Dialogue({
   locale = "zh",
-  messages: m,
   title,
   lines,
   ariaLabel,
 }: {
   locale?: string;
-  messages: WidgetMessages;
   title?: string;
   ariaLabel?: string;
   lines: { id: string; speaker: string; text: string; note?: string }[];
 }) {
   const speakers = [...new Set(lines.map((line) => line.speaker))];
   return (
-    <WidgetShell kind="dialogue" locale={locale} label={m.dialogue} title={title} ariaLabel={ariaLabel}>
+    <WidgetShell kind="dialogue" locale={locale} title={title} ariaLabel={ariaLabel}>
       <ol className={styles.dialogue}>
         {lines.map((line) => (
           <li key={line.id} className={speakers.indexOf(line.speaker) % 2 ? styles.bubbleOther : styles.bubbleSelf}>
@@ -225,14 +222,12 @@ export function Dialogue({
 }
 
 /** 摺疊區塊： read or judge first, expand when ready. */
-export function FoldBlock({ locale = "zh", label, title, context, children }: { locale?: string; label: string; title: string; context?: string; children: ReactNode }) {
+export function FoldBlock({ locale = "zh", title, context, children }: { locale?: string; title: string; context?: string; children: ReactNode }) {
   return (
     <details className={styles.fold}>
       <summary>
-        {/* The red kind label is gone visually; the title (for example
-            「想深讀看這篇」) carries the summary, and the label stays
-            available to screen readers. */}
-        <span className="visually-hidden">{label}{punct(locale).colon}</span>
+        {/* No kind label, visible or hidden: the title (for example
+            「想深讀看這篇」) carries the summary on its own. */}
         {title}
         {/* Several folds share a title ("Extended reading"); the hidden
             context keeps each summary's accessible name distinct. */}
@@ -260,7 +255,7 @@ export function StepReveal({
   const [shown, setShown] = useState(1);
   const all = shown >= items.length;
   return (
-    <WidgetShell kind="steps" locale={locale} label={m.stepReveal} title={title} ariaLabel={ariaLabel}>
+    <WidgetShell kind="steps" locale={locale} title={title} ariaLabel={ariaLabel}>
       <p role="status" className="muted small">
         {m.stepOf.replace("{n}", String(Math.min(shown, items.length))).replace("{m}", String(items.length))}
       </p>
@@ -306,13 +301,11 @@ export function StepReveal({
 /** 互動時間軸／流程圖： pick a node to read its detail. */
 export function Timeline({
   locale = "zh",
-  messages: m,
   title,
   items,
   ariaLabel,
 }: {
   locale?: string;
-  messages: WidgetMessages;
   title: string;
   ariaLabel?: string;
   items: { id: string; label: string; title?: string; body: string }[];
@@ -320,7 +313,7 @@ export function Timeline({
   const [active, setActive] = useState(items[0]?.id);
   const current = items.find((item) => item.id === active) ?? items[0];
   return (
-    <WidgetShell kind="timeline" locale={locale} label={m.timeline} title={title} ariaLabel={ariaLabel}>
+    <WidgetShell kind="timeline" locale={locale} title={title} ariaLabel={ariaLabel}>
       <ol className={styles.timeline}>
         {items.map((item) => (
           <li key={item.id}>
@@ -347,9 +340,9 @@ export function Timeline({
 }
 
 /** 內嵌互動題外殼： the question itself stays the existing choice/sort/scale. */
-export function InlineQuiz({ locale = "zh", messages: m, ariaLabel, children }: { locale?: string; messages: WidgetMessages; ariaLabel?: string; children: ReactNode }) {
+export function InlineQuiz({ locale = "zh", ariaLabel, children }: { locale?: string; ariaLabel?: string; children: ReactNode }) {
   return (
-    <WidgetShell kind="quiz" locale={locale} label={m.inlineQuiz} ariaLabel={ariaLabel}>
+    <WidgetShell kind="quiz" locale={locale} ariaLabel={ariaLabel}>
       {children}
     </WidgetShell>
   );
@@ -388,7 +381,7 @@ export function AudioPlayer({ locale = "zh", messages: m, title, ariaLabel, src,
       ) : (
         <MediaFallback messages={m} caption={caption} transcript={transcript} />
       )}
-      {src && transcript && <FoldBlock locale={locale} label={m.fold} title={title}><Prose body={transcript} /></FoldBlock>}
+      {src && transcript && <FoldBlock locale={locale} title={title}><Prose body={transcript} /></FoldBlock>}
     </WidgetShell>
   );
 }
@@ -466,7 +459,7 @@ export function AnnotatedAnswerSheet({
 }) {
   const [open, setOpen] = useState<string>();
   return (
-    <WidgetShell kind="annotated" locale={locale} label={m.annotatedAnswer} title={title} ariaLabel={ariaLabel}>
+    <WidgetShell kind="annotated" locale={locale} title={title} ariaLabel={ariaLabel}>
       {intro && <Prose body={intro} />}
       <ol className={styles.answerLines}>
         {lines.map((line) => (
@@ -583,7 +576,7 @@ export function EditableWorksheet({
   onEdit: (fieldId: string, text: string) => void;
 }) {
   return (
-    <WidgetShell kind="worksheet" locale={locale} label={m.editableWorksheet} title={title} ariaLabel={ariaLabel}>
+    <WidgetShell kind="worksheet" locale={locale} title={title} ariaLabel={ariaLabel}>
       {intro && <Prose body={intro} />}
       {fields.map((field) => (
         <div key={field.id} className={styles.worksheetField}>
@@ -630,8 +623,8 @@ export function DotPlot({
   const [active, setActive] = useState(series[0]?.id);
   const current = series.find((item) => item.id === active) ?? series[0];
   return (
-    <WidgetShell kind="dotPlot" locale={locale} label={m.dotPlot} title={title} ariaLabel={ariaLabel}>
-      <div className={styles.timeline} role="group" aria-label={`${title}${punct(locale).open}${m.dotPlot}${punct(locale).close}`}>
+    <WidgetShell kind="dotPlot" locale={locale} title={title} ariaLabel={ariaLabel}>
+      <div className={styles.timeline} role="group" aria-label={title}>
         {series.map((item) => (
           <button
             key={item.id}
@@ -666,14 +659,12 @@ export function DotPlot({
 /** 科目切換案例卡： same ruler, switch the subject. */
 export function SubjectCaseCard({
   locale = "zh",
-  messages: m,
   title,
   columns,
   subjects,
   ariaLabel,
 }: {
   locale?: string;
-  messages: WidgetMessages;
   title: string;
   ariaLabel?: string;
   columns: [string, string];
@@ -682,8 +673,8 @@ export function SubjectCaseCard({
   const [active, setActive] = useState(subjects[0]?.id);
   const current = subjects.find((subject) => subject.id === active) ?? subjects[0];
   return (
-    <WidgetShell kind="subjectCase" locale={locale} label={m.subjectCase} title={title} ariaLabel={ariaLabel}>
-      <div className={styles.timeline} role="group" aria-label={`${title}${punct(locale).open}${m.subjectCase}${punct(locale).close}`}>
+    <WidgetShell kind="subjectCase" locale={locale} title={title} ariaLabel={ariaLabel}>
+      <div className={styles.timeline} role="group" aria-label={title}>
         {subjects.map((subject) => (
           <button
             key={subject.id}

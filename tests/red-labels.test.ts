@@ -10,12 +10,10 @@ const read = (path: string) => readFileSync(new URL(`../${path}`, import.meta.ur
 test("red widget kind labels are opt-in, not shown by default", () => {
   const teaching = read("components/course/teaching.tsx");
   assert.match(teaching, /showLabel = false/);
-  assert.match(teaching, /\{showLabel && <p className=\{styles\.kind\}>\{label\}<\/p>\}/);
-  // The label stays in the region's accessible name either way.
-  assert.match(
-    teaching,
-    /aria-label=\{ariaLabel \?\? \(title \? `\$\{label\}\$\{punct\(locale\)\.colon\}\$\{title\}` : label\)\}/,
-  );
+  assert.match(teaching, /\{showLabel && label && <p className=\{styles\.kind\}>\{label\}<\/p>\}/);
+  // Region names come from context plus title/prompt, not the kind
+  // label (kept labels opt in through the caller).
+  assert.match(teaching, /aria-label=\{ariaLabel \?\? title \?\? label\}/);
   // Only the version task opts in inside teaching.tsx; scene/demo
   // marking opts in from BlockView. Nothing else may show the label.
   const optIns = teaching.match(/showLabel>/g) ?? [];
@@ -31,8 +29,8 @@ test("fold summaries carry their title without a red label", () => {
   const fold = teaching.slice(teaching.indexOf("export function FoldBlock"));
   const summary = fold.slice(0, fold.indexOf("</summary>"));
   assert.ok(!summary.includes("styles.kind"), "no red kind label in fold summary");
-  // The label remains available to screen readers, and the visible
-  // title (for example 「想深讀看這篇」) carries the summary.
-  assert.match(summary, /<span className="visually-hidden">\{label\}/);
+  // No hidden kind label either; the visible title (for example
+  // 「想深讀看這篇」) carries the summary on its own.
+  assert.ok(!summary.includes("{label}"), "no hidden kind label in fold summary");
   assert.match(summary, /\{title\}/);
 });

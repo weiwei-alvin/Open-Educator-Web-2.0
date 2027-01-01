@@ -112,13 +112,12 @@ test("flip and step buttons carry distinguishing accessible names", () => {
 
 test("regions get section context so repeated titles and labels differ", () => {
   const teaching = read("components/course/teaching.tsx");
-  assert.match(teaching, /aria-label=\{ariaLabel \?\? \(title \? `\$\{label\}\$\{punct\(locale\)\.colon\}\$\{title\}` : label\)\}/);
+  assert.match(teaching, /aria-label=\{ariaLabel \?\? title \?\? label\}/);
   const blockView = read("components/course/BlockView.tsx");
-  // "Your work" and inline-quiz regions include the block's prompt;
-  // titled widgets include context, kind and title.
-  assert.match(blockView, /ariaLabel=\{region\(context, messages\.widgets\.writing, block\.prompt\)\}/);
-  assert.match(blockView, /ariaLabel=\{region\(context, messages\.widgets\.inlineQuiz, block\.prompt\)\}/);
-  assert.match(blockView, /ariaLabel=\{region\(context, messages\.widgets\.knowledgeCard, block\.title\)\}/);
+  // Prompt regions include the block's prompt; titled widgets
+  // include context and title. Widget kind names stay out.
+  assert.match(blockView, /ariaLabel=\{region\(context, block\.prompt\)\}/);
+  assert.match(blockView, /ariaLabel=\{region\(context, block\.title\)\}/);
   // UnitPlayer computes the context, with an ordinal for same-type,
   // same-title siblings (the two 5.1 knowledge cards).
   const player = read("components/course/UnitPlayer.tsx");
