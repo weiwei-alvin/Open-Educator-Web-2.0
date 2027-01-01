@@ -1,0 +1,482 @@
+{
+  "id": "m2",
+  "steps": [
+    {
+      "id": "s27",
+      "title": {
+        "en": "2.7 Common errors and stable numbering of the outcome table",
+        "zh": "2.7 常見錯誤與成果表的穩定編號"
+      },
+      "minutes": 33,
+      "blocks": [
+        {
+          "id": "m2-obj-2-7",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：您能檢核成果表的常見錯誤，並為每項成果建立不隨修訂而漂移的穩定編號。\n\n概念講解：這一節做兩件事：用常見錯誤清單檢核成果表，並給每項成果穩定編號，讓後續模組引用時不錯位。好例子：成果表每項都有編號、出處、可觀察動詞，數量精簡。壞例子：編號每次修訂就重排，舊評量表引用的號碼指向別的目標。示範拆解：完成標準是檢核逐項過、編號定版；之後新增用新號、刪除留註記，不再重排。",
+            "en": "Section goal: You can check an outcome table for common errors and give each outcome a stable number that does not drift across revisions.\n\nConcept: this section does two things: checking the outcomes table against common errors, and giving each outcome a stable number so later modules can cite it without misalignment. Good example: every item numbered, sourced, with an observable verb, and the set kept lean. Poor example: renumbering at every revision, so old assessment references point at different goals. Worked breakdown: done means the checklist passed item by item and numbering fixed; afterwards, new items take new numbers and deletions keep notes — no more rearrangement."
+          },
+          "variant": "goal"
+        },
+        {
+          "id": "m2-concept-2-7",
+          "type": "knowledge-card",
+          "title": {
+            "en": "2.7 Common errors and stable numbering of the outcome table",
+            "zh": "2.7 常見錯誤與成果表的穩定編號"
+          },
+          "body": {
+            "zh": "成果表常見錯誤包括把活動寫成成果、目標過多、動詞不可觀察、缺少出處，以及編號每次修訂就重新排列。穩定編號一經發布便不重排，新增成果使用新號，刪除者保留註記，以免評量與教材引用錯位。編號是追蹤工具，不是重要性排名。\n\n概念講解：五種常見錯誤其實是前面六節的總複習：活動冒充成果（2.1）、缺少出處（2.2）、層次不清（2.3–2.4）、動詞不可觀察（2.5）、目標過多（2.6），加上本節的編號漂移。好例子：檢核時逐項對照，錯哪項回哪節修。壞例子：只檢查格式整不整齊，內容錯誤全數放行。示範拆解：編號的原則是「發布後不重排」：它只是追蹤工具，不是重要性排名；新增用新號、刪除留註記，引用永遠對得上。",
+            "en": "Common outcome-table errors include writing activities as outcomes, having too many goals, using unobservable verbs, lacking sources, and renumbering at every revision. A stable number, once issued, is not rearranged; new outcomes take new numbers and deleted ones keep a note, so assessment and material references do not misalign. Numbering is a tracking tool, not a ranking of importance.\n\nConcept: the five common errors are really a review of the previous six sections: activities impersonating outcomes (2.1), missing sources (2.2), unclear levels (2.3–2.4), unobservable verbs (2.5), too many goals (2.6), plus this section's drifting numbers. Good example: checking item by item and returning to the relevant section for each fix. Poor example: checking only whether the format is tidy while every content error passes. Worked breakdown: the numbering principle is “no rearrangement after issue”: numbers are tracking tools, not importance rankings; new items take new numbers, deletions keep notes, and references always match."
+          }
+        },
+        {
+          "id": "s27-scene",
+          "type": "text",
+          "body": {
+            "zh": "示範情境：成果表改了三版，編號跟著重排，教案、評量、活動裡引用的編號全部對不上，老師花一小時追蹤哪一項是哪一項。這一節收尾兩件事：檢查成果表常見錯誤，並給每項成果一個穩定編號——編號一旦給出就不重排，新增往後加，刪除留註記。這一節的個人實作就是完成您的成果表，後面的修訂欄位是同一份表的修訂紀錄。\n\n本節時間分配（規劃值）：教學講解與專家拆解約佔四成，引導練習與您的個人實作約佔六成；您可以隨時停下，進度會保留。",
+            "en": "Illustrative scenario: the outcome table is revised three times, numbering reshuffles each time, and every reference in plan, assessment and activities stops matching; the teacher spends an hour tracing which item is which. This section closes two things: checking common outcome-table errors, and giving each outcome a stable number — once assigned, numbers never reshuffle; additions append, deletions leave a note. Your personal work in this section is completing your outcome table; the revision fields afterwards are the revision record of that same table.\n\nTime split for this section (planned values): teaching and worked breakdown about 40%, guided practice and your own work about 60%. You may stop at any point; your progress is kept."
+          },
+          "variant": "scene"
+        },
+        {
+          "id": "s27-core",
+          "type": "knowledge-card",
+          "title": {
+            "en": "2.7 Common errors and stable numbering of the outcome table",
+            "zh": "2.7 常見錯誤與成果表的穩定編號"
+          },
+          "body": {
+            "zh": "成果表常見三種錯誤：活動冒充成果（完成習作、參與討論）、不可觀察動詞（理解、熟悉、培養）、缺出處（依據查不回去）。檢查時逐項問：主詞是學生嗎？動詞看得見嗎？證據設計得出來嗎？依據查得到嗎？穩定編號的原理是：編號是成果的身分證，教案、評量、活動都引用它；重排編號等於換身分證，所有引用失效。新增成果用新編號，刪除的編號保留註記「已刪除，原因」，永不回收再用。\n\n邊界是：編號穩定不等於內容不能改——成果文字可以修訂，修訂要留註記與日期；真正不能動的是編號與成果的對應關係。",
+            "en": "Three common outcome-table errors: activities impersonating outcomes (complete exercises, join discussions), unobservable verbs (understand, be familiar with, cultivate), and missing sources (grounding that cannot be traced). Check each item: is the subject the student? Is the verb visible? Can evidence be designed? Can the grounding be traced? The stable-numbering principle: a number is an outcome's identity card, cited by plan, assessment and activities; reshuffling numbers changes identity cards and breaks every reference. New outcomes take new numbers; deleted numbers keep a note — “deleted, reason” — and are never recycled.\n\nThe boundary: stable numbers do not mean frozen content. Outcome wording can be revised, with a note and date; what must not move is the correspondence between number and outcome."
+          }
+        },
+        {
+          "id": "s27-worked",
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範：2.7 常見錯誤與成果表的穩定編號",
+            "en": "Demonstration: 2.7 Common errors and stable numbering of the outcome table"
+          },
+          "items": [
+            {
+              "id": "s27-worked-step-1",
+              "body": {
+                "zh": "專家帶著想：檢查一份成果表，我逐項掃三個起疑點。第一項「完成課本習作」主詞雖是學生，動詞卻是活動，改寫成表現。第二項「理解文法」動詞不可觀察，換成判斷與說明。",
+                "en": "Thinking it through: checking an outcome table, I scan each item for three suspicious points. Item one, “complete textbook exercises”, has students as subject but an activity verb — rewrite as performance. Item two, “understand grammar”, has an unobservable verb — replace with judge and explain."
+              }
+            },
+            {
+              "id": "s27-worked-step-2",
+              "body": {
+                "zh": "第三項依據欄空白，補出處或標示待查。逐步修完再編號：每項給穩定編號，修訂欄留空待用。改過頭的反例是：為了版面整齊，每次修訂都重排編號——整齊的代價是所有引用失效，追蹤成本遠高於版面收益。",
+                "en": "Item three has a blank grounding column — add the source or mark it to be checked. After revising step by step, assign numbers: each item a stable number, revision column left ready. The over-corrected counterexample reshuffles numbering at every revision for tidiness — the price of tidiness is every reference breaking, and tracing costs far exceed layout gains."
+              }
+            }
+          ]
+        },
+        {
+          "id": "s27-pair",
+          "type": "compare",
+          "title": {
+            "zh": "成果表檢查三問",
+            "en": "Three checks for the outcome table"
+          },
+          "columns": [
+            {
+              "zh": "錯誤寫法（示範）",
+              "en": "Error (illustrative)"
+            },
+            {
+              "zh": "修法",
+              "en": "Fix"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "活動冒充成果",
+                "en": "Activity as outcome"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "完成課本習作",
+                    "en": "Complete textbook exercises"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "改寫成學生表現",
+                    "en": "Rewrite as student performance"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "不可觀察動詞",
+                "en": "Unobservable verb"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "理解、熟悉、培養",
+                    "en": "Understand, be familiar with, cultivate"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "換成判斷、說明、寫出",
+                    "en": "Replace with judge, explain, write"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "缺出處",
+                "en": "Missing source"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "依據欄空白或憑印象",
+                    "en": "Grounding blank or from memory"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "補原文出處或標示待查",
+                    "en": "Add original source or mark to be checked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m2-s27-annotated",
+          "type": "annotated-answer",
+          "title": {
+            "zh": "成果表逐項檢查：三個起疑點，逐行看修法",
+            "en": "Checking the outcome table item by item: three suspicious points, line by line"
+          },
+          "intro": {
+            "zh": "檢查一份成果表，逐項掃三個起疑點。先看每一行，再展開批註判斷錯誤類型與修法；您也可以在每行下方寫下自己的批註。",
+            "en": "Check an outcome table by scanning each item for three suspicious points. Read each line, then open the annotation to judge the error type and its fix; you can also write your own note under each line."
+          },
+          "lines": [
+            {
+              "id": "activity",
+              "label": {
+                "zh": "第一項：活動冒充成果",
+                "en": "Item one: activity as outcome"
+              },
+              "text": {
+                "zh": "完成課本習作。",
+                "en": "Complete textbook exercises."
+              },
+              "annotation": {
+                "zh": "主詞雖是學生，動詞卻是活動。完成活動不等於形成能力，改寫成學生表現。",
+                "en": "The subject is the student, but the verb is an activity. Completing an activity is not forming an ability; rewrite it as student performance."
+              }
+            },
+            {
+              "id": "verb",
+              "label": {
+                "zh": "第二項：不可觀察動詞",
+                "en": "Item two: unobservable verb"
+              },
+              "text": {
+                "zh": "理解文法。",
+                "en": "Understand grammar."
+              },
+              "annotation": {
+                "zh": "「理解、熟悉、培養」看不見，也沒有判準。換成判斷、說明、寫出這類可觀察動詞。",
+                "en": "“Understand”, “be familiar with” and “cultivate” cannot be seen and carry no criterion. Replace them with observable verbs such as judge, explain and write."
+              }
+            },
+            {
+              "id": "source",
+              "label": {
+                "zh": "第三項：缺出處",
+                "en": "Item three: missing source"
+              },
+              "text": {
+                "zh": "依據欄空白或憑印象。",
+                "en": "Grounding column blank or from memory."
+              },
+              "annotation": {
+                "zh": "補原文出處，或誠實標示待查，不要憑印象填。修完再編號：每項給穩定編號，修訂欄留空待用。",
+                "en": "Add the original source, or honestly mark it to be checked; do not fill it from memory. After revising, assign numbers: each item a stable number, the revision column left ready."
+              }
+            }
+          ],
+          "note": {
+            "zh": "編號一旦給出就不重排：新增成果用下一個新編號，既有編號不動，刪除的編號保留註記且不回收。為了版面整齊重排，代價是教案、評量、活動裡所有引用失效。",
+            "en": "Once given, numbers are never reshuffled: new outcomes take the next new number, existing numbers stay put, and deleted numbers keep a note and are not recycled. Reshuffling for tidiness breaks every reference in lesson plans, assessments and activities."
+          }
+        },
+        {
+          "id": "m2-example-2-7",
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範：2.7 常見錯誤與成果表的穩定編號",
+            "en": "Demonstration: 2.7 Common errors and stable numbering of the outcome table"
+          },
+          "items": [
+            {
+              "id": "m2-example-2-7-step-1",
+              "body": {
+                "zh": "示範與常見錯誤：正例：成果二之三在修訂後仍指同一項經驗談話成果，新增的修正錯誤成果編為二之八。常見錯誤：插入一項後把後面全部改號，導致舊評量表引用的編號指向不同目標。跨學科共編教材時，穩定編號更能避免混亂。",
+                "en": "Worked example and common errors: Positive example: outcome two-three still refers to the same experience-talk outcome after revision, and a newly added error-correction outcome becomes two-eight. Common error: inserting one item and renumbering everything after it, so old assessment references point to different goals. Stable numbering prevents even more confusion in cross-disciplinary materials."
+              }
+            },
+            {
+              "id": "m2-example-2-7-step-2",
+              "body": {
+                "zh": "概念講解：正例的重點是「同號同義」：修訂前後，成果二之三永遠指同一項經驗談話成果，新增的拿新號。錯誤例插入一項就全體改號，文件看起來整齊，引用卻全錯位。好例子：跨學科共編教材時穩定編號，各科引用同一號碼指同一成果。壞例子：每次開會就重編一次，會議紀錄與評量表對不上。示範拆解：定版前最後檢查：每個號碼只指一項成果嗎？刪除的留註記了嗎？新增的用新號了嗎？三問皆是，成果表就可以交出去了。",
+                "en": "Concept: the positive example's point is “same number, same meaning”: before and after revision, outcome two-three always means the same experience-talk outcome, and new items take new numbers. The error inserts one item and renumbers everything — tidy-looking, with every reference misaligned. Good example: cross-disciplinary materials with stable numbering, every subject citing the same number for the same outcome. Poor example: renumbering after every meeting until minutes and assessment tables no longer match. Worked breakdown: final check before issuing — does each number mean exactly one outcome, do deletions keep notes, do additions take new numbers? Three yeses and the table is ready to hand in."
+              }
+            }
+          ]
+        },
+        {
+          "id": "s27-judge",
+          "type": "reflection",
+          "prompt": {
+            "zh": "幫別人修半成品：成果表新增一項後，老師把全部編號重排求整齊。請指出後果，並說明正確的編號處理方式。",
+            "en": "Help repair someone else's draft: after adding an outcome, a teacher renumbers everything for tidiness. Name the consequence and explain correct numbering practice."
+          },
+          "hint": {
+            "zh": "先寫您自己的判斷，寫完才會打開參考解析。兩三句即可。",
+            "en": "Write your own judgement first; the reference analysis opens only after you write. Two or three sentences are enough."
+          }
+        },
+        {
+          "id": "s27-answer",
+          "type": "text",
+          "body": {
+            "zh": "參考解析：後果是教案、評量、活動中所有引用舊編號的地方全部對不上，追蹤與誤用成本高。正確做法：新增成果用下一個新編號，既有編號不動；刪除的編號保留註記且不回收。改過頭的做法是從此永遠不新增成果以保護編號——編號服務設計的演進，不是凍結設計。",
+            "en": "Reference analysis: every reference to old numbers in plan, assessment and activities stops matching, with high tracing and misuse costs. Correct practice: new outcomes take the next new number, existing numbers stay put, and deleted numbers keep a note and are never recycled. The over-corrected practice never adds outcomes again to protect numbering — numbers serve the design's evolution, not its freezing."
+          },
+          "variant": "note"
+        },
+        {
+          "id": "m2-output",
+          "type": "reflection",
+          "prompt": {
+            "zh": "用您選定的改造單元，寫學習成果表：知識、技能、理解、遷移各寫一到兩項，每項用四要素寫完整（誰、情境、動作、程度），並標出哪一項最優先、哪一項可以先放下。這是期末任務「預期學習成果」的正式版本，存在這台裝置。",
+            "en": "For your chosen unit, write the results table: one or two items each for knowledge, skills, understanding and transfer, each with the four elements (who, situation, action, standard). Mark which item comes first and which can wait. This is the formal version of the final task piece “desired results”, kept on this device."
+          },
+          "hint": {
+            "zh": "寫不出來的層次先留空並註明原因，不要硬湊。優先順序比數量重要。",
+            "en": "Leave a layer blank with a note rather than forcing it. Priority matters more than quantity."
+          }
+        },
+        {
+          "id": "feedback-text",
+          "type": "text",
+          "body": {
+            "zh": "三個誤解：一，動詞表不是萬靈丹，選了高階動詞不等於成果清楚，情境與程度才是關鍵。二，目標不是越多越好，一個單元三到五項核心成果就夠，多了無法對準證據。三，課綱條文不能直接抄進目標欄，要改寫成您學生的動作。段考約束寫在成果表旁邊當註記，不要讓它取代成果。\n\n概念講解：三個誤解的共同點是「用表面代替實質」：高階動詞代替清楚成果、目標數量代替對準證據、課綱原文代替學生動作。好例子：三到五項核心成果，每項有情境與程度，段考約束註記在旁邊，證據逐項對準。壞例子：十幾項目標全用高階動詞，證據卻只有一張選擇題卷。示範拆解：檢核成果表時逐項問：情境寫了嗎、程度寫了嗎、證據對得上嗎？動詞再高階，這三問答不出來，成果就不清楚；段考是約束，寫在旁邊當註記，不要讓它坐進目標欄。",
+            "en": "Three misconceptions. One: verb lists are not magic; a higher-order verb does not make a result clear — situation and standard do. Two: more goals are not better; three to five core results per unit is enough, or evidence cannot align. Three: curriculum statements cannot be copied into the goal box; rewrite them as your students' actions. Note exam constraints beside the table; do not let them replace the results.\n\nConcept: the three misconceptions share one root — surface replacing substance: higher-order verbs replacing clear outcomes, goal quantity replacing aligned evidence, standards text replacing student action. Good example: three to five core outcomes, each with situation and standard, exam constraints noted beside the table, evidence aligned item by item. Poor example: a dozen goals in higher-order verbs with one multiple-choice paper as the only evidence. Worked breakdown: check each item — is the situation written, the standard written, the evidence matched? However advanced the verb, unanswered questions mean an unclear outcome. The exam is a constraint: note it beside the table; do not let it sit in the goal box."
+          },
+          "variant": "note"
+        },
+        {
+          "id": "m2-revise",
+          "type": "reflection",
+          "prompt": {
+            "zh": "回頭改您的成果表：哪一項要修正、刪除或補上情境與程度？把修正寫在這裡。",
+            "en": "Revise your results table: which item needs correcting, deleting, or a situation and standard added? Write the revision here."
+          },
+          "hint": {
+            "zh": "例如：「我把『理解句型』改成『給新例句時能判斷該用哪個時態並說明』。」",
+            "en": "For example: “I changed ‘understand the structure’ to ‘given a new sentence, judge which tense fits and explain’.”"
+          }
+        },
+        {
+          "id": "transfer-text",
+          "type": "text",
+          "body": {
+            "zh": "國文的成果可以是「學生能用文本證據支持自己的解讀」；社會的成果可以是「學生能判斷一份史料可不可信並說明依據」；華語的成果可以是「學生能在真實情境中正確使用『了』並分辨兩種用法」。科目不同，四要素相同。\n\n概念講解：跨科遷移靠的是同一套四要素：誰、在什麼情境、做什麼、做到什麼程度。科目換了，材料與情境換，四要素不換。好例子：國文用文本證據支持解讀、社會判斷史料可信度、華語在真實情境分辨「了」的用法——主詞都是學生，動作都看得見。壞例子：換到新科目就回到「教完課文」「培養素養」的寫法，方法只留在英文課。示範拆解：拿您另一科的一個單元，用四要素寫一項成果，再檢查證據能不能直接從這句話設計出來；能，方法就遷移成功了。",
+            "en": "A Chinese result might be “students support an interpretation with textual evidence”; a social-studies result, “students judge whether a source is trustworthy and explain why”; a Mandarin result, “students use the particle correctly in real situations and tell its two uses apart”. Subjects differ; the four elements stay.\n\nConcept: cross-subject transfer rests on the same four elements: who, in what situation, doing what, to what standard. Subjects change materials and situations; the four elements stay. Good example: Chinese supporting interpretation with textual evidence, social studies judging source credibility, Mandarin distinguishing uses of the particle in real situations — students as subject, visible actions throughout. Poor example: returning to “finish the text” and “cultivate literacy” in a new subject, leaving the method behind in English class. Worked breakdown: take a unit from another subject you teach, write one outcome with the four elements, and check whether evidence can be designed directly from the sentence; if yes, the method has transferred."
+          },
+          "variant": "note"
+        },
+        {
+          "id": "m2-reflect",
+          "type": "reflection",
+          "prompt": {
+            "zh": "這一模組結束時，您下一次寫目標欄會先做哪一件事？",
+            "en": "At the end of this module, what will you do first next time you write the goal box?"
+          },
+          "hint": {
+            "zh": "寫成具體動作，例如「先問學生最後能做什麼，再翻課本」。",
+            "en": "Write a concrete action, for example “ask what students will finally do before opening the textbook”."
+          }
+        },
+        {
+          "id": "m2-check-2-7",
+          "type": "choice",
+          "prompt": {
+            "en": "When a new outcome is added to the table, how should numbering be handled?",
+            "zh": "成果表新增一項成果時，編號應如何處理？"
+          },
+          "options": [
+            {
+              "feedback": {
+                "en": "Existing references would then misalign.",
+                "zh": "舊引用會因此錯位。"
+              },
+              "id": "a",
+              "label": {
+                "en": "Renumber everything by position",
+                "zh": "依位置重新編排全部編號"
+              }
+            },
+            {
+              "feedback": {
+                "en": "A shared number cannot distinguish two outcomes.",
+                "zh": "共用編號無法區分兩項成果。"
+              },
+              "id": "b",
+              "label": {
+                "en": "Share a number with the most similar outcome",
+                "zh": "與最相似的成果共用編號"
+              }
+            },
+            {
+              "feedback": {
+                "en": "Revised titles would still make referencing difficult.",
+                "zh": "標題修訂後仍會造成引用困難。"
+              },
+              "id": "c",
+              "label": {
+                "en": "Drop numbers and use titles only",
+                "zh": "取消編號，只用標題"
+              }
+            },
+            {
+              "feedback": {
+                "en": "Correct. This preserves tracking stability.",
+                "zh": "正確，這維護了追蹤穩定性。"
+              },
+              "id": "d",
+              "label": {
+                "en": "Give the new outcome the next unused number and leave old numbers unchanged",
+                "zh": "給新成果下一個未用過的編號，舊號不動"
+              }
+            }
+          ],
+          "answer": "d",
+          "concept": {
+            "en": "Stable numbering principle",
+            "zh": "穩定編號原則"
+          },
+          "hint": {
+            "en": "Think about what protection old assessment references need.",
+            "zh": "想想舊評量表引用編號時需要什麼保障。"
+          },
+          "explanation": {
+            "en": "A number is valuable because it points to the same outcome over time, so numbers are added, never rearranged.",
+            "zh": "編號的價值在於長期指向同一成果，因此只能新增，不能重排。"
+          }
+        },
+        {
+          "id": "m2-task-2-7",
+          "type": "reflection",
+          "prompt": {
+            "en": "Final check field of the same outcome table (not a second table): check each item for activities impersonating outcomes, unobservable verbs and missing sources, and set a stable number and revision-note column for each outcome.",
+            "zh": "同一份成果表的最後檢核欄位（不是第二份表）：逐項檢查活動冒充成果、不可觀察動詞與缺出處三種錯誤，並為每項成果定下穩定編號與修訂註記欄。"
+          },
+          "hint": {
+            "en": "Check as if you, six months later, must find the same outcome by its number. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on.",
+            "zh": "檢查時假設半年後的您要靠編號找回同一項成果。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。"
+          }
+        },
+        {
+          "id": "fix30-rubric-m2",
+          "type": "compare",
+          "title": {
+            "zh": "本模組作品規準與範例對照（以下範例皆為示範，不是真實學員作品）",
+            "en": "Module work rubric and example contrast (all examples below are illustrative, not real learner work)"
+          },
+          "columns": [
+            {
+              "zh": "合格範例（示範）",
+              "en": "Meeting example (illustrative)"
+            },
+            {
+              "zh": "尚未合格範例（示範）",
+              "en": "Not-yet-meeting example (illustrative)"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "成果可觀察",
+                "en": "Outcomes are observable"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "示範：學生能口頭說出三件做過的事並回答追問，沒有句型提示。",
+                    "en": "Example: Students can orally share three things they have done and answer follow-ups, without sentence frames."
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "示範：學生了解現在完成式的重要性。",
+                    "en": "Example: Students understand the importance of the present perfect."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "四類分得開",
+                "en": "Four kinds are distinguished"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "示範：知識、技能、核心理解、長期遷移目標各寫一項且不重複。",
+                    "en": "Example: Knowledge, skill, enduring understanding, and transfer goal are each stated without duplication."
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "示範：四欄都寫同一句目標。",
+                    "en": "Example: All four columns repeat the same goal."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "優先序有取捨",
+                "en": "Priorities involve trade-offs"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "示範：刪去低優先字彙表，理由是它不支撐最終表現。",
+                    "en": "Example: A low-priority word list is cut because it does not support the final performance."
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "示範：全部都重要，所以全部保留。",
+                    "en": "Example: Everything is important, so everything stays."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

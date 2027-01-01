@@ -131,16 +131,14 @@ test("teaching widgets: 1.6 and M2 first four sections each carry a main widget 
   }
 });
 
-test("teaching widgets: 5.6-6.3 each carry a main widget plus generic widgets", () => {
-  const mains: Record<string, [string, string]> = {
-    s56: ["m5", "version-task"],
-    s57: ["m5", "dialogue"],
-    s61: ["m6", "flip-card"],
-    s62: ["m6", "timeline"],
-    s63: ["m6", "editable-worksheet"],
+test("teaching widgets: M2 last three sections each carry a main widget plus generic widgets", () => {
+  const mains: Record<string, string> = {
+    s25: "editable-worksheet",
+    s26: "version-task",
+    s27: "annotated-answer",
   };
-  for (const [id, [unitId, main]] of Object.entries(mains)) {
-    const unit = course.units.find((item) => item.id === unitId)!;
+  const unit = course.units.find((item) => item.id === "m2")!;
+  for (const [id, main] of Object.entries(mains)) {
     const found = unit.steps.find((item) => item.id === id)!.blocks.map((block) => block.type);
     assert.ok(found.includes(main), `${id} main ${main}`);
     assert.ok(found.includes("knowledge-card"), `${id} knowledge card`);
