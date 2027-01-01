@@ -12,12 +12,21 @@ import { currentRound } from "@/lib/experiment/round";
 import { getMessages } from "@/lib/i18n";
 import { toLocale } from "@/lib/locale";
 import styles from "./home.module.css";
+import { pageMetadata } from "@/lib/seo";
 
 const levels = ["observe", "try", "full"] as const;
 
 export async function generateMetadata({ params }: PageProps<"/[locale]">): Promise<Metadata> {
-  const { common, home } = getMessages((await params).locale);
-  return { title: { absolute: `${common.siteName} | ${home.title}` } };
+  const { locale } = await params;
+  const { common, home } = getMessages(locale);
+  return pageMetadata({
+    locale,
+    path: "",
+    siteName: common.siteName,
+    title: `${common.siteName} | ${home.title}`,
+    description: home.intro,
+    absoluteTitle: true,
+  });
 }
 
 export default async function HomePage({ params }: PageProps<"/[locale]">) {

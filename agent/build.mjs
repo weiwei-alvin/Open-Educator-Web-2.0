@@ -113,6 +113,7 @@ export function build({ publicDir = path.join(ROOT, "public"), callerDir = path.
   mkdirSync(publicDir, { recursive: true });
   // 品牌圖示來源在 assets/brand（public 整包重建，手放的檔案會被刪掉）。
   cpSync(path.join(ROOT, "assets/brand/logo"), path.join(publicDir, "logo"), { recursive: true });
+  cpSync(path.join(ROOT, "assets/brand/og"), path.join(publicDir, "og"), { recursive: true });
   cpSync(path.join(ROOT, "assets/brand/manifest.webmanifest"), path.join(publicDir, "manifest.webmanifest"));
   copyChat(publicDir);
   cpSync(path.join(HERE, "oew/site-actions.js"), path.join(publicDir, "agent/site-actions.js"));

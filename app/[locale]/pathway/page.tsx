@@ -4,9 +4,12 @@ import { PageIntro } from "@/components/PageIntro";
 import { courses, firstCoursePart, flagshipCourse, getCourse } from "@/lib/course/catalog";
 import { rounds } from "@/lib/experiment/round";
 import { getMessages } from "@/lib/i18n";
+import { pageMetadata } from "@/lib/seo";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/pathway">): Promise<Metadata> {
-  return { title: getMessages((await params).locale).learning.title };
+  const { locale } = await params;
+  const { common, learning: m } = getMessages(locale);
+  return pageMetadata({ locale, path: "/pathway", siteName: common.siteName, title: m.title, description: m.intro });
 }
 
 export default async function PathwayPage({ params }: PageProps<"/[locale]/pathway">) {

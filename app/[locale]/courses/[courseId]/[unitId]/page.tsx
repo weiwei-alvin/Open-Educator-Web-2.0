@@ -20,6 +20,7 @@ import {
 } from "@/lib/course/routes";
 import { getMessages } from "@/lib/i18n";
 import { defaultLocale, isLocale } from "@/lib/locale";
+import { pageMetadata } from "@/lib/seo";
 
 /**
  * The generic unit page (FIX-25): every open unit of every catalog
@@ -45,7 +46,15 @@ async function load(params: Props["params"]) {
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  return { title: (await load(params)).data?.unit.title };
+  const { locale, courseId, data } = await load(params);
+  const { unitId } = await params;
+  return pageMetadata({
+    locale,
+    path: `/courses/${courseId}/${unitId}`,
+    siteName: getMessages(locale).common.siteName,
+    title: data?.unit.title,
+    description: data?.unit.summary,
+  });
 }
 
 export default async function UnitPage({ params }: Props) {

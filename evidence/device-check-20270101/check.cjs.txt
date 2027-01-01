@@ -1,0 +1,54 @@
+const {chromium,devices}=require('playwright');const L='http://localhost:3111',U='/zh/courses/teaching-present-perfect/';
+const out=[];const R=(n,ok,d='')=>{out.push(`${ok?'PASS':'FAIL'} ${n}${d?' — '+d:''}`)};
+const act=p=>p.evaluate(()=>{const e=document.activeElement;const s=getComputedStyle(e);return{tag:e.tagName,id:e.id,type:e.type||'',text:(e.getAttribute('aria-label')||e.innerText||'').trim().slice(0,30),outline:s.outlineStyle!=='none'&&parseFloat(s.outlineWidth)>0||s.boxShadow!=='none',checked:e.checked}});
+const tabTo=async(p,f,n=80,k='Tab')=>{for(let i=0;i<n;i++){await p.keyboard.press(k);const a=await act(p);if(f(a))return a}return null};
+(async()=>{const b=await chromium.launch();
+let p=await b.newPage({viewport:{width:1280,height:900}});
+await p.goto(L+U+'unit-1',{waitUntil:'networkidle'});
+await p.evaluate(()=>document.querySelector('#main').focus());
+let seq=[],noOutline=[];for(let i=0;i<40;i++){await p.keyboard.press('Tab');const a=await act(p);if(a.tag==='BODY')break;seq.push(a);if(!a.outline)noOutline.push(a.text||a.tag)}
+const pos=await p.evaluate(()=>[...document.querySelectorAll('[tabindex]')].filter(e=>e.tabIndex>0).length);
+R('Tab 依 DOM 順序、無正值 tabindex',pos===0&&seq.length>5,seq.map(a=>a.text||a.type).join(' > ').slice(0,420));
+R('每個停留點都有可見焦點框',noOutline.length===0,noOutline.join(','));
+await p.evaluate(()=>document.querySelector('#main').focus());
+let a=await tabTo(p,a=>a.text==='下一步');await p.keyboard.press('Enter');await p.waitForTimeout(300);
+a=await act(p);R('Enter 換節後焦點在新節 h2',a.tag==='H2',a.text);
+a=await tabTo(p,a=>a.type==='radio');await p.keyboard.press('Space');const r0=(await act(p)).checked;await p.keyboard.press('ArrowDown');a=await act(p);
+R('一般選擇題：Space 選定、方向鍵移動',r0&&a.checked&&a.type==='radio');
+await p.waitForTimeout(400);await p.reload({waitUntil:'networkidle'});R('選定即存檔（重新整理後仍在）',await p.$$eval('#block-learned input:checked, main fieldset input:checked',e=>e.length)>0);
+await p.goto(L+U+'unit-1#x',{waitUntil:'networkidle'});
+const ids=await p.$$eval('nav ol button',e=>e.length);
+await p.evaluate(()=>{const n=[...document.querySelectorAll('nav ol button')].at(-1);n.focus()});await p.keyboard.press('Enter');await p.waitForTimeout(300);
+a=await tabTo(p,a=>a.tag==='TEXTAREA');
+if(a){await p.keyboard.type('第一行');await p.keyboard.press('Enter');await p.keyboard.type('第二行');await p.waitForTimeout(300);
+const v=await p.evaluate(()=>document.activeElement.value);await p.reload({waitUntil:'networkidle'});const v2=await p.$eval('main textarea',e=>e.value).catch(()=>null);R('反思框：Enter 換行、自動存檔（重新整理後仍在）',v==='第一行\n第二行'&&v2===v,JSON.stringify([v,v2]))}else R('反思框',false,'Tab 不到 textarea');
+// 檢核題
+await p.goto(L+U+'unit-2',{waitUntil:'networkidle'});await p.evaluate(()=>document.querySelector('#main').focus());
+await tabTo(p,a=>a.type==='radio');await p.keyboard.press('Space');await p.keyboard.press('ArrowDown');
+const Q='#block-order-check';const fb=()=>p.$eval(Q+' [role=status]',e=>e.innerText.trim());
+R('檢核題：方向鍵只挑選、不交卷',await fb()===''&&await p.$$eval(Q+' input:checked',e=>e.length)===1);
+let wrong=0,reveal=false;const n=await p.$$eval(Q+' input',e=>e.length);const ans=process.env.ANS;
+for(let i=0;i<n&&!reveal;i++){
+ await p.evaluate(q=>document.querySelector(q).focus(),Q);await tabTo(p,a=>a.type==='radio',4);
+ for(let k=0;k<n;k++){const ok=await p.evaluate(([ans])=>{const e=document.activeElement;return e.value!==ans&&!e.closest('label').innerText.includes('試過')},[ans]);if(ok&&(await act(p)).checked)break;await p.keyboard.press('ArrowDown')}
+ a=await tabTo(p,a=>a.text==='確認答案',4);if(!a)break;await p.keyboard.press('Enter');await p.waitForTimeout(200);wrong++;
+ if(wrong===1){const t=await fb();R('Enter 確認後回饋出現在 role=status',t.length>0,t.slice(0,30).replace(/\n/g,' '))}
+ a=await tabTo(p,a=>/解析/.test(a.text)&&a.tag==='BUTTON',2);
+ if(a){await p.keyboard.press('Enter');await p.waitForTimeout(200);a=await act(p);R('看解析後焦點回到該題 fieldset',a.id==='block-order-check',`答錯 ${wrong} 次後，焦點在 ${a.tag}#${a.id}`);reveal=true}}
+if(!reveal)R('看解析後焦點回到該題 fieldset',false,`答錯 ${wrong} 次仍無看解析`);
+a=await tabTo(p,a=>a.text==='重新開始');await p.keyboard.press('Enter');await p.waitForTimeout(150);a=await act(p);
+const ct=a.text;await p.keyboard.press('Enter');await p.waitForTimeout(150);R('重新開始：焦點先落在保留進度，Enter 即取消',/保留/.test(ct)&&(await fb()).length>0,ct);
+// 抽屜
+p=await b.newPage({viewport:{width:390,height:844}});await p.goto(L+U+'unit-1',{waitUntil:'networkidle'});await p.evaluate(()=>document.querySelector('#main').focus());
+const ex=()=>p.$eval('main nav button[aria-controls]',e=>e.getAttribute('aria-expanded'));
+a=await tabTo(p,a=>/步驟|這一課|·/.test(a.text),10);await p.keyboard.press('Enter');const o=await ex();await p.keyboard.press('Tab');const inside=await act(p);await p.keyboard.press('Escape');await p.waitForTimeout(100);a=await act(p);
+R('手機步驟抽屜：Enter 展開、Escape 關閉且焦點回開關',o==='true'&&await ex()==='false'&&/·/.test(a.text),`展開=${o} 內部焦點=${inside.text} 回到=${a.text}`);
+// 全站掃描
+const urls=[...(await (await p.request.get(L+'/sitemap.xml')).text()).matchAll(/<loc>https:\/\/[^/]+(.*?)<\/loc>/g)].map(m=>m[1]).concat(['zh','en'].flatMap(l=>['/pathway','/portfolio','/courses/teaching-present-perfect/practice','/studio/round-1/report'].map(x=>`/${l}${x}`)));
+for(const [name,opt] of [['iPhone 13 模擬 390px',devices['iPhone 13']],['窄螢幕 320px',{viewport:{width:320,height:640},isMobile:true,hasTouch:true}]]){
+ const {defaultBrowserType,...o2}=opt;const c=await b.newContext({...o2,deviceScaleFactor:1});const bad=[];const q=[...urls];
+ await Promise.all([1,2,3,4].map(async()=>{const g=await c.newPage();const errs=[];g.on('pageerror',e=>errs.push(e.message));g.on('console',m=>m.type()==='error'&&errs.push(m.text()));
+  for(let u;u=q.shift();){errs.length=0;const r=await g.goto(L+u,{waitUntil:'load'});const w=await g.evaluate(()=>[document.documentElement.scrollWidth,window.innerWidth,[...document.querySelectorAll('h1')].filter(e=>e.offsetParent).length]);
+   if(r.status()!==200||w[0]>w[1]||w[2]!==1||errs.length)bad.push(`${u} ${r.status()} ${w} ${errs.slice(0,1)}`)}}));
+ R(`${name}：${urls.length} 頁皆 200、無水平溢出、單一可見 h1、無主控台錯誤`,bad.length===0,bad.slice(0,8).join(' | '));await c.close()}
+console.log(out.join('\n'));await b.close()})().catch(e=>{console.log(out.join('\n'));console.error(e);process.exit(1)})

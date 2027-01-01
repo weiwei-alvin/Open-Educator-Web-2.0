@@ -6,9 +6,12 @@ import { currentRound, getRound } from "@/lib/experiment/round";
 import { getMessages } from "@/lib/i18n";
 import { toLocale } from "@/lib/locale";
 import styles from "./portfolio.module.css";
+import { pageMetadata } from "@/lib/seo";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/portfolio">): Promise<Metadata> {
-  return { title: getMessages((await params).locale).portfolio.title };
+  const { locale } = await params;
+  const { common, portfolio: m } = getMessages(locale);
+  return pageMetadata({ locale, path: "/portfolio", siteName: common.siteName, title: m.title, description: m.intro });
 }
 
 export default async function PortfolioPage({ params }: PageProps<"/[locale]/portfolio">) {

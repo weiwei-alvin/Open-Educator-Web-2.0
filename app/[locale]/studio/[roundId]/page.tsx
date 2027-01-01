@@ -10,6 +10,7 @@ import { PageIntro } from "@/components/PageIntro";
 import { getRound, rounds } from "@/lib/experiment/round";
 import { getMessages } from "@/lib/i18n";
 import { toLocale } from "@/lib/locale";
+import { pageMetadata } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -20,7 +21,15 @@ export function generateStaticParams() {
 type Props = PageProps<"/[locale]/studio/[roundId]">;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  return { title: getMessages((await params).locale).home.experiment.topic };
+  const { locale, roundId } = await params;
+  const { common, home } = getMessages(locale);
+  return pageMetadata({
+    locale,
+    path: `/studio/${roundId}`,
+    siteName: common.siteName,
+    title: home.experiment.topic,
+    description: home.experiment.body,
+  });
 }
 
 export default async function RoundPage({ params }: Props) {

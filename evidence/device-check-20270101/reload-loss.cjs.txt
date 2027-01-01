@@ -1,0 +1,8 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();
+for(const mode of ['reload 保留 #hash','重新開啟、無 hash']){for(let t=0;t<3;t++){const c=await b.newContext();const p=await c.newPage();const u='http://localhost:3111/zh/courses/teaching-present-perfect/unit-1';
+await p.goto(u,{waitUntil:'networkidle'});await p.click('main nav ol button >> nth=5');await p.fill('main textarea','老師寫的反思');await p.waitForTimeout(1500);
+const url=p.url();
+if(mode[0]==='r')await p.reload({waitUntil:'networkidle'});else{await p.goto('about:blank');await p.goto(u,{waitUntil:'networkidle'})}
+await p.waitForTimeout(500);console.log(mode,url.split('/').pop(),'->',JSON.stringify(await p.$eval('main textarea',e=>e.value).catch(()=>'(no textarea)')));
+await p.goto('about:blank');await p.goto(u,{waitUntil:'networkidle'});await p.waitForTimeout(300);console.log('   再開一次 ->',JSON.stringify(await p.$eval('main textarea',e=>e.value).catch(()=>'(no textarea)')));await c.close()}}
+await b.close()})()

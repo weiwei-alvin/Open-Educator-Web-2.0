@@ -5,6 +5,7 @@ import { PageIntro } from "@/components/PageIntro";
 import { Practice } from "@/components/practice/Practice";
 import { coursePart, courses } from "@/lib/course/catalog";
 import { getMessages } from "@/lib/i18n";
+import { pageMetadata } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -16,7 +17,15 @@ export function generateStaticParams() {
 type Props = PageProps<"/[locale]/courses/[courseId]/practice">;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  return { title: getMessages((await params).locale).practice.title };
+  const { locale, courseId } = await params;
+  const { common, practice: m } = getMessages(locale);
+  return pageMetadata({
+    locale,
+    path: `/courses/${courseId}/practice`,
+    siteName: common.siteName,
+    title: m.title,
+    description: m.intro,
+  });
 }
 
 export default async function PracticePage({ params }: Props) {

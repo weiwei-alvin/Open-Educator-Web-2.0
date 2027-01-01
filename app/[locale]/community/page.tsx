@@ -3,9 +3,12 @@ import { PageIntro } from "@/components/PageIntro";
 import { StatusTag } from "@/components/StatusTag";
 import { getMessages } from "@/lib/i18n";
 import styles from "./community.module.css";
+import { pageMetadata } from "@/lib/seo";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/community">): Promise<Metadata> {
-  return { title: getMessages((await params).locale).community.title };
+  const { locale } = await params;
+  const { common, community: m } = getMessages(locale);
+  return pageMetadata({ locale, path: "/community", siteName: common.siteName, title: m.title, description: m.intro });
 }
 
 export default async function CommunityPage({ params }: PageProps<"/[locale]/community">) {

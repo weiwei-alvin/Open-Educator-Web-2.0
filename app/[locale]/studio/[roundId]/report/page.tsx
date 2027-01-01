@@ -6,6 +6,7 @@ import { PageIntro } from "@/components/PageIntro";
 import { getRound, rounds } from "@/lib/experiment/round";
 import { getMessages } from "@/lib/i18n";
 import { toLocale } from "@/lib/locale";
+import { pageMetadata } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -16,7 +17,15 @@ export function generateStaticParams() {
 type Props = PageProps<"/[locale]/studio/[roundId]/report">;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  return { title: getMessages((await params).locale).experiment.report.title };
+  const { locale, roundId } = await params;
+  const { common, experiment } = getMessages(locale);
+  return pageMetadata({
+    locale,
+    path: `/studio/${roundId}/report`,
+    siteName: common.siteName,
+    title: experiment.report.title,
+    description: experiment.report.intro,
+  });
 }
 
 export default async function ReportPage({ params }: Props) {

@@ -21,6 +21,7 @@ import {
 import { getMessages } from "@/lib/i18n";
 import { defaultLocale, isLocale } from "@/lib/locale";
 import styles from "./course.module.css";
+import { pageMetadata } from "@/lib/seo";
 
 /** The generic course landing page (FIX-25): derived from the catalog. */
 export const dynamicParams = false;
@@ -38,7 +39,14 @@ function load(locale: string, courseId: string) {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, courseId } = await params;
-  return { title: load(locale, courseId)?.title };
+  const course = load(locale, courseId);
+  return pageMetadata({
+    locale,
+    path: `/courses/${courseId}`,
+    siteName: getMessages(locale).common.siteName,
+    title: course?.title,
+    description: course?.intro,
+  });
 }
 
 export default async function CoursePage({ params }: Props) {
