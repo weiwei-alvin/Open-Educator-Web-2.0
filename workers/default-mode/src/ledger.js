@@ -23,6 +23,7 @@ export class Ledger {
     sql("CREATE TABLE IF NOT EXISTS spend (period TEXT PRIMARY KEY, nano INTEGER NOT NULL)");
     sql("CREATE TABLE IF NOT EXISTS sessions (id TEXT PRIMARY KEY, ip TEXT NOT NULL, day TEXT NOT NULL, nano INTEGER NOT NULL)");
     sql("CREATE TABLE IF NOT EXISTS holds (id TEXT PRIMARY KEY, session TEXT NOT NULL, nano INTEGER NOT NULL, month TEXT NOT NULL, day TEXT NOT NULL, hour TEXT NOT NULL)");
+    sql("CREATE TABLE IF NOT EXISTS nonces (nonce TEXT PRIMARY KEY, exp INTEGER NOT NULL)");
     sql("CREATE TABLE IF NOT EXISTS alerts (month TEXT NOT NULL, level INTEGER NOT NULL, at TEXT NOT NULL, PRIMARY KEY (month, level))");
   }
 
@@ -88,6 +89,16 @@ export class Ledger {
         crossed.push({ level, day: hold.day, requests: this.spent(hold.day) });
       }
       return crossed;
+    });
+  }
+
+  // ST-02：token nonce 一次性。用過回 false（重放），順手清過期的。
+  claimNonce(nonce, exp, now = Date.now()) {
+    return this.transaction(() => {
+      this.sql("DELETE FROM nonces WHERE exp < ?", now);
+      if (this.sql("SELECT 1 AS x FROM nonces WHERE nonce = ?", nonce).length) return false;
+      this.sql("INSERT INTO nonces (nonce, exp) VALUES (?, ?)", nonce, exp);
+      return true;
     });
   }
 

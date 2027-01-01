@@ -428,3 +428,18 @@ FIX-01 gitleaks CI（增量掃描、自訂金鑰檔規則，本機 binary 實測
   - HIST-03（S03）：`Outputs/S03-history/` 旗艦課 `hist-source-evidence` UbD 藍圖（6 模組、規劃值）、15 分鐘微課程（claims_classroom_transfer=false、L1 上限）、工作表範例 JSON（track: history、一小步／預測留白）、作者自檢表含給專家 5 問。方法卡書目層級、頁碼標 PAGE-TO-VERIFY。
   - 驗證：`npm run lint` 0 錯誤（5 既有警告，非本批檔案）；`npm test` 222/222；CSV/JSON 全數可解析；S03 中文無「你」。驗證層級僅本機文件與既有測試，未做專家審查、真人試學、瀏覽器走查。
   - 待辦不執行：HIST-04 專家審查、HIST-05 試學、HIST-06 使用者拍板（見 `Outputs/README-history.md`）。全部文件標 NEEDS REVIEW / Proposed-Needs-Expert-Review / draft-pilot。
+
+## 2027-01-01 Worker 線（分支 worker-line，未推送）
+
+小卡：使用者同意在 repo 執行。ST-01 fallback 統一（診斷請求預算／模型故障／
+格式不符一律降 scripted 假設並以 X-OEW-Reason 明說）；ST-02 短效 session
+token（GET /default/session 簽發、綁 session+Origin、15 分鐘、nonce 一次性
+帳本防重放，chat.js 每次呼叫先領 token）；ST-03 handler 抽出
+workers/default-mode/src/handler.js，agent/tests/worker-mock.test.mjs 以
+mock AI binding 驗 10 項。ALLOWED_ORIGINS 填 Vercel 正式／git-main 與
+pages.dev。刪舊單檔課程 JSON ×2 與 app/icon.svg，四支測試改 loadCourse
+拆檔，icon 改 /logo/oew.svg。byok_router 範本值改 SPEC §10.1 同源
+/api/model-proxy/v1（尚未實作，畫面無金鑰入口）。
+驗證：npm test 241/241、lint 0 errors、build:agent 產 manifest 無範本值。
+未驗證／待辦：Worker 尚未部署（部署需核准，部署後 ALLOWED_ORIGINS 才生效，
+線上 403 在部署前仍在）；真模型品質；示範呼叫端網域待部署後加入 allowlist。

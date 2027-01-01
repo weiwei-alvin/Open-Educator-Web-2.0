@@ -10,8 +10,8 @@
   "observability": { "enabled": true, "logs": { "invocation_logs": false } },
   "vars": {
     "DEFAULT_MODE_ENABLED": "true",
-    "ALLOWED_ORIGINS": ""
+    "ALLOWED_ORIGINS": "https://open-educator-web-2-0.vercel.app,https://open-educator-web-2-0-git-main-alvinthisis-8540s-projects.vercel.app,https://open-educator-web.pages.dev"
   }
   // 模型用 Workers AI 免費額度（ai binding，不用金鑰）。
-  // 唯一 secret：IP_HASH_SECRET（隨機長字串，wrangler secret put 設定）
+  // secret：IP_HASH_SECRET（隨機長字串，wrangler secret put 設定）；SESSION_SECRET 可選，未設用 IP_HASH_SECRET 簽 token。
 }

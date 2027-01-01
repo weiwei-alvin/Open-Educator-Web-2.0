@@ -1,24 +1,18 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { analysisSource, buildAnalysisReport } from "../lib/course/analysis-report.ts";
 import { buildDiagnostic, diagnosticSource } from "../lib/course/diagnostic.ts";
+import { loadCourse } from "../lib/course/load.ts";
 import { localizeCourse } from "../lib/course/localize.ts";
 import { playerMessages } from "../lib/course/player-messages.ts";
 import { CONTENT_VERSION } from "../lib/course/content-version.ts";
 import { mergeProgress, parseProgress, progressMark, storedProgress, type Progress } from "../lib/course/progress.ts";
-import type { Course } from "../lib/course/types.ts";
 import { course as courseMessages } from "../messages/zh/course.ts";
 
 // FIX-21: a module page must not carry the whole course. These tests pin
 // the slim shapes that replaced the full units array.
 
-const course = localizeCourse(
-  JSON.parse(
-    readFileSync(new URL("../content/courses/backward-design.json", import.meta.url), "utf8"),
-  ) as Course,
-  "zh",
-);
+const course = localizeCourse(loadCourse("backward-design"), "zh");
 const m0 = course.units[0];
 
 test("diagnosticSource is far smaller than M0 and yields the same diagnostic", () => {

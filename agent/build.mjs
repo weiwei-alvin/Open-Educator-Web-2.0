@@ -29,12 +29,13 @@ function origin(name, fallback) {
   return url.origin;
 }
 
-function manifest({ name, frontMan, brand, description, sampleQueries, router, peers, agentTools }) {
+function manifest({ name, frontMan, brand, description, sampleQueries, router, peers, agentTools, oew }) {
   return {
     brand,
     networks: [{ name, front_man: frontMan, hocon: `./${name}.network.json`, description, tags: ["education"], sample_queries: sampleQueries }],
-    // byok_router 是官方建置工具的必填欄位。畫面目前沒有輸入金鑰的地方，BYOK 之後才加。
-    llm_router: { base_url: `${router}/default/v1`, mock: false, publisher_funded: true, byok_router: "https://api.otari.ai/api/v1" },
+    // byok_router 是官方建置工具的必填欄位。依 SPEC §10.1，BYOK 之後做成網站同源
+    // /api/model-proxy；目前畫面沒有輸入金鑰的地方，該路徑尚未實作，不留範本值。
+    llm_router: { base_url: `${router}/default/v1`, mock: false, publisher_funded: true, byok_router: `${oew}/api/model-proxy/v1` },
     allowed_peers: peers,
     peer_policy: { mode: "closed", deny_origins: [] },
     agent_mcp: { protocol: "nsdeploy-agent-mcp/v1", network: name, front_man: frontMan, available: false, reason: "static" },
@@ -117,7 +118,7 @@ export function build({ publicDir = path.join(ROOT, "public"), callerDir = path.
   cpSync(path.join(HERE, "oew/site-actions.js"), path.join(publicDir, "agent/site-actions.js"));
   writeJson(path.join(publicDir, "agent/unit-1.json"), unitSummary());
   logs.push(buildNetwork(publicDir, path.join(HERE, "oew/oew_micro_course.hocon"), { OEW_ORIGIN: oew, TUTOR_MODULES: tutorModules(oew) }, {
-    name: "oew_micro_course", frontMan: "growth_companion", brand: "Open Educator Web", router, peers: [],
+    name: "oew_micro_course", frontMan: "growth_companion", brand: "Open Educator Web", router, oew, peers: [],
     agentTools: { module: "./agent/site-actions.js", names: ["open_unit"] },
   }));
   // 給外部呼叫端的入口：同一份 network，但 manifest 不列 site action。
@@ -136,7 +137,7 @@ export function build({ publicDir = path.join(ROOT, "public"), callerDir = path.
   // inviteUrl 和 teacher_ai 的 OEW_INVITE 是同一個網址：同意前的固定問題由頁面自己問，同意後頁面直接邀請這個 network 一次。
   writeFileSync(path.join(callerDir, "config.js"), `export const config = ${JSON.stringify({ oewOrigin: oew, inviteUrl: `${oew}/invite/oew_micro_course` })};\n`);
   logs.push(buildNetwork(callerDir, path.join(HERE, "caller/teacher_ai.hocon"), { OEW_INVITE: `${oew}/invite/oew_micro_course` }, {
-    name: "teacher_ai", frontMan: "teacher_ai", brand: "示範：老師自己的 AI", router, peers: [oew],
+    name: "teacher_ai", frontMan: "teacher_ai", brand: "示範：老師自己的 AI", router, oew, peers: [oew],
     agentTools: { module: "./site-actions.js", names: ["open_oew_page"] },
   }));
   return logs.join("\n");

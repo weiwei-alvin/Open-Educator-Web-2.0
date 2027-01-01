@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: LayoutProps<"/[locale]">): Pr
     description: siteDescription,
     manifest: "/manifest.webmanifest",
     icons: {
-      icon: [{ url: "/icon.svg?v=3", type: "image/svg+xml" }],
+      icon: [{ url: "/logo/oew.svg", type: "image/svg+xml" }],
     },
   };
 }

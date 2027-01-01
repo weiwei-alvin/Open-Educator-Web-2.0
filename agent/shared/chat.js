@@ -31,6 +31,11 @@ function watchDefaultMode(router, onScripted) {
     if (!url.startsWith(`${router}/`)) return original(input, init);
     const headers = new Headers(init.headers);
     headers.set("X-OEW-Session", session);
+    // ST-02：每次呼叫先向 Worker 領一次性短效 token（綁 session 與 Origin）。
+    try {
+      const issued = await original(`${new URL(router).origin}/default/session`, { headers: { "X-OEW-Session": session } });
+      if (issued.ok) headers.set("X-OEW-Session-Token", (await issued.json()).token);
+    } catch { /* 領不到就照送，Worker 會拒絕並由 onScripted 明說 */ }
     let response;
     try {
       response = await original(input, { ...init, headers });

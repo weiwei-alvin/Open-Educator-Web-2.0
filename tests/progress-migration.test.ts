@@ -1,5 +1,4 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { CONTENT_VERSION } from "../lib/course/content-version.ts";
 import { loadCourse } from "../lib/course/load.ts";
@@ -14,7 +13,7 @@ import {
   withActivityIds,
   type Progress,
 } from "../lib/course/progress.ts";
-import type { Course, Unit } from "../lib/course/types.ts";
+import type { Unit } from "../lib/course/types.ts";
 
 // FIX-26: progress carries activity id + contentVersion, and
 // migrateProgress upgrades older records without moving the teacher to
@@ -222,12 +221,7 @@ test("withActivityIds stamps the position a save is about to store", () => {
 });
 
 test("real legacy progress (backward-design M2) migrates without losing writing", () => {
-  const course = localizeCourse(
-    JSON.parse(
-      readFileSync(new URL("../content/courses/backward-design.json", import.meta.url), "utf8"),
-    ) as Course,
-    "zh",
-  );
+  const course = localizeCourse(loadCourse("backward-design"), "zh");
   const m2 = course.units[2];
   // Shape saved by the pre-FIX-26 player against the pre-restructure M2.
   const legacy = {

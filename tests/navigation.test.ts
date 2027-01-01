@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readFileSync, readdirSync } from "node:fs";
+import { readdirSync } from "node:fs";
 import { test } from "node:test";
 import {
   breadcrumbs,
@@ -15,16 +15,11 @@ import {
 import { navigation as zh } from "../messages/zh/navigation.ts";
 import { navigation as en } from "../messages/en/navigation.ts";
 import { courseCrumbLabels } from "../lib/course/routes.ts";
-import type { Course } from "../lib/course/types.ts";
+import { loadCourse } from "../lib/course/load.ts";
 
 // Course and unit breadcrumb names come from the catalog (FIX-25),
 // merged over the generic labels exactly as the layout does.
-const catalog = ["teaching-present-perfect", "backward-design"].map(
-  (id) =>
-    JSON.parse(
-      readFileSync(new URL(`../content/courses/${id}.json`, import.meta.url), "utf8"),
-    ) as Course,
-);
+const catalog = ["teaching-present-perfect", "backward-design"].map((id) => loadCourse(id));
 const labels = (locale: "zh" | "en") => ({
   ...(locale === "zh" ? zh : en).crumbs,
   ...courseCrumbLabels(catalog, locale),
