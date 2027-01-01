@@ -1,10 +1,11 @@
 {
-  // 尚未部署。部署前要戴良維針對該次動作核准。步驟見 README.md。
+  // 未部署、未接線（2027-01-01 核對）：Pages env 未設 FEEDBACK_WORKER_URL，
+  // 回饋 Function 誠實回 unavailable。不要逕行部署；部署前要戴良維針對該次動作核准，步驟見 README.md。
   "name": "oew-feedback",
   "main": "src/index.js",
   "compatibility_date": "2026-12-01",
   "kv_namespaces": [
-    // id 部署前填入：wrangler kv namespace create FEEDBACK_KV 產生的 id
+    // id 為佔位符、尚未建立 KV：部署前以 wrangler kv namespace create FEEDBACK_KV 產生真 id 再填入
     { "binding": "FEEDBACK_KV", "id": "REPLACE_WITH_KV_NAMESPACE_ID" }
   ],
   "observability": { "enabled": true, "logs": { "invocation_logs": false } }

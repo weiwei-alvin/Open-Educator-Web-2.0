@@ -1,5 +1,7 @@
 {
-  // 尚未部署。部署前要戴良維針對該次動作核准。
+  // 已部署上線（PROGRESS.md 2027-01-01 部署驗證：ALLOWED_ORIGINS 已加 pages.dev 新網域，
+  // 實測 /default/status 有回應）。用途：預設模式真 AI（Workers AI 免費額度、免金鑰），
+  // 同意後才連線。重新部署或改設定前仍要戴良維針對該次動作核准。
   "name": "oew-default-mode",
   "main": "src/index.js",
   "compatibility_date": "2026-12-01",

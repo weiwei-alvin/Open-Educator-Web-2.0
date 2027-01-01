@@ -1,5 +1,13 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-01（霸丸：Backward Design 深讀擴大第八批 5.4–5.7＋6.1，經 Composio 推 main）
+最後更新：2027-01-01（球球：OPT-05 投稿包與文件一致，經 Composio 推 main）
+## 2027-01-01 球球：OPT-05 投稿包與文件一致（小卡派工）
+
+- **workers 註解修正**：`workers/default-mode/wrangler.jsonc` 原註解「尚未部署」與實況不符——本檔 2027-01-01 部署驗證已載 ALLOWED_ORIGINS 加 pages.dev 新網域並實測 `/default/status` 回應，改註已部署上線與用途（預設模式真 AI、Workers AI 免費額度、同意後才連線；重新部署仍需戴良維核准）。`workers/feedback/wrangler.jsonc` 標明未部署、未接線（Pages env 未設 `FEEDBACK_WORKER_URL`、回饋誠實回 unavailable）、KV id 為佔位符；本次未部署它、未填假 id。
+- **投稿清單核對**：新增 `docs/submission/OPT-05-checklist-status.md`，逐項狀態與證據——公開 URL 完成（主站 pages.dev；示範呼叫端未公開部署）、`.json` agent 描述部分（agent-manifest.json 公開可達，但 llm_router／byok_router 仍 localhost 範本值）、runtime 部分（vendor 原樣、check_site 檔案面 22/22 PASS、頁面檢查待 Chrome 重跑）、介面完成但回饋後端未接線、英文材料部分（英文介面同步、投稿文案草稿未定版）、<2 分鐘 YouTube 缺（待錄，repo 無連結）、截圖缺投稿整套（六張清單未入 repo，僅 og 圖）。
+- **evidence**：現有 device-check-20270101 與 ticket-19；judge-walk 目錄說明／清單草稿已備，依派工指示推送前先回報小卡確認，本次未推 walkthrough。
+- **核對**：開工 pull 到 `f17ad22`（霸丸深讀第七批），推送前再 pull 併入霸丸 `4114275`（深讀第八批，含 m5.part3 登記）並核對 part 登記、既有測試，未覆蓋他人工作；M5–M8 內容未重開。
+- **驗證（本機）**：`npm test` 310/310、`npm run check:content` 通過、`npm run lint` 0 errors（5 既有 warnings）、`npx next typegen` 後 `npx tsc --noEmit` 0 errors。未驗證：示範呼叫端部署、check_site 頁面檢查、影片與截圖整套。
+- **推送**：經 Composio MCP 的 GitHub 工具推上 main（Clay 授權小卡派工直接執行、外部連接走 Composio、執行 repo 測試與直接推 main；walkthrough 除外）。
 ## 2027-01-01 霸丸：Backward Design 深讀擴大第八批（小卡派工）
 
 - **第八批五節**：5.4 Haladyna & Downing (2004)、5.5 Jonsson & Svingby (2007)、5.6 Brookhart & Chen (2015)、5.7 Stemler (2004)、6.1 Jonassen, Tessmer & Hannum (1999)，各在節末補一條 `deep-read`「想深讀看這篇」，附 DOI／出版社公開連結與一句話推薦理由，中英同步、中文「您」、不塞全文、不計分鐘。五條文獻標題／作者／年份／期刊卷期頁碼或出版社／DOI 經公開來源查證（2027-01-01），待補 0 條；未讀全文，supports 只寫推薦理由。累計完成 40/62 節，剩 22 節待後續批次。
