@@ -37,4 +37,9 @@ export function evidenceQuestion(input, language = "zh") {
   return `${MIRROR[lang]}${lang === "zh" ? "" : " "}${question}`;
 }
 
+/** 第二句送出的全文：困難加上證據。標籤跟著頁面語言，英文頁送出的內容不夾中文。 */
+export function evidenceMessage(difficulty, evidence, language = "zh") {
+  return `${difficulty}\n${language === "en" ? "Classroom evidence: " : "證據補充："}${evidence}`;
+}
+
 export const MIRROR_CASE_NOTE = MIRROR;

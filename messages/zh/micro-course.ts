@@ -142,6 +142,7 @@ export const microCourse = {
     empty: "還沒有寫內容。一句話就可以。",
     you: "您",
     assistant: "成長夥伴（AI）",
+    fixed: "固定問題（不是 AI）",
     working: "正在整理…",
     failed: "這次沒有完成，請再送一次。",
     agents: {

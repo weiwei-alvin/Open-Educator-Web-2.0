@@ -145,6 +145,7 @@ export const microCourse: Translation<typeof source> = {
     empty: "Nothing written yet. One sentence is enough.",
     you: "You",
     assistant: "Growth companion (AI)",
+    fixed: "Fixed question (not AI)",
     working: "Working on it…",
     failed: "That didn’t finish. Please send it again.",
     agents: {

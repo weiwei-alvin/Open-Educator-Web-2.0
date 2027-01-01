@@ -3,6 +3,6 @@
   "private": true,
   "type": "module",
   "engines": { "node": ">=22.18" },
-  "scripts": { "test:worker": "node worker.e2e.mjs", "test:flow": "node flow.e2e.mjs", "test:worksheet": "node worksheet.e2e.mjs", "test:door": "node door.e2e.mjs", "test:practice": "node practice.e2e.mjs", "test:learning": "node learning.e2e.mjs", "test:unit2": "node unit2.e2e.mjs", "test:experiment": "node experiment.e2e.mjs", "test:handback": "node handback.e2e.mjs", "test:story": "node story.e2e.mjs", "test:consent": "node consent.e2e.mjs" },
+  "scripts": { "test:worker": "node worker.e2e.mjs", "test:flow": "node flow.e2e.mjs", "test:worksheet": "node worksheet.e2e.mjs", "test:door": "node door.e2e.mjs", "test:practice": "node practice.e2e.mjs", "test:learning": "node learning.e2e.mjs", "test:unit2": "node unit2.e2e.mjs", "test:experiment": "node experiment.e2e.mjs", "test:handback": "node handback.e2e.mjs", "test:story": "node story.e2e.mjs", "test:consent": "node consent.e2e.mjs", "test:language": "node chat-language.e2e.mjs" },
   "devDependencies": { "playwright-core": "^1.60.0", "wrangler": "^4.177.0" }
 }
