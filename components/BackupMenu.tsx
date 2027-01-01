@@ -62,12 +62,17 @@ export function BackupMenu({ messages: m }: { messages: Messages["common"]["back
           <p className="muted small">{m.note}</p>
         </div>
       )}
+      {/* The visible restore button above opens this input. Keep the
+          input itself out of the tab order and the accessibility tree:
+          as a clipped 1px box it took keyboard focus with no visible
+          ring (the global :focus-visible outline was clipped away). */}
       <input
         ref={fileRef}
         type="file"
         accept="application/json,.json"
         className="visually-hidden"
-        aria-label={m.restore}
+        tabIndex={-1}
+        aria-hidden="true"
         onChange={(event) => {
           const file = event.target.files?.[0];
           event.target.value = "";

@@ -1,5 +1,14 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-01（球球：M8 主元件升級第六批 8.4–8.8，M5–M8 共 30 節完成，經 Composio 推 main）
+最後更新：2027-01-01（球球：修還原備份鍵盤焦點不可見＋repo homepage/description 改 Cloudflare，經 Composio 推 main）
+## 2027-01-01 球球：還原備份焦點可見＋repo metadata 改 Cloudflare（小卡派工，驗收回報修復）
+
+- **焦點修復**：首頁 Tab 第 4 下焦點落在頁首「還原備份」的隱藏 file input（`visually-hidden` 1px 裁切盒仍在 Tab 順序內，全域 `:focus-visible` 外框被裁掉，看不到焦點）。修法：`components/BackupMenu.tsx` 的 file input 加 `tabIndex={-1}` 與 `aria-hidden`，鍵盤焦點只落在可見的「還原備份」按鈕上，外框用全域 `:focus-visible`（3px `--ink`＋雙色 ring），與「我的學習」等既有控制項一致。全站檢查同類控制項：僅有兩個 file input，另一處 `components/course/CapstoneReport.tsx` 結業報告還原原本是 label 包 `hidden` input，鍵盤根本到不了；改為可見 `btn-secondary` 按鈕開啟同樣移出 Tab 順序的 input，並在選檔後清空 value（可重選同一檔案）。其餘自訂控制項（radio/checkbox 原生 input、summary、academy 搜尋、rich editor）皆有全域或既有 `:focus-visible` 樣式；`outline: none` 僅用於程式移焦的標題／dialog 容器／main，非 Tab 停靠點，未動。
+- **repo metadata**：homepage 由 `https://open-educator-web-2-0.vercel.app` 改為 Cloudflare 主站 `https://open-educator-web-2-0.pages.dev`；description 由「Next.js + Vercel + Supabase」改為與 README 一致的「Open Educator Web 2.0 — Next.js + Cloudflare Pages（Vercel 備援）+ Supabase. A professional growth and training space for every educator: real courses, shared experiments, and a private growth portfolio.」。經 Composio GitHub 工具更新（非檔案變更，不在 commit 內）。
+- **檔案**：`components/BackupMenu.tsx`、`components/course/CapstoneReport.tsx`、`tests/focus-visible.test.ts`（新增 3 項：全域 focus-visible ring 存在、全站 file input 僅此兩處且皆由可見按鈕開啟且不在 Tab 順序、無 label 包 hidden input）。
+- **核對**：開工與推送前 pull，main 停在 `85e5c54`（芋圓 OPT-01 未推新 commit）；course.json 與 catalog.ts 登記 25 個 part 檔與磁碟一致、無漏接；M5–M8 範圍未重開。
+- **驗證（本機）**：`npm test` 303/303（新增 3 項；基準 300/300）、`npm run check:content` 通過、`npm run lint` 0 errors（5 既有 warnings）、`npx next typegen` 後 `npx tsc --noEmit` 0 errors。未驗證：部署後線上頁面 Tab 實拍與螢幕閱讀器（待部署後由驗收方複查，實作與驗收分開）。
+- **推送**：經 Composio MCP 的 GitHub 工具推上 main（Clay 授權小卡派工直接執行、外部連接走 Composio、執行 repo 測試與直接推 main）。
+
 ## 2027-01-01 球球：M8 主元件升級第六批（8.4、8.5、8.6、8.7、8.8，B 案最後一批）
 
 - **主元件**：8.4 annotated-answer（「寫作很弱」結論與具名照片逐行批註，改寫成兩種模式附份數、保留例外、對應調整）、8.5 flip-card（9/28 與 32% 的信心／時機判斷兩種解釋先預測再翻面，含概念未懂／題目未要求、練習量／應變缺口的分辨證據）、8.6 version-task（三層大改／只改活動層一項新增抽卡接話／改過頭只改標點／版本紀錄四欄切換）、8.7 timeline（期末十件證據鏈逐站寫證明、限制與連結，最後回看起點對照初始理解）、8.8 editable-worksheet（新單元三者對齊、帶走一個工具、四週追蹤日期、指標與分母、狀態標示逐欄改寫，計畫／執行／結果分開）。每節在既有 compare 後加入一個依內容挑選的主元件，原文重用、section id 不變、中英同步，既有通用元件保留；未用影片、音訊點讀或標註熱點圖。**M5–M8 共 30 節主元件至此全部齊全，B 案完成。**

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState, useSyncExternalStore } from "react";
+import { useRef, useState, useSyncExternalStore } from "react";
 import { read, subscribe, write } from "@/lib/browser-store";
 import {
   backupConflicts,
@@ -27,6 +27,7 @@ type Props = {
 /** The ten capstone pieces gathered from every module, with export and backup. */
 export function CapstoneReport({ courseId, locale, unitIds, messages: m }: Props) {
   const [note, setNote] = useState("");
+  const fileRef = useRef<HTMLInputElement>(null);
   const raw = useSyncExternalStore(
     subscribe,
     () => unitIds.map((id) => read(progressKey(courseId, id)) ?? "").join("\n"),
@@ -91,18 +92,27 @@ export function CapstoneReport({ courseId, locale, unitIds, messages: m }: Props
         >
           {m.backup}
         </button>
-        <label className="btn-secondary">
+        {/* A real button, so keyboard focus lands on a visible control
+            with the global :focus-visible ring. The old label wrapped a
+            `hidden` input, which keyboard users could not reach at all;
+            the input stays out of the tab order and accessibility tree,
+            as in BackupMenu. */}
+        <button type="button" className="btn-secondary" onClick={() => fileRef.current?.click()}>
           {m.restore}
-          <input
-            type="file"
-            accept="application/json"
-            hidden
-            onChange={(event) => {
-              const file = event.target.files?.[0];
-              if (file) restore(file);
-            }}
-          />
-        </label>
+        </button>
+        <input
+          ref={fileRef}
+          type="file"
+          accept="application/json"
+          className="visually-hidden"
+          tabIndex={-1}
+          aria-hidden="true"
+          onChange={(event) => {
+            const file = event.target.files?.[0];
+            event.target.value = "";
+            if (file) restore(file);
+          }}
+        />
       </p>
       {note && <p role="status">{note}</p>}
     </section>
