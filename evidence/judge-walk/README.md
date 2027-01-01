@@ -26,9 +26,15 @@
   `05-micro-course-preconsent-en-20270101-1920px.png`
 - [x] agent 描述截圖 — 2027-01-01，球球
   `06-agent-manifest-20270101-1920px.png`
-- [ ] 示範呼叫端同意卡截圖（待示範呼叫端公開部署，尚未公開）
-- [ ] 同意前網路紀錄零請求（DevTools，待蒐集）
-- [ ] 同意後一次邀請走完＋交回摘要（待蒐集）
+- [x] 示範呼叫端同意卡截圖 — 2027-01-01，小卡，示範呼叫端已上線
+  https://oew-demo-caller.pages.dev（部署 commit `6480489`）；截圖以同一
+  建置產物本機 headless（390×844）拍攝、誠實標示非線上實拍，存小卡
+  工作區 `your_files/oew-2.0/screenshots/demo-caller-consent-390.png`
+  （未入本 repo），紀錄見 `PROGRESS.md` 2027-01-01 部署段
+- [x] 同意前網路紀錄零請求 — 2027-01-01，小卡，同一建置產物本機
+  headless 走完四題固定問題：同意前 39 請求全為本站、外部請求 0，
+  紀錄見 `PROGRESS.md` 2027-01-01 部署段（本機產物量測，非線上 DevTools）
+- [ ] 同意後一次邀請走完＋交回摘要（待蒐集：線上瀏覽器邀請未走完）
 - [ ] check_site 頁面檢查（Chrome 機器重跑）結果原文 — 2027-01-01 球球實跑，
   中英微課程頁檔案面各 22 項全 PASS，頁面檢查 P1 因本機網路環境
   `net::ERR_SSL_PROTOCOL_ERROR` 未完成（P2-P6 未檢查），原文與方法見
@@ -45,4 +51,4 @@ Cloudflare 主站逐頁核對相同畫面（首頁、學院、大綱 M0–M8、M
 ## 誠實標示
 試行草稿、未經專家審查、pilot 進行中；未驗證成效不宣稱。
 回饋後端未接線（workers/feedback 未部署），送出回 unavailable。
-agent-manifest 的 llm_router／byok_router 仍為 localhost 範本值，待正式值。
+agent-manifest 的 llm_router 已指向正式 Worker、無 localhost 設定值（2027-01-01 核對）；agent_mcp.available 仍為 false。

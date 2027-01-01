@@ -1,5 +1,8 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-01（小卡：示範呼叫端已部署上線）
+最後更新：2027-01-02（球球：judge-walk 清單同步）
+## 2027-01-02 球球：judge-walk 清單同步（小卡派工）
+
+- **同步**：`evidence/judge-walk/README.md` 與 OPT-05 清單對齊——示範呼叫端同意卡截圖、同意前零請求紀錄兩項勾選，註明來源（部署 commit `6480489`、同一建置產物本機 headless 390×844 拍攝／量測、同意前外部請求 0，截圖存小卡工作區未入 repo）；邀請走完＋交回摘要保持未勾（線上瀏覽器邀請未走完）。另修正 README 誠實標示過期 manifest localhost 說法。
 ## 2027-01-01 小卡：示範呼叫端部署上線（小艾老師核准，球球受阻後改由小卡）
 
 - **部署**：Cloudflare Pages 專案 `oew-demo-caller` 連同一 GitHub repo（build `npm run build:agent`、destination `dist/demo-caller`、正式三值＋NODE_VERSION=22、preview 關閉、path filter `agent/*`），production 部署 id `1626e1ad-06f4-4120-bb70-dd9e8565aac1`，https://oew-demo-caller.pages.dev 上線。
