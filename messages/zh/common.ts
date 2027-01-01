@@ -14,6 +14,7 @@ export const common = {
     community: "同儕",
     about: "關於",
     help: "說明",
+    account: "帳號",
   },
   /** Read out after the menu item; sighted readers see the number. */
   pending: "，{n} 件待回報",

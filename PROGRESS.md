@@ -10,6 +10,26 @@
 - **驗證（本機）**：`npm test` 269/269、`npm run lint` 0 錯誤（5 個既有警告）、`npm run build`、`tsc --noEmit` 通過；新增 `agent/tests/chat-language.e2e.mjs`，真 Chrome 中英共 4 項通過（假模型）。
 - **未驗證**：真模型（Llama 3.3）是否每次遵守英文與 /en/ 規則、公開站、其他 e2e。做的人不驗自己，待獨立驗收。
 - **下一步**：獨立驗收並合併；部署後用英文頁實測真模型。
+最後更新：2027-01-01（小卡：Supabase 環境變數上 Pages＋env inline 修復，分支 `fix-supabase-env-inline`，本機 commit 未推送）
+## 2027-01-01 小卡：Supabase 設定上 Cloudflare Pages＋修瀏覽器讀不到 env
+
+- **做了什麼**：Pages 專案 `open-educator-web-2-0` production＋preview 環境變數加 `NEXT_PUBLIC_SUPABASE_URL`（專案 `mrfgpumumfdaqhfveyql`）與 `NEXT_PUBLIC_SUPABASE_ANON_KEY`（publishable key，公開設計），觸發 main 重部署成功（deployment `1c438718`，deploy stage success）。Supabase Auth health 200；匿名讀 `sync_records` 回 401 permission denied（RLS／grant 擋住，符合預期）。
+- **發現的真 bug**：帳號頁伺服器預渲染顯示登入表單，但瀏覽器 JS chunk 裡沒有 Supabase URL／key——`supabaseConfig()` 預設參數傳整個 `process.env`，Next.js 只把直接以完整字面名稱引用的 `NEXT_PUBLIC_*` inline 進瀏覽器，間接讀取在瀏覽器拿到空 env，hydration 後會翻回「同步功能尚未開放」。修復：預設參數逐一直接引用兩個變數（`lib/sync/client.ts`）。
+- **驗證（本機）**：`npm test` 272/272；帶兩個環境變數跑 `build:cloudflare` 成功，產出 chunk 同時含 Supabase URL 與 publishable key，`out/zh/account/index.html` 有「寄登入連結給我」。
+- **未完成／下一步**：修復在分支 `fix-supabase-env-inline` 本機 commit，推送待戴良維核准；推 main 後 Pages 自動部署，再驗線上帳號頁 hydration 後仍顯示登入表單、真登入＋同步實測。Google provider 是否已開未驗證。
+最後更新：2027-01-01（小卡：搬 Cloudflare Pages，分支 `cloudflare-migrate`）
+## 2027-01-01 小卡：搬 Cloudflare Pages（使用者裁示，Vercel 保留備援不刪）
+
+- **評估**：站幾乎全靜態，唯一伺服器功能是回饋 POST 代理；不用 OpenNext，改 Next 靜態輸出（`OEW_STATIC_EXPORT=1`）＋ Pages Function `functions/api/feedback.js`（同 `/api/feedback` 合約，env `FEEDBACK_WORKER_URL`/`FEEDBACK_WORKER_SECRET` 在 Pages 設定）。`npm run build:cloudflare`（`scripts/build-cloudflare.mjs`）把 Vercel 專用 `app/api` 暫移出、輸出 `out/`、產生 `_redirects`（`/`→`/zh`、legacy 課程 308）與 `_headers`（agent 檔 CORS、sandbox CSP）。
+- **配合修改**：學院頁 `?track=` 改前端讀（靜態頁無 server searchParams，連結仍帶 track）；robots/sitemap `force-static`；`lib/seo.ts` siteUrl 改 `https://open-educator-web-2-0.pages.dev`；Worker `ALLOWED_ORIGINS` 加新網域（需重新部署 Worker 才生效）；`docs/supabase-setup.md` Site URL／Redirect／環境變數改 Cloudflare。
+- **驗證（本機）**：`build:cloudflare` 成功全靜態（無 dynamic 路由）、`npm test` 272/272、lint 0 errors（5 既有 warnings）。
+- **部署驗證（2027-01-01）**：Pages 專案 `open-educator-web-2-0`（Git 連接，推 main 自動部署，NODE_VERSION=22）已上線 https://open-educator-web-2-0.pages.dev ；`/` 302→`/zh`、中英首頁／學院／大綱／m0／說明／回饋／帳號／成長檔案／agent-manifest／robots／sitemap 全 200、legacy 308 正確。Worker ALLOWED_ORIGINS 已加新網域並實測 `/default/status` 回 agent（secret 未動）。回饋 Function 有回應但 Pages env 未設 `FEEDBACK_WORKER_URL`/`FEEDBACK_WORKER_SECRET`，誠實回 unavailable（同 D-09 密鑰設定待辦）。舊 `open-educator-web.pages.dev` 仍轉 Vercel 備援，未改指新站。Supabase redirect 待戴良維設定實測。
+最後更新：2027-01-01（小卡：D-19 Supabase 帳號＋跨裝置同步，分支 `d19-supabase-sync`，本機 commit 未推送）
+## 2027-01-01 小卡：D-19 Supabase 同步（使用者裁示 Supabase，零成本免費層）
+
+- **做了什麼**：帳號頁 `/[locale]/account`（主選單「帳號」）＋ Email magic link／Google 登入＋手動與登入後自動同步；`lib/sync/` 三件（engine 純合併邏輯、client 免 SDK 走 Auth/PostgREST REST、run 編排）；`supabase/schema.sql` 一張 `sync_records` 鏡像本機 key-value 紀錄、RLS 預設拒絕只開放本人讀寫；本機寫入自動蓋時間戳，衝突較新者贏、平手雲端為準，刪除不同步防誤刪；session 與同步戳不離裝置、不進備份檔；未設定環境變數時帳號頁誠實顯示同步尚未開放，全站維持 local-first，登入是選擇非門票。中英同步、中文「您」。
+- **驗證（本機）**：`npm test` 272/272（含新 `tests/sync-supabase.test.ts` 6 項：未設定不啟用、session 不同步不進備份、首次上傳／下載、衝突規則、假 Supabase 全流程含第二次同步 no-op）、`npm run lint` 0 errors（5 既有 warnings）、`tsc --noEmit` 0 errors（worktree 缺 build 型別，以主 repo routes 型別補 account 後驗）。`npm run build` 受 worktree node_modules symlink 限制未跑，合併後主 repo 重跑。
+- **未驗證／下一步**：Supabase 專案尚未建立（需戴良維照 `docs/supabase-setup.md` 建免費專案、跑 schema、設 redirect URL 與 Vercel 環境變數）；RLS 他人讀不到、換裝置一致、真登入流程待專案建好後實測；Google provider 未開時按鈕會失敗，需開或移除二選一。推送待核准。
 最後更新：2027-01-01（Claude：SEO、legacy 封存、實機檢查紀錄，分支 `claude/project-thread-pe67lz`，已推送，草稿 PR 5）
 ## 2027-01-01 Claude：sitemap 與分享預覽＋legacy 封存把關＋檢查紀錄（分支 `claude/project-thread-pe67lz`，基於 `origin/main` `ca764dd`）
 

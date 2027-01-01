@@ -14,7 +14,7 @@ import { Icon } from "./Icon";
 import { usePortfolio } from "./portfolio/usePortfolio";
 import styles from "./SiteHeader.module.css";
 
-const areas = ["home", "pathway", "academy", "studio", "portfolio", "library", "community", "about", "help"] as const;
+const areas = ["home", "pathway", "academy", "studio", "portfolio", "library", "community", "about", "help", "account"] as const;
 
 /** Each language is named in itself, so readers can find their own. */
 const other = {

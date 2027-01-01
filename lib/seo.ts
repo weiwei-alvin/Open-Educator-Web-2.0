@@ -9,7 +9,7 @@ import type { Course } from "./course/types.ts";
 import { defaultLocale, htmlLang, locales, toLocale, type Locale } from "./locale.ts";
 
 /** The public site. Changing domain means changing this one line. */
-export const siteUrl = "https://open-educator-web-2-0.vercel.app";
+export const siteUrl = "https://open-educator-web-2-0.pages.dev";
 
 const ogLocale: Record<Locale, string> = { zh: "zh_TW", en: "en_US" };
 

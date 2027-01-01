@@ -1,4 +1,5 @@
 import { about } from "./about";
+import { account } from "./account";
 import { academy } from "./academy";
 import { common } from "./common";
 import { community } from "./community";
@@ -17,6 +18,7 @@ import { syllabus } from "./syllabus";
 import { worksheet } from "./worksheet";
 
 export const zh = {
+  account,
   common,
   home,
   experiment,

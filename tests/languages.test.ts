@@ -4,7 +4,7 @@ import { test } from "node:test";
 import { courseFiles, courseIds } from "../lib/course/load.ts";
 
 /** Proper names that stay in English on Chinese pages. */
-const properNames = /Open Agentic Web|Open Educator Web|Open Stack|Cloudflare Workers AI|Cloudflare Worker|Llama|Ollama Cloud|TBCL|TOCFL|\bAI\b/g;
+const properNames = /Open Agentic Web|Open Educator Web|Open Stack|Cloudflare Workers AI|Cloudflare Worker|Google|Llama|Ollama Cloud|TBCL|TOCFL|\bAI\b/g;
 
 function strings(value: unknown, path: string): [string, string][] {
   if (typeof value === "string") return [[path, value]];

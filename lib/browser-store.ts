@@ -8,6 +8,7 @@
  * into IndexedDB once, then removed from localStorage.
  */
 import Dexie, { type Table } from "dexie";
+import { isSyncableKey, parseSyncMeta, serializeSyncMeta, SYNC_META_KEY } from "./sync/engine.ts";
 
 type RecordRow = { key: string; value: string };
 
@@ -119,6 +120,17 @@ export function read(key: string): string | null {
 
 export function write(key: string, value: string | null) {
   ensureLoaded();
+  // D-19: stamp syncable writes so a later merge knows which copy is
+  // newer. The stamp record itself is written below, not through here.
+  if (value !== null && isSyncableKey(key)) {
+    const meta = parseSyncMeta(cache.get(SYNC_META_KEY) ?? read(SYNC_META_KEY));
+    meta.stamps[key] = new Date().toISOString();
+    writeRecord(SYNC_META_KEY, serializeSyncMeta(meta));
+  }
+  writeRecord(key, value);
+}
+
+function writeRecord(key: string, value: string | null) {
   cache.set(key, value);
   if (loading) writtenDuringLoad.add(key);
   const store = database();

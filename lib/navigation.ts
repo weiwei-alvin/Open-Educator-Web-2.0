@@ -92,6 +92,7 @@ export const destinations = [
   { id: "help", path: "/help" },
   { id: "micro-course", path: "/micro-course" },
   { id: "feedback", path: "/feedback" },
+  { id: "account", path: "/account" },
 ] as const;
 
 export type AreaId = (typeof destinations)[number]["id"];

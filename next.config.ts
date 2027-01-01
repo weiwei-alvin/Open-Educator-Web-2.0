@@ -2,6 +2,7 @@ import type { NextConfig } from "next";
 import { legacyRedirects } from "./lib/course/legacy-redirects";
 
 const nextConfig: NextConfig = {
+  ...(process.env.OEW_STATIC_EXPORT === "1" ? { output: "export" as const, trailingSlash: true } : {}),
   // AGENTS.md is the team's own rulebook; `next dev` must not write into it.
   agentRules: false,
   // Public agent files, readable by other sites (Open Agentic Web profile §3.2).
