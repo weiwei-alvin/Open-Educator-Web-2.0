@@ -676,6 +676,20 @@
               }
             }
           ]
+        },
+        {
+          "id": "s15-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Childre, A., Sands, J. R., & Pope, S. T. (2009). Backward design: Targeting depth of understanding for all learners. *Teaching Exceptional Children, 41*(5), 6–14.",
+          "supports": {
+            "zh": "想深讀看這篇：它用小學與中學實例對照傳統正向排法與逆向設計，幫您看見先定理解深度如何改變後面的評量與活動選擇。",
+            "en": "Read this next: elementary and high-school examples contrast traditional forward planning with backward design, showing how fixing the depth of understanding first changes the assessment and activity choices that follow."
+          },
+          "url": "https://doi.org/10.1177/004005990904100501"
         }
       ]
     },

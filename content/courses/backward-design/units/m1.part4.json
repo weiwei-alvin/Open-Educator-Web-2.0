@@ -915,6 +915,20 @@
             "en": "Reference analysis: the misunderstanding treats writing order as thinking order. The real reversal moves the starting point of thought: final student performance first, then evidence, then activities; how the plan is finally laid out on paper is flexible. Writing a textbook-first plan backwards still starts from the textbook — only the direction of the handwriting differs. The over-corrected correction demands the plan be filled in a rigid three-stage format — format is a tool; the order of thought is the core."
           },
           "variant": "note"
+        },
+        {
+          "id": "s13-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Wiggins, G., & McTighe, J. (2005). *Understanding by design* (expanded 2nd ed.). ASCD.",
+          "supports": {
+            "zh": "想深讀看這篇：這是逆向設計的原始專書，完整說明先定理解目標、再定證據、最後排教學的理由，幫您把核心理念從口號變成設計順序。",
+            "en": "Read this next: the original book on backward design, laying out in full why you set understanding goals first, evidence second and teaching last — turning the core idea from a slogan into a design sequence."
+          },
+          "url": "https://eric.ed.gov/?id=ED509029"
         }
       ]
     }

@@ -517,6 +517,20 @@
             "zh": "一句話就可以。找不到學生學會了什麼，本身就是重要發現。",
             "en": "One sentence is enough. Not finding what students learned is itself an important finding."
           }
+        },
+        {
+          "id": "s11-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Remillard, J. T. (2005). Examining key concepts in research on teachers' use of mathematics curricula. *Review of Educational Research, 75*(2), 211–246.",
+          "supports": {
+            "zh": "想深讀看這篇：它回顧教師如何使用教材，指出教材不會自己決定課堂，幫您看清從教材出發備課時，哪些決定其實是您在不知不覺中替學生做的。",
+            "en": "Read this next: it reviews how teachers actually use curriculum materials and shows the textbook does not decide the lesson by itself — helping you see which decisions you are quietly making for students when you start planning from the textbook."
+          },
+          "url": "https://doi.org/10.3102/00346543075002211"
         }
       ]
     },
@@ -1243,6 +1257,20 @@
             "en": "Reference analysis: this is the activity trap — interest is a condition of learning, not a learning outcome itself; however many games there are, the performance students move towards remains blank. Add the final performance first, for example “students can use evidence to judge which of two regions suits a factory better”, then check each game for practice in that judgement. The over-corrected fix cancels all games for lecturing — interest and participation are real assets; what is missing is the end point they serve, not the games themselves."
           },
           "variant": "note"
+        },
+        {
+          "id": "s12-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Kirschner, P. A., Sweller, J., & Clark, R. E. (2006). Why minimal guidance during instruction does not work: An analysis of the failure of constructivist, discovery, problem-based, experiential, and inquiry-based teaching. *Educational Psychologist, 41*(2), 75–86.",
+          "supports": {
+            "zh": "想深讀看這篇：它用認知架構與半世紀證據說明活動熱鬧不等於學會，幫您辨識活動導向陷阱，並把引導強度對準學習目標。",
+            "en": "Read this next: drawing on cognitive architecture and a half-century of evidence, it shows that busy activity is not the same as learning — helping you spot the activity-oriented trap and match guidance to the learning goal."
+          },
+          "url": "https://doi.org/10.1207/s15326985ep4102_1"
         }
       ]
     }

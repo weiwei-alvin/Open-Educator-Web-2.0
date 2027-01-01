@@ -1437,6 +1437,20 @@
             "zh": "教學對齊是目標、評量與活動互相支持，三者指向同一個學習成果。",
             "en": "Alignment means goals, assessment and activities support each other, all pointing at the same outcome."
           }
+        },
+        {
+          "id": "s14-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "McTighe, J. (2019). The fundamentals of backward planning. *Educational Leadership, 77*(1), 56–57.",
+          "supports": {
+            "zh": "想深讀看這篇：作者本人用短文重述三階段，逐段說明每一站要回答的問題，幫您檢查自己的三格是否各司其職、彼此對準。",
+            "en": "Read this next: the co-author's own short restatement of the three stages, spelling out the question each stage must answer — a check that your three boxes each do their job and point at one another."
+          },
+          "url": "https://www.ascd.org/el/articles/the-fundamentals-of-backward-planning"
         }
       ]
     }
