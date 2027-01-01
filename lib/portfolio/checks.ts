@@ -43,7 +43,7 @@ const produce =
 const use = /使用|運用|應用|用上|用出|用對|做出|\b(?:us(?:e|es|ing)|make|produce|apply|create)\b/i;
 /** Students only pick out or complete a given answer. */
 const recognise =
-  /選擇題|是非題|配合題|配對|連連看|連線題|勾選|選出|圈出|填空|克漏字|判斷對錯|\b(?:multiple[- ]choice|true[- /]*(?:or )?false|matching|gap[- ]?fill|fill[- ]in|cloze|circle|tick|underline)\b/i;
+  /選擇題|四選一|三選一|二選一|是非題|配合題|配對|連連看|連線題|勾選|選出|圈出|填空|克漏字|判斷對錯|\b(?:mcq|kahoot|pick from (?:four|three|two|\d+) options?|choose from (?:four|three|two|\d+) options?|guiding questions?|multiple[- ]choice|true[- /]*(?:or )?false|matching|gap[- ]?fill|fill[- ]in|cloze|circle|tick|underline)\b/i;
 const prompts =
   /提示|句型|單字表|字庫|詞彙表|生詞表|公式表|\b(?:sentence (?:frame|starter|card)s?|word (?:bank|list)s?|vocabulary list|hints?|prompts)\b/i;
 const number =
@@ -126,3 +126,4 @@ export function checkSheet(sheet: Sheet, examples: ExampleTexts): Check[] {
   }
   return checks;
 }
+
