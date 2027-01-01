@@ -428,3 +428,5 @@ FIX-01 gitleaks CI（增量掃描、自訂金鑰檔規則，本機 binary 實測
   - HIST-03（S03）：`Outputs/S03-history/` 旗艦課 `hist-source-evidence` UbD 藍圖（6 模組、規劃值）、15 分鐘微課程（claims_classroom_transfer=false、L1 上限）、工作表範例 JSON（track: history、一小步／預測留白）、作者自檢表含給專家 5 問。方法卡書目層級、頁碼標 PAGE-TO-VERIFY。
   - 驗證：`npm run lint` 0 錯誤（5 既有警告，非本批檔案）；`npm test` 222/222；CSV/JSON 全數可解析；S03 中文無「你」。驗證層級僅本機文件與既有測試，未做專家審查、真人試學、瀏覽器走查。
   - 待辦不執行：HIST-04 專家審查、HIST-05 試學、HIST-06 使用者拍板（見 `Outputs/README-history.md`）。全部文件標 NEEDS REVIEW / Proposed-Needs-Expert-Review / draft-pilot。
+
+- 2026-12-31（agy）：D-09 回饋 Worker 加固，分支 `d-09-feedback-hardening`。Worker POST 需 `x-oew-feedback-secret`（`FEEDBACK_SECRET`，不進版控；未設 503、錯誤 401）、本文上限 8KB（413）、KV 計數限流（每來源每小時 5、全站每小時 200，429）、回饋 180 天 TTL；`/api/feedback` 改送密鑰（Vercel `FEEDBACK_WORKER_SECRET`）與加鹽雜湊來源，移除記憶體 Map。匯出仍需 Bearer EXPORT_TOKEN。驗證：僅本機——Worker 單元測試 8 項通過。未驗證：Next 端型別檢查／lint（VM 無 node_modules）、curl 對照與實送測試（需部署）。未部署，待戴良維核准；部署時須先設 `FEEDBACK_SECRET` 與 Vercel `FEEDBACK_WORKER_SECRET`，否則表單回 503。
