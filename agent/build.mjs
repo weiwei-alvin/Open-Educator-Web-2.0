@@ -20,7 +20,7 @@ const writeJson = (file, data) => writeFileSync(file, JSON.stringify(data, null,
 
 /** 只收 https 網址；本機測試可以用 http。回傳不含結尾斜線的 origin。 */
 function origin(name, fallback) {
-  const deploying = Boolean(process.env.VERCEL || process.env.CI_DEPLOY);
+  const deploying = Boolean(process.env.VERCEL || process.env.CI_DEPLOY || process.env.CF_PAGES || process.env.CLOUDFLARE_PAGES || process.env.PAGES);
   const value = process.env[name] || (deploying ? "" : fallback);
   if (!value) throw new Error(`部署時必須設定環境變數 ${name}`);
   const url = new URL(value);
@@ -145,3 +145,4 @@ export function build({ publicDir = path.join(ROOT, "public"), callerDir = path.
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) console.log(build());
+
