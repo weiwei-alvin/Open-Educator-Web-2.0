@@ -1,5 +1,15 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-01（球球：M6 主元件升級第三批 6.4–6.8，經 Composio 推 main）
+最後更新：2027-01-01（球球：M7 主元件升級第四批 7.1–7.5，經 Composio 推 main）
+## 2027-01-01 球球：M7 主元件升級第四批（7.1、7.2、7.3、7.4、7.5，B 案）
+
+- **主元件**：7.1 timeline（沿同一能力追目標／評量／活動三格動詞，橫讀找缺口、直讀看集中）、7.2 editable-worksheet（動詞／情境／產出／判準／判斷單位五項逐欄改寫，含 24/28 與 9/28、32% 證據落差）、7.3 dialogue（接住否定回答 No, I haven't. 改換方向追問，補練同決策換話題）、7.4 flip-card（層次與難度先判斷再翻面：標分析的辨認題、比較報導的負荷、繁瑣冒充高層次、聽速無關困難）、7.5 annotated-answer（四十五分鐘活動表逐行批註保留／縮短／刪除與時間等額交換）。每節在既有 compare 後加入一個依內容挑選的主元件，原文重用、section id 不變、中英同步，既有通用元件保留；未用影片、音訊點讀或標註熱點圖。
+- **檔案**：`content/courses/backward-design/units/m7.json`（7.1–7.3 主元件）、`m7.part2.json`（7.4、7.5 主元件）、`tests/teaching-widgets.test.ts`。m7.json 加入主元件後 102,000 bytes，超過 100,000 上限，將 7.4 整節移到 m7.part2.json 開頭（assemble 依檔案順序接 steps，順序與 id 不變），兩檔 75,201 與 94,895 bytes；下一批 7.6–7.7 加入主元件前 m7.part2.json 需再拆 part 檔。
+- **分鐘數**：依認知負荷權重重分配 M7（17/18/16/17/18/15/19，總計仍 120；7.6、7.7 未加主元件，分鐘隨權重重分配）。
+- **核對**：開工 pull 後 main 停在第三批 9fdf935，m6.part3 登記（course.json、catalog.ts）、5.6–6.3 與 6.4–6.8 主元件測試、PROGRESS 前三批紀錄皆完好，未再被覆蓋。
+- **驗證（本機）**：`npm test` 297/297（新增 7.1–7.5 主元件測試 1 項）、`npm run check:content` 通過、`npm run lint` 0 errors（5 既有 warnings）、`npx next typegen` 後 `npx tsc --noEmit` 0 errors。未驗證：真機、瀏覽器實拍、螢幕閱讀器、部署後線上頁面。
+- **推送**：經 Composio MCP 的 GitHub 工具推上 main（Clay 指示所有外部 app 連接走 Composio，並授權執行 repo 測試與直接推 main）。
+- **下一步**：第五批 7.6、7.7、8.1、8.2、8.3 主元件升級（7.7 原無 knowledge-card；m7.part2.json 需拆檔）。
+
 ## 2027-01-01 球球：M6 主元件升級第三批（6.4、6.5、6.6、6.7、6.8，B 案）
 
 - **主元件**：6.4 dialogue（思考外顯：指出訊息、推論、公開改主意，再依證據一層層撤支援）、6.5 version-task（引導版→只撤提示→只換主題→隔日遷移，一次只變一件事）、6.6 flip-card（錯誤樣貌翻面對應誤解、分支與複測）、6.7 editable-worksheet（三種入口支援逐格改寫、共同取證點）、6.8 timeline（第三階段表逐列對齊活動／證據／判準／分支，遷移取證與反思修正）。每節在既有 compare 後加入一個依內容挑選的主元件，原文重用、section id 不變、中英同步，既有通用元件保留（6.8 原無 knowledge-card，維持原樣）；未用影片、音訊點讀或標註熱點圖。M6 八節主元件至此齊全。

@@ -2,12 +2,413 @@
   "id": "m7",
   "steps": [
     {
+      "id": "s74",
+      "title": {
+        "zh": "7.4 認知層次與難度區分",
+        "en": "7.4 Cognitive Level Versus Difficulty"
+      },
+      "minutes": 17,
+      "blocks": [
+        {
+          "id": "m7-obj-7-4",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：完成本節後，您能區分認知層次與任務難度，避免用繁瑣冒充高層次思考。\n\n本節建議時間 20 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
+            "en": "Section goal: By the end, you can distinguish cognitive level from task difficulty and avoid mistaking busyness for higher-order thinking.\n\nSuggested time for this section: 20 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
+          },
+          "variant": "goal"
+        },
+        {
+          "id": "s74-scene",
+          "type": "text",
+          "body": {
+            "zh": "先走進這間教室：兩份作業都標著「分析」。第一份是選擇題，學生從四個選項裡挑出作者立場；第二份要比較兩篇立場相反的報導，圈出證據並說明各自如何挑選事實。老師把兩份都登記為高層次思考，結果第一份全班幾乎全對，第二份多數人只寫得出「兩邊說法不同」。她困惑的是：同樣叫分析，為什麼落差這麼大？因為動詞名稱相同，思考種類卻不同；第一份是辨認，第二份才是真的比較與舉證。再加上第二份閱讀量大、詞彙難，難度與層次混在一起，更難判斷學生卡在哪裡。",
+            "en": "Step into this classroom: two assignments are both labelled analysis. The first is multiple choice, picking the author's stance from four options; the second compares two reports with opposing stances, circling evidence and explaining how each selects facts. The teacher records both as higher-order thinking. Nearly everyone aces the first; on the second most write only 'the two sides differ'. Same label, why the gap? The verb name matches but the thinking differs: the first is recognition, the second genuine comparison with evidence. The second also carries heavy reading and vocabulary, mixing difficulty with level until nobody can tell where students are stuck."
+          },
+          "variant": "scene"
+        },
+        {
+          "id": "m7-pkg-7-4-task",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "7.4 認知層次與難度區分",
+            "en": "7.4 Cognitive Level Versus Difficulty"
+          },
+          "body": {
+            "zh": "概念｜認知要求（Cognitive Demand）：比較學員要提取、辨認、解釋、選擇或創作什麼。任務難度還受線索、熟悉度、速度和媒介影響。\n\n概念講解：認知層次是思考動作的種類：辨認、解釋、比較、選擇、創作，層次越高，學生要自己做的判斷越多。任務難度則是做起來多費力，受線索多寡、熟悉度、速度、語言負荷與份量影響。兩者要分開看：抄寫長篇定義很費力，但思考層次低；比較兩種解釋並依證據選擇，份量不大，層次卻高。用繁瑣冒充高層次，是最常見的誤判。\n\n好壞對照：好的任務層次高、難度適中，無關負荷被拿掉，學生力氣花在思考上。不夠好的任務靠限時與大量題目製造困難，測到的是速度與耐力，不是理解。\n\n認知層次與難度的原理，是先分清兩件事：層次問的是思考種類，記憶、理解、應用、分析、評鑑、創造；難度問的是負荷大小，文本長度、詞彙、步驟數、時間壓力。難的記憶題仍然是記憶，簡單的分析題仍然是分析。把難度誤當層次，會讓您以為學生在高層次思考，其實只是在繁瑣裡掙扎；把層次誤當難度，則會為了降難度把思考也一起拿掉。設計時請分開調整：要測分析，就降低無關負荷，讓思考現形；要練熟練，就承認那是記憶與應用，不必包裝。",
+            "en": "Your task in this section: compare the cognitive demands, level of prompting, and time limits of practice and assessment.\n\nConcept | Cognitive Demand: compare what learners must retrieve, recognise, explain, choose, or create. Task difficulty is also affected by cues, familiarity, speed, and medium.\n\nConcept in depth: cognitive level is the kind of thinking action — recognising, explaining, comparing, choosing, creating; the higher the level, the more judgment students supply themselves. Task difficulty is how effortful it feels, driven by cues, familiarity, speed, language load, and volume. Keep them separate: copying long definitions is effortful but low-level; comparing two explanations and choosing by evidence is small in volume yet high in level. Mistaking busyness for high-level thinking is the most common misjudgment.\n\nGood versus weak: a good task is high in level and moderate in difficulty, with irrelevant load removed so effort goes into thinking. A weak task manufactures difficulty through time limits and sheer volume, measuring speed and stamina rather than understanding.\n\nThe principle separating cognitive level from difficulty is distinguishing thinking kind, remembering, understanding, applying, analysing, evaluating, creating, from load size: text length, vocabulary, step count, time pressure. A hard recall item is still recall; an easy analysis item is still analysis. Mistaking difficulty for level makes you believe students think deeply while they merely struggle with clutter; mistaking level for difficulty removes the thinking along with the load. Adjust them separately: to assess analysis, lower irrelevant load so thinking shows; to build fluency, admit it is recall and application without packaging."
+          }
+        },
+        {
+          "id": "m7-pkg-7-4-demo",
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範",
+            "en": "Demonstration"
+          },
+          "items": [
+            {
+              "id": "m7-pkg-7-4-demo-step-1",
+              "body": {
+                "zh": "練習時有逐字稿並能慢讀，考試時只播放一次快速錄音。若成果重點是追問，聽速可能造成無關困難。",
+                "en": "During practice there is a transcript students can read slowly; in the test, a fast recording is played only once. If the outcome focuses on asking follow-up questions, listening speed may create irrelevant difficulty."
+              }
+            },
+            {
+              "id": "m7-pkg-7-4-demo-step-2",
+              "body": {
+                "zh": "示範拆解：練習時有逐字稿、能慢讀，考試時只播放一次快速錄音——變的是聽速與重聽機會，也就是難度；成果重點若是追問決策，聽速造成的困難與追問能力無關，屬於無關困難。它會讓聽力弱但會追問的學生看起來不會追問，證據被污染。",
+                "en": "Demonstration breakdown: practice offers a transcript and slow reading; the test plays a fast recording once. What changed is listening speed and replay opportunity — difficulty. If the outcome centres on the follow-up decision, listening-speed difficulty is unrelated to follow-up capability: irrelevant difficulty. It makes a student with weak listening but sound follow-up judgment look unable to follow up, contaminating the evidence."
+              }
+            },
+            {
+              "id": "m7-pkg-7-4-demo-step-3",
+              "body": {
+                "zh": "檢查練習與評量時，請並排比四件事：認知動作、提示量、時間、語言負荷。評量可以比練習少提示，但不要同時在四件事上一起變難，否則落差無法解釋。",
+                "en": "When comparing practice and assessment, set four things side by side: cognitive action, cue level, time, and language load. Assessment may offer fewer cues than practice, but do not make all four harder at once, or the drop cannot be explained."
+              }
+            },
+            {
+              "id": "m7-pkg-7-4-demo-step-4",
+              "body": {
+                "zh": "原版兩份作業都叫分析。我起疑的線索是：第一份學生不需要自己產生任何判斷，選項已經把判斷做完了；第二份同時堆了層次與負荷，失敗原因分不清。逐步改：先替每項任務命名思考種類，再評估負荷來源；第一份改標辨認，保留當暖身；第二份保留比較舉證，但縮短文本、註解生詞，讓負荷降下來，思考站到前面。改完的好版本裡，層次與難度各歸其位。改過頭的反例是為了追求高層次，把每份作業都改成開放專題，基礎辨認與理解沒人練，學生在專題裡連材料都讀不懂，高層次只剩名稱。",
+                "en": "Both original assignments were called analysis. My clues: in the first, students produced no judgement of their own because the options had done the judging; in the second, level and load were stacked together so failure had no clear cause. The revision: name each task's thinking kind, then assess its load sources; relabel the first as recognition and keep it as a warm-up; keep comparison with evidence in the second but shorten texts and gloss vocabulary, lowering load so thinking steps forward. In the improved version, level and difficulty each sit in their place. The overdone version turns every assignment into an open project chasing higher order, leaving basic recognition and understanding unpractised until students cannot even read project materials; higher order remains only as a label."
+              }
+            }
+          ]
+        },
+        {
+          "id": "s74-compare",
+          "type": "compare",
+          "title": {
+            "zh": "層次與難度對照",
+            "en": "Level versus difficulty"
+          },
+          "columns": [
+            {
+              "zh": "看似做到、其實還差一步",
+              "en": "Looks done, actually a step short"
+            },
+            {
+              "zh": "真正對準的做法",
+              "en": "Truly aligned practice"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "命名方式",
+                "en": "Naming"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "看動詞名稱就登記層次",
+                    "en": "Level recorded from the verb name"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "看學生實際做的思考種類",
+                    "en": "Look at the thinking students actually do"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "負荷處理",
+                "en": "Load handling"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "文本長、詞彙難就當高層次",
+                    "en": "Long texts and hard words count as higher order"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "測思考時先降無關負荷",
+                    "en": "Lower irrelevant load when assessing thinking"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "調整方向",
+                "en": "Adjustment"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "太難就把思考拿掉",
+                    "en": "Too hard, remove the thinking"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "層次與難度分開調整",
+                    "en": "Adjust level and difficulty separately"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m7-s74-main",
+          "type": "flip-card",
+          "title": {
+            "zh": "主元件：翻面卡——先判斷層次與難度，再翻面對照",
+            "en": "Main widget: flip cards — judge level and difficulty first, then flip"
+          },
+          "cards": [
+            {
+              "id": "labelled-analysis",
+              "front": {
+                "zh": "標著「分析」的選擇題：從四個選項裡挑出作者立場，層次高嗎？",
+                "en": "A multiple-choice item labelled “analysis”: picking the author's stance from four options — is the level high?"
+              },
+              "back": {
+                "zh": "這是辨認，不是分析：學生不需要自己產生任何判斷，選項已經把判斷做完了。動詞名稱相同，思考種類卻不同；請看學生實際做的思考種類，不要看動詞名稱就登記層次。改標辨認，保留當暖身。",
+                "en": "This is recognition, not analysis: students produce no judgement of their own because the options have done the judging. The verb name matches but the thinking differs; look at the thinking students actually do, not the verb name. Relabel it recognition and keep it as a warm-up."
+              }
+            },
+            {
+              "id": "compare-reports",
+              "front": {
+                "zh": "比較兩篇立場相反的報導，圈出證據並說明各自如何挑選事實，但閱讀量大、詞彙難。學生只寫得出「兩邊說法不同」，是層次太高嗎？",
+                "en": "Comparing two reports with opposing stances, circling evidence and explaining how each selects facts — but reading load and vocabulary are heavy. Students write only “the two sides differ”: is the level too high?"
+              },
+              "back": {
+                "zh": "層次是真的比較與舉證，卡住的可能是負荷：文本長度與詞彙屬於難度，不是層次。保留比較舉證，但縮短文本、註解生詞，讓負荷降下來，思考站到前面。簡單的分析題仍然是分析。",
+                "en": "The level is genuine comparison with evidence; what blocks students may be load: text length and vocabulary are difficulty, not level. Keep comparison with evidence but shorten texts and gloss vocabulary, lowering load so thinking steps forward. An easy analysis item is still analysis."
+              }
+            },
+            {
+              "id": "busywork",
+              "front": {
+                "zh": "抄寫長篇定義、限時做大量題目，做起來很費力，算高層次思考嗎？",
+                "en": "Copying long definitions and racing through many items under a time limit feels effortful — does it count as higher-order thinking?"
+              },
+              "back": {
+                "zh": "不算。用繁瑣冒充高層次，是最常見的誤判：靠限時與大量題目製造困難，測到的是速度與耐力，不是理解。難的記憶題仍然是記憶；要練熟練，就承認那是記憶與應用，不必包裝。",
+                "en": "No. Mistaking busyness for high-level thinking is the most common misjudgment: difficulty manufactured through time limits and sheer volume measures speed and stamina, not understanding. A hard recall item is still recall; to build fluency, admit it is recall and application without packaging."
+              }
+            },
+            {
+              "id": "listening-speed",
+              "front": {
+                "zh": "練習時有逐字稿並能慢讀，考試時只播放一次快速錄音。成果重點是追問，落差代表不會追問嗎？",
+                "en": "During practice there is a transcript students can read slowly; in the test, a fast recording is played only once. The outcome focuses on follow-up questions — does the drop mean students cannot follow up?"
+              },
+              "back": {
+                "zh": "變的是聽速與重聽機會，也就是難度；聽速造成的困難與追問能力無關，屬於無關困難，會污染證據。檢查時並排比四件事：認知動作、提示量、時間、語言負荷；評量可以比練習少提示，但不要同時在四件事上一起變難，否則落差無法解釋。",
+                "en": "What changed is listening speed and replay opportunity — difficulty. Listening-speed difficulty is unrelated to follow-up capability: irrelevant difficulty that contaminates the evidence. Set four things side by side — cognitive action, cue level, time, and language load; assessment may offer fewer cues than practice, but do not make all four harder at once, or the drop cannot be explained."
+              }
+            }
+          ]
+        },
+        {
+          "id": "s74-glossary",
+          "type": "glossary",
+          "title": {
+            "zh": "本模組術語（點開看白話解釋）",
+            "en": "Module terms (open each for a plain explanation)"
+          },
+          "note": {
+            "zh": "這一組是對齊審查的共同語言。",
+            "en": "These are the shared language of alignment review."
+          },
+          "terms": [
+            {
+              "id": "alignment",
+              "term": "Alignment",
+              "name": {
+                "zh": "對齊",
+                "en": "Alignment"
+              },
+              "plain": {
+                "zh": "目標、評量與活動裡，學生做的核心動作一致。",
+                "en": "The core move students make is the same across goal, assessment, and activities."
+              },
+              "example": {
+                "zh": "目標要即時追問，活動就練即時追問。",
+                "en": "If the goal is real-time follow-up, activities practise it."
+              },
+              "confusion": {
+                "zh": "對齊不等於三格內容一模一樣。",
+                "en": "Alignment is not identical content in all three cells."
+              },
+              "later": {
+                "zh": "模組七",
+                "en": "Module 7"
+              }
+            },
+            {
+              "id": "cognitive-level",
+              "term": "Cognitive Level",
+              "name": {
+                "zh": "認知層次",
+                "en": "Cognitive level"
+              },
+              "plain": {
+                "zh": "思考的種類，從記憶、理解到分析、評鑑與創造。",
+                "en": "The kind of thinking, from remembering and understanding to analysing, evaluating, and creating."
+              },
+              "example": {
+                "zh": "比較兩篇報導並舉證是分析。",
+                "en": "Comparing two reports with evidence is analysis."
+              },
+              "confusion": {
+                "zh": "動詞名稱相同，思考種類可能不同。",
+                "en": "The same verb name can hide different thinking."
+              },
+              "later": {
+                "zh": "7.4",
+                "en": "7.4"
+              }
+            },
+            {
+              "id": "difficulty",
+              "term": "Difficulty",
+              "name": {
+                "zh": "難度",
+                "en": "Difficulty"
+              },
+              "plain": {
+                "zh": "負荷大小，包括文本長度、詞彙、步驟數與時間壓力。",
+                "en": "Load size: text length, vocabulary, step count, and time pressure."
+              },
+              "example": {
+                "zh": "文本太長讓分析題變難，但層次不變。",
+                "en": "A long text makes an analysis item harder without changing its level."
+              },
+              "confusion": {
+                "zh": "難的記憶題仍然是記憶。",
+                "en": "A hard recall item is still recall."
+              },
+              "later": {
+                "zh": "7.4",
+                "en": "7.4"
+              }
+            }
+          ]
+        },
+        {
+          "hint": {
+            "en": "Record your judgment and the clues behind it before reading the analysis below. Hint: compare how many sources each item requires students to integrate, and whether the evidence is given as options or must be selected by the students themselves.",
+            "zh": "先記下您的判斷與線索，再讀下方解析。提示：比較兩題要整合的來源數量，以及證據是現成選項還是須自行選出。"
+          },
+          "id": "m7-pkg-7-4-judge",
+          "prompt": {
+            "en": "Judge independently first: both are called \"analysis\" — one item asks students to find the author's position among options, the other requires comparing two historical sources and citing evidence. Where is the difference?",
+            "zh": "請先獨立判斷：同樣叫「分析」，一題從選項找作者立場，另一題須比較兩篇史料並舉證，差在哪？"
+          },
+          "type": "reflection"
+        },
+        {
+          "body": {
+            "zh": "參考解析（先完成上方判斷再讀）\n\n第二題須整合來源和自行選證。保留辨識題作準備，再加入引導比較及獨立引用。\n\n解析延伸：檢查三項任務，逐項標註認知層次、難度來源與是否調整負荷。同樣叫「分析」的題目，要看產出要求：從選項找立場是辨認，比較兩篇史料並自行選證才是整合。調整時保留思考動作，拿掉無關負荷。",
+            "en": "Reference analysis (complete the judgment above before reading)\n\nThe second item requires integrating sources and selecting evidence independently. Keep the recognition item as preparation, then add guided comparison and independent citation.\n\nTake it back to your lesson plan (workbook task): compare the cognitive actions, amount of prompting, time, and language load of practice and assessment, and fix one sudden jump in difficulty. In the workbook, fill in: your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nExtending the analysis: examine three tasks and label each one's cognitive level, sources of difficulty, and whether load needs adjusting. Two items both called \"analysis\" differ by their product demands: finding a stance among options is recognition; comparing two sources and selecting evidence oneself is integration. When adjusting, keep the thinking action and remove the irrelevant load."
+          },
+          "id": "m7-pkg-7-4-answer",
+          "type": "text",
+          "variant": "note"
+        },
+        {
+          "id": "m7-check-7-4",
+          "type": "choice",
+          "prompt": {
+            "zh": "哪一項是高認知層次但難度適中？",
+            "en": "Which is high cognitive level with moderate difficulty?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "抄寫長篇定義",
+                "en": "Copying long definitions"
+              },
+              "feedback": {
+                "zh": "抄寫主要是回憶與耐力。",
+                "en": "Copying is mainly recall and endurance."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "比較兩種解釋並依證據選擇較佳者",
+                "en": "Comparing two explanations and choosing the better one with evidence"
+              },
+              "feedback": {
+                "zh": "正確，核心工作是評價與辯護。",
+                "en": "Correct. The core work is evaluation and defence."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "在短時間內完成大量計算",
+                "en": "Completing many calculations quickly"
+              },
+              "feedback": {
+                "zh": "速度與題量提高難度，不必然提高層次。",
+                "en": "Speed and volume raise difficulty, not necessarily level."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "辨認許多生字",
+                "en": "Recognising many new words"
+              },
+              "feedback": {
+                "zh": "辨認屬於較低層次，數量多只是更難。",
+                "en": "Recognition is lower level; quantity only adds difficulty."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "層次看思考種類，難度看負荷條件。",
+            "en": "Level concerns thinking type; difficulty concerns load conditions."
+          },
+          "hint": {
+            "zh": "請您先命名思考種類，再評估負荷。",
+            "en": "Name the thinking type before judging load."
+          },
+          "explanation": {
+            "zh": "比較並依證據選擇要求評價，資料量適中因此難度可控。",
+            "en": "Comparing and choosing with evidence requires evaluation with manageable load."
+          }
+        },
+        {
+          "id": "m7-task-7-4",
+          "type": "reflection",
+          "prompt": {
+            "zh": "請您檢查三項任務，分別標註認知層次、難度來源與是否需要調整負荷。",
+            "en": "Review three tasks, labelling cognitive level, sources of difficulty, and needed load adjustments."
+          },
+          "hint": {
+            "zh": "把題量、時間與語言負荷分開看。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+            "en": "Separate volume, time, and language load. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+          }
+        }
+      ]
+    },
+    {
       "id": "s75",
       "title": {
         "zh": "7.5 找出無效活動與學習缺口",
         "en": "7.5 Finding Ineffective Activities and Learning Gaps"
       },
-      "minutes": 16,
+      "minutes": 18,
       "blocks": [
         {
           "id": "m7-obj-7-5",
@@ -161,6 +562,80 @@
           ]
         },
         {
+          "id": "m7-s75-main",
+          "type": "annotated-answer",
+          "title": {
+            "zh": "主元件：批註作答卷——四十五分鐘活動表逐項審查",
+            "en": "Main widget: annotated answer — auditing a forty-five-minute activity schedule line by line"
+          },
+          "intro": {
+            "zh": "先看這堂課的活動表，再逐行展開批註；您也可以在每行下方寫下自己的保留、縮短或刪除判斷。逐項問三句：它練的是哪個核心動作？它的產出被誰接住？拿掉它，學生少了什麼機會？",
+            "en": "Read the lesson schedule first, then open the annotation line by line; you can also write your own keep, shorten, or delete judgment under each line. Ask three questions of each: which core move does it practise, who picks up its product, and what opportunity disappears if it goes?"
+          },
+          "lines": [
+            {
+              "id": "warm-up",
+              "label": {
+                "zh": "暖身遊戲・十分鐘",
+                "en": "Warm-up game · ten minutes"
+              },
+              "text": {
+                "zh": "暖身遊戲十分鐘，學生玩得很開心。",
+                "en": "A ten-minute warm-up game; students enjoy themselves."
+              },
+              "annotation": {
+                "zh": "先查間接用途：短熱身若能降低開口焦慮，可以保留並觀察第一輪參與人數；暖身縮短保留，因為它降低開口焦慮且有證據。判斷標準是功能與證據，不是活動形式看起來嚴不嚴肅。",
+                "en": "Check indirect use first: a short warm-up that lowers speaking anxiety may stay, with first-round participation observed; shorten and keep it, since evidence shows it lowers speaking anxiety. The standard is function and evidence, not how serious an activity looks."
+              }
+            },
+            {
+              "id": "video",
+              "label": {
+                "zh": "影片欣賞・八分鐘",
+                "en": "Video · eight minutes"
+              },
+              "text": {
+                "zh": "影片欣賞八分鐘，產出沒有被下一項接住。",
+                "en": "Eight minutes of video, and no product is picked up by the next activity."
+              },
+              "annotation": {
+                "zh": "逐項問三句，影片答不出練了哪個核心動作。改成聽兩段對照訪談並圈線索，產出接給下一項，活動才對得上目標。",
+                "en": "Asking the three questions, the video can name no core move practised. Turn it into listening to two contrasting interviews and circling cues, feeding the next activity, so the activity answers to the goal."
+              }
+            },
+            {
+              "id": "poster",
+              "label": {
+                "zh": "分組海報・十五分鐘",
+                "en": "Group posters · fifteen minutes"
+              },
+              "text": {
+                "zh": "分組海報十五分鐘，海報很漂亮；精修海報字型花 12 分鐘，卻未評設計。",
+                "en": "Fifteen minutes of group posters, and the posters look great; refining poster fonts takes 12 minutes, yet design is not assessed."
+              },
+              "annotation": {
+                "zh": "這 12 分鐘與成果無關。縮成 2 分鐘套用版型，保留的是「版面可讀」這個功能，刪掉的是裝飾；做法不是把海報整項刪除，而是縮到功能所需的最小時間，取回的 10 分鐘做第二輪追問。",
+                "en": "Those minutes connect to no outcome. Shrink it to 2 minutes of applying a template, keeping the function — a readable layout — and cutting the decoration; the move is not deleting the poster outright but shrinking it to the minimum time its function needs, and the recovered 10 minutes fund a second round of follow-ups."
+              }
+            },
+            {
+              "id": "task-brief",
+              "label": {
+                "zh": "交代任務・五分鐘",
+                "en": "Explaining the task · five minutes"
+              },
+              "text": {
+                "zh": "最後五分鐘匆匆交代訪談任務；學生第一次獨立追問，發生在評量當天。",
+                "en": "Five rushed minutes explaining the interview task; students' first independent follow-up happened on assessment day."
+              },
+              "annotation": {
+                "zh": "缺口就在這裡：評量要求的動作，第一次獨立運用發生在評量當天。審查的產出是一筆時間等額的交換：刪減或縮短低價值活動，取回的時間投到缺口——持卡問答與撤卡練習，補上第一次獨立運用的機會。活動表很滿，學習缺口卻正好藏在最滿的地方。",
+                "en": "The gap is here: the first independent use of an assessed move occurs on assessment day. The audit's product is a time-neutral exchange: cut or shorten low-value activities and invest the recovered time in the gap — card-supported and card-free questioning, supplying the first independent use. The schedule is full, and the learning gap hides exactly where it is fullest."
+              }
+            }
+          ]
+        },
+        {
           "hint": {
             "en": "Record your judgment and the clues behind it before reading the analysis below. Hint: first check whether it supports prerequisite skills, participation, or accessibility, then decide what observable sign would confirm its effect.",
             "zh": "先記下您的判斷與線索，再讀下方解析。提示：先查它支援的是先備能力、參與還是可近性，再決定用什麼可觀察的跡象確認它的作用。"
@@ -268,7 +743,7 @@
         "zh": "7.6 同儕審查與單人示範",
         "en": "7.6 Peer Review and Solo Demonstration"
       },
-      "minutes": 17,
+      "minutes": 15,
       "blocks": [
         {
           "id": "m7-obj-7-6",
@@ -536,7 +1011,7 @@
         "zh": "7.7 時間、資源與版本保存",
         "en": "7.7 Time, Resources, Feasibility, and Versions"
       },
-      "minutes": 22,
+      "minutes": 19,
       "blocks": [
         {
           "id": "m7-obj-7-7",

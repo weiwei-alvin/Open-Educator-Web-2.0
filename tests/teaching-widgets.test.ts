@@ -184,6 +184,25 @@ test("teaching widgets: 6.4-6.8 each carry a main widget plus generic widgets", 
   }
 });
 
+test("teaching widgets: 7.1-7.5 each carry a main widget plus generic widgets", () => {
+  const mains: Record<string, string> = {
+    s71: "timeline",
+    s72: "editable-worksheet",
+    s73: "dialogue",
+    s74: "flip-card",
+    s75: "annotated-answer",
+  };
+  const unit = course.units.find((item) => item.id === "m7")!;
+  for (const [id, main] of Object.entries(mains)) {
+    const found = unit.steps.find((item) => item.id === id)!.blocks.map((block) => block.type);
+    assert.ok(found.includes(main), `${id} main ${main}`);
+    assert.ok(found.includes("knowledge-card"), `${id} knowledge card`);
+    assert.ok(found.includes("step-reveal"), `${id} step reveal`);
+    assert.ok(found.includes("compare"), `${id} compare`);
+    assert.ok(found.includes("choice"), `${id} inline question`);
+  }
+});
+
 test("teaching widgets: annotations, worksheet edits and version picks survive migration", () => {
   const unit = localizeCourse(course, "zh").units.find((item) => item.id === "m3")!;
   const saved = {
