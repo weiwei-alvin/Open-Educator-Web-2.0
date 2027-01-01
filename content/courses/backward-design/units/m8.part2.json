@@ -330,6 +330,20 @@
             "zh": "先移除可識別資訊，再依判準分類。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "Remove identifiers before sorting by criteria. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s84-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Little, J. W. (2003). Inside teacher community: Representations of classroom practice. *Teachers College Record, 105*(6), 913–945.",
+          "supports": {
+            "zh": "想深讀看這篇：它看教師如何透過學生作品等課堂表徵一起理解教學，幫您把匿名作品分析的焦點放在共同模式與設計含義，而非評價個人。",
+            "en": "Read this next: it examines how teachers make sense of teaching through representations such as student work, helping you focus anonymous work analysis on shared patterns and design implications rather than judging individuals."
+          },
+          "url": "https://doi.org/10.1111/1467-9620.00273"
         }
       ]
     },
@@ -638,6 +652,20 @@
             "zh": "把學生因素與設計因素都納入考慮。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "Consider both learner and design factors. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s85-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Maxwell, J. A. (2004). Causal explanation, qualitative research, and scientific inquiry in education. *Educational Researcher, 33*(2), 3–11.",
+          "supports": {
+            "zh": "想深讀看這篇：它討論教育情境中的因果解釋如何成立，幫您為同一結果保留競爭解釋，並想清楚哪種後續證據能分辨它們。",
+            "en": "Read this next: it discusses how causal explanations are warranted in education, helping you keep competing explanations for the same result and decide what further evidence could distinguish them."
+          },
+          "url": "https://doi.org/10.3102/0013189X033002003"
         }
       ]
     },
@@ -1029,6 +1057,20 @@
             "zh": "修正前先保存舊版本，不要直接覆蓋。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "Save the old version before revising; do not overwrite it. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s86-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Taylor, M. J., McNicholas, C., Nicolay, C., Darzi, A., Bell, D., & Reed, J. E. (2014). Systematic review of the application of the plan-do-study-act method to improve quality in healthcare. *BMJ Quality & Safety, 23*, 290–298.",
+          "supports": {
+            "zh": "想深讀看這篇：這篇系統性回顧檢視 PDSA 循環如何被記錄與串連，提醒您每次修正都留下預測、證據與版本理由，下一次才知道什麼有效。",
+            "en": "Read this next: this systematic review examines how PDSA cycles are documented and linked, reminding you to record the prediction, evidence, and rationale for each revision so the next round shows what worked."
+          },
+          "url": "https://doi.org/10.1136/bmjqs-2013-001862"
         }
       ]
     },

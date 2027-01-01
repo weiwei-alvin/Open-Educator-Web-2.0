@@ -945,6 +945,20 @@
             "zh": "先寫看見什麼算達成，再寫如何計數。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "Define what counts as success before counting. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s82-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Harris, A. H. S., Chen, C., Rubinsky, A. D., Hoggatt, K. J., Neuman, M., & Vanneman, M. E. (2016). Are improvements in measured performance driven by better treatment or \"denominator management\"? *Journal of General Internal Medicine, 31*(Suppl 1), 21–27.",
+          "supports": {
+            "zh": "想深讀看這篇：這篇醫療品質測量研究提醒您，比例變好可能只是分母縮小，幫您呈現試教結果時先交代分母是誰、如何界定。",
+            "en": "Read this next: this healthcare quality-measurement study warns that a better-looking rate may only mean a smaller denominator, helping you state who counts in your denominator and how it was defined when reporting trial-teaching results."
+          },
+          "url": "https://doi.org/10.1007/s11606-015-3558-1"
         }
       ]
     },
@@ -1452,6 +1466,20 @@
             "zh": "結論用語要與證據等級相稱。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "Match claim language to evidence level. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s83-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Lewis, C. C., Perry, R. R., Friedkin, S., & Roth, J. R. (2012). Improving teaching does improve teachers: Evidence from lesson study. *Journal of Teacher Education, 63*(5), 368–375.",
+          "supports": {
+            "zh": "想深讀看這篇：它呈現研究課如何在真實教室蒐集學生思考的證據，幫您分辨模擬演練能支持的結論與真實試教才能回答的問題。",
+            "en": "Read this next: it shows how a research lesson gathers evidence of student thinking in a real classroom, helping you distinguish what a simulation can support from what only real trial teaching can answer."
+          },
+          "url": "https://doi.org/10.1177/0022487112446633"
         }
       ]
     }

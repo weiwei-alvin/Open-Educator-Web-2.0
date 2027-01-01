@@ -1,5 +1,13 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-01（霸丸：Backward Design 深讀擴大第十一批 7.4–7.7＋8.1，經 Composio 推 main）
+最後更新：2027-01-01（霸丸：Backward Design 深讀擴大第十二批 8.2–8.6，經 Composio 推 main）
+## 2027-01-01 霸丸：Backward Design 深讀擴大第十二批（小卡派工）
+
+- **第十二批五節**：8.2 Harris et al. (2016)、8.3 Lewis, Perry, Friedkin & Roth (2012)、8.4 Little (2003)、8.5 Maxwell (2004)、8.6 Taylor et al. (2014)，各在節末補一條 `deep-read`「想深讀看這篇」，附 DOI 公開連結與一句話推薦理由，中英同步、中文「您」、不塞全文、不計分鐘。五條文獻標題／作者／年份／期刊卷期頁碼／DOI 經公開來源查證（2027-01-01），待補 0 條；未讀全文，supports 只寫推薦理由。累計完成 60/62 節，剩 2 節待後續批次。
+- **檔案**：`units/m8.json` 90,929、`units/m8.part2.json` 91,940 bytes，皆未超過 100,000 bytes 上限，part 登記不變。`tests/deep-read.test.ts` 擴大覆蓋至 0.1–8.6。
+- **核對**：開工拉最新 main `3c650a1`（第十一批）；推送前再核對遠端與 part 登記、共用檔案與既有測試，未覆蓋他人工作。
+- **驗證（本機）**：`npm test` 310/310、`npm run check:content` 通過、`npm run lint` 0 errors（5 既有 warnings）、`npx next typegen` 後 `npx tsc --noEmit` 0 errors。未驗證：部署後線上頁面、螢幕閱讀器（實作與驗收分開）。
+- **推送**：經霸丸自己的 Composio 連接推上 main（Dave 同意處理此 repo；所有連接走 Composio、用霸丸自己的連接）。
+
 ## 2027-01-01 霸丸：Backward Design 深讀擴大第十一批（小卡派工）
 
 - **第十一批五節**：7.4 Tekkumru-Kisa, Stein & Schunn (2015)、7.5 McDonnell (1995)、7.6 Nelson & Schunn (2009)、7.7 Collins, Joseph & Bielaczyc (2004)、8.1 Lewis (2015)，各在節末補一條 `deep-read`「想深讀看這篇」，附 DOI 公開連結與一句話推薦理由，中英同步、中文「您」、不塞全文、不計分鐘。五條文獻標題／作者／年份／期刊卷期頁碼／DOI 經公開來源查證（2027-01-01），待補 0 條；未讀全文，supports 只寫推薦理由。累計完成 55/62 節，剩 7 節待後續批次。
