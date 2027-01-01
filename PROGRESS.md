@@ -1,5 +1,12 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-01（球球：示範呼叫端部署準備，經 Composio 推 main）
+最後更新：2027-01-01（球球：示範呼叫端部署嘗試受阻，經 Composio 推 main）
+## 2027-01-01 球球：示範呼叫端部署嘗試受阻（小卡派工，小艾老師核准部署）
+
+- **核准**：小卡轉達小艾老師核准部署示範呼叫端，球球照 `docs/demo-caller-deploy-prep.md` §4 執行。
+- **建置（本機）**：以正式三值實跑 `npm run build:agent` 成功，產物 `dist/demo-caller/` config／manifest 無 localhost 設定值。
+- **卡點**：Composio Cloudflare 連線顯示 ACTIVE，但 API 回 400 認證格式錯誤（`Invalid format for X-Auth-Key header`，與先前部署複查同一問題），無法列帳號／建 Pages 專案／部署；本機亦無 Cloudflare／wrangler 憑證。未繞道、未填假值，**示範呼叫端尚未部署**，預定網址 https://oew-demo-caller.pages.dev 未上線證據。
+- **未做**：judge-walk 三缺項（同意卡截圖／同意前零請求／邀請走完摘要）待部署後蒐集，清單保持未勾；主站「not publicly deployed yet」文案維持原樣。
+- **下一步**：修復 Composio Cloudflare 連線認證（或由有 Cloudflare 憑證的機器以 wrangler 部署），再照準備文件 §4.4–§5 驗證與蒐集證據。
 ## 2027-01-01 球球：示範呼叫端部署準備（小卡派工，只準備不部署）
 
 - **準備文件**：新增 `docs/demo-caller-deploy-prep.md`——設定核對（wrangler、建置環境變數、CORS headers、Worker ALLOWED_ORIGINS 已含 oew-demo-caller.pages.dev、免金鑰）、同意卡流程、核准後部署步驟、judge-walk 三缺項（同意卡截圖／同意前零請求／邀請走完摘要）部署後蒐集方法。未部署、未填假 id／金鑰、證據未預先勾選。
