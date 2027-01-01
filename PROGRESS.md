@@ -1,5 +1,12 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
 
+最後更新：2027-01-01（小卡：Supabase 環境變數上 Pages＋env inline 修復，分支 `fix-supabase-env-inline`，本機 commit 未推送）
+## 2027-01-01 小卡：Supabase 設定上 Cloudflare Pages＋修瀏覽器讀不到 env
+
+- **做了什麼**：Pages 專案 `open-educator-web-2-0` production＋preview 環境變數加 `NEXT_PUBLIC_SUPABASE_URL`（專案 `mrfgpumumfdaqhfveyql`）與 `NEXT_PUBLIC_SUPABASE_ANON_KEY`（publishable key，公開設計），觸發 main 重部署成功（deployment `1c438718`，deploy stage success）。Supabase Auth health 200；匿名讀 `sync_records` 回 401 permission denied（RLS／grant 擋住，符合預期）。
+- **發現的真 bug**：帳號頁伺服器預渲染顯示登入表單，但瀏覽器 JS chunk 裡沒有 Supabase URL／key——`supabaseConfig()` 預設參數傳整個 `process.env`，Next.js 只把直接以完整字面名稱引用的 `NEXT_PUBLIC_*` inline 進瀏覽器，間接讀取在瀏覽器拿到空 env，hydration 後會翻回「同步功能尚未開放」。修復：預設參數逐一直接引用兩個變數（`lib/sync/client.ts`）。
+- **驗證（本機）**：`npm test` 272/272；帶兩個環境變數跑 `build:cloudflare` 成功，產出 chunk 同時含 Supabase URL 與 publishable key，`out/zh/account/index.html` 有「寄登入連結給我」。
+- **未完成／下一步**：修復在分支 `fix-supabase-env-inline` 本機 commit，推送待戴良維核准；推 main 後 Pages 自動部署，再驗線上帳號頁 hydration 後仍顯示登入表單、真登入＋同步實測。Google provider 是否已開未驗證。
 最後更新：2027-01-01（小卡：搬 Cloudflare Pages，分支 `cloudflare-migrate`）
 ## 2027-01-01 小卡：搬 Cloudflare Pages（使用者裁示，Vercel 保留備援不刪）
 

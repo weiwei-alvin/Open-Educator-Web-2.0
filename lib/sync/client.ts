@@ -10,8 +10,19 @@ import type { RemoteRecord } from "./engine.ts";
 
 export type SupabaseConfig = { url: string; anonKey: string };
 
-/** Null when the project is not set up yet; the site then stays local-only. */
-export function supabaseConfig(env: Record<string, string | undefined> = process.env): SupabaseConfig | null {
+/**
+ * Null when the project is not set up yet; the site then stays local-only.
+ * The default reads each NEXT_PUBLIC_* variable by its full literal name:
+ * Next.js only inlines those into browser code when referenced directly,
+ * so passing the whole process.env object would leave the browser with
+ * an empty env and sync would look unconfigured after hydration.
+ */
+export function supabaseConfig(
+  env: Record<string, string | undefined> = {
+    NEXT_PUBLIC_SUPABASE_URL: process.env.NEXT_PUBLIC_SUPABASE_URL,
+    NEXT_PUBLIC_SUPABASE_ANON_KEY: process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY,
+  },
+): SupabaseConfig | null {
   const url = env.NEXT_PUBLIC_SUPABASE_URL?.trim().replace(/\/$/, "");
   const anonKey = env.NEXT_PUBLIC_SUPABASE_ANON_KEY?.trim();
   if (!url || !anonKey || !/^https:\/\//.test(url)) return null;
