@@ -233,6 +233,65 @@
           "variant": "note"
         },
         {
+          "id": "m1-s13-versions",
+          "type": "version-task",
+          "title": {
+            "zh": "同一個單元，三種起點：切換看看差別在哪",
+            "en": "One unit, three starting points: switch and see where the difference lies"
+          },
+          "versions": [
+            {
+              "id": "timetable-first",
+              "label": {
+                "zh": "先排課表",
+                "en": "Timetable first"
+              },
+              "body": {
+                "zh": "第一堂生字、第二堂課文、第三堂文法、第四堂考試。活動先排好，目標欄最後補一句漂亮話。",
+                "en": "Lesson one vocabulary, lesson two text, lesson three grammar, lesson four the test. Activities are scheduled first, and a fine-sounding goal is added at the end."
+              },
+              "judgment": {
+                "zh": "順序沒有逆，只是多了裝飾：思考起點仍是教材與課時，終點在過程中慢慢浮現成教到哪算哪。",
+                "en": "The order is not reversed, only decorated: thinking still starts from textbook and timetable, and the destination emerges as however far teaching gets."
+              }
+            },
+            {
+              "id": "outcome-first",
+              "label": {
+                "zh": "先寫終點句",
+                "en": "Outcome sentence first"
+              },
+              "body": {
+                "zh": "先寫一句話：「單元結束時，學生能向訪客介紹自己的學校生活，並回答追問。」再決定訪談錄音與介紹稿算證據，最後往回排每一堂的句型練習與提示卡。",
+                "en": "First write one sentence: “By the end of the unit, students can introduce their school life to a visitor and answer follow-up questions.” Then decide that the interview recording and introduction draft count as evidence, and only then schedule sentence practice and prompt cards backwards."
+              },
+              "judgment": {
+                "zh": "這才是逆向：先定成果，設計才有裁判；再定證據，成果才不是口號；最後排活動，每一步都知道要往哪裡走。",
+                "en": "This is the reversal: outcome first gives design a judge, evidence next keeps the outcome from being a slogan, and activities last means every step knows where it is heading."
+              }
+            },
+            {
+              "id": "written-backwards",
+              "label": {
+                "zh": "把教案倒著寫",
+                "en": "Writing the plan backwards"
+              },
+              "body": {
+                "zh": "從考試寫回第一堂課，宣稱這就是逆向設計；內容仍是照課本頁次決定教什麼。",
+                "en": "Write from the test back to the first lesson and call it backward design, while what to teach is still decided by textbook page order."
+              },
+              "judgment": {
+                "zh": "誤解在把書寫順序當成思考順序。倒著寫一份從教材出發的教案，起點仍然是教材，只是字跡方向不同；教案最後怎麼排版都可以。",
+                "en": "The misunderstanding confuses writing order with thinking order. A textbook-first plan written backwards still starts from the textbook; only the direction of the writing differs. How the plan is finally laid out does not matter."
+              }
+            }
+          ],
+          "note": {
+            "zh": "設計順序是備課桌上的思考順序，教學順序是教室裡的時間順序：終點先定，上課第一天仍從診斷先備能力開始。",
+            "en": "Design order is the thinking order at the planning desk; teaching order is the time order in the classroom. The destination is set first, yet day one still begins by diagnosing prior knowledge."
+          }
+        },
+        {
           "id": "m1-method",
           "type": "method-card",
           "name": {

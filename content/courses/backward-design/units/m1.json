@@ -24,7 +24,7 @@
         "zh": "1.1 從教材出發的備課模式及其限制",
         "en": "1.1 Starting from the textbook, and its limits"
       },
-      "minutes": 15,
+      "minutes": 17,
       "blocks": [
         {
           "id": "m1-sunday",
@@ -423,6 +423,69 @@
           "variant": "note"
         },
         {
+          "id": "m1-s11-worksheet",
+          "type": "editable-worksheet",
+          "title": {
+            "zh": "週日晚上的備課單：把投入改寫成成果",
+            "en": "Sunday-night planning sheet: rewrite input as outcome"
+          },
+          "intro": {
+            "zh": "左邊是示範情境裡那份從第一頁備到最後一頁的備課單。請您逐格改寫：先寫學生最後要做到什麼，再回頭決定教材怎麼取捨。改寫會存在這台裝置。",
+            "en": "This is the planning sheet from the scenario, prepared page by page from first to last. Rewrite each field: first what students will finally do, then how the textbook will be selected. Your edits are saved on this device."
+          },
+          "fields": [
+            {
+              "id": "input",
+              "label": {
+                "zh": "教師做了什麼（投入）",
+                "en": "What the teacher did (input)"
+              },
+              "original": {
+                "zh": "生字、課文、文法、習作，一頁不漏地備完；講解與練習照頁次排好。",
+                "en": "Vocabulary, text, grammar and workbook, prepared page by page without missing one; explanation and practice follow the page order."
+              },
+              "hint": {
+                "zh": "先圈出這一格裡哪些是您花掉的時間與頁數，哪些已經是學生留下的東西。",
+                "en": "First mark which parts are time and pages you spent, and which are already something students keep."
+              }
+            },
+            {
+              "id": "outcome",
+              "label": {
+                "zh": "學生學會了什麼（成果）",
+                "en": "What students learned (outcome)"
+              },
+              "original": {
+                "zh": "尚未明確描述：被問「這一課上完，學生能做到什麼以前做不到的事」，停了五秒，答不出來。",
+                "en": "Not yet described: asked what students can do after this lesson that they could not do before, the teacher pauses for five seconds and cannot answer."
+              },
+              "hint": {
+                "zh": "用一句話寫終點表現：學生能做什麼、在什麼情境、不用什麼提示。",
+                "en": "Write the final performance in one sentence: what students can do, in what situation, without which prompts."
+              }
+            },
+            {
+              "id": "selection",
+              "label": {
+                "zh": "教材取捨的依據",
+                "en": "The basis for selecting textbook pages"
+              },
+              "original": {
+                "zh": "每一頁都是專家編的，跳過就是對不起學生，所以全部教完。",
+                "en": "Every page was written by experts, so skipping any page would let students down; teach them all."
+              },
+              "hint": {
+                "zh": "逐頁問：這一頁幫助學生朝最終表現前進嗎？是核心證據的先備嗎？兩者皆非，就可以略過或改為參考閱讀。",
+                "en": "Ask of each page: does it move students toward the final performance? Is it a prerequisite for the core evidence? If neither, it can be skipped or become reference reading."
+              }
+            }
+          ],
+          "note": {
+            "zh": "教材回到工具的位置，不是把教材丟掉：改變的是取捨的依據。",
+            "en": "The textbook returns to being a tool; it is not thrown away. What changes is the basis for selecting from it."
+          }
+        },
+        {
           "id": "s11-judge",
           "type": "reflection",
           "prompt": {
@@ -616,6 +679,69 @@
             "en": "Case B, the lively geography lesson: Teacher Wang wants students to understand how climate shapes human life, and designs climate bingo, flag matching, a map puzzle and a quiz race. Students are engaged and finish everything. Afterwards, asked why different regions developed different farming patterns, they cannot answer. Warning signs: activities decided before goals, students finish activities but cannot state their purpose, activities lack conceptual links, engagement stands in for effectiveness, and there is no integration or application at the end.\n\nConcept: the problem with activity-orientation is not the activities but the missing conceptual thread between them: bingo, matching, puzzle and quiz race each practise a little memory, and no step asks students to connect climate and life in an explanation. Good contrast: the same four activities, each accumulating one thread — match climate features, assemble farming patterns, finally explain the relationship — keeps the liveliness and grows understanding. Poor contrast: adding a fifth, more exciting game raises engagement while explanation stays at zero. Worked breakdown: take Teacher Wang's lesson apart — what is the goal (explaining how climate shapes life), what does each activity practise (recognition and memory), which step practises explaining (none); that missing step is the hole activity-orientation leaves."
           },
           "variant": "scene"
+        },
+        {
+          "id": "m1-s12-annotated",
+          "type": "annotated-answer",
+          "title": {
+            "zh": "兩堂課的作答卷：進度與熱鬧，量到的是什麼",
+            "en": "Two lessons on one answer sheet: what coverage and liveliness actually measure"
+          },
+          "intro": {
+            "zh": "先看兩位老師完成了什麼，再逐行展開批註；您也可以在每行下方寫下自己的批註。兩堂課一靜一動，問題卻是同一個。",
+            "en": "First see what the two teachers completed, then open the annotation line by line; you can also write your own note under each line. One lesson is quiet, one is lively, yet the problem is the same."
+          },
+          "lines": [
+            {
+              "id": "history-coverage",
+              "label": {
+                "zh": "案例甲：歷史課",
+                "en": "Case A: the history lesson"
+              },
+              "text": {
+                "zh": "距離段考只剩兩週，林老師還有三章沒教。他加快講課，把史料閱讀、討論與小組分析全部取消，改成重點整理與年代背誦，最後順利教完所有章節。",
+                "en": "With two weeks to the exam and three chapters untaught, Teacher Lin speeds up, cancels source reading, discussion and group analysis, switches to key-point summaries and memorising dates, and finishes every chapter."
+              },
+              "annotation": {
+                "zh": "完成了進度，犧牲的正是目標本身：先被取消的是練因果分析的活動，留下的是傳遞內容的活動。這是教材覆蓋陷阱。",
+                "en": "Coverage is completed, and what is sacrificed is the goal itself: the activities that practised causal analysis are cancelled first, leaving those that transmit content. This is the coverage trap."
+              }
+            },
+            {
+              "id": "history-result",
+              "label": {
+                "zh": "案例甲：學生表現",
+                "en": "Case A: student performance"
+              },
+              "text": {
+                "zh": "學生被要求分析不同事件的因果關係時，多數只能重述事件發生的時間。",
+                "en": "Asked to analyse causal relationships between events, most students can only retell when events happened."
+              },
+              "annotation": {
+                "zh": "年代知識是真的學到了，但它證明不了因果分析。進度打勾的安心是即時回報，學習成果的回報延後又安靜。",
+                "en": "Knowledge of dates was genuinely learned, but it cannot prove causal analysis. Ticking off coverage reassures immediately; evidence of learning arrives later and quietly."
+              }
+            },
+            {
+              "id": "geography-activity",
+              "label": {
+                "zh": "案例乙：地理課",
+                "en": "Case B: the geography lesson"
+              },
+              "text": {
+                "zh": "王老師設計了氣候賓果、國旗配對、地圖拼圖與知識搶答，學生非常投入，也完成所有活動。課程結束後請學生解釋為什麼不同地區發展出不同的農業型態，學生卻不知道如何回答。",
+                "en": "Teacher Wang designs climate bingo, flag matching, a map puzzle and a quiz game; students are highly engaged and complete every activity. Asked afterwards to explain why different regions developed different forms of agriculture, they do not know how to answer."
+              },
+              "annotation": {
+                "zh": "四個活動各練一點辨識與記憶，沒有一步要求學生把氣候與生活連起來解釋。缺的那一步，就是活動導向陷阱留下的洞。",
+                "en": "Each activity practises a little recognition and memory; no step asks students to connect climate and life in an explanation. That missing step is the hole the activity-oriented trap leaves."
+              }
+            }
+          ],
+          "note": {
+            "zh": "覆蓋與活動都是手段，不是罪。陷阱在於手段變成目的：每個活動問它讓學生朝哪個表現前進，每段教材問它是不是終點的先備。",
+            "en": "Coverage and activities are means, not sins. The trap is means becoming ends: ask of each activity which performance it moves students toward, and of each textbook section whether it is a prerequisite for the destination."
+          }
         },
         {
           "id": "m1-detective-1",

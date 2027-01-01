@@ -7,7 +7,7 @@
         "zh": "1.5 正向與逆向設計案例比較",
         "en": "1.5 Comparing forward and backward design"
       },
-      "minutes": 16,
+      "minutes": 17,
       "blocks": [
         {
           "id": "m1-forward-note",
@@ -513,6 +513,84 @@
           "variant": "scene"
         },
         {
+          "id": "m1-s15-worksheet",
+          "type": "editable-worksheet",
+          "title": {
+            "zh": "公民教案對齊單：逐格改到講同一件事",
+            "en": "Civics plan alignment sheet: rewrite each cell until they say the same thing"
+          },
+          "intro": {
+            "zh": "這份教案的四格各講各的。請您逐格改寫，讓目標、活動、評量與成功標準要學生做的動作一致；通常先改評量，再回頭改活動。改寫會存在這台裝置。",
+            "en": "The four cells of this plan each say something different. Rewrite them so the action students perform is the same across goal, activity, assessment and success criteria; usually fix the assessment first, then go back to the activity. Your edits are saved on this device."
+          },
+          "fields": [
+            {
+              "id": "goal",
+              "label": {
+                "zh": "學習目標",
+                "en": "Learning goal"
+              },
+              "original": {
+                "zh": "學生能分析公共政策對不同利害關係人的影響。",
+                "en": "Students can analyse how a public policy affects different stakeholders."
+              },
+              "hint": {
+                "zh": "先確認終點是否值得：這一格要學生做的動作是分析影響，後面三格都要對準它。",
+                "en": "First check the destination is worthwhile: the action here is analysing impact, and the next three cells must align with it."
+              }
+            },
+            {
+              "id": "activity",
+              "label": {
+                "zh": "教學活動",
+                "en": "Teaching activity"
+              },
+              "original": {
+                "zh": "閱讀課本、抄寫政策定義。",
+                "en": "Read the textbook and copy out policy definitions."
+              },
+              "hint": {
+                "zh": "活動練的是抄寫定義，不是分析。改成比較兩種政策對不同群體的影響，讓練習的動作和目標一致。",
+                "en": "The activity practises copying definitions, not analysis. Change it to comparing how two policies affect different groups, so the practised action matches the goal."
+              }
+            },
+            {
+              "id": "assessment",
+              "label": {
+                "zh": "評量方式",
+                "en": "Assessment"
+              },
+              "original": {
+                "zh": "默寫五個公共政策名詞。",
+                "en": "Write five public-policy terms from memory."
+              },
+              "hint": {
+                "zh": "默寫測的是記憶，證明不了分析。改成寫一段有依據的分析，指出利害關係與證據。",
+                "en": "Writing from memory tests recall and cannot prove analysis. Change it to a short evidence-based analysis naming the stakeholders and the evidence."
+              }
+            },
+            {
+              "id": "criteria",
+              "label": {
+                "zh": "成功標準",
+                "en": "Success criteria"
+              },
+              "original": {
+                "zh": "答對四題以上。",
+                "en": "At least four correct answers."
+              },
+              "hint": {
+                "zh": "數題數看不出分析品質。改看是否指出利害關係、是否引用證據、判斷是否有依據。",
+                "en": "Counting correct answers says nothing about the quality of analysis. Look instead at whether stakeholders are identified, evidence is cited, and the judgment is grounded."
+              }
+            }
+          ],
+          "note": {
+            "zh": "完整不等於對齊，跳過不等於偷懶：設計品質不在覆蓋量，在目標、證據、活動三者的對齊程度。",
+            "en": "Completeness is not alignment, and skipping is not laziness: design quality lies not in coverage but in how goal, evidence and activity align."
+          }
+        },
+        {
           "id": "s15-judge",
           "type": "reflection",
           "prompt": {
@@ -607,7 +685,7 @@
         "zh": "1.6 適用情境、限制與您的分析報告",
         "en": "1.6 Where it fits, its limits, and your analysis report"
       },
-      "minutes": 27,
+      "minutes": 25,
       "blocks": [
         {
           "id": "m1-contexts",

@@ -7,7 +7,7 @@
         "zh": "1.4 三階段架構",
         "en": "1.4 The three-stage framework"
       },
-      "minutes": 24,
+      "minutes": 23,
       "blocks": [
         {
           "id": "m1-three-stages",
@@ -282,6 +282,61 @@
                   }
                 }
               ]
+            }
+          ]
+        },
+        {
+          "id": "m1-s14-timeline",
+          "type": "timeline",
+          "title": {
+            "zh": "三階段地圖：每往前一站，回頭對準上一站",
+            "en": "The three-stage map: at each stop, look back and align with the previous one"
+          },
+          "items": [
+            {
+              "id": "stage-1",
+              "label": {
+                "zh": "第一階段",
+                "en": "Stage 1"
+              },
+              "title": {
+                "zh": "確認預期學習成果",
+                "en": "Identify desired results"
+              },
+              "body": {
+                "zh": "核心問題：學生最後應該學會什麼？以現在完成式為例，成果是分享經驗並選對時態，分清知識（句型結構）、理解（時態選擇的意義差異）與遷移（新訪談情境中自主選擇）。寫成果時就想到這要拿什麼證明，寫不出證據的成果當場改寫。",
+                "en": "Core question: what should students finally learn? With the present perfect, the outcome is sharing experiences while choosing the right tense, distinguishing knowledge (sentence structure), understanding (how tense choice changes meaning) and transfer (choosing independently in a new interview). While writing the outcome, ask what could prove it; rewrite at once any outcome no evidence could show."
+              }
+            },
+            {
+              "id": "stage-2",
+              "label": {
+                "zh": "第二階段",
+                "en": "Stage 2"
+              },
+              "title": {
+                "zh": "決定可接受的學習證據",
+                "en": "Determine acceptable evidence"
+              },
+              "body": {
+                "zh": "核心問題：如何知道學生已經學會？證據是目標與活動之間的翻譯器。選擇題看辨識、句型改寫看控制結構、訪談錄音看即時溝通與追問、人物介紹看完整語境中的運用、選擇理由說明看能否解釋時態選擇；每種證據照亮一個側面，也各有盲點。",
+                "en": "Core question: how will we know students have learned? Evidence translates between goals and activities. Multiple choice shows recognition, rewriting shows control of structure, an interview recording shows live communication and follow-up questions, a profile piece shows use in full context, and explaining a choice shows whether tense selection can be justified; each kind of evidence lights one facet and has its own blind spot."
+              }
+            },
+            {
+              "id": "stage-3",
+              "label": {
+                "zh": "第三階段",
+                "en": "Stage 3"
+              },
+              "title": {
+                "zh": "規劃學習經驗與教學",
+                "en": "Plan learning experiences and instruction"
+              },
+              "body": {
+                "zh": "核心問題：如何幫助學生達成目標？經驗由比較、示範、引導練習排到獨立訪談，提示逐步撤除。排活動時發現做不到，還要回頭修成果；三階段是邏輯順序，不是流水線。",
+                "en": "Core question: how do we help students reach the goal? Experiences run from comparison and modelling through guided practice to an independent interview, with prompts gradually withdrawn. If planning activities reveals the outcome cannot be reached, go back and revise it; the three stages are a logical order, not an assembly line."
+              }
             }
           ]
         },
