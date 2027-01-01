@@ -588,6 +588,20 @@
             "zh": "用一張對照表呈現，破口會自己浮出來。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "Use a mapping table; gaps will surface on their own. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s46-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Biggs, J. (1996). Enhancing teaching through constructive alignment. *Higher Education, 32*(3), 347–364.",
+          "supports": {
+            "zh": "想深讀看這篇：它提出建構性對齊，主張預期成果、教學活動與評量任務要指向同一個動作，幫您逐項檢查配對是否只對到主題、沒對到深度。",
+            "en": "Read this next: it introduces constructive alignment, arguing that intended outcomes, teaching activities, and assessment tasks must point to the same action, helping you check whether each pairing matches in depth, not just in topic."
+          },
+          "url": "https://doi.org/10.1007/BF00138871"
         }
       ]
     },
@@ -948,6 +962,20 @@
               ]
             }
           ]
+        },
+        {
+          "id": "s47-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Ismail, M. A.-A., Mat Pa, M. N., Mohammad, J. A. M., & Yusoff, M. S. B. (2020). Seven steps to construct an assessment blueprint: A practical guide. *Education in Medicine Journal, 12*(1), 71–80.",
+          "supports": {
+            "zh": "想深讀看這篇：它用七個步驟示範如何把成果、內容與評量形式排成藍圖，幫您檢查多元證據是否涵蓋每個成果、權重是否合理。",
+            "en": "Read this next: its seven steps show how to map outcomes, content, and assessment formats into a blueprint, helping you check that your multiple sources of evidence cover every outcome with sensible weights."
+          },
+          "url": "https://doi.org/10.21315/eimj2020.12.1.8"
         }
       ]
     }

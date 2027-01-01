@@ -477,6 +477,20 @@
             "zh": "先看成果有沒有真實讀者與用途。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "Start with whether the product has a real reader and use. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s51-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Frey, B. B., Schmitt, V. L., & Allen, J. P. (2012). Defining authentic classroom assessment. *Practical Assessment, Research, and Evaluation, 17*(2), Article 2.",
+          "supports": {
+            "zh": "想深讀看這篇：它拆解「真實」的九個面向，指出情境逼真只是其中之一，幫您判斷一項任務是真實運用，還是只有故事包裝。",
+            "en": "Read this next: it unpacks nine dimensions of authenticity and shows realistic context is only one of them, helping you judge whether a task is genuine use or just story packaging."
+          },
+          "url": "https://doi.org/10.7275/sxbs-0829"
         }
       ]
     },
@@ -825,6 +839,20 @@
             "zh": "先寫產出與標準，再補情境。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "Write output and criteria before context. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s52-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Williamson, D. M., Bauer, M., Steinberg, L. S., Mislevy, R. J., Behrens, J. T., & DeMark, S. F. (2004). Design rationale for a complex performance assessment. *International Journal of Testing, 4*(4), 303–332.",
+          "supports": {
+            "zh": "想深讀看這篇：它以證據中心設計拆解複雜表現評量，說明任務如何引出可詮釋的證據，幫您檢查表現任務的每個構成是否指向成果。",
+            "en": "Read this next: it uses evidence-centered design to dissect a complex performance assessment, showing how tasks elicit interpretable evidence and helping you check that every component of your performance task points to the outcome."
+          },
+          "url": "https://doi.org/10.1207/s15327574ijt0404_2"
         }
       ]
     },
@@ -1189,6 +1217,20 @@
             "zh": "先填目標與標準，再填情境，避免偏離成果。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
             "en": "Fill goal and standards before situation to avoid drifting from outcomes. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
           }
+        },
+        {
+          "id": "s53-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Wiggins, G., & McTighe, J. (2005). *Understanding by design* (expanded 2nd ed.). ASCD.",
+          "supports": {
+            "zh": "想深讀看這篇：GRASPS 六要素出自這本書的表現任務設計，幫您逐欄檢查目的、角色、受眾、情境、產出與規準是否彼此咬合。",
+            "en": "Read this next: the GRASPS frame comes from this book's performance-task design, helping you check column by column whether goal, role, audience, situation, product, and standards interlock."
+          },
+          "url": "https://eric.ed.gov/?id=ED509029"
         }
       ]
     }
