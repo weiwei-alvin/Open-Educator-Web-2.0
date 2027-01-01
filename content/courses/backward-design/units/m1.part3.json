@@ -1757,6 +1757,20 @@
               ]
             }
           ]
+        },
+        {
+          "id": "s16-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Yurtseven, N., & Altun, S. (2017). Understanding by design (UbD) in EFL teaching: Teachers' professional development and students' achievement. *Educational Sciences: Theory & Practice, 17*(2), 437–461.",
+          "supports": {
+            "zh": "想深讀看這篇：它以行動研究記錄 10 位教師在真實課堂實施 UbD 的過程與成效，幫您判斷這套方法在您的情境裡需要哪些條件、又有哪些限制要先處理。",
+            "en": "Read this next: an action-research account of ten teachers implementing UbD in real classrooms, helping you judge what conditions the approach needs in your setting and which limits to handle first."
+          },
+          "url": "https://doi.org/10.12738/estp.2017.2.0226"
         }
       ]
     }

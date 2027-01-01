@@ -337,6 +337,20 @@
             "en": "Circle both the verb and the knowledge object; do not judge by the verb alone. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on.",
             "zh": "定位時同時圈出動詞與知識對象，不要只看動詞。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。"
           }
+        },
+        {
+          "id": "s24-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Mayer, R. E. (2002). Rote versus meaningful learning. *Theory Into Practice, 41*(4), 226–232.",
+          "supports": {
+            "zh": "想深讀看這篇：修訂版分類作者之一說明兩向度如何區分背誦保留與有意義學習，幫您判斷目標落在表格哪一格、證據該長什麼樣子。",
+            "en": "Read this next: one of the revision's authors explains how the two dimensions separate rote retention from meaningful learning — helping you place an objective in the table and picture what its evidence should look like."
+          },
+          "url": "https://doi.org/10.1207/s15430421tip4104_4"
         }
       ]
     },

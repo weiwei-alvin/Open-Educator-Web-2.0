@@ -502,6 +502,20 @@
             "en": "Begin each rewrite with 'Students can' followed by an observable verb. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on.",
             "zh": "改寫時以「學生能」開頭，並接上可觀察的動詞。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。"
           }
+        },
+        {
+          "id": "s21-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Harden, R. M., Crosby, J. R., & Davis, M. H. (1999). AMEE Guide No. 14: Outcome-based education: Part 1—An introduction to outcome-based education. *Medical Teacher, 21*(1), 7–14.",
+          "supports": {
+            "zh": "想深讀看這篇：它系統說明以學習成果而非教學內容或目的來驅動課程決定的理由，幫您把目標欄從「教什麼」改寫成「學生最後能做到什麼」。",
+            "en": "Read this next: it sets out why learning outcomes, rather than content coverage or teaching purposes, should drive curriculum decisions — helping you rewrite your goal box from what you will teach to what students will finally be able to do."
+          },
+          "url": "https://doi.org/10.1080/01421599979969"
         }
       ]
     },
@@ -939,6 +953,20 @@
             "en": "Open the official document and the actual textbook pages before paraphrasing. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on.",
             "zh": "先開正式文件與教材實體頁面，再開始轉述。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。"
           }
+        },
+        {
+          "id": "s22-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Porter, A. C. (2002). Measuring the content of instruction: Uses in research and practice. *Educational Researcher, 31*(7), 3–14.",
+          "supports": {
+            "zh": "想深讀看這篇：它提出用主題與認知要求兩向度描述課綱、教材與教學內容的方法，幫您有系統地提取依據、標示出處，並檢查三者是否對齊。",
+            "en": "Read this next: it offers a two-dimensional language of topic and cognitive demand for describing standards, textbooks and instruction — a systematic way to extract your sources, cite them, and check that all three align."
+          },
+          "url": "https://doi.org/10.3102/0013189X031007003"
         }
       ]
     }

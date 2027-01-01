@@ -538,6 +538,20 @@
             "en": "If one type is empty, check whether the unit stops at recall. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on.",
             "zh": "若某一類完全空白，請檢查單元是否只停留在記憶層次。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。"
           }
+        },
+        {
+          "id": "s23-deep-read",
+          "type": "deep-read",
+          "title": {
+            "zh": "想深讀看這篇",
+            "en": "Further reading"
+          },
+          "citation": "Salomon, G., & Perkins, D. N. (1989). Rocky roads to transfer: Rethinking mechanisms of a neglected phenomenon. *Educational Psychologist, 24*(2), 113–142.",
+          "supports": {
+            "zh": "想深讀看這篇：它區分低路與高路兩種遷移機制，說明知識與技能不會自動變成理解與遷移，幫您為每一層成果安排對應的練習條件。",
+            "en": "Read this next: it distinguishes low-road and high-road transfer and shows why knowledge and skills do not automatically become understanding and transfer — helping you match practice conditions to each layer of outcome."
+          },
+          "url": "https://doi.org/10.1207/s15326985ep2402_1"
         }
       ]
     }

@@ -1,5 +1,13 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-01（霸丸：Backward Design 深讀擴大第二批 1.1–1.5，經 Composio 推 main）
+最後更新：2027-01-01（霸丸：Backward Design 深讀擴大第三批 1.6＋2.1–2.4，經 Composio 推 main）
+## 2027-01-01 霸丸：Backward Design 深讀擴大第三批（小卡派工）
+
+- **第三批五節**：1.6 Yurtseven & Altun (2017)、2.1 Harden, Crosby & Davis (1999)、2.2 Porter (2002)、2.3 Salomon & Perkins (1989)、2.4 Mayer (2002)，各在節末補一條 `deep-read`「想深讀看這篇」，附 DOI 公開連結與一句話推薦理由，中英同步、中文「您」、不塞全文、不計分鐘。五條文獻標題／作者／年份／期刊卷期頁碼／DOI 經公開來源查證（2027-01-01），待補 0 條；未讀全文，supports 只寫推薦理由。累計完成 15/62 節，剩 47 節待後續批次。
+- **檔案**：`units/m1.part3.json`（82,597 bytes）、`units/m2.json`（70,045 bytes）、`units/m2.part2.json`（78,799 bytes）、`units/m2.part3.json`（33,943 bytes），皆未超過 100,000 bytes；`tests/deep-read.test.ts` 擴大覆蓋至 0.1–2.4。part 登記不變，course.json 與 catalog.ts 未動。
+- **核對**：開工拉最新 main `6792887`（第二批）；推送前再核對遠端與 part 登記、既有測試，未覆蓋芋圓／球球工作。
+- **驗證（本機）**：`npm test` 310/310、`npm run check:content` 通過、`npm run lint` 0 errors（5 既有 warnings）、`npx next typegen` 後 `npx tsc --noEmit` 0 errors。未驗證：部署後線上頁面、螢幕閱讀器（實作與驗收分開）。
+- **推送**：經霸丸自己的 Composio 連接推上 main（Dave 同意處理此 repo；所有連接走 Composio、用霸丸自己的連接）。
+
 ## 2027-01-01 霸丸：Backward Design 深讀擴大第二批（小卡派工）
 
 - **第二批五節**：1.1 Remillard (2005)、1.2 Kirschner, Sweller & Clark (2006)、1.3 Wiggins & McTighe (2005) 專書、1.4 McTighe (2019)、1.5 Childre, Sands & Pope (2009)，各在節末補一條 `deep-read`「想深讀看這篇」，附 DOI／公開連結與一句話推薦理由，中英同步、中文「您」、不塞全文、不計分鐘。五條文獻標題／作者／年份／期刊卷期頁碼／DOI 經公開來源查證（2027-01-01），待補 0 條；未讀全文，supports 只寫推薦理由。累計完成 10/62 節，剩 52 節待後續批次。
