@@ -32,7 +32,8 @@
           "body": {
             "zh": "本節目標：您能區分學習活動、學習表現與可推論理解的證據，並說明證據必須對應預期成果。\n\n本模組貫穿案例的數字（選擇題 24/28、自由寫作 9/28 位嘗試使用超過一次、嘗試使用的 32% 用對）為示範彙總資料，不是真實班級紀錄。\n\n本節約25分鐘（規劃值）：教學與拆解示範約占四成，引導練習與個人實作約占六成。",
             "en": "Section goal: You can distinguish learning activities, performances, and evidence that supports an inference about understanding, and explain why evidence must align with intended outcomes.\n\nThe figures in this module's running case (24/28 on multiple choice, 9 of 28 trying the form more than once in free writing, 32% of attempts correct) are illustrative aggregate data, not records of a real class.\n\nAbout 25 minutes (planned value): instruction and worked demonstration take about forty percent; guided practice and individual work take about sixty percent."
-          }
+          },
+          "variant": "goal"
         },
         {
           "id": "m4-s41-case",
@@ -40,19 +41,28 @@
           "body": {
             "zh": "先走進這間教室：活動很熱鬧，證據卻不在手上\n\n訪談活動那天教室很熱鬧，每組都交出一份流暢的訪談稿，老師在紀錄表上寫下「全班已能運用現在完成式」。隔天有同事問：「您怎麼知道每個人都會？」老師翻開稿子，發現稿子是小組共同寫的，誰寫了哪一句、誰只是跟著念，完全分不出來；更沒有任何錄音能證明學生在意外回答後追問得出來。活動完成了，表現看起來也不錯，但能支持判斷的線索，其實不在手上。這一節要分清學習活動、學習表現與證據，並練習把主張縮到證據支持的範圍。",
             "en": "Step into this classroom: the activity was lively, but the evidence is not in hand\n\nOn interview day the classroom is lively and every group hands in a fluent script; the teacher writes “the whole class can now use the present perfect” in the record book. The next day a colleague asks, “How do you know everyone can?” Opening the scripts, the teacher finds they were written jointly — who wrote which line and who merely read along cannot be told apart — and no recording shows anyone following up after an unexpected answer. The activity happened and the performance looked fine, but the clues that could support the judgment are not actually in hand. This section distinguishes activities, performances, and evidence, and practices shrinking a claim to what the evidence supports."
-          }
+          },
+          "variant": "scene"
         },
         {
+          "id": "m4-pkg-4-1-task",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "4.1 學習證據的概念",
+            "en": "4.1 What Counts as Evidence of Learning"
+          },
           "body": {
             "zh": "4.1 學習證據的概念\n\n概念講解（學習證據 Evidence of Learning）：證據是能支持某個判斷的可觀察線索。談證據時永遠要連同主張一起談：一份作品本身不是證據，它是「對於某個主張」的證據。推論鏈有四環——預期成果 → 可觀察表現 → 作品中的線索 → 您下的判斷。任何一環斷掉，判斷就站不住。\n三個常被混淆的東西要分清：學習活動是學生做了什麼（上課、練習、討論），學習表現是學生產出了什麼（答案、對話、作品），證據是表現中能支持理解推論的那部分。活動完成不等於表現達標，表現漂亮也不等於能推論到個人理解。\n寫證據判準可用句型：「若學生能在……條件下做到……，我有理由相信他理解了……；若只看到……，還不能推論……。」後半句同樣重要，它劃出主張的邊界，防止把證據說得比實際大。\n下判斷前還要想替代解釋：這個表現有沒有可能來自背誦、模仿、搭檔代勞或題目提示？替代解釋越說得通，主張就要越保守，或補一份能排除它的證據。",
             "en": "4.1 The Concept of Evidence of Learning\n\nConcept (Evidence of Learning): evidence is an observable clue that can support a judgment. Evidence must always be discussed together with a claim: a piece of work is not evidence by itself; it is evidence for a particular claim. The inference chain has four links — intended outcome, observable performance, clues in the work, and the judgment you make. If any link breaks, the judgment cannot stand.\nThree often-confused things must be kept apart: a learning activity is what students did (attending, practicing, discussing), a performance is what students produced (answers, dialogue, work), and evidence is the part of the performance that supports an inference about understanding. Completing an activity does not mean the performance met the standard, and a polished performance does not automatically support an inference about an individual's understanding.\nAn evidence criterion can be written as: \"If a student can do … under … conditions, I have reason to believe they understand …; if I only see …, I cannot yet infer …\" The second half matters just as much: it draws the boundary of the claim and prevents the evidence from being overstated.\nBefore judging, also consider alternative explanations: could this performance come from memorization, imitation, a partner's work, or prompting in the task? The more plausible the alternative, the more conservative the claim must be, or the more you need evidence that rules it out."
-          },
-          "id": "m4-pkg-4-1-task",
-          "type": "text"
+          }
         },
         {
           "id": "m4-s41-core",
-          "type": "text",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "4.1 學習證據的概念",
+            "en": "4.1 What Counts as Evidence of Learning"
+          },
           "body": {
             "zh": "好壞對照：弱的主張是「學生上課很投入，所以學會了」「作業全交齊，所以理解了」——投入與繳交是活動紀錄，不是理解線索。較好的主張把範圍說準：「選擇題幾乎全對，支持學生能在選項中辨識時態線索；至於能否在對話中自行選用，需要另外的證據。」\n常見錯誤：用參與、完成度、喜好代替理解；用小組成品推論每位成員；主張寫得比證據大。修正方法相同：把主張縮到證據真正支持的範圍，再決定缺口要不要補測。",
             "en": "Strong vs. weak: weak claims include \"the students were engaged, so they learned it\" and \"all homework was submitted, so they understand\" — engagement and submission are activity records, not clues of understanding. A stronger claim states its scope precisely: \"Nearly all multiple-choice answers correct supports the claim that the student can recognize tense clues among options; whether they can choose independently in conversation needs separate evidence.\"\nCommon mistakes: substituting participation, completion, or liking for understanding; inferring every member's ability from a group product; and writing claims larger than the evidence. The fix is the same: shrink the claim to what the evidence truly supports, then decide whether the gap needs a supplementary check."
@@ -207,12 +217,42 @@
           ]
         },
         {
-          "body": {
-            "en": "Demonstration\n\nAnswering almost all the multiple-choice questions correctly can support the claim that the student can recognize sentence patterns among this set of options. Without a recording or a conversation, there is no way to judge whether the student can ask a follow-up question after an unexpected answer.\n\nUnpacking the demonstration: this demonstration does three things. First, it shrinks the claim to what the evidence supports — \"recognize among this set of options,\" not \"can use the present perfect.\" Second, it states plainly what cannot be inferred — follow-up after an unexpected answer, because that situation never appears in the work. Third, the gap points to the smallest supplementary check: a short conversation or recording, not a whole new test. Note that a perfect multiple-choice score is not worthless; it is good evidence for the recognition claim. The only problem is overstating the claim. In the judgment below, write the claim first, then find the clues, then consider alternative explanations.\n\nThinking with an expert: revising that record-book sentence until it stands\n\nThe original version is the record-book line, “the whole class can now use the present perfect.” The clue that raises doubt is the colleague’s question — “How do you know everyone can?” — which the teacher cannot answer, because the scripts do not separate individuals and contain no unexpected answers. The revision takes three steps: shrink the claim to “students can recognize the pattern among options”; state plainly what cannot be inferred — independent questioning and on-the-spot follow-ups; then add the smallest new evidence — one recorded follow-up per student, without redoing the whole activity. In the improved version, every claim stands next to a visible clue. The overdone version, finding evidence insufficient, declares that nothing can be judged and throws away the recognition value of the multiple-choice set as well. When evidence is thin, shrink the claim; do not abandon judgment.",
-            "zh": "示範\n\n選擇題幾乎全對，能支持學生在這組選項中辨識句型。沒有錄音或對話，無從判斷學生能否在意外回答後追問。\n\n示範拆解：這段示範做了三件事。第一，把主張縮到證據支持的範圍——「在這組選項中辨識」，而不是「會用現在完成式」。第二，明說不能推論的部分——意外回答後的追問，因為作品裡根本沒有那個情境。第三，缺口指向最小補測：一小段對話或錄音即可，不必重考整份測驗。請注意，選擇題全對不是沒價值，它對辨識的主張是好證據；問題只出在把主張說過頭。下面的判斷，請您也先寫主張、再找線索、最後想替代解釋。\n\n專家帶著想：把紀錄表上那句話改到站得住\n\n問題原版是紀錄表上的「全班已能運用現在完成式」。起疑的線索，是同事那句「您怎麼知道每個人都會」——老師答不出來，因為稿子分不出個人，也沒有意外回答的情境。逐步改分三步：先把主張縮小，寫成「學生能在選項中辨識句型」；再明說不能推論的部分——獨立提問與臨場追問；最後補最小的取證——每人一段即時追問錄音，不必重做整個活動。改完的好版本，每句主張旁邊都站著一份看得見的線索。改過頭的反例，是因為證據不足就宣布「什麼都不能判斷」，把選擇題的辨識價值也一併丟掉。證據不足時要縮小主張，不是放棄判斷。"
-          },
           "id": "m4-pkg-4-1-demo",
-          "type": "text"
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範",
+            "en": "Demonstration"
+          },
+          "items": [
+            {
+              "id": "m4-pkg-4-1-demo-step-1",
+              "body": {
+                "zh": "選擇題幾乎全對，能支持學生在這組選項中辨識句型。沒有錄音或對話，無從判斷學生能否在意外回答後追問。",
+                "en": "Answering almost all the multiple-choice questions correctly can support the claim that the student can recognize sentence patterns among this set of options. Without a recording or a conversation, there is no way to judge whether the student can ask a follow-up question after an unexpected answer."
+              }
+            },
+            {
+              "id": "m4-pkg-4-1-demo-step-2",
+              "body": {
+                "zh": "示範拆解：這段示範做了三件事。第一，把主張縮到證據支持的範圍——「在這組選項中辨識」，而不是「會用現在完成式」。第二，明說不能推論的部分——意外回答後的追問，因為作品裡根本沒有那個情境。第三，缺口指向最小補測：一小段對話或錄音即可，不必重考整份測驗。請注意，選擇題全對不是沒價值，它對辨識的主張是好證據；問題只出在把主張說過頭。下面的判斷，請您也先寫主張、再找線索、最後想替代解釋。",
+                "en": "Unpacking the demonstration: this demonstration does three things. First, it shrinks the claim to what the evidence supports — \"recognize among this set of options,\" not \"can use the present perfect.\" Second, it states plainly what cannot be inferred — follow-up after an unexpected answer, because that situation never appears in the work. Third, the gap points to the smallest supplementary check: a short conversation or recording, not a whole new test. Note that a perfect multiple-choice score is not worthless; it is good evidence for the recognition claim. The only problem is overstating the claim. In the judgment below, write the claim first, then find the clues, then consider alternative explanations."
+              }
+            },
+            {
+              "id": "m4-pkg-4-1-demo-step-3",
+              "body": {
+                "zh": "專家帶著想：把紀錄表上那句話改到站得住",
+                "en": "Thinking with an expert: revising that record-book sentence until it stands"
+              }
+            },
+            {
+              "id": "m4-pkg-4-1-demo-step-4",
+              "body": {
+                "zh": "問題原版是紀錄表上的「全班已能運用現在完成式」。起疑的線索，是同事那句「您怎麼知道每個人都會」——老師答不出來，因為稿子分不出個人，也沒有意外回答的情境。逐步改分三步：先把主張縮小，寫成「學生能在選項中辨識句型」；再明說不能推論的部分——獨立提問與臨場追問；最後補最小的取證——每人一段即時追問錄音，不必重做整個活動。改完的好版本，每句主張旁邊都站著一份看得見的線索。改過頭的反例，是因為證據不足就宣布「什麼都不能判斷」，把選擇題的辨識價值也一併丟掉。證據不足時要縮小主張，不是放棄判斷。",
+                "en": "The original version is the record-book line, “the whole class can now use the present perfect.” The clue that raises doubt is the colleague’s question — “How do you know everyone can?” — which the teacher cannot answer, because the scripts do not separate individuals and contain no unexpected answers. The revision takes three steps: shrink the claim to “students can recognize the pattern among options”; state plainly what cannot be inferred — independent questioning and on-the-spot follow-ups; then add the smallest new evidence — one recorded follow-up per student, without redoing the whole activity. In the improved version, every claim stands next to a visible clue. The overdone version, finding evidence insufficient, declares that nothing can be judged and throws away the recognition value of the multiple-choice set as well. When evidence is thin, shrink the claim; do not abandon judgment."
+              }
+            }
+          ]
         },
         {
           "id": "m4-s41-compare",
@@ -294,7 +334,8 @@
             "zh": "參考解析（先完成上方判斷再讀）\n\n無法分辨代筆、分工及個人能力。讓每人對不同回答補一個即時追問，留下個別證據。"
           },
           "id": "m4-pkg-4-1-answer",
-          "type": "text"
+          "type": "text",
+          "variant": "note"
         },
         {
           "id": "m4-check-4-1",
@@ -391,7 +432,8 @@
           "body": {
             "zh": "本節目標：您能依評量時機與用途區分診斷、形成與總結評量，並為每種用途選對工具。\n\n本節約25分鐘（規劃值）：教學與拆解示範約占四成，引導練習與個人實作約占六成。",
             "en": "Section goal: You can distinguish diagnostic, formative, and summative assessment by timing and purpose, and choose suitable tools for each.\n\nAbout 25 minutes (planned value): instruction and worked demonstration take about forty percent; guided practice and individual work take about sixty percent."
-          }
+          },
+          "variant": "goal"
         },
         {
           "id": "m4-s42-case",
@@ -399,31 +441,70 @@
           "body": {
             "zh": "先走進這間教室：出口票收了，卻沒有改變任何事\n\n下課前五分鐘，老師發下出口票，請學生寫一句自己的經驗。收回來快速掃過，大多數句子都對，老師安心地照原計畫往下教。兩週後自由寫作，錯誤成串出現，老師才回頭翻出口票：原來當時有三分之一的學生寫的是背過的課本句，根本沒有自己造句。出口票本來可以在隔天改變教學——決定要不要重教、要不要撤除句框——但因為沒有先想好「結果要影響哪個決定」，它只變成一張收過的紙。這一節依時機與用途區分診斷、形成與總結評量。",
             "en": "Step into this classroom: exit tickets were collected, yet nothing changed\n\nFive minutes before the bell, the teacher hands out exit tickets asking for one sentence about students’ own experience. A quick scan shows most sentences correct, so teaching proceeds as planned. Two weeks later errors appear in strings in free writing, and the teacher digs out the tickets: a third of the students had written memorized textbook sentences, not sentences of their own. The exit ticket could have changed the next day’s teaching — whether to reteach, whether to withdraw sentence frames — but because nobody decided in advance which decision the result would affect, it became merely a collected piece of paper. This section distinguishes diagnostic, formative, and summative assessment by timing and purpose."
-          }
+          },
+          "variant": "scene"
         },
         {
+          "id": "m4-pkg-4-2-task",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "4.2 診斷、形成與總結評量",
+            "en": "4.2 Diagnostic, Formative, and Summative Assessment"
+          },
           "body": {
             "zh": "4.2 診斷性、形成性與總結性評量\n\n概念講解：診斷（Diagnostic）、形成（Formative）與總結（Summative）的分別不在工具、不在名稱，而在證據用來做什麼決定。\n- 診斷評量：在教學開始前或單元初期，找學生的起點與先備缺口。它影響的決定是：從哪裡開始教、如何分組、要先補什麼。診斷考到尚未教的內容時，結果應解讀為先備狀態，而不是學生失敗。\n- 形成評量：在學習過程中取證，目的是改變下一步。它的關鍵不在「小考」這個形式，而在結果是否真的引發行動——重教、撤除提示、分組補救、調整速度。只發還分數、沒有後續行動，就沒有運用形成性回饋。\n- 總結評量：在階段結束時判斷達標情形，影響的決定是記錄成果、進入下一階段或認證。它需要較完整的證據，因為判斷的後果較大。\n同一份資料可以同時服務多種用途，分類時請寫出「誰根據結果做了什麼決定」，而不是只貼標籤。",
             "en": "4.2 Diagnostic, Formative, and Summative Assessment\n\nConcept: diagnostic, formative, and summative assessment differ not in tool or name, but in what decision the evidence is used to make.\n- Diagnostic assessment: before teaching or early in a unit, it finds students' starting points and prerequisite gaps. The decisions it affects are where to begin, how to group, and what to fill in first. When a diagnostic covers content not yet taught, results should be read as prerequisite status, not student failure.\n- Formative assessment: evidence gathered during learning in order to change the next step. Its key is not the quiz format but whether the result actually triggers action — reteaching, withdrawing prompts, remedial grouping, adjusting pace. Returning scores with no follow-up action is not using formative feedback.\n- Summative assessment: at the end of a stage, it judges whether targets were met. The decisions it affects are recording outcomes, moving to the next stage, or certification. It needs more complete evidence because the consequences of the judgment are larger.\nThe same data can serve several purposes at once; when classifying, write down who made what decision based on the result, rather than merely attaching a label."
-          },
-          "id": "m4-pkg-4-2-task",
-          "type": "text"
+          }
         },
         {
           "id": "m4-s42-core",
-          "type": "text",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "4.2 診斷、形成與總結評量",
+            "en": "4.2 Diagnostic, Formative, and Summative Assessment"
+          },
           "body": {
             "zh": "好壞對照：弱的安排是每週小考、發還分數、照原進度上課——形式上是形成評量，功能上什麼都沒改變。較好的安排是出口票只問兩題，隔天依錯誤類型分組重教或撤除句框，證據直接改變了教學。\n常見錯誤：依名稱分類（小考就叫形成、期末考就叫總結）、形成評量只給分數不給可行動的回饋、診斷結果拿來打分數懲罰起點低的學生。判斷分類時，請回到用途：這個結果改變了什麼決定？",
             "en": "Strong vs. weak: a weak arrangement is a weekly quiz, scores returned, teaching proceeding as planned — formative in form, changing nothing in function. A stronger arrangement is a two-item exit ticket, with next-day grouping for reteaching or prompt withdrawal based on error types, so the evidence directly changes teaching.\nCommon mistakes: classifying by name (a quiz is called formative, a final exam summative), giving only scores in formative assessment with no actionable feedback, and using diagnostic results to grade and punish students with low starting points. When classifying, return to purpose: what decision did this result change?"
           }
         },
         {
-          "body": {
-            "en": "Demonstration\n\nThe same two lines of dialogue are used before the course to form groups, during the course to decide whether to remove the sentence frames, and at the end of the unit to record whether the target has been met. The assessment blueprint in the running case arranges timing the same way: evidence E1 in the first lesson, E2 in the second, and E3 and E4 in the third, with each piece of evidence linked to a next step.\n\nUnpacking the demonstration: the same material appears three times with three different natures, because the decisions differ — before the course it affects grouping, a diagnostic use; during the course it affects whether sentence frames are withdrawn, a formative use; at the end of the unit it affects the record of attainment, a summative use. Evidence E1 to E4 in the blueprint follows the same logic: timing is arranged not to spread tests evenly, but so that each piece of evidence arrives in time for the decision it must influence. Evidence gathered after the decision, however accurate, cannot help. In the judgment below, first identify what the result is used for, then classify.\n\nThinking with an expert: one exit ticket, revised into three purposes\n\nThe original exit ticket asks only for “one sentence about your experience,” with no follow-up. The clue that raises doubt is the gap between the strings of errors two weeks later and the memorized sentences on the tickets — the evidence was in hand, just never used to decide anything. The revision takes three steps: use the same prompt before the unit to form groups, which is diagnostic; use it mid-unit to decide whether to withdraw sentence frames, which is formative; use it at the end to record attainment, which is summative. The material does not change; the decision it affects does. In the improved version, every piece of evidence arrives in time for its decision. The overdone version hands out exit tickets daily in the name of formative assessment and records every one, yet none ever changes teaching — frequency rises while purpose stays empty. An assessment’s category lies not in the tool’s name but in what its result is used for.",
-            "zh": "示範\n\n相同的兩句對話，開課前用來分組，課中據此決定是否撤除句框，單元末用來記錄達標情形。貫穿案例的評量藍圖也是如此安排時點：第一堂取證據 E1、第二堂取 E2、第三堂取 E3 與 E4，每一筆證據都連到下一步行動。\n\n示範拆解：同一份材料出現三次，性質卻不同，因為決定不同——開課前影響分組，是診斷用途；課中影響是否撤除句框，是形成用途；單元末影響達標紀錄，是總結用途。藍圖中的 E1 到 E4 也是同樣道理：排時點不是為了平均分布考試，而是讓每一筆證據都趕得上它要影響的決定。若證據在決定之後才拿到，再準確也幫不上忙。下面的判斷，請您先找出「結果被用來做什麼」，再分類。\n\n專家帶著想：同一張出口票，改出三種用途\n\n問題原版的出口票只寫「寫一句自己的經驗」，收回來也沒有後續。起疑的線索，是兩週後成串的錯誤與票上背誦句之間的落差——證據當時就在手上，只是沒有被用來做決定。逐步改分三步：開課前用同一句話分組，這是診斷；課中用它決定是否撤除句框，這是形成；單元末用它記錄達標情形，這是總結。材料沒有換，換的是結果要影響的決定。改完的好版本，每一筆證據都趕得上它要影響的決定。改過頭的反例，是為了「形成性」天天發出口票、題題登記，卻沒有任何一張改變過教學——取證的頻率提高了，用途依然是空的。評量的類別不在工具名稱，而在結果被拿來做什麼。"
-          },
           "id": "m4-pkg-4-2-demo",
-          "type": "text"
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範",
+            "en": "Demonstration"
+          },
+          "items": [
+            {
+              "id": "m4-pkg-4-2-demo-step-1",
+              "body": {
+                "zh": "相同的兩句對話，開課前用來分組，課中據此決定是否撤除句框，單元末用來記錄達標情形。貫穿案例的評量藍圖也是如此安排時點：第一堂取證據 E1、第二堂取 E2、第三堂取 E3 與 E4，每一筆證據都連到下一步行動。",
+                "en": "The same two lines of dialogue are used before the course to form groups, during the course to decide whether to remove the sentence frames, and at the end of the unit to record whether the target has been met. The assessment blueprint in the running case arranges timing the same way: evidence E1 in the first lesson, E2 in the second, and E3 and E4 in the third, with each piece of evidence linked to a next step."
+              }
+            },
+            {
+              "id": "m4-pkg-4-2-demo-step-2",
+              "body": {
+                "zh": "示範拆解：同一份材料出現三次，性質卻不同，因為決定不同——開課前影響分組，是診斷用途；課中影響是否撤除句框，是形成用途；單元末影響達標紀錄，是總結用途。藍圖中的 E1 到 E4 也是同樣道理：排時點不是為了平均分布考試，而是讓每一筆證據都趕得上它要影響的決定。若證據在決定之後才拿到，再準確也幫不上忙。下面的判斷，請您先找出「結果被用來做什麼」，再分類。",
+                "en": "Unpacking the demonstration: the same material appears three times with three different natures, because the decisions differ — before the course it affects grouping, a diagnostic use; during the course it affects whether sentence frames are withdrawn, a formative use; at the end of the unit it affects the record of attainment, a summative use. Evidence E1 to E4 in the blueprint follows the same logic: timing is arranged not to spread tests evenly, but so that each piece of evidence arrives in time for the decision it must influence. Evidence gathered after the decision, however accurate, cannot help. In the judgment below, first identify what the result is used for, then classify."
+              }
+            },
+            {
+              "id": "m4-pkg-4-2-demo-step-3",
+              "body": {
+                "zh": "專家帶著想：同一張出口票，改出三種用途",
+                "en": "Thinking with an expert: one exit ticket, revised into three purposes"
+              }
+            },
+            {
+              "id": "m4-pkg-4-2-demo-step-4",
+              "body": {
+                "zh": "問題原版的出口票只寫「寫一句自己的經驗」，收回來也沒有後續。起疑的線索，是兩週後成串的錯誤與票上背誦句之間的落差——證據當時就在手上，只是沒有被用來做決定。逐步改分三步：開課前用同一句話分組，這是診斷；課中用它決定是否撤除句框，這是形成；單元末用它記錄達標情形，這是總結。材料沒有換，換的是結果要影響的決定。改完的好版本，每一筆證據都趕得上它要影響的決定。改過頭的反例，是為了「形成性」天天發出口票、題題登記，卻沒有任何一張改變過教學——取證的頻率提高了，用途依然是空的。評量的類別不在工具名稱，而在結果被拿來做什麼。",
+                "en": "The original exit ticket asks only for “one sentence about your experience,” with no follow-up. The clue that raises doubt is the gap between the strings of errors two weeks later and the memorized sentences on the tickets — the evidence was in hand, just never used to decide anything. The revision takes three steps: use the same prompt before the unit to form groups, which is diagnostic; use it mid-unit to decide whether to withdraw sentence frames, which is formative; use it at the end to record attainment, which is summative. The material does not change; the decision it affects does. In the improved version, every piece of evidence arrives in time for its decision. The overdone version hands out exit tickets daily in the name of formative assessment and records every one, yet none ever changes teaching — frequency rises while purpose stays empty. An assessment’s category lies not in the tool’s name but in what its result is used for."
+              }
+            }
+          ]
         },
         {
           "id": "m4-s42-compare",
@@ -505,7 +586,8 @@
             "zh": "參考解析（先完成上方判斷再讀）\n\n若同時記錄期末成果和調整後續教學，可兼具總結性與形成性用途。只回傳結果、沒有後續行動，不能證明已運用形成性回饋。"
           },
           "id": "m4-pkg-4-2-answer",
-          "type": "text"
+          "type": "text",
+          "variant": "note"
         },
         {
           "id": "m4-check-4-2",
@@ -602,7 +684,8 @@
           "body": {
             "zh": "本節目標：您能區分直接證據與間接證據，並判斷何時必須取得學生實際表現的直接證據。\n\n本節約25分鐘（規劃值）：教學與拆解示範約占四成，引導練習與個人實作約占六成。",
             "en": "Section goal: You can distinguish direct from indirect evidence and judge when actual student performance is required.\n\nAbout 25 minutes (planned value): instruction and worked demonstration take about forty percent; guided practice and individual work take about sixty percent."
-          }
+          },
+          "variant": "goal"
         },
         {
           "id": "m4-s43-case",
@@ -610,31 +693,70 @@
           "body": {
             "zh": "先走進這間教室：信心量表滿分，追問卻接不上\n\n單元末老師發下自評表：「我敢用英文開口提問」一欄，全班平均給自己四分半。老師很欣慰，在成果報告寫下「學生已能運用現在完成式提問」。隔週校刊採訪實作，錄音裡卻聽見學生問完第一句就停住，對方回答了細節，也接不出下一句。信心是真的，提問能力卻沒有被測到——自評表證明的是感受，不是表現。這一節區分直接與間接證據，判斷何時必須取得學生實際表現的證據，間接資料又該放在什麼位置。",
             "en": "Step into this classroom: confidence scores are high, but follow-ups do not connect\n\nAt the end of the unit the teacher hands out a self-rating form; on “I dare to ask questions in English” the class averages four and a half out of five. Pleased, the teacher writes in the outcomes report that students can now ask questions with the present perfect. The next week, in the school-paper interview task, recordings reveal students stopping after the first question, unable to produce a next line even when the partner offers details. The confidence is real; the questioning ability was never measured — the form proves feelings, not performance. This section distinguishes direct from indirect evidence and judges when actual performance evidence is required and where indirect data belongs."
-          }
+          },
+          "variant": "scene"
         },
         {
+          "id": "m4-pkg-4-3-task",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "4.3 直接證據與間接證據",
+            "en": "4.3 Direct and Indirect Evidence"
+          },
           "body": {
             "zh": "4.3 直接證據與間接證據\n\n概念講解：直接證據（Direct Evidence）與間接證據（Indirect Evidence）的判斷，必須相對於目標來看。直接證據讓您看到目標表現本身——學生真的做了那件事，您能觀察其品質。間接證據透露相關線索——態度、信心、出席、自陳、他人轉述——它與能力有關，但學生並沒有在資料中實際表現目標能力。\n判斷時只問一句：這份資料裡，學生有沒有真的做那件事？有，就是直接證據；沒有，只是關於那件事的說法或紀錄，就是間接證據。同一份資料對不同目標，性質會改變：逐字稿對「追問是否承接話題」是直接證據，對「口語流暢度」卻只是間接線索。\n間接證據不是沒用。它能解釋動機、發現障礙、與直接證據互相印證；當兩者矛盾時（自評很高、表現卻弱，或相反），矛盾本身就是重要訊息，提示您去查取證條件或學生的自我判斷。只是間接證據不能單獨證明能力達成。",
             "en": "4.3 Direct Evidence and Indirect Evidence\n\nConcept: whether evidence is direct or indirect must be judged relative to the goal. Direct evidence lets you see the target performance itself — the student actually did the thing, and you can observe its quality. Indirect evidence reveals related clues — attitude, confidence, attendance, self-report, secondhand accounts — which relate to ability, but the student does not actually perform the target ability in the data.\nAsk one question when judging: in this data, did the student actually do the thing? If yes, it is direct evidence; if it is only talk or records about the thing, it is indirect. The same data changes nature with the goal: a transcript is direct evidence for whether follow-up questions build on the topic, but only an indirect clue for spoken fluency.\nIndirect evidence is not useless. It can explain motivation, reveal obstacles, and corroborate direct evidence; when the two conflict (high self-rating but weak performance, or the reverse), the conflict itself is important information, prompting you to check the conditions of evidence-gathering or the student's self-judgment. It simply cannot prove attainment on its own."
-          },
-          "id": "m4-pkg-4-3-task",
-          "type": "text"
+          }
         },
         {
           "id": "m4-s43-core",
-          "type": "text",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "4.3 直接證據與間接證據",
+            "en": "4.3 Direct and Indirect Evidence"
+          },
           "body": {
             "zh": "好壞對照：弱的設計用信心自評五分證明學生會追問，或用出席率證明理解。較好的設計以現場錄音為直接證據判斷追問品質，同時用信心自陳了解學生是否敢開口，兩者分開解讀、互相補充。\n常見錯誤：把逐字稿當成口語流暢的證據、把自評當能力、把家長轉述當學習紀錄；反過來，把直接證據當成絕對真相也不對——錄音同樣受搭檔、話題與當天狀態影響，仍需註明取證條件。",
             "en": "Strong vs. weak: a weak design uses a confidence self-rating of five to prove a student can ask follow-up questions, or attendance to prove understanding. A stronger design uses a live recording as direct evidence of follow-up quality, and confidence self-report to understand whether the student dares to speak, interpreting the two separately so they complement each other.\nCommon mistakes: treating a transcript as evidence of spoken fluency, self-ratings as ability, and parent reports as learning records. The reverse error also matters: direct evidence is not absolute truth either — a recording is affected by partner, topic, and the student's state that day, so the conditions of gathering still need noting."
           }
         },
         {
-          "body": {
-            "en": "Demonstration\n\nFor spoken follow-up questions, a live recording is direct evidence. \"I am not afraid to speak up\" reflects confidence and cannot stand in for the quality of the follow-up questions. In the running case, the long-term transfer goal is evidenced in the third lesson through an individual unscripted interview (E3), looking at time perspective and how the student picks up the answer; the enduring understanding is evidenced through a personal summary with reasons (E4), quoting the original sentence to explain one switch in tense.\n\nUnpacking the demonstration: E3 and E4 are both direct evidence, but direct about different things — E3 lets you see the student judging in the moment, supporting the transfer claim; E4 lets you see the student explaining their own choice, supporting the understanding claim. Neither can replace the other, just as a confidence self-report can replace neither. Note also that the gathering method is deliberate: individual and unscripted, so the performance belongs to the student personally and prompts that judge for the student are withdrawn. In the judgment below, first confirm what the goal is, then ask whether the student actually did that thing in the data.\n\nThinking with an expert: splitting that report sentence into two columns\n\nThe original version is the report line “students can now ask questions with the present perfect,” resting only on confidence self-ratings. The clue that raises doubt is the silence in the interview recordings after the first question — feeling and performance collide head-on. The revision takes three steps: separate the claims, confidence to confidence and questioning to questioning; add direct evidence for the questioning claim — individual unscripted interview recordings; then keep the self-rating form in a supporting role, explaining who needs lower-pressure support. In the improved version each kind of data proves one thing and impersonates neither. The overdone version thereafter trusts only recordings and discards all self-report and observation — information about confidence and participation vanishes, and the teacher can no longer see where students are stuck. Direct evidence answers “can they do it”; indirect evidence answers “why, and how does it feel.” Their places differ; there is no need to choose only one.",
-            "zh": "示範\n\n對口語追問而言，現場錄音是直接證據。「我很敢開口」反映信心，不能代替追問品質。貫穿案例中，長期遷移目標在第三堂以個別無稿訪談取證（E3），看的是時間視角與承接回答；核心理解則以個人摘要及理由取證（E4），引用原句解釋一次時態切換。\n\n示範拆解：E3 與 E4 都是直接證據，但直接的對象不同——E3 讓您看到學生當場做判斷，支持遷移的主張；E4 讓您看到學生解釋自己的選擇，支持理解的主張。兩者不能互換，正如信心自陳不能代替任何一者。請注意取證方式也刻意安排：個別、無稿，是為了讓表現歸屬於學生個人，並撤除替學生做判斷的提示。下面的判斷，請您先確認目標是什麼，再問資料裡學生有沒有真的做那件事。\n\n專家帶著想：把成果報告那句話拆成兩欄\n\n問題原版是報告裡的「學生已能運用現在完成式提問」，依據只有信心自評。起疑的線索，是採訪錄音裡問完第一句就停住的空白——感受與表現第一次正面對撞。逐步改分三步：先把主張拆開，信心歸信心、提問歸提問；再為提問主張補直接證據——個別無稿訪談錄音；最後把自評表留在輔助位置，用來解釋誰需要減壓支援。改完的好版本，兩種資料各證明一件事，互不冒充。改過頭的反例，是從此只認錄音、把所有自陳與觀察都丟掉——信心與參與過程的資訊也隨之消失，教師反而看不見學生卡在哪裡。直接證據回答「做不做得到」，間接證據回答「為什麼與感受如何」，兩者位置不同，不必二選一。"
-          },
           "id": "m4-pkg-4-3-demo",
-          "type": "text"
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範",
+            "en": "Demonstration"
+          },
+          "items": [
+            {
+              "id": "m4-pkg-4-3-demo-step-1",
+              "body": {
+                "zh": "對口語追問而言，現場錄音是直接證據。「我很敢開口」反映信心，不能代替追問品質。貫穿案例中，長期遷移目標在第三堂以個別無稿訪談取證（E3），看的是時間視角與承接回答；核心理解則以個人摘要及理由取證（E4），引用原句解釋一次時態切換。",
+                "en": "For spoken follow-up questions, a live recording is direct evidence. \"I am not afraid to speak up\" reflects confidence and cannot stand in for the quality of the follow-up questions. In the running case, the long-term transfer goal is evidenced in the third lesson through an individual unscripted interview (E3), looking at time perspective and how the student picks up the answer; the enduring understanding is evidenced through a personal summary with reasons (E4), quoting the original sentence to explain one switch in tense."
+              }
+            },
+            {
+              "id": "m4-pkg-4-3-demo-step-2",
+              "body": {
+                "zh": "示範拆解：E3 與 E4 都是直接證據，但直接的對象不同——E3 讓您看到學生當場做判斷，支持遷移的主張；E4 讓您看到學生解釋自己的選擇，支持理解的主張。兩者不能互換，正如信心自陳不能代替任何一者。請注意取證方式也刻意安排：個別、無稿，是為了讓表現歸屬於學生個人，並撤除替學生做判斷的提示。下面的判斷，請您先確認目標是什麼，再問資料裡學生有沒有真的做那件事。",
+                "en": "Unpacking the demonstration: E3 and E4 are both direct evidence, but direct about different things — E3 lets you see the student judging in the moment, supporting the transfer claim; E4 lets you see the student explaining their own choice, supporting the understanding claim. Neither can replace the other, just as a confidence self-report can replace neither. Note also that the gathering method is deliberate: individual and unscripted, so the performance belongs to the student personally and prompts that judge for the student are withdrawn. In the judgment below, first confirm what the goal is, then ask whether the student actually did that thing in the data."
+              }
+            },
+            {
+              "id": "m4-pkg-4-3-demo-step-3",
+              "body": {
+                "zh": "專家帶著想：把成果報告那句話拆成兩欄",
+                "en": "Thinking with an expert: splitting that report sentence into two columns"
+              }
+            },
+            {
+              "id": "m4-pkg-4-3-demo-step-4",
+              "body": {
+                "zh": "問題原版是報告裡的「學生已能運用現在完成式提問」，依據只有信心自評。起疑的線索，是採訪錄音裡問完第一句就停住的空白——感受與表現第一次正面對撞。逐步改分三步：先把主張拆開，信心歸信心、提問歸提問；再為提問主張補直接證據——個別無稿訪談錄音；最後把自評表留在輔助位置，用來解釋誰需要減壓支援。改完的好版本，兩種資料各證明一件事，互不冒充。改過頭的反例，是從此只認錄音、把所有自陳與觀察都丟掉——信心與參與過程的資訊也隨之消失，教師反而看不見學生卡在哪裡。直接證據回答「做不做得到」，間接證據回答「為什麼與感受如何」，兩者位置不同，不必二選一。",
+                "en": "The original version is the report line “students can now ask questions with the present perfect,” resting only on confidence self-ratings. The clue that raises doubt is the silence in the interview recordings after the first question — feeling and performance collide head-on. The revision takes three steps: separate the claims, confidence to confidence and questioning to questioning; add direct evidence for the questioning claim — individual unscripted interview recordings; then keep the self-rating form in a supporting role, explaining who needs lower-pressure support. In the improved version each kind of data proves one thing and impersonates neither. The overdone version thereafter trusts only recordings and discards all self-report and observation — information about confidence and participation vanishes, and the teacher can no longer see where students are stuck. Direct evidence answers “can they do it”; indirect evidence answers “why, and how does it feel.” Their places differ; there is no need to choose only one."
+              }
+            }
+          ]
         },
         {
           "id": "m4-s43-compare",
@@ -716,7 +838,8 @@
             "zh": "參考解析（先完成上方判斷再讀）\n\n可評追問能否接續話題；若無時間戳和音訊，難判斷反應速度、停頓或語調。"
           },
           "id": "m4-pkg-4-3-answer",
-          "type": "text"
+          "type": "text",
+          "variant": "note"
         },
         {
           "id": "m4-check-4-3",
@@ -813,7 +936,8 @@
           "body": {
             "zh": "本節目標：您能檢查評量是否真正測到目標能力，以及證據量是否足以支持結論。\n\n本節約25分鐘（規劃值）：教學與拆解示範約占四成，引導練習與個人實作約占六成。",
             "en": "Section goal: You can check whether an assessment truly measures the target ability and whether the evidence is sufficient to support conclusions.\n\nAbout 25 minutes (planned value): instruction and worked demonstration take about forty percent; guided practice and individual work take about sixty percent."
-          }
+          },
+          "variant": "goal"
         },
         {
           "id": "m4-s44-case",
@@ -821,31 +945,70 @@
           "body": {
             "zh": "先走進這間教室：口語評量卡住，卡的卻不是口語\n\n口語評量那天，老師發下兩頁英文履歷，要學生讀完再向「應徵者」提問。教室安靜了十分鐘，多數學生還在查單字；輪到提問時，時間只剩一半，平常口語不錯但閱讀慢的學生，表現反而最差。老師看著紀錄表，發現自己分不出來：學生是不会追問，還是根本沒讀懂履歷？評量測到的混進了閱讀難度，主張的效度先被自己的設計弄模糊了。這一節檢查評量是否真的測到目標能力，以及證據量是否足以支持結論。",
             "en": "Step into this classroom: the speaking assessment stalls, but not on speaking\n\nOn speaking-assessment day the teacher hands out a two-page English résumé; students must read it, then question the “applicant.” The room is quiet for ten minutes while most students look up words; by questioning time half the period is gone, and students who speak well but read slowly perform worst. Looking at the record sheet, the teacher cannot tell: can these students not follow up, or did they simply not understand the résumé? Reading difficulty has mixed into what the assessment measures, and the design itself has blurred the validity of the claim. This section checks whether an assessment truly measures the target ability and whether the amount of evidence can support the conclusion."
-          }
+          },
+          "variant": "scene"
         },
         {
+          "id": "m4-pkg-4-4-task",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "4.4 效度與充分性",
+            "en": "4.4 Validity and Sufficiency"
+          },
           "body": {
             "zh": "4.4 評量效度與證據充分性\n\n概念講解：效度（Validity）關心證據是否支持某個特定解讀與用途——它不是試卷本身的固定屬性，而是「這樣解讀、這樣使用」是否站得住。同一份測驗，用來定位迷思可能有效，用來宣稱溝通能力就可能無效。\n效度有兩類常見威脅。第一是漏測：目標的關鍵能力根本沒被任務要求到，例如評口語卻只收書面稿，即時回應從未出現。第二是無關難度：與目標無關的因素左右結果，例如生字太多、閱讀量過大、時間壓力、器材不熟、文化背景陌生。學生答錯時，要先分清是能力不足，還是被無關難度擋住。\n充分性（Sufficiency）關心證據量是否足以支持結論：取樣幾次、跨幾個情境、換幾個對象。判斷的後果越大，需要的證據越多；單次成功可能只是運氣或剛練過，單次失敗也可能只是當天狀態。重要判斷需要跨情境取樣，並保留不一致的紀錄，而不是只挑最好的一次。",
             "en": "4.4 Assessment Validity and Sufficiency of Evidence\n\nConcept: validity concerns whether evidence supports a particular interpretation and use — it is not a fixed property of a test paper, but whether interpreting and using it this way stands up. The same test may be valid for locating misconceptions and invalid for claiming communicative ability.\nValidity faces two common threats. The first is under-measurement: a key ability in the goal is never required by the task, as when speaking is assessed through written scripts only and real-time response never appears. The second is irrelevant difficulty: factors unrelated to the goal sway the result, such as too much unfamiliar vocabulary, excessive reading load, time pressure, unfamiliar equipment, or an unfamiliar cultural background. When a student answers incorrectly, first distinguish insufficient ability from being blocked by irrelevant difficulty.\nSufficiency concerns whether the amount of evidence can support the conclusion: how many samples, across how many situations, with how many different partners. The greater the consequence of a judgment, the more evidence it needs; a single success may be luck or recent practice, and a single failure may be that day's state. Important judgments need sampling across contexts, keeping inconsistent records rather than selecting only the best attempt."
-          },
-          "id": "m4-pkg-4-4-task",
-          "type": "text"
+          }
         },
         {
           "id": "m4-s44-core",
-          "type": "text",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "4.4 效度與充分性",
+            "en": "4.4 Validity and Sufficiency"
+          },
           "body": {
             "zh": "好壞對照：弱的設計是題數很多、難度很高，就宣稱效度很好——題數與難度都不保證測到目標。較好的設計先列出目標能力，再逐項檢查任務有沒有要求到、無關難度有沒有被控制、取樣是否跨情境。\n常見錯誤：把難度當效度、把題數當充分性、用一次表現下長期結論。檢查口訣：該測的測到了嗎？不該影響的控制了嗎？證據夠支撐這個結論的後果嗎？",
             "en": "Strong vs. weak: a weak design claims good validity because there are many items and high difficulty — neither item count nor difficulty guarantees the goal is measured. A stronger design lists the target abilities first, then checks item by item whether the task requires them, whether irrelevant difficulty is controlled, and whether sampling crosses contexts.\nCommon mistakes: treating difficulty as validity, item count as sufficiency, and drawing long-term conclusions from a single performance. A checking refrain: Was what should be measured actually measured? Was what should not matter controlled? Is the evidence enough for the consequences of this conclusion?"
           }
         },
         {
-          "body": {
-            "en": "Demonstration\n\nIf you assess speaking but first require students to read two pages of a difficult résumé, they may get stuck on the reading. Switch to a spoken scenario and short word cards, while still keeping the on-the-spot follow-up questions.\n\nUnpacking the demonstration: the problem with the original design lies not in the students but in the evidence — reading difficulty is irrelevant difficulty, making a student with strong speaking but slow reading look unable to speak, and leaving the teacher unable to tell why they got stuck. The revision keeps the target challenge: on-the-spot follow-up and judging tense oneself. It removes the irrelevant barrier: two pages of difficult text. Word cards keep noun support, because looking up nouns does not make the key judgment for the student. After revising, sufficiency still matters: one conversation is a single sample, so before an important judgment, look again with a different partner or topic. In the judgment below, identify under-measurement and irrelevant difficulty separately; their remedies differ.\n\nThinking with an expert: revising the résumé assessment until it measures speaking only\n\nThe original version is “read a two-page résumé, then ask questions.” The clue that raises doubt is that normally strong speakers perform worst, and the stuck time is spent looking up words. The revision takes three steps: name the irrelevant difficulty — reading load and unfamiliar vocabulary; replace it with an oral scenario and brief word cards, keeping noun support because looking up nouns does not make follow-up judgments for students; then address sufficiency — one more dialogue with a different partner, so no conclusion rests on a single sample. In the improved version, when a student stalls the teacher can tell whether the block is listening, following up, or word form. The overdone version simplifies the scenario to one model question to read aloud — irrelevant difficulty is gone, but so is the target challenge, and only reading aloud is measured. Validity removes barriers unrelated to the target, not the challenge itself.",
-            "zh": "示範\n\n若評口語卻要求先讀兩頁艱深履歷，學生可能卡在閱讀。改成口頭情境和簡短詞卡，仍保留臨場追問。\n\n示範拆解：原設計的問題不在學生，而在證據——閱讀難度是無關難度，它讓口語能力強但閱讀慢的學生看起來不會說，也讓教師無法分辨卡住的原因。修改時保留的是目標挑戰：臨場追問、自己判斷時態；移除的是無關障礙：兩頁艱深文字。詞卡保留名詞支援，因為查名詞不替學生做關鍵判斷。修改後還要注意充分性：一次對話仍只是單次取樣，重要判斷前應換搭檔或話題再看一次。下面的判斷，請您分開指出漏測與無關難度，兩者的補救方法不同。\n\n專家帶著想：把履歷評量改到只測口語\n\n問題原版是「讀兩頁履歷再提問」。起疑的線索，是平常口語不錯的學生反而表現最差，而且卡住的時間都花在查單字。逐步改分三步：先指出無關難度——閱讀量與生字；再把它換成口頭情境與簡短詞卡，名詞支援保留，因為查名詞不替學生做追問判斷；最後處理充分性——換一位搭檔再對話一次，避免單次取樣就下結論。改完的好版本，學生卡住時，老師能分辨卡在聽懂、追問還是詞形。改過頭的反例，是把情境簡化到只剩一句範例問句讓學生照念——無關難度是移除了，目標挑戰也一併消失，測到的只剩朗讀。效度要移除的是與目標無關的障礙，不是挑戰本身。"
-          },
           "id": "m4-pkg-4-4-demo",
-          "type": "text"
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範",
+            "en": "Demonstration"
+          },
+          "items": [
+            {
+              "id": "m4-pkg-4-4-demo-step-1",
+              "body": {
+                "zh": "若評口語卻要求先讀兩頁艱深履歷，學生可能卡在閱讀。改成口頭情境和簡短詞卡，仍保留臨場追問。",
+                "en": "If you assess speaking but first require students to read two pages of a difficult résumé, they may get stuck on the reading. Switch to a spoken scenario and short word cards, while still keeping the on-the-spot follow-up questions."
+              }
+            },
+            {
+              "id": "m4-pkg-4-4-demo-step-2",
+              "body": {
+                "zh": "示範拆解：原設計的問題不在學生，而在證據——閱讀難度是無關難度，它讓口語能力強但閱讀慢的學生看起來不會說，也讓教師無法分辨卡住的原因。修改時保留的是目標挑戰：臨場追問、自己判斷時態；移除的是無關障礙：兩頁艱深文字。詞卡保留名詞支援，因為查名詞不替學生做關鍵判斷。修改後還要注意充分性：一次對話仍只是單次取樣，重要判斷前應換搭檔或話題再看一次。下面的判斷，請您分開指出漏測與無關難度，兩者的補救方法不同。",
+                "en": "Unpacking the demonstration: the problem with the original design lies not in the students but in the evidence — reading difficulty is irrelevant difficulty, making a student with strong speaking but slow reading look unable to speak, and leaving the teacher unable to tell why they got stuck. The revision keeps the target challenge: on-the-spot follow-up and judging tense oneself. It removes the irrelevant barrier: two pages of difficult text. Word cards keep noun support, because looking up nouns does not make the key judgment for the student. After revising, sufficiency still matters: one conversation is a single sample, so before an important judgment, look again with a different partner or topic. In the judgment below, identify under-measurement and irrelevant difficulty separately; their remedies differ."
+              }
+            },
+            {
+              "id": "m4-pkg-4-4-demo-step-3",
+              "body": {
+                "zh": "專家帶著想：把履歷評量改到只測口語",
+                "en": "Thinking with an expert: revising the résumé assessment until it measures speaking only"
+              }
+            },
+            {
+              "id": "m4-pkg-4-4-demo-step-4",
+              "body": {
+                "zh": "問題原版是「讀兩頁履歷再提問」。起疑的線索，是平常口語不錯的學生反而表現最差，而且卡住的時間都花在查單字。逐步改分三步：先指出無關難度——閱讀量與生字；再把它換成口頭情境與簡短詞卡，名詞支援保留，因為查名詞不替學生做追問判斷；最後處理充分性——換一位搭檔再對話一次，避免單次取樣就下結論。改完的好版本，學生卡住時，老師能分辨卡在聽懂、追問還是詞形。改過頭的反例，是把情境簡化到只剩一句範例問句讓學生照念——無關難度是移除了，目標挑戰也一併消失，測到的只剩朗讀。效度要移除的是與目標無關的障礙，不是挑戰本身。",
+                "en": "The original version is “read a two-page résumé, then ask questions.” The clue that raises doubt is that normally strong speakers perform worst, and the stuck time is spent looking up words. The revision takes three steps: name the irrelevant difficulty — reading load and unfamiliar vocabulary; replace it with an oral scenario and brief word cards, keeping noun support because looking up nouns does not make follow-up judgments for students; then address sufficiency — one more dialogue with a different partner, so no conclusion rests on a single sample. In the improved version, when a student stalls the teacher can tell whether the block is listening, following up, or word form. The overdone version simplifies the scenario to one model question to read aloud — irrelevant difficulty is gone, but so is the target challenge, and only reading aloud is measured. Validity removes barriers unrelated to the target, not the challenge itself."
+              }
+            }
+          ]
         },
         {
           "id": "m4-s44-compare",
@@ -927,7 +1090,8 @@
             "zh": "參考解析（先完成上方判斷再讀）\n\n漏測即時應對，背熟可造成高估。改由不同搭檔提供未見過的回答，再比較兩次追問，仍須註明情境範圍。"
           },
           "id": "m4-pkg-4-4-answer",
-          "type": "text"
+          "type": "text",
+          "variant": "note"
         },
         {
           "id": "m4-check-4-4",

@@ -1,1649 +1,1775 @@
 {
- "id": "m8",
- "steps": [
-  {
-   "id": "s85",
-   "title": {
-    "zh": "8.5 提出兩種解釋",
-    "en": "8.5 Considering Two Explanations"
-   },
-   "minutes": 22,
-   "blocks": [
+  "id": "m8",
+  "steps": [
     {
-     "id": "m8-obj-8-5",
-     "type": "text",
-     "body": {
-      "zh": "本節目標：完成本節後，您能為同一結果提出兩種可能解釋，並設計分辨證據。\n\n本節建議時間 30 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
-      "en": "Section goal: By the end, you can propose two explanations for one result and design evidence to distinguish them.\n\nSuggested time for this section: 30 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
-     }
-    },
-    {
-     "id": "s85-scene",
-     "type": "text",
-     "body": {
-      "zh": "先走進這間教室：自由寫作結果不理想，只有 9/28 位嘗試使用超過一次，嘗試使用的 32% 用對。林老師很快下了結論：「學生就是不敢寫，信心不足。」她安排了鼓勵活動與分享成功作品，下一輪嘗試人數還是差不多。她這才回頭看作品，發現另一種可能：學生不是不敢寫，而是不知道什麼時候該用這個時態，寫了怕錯，乾脆避開。信心與判斷是兩種完全不同的解釋，補法也不同；只抓住第一個想到的解釋，修正就會打在錯的地方。",
-      "en": "Step into this classroom: free writing disappoints, only 9 of 28 tried the form more than once and 32% of attempts were correct. Teacher Lin concludes quickly: 'Students just lack confidence to write.' She arranges encouragement activities and success sharing, and next round the number trying barely moves. Only then does she revisit the work and see another possibility: students may not fear writing but not know when the tense applies, avoiding it for fear of error. Confidence and judgement are entirely different explanations with different remedies; seizing the first explanation that comes to mind aims revision at the wrong place."
-     }
-    },
-    {
-     "id": "m8-concept-8-5",
-     "type": "text",
-     "body": {
-      "zh": "教學結果常有多種原因，太快歸因於學生不用心或方法有效都會誤導修正。提出兩種解釋能迫使教師檢查先備、說明、時間、評量與情境等因素。每種解釋都要能預測不同的後續證據，否則只是換句話說。\n\n概念講解：兩種解釋必須是真正的競爭者：各自指向不同原因，並預測不同的後續證據。例如「概念未懂」預測換個問法學生仍說不清，「題目未要求說明」預測一追問學生就說得出來。兩種解釋若預測相同，只是換句話說，分辨不了。寫解釋時請同時寫：若這個解釋成立，我接下來應該看到什麼。\n\n提出兩種解釋的原理，是對抗單一歸因的直覺。同一結果通常有多個可能原因，先強迫自己寫出第二種解釋，再替每種解釋預測一項可觀察證據：如果是信心問題，給句型支援後嘗試應該明顯增加；如果是判斷問題，學生在辨認題上也會選錯時機。預測不同，檢查方法就不同，證據才能分辨。邊界是：兩種解釋都要真的可能、真的可檢驗，湊數的第二種解釋沒有用；分辨之後也要接受結果可能兩者都有，比例各占多少，再決定修正順序。",
-      "en": "Teaching results usually have multiple causes; quick attribution to learner effort or method success misleads revision. Two explanations force checks of prerequisites, instructions, time, assessment, and context. Each explanation should predict different follow-up evidence, or it is only rewording.\n\nConcept in depth: the two explanations must genuinely compete — pointing to different causes and predicting different follow-up evidence. \"The concept is not understood\" predicts students still cannot explain under a different question; \"the item did not ask for explanation\" predicts they can explain once prompted. If both predict the same thing, they are rewordings, not alternatives, and nothing can distinguish them. When writing each explanation, also write what you should see next if it is true.\n\nThe principle of two explanations resists single-cause intuition. One result usually has several possible causes, so force a second explanation, then predict an observable consequence of each: if confidence is the issue, sentence support should clearly raise attempts; if judgement is the issue, students will also choose the wrong moments on recognition items. Different predictions mean different checks, and evidence can then discriminate. The boundary: both explanations must be genuinely possible and testable, since a token second explanation helps nothing; afterwards, accept that both may hold in some proportion and order revisions accordingly."
-     }
-    },
-    {
-     "id": "m8-example-8-5",
-     "type": "text",
-     "body": {
-      "zh": "示範與常見錯誤：正例：學生未說明證據關係，可能是概念未懂，也可能是題目未要求說明，教師用追問分辨。常見錯誤：直接結論學生程度差，於是降低目標。對比可見，正例先驗證原因，錯誤做法用標籤取代分析。\n\n好壞對照拆解：正例用一次追問就分辨兩種解釋，成本低、證據直接，修正因此不會下錯藥。常見錯誤直接結論學生程度差並降低目標——標籤取代了分析，真正的病因若是題目沒要求說明，降目標只會讓學生更少練習說明。請您記住順序：先分辨原因，再決定修正；原因未明時，最小修正是補一個分辨證據。\n\n原版分析只有信心一種解釋。我起疑的線索是：鼓勵之後嘗試人數沒動，表示解釋可能錯了，或至少不完整。逐步改：並列兩種解釋，信心不足與時機判斷不清；各寫一項預測證據，給支援後嘗試是否增加、辨認題是否選錯時機；再設計一個小檢查同時看兩者。改完的好版本，修正打在證據指向的地方。改過頭的反例是列出十種解釋、設計十種檢查，試教時間全耗在分辨原因，真正的修正反而一再延後，分析癱瘓行動。",
-      "en": "Worked example and common errors: Positive example: learners omit evidence links either because the concept is unclear or the prompt did not ask; follow-up questioning distinguishes these. Common error: concluding learners are weak and lowering the goal. Test causes before labelling.\n\nGood versus weak, broken down: the good example distinguishes the two explanations with one follow-up question — low cost, direct evidence — so the revision does not medicate the wrong cause. The common error concludes students are simply weak and lowers the goal; a label replaces analysis, and if the real cause was an item that never asked for explanation, lowering the goal only reduces practice in explaining. Keep the order: distinguish the cause first, then decide the revision; while the cause is unclear, the smallest revision is adding one piece of distinguishing evidence.\n\nThe original analysis held only the confidence explanation. My clue: attempts did not move after encouragement, suggesting the explanation was wrong or incomplete. The revision: set two explanations side by side, low confidence and unclear timing judgement; write a predicted consequence for each, whether attempts rise with support and whether recognition items show wrong-moment choices; then design one small check observing both. In the improved version, revision lands where evidence points. The overdone version lists ten explanations and ten checks, spending all trial time discriminating causes while real revision is endlessly postponed; analysis paralyses action."
-     }
-    },
-    {
-     "id": "s85-compare",
-     "type": "compare",
-     "title": {
-      "zh": "結果解釋對照",
-      "en": "Explaining results compared"
-     },
-     "columns": [
-      {
-       "zh": "看似做到、其實還差一步",
-       "en": "Looks done, actually a step short"
+      "id": "s85",
+      "title": {
+        "zh": "8.5 提出兩種解釋",
+        "en": "8.5 Considering Two Explanations"
       },
-      {
-       "zh": "真正對準的做法",
-       "en": "Truly aligned practice"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "解釋數量",
-        "en": "Number of explanations"
-       },
-       "cells": [
+      "minutes": 22,
+      "blocks": [
         {
-         "text": {
-          "zh": "第一個想到的就是答案",
-          "en": "The first idea is the answer"
-         },
-         "mismatch": true
+          "id": "m8-obj-8-5",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：完成本節後，您能為同一結果提出兩種可能解釋，並設計分辨證據。\n\n本節建議時間 30 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
+            "en": "Section goal: By the end, you can propose two explanations for one result and design evidence to distinguish them.\n\nSuggested time for this section: 30 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
+          },
+          "variant": "goal"
         },
         {
-         "text": {
-          "zh": "至少兩種真的可能的解釋",
-          "en": "At least two genuinely possible explanations"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "分辨方法",
-        "en": "Discriminating"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "直接安排補救再看",
-          "en": "Apply a remedy and see"
-         },
-         "mismatch": true
+          "id": "s85-scene",
+          "type": "text",
+          "body": {
+            "zh": "先走進這間教室：自由寫作結果不理想，只有 9/28 位嘗試使用超過一次，嘗試使用的 32% 用對。林老師很快下了結論：「學生就是不敢寫，信心不足。」她安排了鼓勵活動與分享成功作品，下一輪嘗試人數還是差不多。她這才回頭看作品，發現另一種可能：學生不是不敢寫，而是不知道什麼時候該用這個時態，寫了怕錯，乾脆避開。信心與判斷是兩種完全不同的解釋，補法也不同；只抓住第一個想到的解釋，修正就會打在錯的地方。",
+            "en": "Step into this classroom: free writing disappoints, only 9 of 28 tried the form more than once and 32% of attempts were correct. Teacher Lin concludes quickly: 'Students just lack confidence to write.' She arranges encouragement activities and success sharing, and next round the number trying barely moves. Only then does she revisit the work and see another possibility: students may not fear writing but not know when the tense applies, avoiding it for fear of error. Confidence and judgement are entirely different explanations with different remedies; seizing the first explanation that comes to mind aims revision at the wrong place."
+          },
+          "variant": "scene"
         },
         {
-         "text": {
-          "zh": "各預測一項可觀察證據再檢查",
-          "en": "Predict an observable consequence of each, then check"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "修正順序",
-        "en": "Revision order"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "照直覺先補信心",
-          "en": "Fix confidence first by intuition"
-         },
-         "mismatch": true
+          "id": "m8-concept-8-5",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "8.5 提出兩種解釋",
+            "en": "8.5 Considering Two Explanations"
+          },
+          "body": {
+            "zh": "教學結果常有多種原因，太快歸因於學生不用心或方法有效都會誤導修正。提出兩種解釋能迫使教師檢查先備、說明、時間、評量與情境等因素。每種解釋都要能預測不同的後續證據，否則只是換句話說。\n\n概念講解：兩種解釋必須是真正的競爭者：各自指向不同原因，並預測不同的後續證據。例如「概念未懂」預測換個問法學生仍說不清，「題目未要求說明」預測一追問學生就說得出來。兩種解釋若預測相同，只是換句話說，分辨不了。寫解釋時請同時寫：若這個解釋成立，我接下來應該看到什麼。\n\n提出兩種解釋的原理，是對抗單一歸因的直覺。同一結果通常有多個可能原因，先強迫自己寫出第二種解釋，再替每種解釋預測一項可觀察證據：如果是信心問題，給句型支援後嘗試應該明顯增加；如果是判斷問題，學生在辨認題上也會選錯時機。預測不同，檢查方法就不同，證據才能分辨。邊界是：兩種解釋都要真的可能、真的可檢驗，湊數的第二種解釋沒有用；分辨之後也要接受結果可能兩者都有，比例各占多少，再決定修正順序。",
+            "en": "Teaching results usually have multiple causes; quick attribution to learner effort or method success misleads revision. Two explanations force checks of prerequisites, instructions, time, assessment, and context. Each explanation should predict different follow-up evidence, or it is only rewording.\n\nConcept in depth: the two explanations must genuinely compete — pointing to different causes and predicting different follow-up evidence. \"The concept is not understood\" predicts students still cannot explain under a different question; \"the item did not ask for explanation\" predicts they can explain once prompted. If both predict the same thing, they are rewordings, not alternatives, and nothing can distinguish them. When writing each explanation, also write what you should see next if it is true.\n\nThe principle of two explanations resists single-cause intuition. One result usually has several possible causes, so force a second explanation, then predict an observable consequence of each: if confidence is the issue, sentence support should clearly raise attempts; if judgement is the issue, students will also choose the wrong moments on recognition items. Different predictions mean different checks, and evidence can then discriminate. The boundary: both explanations must be genuinely possible and testable, since a token second explanation helps nothing; afterwards, accept that both may hold in some proportion and order revisions accordingly."
+          }
         },
         {
-         "text": {
-          "zh": "依證據比例決定先後",
-          "en": "Order by the evidence for each"
-         }
+          "id": "m8-example-8-5",
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範：8.5 提出兩種解釋",
+            "en": "Demonstration: 8.5 Considering Two Explanations"
+          },
+          "items": [
+            {
+              "id": "m8-example-8-5-step-1",
+              "body": {
+                "zh": "示範與常見錯誤：正例：學生未說明證據關係，可能是概念未懂，也可能是題目未要求說明，教師用追問分辨。常見錯誤：直接結論學生程度差，於是降低目標。對比可見，正例先驗證原因，錯誤做法用標籤取代分析。",
+                "en": "Worked example and common errors: Positive example: learners omit evidence links either because the concept is unclear or the prompt did not ask; follow-up questioning distinguishes these. Common error: concluding learners are weak and lowering the goal. Test causes before labelling."
+              }
+            },
+            {
+              "id": "m8-example-8-5-step-2",
+              "body": {
+                "zh": "好壞對照拆解：正例用一次追問就分辨兩種解釋，成本低、證據直接，修正因此不會下錯藥。常見錯誤直接結論學生程度差並降低目標——標籤取代了分析，真正的病因若是題目沒要求說明，降目標只會讓學生更少練習說明。請您記住順序：先分辨原因，再決定修正；原因未明時，最小修正是補一個分辨證據。",
+                "en": "Good versus weak, broken down: the good example distinguishes the two explanations with one follow-up question — low cost, direct evidence — so the revision does not medicate the wrong cause. The common error concludes students are simply weak and lowers the goal; a label replaces analysis, and if the real cause was an item that never asked for explanation, lowering the goal only reduces practice in explaining. Keep the order: distinguish the cause first, then decide the revision; while the cause is unclear, the smallest revision is adding one piece of distinguishing evidence."
+              }
+            },
+            {
+              "id": "m8-example-8-5-step-3",
+              "body": {
+                "zh": "原版分析只有信心一種解釋。我起疑的線索是：鼓勵之後嘗試人數沒動，表示解釋可能錯了，或至少不完整。逐步改：並列兩種解釋，信心不足與時機判斷不清；各寫一項預測證據，給支援後嘗試是否增加、辨認題是否選錯時機；再設計一個小檢查同時看兩者。改完的好版本，修正打在證據指向的地方。改過頭的反例是列出十種解釋、設計十種檢查，試教時間全耗在分辨原因，真正的修正反而一再延後，分析癱瘓行動。",
+                "en": "The original analysis held only the confidence explanation. My clue: attempts did not move after encouragement, suggesting the explanation was wrong or incomplete. The revision: set two explanations side by side, low confidence and unclear timing judgement; write a predicted consequence for each, whether attempts rise with support and whether recognition items show wrong-moment choices; then design one small check observing both. In the improved version, revision lands where evidence points. The overdone version lists ten explanations and ten checks, spending all trial time discriminating causes while real revision is endlessly postponed; analysis paralyses action."
+              }
+            }
+          ]
+        },
+        {
+          "id": "s85-compare",
+          "type": "compare",
+          "title": {
+            "zh": "結果解釋對照",
+            "en": "Explaining results compared"
+          },
+          "columns": [
+            {
+              "zh": "看似做到、其實還差一步",
+              "en": "Looks done, actually a step short"
+            },
+            {
+              "zh": "真正對準的做法",
+              "en": "Truly aligned practice"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "解釋數量",
+                "en": "Number of explanations"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "第一個想到的就是答案",
+                    "en": "The first idea is the answer"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "至少兩種真的可能的解釋",
+                    "en": "At least two genuinely possible explanations"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "分辨方法",
+                "en": "Discriminating"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "直接安排補救再看",
+                    "en": "Apply a remedy and see"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "各預測一項可觀察證據再檢查",
+                    "en": "Predict an observable consequence of each, then check"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "修正順序",
+                "en": "Revision order"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "照直覺先補信心",
+                    "en": "Fix confidence first by intuition"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "依證據比例決定先後",
+                    "en": "Order by the evidence for each"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s85-judge",
+          "type": "reflection",
+          "prompt": {
+            "zh": "先幫別人修半成品：一份分析寫著「訪談錄音不流暢，原因是學生練習不夠，下週加倍練習」。請您再提出一種不同解釋，並寫出能分辨兩者的證據。",
+            "en": "First repair someone else's draft: an analysis reads, 'Interview recordings are not fluent because students practised too little; double practice next week.' Offer a different explanation and evidence that discriminates between the two."
+          },
+          "hint": {
+            "zh": "先寫下您的判斷與線索，寫完再讀下方參考解析。",
+            "en": "Write your judgement and clues first, then read the reference answer below."
+          }
+        },
+        {
+          "id": "s85-answer",
+          "type": "text",
+          "body": {
+            "zh": "參考解析：另一種解釋可能是活動只練肯定回答，學生接不住意外回應，不流暢來自應變缺口而非練習量。分辨證據：看錄音卡住的位置，若多卡在對方回答偏離預期之後，支持應變解釋；若連固定句也卡，才支持練習量解釋。解析是示範判斷，您自己的兩種解釋在節尾唯一任務完成。",
+            "en": "Reference answer: another explanation is that activities practised only affirmative answers, so students cannot handle unexpected replies; disfluency comes from a responsiveness gap, not practice volume. Discriminating evidence: where recordings stall. Stalling after answers leave the expected path supports responsiveness; stalling even on fixed lines supports practice volume. This demonstrates judgement; your own two explanations belong in the single task at the end of this section."
+          },
+          "variant": "note"
+        },
+        {
+          "id": "m8-check-8-5",
+          "type": "choice",
+          "prompt": {
+            "zh": "為什麼要提出兩種解釋？",
+            "en": "Why propose two explanations?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "讓報告看起來更長",
+                "en": "To make the report longer"
+              },
+              "feedback": {
+                "zh": "長度不是分析品質。",
+                "en": "Length is not analysis quality."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "避免過早歸因並找出分辨證據",
+                "en": "To avoid premature attribution and find distinguishing evidence"
+              },
+              "feedback": {
+                "zh": "正確，競爭解釋能引導下一步檢查。",
+                "en": "Correct. Competing explanations guide further checking."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "證明教師永遠正確",
+                "en": "To prove the teacher is always right"
+              },
+              "feedback": {
+                "zh": "分析目的不是維護教師面子。",
+                "en": "Analysis is not about protecting teacher pride."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "延後所有修正",
+                "en": "To delay all revision"
+              },
+              "feedback": {
+                "zh": "提出解釋是為了更準確修正，不是拖延。",
+                "en": "Explanations support accurate revision, not delay."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "兩種解釋能防止單一歸因誤導修正。",
+            "en": "Two explanations prevent single-cause misattribution."
+          },
+          "hint": {
+            "zh": "請您問還有什麼原因也能造成同一結果。",
+            "en": "Ask what else could cause the same result."
+          },
+          "explanation": {
+            "zh": "競爭解釋需要不同證據分辨，修正才會對症。",
+            "en": "Competing explanations require distinguishing evidence for targeted revision."
+          }
+        },
+        {
+          "id": "m8-task-8-5",
+          "type": "reflection",
+          "prompt": {
+            "zh": "請您選一個結果寫出兩種解釋，各自預測一項可觀察證據與檢查方法。",
+            "en": "Choose one result, write two explanations, and predict observable evidence and a check for each."
+          },
+          "hint": {
+            "zh": "把學生因素與設計因素都納入考慮。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+            "en": "Consider both learner and design factors. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+          }
         }
-       ]
-      }
-     ]
+      ]
     },
     {
-     "id": "s85-judge",
-     "type": "reflection",
-     "prompt": {
-      "zh": "先幫別人修半成品：一份分析寫著「訪談錄音不流暢，原因是學生練習不夠，下週加倍練習」。請您再提出一種不同解釋，並寫出能分辨兩者的證據。",
-      "en": "First repair someone else's draft: an analysis reads, 'Interview recordings are not fluent because students practised too little; double practice next week.' Offer a different explanation and evidence that discriminates between the two."
-     },
-     "hint": {
-      "zh": "先寫下您的判斷與線索，寫完再讀下方參考解析。",
-      "en": "Write your judgement and clues first, then read the reference answer below."
-     }
-    },
-    {
-     "id": "s85-answer",
-     "type": "text",
-     "body": {
-      "zh": "參考解析：另一種解釋可能是活動只練肯定回答，學生接不住意外回應，不流暢來自應變缺口而非練習量。分辨證據：看錄音卡住的位置，若多卡在對方回答偏離預期之後，支持應變解釋；若連固定句也卡，才支持練習量解釋。解析是示範判斷，您自己的兩種解釋在節尾唯一任務完成。",
-      "en": "Reference answer: another explanation is that activities practised only affirmative answers, so students cannot handle unexpected replies; disfluency comes from a responsiveness gap, not practice volume. Discriminating evidence: where recordings stall. Stalling after answers leave the expected path supports responsiveness; stalling even on fixed lines supports practice volume. This demonstrates judgement; your own two explanations belong in the single task at the end of this section."
-     }
-    },
-    {
-     "id": "m8-check-8-5",
-     "type": "choice",
-     "prompt": {
-      "zh": "為什麼要提出兩種解釋？",
-      "en": "Why propose two explanations?"
-     },
-     "options": [
-      {
-       "id": "a",
-       "label": {
-        "zh": "讓報告看起來更長",
-        "en": "To make the report longer"
-       },
-       "feedback": {
-        "zh": "長度不是分析品質。",
-        "en": "Length is not analysis quality."
-       }
+      "id": "s86",
+      "title": {
+        "zh": "8.6 依證據修正與版本更新",
+        "en": "8.6 Evidence-Based Revision and Versioning"
       },
-      {
-       "id": "b",
-       "label": {
-        "zh": "避免過早歸因並找出分辨證據",
-        "en": "To avoid premature attribution and find distinguishing evidence"
-       },
-       "feedback": {
-        "zh": "正確，競爭解釋能引導下一步檢查。",
-        "en": "Correct. Competing explanations guide further checking."
-       }
-      },
-      {
-       "id": "c",
-       "label": {
-        "zh": "證明教師永遠正確",
-        "en": "To prove the teacher is always right"
-       },
-       "feedback": {
-        "zh": "分析目的不是維護教師面子。",
-        "en": "Analysis is not about protecting teacher pride."
-       }
-      },
-      {
-       "id": "d",
-       "label": {
-        "zh": "延後所有修正",
-        "en": "To delay all revision"
-       },
-       "feedback": {
-        "zh": "提出解釋是為了更準確修正，不是拖延。",
-        "en": "Explanations support accurate revision, not delay."
-       }
-      }
-     ],
-     "answer": "b",
-     "concept": {
-      "zh": "兩種解釋能防止單一歸因誤導修正。",
-      "en": "Two explanations prevent single-cause misattribution."
-     },
-     "hint": {
-      "zh": "請您問還有什麼原因也能造成同一結果。",
-      "en": "Ask what else could cause the same result."
-     },
-     "explanation": {
-      "zh": "競爭解釋需要不同證據分辨，修正才會對症。",
-      "en": "Competing explanations require distinguishing evidence for targeted revision."
-     }
+      "minutes": 26,
+      "blocks": [
+        {
+          "id": "m8-obj-8-6",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：完成本節後，您能依證據提出最小有效修正，並更新設計版本紀錄。\n\n本節建議時間 30 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
+            "en": "Section goal: By the end, you can make the smallest effective evidence-based revision and update the version record.\n\nSuggested time for this section: 30 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
+          },
+          "variant": "goal"
+        },
+        {
+          "id": "s86-scene",
+          "type": "text",
+          "body": {
+            "zh": "先走進這間教室：試教證據顯示學生追問切題率低，陳老師決定大改：目標降低、評量改成選擇題、活動全部重排。她改得很用力，下一輪作品看起來整齊多了，但她心裡不安：目標降了，作品整齊是因為要求變低，還是學生真的進步？她也說不清這次改動跟上次證據的關係。修正的力氣花得越大，越需要紀律：先改最小、最可能的那一環，留下版本與理由，下一輪才知道改對了沒有。",
+            "en": "Step into this classroom: trial evidence shows low rates of apt follow-ups, so Teacher Chen revises big: lower the goal, switch assessment to multiple choice, rearrange every activity. She works hard and next round's work looks tidier, yet she is uneasy: with the goal lowered, is tidiness progress or just lower demands? She also cannot state how this revision relates to the previous evidence. The harder revision works, the more discipline it needs: change the smallest, most likely link first, keep versions and reasons, and next round can tell whether the change was right."
+          },
+          "variant": "scene"
+        },
+        {
+          "id": "m8-concept-8-6",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "8.6 依證據修正與版本更新",
+            "en": "8.6 Evidence-Based Revision and Versioning"
+          },
+          "body": {
+            "zh": "依證據修正不是看到問題就全面重寫，而是找出最可能造成問題的設計環節，做最小但足夠的改變。修正要連結觀察證據、解釋與預期結果，並保存舊版本以便比較。若修正同時改太多地方，下一次結果仍無法告訴教師什麼有效。\n\n概念講解：最小有效修正要對準病因所在的環節：證據顯示哪一步斷掉，就修哪一步，其餘保留。每次修正留一筆版本紀錄：舊版本是什麼、新版本改了什麼、依據哪份證據、預期看到什麼變化。紀錄齊全，下一次結果才能告訴您修正是否有效；紀錄缺漏，設計就只能憑記憶演進。\n\n依證據修正的原理，是分層與最小有效。先判斷問題出在哪一層：活動層是練習方式與支援不對，證據層是任務或規準讓學生無從表現，目標層是目標本身不切實際。順序由小到大，先活動、後證據、最後才動目標，避免一遇落差就降標準。每次修正寫明舊版本、新版本、理由與預期結果，版本紀錄讓修正可追溯、可回退。邊界是：最小修正不等於敷衍，如果證據顯示整層設計錯誤，就要果斷改那一層；紀律在於對準證據，不在於改得小。",
+            "en": "Evidence-based revision is not rewriting everything; it targets the design link most likely causing the problem with the smallest sufficient change. Link evidence, explanation, and expected result, and keep the old version for comparison. Changing too much again prevents learning what worked.\n\nConcept in depth: the smallest effective revision targets the link where the cause sits — repair the step the evidence shows breaking, and keep the rest. Each revision leaves a version record: what the old version was, what the new version changed, which evidence it rests on, and what change is expected. With complete records, the next result can tell you whether the revision worked; without them, the design evolves on memory alone.\n\nThe principle of evidence-based revision is layering and minimal effectiveness. First locate the layer: activities, where practice or support is wrong; evidence, where task or criteria give students no way to perform; goals, where the goal itself is unrealistic. Move small to large, activities first, evidence next, goals last, avoiding lowered standards at the first gap. Record old version, new version, reason, and expected result each time, so revision stays traceable and reversible. The boundary: minimal does not mean token; if evidence indicts a whole layer, change that layer decisively. Discipline means aiming at evidence, not changing little."
+          }
+        },
+        {
+          "id": "m8-example-8-6",
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範：8.6 依證據修正與版本更新",
+            "en": "Demonstration: 8.6 Evidence-Based Revision and Versioning"
+          },
+          "items": [
+            {
+              "id": "m8-example-8-6-step-1",
+              "body": {
+                "zh": "示範與常見錯誤：正例：作品顯示學生不會連結證據，教師只新增連結示範與一題練習，保存新版本理由。常見錯誤：因成績不佳就換掉整個單元，舊設計的有效部分也一併消失。對比可見，正例修正精準，錯誤做法成本高且無法歸因。",
+                "en": "Worked example and common errors: Positive example: work shows weak evidence links, so the teacher adds modelling and one practice item, recording the rationale. Common error: replacing the whole unit after poor scores, losing effective parts. Precise revision is cheaper and learnable."
+              }
+            },
+            {
+              "id": "m8-example-8-6-step-2",
+              "body": {
+                "zh": "好壞對照拆解：正例只新增連結示範與一題練習，改變小、對準病因，效果可歸因，舊設計有效的部分也保留下來。常見錯誤因成績不佳換掉整個單元，成本最高、資訊最少：新單元若變好，不知道是新內容還是新鮮感；若沒變好，也不知道舊設計哪裡本來是對的。修正的勇氣不在改得多，而在改得準。",
+                "en": "Good versus weak, broken down: the good example adds only a linking demonstration and one practice item — a small change aimed at the cause, with attributable effect, keeping what already worked in the old design. The common error replaces the whole unit over poor results: highest cost, least information. If the new unit improves, you cannot tell new content from novelty; if it does not, you cannot tell which parts of the old design were right. The courage in revision is not changing much, but changing accurately."
+              }
+            },
+            {
+              "id": "m8-example-8-6-step-3",
+              "body": {
+                "zh": "原版修正三層一起動。我起疑的線索是：目標降低後，作品變整齊無法解釋，修正與證據的關係也斷了。逐步改：先回到證據，追問不切題多發生在接不住回答，問題在活動層；只改一項，新增抽卡接話練習，目標與評量維持；寫明預期，下一輪切題追問比例上升，並保留舊版本對照。改完的好版本，改動小而指向明確。改過頭的反例是每次只改一個標點、調整一分鐘，證據明明指向整層問題卻不敢動，修正變成拖延，學生一再經歷同一個缺口。",
+                "en": "The original revision moved all three layers at once. My clue: after lowering the goal, tidier work explained nothing and the link between revision and evidence was broken. The revision: return to evidence, where off-target follow-ups mostly follow unhandled answers, an activity-layer problem; change one thing, adding card-draw response practice, holding goal and assessment steady; state the expectation, a higher share of apt follow-ups next round, and keep the old version for comparison. The improved version changes little with clear aim. The overdone version tweaks one punctuation mark or one minute at a time, afraid to touch a layer evidence clearly indicts; revision becomes delay and students meet the same gap repeatedly."
+              }
+            }
+          ]
+        },
+        {
+          "id": "s86-compare",
+          "type": "compare",
+          "title": {
+            "zh": "證據修正對照",
+            "en": "Evidence-based revision compared"
+          },
+          "columns": [
+            {
+              "zh": "看似做到、其實還差一步",
+              "en": "Looks done, actually a step short"
+            },
+            {
+              "zh": "真正對準的做法",
+              "en": "Truly aligned practice"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "修正範圍",
+                "en": "Scope"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "目標、評量、活動一起大改",
+                    "en": "Goal, assessment, and activities all overhauled"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "先改最可能的那一層一項",
+                    "en": "Change one item in the most likely layer first"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "修正順序",
+                "en": "Order"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "先降目標求整齊",
+                    "en": "Lower the goal for tidiness"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "活動、證據、目標由小到大",
+                    "en": "Activities, evidence, goals, small to large"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "版本紀錄",
+                "en": "Version record"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "改完說不清理由",
+                    "en": "Reasons forgotten after revising"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "舊版、新版、理由、預期寫清",
+                    "en": "Old, new, reason, and expectation recorded"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "guided-text",
+          "type": "text",
+          "body": {
+            "zh": "給您半成品：試教後發現學生提問卡住，人物介紹寫不下去。下面哪一個修正最合適？\n\n判斷時請先問兩件事：卡點發生在哪一層——活動、證據還是目標？哪一個選項對準卡點，又不降低目標？先寫下您的理由，再選。理由寫得出來，選擇才有依據；這正是本節要練的判斷順序。",
+            "en": "Here is a half-finished report: after teaching, students stalled on questioning and could not continue the profile. Which revision fits best?\n\nBefore choosing, ask two things: at which layer does the sticking point sit — activity, evidence, or goal? And which option targets that point without lowering the goal? Write your reason first, then choose. A choice with a stated reason has a basis; that order of judgment is exactly what this section practises."
+          },
+          "variant": "note"
+        },
+        {
+          "id": "guided-choice",
+          "type": "choice",
+          "prompt": {
+            "zh": "選一個修正",
+            "en": "Choose a revision"
+          },
+          "options": [
+            {
+              "id": "scaffold",
+              "label": {
+                "zh": "活動層：加提問句框與互訪預演",
+                "en": "Activity layer: add question frames and interview rehearsal"
+              },
+              "feedback": {
+                "zh": "對。卡點在先備能力，先補鷹架。",
+                "en": "Yes. The stall is a prerequisite; add scaffolding first."
+              }
+            },
+            {
+              "id": "goal",
+              "label": {
+                "zh": "目標層：取消人物介紹，改寫十句",
+                "en": "Goal layer: cancel the profile, write ten sentences instead"
+              },
+              "feedback": {
+                "zh": "一遇落差就降目標，遷移就沒了。",
+                "en": "Lowering the goal at the first gap removes transfer."
+              }
+            },
+            {
+              "id": "score",
+              "label": {
+                "zh": "證據層：把規準改寬鬆",
+                "en": "Evidence layer: loosen the rubric"
+              },
+              "feedback": {
+                "zh": "規準寬鬆不解決提問卡住。",
+                "en": "A looser rubric does not unblock questioning."
+              }
+            },
+            {
+              "id": "repeat",
+              "label": {
+                "zh": "把文法再講兩遍",
+                "en": "Explain the grammar twice more"
+              },
+              "feedback": {
+                "zh": "卡點不在文法理解，在提問能力。",
+                "en": "The stall is questioning ability, not grammar understanding."
+              }
+            }
+          ]
+        },
+        {
+          "id": "s86-judge",
+          "type": "reflection",
+          "prompt": {
+            "zh": "先幫別人修半成品：一份修正報告寫著「學生表現不佳，已全面調整教案，期待改善」。請您指出這份報告缺了什麼，並改寫成可追溯的修正紀錄開頭。",
+            "en": "First repair someone else's draft: a revision report reads, 'Performance was weak, so the plan was comprehensively adjusted; improvement expected.' Name what is missing and rewrite its opening as a traceable record."
+          },
+          "hint": {
+            "zh": "先寫下您的判斷與線索，寫完再讀下方參考解析。",
+            "en": "Write your judgement and clues first, then read the reference answer below."
+          }
+        },
+        {
+          "id": "s86-answer",
+          "type": "text",
+          "body": {
+            "zh": "參考解析：缺的是證據指向哪一層、改了什麼、為什麼、預期什麼結果，也沒有舊版本可對照。合格開頭例如：「證據顯示追問多卡在接不住回答，屬活動層問題；舊版只練肯定回答，新版新增抽卡接話練習，目標與評量不變，預期下一輪切題追問比例上升。」解析是示範判斷，您自己的修正在節尾唯一任務完成。",
+            "en": "Reference answer: missing are which layer evidence indicts, what changed, why, what result is expected, and the old version for comparison. A sound opening: 'Evidence shows follow-ups stall on unhandled answers, an activity-layer problem; the old version practised only affirmative answers, the new version adds card-draw response practice, goal and assessment unchanged, expecting a higher share of apt follow-ups next round.' This demonstrates judgement; your own revision belongs in the single task at the end of this section."
+          },
+          "variant": "note"
+        },
+        {
+          "id": "m8-check-8-6",
+          "type": "choice",
+          "prompt": {
+            "zh": "最佳修正原則是什麼？",
+            "en": "What is the best revision principle?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "一次全面重寫",
+                "en": "Rewrite everything at once"
+              },
+              "feedback": {
+                "zh": "全面重寫無法判斷何者有效。",
+                "en": "Total rewrite prevents attribution."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "針對證據做最小有效改變",
+                "en": "Make the smallest effective change targeted at evidence"
+              },
+              "feedback": {
+                "zh": "正確，精準修正能保留有效部分並可檢驗。",
+                "en": "Correct. Precise revision preserves strengths and stays testable."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "只改文件格式",
+                "en": "Change only formatting"
+              },
+              "feedback": {
+                "zh": "格式改變不能解決學習問題。",
+                "en": "Formatting cannot solve learning problems."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "等待下學期再處理",
+                "en": "Wait until next term"
+              },
+              "feedback": {
+                "zh": "延後會讓已知問題持續影響學生。",
+                "en": "Delay lets known problems keep affecting learners."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "修正要由證據引導，幅度最小但足夠。",
+            "en": "Revision should be evidence-led, minimal, and sufficient."
+          },
+          "hint": {
+            "zh": "請您找最可能造成問題的那一環。",
+            "en": "Find the link most likely causing the problem."
+          },
+          "explanation": {
+            "zh": "最小有效改變能檢驗解釋，也保留原設計長處。",
+            "en": "Smallest effective change tests the explanation and preserves strengths."
+          }
+        },
+        {
+          "id": "m8-task-8-6",
+          "type": "reflection",
+          "prompt": {
+            "zh": "請您依證據完成一項修正，寫明舊版本、新版本、理由與預期結果。",
+            "en": "Complete one evidence-based revision, documenting old version, new version, reason, and expected result."
+          },
+          "hint": {
+            "zh": "修正前先保存舊版本，不要直接覆蓋。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+            "en": "Save the old version before revising; do not overwrite it. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+          }
+        }
+      ]
     },
     {
-     "id": "m8-task-8-5",
-     "type": "reflection",
-     "prompt": {
-      "zh": "請您選一個結果寫出兩種解釋，各自預測一項可觀察證據與檢查方法。",
-      "en": "Choose one result, write two explanations, and predict observable evidence and a check for each."
-     },
-     "hint": {
-      "zh": "把學生因素與設計因素都納入考慮。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
-      "en": "Consider both learner and design factors. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
-     }
+      "id": "s87",
+      "title": {
+        "zh": "8.7 期末十件彙整與回看起點",
+        "en": "8.7 Final Portfolio of Ten and Revisiting the Start"
+      },
+      "minutes": 23,
+      "blocks": [
+        {
+          "id": "m8-obj-8-7",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：完成本節後，您能彙整期末十件證據，並回看起點模組的初始理解與改變。\n\n本節建議時間 35 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
+            "en": "Section goal: By the end, you can assemble ten final evidence items and revisit your initial understanding from the opening module.\n\nSuggested time for this section: 35 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
+          },
+          "variant": "goal"
+        },
+        {
+          "id": "s87-scene",
+          "type": "text",
+          "body": {
+            "zh": "先走進這間教室：期末要彙整十件證據，林老師打開資料夾，檔案散在各處：原始教案在雲端、規準在紙本、試教紀錄在筆記本、學生作品照片在手機。她逐件找、逐件補說明，花了整個下午，最後交出的清單每件都齊全，卻看不出故事：哪件證明目標、哪件證明證據對齊、哪件顯示修正前後差異，讀者要自己猜。更可惜的是，她翻到課程起點寫的初始理解，發現自己的想法早就變了，卻沒有留下對照，成長的證據反而最先遺失。",
+            "en": "Step into this classroom: assembling the final ten pieces of evidence, Teacher Lin opens her folders to find files scattered everywhere: the original plan in the cloud, criteria on paper, trial records in a notebook, photos of student work on her phone. She hunts piece by piece, adding explanations, spending the whole afternoon; the final list is complete yet tells no story, leaving readers to guess which piece proves the goal, which proves alignment, and which shows change across revision. Worse, she finds her starting understanding from the course's beginning and realises her thinking changed long ago with no comparison kept; evidence of growth was lost first."
+          },
+          "variant": "scene"
+        },
+        {
+          "id": "m8-concept-8-7",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "8.7 期末十件彙整與回看起點",
+            "en": "8.7 Final Portfolio of Ten and Revisiting the Start"
+          },
+          "body": {
+            "zh": "期末彙整不是把所有文件堆在一起，而是用十件關鍵證據呈現設計、實踐、分析與修正的完整鏈條。每件證據都要說明它證明什麼、限制是什麼、與其他證據如何連結。回看起點能讓教師看見自己對逆向設計的理解如何改變，也能誠實標出尚未解決的問題。\n\n概念講解：十件證據是一條鏈，不是十份文件。鏈的順序呈現您的思考：起點理解、預期成果、評量證據、學習活動、對齊檢核、試教紀錄、作品分析、修正版本、回看反思。每件請寫三行：它證明什麼、它的限制是什麼、它與前後件如何連結。回看起點時對照 M0 的初始理解，具體指出哪個想法被證據改變了。\n\n期末十件的原理，是用一組證據講一個完整的設計故事：從原始問題、預期成果、表現任務、規準、活動、對齊檢核，到試教紀錄與修正報告，逐件證明一件事，並誠實標示限制。彙整不是蒐集，關鍵在連結：每件寫明證明事項、限制與它跟前後件的關係，讀者才能沿著證據走完您的判斷。回看起點則把初始理解與現在對照，改變本身就是學習證據。邊界是：十件齊全不等於十件都強，待補就標待補，限制寫清楚，比把弱證據包裝成強證據更可信。",
+            "en": "Final assembly is not piling up documents; ten key items should show the full chain of design, practice, analysis, and revision. Each item needs what it proves, its limits, and how it links to others. Revisiting the start reveals changed understanding and unresolved questions honestly.\n\nConcept in depth: the ten pieces form a chain, not ten documents. Their order presents your thinking: starting understanding, intended outcomes, assessment evidence, learning activities, alignment audit, trial record, work analysis, revised version, and looking-back reflection. For each piece write three lines — what it proves, what its limits are, and how it connects to its neighbours. When looking back, compare against your M0 starting understanding and name concretely which idea the evidence changed.\n\nThe principle of the final ten is telling one complete design story with a set of evidence: original problem, expected outcomes, performance task, criteria, activities, alignment review, trial records, and revision report, each proving one thing with limits honestly stated. Assembly is not collection; the key is linkage, each piece stating what it proves, its limits, and its relation to neighbours, so readers can walk your judgement along the evidence. Revisiting the start contrasts initial understanding with the present, and the change itself is learning evidence. The boundary: ten complete pieces are not ten strong pieces; mark gaps as gaps and state limits, which is more credible than packaging weak evidence as strong."
+          }
+        },
+        {
+          "id": "m8-example-8-7",
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範：8.7 期末十件彙整與回看起點",
+            "en": "Demonstration: 8.7 Final Portfolio of Ten and Revisiting the Start"
+          },
+          "items": [
+            {
+              "id": "m8-example-8-7-step-1",
+              "body": {
+                "zh": "示範與常見錯誤：正例：十件證據從初始目標、評量、活動、試教紀錄到修正版本依序排列，並附回看反思。常見錯誤：只交最漂亮的教案，刪去失敗紀錄與學生證據。對比可見，正例呈現學習歷程，錯誤彙整只呈現包裝成果。",
+                "en": "Worked example and common errors: Positive example: ten items run from initial goals through assessment, activities, trial records, and revised versions with reflection. Common error: submitting only the polished plan and deleting failures and learner evidence. A portfolio should show learning, not only packaging."
+              }
+            },
+            {
+              "id": "m8-example-8-7-step-2",
+              "body": {
+                "zh": "好壞對照拆解：正例保留失敗紀錄與學生證據，讀者看得見設計如何被證據推動，學習歷程因此可信。常見錯誤只交最漂亮的教案，刪去試教與修正——那證明的是包裝能力，不是逆向設計能力。彙整時若某件證據缺失，請標示待補並寫補齊計畫，誠實的缺口比補造的完整更有價值。",
+                "en": "Good versus weak, broken down: the good example keeps failure records and student evidence, so readers see the design being moved by evidence and the learning journey becomes credible. The common error submits only the prettiest plan, deleting trial and revision — that proves packaging ability, not backward-design ability. If a piece of evidence is missing, mark it as pending with a plan to complete it; an honest gap is worth more than manufactured completeness."
+              }
+            },
+            {
+              "id": "m8-example-8-7-step-3",
+              "body": {
+                "zh": "原版清單十件齊全卻沒有連結。我起疑的線索是：每件說明都在描述檔案內容，沒有一件寫證明什麼、限制是什麼。逐步改：逐件補三欄，證明事項、限制、連結，例如試教紀錄證明活動層缺口，限制是單班單次，連結到修正報告的改動；最後加回看起點，對照初始理解與現在的判斷差異。改完的好版本，讀者能沿證據讀懂整個設計。改過頭的反例是把十件做成精美簡報，每頁修飾過度、只放成功畫面，限制與待補全消失，作品看起來完美，卻失去證據的可信度。",
+                "en": "The original list had all ten pieces with no linkage. My clue: every note described file contents, none stated what it proved or its limits. The revision: add three fields per piece, what it proves, its limits, and its links, for example trial records proving an activity-layer gap, limited to one class and one round, linking to the revision report's change; finally revisit the start, contrasting initial understanding with present judgement. In the improved version, readers follow the evidence through the whole design. The overdone version turns the ten into a polished presentation of success scenes only, limits and gaps vanished; it looks perfect and loses evidentiary credibility."
+              }
+            }
+          ]
+        },
+        {
+          "id": "s87-compare",
+          "type": "compare",
+          "title": {
+            "zh": "期末彙整對照",
+            "en": "Final assembly compared"
+          },
+          "columns": [
+            {
+              "zh": "看似做到、其實還差一步",
+              "en": "Looks done, actually a step short"
+            },
+            {
+              "zh": "真正對準的做法",
+              "en": "Truly aligned practice"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "彙整方式",
+                "en": "Assembly"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "十件蒐齊就交",
+                    "en": "Collect ten and submit"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "逐件寫證明、限制、連結",
+                    "en": "Each piece: proof, limits, links"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "故事完整性",
+                "en": "Story"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "讀者自己猜關係",
+                    "en": "Readers guess the relations"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "沿證據讀懂設計判斷",
+                    "en": "Readers follow the design judgement"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "回看起點",
+                "en": "Revisiting the start"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "初始理解遺失或未對照",
+                    "en": "Initial understanding lost or uncompared"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "對照改變，改變即證據",
+                    "en": "Contrast the change; change is evidence"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s87-judge",
+          "type": "reflection",
+          "prompt": {
+            "zh": "先幫別人修半成品：一份清單逐件寫著檔名與日期，第十件試教紀錄標示「已完成」。請您指出這份清單還缺什麼，讀者才讀得懂故事。",
+            "en": "First repair someone else's draft: a list gives each piece's filename and date, with the tenth, trial records, marked complete. Name what is still missing for readers to follow the story."
+          },
+          "hint": {
+            "zh": "先寫下您的判斷與線索，寫完再讀下方參考解析。",
+            "en": "Write your judgement and clues first, then read the reference answer below."
+          }
+        },
+        {
+          "id": "s87-answer",
+          "type": "text",
+          "body": {
+            "zh": "參考解析：缺的是每件證明什麼、限制是什麼、與前後件如何連結；「已完成」只說狀態，不說證據強度。補上三欄並誠實標示待補與限制，清單才從檔案目錄變成證據故事。這十件與節尾任務是同一份期末作品的欄位，不是額外作業；解析是示範判斷。",
+            "en": "Reference answer: missing are what each piece proves, its limits, and how it links to neighbours; 'complete' states status, not evidence strength. Adding those fields and honestly marking gaps and limits turns a file catalogue into an evidence story. These ten pieces and the end-of-section task are fields of one final work, not extra assignments; this answer demonstrates judgement."
+          },
+          "variant": "note"
+        },
+        {
+          "id": "m8-check-8-7",
+          "type": "choice",
+          "prompt": {
+            "zh": "期末十件彙整最重要的是什麼？",
+            "en": "What matters most in the ten-item final portfolio?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "文件看起來最精美",
+                "en": "Documents look polished"
+              },
+              "feedback": {
+                "zh": "精美不能證明設計與實踐鏈條完整。",
+                "en": "Polish does not prove a complete evidence chain."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "證據鏈完整且能回看理解改變",
+                "en": "A complete evidence chain showing changed understanding"
+              },
+              "feedback": {
+                "zh": "正確，彙整要呈現歷程與判斷。",
+                "en": "Correct. It should show process and judgment."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "只保留成功紀錄",
+                "en": "Keeping only successes"
+              },
+              "feedback": {
+                "zh": "刪去失敗會掩蓋重要學習。",
+                "en": "Deleting failures hides important learning."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "件數越多越好",
+                "en": "More items is always better"
+              },
+              "feedback": {
+                "zh": "數量不能取代選擇與連結。",
+                "en": "Quantity cannot replace selection and linkage."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "彙整重在證據鏈、限制說明與回看反思。",
+            "en": "Assembly emphasises evidence chain, limits, and reflection."
+          },
+          "hint": {
+            "zh": "請您檢查十件是否能串成完整故事。",
+            "en": "Check whether the ten items form a complete story."
+          },
+          "explanation": {
+            "zh": "完整鏈條能顯示設計如何經實踐與證據而改進。",
+            "en": "A complete chain shows how design improved through practice and evidence."
+          }
+        },
+        {
+          "id": "m8-task-8-7",
+          "type": "reflection",
+          "prompt": {
+            "zh": "請您列出期末十件清單，逐件寫明證明事項、限制與連結，並完成回看起點反思。",
+            "en": "List the final ten items with what each proves, its limits, and links, then reflect on the opening module."
+          },
+          "hint": {
+            "zh": "保留一項失敗或未解問題，誠實說明下一步。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+            "en": "Keep one failure or unresolved issue and state the next step honestly. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s88",
+      "title": {
+        "zh": "8.8 跨單元遷移與四週追蹤",
+        "en": "8.8 Transfer Across Units and Four-Week Follow-Up"
+      },
+      "minutes": 64,
+      "blocks": [
+        {
+          "id": "m8-obj-8-8",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：完成本節後，您能規劃跨單元遷移，並把四週後追蹤列為待完成事項。\n\n本節建議時間 30 分鐘（規劃值，待真人試學實測）。",
+            "en": "Section goal: By the end, you can plan transfer across units and schedule four-week follow-up as pending work.\n\nSuggested time for this section: 30 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
+          },
+          "variant": "goal"
+        },
+        {
+          "id": "s88-scene",
+          "type": "text",
+          "body": {
+            "zh": "先走進這間教室：課程最後一週，陳老師把逆向設計用在新單元上，寫得比第一次順很多。她很想宣布自己已經學會遷移，但新單元還沒真的教，四週後的追蹤也還沒到。她在紀錄上誠實寫下三種狀態：遷移計畫已寫、課堂執行待進行、四週追蹤待完成。這個誠實很重要：計畫證明她能獨立設計，執行與追蹤才證明設計在真實課堂站得住。把待完成寫成已完成，是整門課最後、也最容易犯的證據錯誤。",
+            "en": "Step into this classroom: in the course's final week, Teacher Chen applies backward design to a new unit, far more fluently than the first time. She wants to declare she has learned to transfer, but the new unit is untaught and the four-week follow-up has not arrived. She honestly records three states: transfer plan written, classroom execution pending, four-week follow-up outstanding. That honesty matters: the plan proves independent design, while execution and follow-up prove the design stands in a real classroom. Writing pending as done is the course's final and easiest evidence error."
+          },
+          "variant": "scene"
+        },
+        {
+          "id": "m8-concept-8-8",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "8.8 跨單元遷移與四週追蹤",
+            "en": "8.8 Transfer Across Units and Four-Week Follow-Up"
+          },
+          "body": {
+            "zh": "跨單元遷移檢驗的是教師能否把逆向設計原則用到新主題，而不是複製上一單元活動。四週追蹤應在未來實際教學後檢查學生證據與設計調整，在完成前只能標示待追蹤，不能提前宣稱成效。追蹤計畫要先寫明日期、指標、分母與要保存的作品類型。\n\n概念講解：遷移帶走的是原則與工具，不是活動本身。核心理解的寫法、對齊矩陣、觀察指標與分母的紀錄方式，這些可以進新單元；上一單元的題材與活動形式，換了主題未必成立。四週追蹤請在課程結束前就排定：日期、指標、分母、要保存的作品類型先寫好，狀態標示待追蹤——計畫先行，宣稱等證據。\n\n跨單元遷移的原理，是換全新主題、撤除模板與協助，檢驗帶走的是判斷方法還是範例記憶。遷移計畫要寫清新單元的成果、證據、活動順序與三者對齊，四週追蹤則排定日期、指標、分母與待追蹤標示，讓未來的證據有位置可放。狀態分辨是紀律核心：計畫、執行、結果三種狀態分開寫，不互相冒充。邊界是：遷移不要求一次完美，新單元出現新缺口很正常；重要的是您能獨立發現並修正，而不是假裝沒有缺口。四週追蹤到時回來填，證據鏈才算閉合。",
+            "en": "Transfer across units tests whether backward design principles apply to a new topic, not whether previous activities are copied. Four-week follow-up must wait for real teaching and learner evidence; until then it is pending, not proven impact. Plan the date, indicators, denominator, and work samples in advance.\n\nConcept in depth: transfer carries principles and tools, not the activities themselves. How to write core understandings, the alignment matrix, and recording indicators with denominators can enter a new unit; the previous unit's topics and activity formats may not survive a change of theme. Schedule the four-week follow-up before the course ends — date, indicator, denominator, and the kinds of work to keep, all written in advance, status marked as pending. Plan first; claims wait for evidence.\n\nThe principle of cross-unit transfer is changing to a wholly new topic, removing templates and assistance, and testing whether judgement or example memory was carried away. The transfer plan states the new unit's outcomes, evidence, activity sequence, and their alignment; the four-week follow-up schedules date, indicators, denominator, and pending markers so future evidence has a place to land. Separating states is the core discipline: plan, execution, and results written apart, none impersonating another. The boundary: transfer need not be perfect first time, and new gaps in a new unit are normal; what matters is finding and fixing them independently, not pretending they are absent. Returning at four weeks to complete the record closes the evidence chain."
+          }
+        },
+        {
+          "id": "m8-example-8-8",
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範：8.8 跨單元遷移與四週追蹤",
+            "en": "Demonstration: 8.8 Transfer Across Units and Four-Week Follow-Up"
+          },
+          "items": [
+            {
+              "id": "m8-example-8-8-step-1",
+              "body": {
+                "zh": "示範與常見錯誤：正例：教師把對齊審查用到新單元，並排定四週後以相同指標檢查作品，狀態標示待追蹤。常見錯誤：課程結束當天就宣稱長期成效顯著。對比可見，正例尊重證據時間，錯誤宣稱把計畫當結果。",
+                "en": "Worked example and common errors: Positive example: alignment review is applied to a new unit, with four-week work checks scheduled and marked pending. Common error: claiming significant long-term impact on the final course day. Plans are not results."
+              }
+            },
+            {
+              "id": "m8-example-8-8-step-2",
+              "body": {
+                "zh": "好壞對照拆解：正例把對齊審查用到新單元，並以相同指標排定四週後檢查，狀態誠實標示待追蹤——方法已遷移，成效待證據。常見錯誤在課程結束當天宣稱長期成效顯著，把計畫當結果，把期待當證據。請您分辨兩句話：「我已排定追蹤」是事實，「學生將長期進步」是預測；報告裡兩者不能混寫。",
+                "en": "Good versus weak, broken down: the good example applies the alignment audit to a new unit, schedules a check four weeks later with the same indicator, and honestly marks the status as pending — the method has transferred, the effect awaits evidence. The common error claims significant long-term effects on the day the course ends, treating a plan as a result and hope as evidence. Distinguish two sentences: \"I have scheduled follow-up\" is a fact; \"students will improve long-term\" is a prediction. They must not be written as one in a report."
+              }
+            },
+            {
+              "id": "m8-example-8-8-step-3",
+              "body": {
+                "zh": "原版紀錄把遷移寫成已完成。我起疑的線索是：新單元還沒教，四週追蹤日期還沒到，結論跑在證據前面。逐步改：把同一份期末作品分成三個欄位，十件組裝與自評、遷移計畫與四週追蹤排程、無協助遷移任務的獨立設計；每欄標示狀態，計畫完成、執行待進行、追蹤待完成。改完的好版本，誠實而且可追蹤。改過頭的反例是為了證明遷移，同時開三個新單元、寫三份計畫，每份都淺，追蹤全落空，遷移變成產量表演。",
+                "en": "The original record wrote transfer as completed. My clue: the new unit was untaught and the follow-up date unarrived, so the conclusion ran ahead of evidence. The revision: split one final work into three fields, the ten-piece assembly with self-assessment, the transfer plan with four-week follow-up scheduled, and the unaided transfer design; label each field's state, plan done, execution pending, follow-up outstanding. The improved version is honest and trackable. The overdone version opens three new units with three plans to prove transfer, each shallow, every follow-up missed; transfer becomes a volume performance."
+              }
+            }
+          ]
+        },
+        {
+          "id": "s88-compare",
+          "type": "compare",
+          "title": {
+            "zh": "遷移與追蹤對照",
+            "en": "Transfer and follow-up compared"
+          },
+          "columns": [
+            {
+              "zh": "看似做到、其實還差一步",
+              "en": "Looks done, actually a step short"
+            },
+            {
+              "zh": "真正對準的做法",
+              "en": "Truly aligned practice"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "狀態標示",
+                "en": "State labels"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "待完成寫成已完成",
+                    "en": "Pending written as done"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "計畫、執行、結果分開標示",
+                    "en": "Plan, execution, and results labelled apart"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "遷移條件",
+                "en": "Transfer conditions"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "照範例換名詞",
+                    "en": "Example with nouns swapped"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "新主題、無模板、無協助獨立設計",
+                    "en": "New topic, no template, unaided design"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "四週追蹤",
+                "en": "Four-week follow-up"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "寫完計畫就結束",
+                    "en": "Ends when the plan is written"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "排日期、指標、分母，到時回填",
+                    "en": "Date, indicators, denominator scheduled and completed later"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m8-output",
+          "type": "reflection",
+          "prompt": {
+            "zh": "同一份期末作品欄位一（組裝與自評）：組裝期末任務十項並自評對照規準：一原始教案與問題分析、二預期學習成果、三長期遷移目標、四核心理解與核心問題、五表現任務、六評量規準、七形成性評量、八完整學習活動與教學流程、九教學對齊檢核表、十試教紀錄與修正報告。逐項標示完成或待補，並用規準描述自評：成果、理解遷移、評量、對齊、可行、反思六面向，各寫做到與還沒做到，不打分數。存在這台裝置。",
+            "en": "Field one of one final work (assembly and self-assessment): Assemble the ten final-task pieces and self-check against the rubric: one, original plan and problem analysis; two, expected learning results; three, long-term transfer goals; four, enduring understandings and essential questions; five, performance task; six, rubric; seven, formative assessment; eight, full learning activities and teaching flow; nine, alignment checklist; ten, teaching record and revision report. Mark each done or pending, then self-check six aspects — results, understanding and transfer, assessment, alignment, feasibility, reflection — writing “there” and “not yet” for each, with no scores. Kept on this device."
+          },
+          "hint": {
+            "zh": "待補的項目寫明下一步與時間；自評寫描述，不寫分數。",
+            "en": "For pending pieces, write the next step and timing; self-check in descriptions, not scores."
+          }
+        },
+        {
+          "id": "feedback-text",
+          "type": "text",
+          "body": {
+            "zh": "三個誤解：一，試教不順不代表設計失敗，證據正是設計的一部分。二，修正不是降目標，先改活動與鷹架。三，自評不是打分數，是對照規準描述找下一步。同儕審查在社群建立前，先以自評與規準對照替代，並誠實標示；成果發表可先在班級或同儕小圈進行。",
+            "en": "Three misconceptions. One: a rough first teaching does not mean the design failed; evidence is part of design. Two: revision is not lowering the goal; change activities and scaffolding first. Three: self-checking is not scoring; it compares against rubric descriptions to find the next step. Before a peer community exists, self-review stands in, honestly labelled; sharing results can start with your class or a small peer circle."
+          },
+          "variant": "note"
+        },
+        {
+          "id": "transfer-text",
+          "type": "text",
+          "body": {
+            "zh": "這一輪的修正報告，是下一單元設計的起點。把核心理解的寫法、對齊矩陣、觀察指標帶到新單元，設計速度會變快，判斷也會變準。課程結束後四週，挑一個新單元獨立設計一次，就是遷移的證據。\n\n選工具依卡點選一個，不要全帶：目標不可驗證先帶核心理解寫法，活動與評量脫節先帶對齊矩陣，憑印象修正先帶觀察指標與分母。",
+            "en": "This round's revision report is the starting point for the next unit. Carrying enduring-understanding writing, the alignment matrix and observation indicators into a new unit makes design faster and judgement sharper. Four weeks after the course, designing one new unit independently is the evidence of transfer.\n\nChoose one tool by your sticking point: unverifiable goals, carry core-understanding writing; activities drifting from assessment, carry the alignment matrix; impression-based revision, carry indicators and denominators."
+          },
+          "variant": "note"
+        },
+        {
+          "id": "s88-judge",
+          "type": "reflection",
+          "prompt": {
+            "zh": "先幫別人修半成品：一份紀錄寫著「已完成跨單元遷移，四週後效果良好」，但新單元下個月才教。請您指出狀態錯誤，並改寫成誠實的標示。",
+            "en": "First repair someone else's draft: a record reads, 'Cross-unit transfer completed, four-week results good', but the new unit is taught next month. Name the state error and rewrite it honestly."
+          },
+          "hint": {
+            "zh": "先寫下您的判斷與線索，寫完再讀下方參考解析。",
+            "en": "Write your judgement and clues first, then read the reference answer below."
+          }
+        },
+        {
+          "id": "s88-answer",
+          "type": "text",
+          "body": {
+            "zh": "參考解析：計畫、執行、結果被寫成同一件事，執行與追蹤都還沒發生。誠實標示是：「遷移計畫已完成，課堂執行待進行，四週追蹤已排定日期與指標、待回填。」本節的十件組裝、遷移計畫與無協助遷移任務是同一份期末作品的三個欄位，請依序完成，不要當成三份作業；解析是示範判斷。",
+            "en": "Reference answer: plan, execution, and results are written as one thing while execution and follow-up have not happened. Honest labelling: 'Transfer plan completed, classroom execution pending, four-week follow-up scheduled with date and indicators, to be completed later.' This section's ten-piece assembly, transfer plan, and unaided transfer task are three fields of one final work; complete them in order, not as three assignments. This answer demonstrates judgement."
+          },
+          "variant": "note"
+        },
+        {
+          "id": "m8-check-8-8",
+          "type": "choice",
+          "prompt": {
+            "zh": "四週追蹤尚未進行時應如何標示？",
+            "en": "How should four-week follow-up be labelled before it happens?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "已證明長期成效",
+                "en": "Long-term impact proven"
+              },
+              "feedback": {
+                "zh": "尚未追蹤，不能宣稱成效。",
+                "en": "Without follow-up, impact cannot be claimed."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "待追蹤，已排定指標與日期",
+                "en": "Pending, with indicators and date scheduled"
+              },
+              "feedback": {
+                "zh": "正確，誠實標示狀態與計畫。",
+                "en": "Correct. It honestly states status and plan."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "無需追蹤",
+                "en": "No follow-up needed"
+              },
+              "feedback": {
+                "zh": "沒有追蹤就無法知道遷移是否持久。",
+                "en": "Without follow-up, durability is unknown."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "學生一定會進步",
+                "en": "Learners will definitely improve"
+              },
+              "feedback": {
+                "zh": "保證結果超出證據。",
+                "en": "Guaranteed outcomes exceed evidence."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "未完成的追蹤只能標示待追蹤，不能宣稱成效。",
+            "en": "Unfinished follow-up is pending and cannot claim impact."
+          },
+          "hint": {
+            "zh": "請您分辨計畫、執行與結果三種狀態。",
+            "en": "Distinguish plan, execution, and result."
+          },
+          "explanation": {
+            "zh": "排定指標與日期使追蹤可執行，待追蹤標示保持誠實。",
+            "en": "Scheduled indicators make follow-up executable; pending labelling stays honest."
+          }
+        },
+        {
+          "id": "m8-task-8-8",
+          "type": "reflection",
+          "prompt": {
+            "zh": "同一份期末作品欄位二（遷移計畫與四週追蹤）：請您選一個新單元寫遷移計畫，並排定四週追蹤日期、指標、分母與待追蹤標示。",
+            "en": "Field two of one final work (transfer plan and four-week follow-up): Choose a new unit, write a transfer plan, and schedule four-week follow-up with indicators, denominator, and pending status."
+          },
+          "hint": {
+            "zh": "遷移的是原則與審查方法，不是複製活動。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+            "en": "Transfer principles and review methods, not copied activities. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+          }
+        },
+        {
+          "id": "fix30-transfer-intro",
+          "type": "text",
+          "body": {
+            "zh": "模組後任務（另計時間，請記錄您實際花的分鐘數）：與 M0 平行設計的情境判斷後測約 12 分鐘（尚未經試測校準，不宣稱已等值）；45 分鐘無提示遷移任務在後測之後進行。遷移任務規則：選一個您沒用逆向設計處理過的新單元，計時 45 分鐘，不使用 AI、不看範例與模板、不查本課程頁面，獨立寫出成果、證據與活動三者的對齊設計。寫完直接填在下方欄位，內容會進您的作品匣（期末作品「試教紀錄與修正報告」一併保存），不經 AI 處理。做不到完整沒關係，留下您真實的起點，之後對照規準再修。",
+            "en": "Post-module tasks (extra time; please record your actual minutes): the scenario post-test, parallel by design to M0, takes about 12 minutes (not yet calibrated by piloting; equivalence is not claimed); the 45-minute unprompted transfer task follows it. Transfer rules: choose a new unit you have not designed backwards before, set a 45-minute timer, use no AI, no examples or templates, and do not consult course pages; independently write an aligned design of outcomes, evidence, and activities. Write it in the field below; it enters your portfolio (saved with the capstone trial-and-revision piece) and is not processed by AI. An incomplete attempt is fine; keep your real starting point and revise later against the rubric."
+          },
+          "variant": "note"
+        },
+        {
+          "id": "m8-posttest-intro",
+          "type": "text",
+          "body": {
+            "zh": "接下來是六題情境判斷後測，和您在 M0 做的六題一一對應：同一個判斷重點、換一個教學情境。請憑您現在的判斷作答，第一次選的答案會和 M0 的第一次判斷並排對照，讓您看見自己的判斷哪裡變了、哪裡還沒變。這裡不打總分，也不排名；題目是平行設計，尚未經試測校準，所以對照是給您自己看的線索，不是能力分數。",
+            "en": "Next are six scenario post-test items, paired one-to-one with the six you answered in M0: the same judgement focus in a different teaching situation. Answer with your judgement now; your first pick on each item will be shown beside your first M0 judgement, so you can see where your judgement has changed and where it has not. No total score and no ranking; the items are parallel by design and not yet calibrated by piloting, so the contrast is a clue for you, not an ability score."
+          },
+          "variant": "note"
+        },
+        {
+          "id": "m8-posttest-b-outcomes",
+          "type": "choice",
+          "prompt": {
+            "zh": "情境判斷後測 1/6：哪一個學習成果的寫法最可驗證？",
+            "en": "Scenario post-test 1/6: Which learning outcome is most verifiable?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "學生欣賞詩歌之美。",
+                "en": "Students appreciate the beauty of poetry."
+              },
+              "feedback": {
+                "zh": "欣賞之美看不見、量不到；哪一句寫的是學生能展現的行為？",
+                "en": "Appreciating beauty cannot be seen or checked; which statement describes behaviour students can show?"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "學生能比較兩首詩的意象，並引用詩句支持判斷。",
+                "en": "Students can compare imagery in two poems and cite lines to support their judgement."
+              },
+              "feedback": {
+                "zh": "正是如此：主詞是學生、動作看得見，還要引用詩句支持判斷。",
+                "en": "Exactly: the subject is the student, the action is visible, and lines must be cited."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "教師完成詩歌單元的教學。",
+                "en": "The teacher finishes teaching the poetry unit."
+              },
+              "feedback": {
+                "zh": "教師教完是進度，不是學生學會的證據。",
+                "en": "The teacher finishing is coverage, not evidence students learned."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "學生對詩歌產生興趣。",
+                "en": "Students become interested in poetry."
+              },
+              "feedback": {
+                "zh": "興趣是感受；哪一句能直接驗證學生做到什麼？",
+                "en": "Interest is a feeling; which statement directly verifies what students can do?"
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "學習成果設計",
+            "en": "Learning outcomes design"
+          },
+          "hint": {
+            "zh": "看主詞是誰、動作看不看得見。",
+            "en": "Check who the subject is and whether the action is visible."
+          },
+          "explanation": {
+            "zh": "主詞是學生、動作可觀察、還要求引用證據，所以最可驗證。",
+            "en": "The subject is the student, the action is observable, and evidence must be cited."
+          }
+        },
+        {
+          "id": "m8-posttest-b-understanding",
+          "type": "choice",
+          "prompt": {
+            "zh": "情境判斷後測 2/6：學生背得出「了」的用法說明，也做對填空題。哪一項最能顯示他真正理解、能遷移？",
+            "en": "Scenario post-test 2/6: A student can recite the explanation of the particle le and answers fill-in items correctly. What best shows real understanding and transfer?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "更快背出用法說明。",
+                "en": "Reciting the explanation faster."
+              },
+              "feedback": {
+                "zh": "背得更快，能顯示他在新情境自己運用嗎？",
+                "en": "Would reciting faster show he can use it on his own in a new situation?"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "在沒有提示的自由對話中，自己選擇用「了」談完成的事。",
+                "en": "Choosing le unprompted in free conversation to talk about completed events."
+              },
+              "feedback": {
+                "zh": "正是如此：沒有提示、換了情境還能自己選擇使用，才顯示理解能遷移。",
+                "en": "Exactly: choosing it unprompted in a new situation shows transferable understanding."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "跟著教師朗讀例句。",
+                "en": "Reading example sentences aloud after the teacher."
+              },
+              "feedback": {
+                "zh": "跟著念例句是模仿發音；哪一項能顯示他不用提示也會自己用「了」？",
+                "en": "Reading example sentences aloud imitates pronunciation; which option shows he can use le on his own without prompts?"
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "填空小考拿到滿分。",
+                "en": "Scoring full marks on a fill-in quiz."
+              },
+              "feedback": {
+                "zh": "填空滿分顯示記得說明；哪一項更能顯示理解與遷移？",
+                "en": "A perfect fill-in score shows he remembers the explanation; which option better shows understanding and transfer?"
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "理解與遷移",
+            "en": "Understanding and transfer"
+          },
+          "hint": {
+            "zh": "哪一種證據最直接、提示最少？",
+            "en": "Which evidence is most direct with the least prompting?"
+          },
+          "explanation": {
+            "zh": "無提示情境中的自主選擇，才顯示理解能遷移。",
+            "en": "Unprompted choice in a new situation shows transferable understanding."
+          }
+        },
+        {
+          "id": "m8-posttest-b-assessment",
+          "type": "choice",
+          "prompt": {
+            "zh": "情境判斷後測 3/6：一位科學教師希望學生能夠分析實驗結果並提出解釋。以下哪一種評量最能直接驗證這項能力？",
+            "en": "Scenario post-test 3/6: A science teacher wants students to analyse experiment results and propose explanations. Which assessment most directly verifies that ability?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "默寫實驗步驟。",
+                "en": "Reciting the experiment steps from memory."
+              },
+              "feedback": {
+                "zh": "默寫步驟測的是記憶；題目要驗證的是分析結果並提出解釋。",
+                "en": "Reciting steps tests recall; the goal is analysing results and proposing explanations."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "列出用到的器材名稱。",
+                "en": "Listing the equipment used."
+              },
+              "feedback": {
+                "zh": "列出器材是回憶資訊；哪一項要求學生分析數據、提出解釋？",
+                "en": "Listing equipment is recalling information; which option asks students to analyse data and explain?"
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "比較兩組數據，提出解釋並指出證據。",
+                "en": "Comparing two data sets, proposing an explanation, and pointing to evidence."
+              },
+              "feedback": {
+                "zh": "正是如此：評量直接讓學生比較數據、提出解釋並指出證據。",
+                "en": "Exactly: the assessment makes students compare data, explain, and point to evidence."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "完成實驗紀錄表。",
+                "en": "Completing the experiment record sheet."
+              },
+              "feedback": {
+                "zh": "完成紀錄表是整理程序；它能直接顯示分析與解釋的判斷嗎？",
+                "en": "Completing a record sheet organises procedure; can it directly show analytical judgement?"
+              }
+            }
+          ],
+          "answer": "c",
+          "concept": {
+            "zh": "評量設計",
+            "en": "Assessment design"
+          },
+          "hint": {
+            "zh": "評量要求的動作，要和成果的動作一致。",
+            "en": "The action the assessment requires must match the outcome action."
+          },
+          "explanation": {
+            "zh": "分析與提出解釋，需要真的比較數據並用證據說話。",
+            "en": "Analysing and explaining require actually comparing data and arguing from evidence."
+          }
+        },
+        {
+          "id": "m8-posttest-b-learning",
+          "type": "choice",
+          "prompt": {
+            "zh": "情境判斷後測 4/6：最終任務是獨立向訪客介紹校園。哪一種安排最能幫助學生走到獨立？",
+            "en": "Scenario post-test 4/6: The final task is independently introducing the campus to a visitor. Which arrangement best helps students reach independence?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "先講完整套句型規則，再直接介紹。",
+                "en": "Teach all sentence rules first, then introduce directly."
+              },
+              "feedback": {
+                "zh": "先講完規則再直接介紹，中間少了什麼逐步放手的安排？",
+                "en": "Teaching all the rules first, then introducing at once: what gradual release is missing?"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "從範例與句框開始，逐步撤除提示，最後獨立介紹。",
+                "en": "Start with models and frames, fade prompts gradually, then introduce independently."
+              },
+              "feedback": {
+                "zh": "正是如此：鷹架逐步撤除，學生才走向獨立介紹。",
+                "en": "Exactly: scaffolding that gradually fades is what moves students toward independence."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "全程提供講稿讓學生照念。",
+                "en": "Provide a full script to read throughout."
+              },
+              "feedback": {
+                "zh": "全程照念講稿能走到獨立介紹嗎？想想提示該如何逐步撤除。",
+                "en": "Can reading a script the whole way lead to independent introduction? Think about how prompts should fade."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "每堂課都用小考確認進度。",
+                "en": "Confirm progress with a quiz every lesson."
+              },
+              "feedback": {
+                "zh": "小考確認進度，不等於練習獨立介紹；哪種安排有鷹架也有撤除？",
+                "en": "Quizzes check progress; they are not practice in introducing independently. Which arrangement scaffolds and then fades?"
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "學習歷程設計",
+            "en": "Learning process design"
+          },
+          "hint": {
+            "zh": "提示要怎麼變化，學生才走得到獨立？",
+            "en": "How must prompting change for students to reach independence?"
+          },
+          "explanation": {
+            "zh": "鷹架逐步撤除，獨立表現才會出現。",
+            "en": "Gradually fading scaffolds is what makes independent performance possible."
+          }
+        },
+        {
+          "id": "m8-posttest-b-alignment",
+          "type": "choice",
+          "prompt": {
+            "zh": "情境判斷後測 5/6：學習目標是學生能向訪客介紹校園。哪一項活動與目標最不對齊？",
+            "en": "Scenario post-test 5/6: The learning goal is that students can introduce the campus to a visitor. Which activity aligns least with the goal?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "兩人輪流當訪客與導覽員練習。",
+                "en": "Pairs take turns as visitor and guide."
+              },
+              "feedback": {
+                "zh": "輪流當訪客與導覽員正對準介紹目標；哪一項離這個目標最遠？",
+                "en": "Taking turns as visitor and guide fits the introduction goal; which option is furthest from it?"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "背誦校園建築的英文名稱並默寫。",
+                "en": "Memorising and dictating English names of campus buildings."
+              },
+              "feedback": {
+                "zh": "正是如此：默寫建築名稱練的是記憶，與向訪客介紹的目標距離最遠。",
+                "en": "Exactly: dictating building names practises memory, furthest from introducing to a visitor."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "寫一段介紹詞並互相回饋。",
+                "en": "Writing an introduction and giving peer feedback."
+              },
+              "feedback": {
+                "zh": "寫介紹詞並互相回饋，正對準介紹目標；再找最不對齊的一項。",
+                "en": "Writing an introduction and giving feedback fits the goal; look for the least aligned option."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "實際帶一位同學走一遍路線介紹。",
+                "en": "Actually guiding a classmate along the route."
+              },
+              "feedback": {
+                "zh": "實際帶同學走一遍也在練習介紹；哪一項與目標最不對齊？",
+                "en": "Actually guiding a classmate also practises introducing; which option aligns least with the goal?"
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "教學對齊",
+            "en": "Teaching alignment"
+          },
+          "hint": {
+            "zh": "哪一項活動練的動作，和目標要求的動作差最遠？",
+            "en": "Which activity practises an action furthest from the goal?"
+          },
+          "explanation": {
+            "zh": "背誦名稱不等於能向訪客介紹，動作不對齊。",
+            "en": "Memorising names is not introducing to a visitor; the actions do not align."
+          }
+        },
+        {
+          "id": "m8-posttest-b-evaluation",
+          "type": "choice",
+          "prompt": {
+            "zh": "情境判斷後測 6/6：試教後學生介紹時頻頻卡住。下一步最有根據的做法是什麼？",
+            "en": "Scenario post-test 6/6: After trial teaching, students keep stalling during introductions. What is the best-grounded next step?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "把同一套講解再講一次，講慢一點。",
+                "en": "Repeat the same explanation more slowly."
+              },
+              "feedback": {
+                "zh": "再講慢一點之前，先弄清楚學生介紹時卡在哪一步了嗎？",
+                "en": "Before explaining again more slowly, do we know at which step their introductions stall?"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "分析卡住的位置與作品，找出是詞彙、句型還是組織問題，再決定修正。",
+                "en": "Analyse where they stall and their work to find whether it is vocabulary, sentence patterns, or organisation, then decide the revision."
+              },
+              "feedback": {
+                "zh": "正是如此：先從卡住的位置與作品找出困難來源，修正才有根據。",
+                "en": "Exactly: find the source of difficulty in where they stall and in their work first, so the fix has a basis."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "增加默寫練習量。",
+                "en": "Add more dictation practice."
+              },
+              "feedback": {
+                "zh": "增加默寫量，能對準介紹卡住的原因嗎？先看證據。",
+                "en": "Would more dictation address why introductions stall? Look at the evidence first."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "提醒學生回家要複習。",
+                "en": "Remind students to review at home."
+              },
+              "feedback": {
+                "zh": "提醒複習是猜測原因；哪一步先找出卡住的位置？",
+                "en": "Telling students to review guesses at the cause; which step first finds where they stall?"
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "教學評估與修正",
+            "en": "Evaluation and revision"
+          },
+          "hint": {
+            "zh": "先弄清楚卡在哪裡，再決定改什麼。",
+            "en": "Find out where the stall is before deciding what to change."
+          },
+          "explanation": {
+            "zh": "先分析證據再修正，才不會改錯地方。",
+            "en": "Analysing evidence before revising avoids fixing the wrong thing."
+          }
+        },
+        {
+          "id": "fix30-prepost-contrast",
+          "type": "compare",
+          "title": {
+            "zh": "前測與後測 B 卷對照（等值設計，尚未經試測校準，不宣稱已等值）",
+            "en": "Pre-test and post-test Form B contrast (parallel by design, not yet calibrated by piloting; equivalence is not claimed)"
+          },
+          "columns": [
+            {
+              "zh": "前測（M0 情境診斷）",
+              "en": "Pre-test (M0 scenario diagnostic)"
+            },
+            {
+              "zh": "後測 B 卷（M8，本節）",
+              "en": "Post-test Form B (M8, this section)"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "成果可驗證",
+                "en": "Checkable outcomes"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "工業革命成果寫法",
+                    "en": "Industrial Revolution outcome wording"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "詩歌意象比較成果",
+                    "en": "Poetry imagery comparison outcome"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "理解與遷移",
+                "en": "Understanding and transfer"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "現在完成式無提示寫作",
+                    "en": "Unprompted present-perfect writing"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "「了」無提示對話",
+                    "en": "Unprompted conversation using le"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "評量對應",
+                "en": "Assessment match"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "歷史分析評量",
+                    "en": "History analysis assessment"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "科學數據分析評量",
+                    "en": "Science data analysis assessment"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "鷹架撤除",
+                "en": "Fading scaffolds"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "經驗短文安排",
+                    "en": "Experience essay sequence"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "校園介紹安排",
+                    "en": "Campus introduction sequence"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "對齊審查",
+                "en": "Alignment review"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "分享經驗活動",
+                    "en": "Sharing-experience activities"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "校園介紹活動",
+                    "en": "Campus introduction activities"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "依證據修正",
+                "en": "Evidence-based revision"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "寫作不理想的下一步",
+                    "en": "Next step after weak writing"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "介紹卡住的下一步",
+                    "en": "Next step after stalled introductions"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m8-posttest-outro",
+          "type": "text",
+          "body": {
+            "zh": "六題都答完後，完成這個模組，頁面下方就會出現您 M0 與 M8 的逐題對照。看完對照，請把您改造好的單元真的帶進教室：到本課程的實踐頁選一天試教，上完課回來回報學生實際的反應，再寫三句話反思，整段歷程會存進您的成長檔案。",
+            "en": "When you have answered all six and finished this module, your item-by-item M0 and M8 contrast appears below. After reading it, take your redesigned unit into a real classroom: choose a day on this course’s practice page, teach it, come back and report what students actually did, then write a three-sentence reflection. The whole cycle is saved in your portfolio."
+          },
+          "variant": "note"
+        },
+        {
+          "id": "m8-transfer-task",
+          "type": "reflection",
+          "prompt": {
+            "zh": "同一份期末作品欄位三（無協助遷移）：45 分鐘無提示遷移任務（不使用 AI、不看範例模板）：寫下新單元名稱、預期成果、能證明學會的證據、學習活動順序，以及三者如何對齊。最後註明您實際花的分鐘數與是否全程未用 AI。",
+            "en": "Field three of one final work (unaided transfer): 45-minute unprompted transfer task (no AI, no examples or templates): write the new unit name, desired outcomes, evidence of learning, activity sequence, and how the three align. End with your actual minutes and whether you used no AI throughout."
+          },
+          "hint": {
+            "zh": "直接寫，不必先打草稿給 AI 修改；這份原始版本就是遷移證據。",
+            "en": "Write directly; do not draft with AI first. This original version is the transfer evidence."
+          }
+        },
+        {
+          "id": "fix30-rubric-m8",
+          "type": "compare",
+          "title": {
+            "zh": "本模組作品規準與範例對照（以下範例皆為示範，不是真實學員作品）",
+            "en": "Module work rubric and example contrast (all examples below are illustrative, not real learner work)"
+          },
+          "columns": [
+            {
+              "zh": "合格範例（示範）",
+              "en": "Meeting example (illustrative)"
+            },
+            {
+              "zh": "尚未合格範例（示範）",
+              "en": "Not-yet-meeting example (illustrative)"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "指標與分母明確",
+                "en": "Indicator and denominator are explicit"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "示範：記錄每位學生是否有效承接回答，並寫可觀察人數與缺測原因。",
+                    "en": "Example: Record whether each student picks up the answer, with the observable denominator and reasons for missing data."
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "示範：感覺這次學生比較敢開口。",
+                    "en": "Example: It felt like students spoke up more this time."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "兩種解釋並存",
+                "en": "Two explanations are considered"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "示範：進步可能來自撤除提示，也可能來自話題較熟，兩者都保留待下一輪分辨。",
+                    "en": "Example: Improvement may come from fading prompts or a familiar topic; both are kept for the next round."
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "示範：有進步，一定是我的新方法有效。",
+                    "en": "Example: Improvement proves my new method worked."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "修正有版本",
+                "en": "Revision is versioned"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "示範：v1 與 v2 並存，改了什麼、為什麼改都寫明。",
+                    "en": "Example: v1 and v2 are kept together with what changed and why."
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "示範：直接覆蓋舊教案，看不出改了什麼。",
+                    "en": "Example: The old plan is overwritten; changes are invisible."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "s86",
-   "title": {
-    "zh": "8.6 依證據修正與版本更新",
-    "en": "8.6 Evidence-Based Revision and Versioning"
-   },
-   "minutes": 26,
-   "blocks": [
-    {
-     "id": "m8-obj-8-6",
-     "type": "text",
-     "body": {
-      "zh": "本節目標：完成本節後，您能依證據提出最小有效修正，並更新設計版本紀錄。\n\n本節建議時間 30 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
-      "en": "Section goal: By the end, you can make the smallest effective evidence-based revision and update the version record.\n\nSuggested time for this section: 30 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
-     }
-    },
-    {
-     "id": "s86-scene",
-     "type": "text",
-     "body": {
-      "zh": "先走進這間教室：試教證據顯示學生追問切題率低，陳老師決定大改：目標降低、評量改成選擇題、活動全部重排。她改得很用力，下一輪作品看起來整齊多了，但她心裡不安：目標降了，作品整齊是因為要求變低，還是學生真的進步？她也說不清這次改動跟上次證據的關係。修正的力氣花得越大，越需要紀律：先改最小、最可能的那一環，留下版本與理由，下一輪才知道改對了沒有。",
-      "en": "Step into this classroom: trial evidence shows low rates of apt follow-ups, so Teacher Chen revises big: lower the goal, switch assessment to multiple choice, rearrange every activity. She works hard and next round's work looks tidier, yet she is uneasy: with the goal lowered, is tidiness progress or just lower demands? She also cannot state how this revision relates to the previous evidence. The harder revision works, the more discipline it needs: change the smallest, most likely link first, keep versions and reasons, and next round can tell whether the change was right."
-     }
-    },
-    {
-     "id": "m8-concept-8-6",
-     "type": "text",
-     "body": {
-      "zh": "依證據修正不是看到問題就全面重寫，而是找出最可能造成問題的設計環節，做最小但足夠的改變。修正要連結觀察證據、解釋與預期結果，並保存舊版本以便比較。若修正同時改太多地方，下一次結果仍無法告訴教師什麼有效。\n\n概念講解：最小有效修正要對準病因所在的環節：證據顯示哪一步斷掉，就修哪一步，其餘保留。每次修正留一筆版本紀錄：舊版本是什麼、新版本改了什麼、依據哪份證據、預期看到什麼變化。紀錄齊全，下一次結果才能告訴您修正是否有效；紀錄缺漏，設計就只能憑記憶演進。\n\n依證據修正的原理，是分層與最小有效。先判斷問題出在哪一層：活動層是練習方式與支援不對，證據層是任務或規準讓學生無從表現，目標層是目標本身不切實際。順序由小到大，先活動、後證據、最後才動目標，避免一遇落差就降標準。每次修正寫明舊版本、新版本、理由與預期結果，版本紀錄讓修正可追溯、可回退。邊界是：最小修正不等於敷衍，如果證據顯示整層設計錯誤，就要果斷改那一層；紀律在於對準證據，不在於改得小。",
-      "en": "Evidence-based revision is not rewriting everything; it targets the design link most likely causing the problem with the smallest sufficient change. Link evidence, explanation, and expected result, and keep the old version for comparison. Changing too much again prevents learning what worked.\n\nConcept in depth: the smallest effective revision targets the link where the cause sits — repair the step the evidence shows breaking, and keep the rest. Each revision leaves a version record: what the old version was, what the new version changed, which evidence it rests on, and what change is expected. With complete records, the next result can tell you whether the revision worked; without them, the design evolves on memory alone.\n\nThe principle of evidence-based revision is layering and minimal effectiveness. First locate the layer: activities, where practice or support is wrong; evidence, where task or criteria give students no way to perform; goals, where the goal itself is unrealistic. Move small to large, activities first, evidence next, goals last, avoiding lowered standards at the first gap. Record old version, new version, reason, and expected result each time, so revision stays traceable and reversible. The boundary: minimal does not mean token; if evidence indicts a whole layer, change that layer decisively. Discipline means aiming at evidence, not changing little."
-     }
-    },
-    {
-     "id": "m8-example-8-6",
-     "type": "text",
-     "body": {
-      "zh": "示範與常見錯誤：正例：作品顯示學生不會連結證據，教師只新增連結示範與一題練習，保存新版本理由。常見錯誤：因成績不佳就換掉整個單元，舊設計的有效部分也一併消失。對比可見，正例修正精準，錯誤做法成本高且無法歸因。\n\n好壞對照拆解：正例只新增連結示範與一題練習，改變小、對準病因，效果可歸因，舊設計有效的部分也保留下來。常見錯誤因成績不佳換掉整個單元，成本最高、資訊最少：新單元若變好，不知道是新內容還是新鮮感；若沒變好，也不知道舊設計哪裡本來是對的。修正的勇氣不在改得多，而在改得準。\n\n原版修正三層一起動。我起疑的線索是：目標降低後，作品變整齊無法解釋，修正與證據的關係也斷了。逐步改：先回到證據，追問不切題多發生在接不住回答，問題在活動層；只改一項，新增抽卡接話練習，目標與評量維持；寫明預期，下一輪切題追問比例上升，並保留舊版本對照。改完的好版本，改動小而指向明確。改過頭的反例是每次只改一個標點、調整一分鐘，證據明明指向整層問題卻不敢動，修正變成拖延，學生一再經歷同一個缺口。",
-      "en": "Worked example and common errors: Positive example: work shows weak evidence links, so the teacher adds modelling and one practice item, recording the rationale. Common error: replacing the whole unit after poor scores, losing effective parts. Precise revision is cheaper and learnable.\n\nGood versus weak, broken down: the good example adds only a linking demonstration and one practice item — a small change aimed at the cause, with attributable effect, keeping what already worked in the old design. The common error replaces the whole unit over poor results: highest cost, least information. If the new unit improves, you cannot tell new content from novelty; if it does not, you cannot tell which parts of the old design were right. The courage in revision is not changing much, but changing accurately.\n\nThe original revision moved all three layers at once. My clue: after lowering the goal, tidier work explained nothing and the link between revision and evidence was broken. The revision: return to evidence, where off-target follow-ups mostly follow unhandled answers, an activity-layer problem; change one thing, adding card-draw response practice, holding goal and assessment steady; state the expectation, a higher share of apt follow-ups next round, and keep the old version for comparison. The improved version changes little with clear aim. The overdone version tweaks one punctuation mark or one minute at a time, afraid to touch a layer evidence clearly indicts; revision becomes delay and students meet the same gap repeatedly."
-     }
-    },
-    {
-     "id": "s86-compare",
-     "type": "compare",
-     "title": {
-      "zh": "證據修正對照",
-      "en": "Evidence-based revision compared"
-     },
-     "columns": [
-      {
-       "zh": "看似做到、其實還差一步",
-       "en": "Looks done, actually a step short"
-      },
-      {
-       "zh": "真正對準的做法",
-       "en": "Truly aligned practice"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "修正範圍",
-        "en": "Scope"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "目標、評量、活動一起大改",
-          "en": "Goal, assessment, and activities all overhauled"
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "先改最可能的那一層一項",
-          "en": "Change one item in the most likely layer first"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "修正順序",
-        "en": "Order"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "先降目標求整齊",
-          "en": "Lower the goal for tidiness"
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "活動、證據、目標由小到大",
-          "en": "Activities, evidence, goals, small to large"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "版本紀錄",
-        "en": "Version record"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "改完說不清理由",
-          "en": "Reasons forgotten after revising"
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "舊版、新版、理由、預期寫清",
-          "en": "Old, new, reason, and expectation recorded"
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "guided-text",
-     "type": "text",
-     "body": {
-      "zh": "給您半成品：試教後發現學生提問卡住，人物介紹寫不下去。下面哪一個修正最合適？\n\n判斷時請先問兩件事：卡點發生在哪一層——活動、證據還是目標？哪一個選項對準卡點，又不降低目標？先寫下您的理由，再選。理由寫得出來，選擇才有依據；這正是本節要練的判斷順序。",
-      "en": "Here is a half-finished report: after teaching, students stalled on questioning and could not continue the profile. Which revision fits best?\n\nBefore choosing, ask two things: at which layer does the sticking point sit — activity, evidence, or goal? And which option targets that point without lowering the goal? Write your reason first, then choose. A choice with a stated reason has a basis; that order of judgment is exactly what this section practises."
-     }
-    },
-    {
-     "id": "guided-choice",
-     "type": "choice",
-     "prompt": {
-      "zh": "選一個修正",
-      "en": "Choose a revision"
-     },
-     "options": [
-      {
-       "id": "scaffold",
-       "label": {
-        "zh": "活動層：加提問句框與互訪預演",
-        "en": "Activity layer: add question frames and interview rehearsal"
-       },
-       "feedback": {
-        "zh": "對。卡點在先備能力，先補鷹架。",
-        "en": "Yes. The stall is a prerequisite; add scaffolding first."
-       }
-      },
-      {
-       "id": "goal",
-       "label": {
-        "zh": "目標層：取消人物介紹，改寫十句",
-        "en": "Goal layer: cancel the profile, write ten sentences instead"
-       },
-       "feedback": {
-        "zh": "一遇落差就降目標，遷移就沒了。",
-        "en": "Lowering the goal at the first gap removes transfer."
-       }
-      },
-      {
-       "id": "score",
-       "label": {
-        "zh": "證據層：把規準改寬鬆",
-        "en": "Evidence layer: loosen the rubric"
-       },
-       "feedback": {
-        "zh": "規準寬鬆不解決提問卡住。",
-        "en": "A looser rubric does not unblock questioning."
-       }
-      },
-      {
-       "id": "repeat",
-       "label": {
-        "zh": "把文法再講兩遍",
-        "en": "Explain the grammar twice more"
-       },
-       "feedback": {
-        "zh": "卡點不在文法理解，在提問能力。",
-        "en": "The stall is questioning ability, not grammar understanding."
-       }
-      }
-     ]
-    },
-    {
-     "id": "s86-judge",
-     "type": "reflection",
-     "prompt": {
-      "zh": "先幫別人修半成品：一份修正報告寫著「學生表現不佳，已全面調整教案，期待改善」。請您指出這份報告缺了什麼，並改寫成可追溯的修正紀錄開頭。",
-      "en": "First repair someone else's draft: a revision report reads, 'Performance was weak, so the plan was comprehensively adjusted; improvement expected.' Name what is missing and rewrite its opening as a traceable record."
-     },
-     "hint": {
-      "zh": "先寫下您的判斷與線索，寫完再讀下方參考解析。",
-      "en": "Write your judgement and clues first, then read the reference answer below."
-     }
-    },
-    {
-     "id": "s86-answer",
-     "type": "text",
-     "body": {
-      "zh": "參考解析：缺的是證據指向哪一層、改了什麼、為什麼、預期什麼結果，也沒有舊版本可對照。合格開頭例如：「證據顯示追問多卡在接不住回答，屬活動層問題；舊版只練肯定回答，新版新增抽卡接話練習，目標與評量不變，預期下一輪切題追問比例上升。」解析是示範判斷，您自己的修正在節尾唯一任務完成。",
-      "en": "Reference answer: missing are which layer evidence indicts, what changed, why, what result is expected, and the old version for comparison. A sound opening: 'Evidence shows follow-ups stall on unhandled answers, an activity-layer problem; the old version practised only affirmative answers, the new version adds card-draw response practice, goal and assessment unchanged, expecting a higher share of apt follow-ups next round.' This demonstrates judgement; your own revision belongs in the single task at the end of this section."
-     }
-    },
-    {
-     "id": "m8-check-8-6",
-     "type": "choice",
-     "prompt": {
-      "zh": "最佳修正原則是什麼？",
-      "en": "What is the best revision principle?"
-     },
-     "options": [
-      {
-       "id": "a",
-       "label": {
-        "zh": "一次全面重寫",
-        "en": "Rewrite everything at once"
-       },
-       "feedback": {
-        "zh": "全面重寫無法判斷何者有效。",
-        "en": "Total rewrite prevents attribution."
-       }
-      },
-      {
-       "id": "b",
-       "label": {
-        "zh": "針對證據做最小有效改變",
-        "en": "Make the smallest effective change targeted at evidence"
-       },
-       "feedback": {
-        "zh": "正確，精準修正能保留有效部分並可檢驗。",
-        "en": "Correct. Precise revision preserves strengths and stays testable."
-       }
-      },
-      {
-       "id": "c",
-       "label": {
-        "zh": "只改文件格式",
-        "en": "Change only formatting"
-       },
-       "feedback": {
-        "zh": "格式改變不能解決學習問題。",
-        "en": "Formatting cannot solve learning problems."
-       }
-      },
-      {
-       "id": "d",
-       "label": {
-        "zh": "等待下學期再處理",
-        "en": "Wait until next term"
-       },
-       "feedback": {
-        "zh": "延後會讓已知問題持續影響學生。",
-        "en": "Delay lets known problems keep affecting learners."
-       }
-      }
-     ],
-     "answer": "b",
-     "concept": {
-      "zh": "修正要由證據引導，幅度最小但足夠。",
-      "en": "Revision should be evidence-led, minimal, and sufficient."
-     },
-     "hint": {
-      "zh": "請您找最可能造成問題的那一環。",
-      "en": "Find the link most likely causing the problem."
-     },
-     "explanation": {
-      "zh": "最小有效改變能檢驗解釋，也保留原設計長處。",
-      "en": "Smallest effective change tests the explanation and preserves strengths."
-     }
-    },
-    {
-     "id": "m8-task-8-6",
-     "type": "reflection",
-     "prompt": {
-      "zh": "請您依證據完成一項修正，寫明舊版本、新版本、理由與預期結果。",
-      "en": "Complete one evidence-based revision, documenting old version, new version, reason, and expected result."
-     },
-     "hint": {
-      "zh": "修正前先保存舊版本，不要直接覆蓋。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
-      "en": "Save the old version before revising; do not overwrite it. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
-     }
-    }
-   ]
-  },
-  {
-   "id": "s87",
-   "title": {
-    "zh": "8.7 期末十件彙整與回看起點",
-    "en": "8.7 Final Portfolio of Ten and Revisiting the Start"
-   },
-   "minutes": 23,
-   "blocks": [
-    {
-     "id": "m8-obj-8-7",
-     "type": "text",
-     "body": {
-      "zh": "本節目標：完成本節後，您能彙整期末十件證據，並回看起點模組的初始理解與改變。\n\n本節建議時間 35 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
-      "en": "Section goal: By the end, you can assemble ten final evidence items and revisit your initial understanding from the opening module.\n\nSuggested time for this section: 35 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
-     }
-    },
-    {
-     "id": "s87-scene",
-     "type": "text",
-     "body": {
-      "zh": "先走進這間教室：期末要彙整十件證據，林老師打開資料夾，檔案散在各處：原始教案在雲端、規準在紙本、試教紀錄在筆記本、學生作品照片在手機。她逐件找、逐件補說明，花了整個下午，最後交出的清單每件都齊全，卻看不出故事：哪件證明目標、哪件證明證據對齊、哪件顯示修正前後差異，讀者要自己猜。更可惜的是，她翻到課程起點寫的初始理解，發現自己的想法早就變了，卻沒有留下對照，成長的證據反而最先遺失。",
-      "en": "Step into this classroom: assembling the final ten pieces of evidence, Teacher Lin opens her folders to find files scattered everywhere: the original plan in the cloud, criteria on paper, trial records in a notebook, photos of student work on her phone. She hunts piece by piece, adding explanations, spending the whole afternoon; the final list is complete yet tells no story, leaving readers to guess which piece proves the goal, which proves alignment, and which shows change across revision. Worse, she finds her starting understanding from the course's beginning and realises her thinking changed long ago with no comparison kept; evidence of growth was lost first."
-     }
-    },
-    {
-     "id": "m8-concept-8-7",
-     "type": "text",
-     "body": {
-      "zh": "期末彙整不是把所有文件堆在一起，而是用十件關鍵證據呈現設計、實踐、分析與修正的完整鏈條。每件證據都要說明它證明什麼、限制是什麼、與其他證據如何連結。回看起點能讓教師看見自己對逆向設計的理解如何改變，也能誠實標出尚未解決的問題。\n\n概念講解：十件證據是一條鏈，不是十份文件。鏈的順序呈現您的思考：起點理解、預期成果、評量證據、學習活動、對齊檢核、試教紀錄、作品分析、修正版本、回看反思。每件請寫三行：它證明什麼、它的限制是什麼、它與前後件如何連結。回看起點時對照 M0 的初始理解，具體指出哪個想法被證據改變了。\n\n期末十件的原理，是用一組證據講一個完整的設計故事：從原始問題、預期成果、表現任務、規準、活動、對齊檢核，到試教紀錄與修正報告，逐件證明一件事，並誠實標示限制。彙整不是蒐集，關鍵在連結：每件寫明證明事項、限制與它跟前後件的關係，讀者才能沿著證據走完您的判斷。回看起點則把初始理解與現在對照，改變本身就是學習證據。邊界是：十件齊全不等於十件都強，待補就標待補，限制寫清楚，比把弱證據包裝成強證據更可信。",
-      "en": "Final assembly is not piling up documents; ten key items should show the full chain of design, practice, analysis, and revision. Each item needs what it proves, its limits, and how it links to others. Revisiting the start reveals changed understanding and unresolved questions honestly.\n\nConcept in depth: the ten pieces form a chain, not ten documents. Their order presents your thinking: starting understanding, intended outcomes, assessment evidence, learning activities, alignment audit, trial record, work analysis, revised version, and looking-back reflection. For each piece write three lines — what it proves, what its limits are, and how it connects to its neighbours. When looking back, compare against your M0 starting understanding and name concretely which idea the evidence changed.\n\nThe principle of the final ten is telling one complete design story with a set of evidence: original problem, expected outcomes, performance task, criteria, activities, alignment review, trial records, and revision report, each proving one thing with limits honestly stated. Assembly is not collection; the key is linkage, each piece stating what it proves, its limits, and its relation to neighbours, so readers can walk your judgement along the evidence. Revisiting the start contrasts initial understanding with the present, and the change itself is learning evidence. The boundary: ten complete pieces are not ten strong pieces; mark gaps as gaps and state limits, which is more credible than packaging weak evidence as strong."
-     }
-    },
-    {
-     "id": "m8-example-8-7",
-     "type": "text",
-     "body": {
-      "zh": "示範與常見錯誤：正例：十件證據從初始目標、評量、活動、試教紀錄到修正版本依序排列，並附回看反思。常見錯誤：只交最漂亮的教案，刪去失敗紀錄與學生證據。對比可見，正例呈現學習歷程，錯誤彙整只呈現包裝成果。\n\n好壞對照拆解：正例保留失敗紀錄與學生證據，讀者看得見設計如何被證據推動，學習歷程因此可信。常見錯誤只交最漂亮的教案，刪去試教與修正——那證明的是包裝能力，不是逆向設計能力。彙整時若某件證據缺失，請標示待補並寫補齊計畫，誠實的缺口比補造的完整更有價值。\n\n原版清單十件齊全卻沒有連結。我起疑的線索是：每件說明都在描述檔案內容，沒有一件寫證明什麼、限制是什麼。逐步改：逐件補三欄，證明事項、限制、連結，例如試教紀錄證明活動層缺口，限制是單班單次，連結到修正報告的改動；最後加回看起點，對照初始理解與現在的判斷差異。改完的好版本，讀者能沿證據讀懂整個設計。改過頭的反例是把十件做成精美簡報，每頁修飾過度、只放成功畫面，限制與待補全消失，作品看起來完美，卻失去證據的可信度。",
-      "en": "Worked example and common errors: Positive example: ten items run from initial goals through assessment, activities, trial records, and revised versions with reflection. Common error: submitting only the polished plan and deleting failures and learner evidence. A portfolio should show learning, not only packaging.\n\nGood versus weak, broken down: the good example keeps failure records and student evidence, so readers see the design being moved by evidence and the learning journey becomes credible. The common error submits only the prettiest plan, deleting trial and revision — that proves packaging ability, not backward-design ability. If a piece of evidence is missing, mark it as pending with a plan to complete it; an honest gap is worth more than manufactured completeness.\n\nThe original list had all ten pieces with no linkage. My clue: every note described file contents, none stated what it proved or its limits. The revision: add three fields per piece, what it proves, its limits, and its links, for example trial records proving an activity-layer gap, limited to one class and one round, linking to the revision report's change; finally revisit the start, contrasting initial understanding with present judgement. In the improved version, readers follow the evidence through the whole design. The overdone version turns the ten into a polished presentation of success scenes only, limits and gaps vanished; it looks perfect and loses evidentiary credibility."
-     }
-    },
-    {
-     "id": "s87-compare",
-     "type": "compare",
-     "title": {
-      "zh": "期末彙整對照",
-      "en": "Final assembly compared"
-     },
-     "columns": [
-      {
-       "zh": "看似做到、其實還差一步",
-       "en": "Looks done, actually a step short"
-      },
-      {
-       "zh": "真正對準的做法",
-       "en": "Truly aligned practice"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "彙整方式",
-        "en": "Assembly"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "十件蒐齊就交",
-          "en": "Collect ten and submit"
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "逐件寫證明、限制、連結",
-          "en": "Each piece: proof, limits, links"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "故事完整性",
-        "en": "Story"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "讀者自己猜關係",
-          "en": "Readers guess the relations"
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "沿證據讀懂設計判斷",
-          "en": "Readers follow the design judgement"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "回看起點",
-        "en": "Revisiting the start"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "初始理解遺失或未對照",
-          "en": "Initial understanding lost or uncompared"
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "對照改變，改變即證據",
-          "en": "Contrast the change; change is evidence"
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "s87-judge",
-     "type": "reflection",
-     "prompt": {
-      "zh": "先幫別人修半成品：一份清單逐件寫著檔名與日期，第十件試教紀錄標示「已完成」。請您指出這份清單還缺什麼，讀者才讀得懂故事。",
-      "en": "First repair someone else's draft: a list gives each piece's filename and date, with the tenth, trial records, marked complete. Name what is still missing for readers to follow the story."
-     },
-     "hint": {
-      "zh": "先寫下您的判斷與線索，寫完再讀下方參考解析。",
-      "en": "Write your judgement and clues first, then read the reference answer below."
-     }
-    },
-    {
-     "id": "s87-answer",
-     "type": "text",
-     "body": {
-      "zh": "參考解析：缺的是每件證明什麼、限制是什麼、與前後件如何連結；「已完成」只說狀態，不說證據強度。補上三欄並誠實標示待補與限制，清單才從檔案目錄變成證據故事。這十件與節尾任務是同一份期末作品的欄位，不是額外作業；解析是示範判斷。",
-      "en": "Reference answer: missing are what each piece proves, its limits, and how it links to neighbours; 'complete' states status, not evidence strength. Adding those fields and honestly marking gaps and limits turns a file catalogue into an evidence story. These ten pieces and the end-of-section task are fields of one final work, not extra assignments; this answer demonstrates judgement."
-     }
-    },
-    {
-     "id": "m8-check-8-7",
-     "type": "choice",
-     "prompt": {
-      "zh": "期末十件彙整最重要的是什麼？",
-      "en": "What matters most in the ten-item final portfolio?"
-     },
-     "options": [
-      {
-       "id": "a",
-       "label": {
-        "zh": "文件看起來最精美",
-        "en": "Documents look polished"
-       },
-       "feedback": {
-        "zh": "精美不能證明設計與實踐鏈條完整。",
-        "en": "Polish does not prove a complete evidence chain."
-       }
-      },
-      {
-       "id": "b",
-       "label": {
-        "zh": "證據鏈完整且能回看理解改變",
-        "en": "A complete evidence chain showing changed understanding"
-       },
-       "feedback": {
-        "zh": "正確，彙整要呈現歷程與判斷。",
-        "en": "Correct. It should show process and judgment."
-       }
-      },
-      {
-       "id": "c",
-       "label": {
-        "zh": "只保留成功紀錄",
-        "en": "Keeping only successes"
-       },
-       "feedback": {
-        "zh": "刪去失敗會掩蓋重要學習。",
-        "en": "Deleting failures hides important learning."
-       }
-      },
-      {
-       "id": "d",
-       "label": {
-        "zh": "件數越多越好",
-        "en": "More items is always better"
-       },
-       "feedback": {
-        "zh": "數量不能取代選擇與連結。",
-        "en": "Quantity cannot replace selection and linkage."
-       }
-      }
-     ],
-     "answer": "b",
-     "concept": {
-      "zh": "彙整重在證據鏈、限制說明與回看反思。",
-      "en": "Assembly emphasises evidence chain, limits, and reflection."
-     },
-     "hint": {
-      "zh": "請您檢查十件是否能串成完整故事。",
-      "en": "Check whether the ten items form a complete story."
-     },
-     "explanation": {
-      "zh": "完整鏈條能顯示設計如何經實踐與證據而改進。",
-      "en": "A complete chain shows how design improved through practice and evidence."
-     }
-    },
-    {
-     "id": "m8-task-8-7",
-     "type": "reflection",
-     "prompt": {
-      "zh": "請您列出期末十件清單，逐件寫明證明事項、限制與連結，並完成回看起點反思。",
-      "en": "List the final ten items with what each proves, its limits, and links, then reflect on the opening module."
-     },
-     "hint": {
-      "zh": "保留一項失敗或未解問題，誠實說明下一步。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
-      "en": "Keep one failure or unresolved issue and state the next step honestly. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
-     }
-    }
-   ]
-  },
-  {
-   "id": "s88",
-   "title": {
-    "zh": "8.8 跨單元遷移與四週追蹤",
-    "en": "8.8 Transfer Across Units and Four-Week Follow-Up"
-   },
-   "minutes": 64,
-   "blocks": [
-    {
-     "id": "m8-obj-8-8",
-     "type": "text",
-     "body": {
-      "zh": "本節目標：完成本節後，您能規劃跨單元遷移，並把四週後追蹤列為待完成事項。\n\n本節建議時間 30 分鐘（規劃值，待真人試學實測）。",
-      "en": "Section goal: By the end, you can plan transfer across units and schedule four-week follow-up as pending work.\n\nSuggested time for this section: 30 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
-     }
-    },
-    {
-     "id": "s88-scene",
-     "type": "text",
-     "body": {
-      "zh": "先走進這間教室：課程最後一週，陳老師把逆向設計用在新單元上，寫得比第一次順很多。她很想宣布自己已經學會遷移，但新單元還沒真的教，四週後的追蹤也還沒到。她在紀錄上誠實寫下三種狀態：遷移計畫已寫、課堂執行待進行、四週追蹤待完成。這個誠實很重要：計畫證明她能獨立設計，執行與追蹤才證明設計在真實課堂站得住。把待完成寫成已完成，是整門課最後、也最容易犯的證據錯誤。",
-      "en": "Step into this classroom: in the course's final week, Teacher Chen applies backward design to a new unit, far more fluently than the first time. She wants to declare she has learned to transfer, but the new unit is untaught and the four-week follow-up has not arrived. She honestly records three states: transfer plan written, classroom execution pending, four-week follow-up outstanding. That honesty matters: the plan proves independent design, while execution and follow-up prove the design stands in a real classroom. Writing pending as done is the course's final and easiest evidence error."
-     }
-    },
-    {
-     "id": "m8-concept-8-8",
-     "type": "text",
-     "body": {
-      "zh": "跨單元遷移檢驗的是教師能否把逆向設計原則用到新主題，而不是複製上一單元活動。四週追蹤應在未來實際教學後檢查學生證據與設計調整，在完成前只能標示待追蹤，不能提前宣稱成效。追蹤計畫要先寫明日期、指標、分母與要保存的作品類型。\n\n概念講解：遷移帶走的是原則與工具，不是活動本身。核心理解的寫法、對齊矩陣、觀察指標與分母的紀錄方式，這些可以進新單元；上一單元的題材與活動形式，換了主題未必成立。四週追蹤請在課程結束前就排定：日期、指標、分母、要保存的作品類型先寫好，狀態標示待追蹤——計畫先行，宣稱等證據。\n\n跨單元遷移的原理，是換全新主題、撤除模板與協助，檢驗帶走的是判斷方法還是範例記憶。遷移計畫要寫清新單元的成果、證據、活動順序與三者對齊，四週追蹤則排定日期、指標、分母與待追蹤標示，讓未來的證據有位置可放。狀態分辨是紀律核心：計畫、執行、結果三種狀態分開寫，不互相冒充。邊界是：遷移不要求一次完美，新單元出現新缺口很正常；重要的是您能獨立發現並修正，而不是假裝沒有缺口。四週追蹤到時回來填，證據鏈才算閉合。",
-      "en": "Transfer across units tests whether backward design principles apply to a new topic, not whether previous activities are copied. Four-week follow-up must wait for real teaching and learner evidence; until then it is pending, not proven impact. Plan the date, indicators, denominator, and work samples in advance.\n\nConcept in depth: transfer carries principles and tools, not the activities themselves. How to write core understandings, the alignment matrix, and recording indicators with denominators can enter a new unit; the previous unit's topics and activity formats may not survive a change of theme. Schedule the four-week follow-up before the course ends — date, indicator, denominator, and the kinds of work to keep, all written in advance, status marked as pending. Plan first; claims wait for evidence.\n\nThe principle of cross-unit transfer is changing to a wholly new topic, removing templates and assistance, and testing whether judgement or example memory was carried away. The transfer plan states the new unit's outcomes, evidence, activity sequence, and their alignment; the four-week follow-up schedules date, indicators, denominator, and pending markers so future evidence has a place to land. Separating states is the core discipline: plan, execution, and results written apart, none impersonating another. The boundary: transfer need not be perfect first time, and new gaps in a new unit are normal; what matters is finding and fixing them independently, not pretending they are absent. Returning at four weeks to complete the record closes the evidence chain."
-     }
-    },
-    {
-     "id": "m8-example-8-8",
-     "type": "text",
-     "body": {
-      "zh": "示範與常見錯誤：正例：教師把對齊審查用到新單元，並排定四週後以相同指標檢查作品，狀態標示待追蹤。常見錯誤：課程結束當天就宣稱長期成效顯著。對比可見，正例尊重證據時間，錯誤宣稱把計畫當結果。\n\n好壞對照拆解：正例把對齊審查用到新單元，並以相同指標排定四週後檢查，狀態誠實標示待追蹤——方法已遷移，成效待證據。常見錯誤在課程結束當天宣稱長期成效顯著，把計畫當結果，把期待當證據。請您分辨兩句話：「我已排定追蹤」是事實，「學生將長期進步」是預測；報告裡兩者不能混寫。\n\n原版紀錄把遷移寫成已完成。我起疑的線索是：新單元還沒教，四週追蹤日期還沒到，結論跑在證據前面。逐步改：把同一份期末作品分成三個欄位，十件組裝與自評、遷移計畫與四週追蹤排程、無協助遷移任務的獨立設計；每欄標示狀態，計畫完成、執行待進行、追蹤待完成。改完的好版本，誠實而且可追蹤。改過頭的反例是為了證明遷移，同時開三個新單元、寫三份計畫，每份都淺，追蹤全落空，遷移變成產量表演。",
-      "en": "Worked example and common errors: Positive example: alignment review is applied to a new unit, with four-week work checks scheduled and marked pending. Common error: claiming significant long-term impact on the final course day. Plans are not results.\n\nGood versus weak, broken down: the good example applies the alignment audit to a new unit, schedules a check four weeks later with the same indicator, and honestly marks the status as pending — the method has transferred, the effect awaits evidence. The common error claims significant long-term effects on the day the course ends, treating a plan as a result and hope as evidence. Distinguish two sentences: \"I have scheduled follow-up\" is a fact; \"students will improve long-term\" is a prediction. They must not be written as one in a report.\n\nThe original record wrote transfer as completed. My clue: the new unit was untaught and the follow-up date unarrived, so the conclusion ran ahead of evidence. The revision: split one final work into three fields, the ten-piece assembly with self-assessment, the transfer plan with four-week follow-up scheduled, and the unaided transfer design; label each field's state, plan done, execution pending, follow-up outstanding. The improved version is honest and trackable. The overdone version opens three new units with three plans to prove transfer, each shallow, every follow-up missed; transfer becomes a volume performance."
-     }
-    },
-    {
-     "id": "s88-compare",
-     "type": "compare",
-     "title": {
-      "zh": "遷移與追蹤對照",
-      "en": "Transfer and follow-up compared"
-     },
-     "columns": [
-      {
-       "zh": "看似做到、其實還差一步",
-       "en": "Looks done, actually a step short"
-      },
-      {
-       "zh": "真正對準的做法",
-       "en": "Truly aligned practice"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "狀態標示",
-        "en": "State labels"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "待完成寫成已完成",
-          "en": "Pending written as done"
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "計畫、執行、結果分開標示",
-          "en": "Plan, execution, and results labelled apart"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "遷移條件",
-        "en": "Transfer conditions"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "照範例換名詞",
-          "en": "Example with nouns swapped"
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "新主題、無模板、無協助獨立設計",
-          "en": "New topic, no template, unaided design"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "四週追蹤",
-        "en": "Four-week follow-up"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "寫完計畫就結束",
-          "en": "Ends when the plan is written"
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "排日期、指標、分母，到時回填",
-          "en": "Date, indicators, denominator scheduled and completed later"
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "m8-output",
-     "type": "reflection",
-     "prompt": {
-      "zh": "同一份期末作品欄位一（組裝與自評）：組裝期末任務十項並自評對照規準：一原始教案與問題分析、二預期學習成果、三長期遷移目標、四核心理解與核心問題、五表現任務、六評量規準、七形成性評量、八完整學習活動與教學流程、九教學對齊檢核表、十試教紀錄與修正報告。逐項標示完成或待補，並用規準描述自評：成果、理解遷移、評量、對齊、可行、反思六面向，各寫做到與還沒做到，不打分數。存在這台裝置。",
-      "en": "Field one of one final work (assembly and self-assessment): Assemble the ten final-task pieces and self-check against the rubric: one, original plan and problem analysis; two, expected learning results; three, long-term transfer goals; four, enduring understandings and essential questions; five, performance task; six, rubric; seven, formative assessment; eight, full learning activities and teaching flow; nine, alignment checklist; ten, teaching record and revision report. Mark each done or pending, then self-check six aspects — results, understanding and transfer, assessment, alignment, feasibility, reflection — writing “there” and “not yet” for each, with no scores. Kept on this device."
-     },
-     "hint": {
-      "zh": "待補的項目寫明下一步與時間；自評寫描述，不寫分數。",
-      "en": "For pending pieces, write the next step and timing; self-check in descriptions, not scores."
-     }
-    },
-    {
-     "id": "feedback-text",
-     "type": "text",
-     "body": {
-      "zh": "三個誤解：一，試教不順不代表設計失敗，證據正是設計的一部分。二，修正不是降目標，先改活動與鷹架。三，自評不是打分數，是對照規準描述找下一步。同儕審查在社群建立前，先以自評與規準對照替代，並誠實標示；成果發表可先在班級或同儕小圈進行。",
-      "en": "Three misconceptions. One: a rough first teaching does not mean the design failed; evidence is part of design. Two: revision is not lowering the goal; change activities and scaffolding first. Three: self-checking is not scoring; it compares against rubric descriptions to find the next step. Before a peer community exists, self-review stands in, honestly labelled; sharing results can start with your class or a small peer circle."
-     }
-    },
-    {
-     "id": "transfer-text",
-     "type": "text",
-     "body": {
-      "zh": "這一輪的修正報告，是下一單元設計的起點。把核心理解的寫法、對齊矩陣、觀察指標帶到新單元，設計速度會變快，判斷也會變準。課程結束後四週，挑一個新單元獨立設計一次，就是遷移的證據。\n\n選工具依卡點選一個，不要全帶：目標不可驗證先帶核心理解寫法，活動與評量脫節先帶對齊矩陣，憑印象修正先帶觀察指標與分母。",
-      "en": "This round's revision report is the starting point for the next unit. Carrying enduring-understanding writing, the alignment matrix and observation indicators into a new unit makes design faster and judgement sharper. Four weeks after the course, designing one new unit independently is the evidence of transfer.\n\nChoose one tool by your sticking point: unverifiable goals, carry core-understanding writing; activities drifting from assessment, carry the alignment matrix; impression-based revision, carry indicators and denominators."
-     }
-    },
-    {
-     "id": "s88-judge",
-     "type": "reflection",
-     "prompt": {
-      "zh": "先幫別人修半成品：一份紀錄寫著「已完成跨單元遷移，四週後效果良好」，但新單元下個月才教。請您指出狀態錯誤，並改寫成誠實的標示。",
-      "en": "First repair someone else's draft: a record reads, 'Cross-unit transfer completed, four-week results good', but the new unit is taught next month. Name the state error and rewrite it honestly."
-     },
-     "hint": {
-      "zh": "先寫下您的判斷與線索，寫完再讀下方參考解析。",
-      "en": "Write your judgement and clues first, then read the reference answer below."
-     }
-    },
-    {
-     "id": "s88-answer",
-     "type": "text",
-     "body": {
-      "zh": "參考解析：計畫、執行、結果被寫成同一件事，執行與追蹤都還沒發生。誠實標示是：「遷移計畫已完成，課堂執行待進行，四週追蹤已排定日期與指標、待回填。」本節的十件組裝、遷移計畫與無協助遷移任務是同一份期末作品的三個欄位，請依序完成，不要當成三份作業；解析是示範判斷。",
-      "en": "Reference answer: plan, execution, and results are written as one thing while execution and follow-up have not happened. Honest labelling: 'Transfer plan completed, classroom execution pending, four-week follow-up scheduled with date and indicators, to be completed later.' This section's ten-piece assembly, transfer plan, and unaided transfer task are three fields of one final work; complete them in order, not as three assignments. This answer demonstrates judgement."
-     }
-    },
-    {
-     "id": "m8-check-8-8",
-     "type": "choice",
-     "prompt": {
-      "zh": "四週追蹤尚未進行時應如何標示？",
-      "en": "How should four-week follow-up be labelled before it happens?"
-     },
-     "options": [
-      {
-       "id": "a",
-       "label": {
-        "zh": "已證明長期成效",
-        "en": "Long-term impact proven"
-       },
-       "feedback": {
-        "zh": "尚未追蹤，不能宣稱成效。",
-        "en": "Without follow-up, impact cannot be claimed."
-       }
-      },
-      {
-       "id": "b",
-       "label": {
-        "zh": "待追蹤，已排定指標與日期",
-        "en": "Pending, with indicators and date scheduled"
-       },
-       "feedback": {
-        "zh": "正確，誠實標示狀態與計畫。",
-        "en": "Correct. It honestly states status and plan."
-       }
-      },
-      {
-       "id": "c",
-       "label": {
-        "zh": "無需追蹤",
-        "en": "No follow-up needed"
-       },
-       "feedback": {
-        "zh": "沒有追蹤就無法知道遷移是否持久。",
-        "en": "Without follow-up, durability is unknown."
-       }
-      },
-      {
-       "id": "d",
-       "label": {
-        "zh": "學生一定會進步",
-        "en": "Learners will definitely improve"
-       },
-       "feedback": {
-        "zh": "保證結果超出證據。",
-        "en": "Guaranteed outcomes exceed evidence."
-       }
-      }
-     ],
-     "answer": "b",
-     "concept": {
-      "zh": "未完成的追蹤只能標示待追蹤，不能宣稱成效。",
-      "en": "Unfinished follow-up is pending and cannot claim impact."
-     },
-     "hint": {
-      "zh": "請您分辨計畫、執行與結果三種狀態。",
-      "en": "Distinguish plan, execution, and result."
-     },
-     "explanation": {
-      "zh": "排定指標與日期使追蹤可執行，待追蹤標示保持誠實。",
-      "en": "Scheduled indicators make follow-up executable; pending labelling stays honest."
-     }
-    },
-    {
-     "id": "m8-task-8-8",
-     "type": "reflection",
-     "prompt": {
-      "zh": "同一份期末作品欄位二（遷移計畫與四週追蹤）：請您選一個新單元寫遷移計畫，並排定四週追蹤日期、指標、分母與待追蹤標示。",
-      "en": "Field two of one final work (transfer plan and four-week follow-up): Choose a new unit, write a transfer plan, and schedule four-week follow-up with indicators, denominator, and pending status."
-     },
-     "hint": {
-      "zh": "遷移的是原則與審查方法，不是複製活動。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
-      "en": "Transfer principles and review methods, not copied activities. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
-     }
-    },
-    {
-     "id": "fix30-transfer-intro",
-     "type": "text",
-     "body": {
-      "zh": "模組後任務（另計時間，請記錄您實際花的分鐘數）：與 M0 平行設計的情境判斷後測約 12 分鐘（尚未經試測校準，不宣稱已等值）；45 分鐘無提示遷移任務在後測之後進行。遷移任務規則：選一個您沒用逆向設計處理過的新單元，計時 45 分鐘，不使用 AI、不看範例與模板、不查本課程頁面，獨立寫出成果、證據與活動三者的對齊設計。寫完直接填在下方欄位，內容會進您的作品匣（期末作品「試教紀錄與修正報告」一併保存），不經 AI 處理。做不到完整沒關係，留下您真實的起點，之後對照規準再修。",
-      "en": "Post-module tasks (extra time; please record your actual minutes): the scenario post-test, parallel by design to M0, takes about 12 minutes (not yet calibrated by piloting; equivalence is not claimed); the 45-minute unprompted transfer task follows it. Transfer rules: choose a new unit you have not designed backwards before, set a 45-minute timer, use no AI, no examples or templates, and do not consult course pages; independently write an aligned design of outcomes, evidence, and activities. Write it in the field below; it enters your portfolio (saved with the capstone trial-and-revision piece) and is not processed by AI. An incomplete attempt is fine; keep your real starting point and revise later against the rubric."
-     }
-    },
-    {
-     "id": "m8-posttest-intro",
-     "type": "text",
-     "body": {
-      "zh": "接下來是六題情境判斷後測，和您在 M0 做的六題一一對應：同一個判斷重點、換一個教學情境。請憑您現在的判斷作答，第一次選的答案會和 M0 的第一次判斷並排對照，讓您看見自己的判斷哪裡變了、哪裡還沒變。這裡不打總分，也不排名；題目是平行設計，尚未經試測校準，所以對照是給您自己看的線索，不是能力分數。",
-      "en": "Next are six scenario post-test items, paired one-to-one with the six you answered in M0: the same judgement focus in a different teaching situation. Answer with your judgement now; your first pick on each item will be shown beside your first M0 judgement, so you can see where your judgement has changed and where it has not. No total score and no ranking; the items are parallel by design and not yet calibrated by piloting, so the contrast is a clue for you, not an ability score."
-     }
-    },
-    {
-     "id": "m8-posttest-b-outcomes",
-     "type": "choice",
-     "prompt": {
-      "zh": "情境判斷後測 1/6：哪一個學習成果的寫法最可驗證？",
-      "en": "Scenario post-test 1/6: Which learning outcome is most verifiable?"
-     },
-     "options": [
-      {
-       "id": "a",
-       "label": {
-        "zh": "學生欣賞詩歌之美。",
-        "en": "Students appreciate the beauty of poetry."
-       },
-       "feedback": {
-        "zh": "欣賞之美看不見、量不到；哪一句寫的是學生能展現的行為？",
-        "en": "Appreciating beauty cannot be seen or checked; which statement describes behaviour students can show?"
-       }
-      },
-      {
-       "id": "b",
-       "label": {
-        "zh": "學生能比較兩首詩的意象，並引用詩句支持判斷。",
-        "en": "Students can compare imagery in two poems and cite lines to support their judgement."
-       },
-       "feedback": {
-        "zh": "正是如此：主詞是學生、動作看得見，還要引用詩句支持判斷。",
-        "en": "Exactly: the subject is the student, the action is visible, and lines must be cited."
-       }
-      },
-      {
-       "id": "c",
-       "label": {
-        "zh": "教師完成詩歌單元的教學。",
-        "en": "The teacher finishes teaching the poetry unit."
-       },
-       "feedback": {
-        "zh": "教師教完是進度，不是學生學會的證據。",
-        "en": "The teacher finishing is coverage, not evidence students learned."
-       }
-      },
-      {
-       "id": "d",
-       "label": {
-        "zh": "學生對詩歌產生興趣。",
-        "en": "Students become interested in poetry."
-       },
-       "feedback": {
-        "zh": "興趣是感受；哪一句能直接驗證學生做到什麼？",
-        "en": "Interest is a feeling; which statement directly verifies what students can do?"
-       }
-      }
-     ],
-     "answer": "b",
-     "concept": {
-      "zh": "學習成果設計",
-      "en": "Learning outcomes design"
-     },
-     "hint": {
-      "zh": "看主詞是誰、動作看不看得見。",
-      "en": "Check who the subject is and whether the action is visible."
-     },
-     "explanation": {
-      "zh": "主詞是學生、動作可觀察、還要求引用證據，所以最可驗證。",
-      "en": "The subject is the student, the action is observable, and evidence must be cited."
-     }
-    },
-    {
-     "id": "m8-posttest-b-understanding",
-     "type": "choice",
-     "prompt": {
-      "zh": "情境判斷後測 2/6：學生背得出「了」的用法說明，也做對填空題。哪一項最能顯示他真正理解、能遷移？",
-      "en": "Scenario post-test 2/6: A student can recite the explanation of the particle le and answers fill-in items correctly. What best shows real understanding and transfer?"
-     },
-     "options": [
-      {
-       "id": "a",
-       "label": {
-        "zh": "更快背出用法說明。",
-        "en": "Reciting the explanation faster."
-       },
-       "feedback": {
-        "zh": "背得更快，能顯示他在新情境自己運用嗎？",
-        "en": "Would reciting faster show he can use it on his own in a new situation?"
-       }
-      },
-      {
-       "id": "b",
-       "label": {
-        "zh": "在沒有提示的自由對話中，自己選擇用「了」談完成的事。",
-        "en": "Choosing le unprompted in free conversation to talk about completed events."
-       },
-       "feedback": {
-        "zh": "正是如此：沒有提示、換了情境還能自己選擇使用，才顯示理解能遷移。",
-        "en": "Exactly: choosing it unprompted in a new situation shows transferable understanding."
-       }
-      },
-      {
-       "id": "c",
-       "label": {
-        "zh": "跟著教師朗讀例句。",
-        "en": "Reading example sentences aloud after the teacher."
-       },
-       "feedback": {
-        "zh": "跟著念例句是模仿發音；哪一項能顯示他不用提示也會自己用「了」？",
-        "en": "Reading example sentences aloud imitates pronunciation; which option shows he can use le on his own without prompts?"
-       }
-      },
-      {
-       "id": "d",
-       "label": {
-        "zh": "填空小考拿到滿分。",
-        "en": "Scoring full marks on a fill-in quiz."
-       },
-       "feedback": {
-        "zh": "填空滿分顯示記得說明；哪一項更能顯示理解與遷移？",
-        "en": "A perfect fill-in score shows he remembers the explanation; which option better shows understanding and transfer?"
-       }
-      }
-     ],
-     "answer": "b",
-     "concept": {
-      "zh": "理解與遷移",
-      "en": "Understanding and transfer"
-     },
-     "hint": {
-      "zh": "哪一種證據最直接、提示最少？",
-      "en": "Which evidence is most direct with the least prompting?"
-     },
-     "explanation": {
-      "zh": "無提示情境中的自主選擇，才顯示理解能遷移。",
-      "en": "Unprompted choice in a new situation shows transferable understanding."
-     }
-    },
-    {
-     "id": "m8-posttest-b-assessment",
-     "type": "choice",
-     "prompt": {
-      "zh": "情境判斷後測 3/6：一位科學教師希望學生能夠分析實驗結果並提出解釋。以下哪一種評量最能直接驗證這項能力？",
-      "en": "Scenario post-test 3/6: A science teacher wants students to analyse experiment results and propose explanations. Which assessment most directly verifies that ability?"
-     },
-     "options": [
-      {
-       "id": "a",
-       "label": {
-        "zh": "默寫實驗步驟。",
-        "en": "Reciting the experiment steps from memory."
-       },
-       "feedback": {
-        "zh": "默寫步驟測的是記憶；題目要驗證的是分析結果並提出解釋。",
-        "en": "Reciting steps tests recall; the goal is analysing results and proposing explanations."
-       }
-      },
-      {
-       "id": "b",
-       "label": {
-        "zh": "列出用到的器材名稱。",
-        "en": "Listing the equipment used."
-       },
-       "feedback": {
-        "zh": "列出器材是回憶資訊；哪一項要求學生分析數據、提出解釋？",
-        "en": "Listing equipment is recalling information; which option asks students to analyse data and explain?"
-       }
-      },
-      {
-       "id": "c",
-       "label": {
-        "zh": "比較兩組數據，提出解釋並指出證據。",
-        "en": "Comparing two data sets, proposing an explanation, and pointing to evidence."
-       },
-       "feedback": {
-        "zh": "正是如此：評量直接讓學生比較數據、提出解釋並指出證據。",
-        "en": "Exactly: the assessment makes students compare data, explain, and point to evidence."
-       }
-      },
-      {
-       "id": "d",
-       "label": {
-        "zh": "完成實驗紀錄表。",
-        "en": "Completing the experiment record sheet."
-       },
-       "feedback": {
-        "zh": "完成紀錄表是整理程序；它能直接顯示分析與解釋的判斷嗎？",
-        "en": "Completing a record sheet organises procedure; can it directly show analytical judgement?"
-       }
-      }
-     ],
-     "answer": "c",
-     "concept": {
-      "zh": "評量設計",
-      "en": "Assessment design"
-     },
-     "hint": {
-      "zh": "評量要求的動作，要和成果的動作一致。",
-      "en": "The action the assessment requires must match the outcome action."
-     },
-     "explanation": {
-      "zh": "分析與提出解釋，需要真的比較數據並用證據說話。",
-      "en": "Analysing and explaining require actually comparing data and arguing from evidence."
-     }
-    },
-    {
-     "id": "m8-posttest-b-learning",
-     "type": "choice",
-     "prompt": {
-      "zh": "情境判斷後測 4/6：最終任務是獨立向訪客介紹校園。哪一種安排最能幫助學生走到獨立？",
-      "en": "Scenario post-test 4/6: The final task is independently introducing the campus to a visitor. Which arrangement best helps students reach independence?"
-     },
-     "options": [
-      {
-       "id": "a",
-       "label": {
-        "zh": "先講完整套句型規則，再直接介紹。",
-        "en": "Teach all sentence rules first, then introduce directly."
-       },
-       "feedback": {
-        "zh": "先講完規則再直接介紹，中間少了什麼逐步放手的安排？",
-        "en": "Teaching all the rules first, then introducing at once: what gradual release is missing?"
-       }
-      },
-      {
-       "id": "b",
-       "label": {
-        "zh": "從範例與句框開始，逐步撤除提示，最後獨立介紹。",
-        "en": "Start with models and frames, fade prompts gradually, then introduce independently."
-       },
-       "feedback": {
-        "zh": "正是如此：鷹架逐步撤除，學生才走向獨立介紹。",
-        "en": "Exactly: scaffolding that gradually fades is what moves students toward independence."
-       }
-      },
-      {
-       "id": "c",
-       "label": {
-        "zh": "全程提供講稿讓學生照念。",
-        "en": "Provide a full script to read throughout."
-       },
-       "feedback": {
-        "zh": "全程照念講稿能走到獨立介紹嗎？想想提示該如何逐步撤除。",
-        "en": "Can reading a script the whole way lead to independent introduction? Think about how prompts should fade."
-       }
-      },
-      {
-       "id": "d",
-       "label": {
-        "zh": "每堂課都用小考確認進度。",
-        "en": "Confirm progress with a quiz every lesson."
-       },
-       "feedback": {
-        "zh": "小考確認進度，不等於練習獨立介紹；哪種安排有鷹架也有撤除？",
-        "en": "Quizzes check progress; they are not practice in introducing independently. Which arrangement scaffolds and then fades?"
-       }
-      }
-     ],
-     "answer": "b",
-     "concept": {
-      "zh": "學習歷程設計",
-      "en": "Learning process design"
-     },
-     "hint": {
-      "zh": "提示要怎麼變化，學生才走得到獨立？",
-      "en": "How must prompting change for students to reach independence?"
-     },
-     "explanation": {
-      "zh": "鷹架逐步撤除，獨立表現才會出現。",
-      "en": "Gradually fading scaffolds is what makes independent performance possible."
-     }
-    },
-    {
-     "id": "m8-posttest-b-alignment",
-     "type": "choice",
-     "prompt": {
-      "zh": "情境判斷後測 5/6：學習目標是學生能向訪客介紹校園。哪一項活動與目標最不對齊？",
-      "en": "Scenario post-test 5/6: The learning goal is that students can introduce the campus to a visitor. Which activity aligns least with the goal?"
-     },
-     "options": [
-      {
-       "id": "a",
-       "label": {
-        "zh": "兩人輪流當訪客與導覽員練習。",
-        "en": "Pairs take turns as visitor and guide."
-       },
-       "feedback": {
-        "zh": "輪流當訪客與導覽員正對準介紹目標；哪一項離這個目標最遠？",
-        "en": "Taking turns as visitor and guide fits the introduction goal; which option is furthest from it?"
-       }
-      },
-      {
-       "id": "b",
-       "label": {
-        "zh": "背誦校園建築的英文名稱並默寫。",
-        "en": "Memorising and dictating English names of campus buildings."
-       },
-       "feedback": {
-        "zh": "正是如此：默寫建築名稱練的是記憶，與向訪客介紹的目標距離最遠。",
-        "en": "Exactly: dictating building names practises memory, furthest from introducing to a visitor."
-       }
-      },
-      {
-       "id": "c",
-       "label": {
-        "zh": "寫一段介紹詞並互相回饋。",
-        "en": "Writing an introduction and giving peer feedback."
-       },
-       "feedback": {
-        "zh": "寫介紹詞並互相回饋，正對準介紹目標；再找最不對齊的一項。",
-        "en": "Writing an introduction and giving feedback fits the goal; look for the least aligned option."
-       }
-      },
-      {
-       "id": "d",
-       "label": {
-        "zh": "實際帶一位同學走一遍路線介紹。",
-        "en": "Actually guiding a classmate along the route."
-       },
-       "feedback": {
-        "zh": "實際帶同學走一遍也在練習介紹；哪一項與目標最不對齊？",
-        "en": "Actually guiding a classmate also practises introducing; which option aligns least with the goal?"
-       }
-      }
-     ],
-     "answer": "b",
-     "concept": {
-      "zh": "教學對齊",
-      "en": "Teaching alignment"
-     },
-     "hint": {
-      "zh": "哪一項活動練的動作，和目標要求的動作差最遠？",
-      "en": "Which activity practises an action furthest from the goal?"
-     },
-     "explanation": {
-      "zh": "背誦名稱不等於能向訪客介紹，動作不對齊。",
-      "en": "Memorising names is not introducing to a visitor; the actions do not align."
-     }
-    },
-    {
-     "id": "m8-posttest-b-evaluation",
-     "type": "choice",
-     "prompt": {
-      "zh": "情境判斷後測 6/6：試教後學生介紹時頻頻卡住。下一步最有根據的做法是什麼？",
-      "en": "Scenario post-test 6/6: After trial teaching, students keep stalling during introductions. What is the best-grounded next step?"
-     },
-     "options": [
-      {
-       "id": "a",
-       "label": {
-        "zh": "把同一套講解再講一次，講慢一點。",
-        "en": "Repeat the same explanation more slowly."
-       },
-       "feedback": {
-        "zh": "再講慢一點之前，先弄清楚學生介紹時卡在哪一步了嗎？",
-        "en": "Before explaining again more slowly, do we know at which step their introductions stall?"
-       }
-      },
-      {
-       "id": "b",
-       "label": {
-        "zh": "分析卡住的位置與作品，找出是詞彙、句型還是組織問題，再決定修正。",
-        "en": "Analyse where they stall and their work to find whether it is vocabulary, sentence patterns, or organisation, then decide the revision."
-       },
-       "feedback": {
-        "zh": "正是如此：先從卡住的位置與作品找出困難來源，修正才有根據。",
-        "en": "Exactly: find the source of difficulty in where they stall and in their work first, so the fix has a basis."
-       }
-      },
-      {
-       "id": "c",
-       "label": {
-        "zh": "增加默寫練習量。",
-        "en": "Add more dictation practice."
-       },
-       "feedback": {
-        "zh": "增加默寫量，能對準介紹卡住的原因嗎？先看證據。",
-        "en": "Would more dictation address why introductions stall? Look at the evidence first."
-       }
-      },
-      {
-       "id": "d",
-       "label": {
-        "zh": "提醒學生回家要複習。",
-        "en": "Remind students to review at home."
-       },
-       "feedback": {
-        "zh": "提醒複習是猜測原因；哪一步先找出卡住的位置？",
-        "en": "Telling students to review guesses at the cause; which step first finds where they stall?"
-       }
-      }
-     ],
-     "answer": "b",
-     "concept": {
-      "zh": "教學評估與修正",
-      "en": "Evaluation and revision"
-     },
-     "hint": {
-      "zh": "先弄清楚卡在哪裡，再決定改什麼。",
-      "en": "Find out where the stall is before deciding what to change."
-     },
-     "explanation": {
-      "zh": "先分析證據再修正，才不會改錯地方。",
-      "en": "Analysing evidence before revising avoids fixing the wrong thing."
-     }
-    },
-    {
-     "id": "fix30-prepost-contrast",
-     "type": "compare",
-     "title": {
-      "zh": "前測與後測 B 卷對照（等值設計，尚未經試測校準，不宣稱已等值）",
-      "en": "Pre-test and post-test Form B contrast (parallel by design, not yet calibrated by piloting; equivalence is not claimed)"
-     },
-     "columns": [
-      {
-       "zh": "前測（M0 情境診斷）",
-       "en": "Pre-test (M0 scenario diagnostic)"
-      },
-      {
-       "zh": "後測 B 卷（M8，本節）",
-       "en": "Post-test Form B (M8, this section)"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "成果可驗證",
-        "en": "Checkable outcomes"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "工業革命成果寫法",
-          "en": "Industrial Revolution outcome wording"
-         }
-        },
-        {
-         "text": {
-          "zh": "詩歌意象比較成果",
-          "en": "Poetry imagery comparison outcome"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "理解與遷移",
-        "en": "Understanding and transfer"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "現在完成式無提示寫作",
-          "en": "Unprompted present-perfect writing"
-         }
-        },
-        {
-         "text": {
-          "zh": "「了」無提示對話",
-          "en": "Unprompted conversation using le"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "評量對應",
-        "en": "Assessment match"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "歷史分析評量",
-          "en": "History analysis assessment"
-         }
-        },
-        {
-         "text": {
-          "zh": "科學數據分析評量",
-          "en": "Science data analysis assessment"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "鷹架撤除",
-        "en": "Fading scaffolds"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "經驗短文安排",
-          "en": "Experience essay sequence"
-         }
-        },
-        {
-         "text": {
-          "zh": "校園介紹安排",
-          "en": "Campus introduction sequence"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "對齊審查",
-        "en": "Alignment review"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "分享經驗活動",
-          "en": "Sharing-experience activities"
-         }
-        },
-        {
-         "text": {
-          "zh": "校園介紹活動",
-          "en": "Campus introduction activities"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "依證據修正",
-        "en": "Evidence-based revision"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "寫作不理想的下一步",
-          "en": "Next step after weak writing"
-         }
-        },
-        {
-         "text": {
-          "zh": "介紹卡住的下一步",
-          "en": "Next step after stalled introductions"
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "m8-posttest-outro",
-     "type": "text",
-     "body": {
-      "zh": "六題都答完後，完成這個模組，頁面下方就會出現您 M0 與 M8 的逐題對照。看完對照，請把您改造好的單元真的帶進教室：到本課程的實踐頁選一天試教，上完課回來回報學生實際的反應，再寫三句話反思，整段歷程會存進您的成長檔案。",
-      "en": "When you have answered all six and finished this module, your item-by-item M0 and M8 contrast appears below. After reading it, take your redesigned unit into a real classroom: choose a day on this course’s practice page, teach it, come back and report what students actually did, then write a three-sentence reflection. The whole cycle is saved in your portfolio."
-     }
-    },
-    {
-     "id": "m8-transfer-task",
-     "type": "reflection",
-     "prompt": {
-      "zh": "同一份期末作品欄位三（無協助遷移）：45 分鐘無提示遷移任務（不使用 AI、不看範例模板）：寫下新單元名稱、預期成果、能證明學會的證據、學習活動順序，以及三者如何對齊。最後註明您實際花的分鐘數與是否全程未用 AI。",
-      "en": "Field three of one final work (unaided transfer): 45-minute unprompted transfer task (no AI, no examples or templates): write the new unit name, desired outcomes, evidence of learning, activity sequence, and how the three align. End with your actual minutes and whether you used no AI throughout."
-     },
-     "hint": {
-      "zh": "直接寫，不必先打草稿給 AI 修改；這份原始版本就是遷移證據。",
-      "en": "Write directly; do not draft with AI first. This original version is the transfer evidence."
-     }
-    },
-    {
-     "id": "fix30-rubric-m8",
-     "type": "compare",
-     "title": {
-      "zh": "本模組作品規準與範例對照（以下範例皆為示範，不是真實學員作品）",
-      "en": "Module work rubric and example contrast (all examples below are illustrative, not real learner work)"
-     },
-     "columns": [
-      {
-       "zh": "合格範例（示範）",
-       "en": "Meeting example (illustrative)"
-      },
-      {
-       "zh": "尚未合格範例（示範）",
-       "en": "Not-yet-meeting example (illustrative)"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "指標與分母明確",
-        "en": "Indicator and denominator are explicit"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "示範：記錄每位學生是否有效承接回答，並寫可觀察人數與缺測原因。",
-          "en": "Example: Record whether each student picks up the answer, with the observable denominator and reasons for missing data."
-         }
-        },
-        {
-         "text": {
-          "zh": "示範：感覺這次學生比較敢開口。",
-          "en": "Example: It felt like students spoke up more this time."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "兩種解釋並存",
-        "en": "Two explanations are considered"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "示範：進步可能來自撤除提示，也可能來自話題較熟，兩者都保留待下一輪分辨。",
-          "en": "Example: Improvement may come from fading prompts or a familiar topic; both are kept for the next round."
-         }
-        },
-        {
-         "text": {
-          "zh": "示範：有進步，一定是我的新方法有效。",
-          "en": "Example: Improvement proves my new method worked."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "修正有版本",
-        "en": "Revision is versioned"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "示範：v1 與 v2 並存，改了什麼、為什麼改都寫明。",
-          "en": "Example: v1 and v2 are kept together with what changed and why."
-         }
-        },
-        {
-         "text": {
-          "zh": "示範：直接覆蓋舊教案，看不出改了什麼。",
-          "en": "Example: The old plan is overwritten; changes are invisible."
-         }
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  }
- ]
+  ]
 }

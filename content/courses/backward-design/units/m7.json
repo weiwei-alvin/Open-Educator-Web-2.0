@@ -1,1066 +1,1214 @@
 {
- "id": "m7",
- "label": {
-  "zh": "模組 M7",
-  "en": "Module M7"
- },
- "title": {
-  "zh": "讓整份教案真正對齊",
-  "en": "Making the whole plan truly align"
- },
- "summary": {
-  "zh": "約 2 小時。完成後您能：用對齊矩陣檢查目標、證據與活動、找出無效活動與學習缺口、判斷可行性。產出是期末任務「教學對齊檢核表」與教案修訂版，存在這台裝置。",
-  "en": "About 2 hours. Afterwards you can use an alignment matrix to check goals, evidence and activities, find ineffective activities and learning gaps, and judge feasibility. The output is the final-task piece “teaching alignment checklist” plus a revised plan, kept on this device."
- },
- "status": "open",
- "steps": [
-  {
-   "id": "s71",
-   "title": {
-    "zh": "7.1 對齊審查的概念",
-    "en": "7.1 The Idea of Alignment Review"
-   },
-   "minutes": 16,
-   "blocks": [
-    {
-     "id": "m7-obj-7-1",
-     "type": "text",
-     "body": {
-      "zh": "本節目標：完成本節後，您能說明目標、評量與活動三者對齊的審查邏輯。\n\n本模組貫穿案例的數字（選擇題 24/28、自由寫作 9/28 位嘗試使用超過一次）為示範彙總資料，不是真實班級紀錄。\n\n本節建議時間 15 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
-      "en": "Section goal: By the end, you can explain how goals, assessment, and activities are reviewed for alignment.\n\nThe figures in this module's running case (24/28 on multiple choice, 9 of 28 trying the form more than once in free writing) are illustrative aggregate data, not records of a real class.\n\nSuggested time for this section: 15 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
-     }
-    },
-    {
-     "id": "s71-scene",
-     "type": "text",
-     "body": {
-      "zh": "先走進這間教室：目標寫著「學生能依對方回答即時追問」，評量是兩人訪談錄音，活動卻是全班跟讀課本對話、背單字、做填空。學生上課很認真，跟讀聲音整齊，填空正確率也不低；到了錄音那天，多數人照背好的順序問，對方回答一不同就停住。老師檢討時說：「活動太無聊了，改成小組跟讀比賽應該會好一點。」但問題不在熱不熱鬧：目標要的是即時判斷，評量測的是即時判斷，活動練的卻是複誦——三份設計裡，有一份從頭到尾沒有碰到核心能力。",
-      "en": "Step into this classroom: the goal says students will follow up in real time on a partner's answer, the assessment is a recorded pair interview, yet the activities are choral reading of the textbook dialogue, vocabulary memorisation, and fill-in-the-blank items. Students work hard, the reading is tidy, blank accuracy is decent; on recording day most ask in memorised order and stall when an answer differs. Reviewing, the teacher says, 'The activities were dull; a group reading contest would help.' But liveliness is not the issue: the goal demands real-time judging, the assessment measures real-time judging, and the activities practise recitation. One of the three designs never touches the core ability."
-     }
-    },
-    {
-     "body": {
-      "zh": "概念｜教學對齊（對齊）：矩陣橫讀一項成果有沒有被練習與驗證，直讀所有證據是否過度集中在同一形式。活動可能支援先備能力，請您先查間接用途再刪。\n\n概念講解：對齊審查追蹤的是同一項能力在三個地方的證據鏈：目標說學生要能做什麼，評量真的讓他做那件事並留下證據，活動真的讓他練過那件事。矩陣橫讀一列，看一項成果有沒有被練習與驗證；直讀一欄，看證據是不是過度集中在同一種形式，例如全部都是選擇題。題材相同不等於動作相同——同樣談訪談，跟讀、選句、自主追問是三種不同的事。\n\n好壞對照：好的矩陣每格寫學生的動作與產出，缺口一眼可見。不夠好的矩陣只寫主題詞彙，三欄都有「訪談」就打勾，動作落差被主題蓋住。\n\n對齊審查的原理，是沿著同一項能力，逐格追蹤它在目標、評量與活動裡的樣子：目標裡的動詞是什麼、評量裡學生實際要做什麼、活動裡學生練的是不是同一個動作。三格只要有一格換了動作，學生就會在評量那天第一次做那件事，失敗也無從歸因。審查不是挑毛病，而是替學生檢查機會：他有沒有在被評量之前，真的練過被評量的事。邊界是：對齊不等於三格長得一模一樣，活動可以多樣、可以有趣，只要核心動作被練到；反過來，活動再熱鬧，核心動作缺席，熱鬧只是裝飾。",
-      "en": "Your task in this section: read an alignment matrix that contains errors and identify where the gaps are.\n\nConcept | Alignment: read a matrix across to see whether an outcome is both practised and assessed, and read it down to see whether all the evidence is overly concentrated in a single format. An activity may support prerequisite skills, so check its indirect use before removing it.\n\nConcept in depth: an alignment audit traces one capability's evidence chain across three places — the goal says what students must be able to do, the assessment actually has them do it and leaves evidence, and the activities actually let them practise it. Read a matrix row across to see whether one outcome is practised and verified; read a column down to see whether evidence is over-concentrated in one form, such as all multiple choice. Same topic does not mean same action: within \"interview,\" shadowing, choosing a sentence, and asking one's own follow-up are three different things.\n\nGood versus weak: a good matrix writes the student's action and product in each cell, so gaps show at a glance. A weak matrix writes only topic words; \"interview\" appears in all three columns and gets ticked, while the action gap hides under the topic.\n\nThe principle of alignment review is tracing one ability through goal, assessment, and activities: what verb the goal uses, what students actually do in the assessment, and whether activities practise that same move. If any one cell swaps the move, students meet it for the first time on assessment day, and failure cannot be attributed. Review is not fault-finding; it checks opportunity, whether students truly practised what they will be assessed on before being assessed. The boundary: alignment does not mean the three cells look identical. Activities may vary and delight, as long as the core move is practised; conversely, lively activities with the core move absent are decoration."
-     },
-     "id": "m7-pkg-7-1-task",
-     "type": "text"
-    },
-    {
-     "body": {
-      "zh": "示範\n\n長期遷移目標 要求自主訪談，E1 只有選句，A1 只有跟讀。題材相同，三者要求的動作卻不同。\n\n示範拆解：把三格的動作逐一唸出來，落差就現形。長期遷移目標要求自主訪談，學生要自己產生問題並即時回應未知回答；E1 只有選句，學生做的是辨認；A1 只有跟讀，學生做的是模仿。目標在「產生」，證據與活動卻停在「辨認」與「模仿」——學生從沒練過產生，評量也沒看過產生。\n\n審查時請先圈目標的動詞，再逐格問：這一格學生做的動作，和目標動詞是同一件事嗎？不是的話，它支援的是先備能力，還是根本無關？先查間接用途，再決定刪不刪。\n\n原版設計就是上面那三格。我起疑的線索是：目標與評量的動詞都是「即時追問」，活動欄的動詞卻是跟讀、背誦、填空，沒有一個需要聽懂對方再決定。逐步改：先圈出核心動作「聽回答、挑細節、組追問」，再檢查每個活動有沒有讓學生做這個動作；跟讀保留當暖身，但新增持卡輪流問答與撤卡換角，讓學生在評量前多次練習即時判斷並收到回饋。改完的好版本裡，三格的動詞對得起來。改過頭的反例是把所有活動都改成正式訪談的複製品，天天錄音、天天評量，學生練到疲乏，活動失去鷹架與探索的空間，對齊變成複製。",
-      "en": "Demonstration\n\nthe long-term transfer goal requires an independent interview, E1 only asks students to choose a sentence, and A1 only involves reading aloud in unison. The topic is the same, but the actions the three require are different.\n\nDemonstration breakdown: read the action in each cell aloud and the gap appears. The long-term transfer goal requires an autonomous interview — students generate questions and respond to unknown answers in real time. E1 offers only sentence choice, which is recognition; A1 offers only shadowing, which is imitation. The goal sits at \"generate,\" while evidence and activity stop at \"recognise\" and \"imitate\" — students never practise generating, and the assessment never sees it.\n\nWhen auditing, circle the goal's verb first, then ask of each cell: is the student's action here the same thing as that verb? If not, does it support a prerequisite, or is it unrelated? Check indirect use before deciding to cut.\n\nThe original design is the three cells above. My clue: goal and assessment verbs both say 'follow up in real time', while activity verbs say read aloud, memorise, and fill blanks, none requiring students to hear an answer and decide. The revision: circle the core move, hear the answer, pick a detail, form a follow-up, then check whether each activity makes students do it; keep choral reading as a warm-up but add card-supported turn-taking and card-free role swaps, so students practise real-time judging with feedback before assessment. In the improved version, the three cells' verbs match. The overdone version turns every activity into a replica of the formal interview, recording and assessing daily until students are numb and activities lose scaffolding and exploration; alignment becomes copying."
-     },
-     "id": "m7-pkg-7-1-demo",
-     "type": "text"
-    },
-    {
-     "id": "s71-compare",
-     "type": "compare",
-     "title": {
-      "zh": "對齊審查對照",
-      "en": "Alignment review compared"
-     },
-     "columns": [
-      {
-       "zh": "看似做到、其實還差一步",
-       "en": "Looks done, actually a step short"
-      },
-      {
-       "zh": "真正對準的做法",
-       "en": "Truly aligned practice"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "審查起點",
-        "en": "Where review starts"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "活動熱不熱鬧",
-          "en": "Whether activities are lively"
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "同一能力在三格的動詞是否一致",
-          "en": "Whether the same ability keeps its verb across the three cells"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "缺口修補",
-        "en": "Repairing gaps"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "跟讀改成跟讀比賽",
-          "en": "Reading becomes a reading contest"
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "補上練核心動作的活動與回饋",
-          "en": "Add activities and feedback that practise the core move"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "對齊的樣子",
-        "en": "What alignment looks like"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "三格內容一模一樣",
-          "en": "All three cells identical"
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "活動多樣，核心動作不缺席",
-          "en": "Varied activities, core move never absent"
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "s71-method",
-     "type": "method-card",
-     "name": {
-      "zh": "沿核心能力追三格對齊",
-      "en": "Tracing one ability across goal, assessment, and activities"
-     },
-     "how": [
-      {
-       "zh": "圈出目標裡的核心動詞與決策",
-       "en": "Circle the core verb and decision in the goal"
-      },
-      {
-       "zh": "檢查評量裡學生實際要做的動作是否相同",
-       "en": "Check whether students do the same move in the assessment"
-      },
-      {
-       "zh": "逐項活動確認核心動作被練過並收到回饋",
-       "en": "Confirm each activity practises the core move with feedback"
-      }
-     ],
-     "why": {
-      "zh": "三格只要一格換了動作，學生就在評量當天第一次做那件事；追蹤動詞能及早揪出缺口。",
-      "en": "If any cell swaps the move, students meet it first on assessment day; tracing verbs exposes the gap early."
-     },
-     "sources": [
-      {
-       "citation": "Biggs, J. (1996). Enhancing teaching through constructive alignment. *Higher Education, 32*(3), 347–364.",
-       "supports": {
-        "zh": "教學目標、活動與評量對齊的理論背景（公開摘要 p. 347 核對，2027-01-01；未逐頁核對全文）。",
-        "en": "Theoretical background for aligning objectives, activities, and assessment (public abstract, p. 347, checked 2027-01-01; full text not checked page by page)."
-       }
-      },
-      {
-       "citation": "Wiggins, G., & McTighe, J. (2005). *Understanding by design* (expanded 2nd ed.). ASCD.",
-       "supports": {
-        "zh": "三階段設計與對齊審查的架構背景（書目已核，章節對應為依公開目錄推論，2027-01-01；未讀全文，頁碼未核）。",
-        "en": "Framework background for three-stage design and alignment review (bibliography checked, chapter correspondence inferred from the public table of contents, 2027-01-01; full text not read, page numbers not verified)."
-       }
-      }
-     ],
-     "when": [
-      {
-       "zh": "單元設計完成、進教室之前",
-       "en": "After unit design, before entering the classroom"
-      },
-      {
-       "zh": "學生活動認真卻在評量散掉時",
-       "en": "When students work hard in activities yet fall apart at assessment"
-      }
-     ],
-     "notWhen": [
-      {
-       "zh": "目標本身尚未定案時，先回第一階段",
-       "en": "When the goal itself is unsettled, return to Stage 1 first"
-      },
-      {
-       "zh": "把對齊做成三格內容複製時，保留活動多樣性",
-       "en": "When alignment becomes copying across cells, keep activity variety"
-      }
-     ]
-    },
-    {
-     "hint": {
-      "en": "Record your judgment and the clues behind it before reading the analysis below. Hint: check separately whether students get to practise asking questions independently, and whether there is evidence that directly shows that ability.",
-      "zh": "先記下您的判斷與線索，再讀下方解析。提示：分別檢查學生有沒有自主提問的練習機會，以及有沒有能直接顯示這項能力的證據。"
-     },
-     "id": "m7-pkg-7-1-judge",
-     "prompt": {
-      "en": "Judge independently first: if \"reading aloud in unison\" is changed to \"a group read-aloud contest,\" which cell of the matrix would that fix?",
-      "zh": "請先獨立判斷：將「跟讀」改成「小組跟讀比賽」能修補哪一格？"
-     },
-     "type": "reflection"
-    },
-    {
-     "body": {
-      "zh": "參考解析（先完成上方判斷再讀）\n\n可能改變投入程度，仍缺自主提問練習與直接證據。要分別補一段練習及一個未知回應。\n\n解析延伸：選一項核心能力畫三欄矩陣，每列標相符、部分相符或缺漏並寫理由。修補時對格下藥：活動格缺練習就補練習，證據格缺直接證據就補取證方式；把活動變熱鬧，補不了證據鏈的任何一格。",
-      "en": "Reference analysis (complete the judgment above before reading)\n\nIt may change how engaged students are, but practice in asking questions independently and direct evidence are still missing. Add a stretch of practice and one response students have not seen in advance, as two separate fixes.\n\nTake it back to your lesson plan (workbook task): draw a three-column matrix of outcomes, evidence, and activities, and mark each row as aligned, partially aligned, or missing, with your reasons. In the workbook, fill in: your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nExtending the analysis: choose one core capability and draw the three-column matrix, marking each row aligned, partly aligned, or missing, with reasons. Repair cell by cell: a missing practice cell gets practice, a missing evidence cell gets a way to collect evidence. Making an activity livelier repairs no cell in the evidence chain."
-     },
-     "id": "m7-pkg-7-1-answer",
-     "type": "text"
-    },
-    {
-     "id": "m7-check-7-1",
-     "type": "choice",
-     "prompt": {
-      "zh": "對齊審查主要追蹤什麼？",
-      "en": "What does alignment review mainly trace?"
-     },
-     "options": [
-      {
-       "id": "a",
-       "label": {
-        "zh": "文件排版是否一致",
-        "en": "Consistent formatting"
-       },
-       "feedback": {
-        "zh": "排版一致不能證明學習方向一致。",
-        "en": "Formatting does not prove shared direction."
-       }
-      },
-      {
-       "id": "b",
-       "label": {
-        "zh": "同一能力在目標、評量與活動中的證據鏈",
-        "en": "The evidence chain for one capability across goals, assessment, and activities"
-       },
-       "feedback": {
-        "zh": "正確，三者必須指向同一能力。",
-        "en": "Correct. All three must point to the same capability."
-       }
-      },
-      {
-       "id": "c",
-       "label": {
-        "zh": "活動數量是否足夠多",
-        "en": "Whether there are many activities"
-       },
-       "feedback": {
-        "zh": "數量多可能仍偏離目標。",
-        "en": "Many activities can still drift from the goal."
-       }
-      },
-      {
-       "id": "d",
-       "label": {
-        "zh": "教師是否喜歡設計",
-        "en": "Whether the teacher likes the design"
-       },
-       "feedback": {
-        "zh": "喜好不能替代證據檢查。",
-        "en": "Preference cannot replace evidence review."
-       }
-      }
-     ],
-     "answer": "b",
-     "concept": {
-      "zh": "對齊是同一能力貫穿目標、評量與活動。",
-      "en": "Alignment means one capability runs through goals, assessment, and activities."
-     },
-     "hint": {
-      "zh": "請您沿著一項能力追蹤三份設計。",
-      "en": "Trace one capability through all three parts."
-     },
-     "explanation": {
-      "zh": "證據鏈完整，學生付出的努力才會累積到目標表現。",
-      "en": "A complete evidence chain lets effort accumulate toward the goal."
-     }
-    },
-    {
-     "id": "m7-task-7-1",
-     "type": "reflection",
-     "prompt": {
-      "zh": "請您選一項核心能力，畫出它在目標、評量與活動中的對應證據。",
-      "en": "Choose one core capability and map its evidence across goal, assessment, and activities."
-     },
-     "hint": {
-      "zh": "用同一句能力描述貫穿三欄。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
-      "en": "Use the same capability statement across all three columns. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
-     }
-    }
-   ]
+  "id": "m7",
+  "label": {
+    "zh": "模組 M7",
+    "en": "Module M7"
   },
-  {
-   "id": "s72",
-   "title": {
-    "zh": "7.2 目標與評量對齊",
-    "en": "7.2 Aligning Goals and Assessment"
-   },
-   "minutes": 16,
-   "blocks": [
-    {
-     "id": "m7-obj-7-2",
-     "type": "text",
-     "body": {
-      "zh": "本節目標：完成本節後，您能檢查評量動詞、情境與判準是否真正對應學習目標。\n\n本節建議時間 15 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
-      "en": "Section goal: By the end, you can check whether assessment verbs, contexts, and criteria truly match learning goals.\n\nSuggested time for this section: 15 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
-     }
-    },
-    {
-     "id": "s72-scene",
-     "type": "text",
-     "body": {
-      "zh": "先走進這間教室：目標寫著「學生能獨立判斷時態並說明理由」，評量卻是一張二十題選擇題，題幹把 since、yesterday 等關鍵字都標好了。學生考得很好，選擇題 24/28 答對，老師鬆了一口氣。兩週後自由寫作收回來，只有 9/28 位嘗試使用超過一次，嘗試使用的 32% 用對。她盯著兩份證據想不通：明明考過了，為什麼寫不出來？問題不在學生退步，而在評量從來沒有測過目標說的那件事——選擇題測的是認關鍵字，目標要的是自己判斷並說明，兩邊的動詞根本不同。",
-      "en": "Step into this classroom: the goal says students will judge tense independently and explain their reasons, yet the assessment is twenty multiple-choice items with since and yesterday already highlighted. Students do well, 24/28 correct on multiple choice, and the teacher relaxes. Two weeks later the free writing arrives: only 9 of 28 tried the form more than once, and 32% of attempts were correct. Staring at the two pieces of evidence, she cannot reconcile them; they passed the test, so why can they not write? The students did not regress. The assessment never measured what the goal claimed: the items test keyword recognition, the goal demands independent judging with reasons, and the verbs never matched."
-     }
-    },
-    {
-     "body": {
-      "zh": "概念｜成果與證據對齊（Objective–Evidence Alignment）：先比對動作和情境，再看判斷單位。團體作品能回答團體問題，個人能力仍需個人證據。\n\n概念講解：目標與評量對齊要比五件事：動詞（學生做的動作）、情境（在什麼條件下做）、產出（留下什麼作品或表現）、判準（用什麼標準判斷好壞）、判斷單位（結論是關於個人還是團體）。五件有一件對不上，評量結果就不能支持目標的主張。團體作品能回答團體問題，但個人能力仍需個人證據——這是最常見的過度推論。\n\n好壞對照：好的對齊是目標「每人能針對具體事件追問」，評量逐人錄一個追問並依判準看是否接住關鍵資訊。不夠好的對齊只評一組共同摘要，卻宣稱每位學生都學會追問。\n\n目標與評量對齊的原理，是逐項核對四件事：動詞、情境、產出、判準。動詞決定學生要做的思考，情境決定提示留多少，產出決定證據長什麼樣，判準決定做到什麼程度算數。四項只要有一項被偷換，評量分數再漂亮，也推論不到目標。實務上的邊界是評閱時間：個人證據不一定要長，一句時態選擇理由、三十秒錄音，都能讓判斷現形。反過來說，為了省時間把產出縮成勾選，省下的是評閱，賠掉的是推論；您要先決定自己需要哪一種證據，再決定形式。",
-      "en": "Your task in this section: compare objectives and evidence row by row, and note missing evidence or over-inference.\n\nConcept | Objective–Evidence Alignment: first compare the action and the situation, then look at the unit of judgment. A group product can answer a group-level question; individual ability still requires individual evidence.\n\nConcept in depth: goal–assessment alignment compares five things — the verb (the student's action), the context (under what conditions), the product (what work or performance remains), the criteria (by what standard quality is judged), and the unit of judgment (whether the conclusion is about an individual or a group). If any one mismatches, the assessment result cannot support the goal's claim. Group work answers group questions, but individual capability still needs individual evidence — the most common over-inference.\n\nGood versus weak: good alignment pairs the goal \"each student can follow up on a specific event\" with each student recording one follow-up, judged by whether it picks up key information. Weak alignment grades one shared group summary and then claims every student learned to follow up.\n\nThe principle of goal-assessment alignment is checking four things one by one: verb, situation, product, and criteria. The verb sets the thinking students must do, the situation sets how much prompting remains, the product sets what evidence looks like, and the criteria set what counts as enough. Swap any one and even beautiful scores cannot support inferences about the goal. The practical boundary is marking time: individual evidence need not be long, since one sentence explaining a tense choice or a thirty-second recording makes judging visible. Shrinking the product to ticking boxes saves marking but spends the inference; decide what evidence you need before choosing the form."
-     },
-     "id": "m7-pkg-7-2-task",
-     "type": "text"
-    },
-    {
-     "body": {
-      "zh": "示範\n\n目標是每人能針對具體事件追問，只評一組的共同摘要，無法知道哪位學生做了決定。\n\n示範拆解：共同摘要能證明這一組產出了摘要，卻不能證明哪位學生做了追問的決策——可能是一個人想的，其他人抄的。問題不在摘要不好，而在判斷單位對不上：目標談個人，證據只到團體。\n\n審查每一列時，請寫兩欄：「這份證據可以支持的主張」與「尚不可推論的事項」。寫不出第二欄，通常表示您正要過度推論；補一個最小評量把缺的那一格補上，而不是把整份評量推翻重做。\n\n原版評量是標好關鍵字的選擇題。我起疑的線索是：目標動詞「判斷並說明」在評量裡一次都沒出現，學生不需要判斷，更不需要說明。逐步改：先保留少量選擇題確認基礎辨認，再加一題無標記的短寫作，要求學生寫兩句並註明時態選擇理由；判準也改成描述句，例如能依時間視角選對並說出依據。改完的好版本評閱量增加不多，卻第一次真的測到目標。改過頭的反例是為了測判斷，把評量改成長篇論文加口頭答辯，評閱時間爆炸，學生負荷也爆炸，最後老師受不了又退回選擇題，推論再次落空。",
-      "en": "Demonstration\n\nThe objective is for each student to ask follow-up questions about a specific event, but only one group's shared summary is assessed, so there is no way to know which student made which decision.\n\nDemonstration breakdown: a shared summary proves the group produced a summary; it cannot prove which student made the follow-up decision — one person may have thought of it while others copied. The problem is not that the summary is bad, but that the unit of judgment mismatches: the goal speaks of individuals, the evidence reaches only the group.\n\nFor each row you audit, write two columns: \"claims this evidence can support\" and \"what cannot yet be inferred.\" If the second column will not come, you are probably about to over-infer; add one minimal assessment to fill the missing cell instead of rebuilding the whole assessment.\n\nThe original assessment was multiple choice with keywords highlighted. My clue: the goal's verbs, judge and explain, never appear in the assessment; students need neither judge nor explain. The revision: keep a few multiple-choice items for basic recognition, then add one unmarked short writing task asking for two sentences with the tense choice explained, and rewrite criteria as descriptions, such as choosing by time perspective and stating the basis. The improved version adds little marking yet measures the goal for the first time. The overdone version, chasing judging, becomes a long essay plus oral defence; marking time and student load explode, the teacher retreats to multiple choice, and the inference collapses again."
-     },
-     "id": "m7-pkg-7-2-demo",
-     "type": "text"
-    },
-    {
-     "id": "s72-compare",
-     "type": "compare",
-     "title": {
-      "zh": "目標評量對齊對照",
-      "en": "Goal and assessment alignment"
-     },
-     "columns": [
-      {
-       "zh": "看似做到、其實還差一步",
-       "en": "Looks done, actually a step short"
-      },
-      {
-       "zh": "真正對準的做法",
-       "en": "Truly aligned practice"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "動詞",
-        "en": "Verb"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "目標說判斷，評量測認關鍵字",
-          "en": "Goal says judge, assessment tests keyword spotting"
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "兩邊學生做的思考一致",
-          "en": "The thinking students do matches on both sides"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "情境與提示",
-        "en": "Situation and prompts"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "關鍵字全標好",
-          "en": "Every keyword highlighted"
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "提示量與目標宣稱相符",
-          "en": "Prompting matches what the goal claims"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "產出與判準",
-        "en": "Product and criteria"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "勾選答案，沒有理由",
-          "en": "Ticked answers, no reasons"
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "短產出加一句選擇理由，判準寫成描述句",
-          "en": "Short product plus one reason sentence, criteria as descriptions"
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "hint": {
-      "en": "Record your judgment and the clues behind it before reading the analysis below. Hint: think about what the smallest piece of individual evidence must show, and what the teacher actually needs to check.",
-      "zh": "先記下您的判斷與線索，再讀下方解析。提示：想想最小的一份個人證據要能顯示什麼，以及教師實際需要檢查哪一點。"
-     },
-     "id": "m7-pkg-7-2-judge",
-     "prompt": {
-      "en": "Judge independently first: how can individual evidence be added without greatly increasing marking time?",
-      "zh": "請先獨立判斷：不大幅增加評閱時間，如何補上個人證據？"
-     },
-     "type": "reflection"
-    },
-    {
-     "body": {
-      "zh": "參考解析（先完成上方判斷再讀）\n\n每人對不同的短回答錄一個追問，教師只檢查是否接續關鍵資訊。若還要判斷完整互動，須另留對話片段。\n\n解析延伸：逐項核對動詞、情境、產出、判準與判斷單位，標出不一致處。補個人證據不必大幅增加評閱時間：每人一個短產出、只看一個關鍵判準，往往就夠把主張站穩。",
-      "en": "Reference analysis (complete the judgment above before reading)\n\nEach student records one follow-up question in response to a different short answer, and the teacher checks only whether it picks up the key information. If the full interaction also needs to be judged, a dialogue excerpt must be kept as well.\n\nTake it back to your lesson plan (workbook task): for each row, write the claims the evidence can support and what cannot yet be inferred, then add one minimal assessment. In the workbook, fill in: your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nExtending the analysis: check verb, context, product, criteria, and unit of judgment item by item, and mark every mismatch. Adding individual evidence need not greatly increase marking time: one short product per student, read for one key criterion, is often enough to stand the claim up."
-     },
-     "id": "m7-pkg-7-2-answer",
-     "type": "text"
-    },
-    {
-     "id": "m7-check-7-2",
-     "type": "choice",
-     "prompt": {
-      "zh": "哪一組最對齊？",
-      "en": "Which pair is best aligned?"
-     },
-     "options": [
-      {
-       "id": "a",
-       "label": {
-        "zh": "目標評價方案，評量背誦步驟",
-        "en": "Goal: evaluate a plan; test: recite steps"
-       },
-       "feedback": {
-        "zh": "背誦不能證明評價能力。",
-        "en": "Recitation does not prove evaluation."
-       }
-      },
-      {
-       "id": "b",
-       "label": {
-        "zh": "目標設計實驗，評量在新情境設計並說明控制變因",
-        "en": "Goal: design an experiment; test: design one in a new context and explain controls"
-       },
-       "feedback": {
-        "zh": "正確，動詞、情境與判準一致。",
-        "en": "Correct. Verb, context, and criteria match."
-       }
-      },
-      {
-       "id": "c",
-       "label": {
-        "zh": "目標創作故事，評量圈選生字",
-        "en": "Goal: create a story; test: circle vocabulary"
-       },
-       "feedback": {
-        "zh": "圈選生字遠低於創作要求。",
-        "en": "Circling words is far below creation."
-       }
-      },
-      {
-       "id": "d",
-       "label": {
-        "zh": "目標合作解決問題，評量只看出席",
-        "en": "Goal: solve problems collaboratively; test: attendance"
-       },
-       "feedback": {
-        "zh": "出席不是合作解題的證據。",
-        "en": "Attendance is not evidence of collaborative solving."
-       }
-      }
-     ],
-     "answer": "b",
-     "concept": {
-      "zh": "評量要要求與目標相同的認知工作。",
-      "en": "Assessment must demand the same cognitive work as the goal."
-     },
-     "hint": {
-      "zh": "請您比較兩邊學生實際要做的事。",
-      "en": "Compare what learners actually do in each."
-     },
-     "explanation": {
-      "zh": "新情境設計實驗並說明控制變因，正是目標能力的直接證據。",
-      "en": "Designing in a new context with controls directly evidences the goal."
-     }
-    },
-    {
-     "id": "m7-task-7-2",
-     "type": "reflection",
-     "prompt": {
-      "zh": "請您逐項核對目標與評量的動詞、情境、產出與判準，標出不一致處。",
-      "en": "Check verbs, contexts, products, and criteria between goal and assessment, marking mismatches."
-     },
-     "hint": {
-      "zh": "不要只圈相同關鍵字，要寫學生實際動作。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
-      "en": "Write learner actions, not only shared keywords. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
-     }
-    }
-   ]
+  "title": {
+    "zh": "讓整份教案真正對齊",
+    "en": "Making the whole plan truly align"
   },
-  {
-   "id": "s73",
-   "title": {
-    "zh": "7.3 評量與活動對齊",
-    "en": "7.3 Aligning Assessment and Activities"
-   },
-   "minutes": 16,
-   "blocks": [
-    {
-     "id": "m7-obj-7-3",
-     "type": "text",
-     "body": {
-      "zh": "本節目標：完成本節後，您能判斷學習活動是否讓學生為評量表現做好準備。\n\n本節建議時間 20 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
-      "en": "Section goal: By the end, you can judge whether learning activities prepare learners for assessment performance.\n\nSuggested time for this section: 20 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
-     }
-    },
-    {
-     "id": "s73-scene",
-     "type": "text",
-     "body": {
-      "zh": "先走進這間教室：評量是未彩排的訪談，受訪者可能回答「No, I haven't.」這類短句，訪問者必須立刻接話追問。但課堂活動裡，學生練的全是肯定回答的對話，句型排練得滾瓜爛熟；一遇到否定回答，訪問者就愣住，因為他從來沒練過接否定句。老師事後說學生臨場反應不好，其實是活動沒有給過他練習那個核心動作的機會。評量要求的事，課堂裡一次都沒發生過，這不叫評量嚴格，叫沒有準備就上場。",
-      "en": "Step into this classroom: the assessment is an unrehearsed interview where partners may answer 'No, I haven't.', and interviewers must immediately follow up. But classroom activities practised only affirmative-answer dialogues until the patterns were memorised; meeting a negative answer, interviewers freeze, having never practised responding to one. The teacher later calls it weak improvisation, when in fact activities never gave students the chance to practise that core move. What the assessment demands never happened in class; that is not rigour, it is sending students on stage unprepared."
-     }
-    },
-    {
-     "body": {
-      "zh": "概念｜學習機會（Opportunity to Learn）：由評量要求往前找學生實際做過的練習。教師講解一項技巧不等於學員練過它。\n\n概念講解：學習機會的意思是：評量要求的每個核心決策，學生在課內都要真的做過、得到回饋、再試一次。由評量要求往前找，逐項對應到活動編號。教師講解過一項技巧，不等於學生練過它；看過示範，也不等於在未知情境做得出來。活動與評量對齊，看的不是題材像不像，而是思考動作一不一樣。\n\n好壞對照：好的活動讓學生練習與評量相同的思考，並獲得回饋修正。不夠好的活動重複朗讀評量說明，或背誦評量答案——學生熟悉的是說明與答案，不是評量要看的決策。\n\n評量與活動對齊的原理，是把評量拆成核心動作，逐一確認每個動作在課堂裡都被練過、被回饋過。核心動作通常只有兩三個，例如聽懂回答、挑細節、組追問、接住意外回應。活動不必複製評量情境，但每個動作都要有練習機會，而且難度要逐步接近評量條件：先有支援，再撤支援，最後換未見情境。邊界在洩題那一側：練的是動作，不是正式題的答案；用同類但不同的內容練習，學生學到的是應變，不是背誦。判斷方法很直接——評量當天學生要做的每件事，課堂裡都發生過嗎？",
-      "en": "Your task in this section: check whether students have had an opportunity to practise the abilities the task requires.\n\nConcept | Opportunity to Learn: work backwards from what the assessment requires to the practice students have actually done. A teacher explaining a technique is not the same as learners having practised it.\n\nConcept in depth: opportunity to learn means every core decision the assessment demands has actually been made by students in class, with feedback and a retry. Work backward from the assessment requirement and map each decision to an activity number. The teacher explaining a technique is not students practising it; watching a demonstration is not doing it in an unknown context. Activity–assessment alignment is about whether the thinking action matches, not whether the topic looks similar.\n\nGood versus weak: a good activity has students practise the same thinking the assessment requires, with feedback and revision. A weak activity rereads the assessment instructions or memorises assessment answers — students become familiar with the instructions and answers, not with the decision the assessment examines.\n\nThe principle of assessment-activity alignment is splitting the assessment into core moves and confirming each was practised and fed back on in class. There are usually two or three: hearing the answer, picking a detail, forming a follow-up, handling an unexpected reply. Activities need not copy the assessment situation, but every move needs practice opportunities approaching assessment conditions: supported first, then unsupported, then in unseen situations. The boundary is leaking: practise the move, not the actual answers, using similar but different content so students learn responsiveness, not memorisation. The test is direct: has everything students must do on assessment day already happened in class?"
-     },
-     "id": "m7-pkg-7-3-task",
-     "type": "text"
-    },
-    {
-     "body": {
-      "zh": "示範\n\n正式訪談要應付否定回答，但課內練習全是 Yes, I have. 學生沒練過改換方向。\n\n示範拆解：正式訪談裡受訪者可能給否定回答，學生要會改換方向：從「有沒有做過」轉到相關經驗或未來意願。但課內練習全是 Yes, I have.，學生練熟的只有順著肯定回答往下問，轉向這個決策一次都沒做過。評量時卡住，不是學生不努力，是設計沒給機會。\n\n補練的原則是練同一個決策、換一個話題：用另一主題練習面對否定回答時改問，正式任務仍保留未知回答。這樣補的是能力，不是洩漏題目。\n\n原版活動只練肯定回答。我起疑的線索是：評量的核心動作之一「接住否定回答再追問」，在活動清單裡找不到對應練習。逐步改：先列出評量三個核心動作，逐一對應活動與回饋；接否定回答這一格，新增抽卡練習，卡片上是各種短回答，學生聽完要立刻補問一句，內容與正式題不同但動作相同。改完的好版本裡，學生在評量前已經多次接過意外回應。改過頭的反例是把正式訪談的題目與回答先發給學生背熟，評量當天人人流暢，卻只證明背誦，推論全部失效。",
-      "en": "Demonstration\n\nThe formal interview requires handling a negative answer, but all the in-class practice uses \"Yes, I have.\" Students have never practised changing direction.\n\nDemonstration breakdown: in the formal interview the interviewee may answer negatively, and students must change direction — from \"have you ever\" to related experience or future intention. But every class practice answer is \"Yes, I have,\" so students only rehearse continuing after a yes; the turning decision is never made once. Freezing in the assessment is then not a lack of effort but a design that gave no opportunity.\n\nThe repair principle is to practise the same decision on a different topic: rehearse responding to a negative answer under another theme, while the formal task keeps its unknown answers. That builds capability without leaking the item.\n\nThe original activities practised only affirmative answers. My clue: one core move of the assessment, catching a negative answer and following up, had no matching practice in the activity list. The revision: list the assessment's three core moves and match each to an activity and feedback; for handling negative answers, add card-draw practice where cards hold varied short replies and students must immediately add a follow-up, different content, same move. In the improved version, students have handled unexpected replies many times before assessment. The overdone version hands out the actual interview questions and answers to memorise; assessment day is fluent and proves only memorisation, voiding every inference."
-     },
-     "id": "m7-pkg-7-3-demo",
-     "type": "text"
-    },
-    {
-     "id": "s73-compare",
-     "type": "compare",
-     "title": {
-      "zh": "評量活動對齊對照",
-      "en": "Assessment and activity alignment"
-     },
-     "columns": [
-      {
-       "zh": "看似做到、其實還差一步",
-       "en": "Looks done, actually a step short"
-      },
-      {
-       "zh": "真正對準的做法",
-       "en": "Truly aligned practice"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "核心動作",
-        "en": "Core moves"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "評量要的動作課堂沒練過",
-          "en": "Moves the assessment demands were never practised"
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "逐一對應活動與回饋",
-          "en": "Each matched to an activity and feedback"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "練習內容",
-        "en": "Practice content"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "只練肯定回答",
-          "en": "Only affirmative answers practised"
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "同類不同內容，練應變不背答案",
-          "en": "Similar but different content; responsiveness, not answers"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "難度推進",
-        "en": "Approaching conditions"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "支援全有或全無",
-          "en": "Support all or nothing"
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "有支援、撤支援、未見情境逐步接近",
-          "en": "Supported, unsupported, then unseen situations"
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "hint": {
-      "en": "Record your judgment and the clues behind it before reading the analysis below. Hint: practise the same move on a different topic, and keep the response in the formal task unknown in advance.",
-      "zh": "先記下您的判斷與線索，再讀下方解析。提示：換一個話題練同一個動作，正式任務仍保留未知回答。"
-     },
-     "id": "m7-pkg-7-3-judge",
-     "prompt": {
-      "en": "Judge independently first: the interviewee says, \"No, I haven't.\" How can this be practised in class without giving away the formal task?",
-      "zh": "請先獨立判斷：受訪者說 No, I haven’t. 要如何在課內補練又不洩漏正式題？"
-     },
-     "type": "reflection"
-    },
-    {
-     "body": {
-      "zh": "參考解析（先完成上方判斷再讀）\n\n用另一話題練習改問相關經驗或未來意願，交換角色。正式任務仍保留未知回答。\n\n解析延伸：列出評量的三個核心動作，逐一對應至少一項課堂活動與回饋方式。對應不到的動作就是學習缺口，補入練習與回饋時間，並確認練習包含評量會出現的關鍵變化，例如否定回答、含糊回答或時間壓力。",
-      "en": "Reference analysis (complete the judgment above before reading)\n\nUse a different topic to practise shifting to a related experience or a future intention, and swap roles. The formal task still keeps the response unknown in advance.\n\nTake it back to your lesson plan (workbook task): map each key decision in the task to an activity ID, and add practice and feedback time for anything missing. In the workbook, fill in: your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nExtending the analysis: list the assessment's three core actions and map each to at least one class activity and feedback method. An action with no match is a learning gap; add practice and feedback time, and confirm the practice includes the key variations the assessment will present, such as negative answers, ambiguous answers, or time pressure."
-     },
-     "id": "m7-pkg-7-3-answer",
-     "type": "text"
-    },
-    {
-     "id": "m7-check-7-3",
-     "type": "choice",
-     "prompt": {
-      "zh": "活動最能為評量做準備的是哪一項？",
-      "en": "Which activity best prepares learners for assessment?"
-     },
-     "options": [
-      {
-       "id": "a",
-       "label": {
-        "zh": "重複朗讀評量說明",
-        "en": "Rereading assessment instructions"
-       },
-       "feedback": {
-        "zh": "理解說明不等於具備表現能力。",
-        "en": "Understanding instructions is not performance capability."
-       }
-      },
-      {
-       "id": "b",
-       "label": {
-        "zh": "練習相同思考並獲得回饋修正",
-        "en": "Practising the same thinking with feedback and revision"
-       },
-       "feedback": {
-        "zh": "正確，練習與回饋使能力逐步成熟。",
-        "en": "Correct. Practice with feedback matures capability."
-       }
-      },
-      {
-       "id": "c",
-       "label": {
-        "zh": "觀看與主題無關的影片",
-        "en": "Watching an unrelated video"
-       },
-       "feedback": {
-        "zh": "無關活動不能累積所需能力。",
-        "en": "Unrelated activity builds no required capability."
-       }
-      },
-      {
-       "id": "d",
-       "label": {
-        "zh": "背誦評量答案",
-        "en": "Memorising assessment answers"
-       },
-       "feedback": {
-        "zh": "背答案破壞證據效度，也不是學習準備。",
-        "en": "Memorising answers undermines validity."
-       }
-      }
-     ],
-     "answer": "b",
-     "concept": {
-      "zh": "活動要預演評量所需的思考並提供回饋。",
-      "en": "Activities rehearse assessment thinking with feedback."
-     },
-     "hint": {
-      "zh": "請您看學生是否練過表現的核心動作。",
-      "en": "Check whether learners practised the core performance moves."
-     },
-     "explanation": {
-      "zh": "相同思考的練習加上修正，才能降低評量當天的陌生感。",
-      "en": "Practising the same thinking with revision reduces assessment-day novelty."
-     }
-    },
-    {
-     "id": "m7-task-7-3",
-     "type": "reflection",
-     "prompt": {
-      "zh": "請您列出評量的三個核心動作，逐一對應至少一項課堂活動與回饋方式。",
-      "en": "List three core assessment moves and match each to a classroom activity and feedback method."
-     },
-     "hint": {
-      "zh": "活動可以換情境，但核心思考要相同。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
-      "en": "Contexts may change; core thinking must match. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
-     }
-    }
-   ]
+  "summary": {
+    "zh": "約 2 小時。完成後您能：用對齊矩陣檢查目標、證據與活動、找出無效活動與學習缺口、判斷可行性。產出是期末任務「教學對齊檢核表」與教案修訂版，存在這台裝置。",
+    "en": "About 2 hours. Afterwards you can use an alignment matrix to check goals, evidence and activities, find ineffective activities and learning gaps, and judge feasibility. The output is the final-task piece “teaching alignment checklist” plus a revised plan, kept on this device."
   },
-  {
-   "id": "s74",
-   "title": {
-    "zh": "7.4 認知層次與難度區分",
-    "en": "7.4 Cognitive Level Versus Difficulty"
-   },
-   "minutes": 16,
-   "blocks": [
+  "status": "open",
+  "steps": [
     {
-     "id": "m7-obj-7-4",
-     "type": "text",
-     "body": {
-      "zh": "本節目標：完成本節後，您能區分認知層次與任務難度，避免用繁瑣冒充高層次思考。\n\n本節建議時間 20 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
-      "en": "Section goal: By the end, you can distinguish cognitive level from task difficulty and avoid mistaking busyness for higher-order thinking.\n\nSuggested time for this section: 20 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
-     }
-    },
-    {
-     "id": "s74-scene",
-     "type": "text",
-     "body": {
-      "zh": "先走進這間教室：兩份作業都標著「分析」。第一份是選擇題，學生從四個選項裡挑出作者立場；第二份要比較兩篇立場相反的報導，圈出證據並說明各自如何挑選事實。老師把兩份都登記為高層次思考，結果第一份全班幾乎全對，第二份多數人只寫得出「兩邊說法不同」。她困惑的是：同樣叫分析，為什麼落差這麼大？因為動詞名稱相同，思考種類卻不同；第一份是辨認，第二份才是真的比較與舉證。再加上第二份閱讀量大、詞彙難，難度與層次混在一起，更難判斷學生卡在哪裡。",
-      "en": "Step into this classroom: two assignments are both labelled analysis. The first is multiple choice, picking the author's stance from four options; the second compares two reports with opposing stances, circling evidence and explaining how each selects facts. The teacher records both as higher-order thinking. Nearly everyone aces the first; on the second most write only 'the two sides differ'. Same label, why the gap? The verb name matches but the thinking differs: the first is recognition, the second genuine comparison with evidence. The second also carries heavy reading and vocabulary, mixing difficulty with level until nobody can tell where students are stuck."
-     }
-    },
-    {
-     "body": {
-      "zh": "概念｜認知要求（Cognitive Demand）：比較學員要提取、辨認、解釋、選擇或創作什麼。任務難度還受線索、熟悉度、速度和媒介影響。\n\n概念講解：認知層次是思考動作的種類：辨認、解釋、比較、選擇、創作，層次越高，學生要自己做的判斷越多。任務難度則是做起來多費力，受線索多寡、熟悉度、速度、語言負荷與份量影響。兩者要分開看：抄寫長篇定義很費力，但思考層次低；比較兩種解釋並依證據選擇，份量不大，層次卻高。用繁瑣冒充高層次，是最常見的誤判。\n\n好壞對照：好的任務層次高、難度適中，無關負荷被拿掉，學生力氣花在思考上。不夠好的任務靠限時與大量題目製造困難，測到的是速度與耐力，不是理解。\n\n認知層次與難度的原理，是先分清兩件事：層次問的是思考種類，記憶、理解、應用、分析、評鑑、創造；難度問的是負荷大小，文本長度、詞彙、步驟數、時間壓力。難的記憶題仍然是記憶，簡單的分析題仍然是分析。把難度誤當層次，會讓您以為學生在高層次思考，其實只是在繁瑣裡掙扎；把層次誤當難度，則會為了降難度把思考也一起拿掉。設計時請分開調整：要測分析，就降低無關負荷，讓思考現形；要練熟練，就承認那是記憶與應用，不必包裝。",
-      "en": "Your task in this section: compare the cognitive demands, level of prompting, and time limits of practice and assessment.\n\nConcept | Cognitive Demand: compare what learners must retrieve, recognise, explain, choose, or create. Task difficulty is also affected by cues, familiarity, speed, and medium.\n\nConcept in depth: cognitive level is the kind of thinking action — recognising, explaining, comparing, choosing, creating; the higher the level, the more judgment students supply themselves. Task difficulty is how effortful it feels, driven by cues, familiarity, speed, language load, and volume. Keep them separate: copying long definitions is effortful but low-level; comparing two explanations and choosing by evidence is small in volume yet high in level. Mistaking busyness for high-level thinking is the most common misjudgment.\n\nGood versus weak: a good task is high in level and moderate in difficulty, with irrelevant load removed so effort goes into thinking. A weak task manufactures difficulty through time limits and sheer volume, measuring speed and stamina rather than understanding.\n\nThe principle separating cognitive level from difficulty is distinguishing thinking kind, remembering, understanding, applying, analysing, evaluating, creating, from load size: text length, vocabulary, step count, time pressure. A hard recall item is still recall; an easy analysis item is still analysis. Mistaking difficulty for level makes you believe students think deeply while they merely struggle with clutter; mistaking level for difficulty removes the thinking along with the load. Adjust them separately: to assess analysis, lower irrelevant load so thinking shows; to build fluency, admit it is recall and application without packaging."
-     },
-     "id": "m7-pkg-7-4-task",
-     "type": "text"
-    },
-    {
-     "body": {
-      "zh": "示範\n\n練習時有逐字稿並能慢讀，考試時只播放一次快速錄音。若成果重點是追問，聽速可能造成無關困難。\n\n示範拆解：練習時有逐字稿、能慢讀，考試時只播放一次快速錄音——變的是聽速與重聽機會，也就是難度；成果重點若是追問決策，聽速造成的困難與追問能力無關，屬於無關困難。它會讓聽力弱但會追問的學生看起來不會追問，證據被污染。\n\n檢查練習與評量時，請並排比四件事：認知動作、提示量、時間、語言負荷。評量可以比練習少提示，但不要同時在四件事上一起變難，否則落差無法解釋。\n\n原版兩份作業都叫分析。我起疑的線索是：第一份學生不需要自己產生任何判斷，選項已經把判斷做完了；第二份同時堆了層次與負荷，失敗原因分不清。逐步改：先替每項任務命名思考種類，再評估負荷來源；第一份改標辨認，保留當暖身；第二份保留比較舉證，但縮短文本、註解生詞，讓負荷降下來，思考站到前面。改完的好版本裡，層次與難度各歸其位。改過頭的反例是為了追求高層次，把每份作業都改成開放專題，基礎辨認與理解沒人練，學生在專題裡連材料都讀不懂，高層次只剩名稱。",
-      "en": "Demonstration\n\nDuring practice there is a transcript students can read slowly; in the test, a fast recording is played only once. If the outcome focuses on asking follow-up questions, listening speed may create irrelevant difficulty.\n\nDemonstration breakdown: practice offers a transcript and slow reading; the test plays a fast recording once. What changed is listening speed and replay opportunity — difficulty. If the outcome centres on the follow-up decision, listening-speed difficulty is unrelated to follow-up capability: irrelevant difficulty. It makes a student with weak listening but sound follow-up judgment look unable to follow up, contaminating the evidence.\n\nWhen comparing practice and assessment, set four things side by side: cognitive action, cue level, time, and language load. Assessment may offer fewer cues than practice, but do not make all four harder at once, or the drop cannot be explained.\n\nBoth original assignments were called analysis. My clues: in the first, students produced no judgement of their own because the options had done the judging; in the second, level and load were stacked together so failure had no clear cause. The revision: name each task's thinking kind, then assess its load sources; relabel the first as recognition and keep it as a warm-up; keep comparison with evidence in the second but shorten texts and gloss vocabulary, lowering load so thinking steps forward. In the improved version, level and difficulty each sit in their place. The overdone version turns every assignment into an open project chasing higher order, leaving basic recognition and understanding unpractised until students cannot even read project materials; higher order remains only as a label."
-     },
-     "id": "m7-pkg-7-4-demo",
-     "type": "text"
-    },
-    {
-     "id": "s74-compare",
-     "type": "compare",
-     "title": {
-      "zh": "層次與難度對照",
-      "en": "Level versus difficulty"
-     },
-     "columns": [
-      {
-       "zh": "看似做到、其實還差一步",
-       "en": "Looks done, actually a step short"
+      "id": "s71",
+      "title": {
+        "zh": "7.1 對齊審查的概念",
+        "en": "7.1 The Idea of Alignment Review"
       },
-      {
-       "zh": "真正對準的做法",
-       "en": "Truly aligned practice"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "命名方式",
-        "en": "Naming"
-       },
-       "cells": [
+      "minutes": 16,
+      "blocks": [
         {
-         "text": {
-          "zh": "看動詞名稱就登記層次",
-          "en": "Level recorded from the verb name"
-         },
-         "mismatch": true
+          "id": "m7-obj-7-1",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：完成本節後，您能說明目標、評量與活動三者對齊的審查邏輯。\n\n本模組貫穿案例的數字（選擇題 24/28、自由寫作 9/28 位嘗試使用超過一次）為示範彙總資料，不是真實班級紀錄。\n\n本節建議時間 15 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
+            "en": "Section goal: By the end, you can explain how goals, assessment, and activities are reviewed for alignment.\n\nThe figures in this module's running case (24/28 on multiple choice, 9 of 28 trying the form more than once in free writing) are illustrative aggregate data, not records of a real class.\n\nSuggested time for this section: 15 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
+          },
+          "variant": "goal"
         },
         {
-         "text": {
-          "zh": "看學生實際做的思考種類",
-          "en": "Look at the thinking students actually do"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "負荷處理",
-        "en": "Load handling"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "文本長、詞彙難就當高層次",
-          "en": "Long texts and hard words count as higher order"
-         },
-         "mismatch": true
+          "id": "s71-scene",
+          "type": "text",
+          "body": {
+            "zh": "先走進這間教室：目標寫著「學生能依對方回答即時追問」，評量是兩人訪談錄音，活動卻是全班跟讀課本對話、背單字、做填空。學生上課很認真，跟讀聲音整齊，填空正確率也不低；到了錄音那天，多數人照背好的順序問，對方回答一不同就停住。老師檢討時說：「活動太無聊了，改成小組跟讀比賽應該會好一點。」但問題不在熱不熱鬧：目標要的是即時判斷，評量測的是即時判斷，活動練的卻是複誦——三份設計裡，有一份從頭到尾沒有碰到核心能力。",
+            "en": "Step into this classroom: the goal says students will follow up in real time on a partner's answer, the assessment is a recorded pair interview, yet the activities are choral reading of the textbook dialogue, vocabulary memorisation, and fill-in-the-blank items. Students work hard, the reading is tidy, blank accuracy is decent; on recording day most ask in memorised order and stall when an answer differs. Reviewing, the teacher says, 'The activities were dull; a group reading contest would help.' But liveliness is not the issue: the goal demands real-time judging, the assessment measures real-time judging, and the activities practise recitation. One of the three designs never touches the core ability."
+          },
+          "variant": "scene"
         },
         {
-         "text": {
-          "zh": "測思考時先降無關負荷",
-          "en": "Lower irrelevant load when assessing thinking"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "調整方向",
-        "en": "Adjustment"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "太難就把思考拿掉",
-          "en": "Too hard, remove the thinking"
-         },
-         "mismatch": true
+          "id": "m7-pkg-7-1-task",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "7.1 對齊審查的概念",
+            "en": "7.1 The Idea of Alignment Review"
+          },
+          "body": {
+            "zh": "概念｜教學對齊（對齊）：矩陣橫讀一項成果有沒有被練習與驗證，直讀所有證據是否過度集中在同一形式。活動可能支援先備能力，請您先查間接用途再刪。\n\n概念講解：對齊審查追蹤的是同一項能力在三個地方的證據鏈：目標說學生要能做什麼，評量真的讓他做那件事並留下證據，活動真的讓他練過那件事。矩陣橫讀一列，看一項成果有沒有被練習與驗證；直讀一欄，看證據是不是過度集中在同一種形式，例如全部都是選擇題。題材相同不等於動作相同——同樣談訪談，跟讀、選句、自主追問是三種不同的事。\n\n好壞對照：好的矩陣每格寫學生的動作與產出，缺口一眼可見。不夠好的矩陣只寫主題詞彙，三欄都有「訪談」就打勾，動作落差被主題蓋住。\n\n對齊審查的原理，是沿著同一項能力，逐格追蹤它在目標、評量與活動裡的樣子：目標裡的動詞是什麼、評量裡學生實際要做什麼、活動裡學生練的是不是同一個動作。三格只要有一格換了動作，學生就會在評量那天第一次做那件事，失敗也無從歸因。審查不是挑毛病，而是替學生檢查機會：他有沒有在被評量之前，真的練過被評量的事。邊界是：對齊不等於三格長得一模一樣，活動可以多樣、可以有趣，只要核心動作被練到；反過來，活動再熱鬧，核心動作缺席，熱鬧只是裝飾。",
+            "en": "Your task in this section: read an alignment matrix that contains errors and identify where the gaps are.\n\nConcept | Alignment: read a matrix across to see whether an outcome is both practised and assessed, and read it down to see whether all the evidence is overly concentrated in a single format. An activity may support prerequisite skills, so check its indirect use before removing it.\n\nConcept in depth: an alignment audit traces one capability's evidence chain across three places — the goal says what students must be able to do, the assessment actually has them do it and leaves evidence, and the activities actually let them practise it. Read a matrix row across to see whether one outcome is practised and verified; read a column down to see whether evidence is over-concentrated in one form, such as all multiple choice. Same topic does not mean same action: within \"interview,\" shadowing, choosing a sentence, and asking one's own follow-up are three different things.\n\nGood versus weak: a good matrix writes the student's action and product in each cell, so gaps show at a glance. A weak matrix writes only topic words; \"interview\" appears in all three columns and gets ticked, while the action gap hides under the topic.\n\nThe principle of alignment review is tracing one ability through goal, assessment, and activities: what verb the goal uses, what students actually do in the assessment, and whether activities practise that same move. If any one cell swaps the move, students meet it for the first time on assessment day, and failure cannot be attributed. Review is not fault-finding; it checks opportunity, whether students truly practised what they will be assessed on before being assessed. The boundary: alignment does not mean the three cells look identical. Activities may vary and delight, as long as the core move is practised; conversely, lively activities with the core move absent are decoration."
+          }
         },
         {
-         "text": {
-          "zh": "層次與難度分開調整",
-          "en": "Adjust level and difficulty separately"
-         }
+          "id": "m7-pkg-7-1-demo",
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範",
+            "en": "Demonstration"
+          },
+          "items": [
+            {
+              "id": "m7-pkg-7-1-demo-step-1",
+              "body": {
+                "zh": "長期遷移目標 要求自主訪談，E1 只有選句，A1 只有跟讀。題材相同，三者要求的動作卻不同。",
+                "en": "the long-term transfer goal requires an independent interview, E1 only asks students to choose a sentence, and A1 only involves reading aloud in unison. The topic is the same, but the actions the three require are different."
+              }
+            },
+            {
+              "id": "m7-pkg-7-1-demo-step-2",
+              "body": {
+                "zh": "示範拆解：把三格的動作逐一唸出來，落差就現形。長期遷移目標要求自主訪談，學生要自己產生問題並即時回應未知回答；E1 只有選句，學生做的是辨認；A1 只有跟讀，學生做的是模仿。目標在「產生」，證據與活動卻停在「辨認」與「模仿」——學生從沒練過產生，評量也沒看過產生。",
+                "en": "Demonstration breakdown: read the action in each cell aloud and the gap appears. The long-term transfer goal requires an autonomous interview — students generate questions and respond to unknown answers in real time. E1 offers only sentence choice, which is recognition; A1 offers only shadowing, which is imitation. The goal sits at \"generate,\" while evidence and activity stop at \"recognise\" and \"imitate\" — students never practise generating, and the assessment never sees it."
+              }
+            },
+            {
+              "id": "m7-pkg-7-1-demo-step-3",
+              "body": {
+                "zh": "審查時請先圈目標的動詞，再逐格問：這一格學生做的動作，和目標動詞是同一件事嗎？不是的話，它支援的是先備能力，還是根本無關？先查間接用途，再決定刪不刪。",
+                "en": "When auditing, circle the goal's verb first, then ask of each cell: is the student's action here the same thing as that verb? If not, does it support a prerequisite, or is it unrelated? Check indirect use before deciding to cut."
+              }
+            },
+            {
+              "id": "m7-pkg-7-1-demo-step-4",
+              "body": {
+                "zh": "原版設計就是上面那三格。我起疑的線索是：目標與評量的動詞都是「即時追問」，活動欄的動詞卻是跟讀、背誦、填空，沒有一個需要聽懂對方再決定。逐步改：先圈出核心動作「聽回答、挑細節、組追問」，再檢查每個活動有沒有讓學生做這個動作；跟讀保留當暖身，但新增持卡輪流問答與撤卡換角，讓學生在評量前多次練習即時判斷並收到回饋。改完的好版本裡，三格的動詞對得起來。改過頭的反例是把所有活動都改成正式訪談的複製品，天天錄音、天天評量，學生練到疲乏，活動失去鷹架與探索的空間，對齊變成複製。",
+                "en": "The original design is the three cells above. My clue: goal and assessment verbs both say 'follow up in real time', while activity verbs say read aloud, memorise, and fill blanks, none requiring students to hear an answer and decide. The revision: circle the core move, hear the answer, pick a detail, form a follow-up, then check whether each activity makes students do it; keep choral reading as a warm-up but add card-supported turn-taking and card-free role swaps, so students practise real-time judging with feedback before assessment. In the improved version, the three cells' verbs match. The overdone version turns every activity into a replica of the formal interview, recording and assessing daily until students are numb and activities lose scaffolding and exploration; alignment becomes copying."
+              }
+            }
+          ]
+        },
+        {
+          "id": "s71-compare",
+          "type": "compare",
+          "title": {
+            "zh": "對齊審查對照",
+            "en": "Alignment review compared"
+          },
+          "columns": [
+            {
+              "zh": "看似做到、其實還差一步",
+              "en": "Looks done, actually a step short"
+            },
+            {
+              "zh": "真正對準的做法",
+              "en": "Truly aligned practice"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "審查起點",
+                "en": "Where review starts"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "活動熱不熱鬧",
+                    "en": "Whether activities are lively"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "同一能力在三格的動詞是否一致",
+                    "en": "Whether the same ability keeps its verb across the three cells"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "缺口修補",
+                "en": "Repairing gaps"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "跟讀改成跟讀比賽",
+                    "en": "Reading becomes a reading contest"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "補上練核心動作的活動與回饋",
+                    "en": "Add activities and feedback that practise the core move"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "對齊的樣子",
+                "en": "What alignment looks like"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "三格內容一模一樣",
+                    "en": "All three cells identical"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "活動多樣，核心動作不缺席",
+                    "en": "Varied activities, core move never absent"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s71-method",
+          "type": "method-card",
+          "name": {
+            "zh": "沿核心能力追三格對齊",
+            "en": "Tracing one ability across goal, assessment, and activities"
+          },
+          "how": [
+            {
+              "zh": "圈出目標裡的核心動詞與決策",
+              "en": "Circle the core verb and decision in the goal"
+            },
+            {
+              "zh": "檢查評量裡學生實際要做的動作是否相同",
+              "en": "Check whether students do the same move in the assessment"
+            },
+            {
+              "zh": "逐項活動確認核心動作被練過並收到回饋",
+              "en": "Confirm each activity practises the core move with feedback"
+            }
+          ],
+          "why": {
+            "zh": "三格只要一格換了動作，學生就在評量當天第一次做那件事；追蹤動詞能及早揪出缺口。",
+            "en": "If any cell swaps the move, students meet it first on assessment day; tracing verbs exposes the gap early."
+          },
+          "sources": [
+            {
+              "citation": "Biggs, J. (1996). Enhancing teaching through constructive alignment. *Higher Education, 32*(3), 347–364.",
+              "supports": {
+                "zh": "教學目標、活動與評量對齊的理論背景（公開摘要 p. 347 核對，2027-01-01；未逐頁核對全文）。",
+                "en": "Theoretical background for aligning objectives, activities, and assessment (public abstract, p. 347, checked 2027-01-01; full text not checked page by page)."
+              }
+            },
+            {
+              "citation": "Wiggins, G., & McTighe, J. (2005). *Understanding by design* (expanded 2nd ed.). ASCD.",
+              "supports": {
+                "zh": "三階段設計與對齊審查的架構背景（書目已核，章節對應為依公開目錄推論，2027-01-01；未讀全文，頁碼未核）。",
+                "en": "Framework background for three-stage design and alignment review (bibliography checked, chapter correspondence inferred from the public table of contents, 2027-01-01; full text not read, page numbers not verified)."
+              }
+            }
+          ],
+          "when": [
+            {
+              "zh": "單元設計完成、進教室之前",
+              "en": "After unit design, before entering the classroom"
+            },
+            {
+              "zh": "學生活動認真卻在評量散掉時",
+              "en": "When students work hard in activities yet fall apart at assessment"
+            }
+          ],
+          "notWhen": [
+            {
+              "zh": "目標本身尚未定案時，先回第一階段",
+              "en": "When the goal itself is unsettled, return to Stage 1 first"
+            },
+            {
+              "zh": "把對齊做成三格內容複製時，保留活動多樣性",
+              "en": "When alignment becomes copying across cells, keep activity variety"
+            }
+          ]
+        },
+        {
+          "hint": {
+            "en": "Record your judgment and the clues behind it before reading the analysis below. Hint: check separately whether students get to practise asking questions independently, and whether there is evidence that directly shows that ability.",
+            "zh": "先記下您的判斷與線索，再讀下方解析。提示：分別檢查學生有沒有自主提問的練習機會，以及有沒有能直接顯示這項能力的證據。"
+          },
+          "id": "m7-pkg-7-1-judge",
+          "prompt": {
+            "en": "Judge independently first: if \"reading aloud in unison\" is changed to \"a group read-aloud contest,\" which cell of the matrix would that fix?",
+            "zh": "請先獨立判斷：將「跟讀」改成「小組跟讀比賽」能修補哪一格？"
+          },
+          "type": "reflection"
+        },
+        {
+          "body": {
+            "zh": "參考解析（先完成上方判斷再讀）\n\n可能改變投入程度，仍缺自主提問練習與直接證據。要分別補一段練習及一個未知回應。\n\n解析延伸：選一項核心能力畫三欄矩陣，每列標相符、部分相符或缺漏並寫理由。修補時對格下藥：活動格缺練習就補練習，證據格缺直接證據就補取證方式；把活動變熱鬧，補不了證據鏈的任何一格。",
+            "en": "Reference analysis (complete the judgment above before reading)\n\nIt may change how engaged students are, but practice in asking questions independently and direct evidence are still missing. Add a stretch of practice and one response students have not seen in advance, as two separate fixes.\n\nTake it back to your lesson plan (workbook task): draw a three-column matrix of outcomes, evidence, and activities, and mark each row as aligned, partially aligned, or missing, with your reasons. In the workbook, fill in: your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nExtending the analysis: choose one core capability and draw the three-column matrix, marking each row aligned, partly aligned, or missing, with reasons. Repair cell by cell: a missing practice cell gets practice, a missing evidence cell gets a way to collect evidence. Making an activity livelier repairs no cell in the evidence chain."
+          },
+          "id": "m7-pkg-7-1-answer",
+          "type": "text",
+          "variant": "note"
+        },
+        {
+          "id": "m7-check-7-1",
+          "type": "choice",
+          "prompt": {
+            "zh": "對齊審查主要追蹤什麼？",
+            "en": "What does alignment review mainly trace?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "文件排版是否一致",
+                "en": "Consistent formatting"
+              },
+              "feedback": {
+                "zh": "排版一致不能證明學習方向一致。",
+                "en": "Formatting does not prove shared direction."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "同一能力在目標、評量與活動中的證據鏈",
+                "en": "The evidence chain for one capability across goals, assessment, and activities"
+              },
+              "feedback": {
+                "zh": "正確，三者必須指向同一能力。",
+                "en": "Correct. All three must point to the same capability."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "活動數量是否足夠多",
+                "en": "Whether there are many activities"
+              },
+              "feedback": {
+                "zh": "數量多可能仍偏離目標。",
+                "en": "Many activities can still drift from the goal."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "教師是否喜歡設計",
+                "en": "Whether the teacher likes the design"
+              },
+              "feedback": {
+                "zh": "喜好不能替代證據檢查。",
+                "en": "Preference cannot replace evidence review."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "對齊是同一能力貫穿目標、評量與活動。",
+            "en": "Alignment means one capability runs through goals, assessment, and activities."
+          },
+          "hint": {
+            "zh": "請您沿著一項能力追蹤三份設計。",
+            "en": "Trace one capability through all three parts."
+          },
+          "explanation": {
+            "zh": "證據鏈完整，學生付出的努力才會累積到目標表現。",
+            "en": "A complete evidence chain lets effort accumulate toward the goal."
+          }
+        },
+        {
+          "id": "m7-task-7-1",
+          "type": "reflection",
+          "prompt": {
+            "zh": "請您選一項核心能力，畫出它在目標、評量與活動中的對應證據。",
+            "en": "Choose one core capability and map its evidence across goal, assessment, and activities."
+          },
+          "hint": {
+            "zh": "用同一句能力描述貫穿三欄。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+            "en": "Use the same capability statement across all three columns. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+          }
         }
-       ]
-      }
-     ]
+      ]
     },
     {
-     "id": "s74-glossary",
-     "type": "glossary",
-     "title": {
-      "zh": "本模組術語（點開看白話解釋）",
-      "en": "Module terms (open each for a plain explanation)"
-     },
-     "note": {
-      "zh": "這一組是對齊審查的共同語言。",
-      "en": "These are the shared language of alignment review."
-     },
-     "terms": [
-      {
-       "id": "alignment",
-       "term": "Alignment",
-       "name": {
-        "zh": "對齊",
-        "en": "Alignment"
-       },
-       "plain": {
-        "zh": "目標、評量與活動裡，學生做的核心動作一致。",
-        "en": "The core move students make is the same across goal, assessment, and activities."
-       },
-       "example": {
-        "zh": "目標要即時追問，活動就練即時追問。",
-        "en": "If the goal is real-time follow-up, activities practise it."
-       },
-       "confusion": {
-        "zh": "對齊不等於三格內容一模一樣。",
-        "en": "Alignment is not identical content in all three cells."
-       },
-       "later": {
-        "zh": "模組七",
-        "en": "Module 7"
-       }
+      "id": "s72",
+      "title": {
+        "zh": "7.2 目標與評量對齊",
+        "en": "7.2 Aligning Goals and Assessment"
       },
-      {
-       "id": "cognitive-level",
-       "term": "Cognitive Level",
-       "name": {
-        "zh": "認知層次",
-        "en": "Cognitive level"
-       },
-       "plain": {
-        "zh": "思考的種類，從記憶、理解到分析、評鑑與創造。",
-        "en": "The kind of thinking, from remembering and understanding to analysing, evaluating, and creating."
-       },
-       "example": {
-        "zh": "比較兩篇報導並舉證是分析。",
-        "en": "Comparing two reports with evidence is analysis."
-       },
-       "confusion": {
-        "zh": "動詞名稱相同，思考種類可能不同。",
-        "en": "The same verb name can hide different thinking."
-       },
-       "later": {
-        "zh": "7.4",
-        "en": "7.4"
-       }
-      },
-      {
-       "id": "difficulty",
-       "term": "Difficulty",
-       "name": {
-        "zh": "難度",
-        "en": "Difficulty"
-       },
-       "plain": {
-        "zh": "負荷大小，包括文本長度、詞彙、步驟數與時間壓力。",
-        "en": "Load size: text length, vocabulary, step count, and time pressure."
-       },
-       "example": {
-        "zh": "文本太長讓分析題變難，但層次不變。",
-        "en": "A long text makes an analysis item harder without changing its level."
-       },
-       "confusion": {
-        "zh": "難的記憶題仍然是記憶。",
-        "en": "A hard recall item is still recall."
-       },
-       "later": {
-        "zh": "7.4",
-        "en": "7.4"
-       }
-      }
-     ]
+      "minutes": 16,
+      "blocks": [
+        {
+          "id": "m7-obj-7-2",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：完成本節後，您能檢查評量動詞、情境與判準是否真正對應學習目標。\n\n本節建議時間 15 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
+            "en": "Section goal: By the end, you can check whether assessment verbs, contexts, and criteria truly match learning goals.\n\nSuggested time for this section: 15 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
+          },
+          "variant": "goal"
+        },
+        {
+          "id": "s72-scene",
+          "type": "text",
+          "body": {
+            "zh": "先走進這間教室：目標寫著「學生能獨立判斷時態並說明理由」，評量卻是一張二十題選擇題，題幹把 since、yesterday 等關鍵字都標好了。學生考得很好，選擇題 24/28 答對，老師鬆了一口氣。兩週後自由寫作收回來，只有 9/28 位嘗試使用超過一次，嘗試使用的 32% 用對。她盯著兩份證據想不通：明明考過了，為什麼寫不出來？問題不在學生退步，而在評量從來沒有測過目標說的那件事——選擇題測的是認關鍵字，目標要的是自己判斷並說明，兩邊的動詞根本不同。",
+            "en": "Step into this classroom: the goal says students will judge tense independently and explain their reasons, yet the assessment is twenty multiple-choice items with since and yesterday already highlighted. Students do well, 24/28 correct on multiple choice, and the teacher relaxes. Two weeks later the free writing arrives: only 9 of 28 tried the form more than once, and 32% of attempts were correct. Staring at the two pieces of evidence, she cannot reconcile them; they passed the test, so why can they not write? The students did not regress. The assessment never measured what the goal claimed: the items test keyword recognition, the goal demands independent judging with reasons, and the verbs never matched."
+          },
+          "variant": "scene"
+        },
+        {
+          "id": "m7-pkg-7-2-task",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "7.2 目標與評量對齊",
+            "en": "7.2 Aligning Goals and Assessment"
+          },
+          "body": {
+            "zh": "概念｜成果與證據對齊（Objective–Evidence Alignment）：先比對動作和情境，再看判斷單位。團體作品能回答團體問題，個人能力仍需個人證據。\n\n概念講解：目標與評量對齊要比五件事：動詞（學生做的動作）、情境（在什麼條件下做）、產出（留下什麼作品或表現）、判準（用什麼標準判斷好壞）、判斷單位（結論是關於個人還是團體）。五件有一件對不上，評量結果就不能支持目標的主張。團體作品能回答團體問題，但個人能力仍需個人證據——這是最常見的過度推論。\n\n好壞對照：好的對齊是目標「每人能針對具體事件追問」，評量逐人錄一個追問並依判準看是否接住關鍵資訊。不夠好的對齊只評一組共同摘要，卻宣稱每位學生都學會追問。\n\n目標與評量對齊的原理，是逐項核對四件事：動詞、情境、產出、判準。動詞決定學生要做的思考，情境決定提示留多少，產出決定證據長什麼樣，判準決定做到什麼程度算數。四項只要有一項被偷換，評量分數再漂亮，也推論不到目標。實務上的邊界是評閱時間：個人證據不一定要長，一句時態選擇理由、三十秒錄音，都能讓判斷現形。反過來說，為了省時間把產出縮成勾選，省下的是評閱，賠掉的是推論；您要先決定自己需要哪一種證據，再決定形式。",
+            "en": "Your task in this section: compare objectives and evidence row by row, and note missing evidence or over-inference.\n\nConcept | Objective–Evidence Alignment: first compare the action and the situation, then look at the unit of judgment. A group product can answer a group-level question; individual ability still requires individual evidence.\n\nConcept in depth: goal–assessment alignment compares five things — the verb (the student's action), the context (under what conditions), the product (what work or performance remains), the criteria (by what standard quality is judged), and the unit of judgment (whether the conclusion is about an individual or a group). If any one mismatches, the assessment result cannot support the goal's claim. Group work answers group questions, but individual capability still needs individual evidence — the most common over-inference.\n\nGood versus weak: good alignment pairs the goal \"each student can follow up on a specific event\" with each student recording one follow-up, judged by whether it picks up key information. Weak alignment grades one shared group summary and then claims every student learned to follow up.\n\nThe principle of goal-assessment alignment is checking four things one by one: verb, situation, product, and criteria. The verb sets the thinking students must do, the situation sets how much prompting remains, the product sets what evidence looks like, and the criteria set what counts as enough. Swap any one and even beautiful scores cannot support inferences about the goal. The practical boundary is marking time: individual evidence need not be long, since one sentence explaining a tense choice or a thirty-second recording makes judging visible. Shrinking the product to ticking boxes saves marking but spends the inference; decide what evidence you need before choosing the form."
+          }
+        },
+        {
+          "id": "m7-pkg-7-2-demo",
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範",
+            "en": "Demonstration"
+          },
+          "items": [
+            {
+              "id": "m7-pkg-7-2-demo-step-1",
+              "body": {
+                "zh": "目標是每人能針對具體事件追問，只評一組的共同摘要，無法知道哪位學生做了決定。",
+                "en": "The objective is for each student to ask follow-up questions about a specific event, but only one group's shared summary is assessed, so there is no way to know which student made which decision."
+              }
+            },
+            {
+              "id": "m7-pkg-7-2-demo-step-2",
+              "body": {
+                "zh": "示範拆解：共同摘要能證明這一組產出了摘要，卻不能證明哪位學生做了追問的決策——可能是一個人想的，其他人抄的。問題不在摘要不好，而在判斷單位對不上：目標談個人，證據只到團體。",
+                "en": "Demonstration breakdown: a shared summary proves the group produced a summary; it cannot prove which student made the follow-up decision — one person may have thought of it while others copied. The problem is not that the summary is bad, but that the unit of judgment mismatches: the goal speaks of individuals, the evidence reaches only the group."
+              }
+            },
+            {
+              "id": "m7-pkg-7-2-demo-step-3",
+              "body": {
+                "zh": "審查每一列時，請寫兩欄：「這份證據可以支持的主張」與「尚不可推論的事項」。寫不出第二欄，通常表示您正要過度推論；補一個最小評量把缺的那一格補上，而不是把整份評量推翻重做。",
+                "en": "For each row you audit, write two columns: \"claims this evidence can support\" and \"what cannot yet be inferred.\" If the second column will not come, you are probably about to over-infer; add one minimal assessment to fill the missing cell instead of rebuilding the whole assessment."
+              }
+            },
+            {
+              "id": "m7-pkg-7-2-demo-step-4",
+              "body": {
+                "zh": "原版評量是標好關鍵字的選擇題。我起疑的線索是：目標動詞「判斷並說明」在評量裡一次都沒出現，學生不需要判斷，更不需要說明。逐步改：先保留少量選擇題確認基礎辨認，再加一題無標記的短寫作，要求學生寫兩句並註明時態選擇理由；判準也改成描述句，例如能依時間視角選對並說出依據。改完的好版本評閱量增加不多，卻第一次真的測到目標。改過頭的反例是為了測判斷，把評量改成長篇論文加口頭答辯，評閱時間爆炸，學生負荷也爆炸，最後老師受不了又退回選擇題，推論再次落空。",
+                "en": "The original assessment was multiple choice with keywords highlighted. My clue: the goal's verbs, judge and explain, never appear in the assessment; students need neither judge nor explain. The revision: keep a few multiple-choice items for basic recognition, then add one unmarked short writing task asking for two sentences with the tense choice explained, and rewrite criteria as descriptions, such as choosing by time perspective and stating the basis. The improved version adds little marking yet measures the goal for the first time. The overdone version, chasing judging, becomes a long essay plus oral defence; marking time and student load explode, the teacher retreats to multiple choice, and the inference collapses again."
+              }
+            }
+          ]
+        },
+        {
+          "id": "s72-compare",
+          "type": "compare",
+          "title": {
+            "zh": "目標評量對齊對照",
+            "en": "Goal and assessment alignment"
+          },
+          "columns": [
+            {
+              "zh": "看似做到、其實還差一步",
+              "en": "Looks done, actually a step short"
+            },
+            {
+              "zh": "真正對準的做法",
+              "en": "Truly aligned practice"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "動詞",
+                "en": "Verb"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "目標說判斷，評量測認關鍵字",
+                    "en": "Goal says judge, assessment tests keyword spotting"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "兩邊學生做的思考一致",
+                    "en": "The thinking students do matches on both sides"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "情境與提示",
+                "en": "Situation and prompts"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "關鍵字全標好",
+                    "en": "Every keyword highlighted"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "提示量與目標宣稱相符",
+                    "en": "Prompting matches what the goal claims"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "產出與判準",
+                "en": "Product and criteria"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "勾選答案，沒有理由",
+                    "en": "Ticked answers, no reasons"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "短產出加一句選擇理由，判準寫成描述句",
+                    "en": "Short product plus one reason sentence, criteria as descriptions"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "hint": {
+            "en": "Record your judgment and the clues behind it before reading the analysis below. Hint: think about what the smallest piece of individual evidence must show, and what the teacher actually needs to check.",
+            "zh": "先記下您的判斷與線索，再讀下方解析。提示：想想最小的一份個人證據要能顯示什麼，以及教師實際需要檢查哪一點。"
+          },
+          "id": "m7-pkg-7-2-judge",
+          "prompt": {
+            "en": "Judge independently first: how can individual evidence be added without greatly increasing marking time?",
+            "zh": "請先獨立判斷：不大幅增加評閱時間，如何補上個人證據？"
+          },
+          "type": "reflection"
+        },
+        {
+          "body": {
+            "zh": "參考解析（先完成上方判斷再讀）\n\n每人對不同的短回答錄一個追問，教師只檢查是否接續關鍵資訊。若還要判斷完整互動，須另留對話片段。\n\n解析延伸：逐項核對動詞、情境、產出、判準與判斷單位，標出不一致處。補個人證據不必大幅增加評閱時間：每人一個短產出、只看一個關鍵判準，往往就夠把主張站穩。",
+            "en": "Reference analysis (complete the judgment above before reading)\n\nEach student records one follow-up question in response to a different short answer, and the teacher checks only whether it picks up the key information. If the full interaction also needs to be judged, a dialogue excerpt must be kept as well.\n\nTake it back to your lesson plan (workbook task): for each row, write the claims the evidence can support and what cannot yet be inferred, then add one minimal assessment. In the workbook, fill in: your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nExtending the analysis: check verb, context, product, criteria, and unit of judgment item by item, and mark every mismatch. Adding individual evidence need not greatly increase marking time: one short product per student, read for one key criterion, is often enough to stand the claim up."
+          },
+          "id": "m7-pkg-7-2-answer",
+          "type": "text",
+          "variant": "note"
+        },
+        {
+          "id": "m7-check-7-2",
+          "type": "choice",
+          "prompt": {
+            "zh": "哪一組最對齊？",
+            "en": "Which pair is best aligned?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "目標評價方案，評量背誦步驟",
+                "en": "Goal: evaluate a plan; test: recite steps"
+              },
+              "feedback": {
+                "zh": "背誦不能證明評價能力。",
+                "en": "Recitation does not prove evaluation."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "目標設計實驗，評量在新情境設計並說明控制變因",
+                "en": "Goal: design an experiment; test: design one in a new context and explain controls"
+              },
+              "feedback": {
+                "zh": "正確，動詞、情境與判準一致。",
+                "en": "Correct. Verb, context, and criteria match."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "目標創作故事，評量圈選生字",
+                "en": "Goal: create a story; test: circle vocabulary"
+              },
+              "feedback": {
+                "zh": "圈選生字遠低於創作要求。",
+                "en": "Circling words is far below creation."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "目標合作解決問題，評量只看出席",
+                "en": "Goal: solve problems collaboratively; test: attendance"
+              },
+              "feedback": {
+                "zh": "出席不是合作解題的證據。",
+                "en": "Attendance is not evidence of collaborative solving."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "評量要要求與目標相同的認知工作。",
+            "en": "Assessment must demand the same cognitive work as the goal."
+          },
+          "hint": {
+            "zh": "請您比較兩邊學生實際要做的事。",
+            "en": "Compare what learners actually do in each."
+          },
+          "explanation": {
+            "zh": "新情境設計實驗並說明控制變因，正是目標能力的直接證據。",
+            "en": "Designing in a new context with controls directly evidences the goal."
+          }
+        },
+        {
+          "id": "m7-task-7-2",
+          "type": "reflection",
+          "prompt": {
+            "zh": "請您逐項核對目標與評量的動詞、情境、產出與判準，標出不一致處。",
+            "en": "Check verbs, contexts, products, and criteria between goal and assessment, marking mismatches."
+          },
+          "hint": {
+            "zh": "不要只圈相同關鍵字，要寫學生實際動作。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+            "en": "Write learner actions, not only shared keywords. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+          }
+        }
+      ]
     },
     {
-     "hint": {
-      "en": "Record your judgment and the clues behind it before reading the analysis below. Hint: compare how many sources each item requires students to integrate, and whether the evidence is given as options or must be selected by the students themselves.",
-      "zh": "先記下您的判斷與線索，再讀下方解析。提示：比較兩題要整合的來源數量，以及證據是現成選項還是須自行選出。"
-     },
-     "id": "m7-pkg-7-4-judge",
-     "prompt": {
-      "en": "Judge independently first: both are called \"analysis\" — one item asks students to find the author's position among options, the other requires comparing two historical sources and citing evidence. Where is the difference?",
-      "zh": "請先獨立判斷：同樣叫「分析」，一題從選項找作者立場，另一題須比較兩篇史料並舉證，差在哪？"
-     },
-     "type": "reflection"
+      "id": "s73",
+      "title": {
+        "zh": "7.3 評量與活動對齊",
+        "en": "7.3 Aligning Assessment and Activities"
+      },
+      "minutes": 16,
+      "blocks": [
+        {
+          "id": "m7-obj-7-3",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：完成本節後，您能判斷學習活動是否讓學生為評量表現做好準備。\n\n本節建議時間 20 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
+            "en": "Section goal: By the end, you can judge whether learning activities prepare learners for assessment performance.\n\nSuggested time for this section: 20 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
+          },
+          "variant": "goal"
+        },
+        {
+          "id": "s73-scene",
+          "type": "text",
+          "body": {
+            "zh": "先走進這間教室：評量是未彩排的訪談，受訪者可能回答「No, I haven't.」這類短句，訪問者必須立刻接話追問。但課堂活動裡，學生練的全是肯定回答的對話，句型排練得滾瓜爛熟；一遇到否定回答，訪問者就愣住，因為他從來沒練過接否定句。老師事後說學生臨場反應不好，其實是活動沒有給過他練習那個核心動作的機會。評量要求的事，課堂裡一次都沒發生過，這不叫評量嚴格，叫沒有準備就上場。",
+            "en": "Step into this classroom: the assessment is an unrehearsed interview where partners may answer 'No, I haven't.', and interviewers must immediately follow up. But classroom activities practised only affirmative-answer dialogues until the patterns were memorised; meeting a negative answer, interviewers freeze, having never practised responding to one. The teacher later calls it weak improvisation, when in fact activities never gave students the chance to practise that core move. What the assessment demands never happened in class; that is not rigour, it is sending students on stage unprepared."
+          },
+          "variant": "scene"
+        },
+        {
+          "id": "m7-pkg-7-3-task",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "7.3 評量與活動對齊",
+            "en": "7.3 Aligning Assessment and Activities"
+          },
+          "body": {
+            "zh": "概念｜學習機會（Opportunity to Learn）：由評量要求往前找學生實際做過的練習。教師講解一項技巧不等於學員練過它。\n\n概念講解：學習機會的意思是：評量要求的每個核心決策，學生在課內都要真的做過、得到回饋、再試一次。由評量要求往前找，逐項對應到活動編號。教師講解過一項技巧，不等於學生練過它；看過示範，也不等於在未知情境做得出來。活動與評量對齊，看的不是題材像不像，而是思考動作一不一樣。\n\n好壞對照：好的活動讓學生練習與評量相同的思考，並獲得回饋修正。不夠好的活動重複朗讀評量說明，或背誦評量答案——學生熟悉的是說明與答案，不是評量要看的決策。\n\n評量與活動對齊的原理，是把評量拆成核心動作，逐一確認每個動作在課堂裡都被練過、被回饋過。核心動作通常只有兩三個，例如聽懂回答、挑細節、組追問、接住意外回應。活動不必複製評量情境，但每個動作都要有練習機會，而且難度要逐步接近評量條件：先有支援，再撤支援，最後換未見情境。邊界在洩題那一側：練的是動作，不是正式題的答案；用同類但不同的內容練習，學生學到的是應變，不是背誦。判斷方法很直接——評量當天學生要做的每件事，課堂裡都發生過嗎？",
+            "en": "Your task in this section: check whether students have had an opportunity to practise the abilities the task requires.\n\nConcept | Opportunity to Learn: work backwards from what the assessment requires to the practice students have actually done. A teacher explaining a technique is not the same as learners having practised it.\n\nConcept in depth: opportunity to learn means every core decision the assessment demands has actually been made by students in class, with feedback and a retry. Work backward from the assessment requirement and map each decision to an activity number. The teacher explaining a technique is not students practising it; watching a demonstration is not doing it in an unknown context. Activity–assessment alignment is about whether the thinking action matches, not whether the topic looks similar.\n\nGood versus weak: a good activity has students practise the same thinking the assessment requires, with feedback and revision. A weak activity rereads the assessment instructions or memorises assessment answers — students become familiar with the instructions and answers, not with the decision the assessment examines.\n\nThe principle of assessment-activity alignment is splitting the assessment into core moves and confirming each was practised and fed back on in class. There are usually two or three: hearing the answer, picking a detail, forming a follow-up, handling an unexpected reply. Activities need not copy the assessment situation, but every move needs practice opportunities approaching assessment conditions: supported first, then unsupported, then in unseen situations. The boundary is leaking: practise the move, not the actual answers, using similar but different content so students learn responsiveness, not memorisation. The test is direct: has everything students must do on assessment day already happened in class?"
+          }
+        },
+        {
+          "id": "m7-pkg-7-3-demo",
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範",
+            "en": "Demonstration"
+          },
+          "items": [
+            {
+              "id": "m7-pkg-7-3-demo-step-1",
+              "body": {
+                "zh": "正式訪談要應付否定回答，但課內練習全是 Yes, I have. 學生沒練過改換方向。",
+                "en": "The formal interview requires handling a negative answer, but all the in-class practice uses \"Yes, I have.\" Students have never practised changing direction."
+              }
+            },
+            {
+              "id": "m7-pkg-7-3-demo-step-2",
+              "body": {
+                "zh": "示範拆解：正式訪談裡受訪者可能給否定回答，學生要會改換方向：從「有沒有做過」轉到相關經驗或未來意願。但課內練習全是 Yes, I have.，學生練熟的只有順著肯定回答往下問，轉向這個決策一次都沒做過。評量時卡住，不是學生不努力，是設計沒給機會。",
+                "en": "Demonstration breakdown: in the formal interview the interviewee may answer negatively, and students must change direction — from \"have you ever\" to related experience or future intention. But every class practice answer is \"Yes, I have,\" so students only rehearse continuing after a yes; the turning decision is never made once. Freezing in the assessment is then not a lack of effort but a design that gave no opportunity."
+              }
+            },
+            {
+              "id": "m7-pkg-7-3-demo-step-3",
+              "body": {
+                "zh": "補練的原則是練同一個決策、換一個話題：用另一主題練習面對否定回答時改問，正式任務仍保留未知回答。這樣補的是能力，不是洩漏題目。",
+                "en": "The repair principle is to practise the same decision on a different topic: rehearse responding to a negative answer under another theme, while the formal task keeps its unknown answers. That builds capability without leaking the item."
+              }
+            },
+            {
+              "id": "m7-pkg-7-3-demo-step-4",
+              "body": {
+                "zh": "原版活動只練肯定回答。我起疑的線索是：評量的核心動作之一「接住否定回答再追問」，在活動清單裡找不到對應練習。逐步改：先列出評量三個核心動作，逐一對應活動與回饋；接否定回答這一格，新增抽卡練習，卡片上是各種短回答，學生聽完要立刻補問一句，內容與正式題不同但動作相同。改完的好版本裡，學生在評量前已經多次接過意外回應。改過頭的反例是把正式訪談的題目與回答先發給學生背熟，評量當天人人流暢，卻只證明背誦，推論全部失效。",
+                "en": "The original activities practised only affirmative answers. My clue: one core move of the assessment, catching a negative answer and following up, had no matching practice in the activity list. The revision: list the assessment's three core moves and match each to an activity and feedback; for handling negative answers, add card-draw practice where cards hold varied short replies and students must immediately add a follow-up, different content, same move. In the improved version, students have handled unexpected replies many times before assessment. The overdone version hands out the actual interview questions and answers to memorise; assessment day is fluent and proves only memorisation, voiding every inference."
+              }
+            }
+          ]
+        },
+        {
+          "id": "s73-compare",
+          "type": "compare",
+          "title": {
+            "zh": "評量活動對齊對照",
+            "en": "Assessment and activity alignment"
+          },
+          "columns": [
+            {
+              "zh": "看似做到、其實還差一步",
+              "en": "Looks done, actually a step short"
+            },
+            {
+              "zh": "真正對準的做法",
+              "en": "Truly aligned practice"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "核心動作",
+                "en": "Core moves"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "評量要的動作課堂沒練過",
+                    "en": "Moves the assessment demands were never practised"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "逐一對應活動與回饋",
+                    "en": "Each matched to an activity and feedback"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "練習內容",
+                "en": "Practice content"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "只練肯定回答",
+                    "en": "Only affirmative answers practised"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "同類不同內容，練應變不背答案",
+                    "en": "Similar but different content; responsiveness, not answers"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "難度推進",
+                "en": "Approaching conditions"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "支援全有或全無",
+                    "en": "Support all or nothing"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "有支援、撤支援、未見情境逐步接近",
+                    "en": "Supported, unsupported, then unseen situations"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "hint": {
+            "en": "Record your judgment and the clues behind it before reading the analysis below. Hint: practise the same move on a different topic, and keep the response in the formal task unknown in advance.",
+            "zh": "先記下您的判斷與線索，再讀下方解析。提示：換一個話題練同一個動作，正式任務仍保留未知回答。"
+          },
+          "id": "m7-pkg-7-3-judge",
+          "prompt": {
+            "en": "Judge independently first: the interviewee says, \"No, I haven't.\" How can this be practised in class without giving away the formal task?",
+            "zh": "請先獨立判斷：受訪者說 No, I haven’t. 要如何在課內補練又不洩漏正式題？"
+          },
+          "type": "reflection"
+        },
+        {
+          "body": {
+            "zh": "參考解析（先完成上方判斷再讀）\n\n用另一話題練習改問相關經驗或未來意願，交換角色。正式任務仍保留未知回答。\n\n解析延伸：列出評量的三個核心動作，逐一對應至少一項課堂活動與回饋方式。對應不到的動作就是學習缺口，補入練習與回饋時間，並確認練習包含評量會出現的關鍵變化，例如否定回答、含糊回答或時間壓力。",
+            "en": "Reference analysis (complete the judgment above before reading)\n\nUse a different topic to practise shifting to a related experience or a future intention, and swap roles. The formal task still keeps the response unknown in advance.\n\nTake it back to your lesson plan (workbook task): map each key decision in the task to an activity ID, and add practice and feedback time for anything missing. In the workbook, fill in: your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nExtending the analysis: list the assessment's three core actions and map each to at least one class activity and feedback method. An action with no match is a learning gap; add practice and feedback time, and confirm the practice includes the key variations the assessment will present, such as negative answers, ambiguous answers, or time pressure."
+          },
+          "id": "m7-pkg-7-3-answer",
+          "type": "text",
+          "variant": "note"
+        },
+        {
+          "id": "m7-check-7-3",
+          "type": "choice",
+          "prompt": {
+            "zh": "活動最能為評量做準備的是哪一項？",
+            "en": "Which activity best prepares learners for assessment?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "重複朗讀評量說明",
+                "en": "Rereading assessment instructions"
+              },
+              "feedback": {
+                "zh": "理解說明不等於具備表現能力。",
+                "en": "Understanding instructions is not performance capability."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "練習相同思考並獲得回饋修正",
+                "en": "Practising the same thinking with feedback and revision"
+              },
+              "feedback": {
+                "zh": "正確，練習與回饋使能力逐步成熟。",
+                "en": "Correct. Practice with feedback matures capability."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "觀看與主題無關的影片",
+                "en": "Watching an unrelated video"
+              },
+              "feedback": {
+                "zh": "無關活動不能累積所需能力。",
+                "en": "Unrelated activity builds no required capability."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "背誦評量答案",
+                "en": "Memorising assessment answers"
+              },
+              "feedback": {
+                "zh": "背答案破壞證據效度，也不是學習準備。",
+                "en": "Memorising answers undermines validity."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "活動要預演評量所需的思考並提供回饋。",
+            "en": "Activities rehearse assessment thinking with feedback."
+          },
+          "hint": {
+            "zh": "請您看學生是否練過表現的核心動作。",
+            "en": "Check whether learners practised the core performance moves."
+          },
+          "explanation": {
+            "zh": "相同思考的練習加上修正，才能降低評量當天的陌生感。",
+            "en": "Practising the same thinking with revision reduces assessment-day novelty."
+          }
+        },
+        {
+          "id": "m7-task-7-3",
+          "type": "reflection",
+          "prompt": {
+            "zh": "請您列出評量的三個核心動作，逐一對應至少一項課堂活動與回饋方式。",
+            "en": "List three core assessment moves and match each to a classroom activity and feedback method."
+          },
+          "hint": {
+            "zh": "活動可以換情境，但核心思考要相同。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+            "en": "Contexts may change; core thinking must match. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+          }
+        }
+      ]
     },
     {
-     "body": {
-      "zh": "參考解析（先完成上方判斷再讀）\n\n第二題須整合來源和自行選證。保留辨識題作準備，再加入引導比較及獨立引用。\n\n解析延伸：檢查三項任務，逐項標註認知層次、難度來源與是否調整負荷。同樣叫「分析」的題目，要看產出要求：從選項找立場是辨認，比較兩篇史料並自行選證才是整合。調整時保留思考動作，拿掉無關負荷。",
-      "en": "Reference analysis (complete the judgment above before reading)\n\nThe second item requires integrating sources and selecting evidence independently. Keep the recognition item as preparation, then add guided comparison and independent citation.\n\nTake it back to your lesson plan (workbook task): compare the cognitive actions, amount of prompting, time, and language load of practice and assessment, and fix one sudden jump in difficulty. In the workbook, fill in: your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nExtending the analysis: examine three tasks and label each one's cognitive level, sources of difficulty, and whether load needs adjusting. Two items both called \"analysis\" differ by their product demands: finding a stance among options is recognition; comparing two sources and selecting evidence oneself is integration. When adjusting, keep the thinking action and remove the irrelevant load."
-     },
-     "id": "m7-pkg-7-4-answer",
-     "type": "text"
-    },
-    {
-     "id": "m7-check-7-4",
-     "type": "choice",
-     "prompt": {
-      "zh": "哪一項是高認知層次但難度適中？",
-      "en": "Which is high cognitive level with moderate difficulty?"
-     },
-     "options": [
-      {
-       "id": "a",
-       "label": {
-        "zh": "抄寫長篇定義",
-        "en": "Copying long definitions"
-       },
-       "feedback": {
-        "zh": "抄寫主要是回憶與耐力。",
-        "en": "Copying is mainly recall and endurance."
-       }
+      "id": "s74",
+      "title": {
+        "zh": "7.4 認知層次與難度區分",
+        "en": "7.4 Cognitive Level Versus Difficulty"
       },
-      {
-       "id": "b",
-       "label": {
-        "zh": "比較兩種解釋並依證據選擇較佳者",
-        "en": "Comparing two explanations and choosing the better one with evidence"
-       },
-       "feedback": {
-        "zh": "正確，核心工作是評價與辯護。",
-        "en": "Correct. The core work is evaluation and defence."
-       }
-      },
-      {
-       "id": "c",
-       "label": {
-        "zh": "在短時間內完成大量計算",
-        "en": "Completing many calculations quickly"
-       },
-       "feedback": {
-        "zh": "速度與題量提高難度，不必然提高層次。",
-        "en": "Speed and volume raise difficulty, not necessarily level."
-       }
-      },
-      {
-       "id": "d",
-       "label": {
-        "zh": "辨認許多生字",
-        "en": "Recognising many new words"
-       },
-       "feedback": {
-        "zh": "辨認屬於較低層次，數量多只是更難。",
-        "en": "Recognition is lower level; quantity only adds difficulty."
-       }
-      }
-     ],
-     "answer": "b",
-     "concept": {
-      "zh": "層次看思考種類，難度看負荷條件。",
-      "en": "Level concerns thinking type; difficulty concerns load conditions."
-     },
-     "hint": {
-      "zh": "請您先命名思考種類，再評估負荷。",
-      "en": "Name the thinking type before judging load."
-     },
-     "explanation": {
-      "zh": "比較並依證據選擇要求評價，資料量適中因此難度可控。",
-      "en": "Comparing and choosing with evidence requires evaluation with manageable load."
-     }
-    },
-    {
-     "id": "m7-task-7-4",
-     "type": "reflection",
-     "prompt": {
-      "zh": "請您檢查三項任務，分別標註認知層次、難度來源與是否需要調整負荷。",
-      "en": "Review three tasks, labelling cognitive level, sources of difficulty, and needed load adjustments."
-     },
-     "hint": {
-      "zh": "把題量、時間與語言負荷分開看。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
-      "en": "Separate volume, time, and language load. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
-     }
+      "minutes": 16,
+      "blocks": [
+        {
+          "id": "m7-obj-7-4",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：完成本節後，您能區分認知層次與任務難度，避免用繁瑣冒充高層次思考。\n\n本節建議時間 20 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
+            "en": "Section goal: By the end, you can distinguish cognitive level from task difficulty and avoid mistaking busyness for higher-order thinking.\n\nSuggested time for this section: 20 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
+          },
+          "variant": "goal"
+        },
+        {
+          "id": "s74-scene",
+          "type": "text",
+          "body": {
+            "zh": "先走進這間教室：兩份作業都標著「分析」。第一份是選擇題，學生從四個選項裡挑出作者立場；第二份要比較兩篇立場相反的報導，圈出證據並說明各自如何挑選事實。老師把兩份都登記為高層次思考，結果第一份全班幾乎全對，第二份多數人只寫得出「兩邊說法不同」。她困惑的是：同樣叫分析，為什麼落差這麼大？因為動詞名稱相同，思考種類卻不同；第一份是辨認，第二份才是真的比較與舉證。再加上第二份閱讀量大、詞彙難，難度與層次混在一起，更難判斷學生卡在哪裡。",
+            "en": "Step into this classroom: two assignments are both labelled analysis. The first is multiple choice, picking the author's stance from four options; the second compares two reports with opposing stances, circling evidence and explaining how each selects facts. The teacher records both as higher-order thinking. Nearly everyone aces the first; on the second most write only 'the two sides differ'. Same label, why the gap? The verb name matches but the thinking differs: the first is recognition, the second genuine comparison with evidence. The second also carries heavy reading and vocabulary, mixing difficulty with level until nobody can tell where students are stuck."
+          },
+          "variant": "scene"
+        },
+        {
+          "id": "m7-pkg-7-4-task",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "7.4 認知層次與難度區分",
+            "en": "7.4 Cognitive Level Versus Difficulty"
+          },
+          "body": {
+            "zh": "概念｜認知要求（Cognitive Demand）：比較學員要提取、辨認、解釋、選擇或創作什麼。任務難度還受線索、熟悉度、速度和媒介影響。\n\n概念講解：認知層次是思考動作的種類：辨認、解釋、比較、選擇、創作，層次越高，學生要自己做的判斷越多。任務難度則是做起來多費力，受線索多寡、熟悉度、速度、語言負荷與份量影響。兩者要分開看：抄寫長篇定義很費力，但思考層次低；比較兩種解釋並依證據選擇，份量不大，層次卻高。用繁瑣冒充高層次，是最常見的誤判。\n\n好壞對照：好的任務層次高、難度適中，無關負荷被拿掉，學生力氣花在思考上。不夠好的任務靠限時與大量題目製造困難，測到的是速度與耐力，不是理解。\n\n認知層次與難度的原理，是先分清兩件事：層次問的是思考種類，記憶、理解、應用、分析、評鑑、創造；難度問的是負荷大小，文本長度、詞彙、步驟數、時間壓力。難的記憶題仍然是記憶，簡單的分析題仍然是分析。把難度誤當層次，會讓您以為學生在高層次思考，其實只是在繁瑣裡掙扎；把層次誤當難度，則會為了降難度把思考也一起拿掉。設計時請分開調整：要測分析，就降低無關負荷，讓思考現形；要練熟練，就承認那是記憶與應用，不必包裝。",
+            "en": "Your task in this section: compare the cognitive demands, level of prompting, and time limits of practice and assessment.\n\nConcept | Cognitive Demand: compare what learners must retrieve, recognise, explain, choose, or create. Task difficulty is also affected by cues, familiarity, speed, and medium.\n\nConcept in depth: cognitive level is the kind of thinking action — recognising, explaining, comparing, choosing, creating; the higher the level, the more judgment students supply themselves. Task difficulty is how effortful it feels, driven by cues, familiarity, speed, language load, and volume. Keep them separate: copying long definitions is effortful but low-level; comparing two explanations and choosing by evidence is small in volume yet high in level. Mistaking busyness for high-level thinking is the most common misjudgment.\n\nGood versus weak: a good task is high in level and moderate in difficulty, with irrelevant load removed so effort goes into thinking. A weak task manufactures difficulty through time limits and sheer volume, measuring speed and stamina rather than understanding.\n\nThe principle separating cognitive level from difficulty is distinguishing thinking kind, remembering, understanding, applying, analysing, evaluating, creating, from load size: text length, vocabulary, step count, time pressure. A hard recall item is still recall; an easy analysis item is still analysis. Mistaking difficulty for level makes you believe students think deeply while they merely struggle with clutter; mistaking level for difficulty removes the thinking along with the load. Adjust them separately: to assess analysis, lower irrelevant load so thinking shows; to build fluency, admit it is recall and application without packaging."
+          }
+        },
+        {
+          "id": "m7-pkg-7-4-demo",
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範",
+            "en": "Demonstration"
+          },
+          "items": [
+            {
+              "id": "m7-pkg-7-4-demo-step-1",
+              "body": {
+                "zh": "練習時有逐字稿並能慢讀，考試時只播放一次快速錄音。若成果重點是追問，聽速可能造成無關困難。",
+                "en": "During practice there is a transcript students can read slowly; in the test, a fast recording is played only once. If the outcome focuses on asking follow-up questions, listening speed may create irrelevant difficulty."
+              }
+            },
+            {
+              "id": "m7-pkg-7-4-demo-step-2",
+              "body": {
+                "zh": "示範拆解：練習時有逐字稿、能慢讀，考試時只播放一次快速錄音——變的是聽速與重聽機會，也就是難度；成果重點若是追問決策，聽速造成的困難與追問能力無關，屬於無關困難。它會讓聽力弱但會追問的學生看起來不會追問，證據被污染。",
+                "en": "Demonstration breakdown: practice offers a transcript and slow reading; the test plays a fast recording once. What changed is listening speed and replay opportunity — difficulty. If the outcome centres on the follow-up decision, listening-speed difficulty is unrelated to follow-up capability: irrelevant difficulty. It makes a student with weak listening but sound follow-up judgment look unable to follow up, contaminating the evidence."
+              }
+            },
+            {
+              "id": "m7-pkg-7-4-demo-step-3",
+              "body": {
+                "zh": "檢查練習與評量時，請並排比四件事：認知動作、提示量、時間、語言負荷。評量可以比練習少提示，但不要同時在四件事上一起變難，否則落差無法解釋。",
+                "en": "When comparing practice and assessment, set four things side by side: cognitive action, cue level, time, and language load. Assessment may offer fewer cues than practice, but do not make all four harder at once, or the drop cannot be explained."
+              }
+            },
+            {
+              "id": "m7-pkg-7-4-demo-step-4",
+              "body": {
+                "zh": "原版兩份作業都叫分析。我起疑的線索是：第一份學生不需要自己產生任何判斷，選項已經把判斷做完了；第二份同時堆了層次與負荷，失敗原因分不清。逐步改：先替每項任務命名思考種類，再評估負荷來源；第一份改標辨認，保留當暖身；第二份保留比較舉證，但縮短文本、註解生詞，讓負荷降下來，思考站到前面。改完的好版本裡，層次與難度各歸其位。改過頭的反例是為了追求高層次，把每份作業都改成開放專題，基礎辨認與理解沒人練，學生在專題裡連材料都讀不懂，高層次只剩名稱。",
+                "en": "Both original assignments were called analysis. My clues: in the first, students produced no judgement of their own because the options had done the judging; in the second, level and load were stacked together so failure had no clear cause. The revision: name each task's thinking kind, then assess its load sources; relabel the first as recognition and keep it as a warm-up; keep comparison with evidence in the second but shorten texts and gloss vocabulary, lowering load so thinking steps forward. In the improved version, level and difficulty each sit in their place. The overdone version turns every assignment into an open project chasing higher order, leaving basic recognition and understanding unpractised until students cannot even read project materials; higher order remains only as a label."
+              }
+            }
+          ]
+        },
+        {
+          "id": "s74-compare",
+          "type": "compare",
+          "title": {
+            "zh": "層次與難度對照",
+            "en": "Level versus difficulty"
+          },
+          "columns": [
+            {
+              "zh": "看似做到、其實還差一步",
+              "en": "Looks done, actually a step short"
+            },
+            {
+              "zh": "真正對準的做法",
+              "en": "Truly aligned practice"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "命名方式",
+                "en": "Naming"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "看動詞名稱就登記層次",
+                    "en": "Level recorded from the verb name"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "看學生實際做的思考種類",
+                    "en": "Look at the thinking students actually do"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "負荷處理",
+                "en": "Load handling"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "文本長、詞彙難就當高層次",
+                    "en": "Long texts and hard words count as higher order"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "測思考時先降無關負荷",
+                    "en": "Lower irrelevant load when assessing thinking"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "調整方向",
+                "en": "Adjustment"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "太難就把思考拿掉",
+                    "en": "Too hard, remove the thinking"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "層次與難度分開調整",
+                    "en": "Adjust level and difficulty separately"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s74-glossary",
+          "type": "glossary",
+          "title": {
+            "zh": "本模組術語（點開看白話解釋）",
+            "en": "Module terms (open each for a plain explanation)"
+          },
+          "note": {
+            "zh": "這一組是對齊審查的共同語言。",
+            "en": "These are the shared language of alignment review."
+          },
+          "terms": [
+            {
+              "id": "alignment",
+              "term": "Alignment",
+              "name": {
+                "zh": "對齊",
+                "en": "Alignment"
+              },
+              "plain": {
+                "zh": "目標、評量與活動裡，學生做的核心動作一致。",
+                "en": "The core move students make is the same across goal, assessment, and activities."
+              },
+              "example": {
+                "zh": "目標要即時追問，活動就練即時追問。",
+                "en": "If the goal is real-time follow-up, activities practise it."
+              },
+              "confusion": {
+                "zh": "對齊不等於三格內容一模一樣。",
+                "en": "Alignment is not identical content in all three cells."
+              },
+              "later": {
+                "zh": "模組七",
+                "en": "Module 7"
+              }
+            },
+            {
+              "id": "cognitive-level",
+              "term": "Cognitive Level",
+              "name": {
+                "zh": "認知層次",
+                "en": "Cognitive level"
+              },
+              "plain": {
+                "zh": "思考的種類，從記憶、理解到分析、評鑑與創造。",
+                "en": "The kind of thinking, from remembering and understanding to analysing, evaluating, and creating."
+              },
+              "example": {
+                "zh": "比較兩篇報導並舉證是分析。",
+                "en": "Comparing two reports with evidence is analysis."
+              },
+              "confusion": {
+                "zh": "動詞名稱相同，思考種類可能不同。",
+                "en": "The same verb name can hide different thinking."
+              },
+              "later": {
+                "zh": "7.4",
+                "en": "7.4"
+              }
+            },
+            {
+              "id": "difficulty",
+              "term": "Difficulty",
+              "name": {
+                "zh": "難度",
+                "en": "Difficulty"
+              },
+              "plain": {
+                "zh": "負荷大小，包括文本長度、詞彙、步驟數與時間壓力。",
+                "en": "Load size: text length, vocabulary, step count, and time pressure."
+              },
+              "example": {
+                "zh": "文本太長讓分析題變難，但層次不變。",
+                "en": "A long text makes an analysis item harder without changing its level."
+              },
+              "confusion": {
+                "zh": "難的記憶題仍然是記憶。",
+                "en": "A hard recall item is still recall."
+              },
+              "later": {
+                "zh": "7.4",
+                "en": "7.4"
+              }
+            }
+          ]
+        },
+        {
+          "hint": {
+            "en": "Record your judgment and the clues behind it before reading the analysis below. Hint: compare how many sources each item requires students to integrate, and whether the evidence is given as options or must be selected by the students themselves.",
+            "zh": "先記下您的判斷與線索，再讀下方解析。提示：比較兩題要整合的來源數量，以及證據是現成選項還是須自行選出。"
+          },
+          "id": "m7-pkg-7-4-judge",
+          "prompt": {
+            "en": "Judge independently first: both are called \"analysis\" — one item asks students to find the author's position among options, the other requires comparing two historical sources and citing evidence. Where is the difference?",
+            "zh": "請先獨立判斷：同樣叫「分析」，一題從選項找作者立場，另一題須比較兩篇史料並舉證，差在哪？"
+          },
+          "type": "reflection"
+        },
+        {
+          "body": {
+            "zh": "參考解析（先完成上方判斷再讀）\n\n第二題須整合來源和自行選證。保留辨識題作準備，再加入引導比較及獨立引用。\n\n解析延伸：檢查三項任務，逐項標註認知層次、難度來源與是否調整負荷。同樣叫「分析」的題目，要看產出要求：從選項找立場是辨認，比較兩篇史料並自行選證才是整合。調整時保留思考動作，拿掉無關負荷。",
+            "en": "Reference analysis (complete the judgment above before reading)\n\nThe second item requires integrating sources and selecting evidence independently. Keep the recognition item as preparation, then add guided comparison and independent citation.\n\nTake it back to your lesson plan (workbook task): compare the cognitive actions, amount of prompting, time, and language load of practice and assessment, and fix one sudden jump in difficulty. In the workbook, fill in: your draft or answer, the material supporting your judgment, and what you kept or changed after comparing with the example.\n\nExtending the analysis: examine three tasks and label each one's cognitive level, sources of difficulty, and whether load needs adjusting. Two items both called \"analysis\" differ by their product demands: finding a stance among options is recognition; comparing two sources and selecting evidence oneself is integration. When adjusting, keep the thinking action and remove the irrelevant load."
+          },
+          "id": "m7-pkg-7-4-answer",
+          "type": "text",
+          "variant": "note"
+        },
+        {
+          "id": "m7-check-7-4",
+          "type": "choice",
+          "prompt": {
+            "zh": "哪一項是高認知層次但難度適中？",
+            "en": "Which is high cognitive level with moderate difficulty?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "抄寫長篇定義",
+                "en": "Copying long definitions"
+              },
+              "feedback": {
+                "zh": "抄寫主要是回憶與耐力。",
+                "en": "Copying is mainly recall and endurance."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "比較兩種解釋並依證據選擇較佳者",
+                "en": "Comparing two explanations and choosing the better one with evidence"
+              },
+              "feedback": {
+                "zh": "正確，核心工作是評價與辯護。",
+                "en": "Correct. The core work is evaluation and defence."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "在短時間內完成大量計算",
+                "en": "Completing many calculations quickly"
+              },
+              "feedback": {
+                "zh": "速度與題量提高難度，不必然提高層次。",
+                "en": "Speed and volume raise difficulty, not necessarily level."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "辨認許多生字",
+                "en": "Recognising many new words"
+              },
+              "feedback": {
+                "zh": "辨認屬於較低層次，數量多只是更難。",
+                "en": "Recognition is lower level; quantity only adds difficulty."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "層次看思考種類，難度看負荷條件。",
+            "en": "Level concerns thinking type; difficulty concerns load conditions."
+          },
+          "hint": {
+            "zh": "請您先命名思考種類，再評估負荷。",
+            "en": "Name the thinking type before judging load."
+          },
+          "explanation": {
+            "zh": "比較並依證據選擇要求評價，資料量適中因此難度可控。",
+            "en": "Comparing and choosing with evidence requires evaluation with manageable load."
+          }
+        },
+        {
+          "id": "m7-task-7-4",
+          "type": "reflection",
+          "prompt": {
+            "zh": "請您檢查三項任務，分別標註認知層次、難度來源與是否需要調整負荷。",
+            "en": "Review three tasks, labelling cognitive level, sources of difficulty, and needed load adjustments."
+          },
+          "hint": {
+            "zh": "把題量、時間與語言負荷分開看。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+            "en": "Separate volume, time, and language load. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+          }
+        }
+      ]
     }
-   ]
+  ],
+  "closing": {
+    "zh": "對齊檢核表與修訂版已經存在這台裝置。下一模組，我們把設計帶進真實課堂。",
+    "en": "Your alignment checklist and revised plan are saved on this device. In the next module, we take the design into the real classroom."
   }
- ],
- "closing": {
-  "zh": "對齊檢核表與修訂版已經存在這台裝置。下一模組，我們把設計帶進真實課堂。",
-  "en": "Your alignment checklist and revised plan are saved on this device. In the next module, we take the design into the real classroom."
- }
 }

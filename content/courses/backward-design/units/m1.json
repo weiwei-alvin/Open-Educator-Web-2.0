@@ -1,1078 +1,1127 @@
 {
- "id": "m1",
- "label": {
-  "zh": "模組 M1",
-  "en": "Module M1"
- },
- "title": {
-  "zh": "重新思考教學設計的起點",
-  "en": "Rethinking where design begins"
- },
- "summary": {
-  "zh": "約 120 分鐘，六節。完成後您能：解釋逆向設計的核心理念、辨識教材覆蓋與活動導向兩個陷阱、說明三階段的功能與關係、把教案內容分類到正確階段，並分析自己原始教案的設計缺口。產出是原始教案問題分析報告，存在這台裝置。",
-  "en": "About 120 minutes in six sections. Afterwards you can explain the core idea of backward design, recognise the coverage and activity-oriented traps, explain the three stages and their relationship, classify plan content into the right stage, and analyse gaps in your own original plan. The output is a problem analysis report, kept on this device."
- },
- "status": "open",
- "closing": {
-  "zh": "您的原始教案問題分析報告已經存在這台裝置，可以下載保存。下一模組，我們開始重新設計：學生最終應該學會什麼？",
-  "en": "Your problem analysis report is saved on this device and can be downloaded. In the next module we start redesigning: what should students finally learn?"
- },
- "steps": [
-  {
-   "id": "s11",
-   "title": {
-    "zh": "1.1 從教材出發的備課模式及其限制",
-    "en": "1.1 Starting from the textbook, and its limits"
-   },
-   "minutes": 15,
-   "blocks": [
-    {
-     "id": "m1-sunday",
-     "type": "text",
-     "body": {
-      "zh": "現在是星期日晚上九點。明天早上，您要教國中八年級英文第四課，重點是現在完成式。您有 90 分鐘上課、30 分鐘備課。打開電腦後，您會先做什麼？先照您平常的習慣，把下面的備課動作分一分：哪些您通常先做、接著做、最後才做？沒有標準答案，這是還原您自己的備課歷程，之後可以和您在前一個模組留下的備課習慣對照。\n\n概念講解：這一節先不教新方法，先把您平常的備課順序攤開來看。順序會洩漏起點：您先打開什麼，通常就是您認為教學從哪裡開始。好例子：一位教師發現自己永遠先做簡報、最後才想評量，於是理解為什麼考試總是和教的不太對準——問題不在用心，在順序。壞例子：照著「應該」的順序填，填出一份理想備課流程，之後所有分析都對照到一個不存在的自己。示範拆解：分類時回想上一個真實單元的星期日晚間，您實際先開了哪個檔案、先想了哪件事；照那個記憶分，不要照願望分。",
-      "en": "It is nine on Sunday night. Tomorrow morning you teach eighth-grade English, unit four, on the present perfect. You have 90 minutes of class and 30 minutes to prepare. What do you do first? Sort the actions below by your usual habit: what comes first, next, and last? There is no right answer; this reconstructs your own planning process, to compare later with the habits you recorded in the previous module.\n\nConcept: this section teaches no new method yet; it lays out your usual planning order. Order reveals your starting point: what you open first is usually where you believe teaching begins. Good example: a teacher notices slides always come first and assessment last, and understands why exams never quite match what was taught — the problem is sequence, not effort. Poor example: sorting by the order you think you should follow, producing an ideal process, so all later analysis compares against a self that does not exist. Worked breakdown: recall the Sunday night of your last real unit — which file you actually opened first, what you thought about first — and sort by that memory, not by aspiration."
-     }
-    },
-    {
-     "id": "m1-prep-order",
-     "type": "sort",
-     "prompt": {
-      "zh": "排列您的備課順序：每一項通常在什麼時候做？",
-      "en": "Your planning order: when do you usually do each of these?"
-     },
-     "categories": [
-      {
-       "id": "first",
-       "label": {
-        "zh": "通常先做",
-        "en": "Usually first"
-       }
-      },
-      {
-       "id": "next",
-       "label": {
-        "zh": "接著做",
-        "en": "Next"
-       }
-      },
-      {
-       "id": "last",
-       "label": {
-        "zh": "最後才做",
-        "en": "Last"
-       }
-      }
-     ],
-     "items": [
-      {
-       "id": "read-book",
-       "label": {
-        "zh": "閱讀課本內容",
-        "en": "Read the textbook"
-       },
-       "answer": "first",
-       "feedback": {
-        "zh": "課本是資源。先讀可以，但讀完之後，要回頭問它服務哪個成果。",
-        "en": "The textbook is a resource. Reading first is fine, if you then ask which outcome it serves."
-       }
-      },
-      {
-       "id": "teacher-guide",
-       "label": {
-        "zh": "查看教師手冊",
-        "en": "Check the teacher's guide"
-       },
-       "answer": "first",
-       "feedback": {
-        "zh": "手冊給的是別人的設計。借用之前，先確認它預設的目標是不是您的目標。",
-        "en": "The guide is someone else's design. Before borrowing it, check whether its assumed goal is yours."
-       }
-      },
-      {
-       "id": "confirm-goals",
-       "label": {
-        "zh": "確認學習目標",
-        "en": "Confirm the learning goals"
-       },
-       "answer": "first",
-       "feedback": {
-        "zh": "這是成果導向的起點：先決定學生最後要能做到什麼。",
-        "en": "This is the results-oriented start: decide first what students will finally be able to do."
-       }
-      },
-      {
-       "id": "collect-videos",
-       "label": {
-        "zh": "蒐集教學影片",
-        "en": "Collect teaching videos"
-       },
-       "answer": "next",
-       "feedback": {
-        "zh": "影片是活動材料。先想清楚它要讓學生注意到什麼，再蒐集。",
-        "en": "Videos are activity material. Decide what students should notice before collecting them."
-       }
-      },
-      {
-       "id": "make-slides",
-       "label": {
-        "zh": "製作簡報",
-        "en": "Make slides"
-       },
-       "answer": "next",
-       "feedback": {
-        "zh": "簡報是教學投入。頁數多，不代表學生學得多。",
-        "en": "Slides are teaching input. More slides do not mean more learning."
-       }
-      },
-      {
-       "id": "design-activities",
-       "label": {
-        "zh": "設計課堂活動",
-        "en": "Design class activities"
-       },
-       "answer": "next",
-       "feedback": {
-        "zh": "活動要排在目標與證據之後，才知道每一步朝哪裡走。",
-        "en": "Activities come after goals and evidence, so each step has a direction."
-       }
-      },
-      {
-       "id": "decide-assessment",
-       "label": {
-        "zh": "決定如何評量學生",
-        "en": "Decide how to assess students"
-       },
-       "answer": "first",
-       "feedback": {
-        "zh": "先想證據，再排活動，這正是逆向設計的順序。",
-        "en": "Evidence before activities is exactly the backward-design order."
-       }
-      },
-      {
-       "id": "prior-knowledge",
-       "label": {
-        "zh": "分析學生的先備能力",
-        "en": "Analyse students' prior knowledge"
-       },
-       "answer": "first",
-       "feedback": {
-        "zh": "知道學生站在哪裡，才知道成果要定多遠。",
-        "en": "Knowing where students stand tells you how far to set the outcome."
-       }
-      },
-      {
-       "id": "schedule",
-       "label": {
-        "zh": "安排教學進度",
-        "en": "Arrange the teaching schedule"
-       },
-       "answer": "last",
-       "feedback": {
-        "zh": "進度是限制條件，不是目標本身。",
-        "en": "The schedule is a constraint, not the goal itself."
-       }
-      },
-      {
-       "id": "final-ability",
-       "label": {
-        "zh": "思考學生最後應該能做到什麼",
-        "en": "Think about what students should finally be able to do"
-       },
-       "answer": "first",
-       "feedback": {
-        "zh": "這是整個模組的核心問題：備課從終點開始。",
-        "en": "This is the module's core question: planning starts at the end."
-       }
-      }
-     ]
-    },
-    {
-     "id": "s11-scene",
-     "type": "text",
-     "body": {
-      "zh": "示範情境：週日晚上十點，一位老師攤開課本，從第一頁備到最後一頁：生字、課文、文法、習作，一頁不漏。備完很有成就感，可是被問「這一課上完，學生能做到什麼以前做不到的事」，他停了五秒，答不出來。這不是偷懶，恰恰是太認真地把教材當成設計的起點與終點。這一節看清這個模式的限制，您的原始教案就是最好的檢體。\n\n本節時間分配（規劃值）：教學講解與專家拆解約佔四成，引導練習與您的個人實作約佔六成；您可以隨時停下，進度會保留。",
-      "en": "Illustrative scenario: Sunday, ten at night, a teacher spreads the textbook open and prepares from the first page to the last — vocabulary, text, grammar, workbook, not a page missed. Finishing feels satisfying, but asked “after this lesson, what can students do that they could not do before?”, there is a five-second silence. This is not laziness; it is taking the textbook too seriously as both the start and the end of design. This section examines the limits of that pattern, and your original plan is the best specimen.\n\nTime split for this section (planned values): teaching and worked breakdown about 40%, guided practice and your own work about 60%. You may stop at any point; your progress is kept."
-     }
-    },
-    {
-     "id": "s11-core",
-     "type": "text",
-     "body": {
-      "zh": "從教材出發的備課模式，順序是：打開課本、決定教哪些頁、安排講解與練習、最後出題測教過的內容。它的好處真實存在：進度清楚、不漏內容、新手有依靠。失效點在於，教材的編排邏輯是「知識的順序」，不是「學生學會的順序」；照頁次教完，只能保證曝光，不能保證理解，更不能保證遷移。當課時不足，教材模式的直覺反應是加速講完或刪掉練習，被刪掉的往往正是學生自己動手的部分。\n\n原理是：教材是資源，不是目標。目標先定，教材才有取捨的依據——哪些頁服務終點、哪些跳過、哪些要補。邊界是：課綱與教科書有其專業與審定價值，逆向設計不是輕視教材，而是讓教材回到工具的位置；考試範圍若由教材劃定，更要分清「考什麼」與「學會什麼」是兩件事。",
-      "en": "Textbook-first planning runs in this order: open the book, decide which pages to teach, arrange explanation and practice, then test what was taught. Its benefits are real: clear pacing, no content missed, support for beginners. It fails because a textbook is organised by the order of knowledge, not the order of learning; teaching through the pages guarantees exposure, not understanding, and certainly not transfer. When time runs short, the textbook pattern instinctively speeds up or cuts practice — and what gets cut is usually the part where students do the work themselves.\n\nThe principle: the textbook is a resource, not the goal. Set the goal first and the textbook gains criteria for selection — which pages serve the end point, which to skip, which to supplement. The boundary: curriculum guidelines and textbooks carry professional and review value; backward design does not belittle them, it returns them to the position of tools. If exam scope is drawn from the textbook, distinguishing “what is tested” from “what is learned” matters even more."
-     }
-    },
-    {
-     "id": "s11-worked",
-     "type": "text",
-     "body": {
-      "zh": "專家帶著想：看一份教材導向教案，我找三個起疑線索。第一，目標欄寫的是頁次與內容清單，沒有學生表現。第二，流程時間全部分給講解，學生練習被擠到最後五分鐘。第三，評量題目與課本例題長得一模一樣，只換數字或人名。逐步改：先在教案最上方補一句終點表現；再把教材頁次分成「服務終點、背景參考、可以跳過」三堆；最後把練習時間往前挪，講解只留學生卡住時需要的部分。\n\n改完的好版本，課本還在桌上，只是順序由終點決定。改過頭的反例是：宣佈從此不用課本、全部自編——程度校準與課綱覆蓋立刻失控，備課量也讓改造無法持續。",
-      "en": "Thinking it through: in a textbook-driven plan I look for three suspicious clues. First, the goal column lists pages and content, with no student performance. Second, all time goes to explanation, and student practice is squeezed into the last five minutes. Third, assessment items look exactly like textbook examples with numbers or names changed. Revise step by step: add one line of final performance at the top; sort textbook pages into “serves the end point, background reference, skippable”; move practice time forward and keep only the explanation students need when stuck.\n\nIn the improved version the textbook stays on the desk; only the order is now decided by the end point. The over-corrected counterexample is announcing the textbook will never be used again and writing everything from scratch — level calibration and curriculum coverage immediately slip, and preparation load makes the redesign unsustainable."
-     }
-    },
-    {
-     "id": "s11-pair",
-     "type": "compare",
-     "title": {
-      "zh": "教材當主人，與教材當工具",
-      "en": "Textbook as master versus textbook as tool"
-     },
-     "columns": [
-      {
-       "zh": "教材當主人",
-       "en": "Textbook as master"
-      },
-      {
-       "zh": "教材當工具",
-       "en": "Textbook as tool"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "起點",
-        "en": "Starting point"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "從第一頁備到最後一頁",
-          "en": "Prepare from first page to last"
-         }
-        },
-        {
-         "text": {
-          "zh": "先定終點表現，再挑頁次",
-          "en": "Set the final performance, then choose pages"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "課時不足時",
-        "en": "When time is short"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "加速講完或刪練習",
-          "en": "Speed up or cut practice"
-         }
-        },
-        {
-         "text": {
-          "zh": "刪不服務終點的內容，保練習",
-          "en": "Cut content that does not serve the end; protect practice"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "判斷成效",
-        "en": "Judging success"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "教完進度",
-          "en": "Coverage completed"
-         }
-        },
-        {
-         "text": {
-          "zh": "學生能獨立做到什麼",
-          "en": "What students can do independently"
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "m1-four-starts",
-     "type": "compare",
-     "title": {
-      "zh": "四種常見的備課起點",
-      "en": "Four common starting points for planning"
-     },
-     "columns": [
-      {
-       "zh": "思考起點",
-       "en": "Starting thought"
-      },
-      {
-       "zh": "常見問題",
-       "en": "Common problem"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "教材導向",
-        "en": "Textbook-oriented"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "今天要教哪一頁？",
-          "en": "Which page do I teach today?"
-         }
-        },
-        {
-         "text": {
-          "zh": "容易把教材範圍當成學習成果。",
-          "en": "The material covered is easily mistaken for the outcome."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "活動導向",
-        "en": "Activity-oriented"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "今天可以玩什麼活動？",
-          "en": "What activity can we play today?"
-         }
-        },
-        {
-         "text": {
-          "zh": "活動的目的可能不明確。",
-          "en": "The purpose of the activity may stay unclear."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "考試導向",
-        "en": "Exam-oriented"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "下一次考試會考什麼？",
-          "en": "What will the next exam test?"
-         }
-        },
-        {
-         "text": {
-          "zh": "可能忽略測驗沒有涵蓋的能力。",
-          "en": "Abilities the test does not cover may be ignored."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "成果導向",
-        "en": "Results-oriented"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "學生最後應該能做到什麼？",
-          "en": "What should students finally be able to do?"
-         }
-        },
-        {
-         "text": {
-          "zh": "還需要確認證據與教學是否可行。",
-          "en": "Evidence and feasibility still need checking."
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "m1-input-outcome",
-     "type": "text",
-     "body": {
-      "zh": "四種起點都可能有實務價值，重點是您能不能說明每個決定和學習成果的關係。常見的備課歷程是：確認教材範圍、整理內容、設計活動、進行教學、安排考試、檢查成績。請想一想：在哪一步決定了學生應具備的能力？在哪一步確認評量是否適切？如果考試結果不理想，您能從哪些資料找到原因？也要分清教學投入與學習成果：講解 30 分鐘是投入，學生能解釋概念才是成果；完成 20 題練習是投入，學生能獨立解決問題才是成果。\n\n概念講解：教學投入是教師花掉的東西——時間、講解、題數、簡報頁數；學習成果是學生身上留下的東西——能解釋、能獨立解決、換情境還能用。投入可以量得很精確，卻不能自動換算成成果。好例子：「講解三十分鐘」之後接一句「學生能用自己的話說出兩種時態的差別」，投入與成果各寫各的，關係才檢查得了。壞例子：教案寫滿活動與時間，結尾只有「學生應該都懂了」——投入很完整，成果是猜的。示範拆解：拿您剛才的備課順序逐項標記：這一項是投入還是成果？標完若整排都是投入，就表示您的流程裡還沒有一個位置在決定成果——這正是逆向設計要補的位置。",
-      "en": "All four starting points can have practical value; what matters is whether you can explain how each decision relates to the learning outcome. A common planning path runs: confirm the material, organise content, design activities, teach, set an exam, check scores. Ask: at which step was the ability students should gain decided? At which step was the assessment checked for fit? If results disappoint, what data would show why? Also separate teaching input from learning outcome: explaining for 30 minutes is input, students explaining the concept is the outcome; finishing 20 exercises is input, solving a problem independently is the outcome.\n\nConcept: teaching input is what the teacher spends — time, explanation, number of exercises, slide pages; learning outcome is what remains with students — explaining, solving independently, still using it in a new situation. Input can be measured precisely but never converts automatically into outcomes. Good example: “explain for thirty minutes” followed by “students state the difference between the two tenses in their own words” — input and outcome written separately, so their relationship can be checked. Poor example: a plan full of activities and timings ending with “students should understand now” — complete input, guessed outcome. Worked breakdown: mark each item in the planning order you just sorted: input or outcome? If the whole row is input, your process has no place where the outcome gets decided — exactly the place backward design adds."
-     }
-    },
-    {
-     "id": "s11-judge",
-     "type": "reflection",
-     "prompt": {
-      "zh": "幫別人修半成品：一位老師說「課本每一頁都是專家編的，跳過就是對不起學生」。請回應這個擔心，並建議他用什麼依據決定哪些頁可以略過。",
-      "en": "Help repair someone else's draft: a teacher says “Every textbook page was written by experts; skipping any page wrongs the students.” Respond to that concern and suggest a basis for deciding which pages may be passed over."
-     },
-     "hint": {
-      "zh": "先寫您自己的判斷，寫完才會打開參考解析。兩三句即可。",
-      "en": "Write your own judgement first; the reference analysis opens only after you write. Two or three sentences are enough."
-     }
-    },
-    {
-     "id": "s11-answer",
-     "type": "text",
-     "body": {
-      "zh": "參考解析：專家編排保證的是內容品質與知識順序，不保證每一頁都服務您這一班的終點表現。取捨依據是終點：這一頁幫助學生朝最終表現前進嗎？是核心證據的先備嗎？兩者皆非，就可以略過或改為參考閱讀。改過頭的回應是「課本都不重要」——教材的專業價值真實存在，逆向設計改變的是取捨的依據，不是把教材丟掉。",
-      "en": "Reference analysis: expert editing guarantees content quality and knowledge order, not that every page serves your class's final performance. The basis for selection is the end point: does this page move students towards the final performance? Is it a prerequisite for core evidence? If neither, it can be passed over or assigned as reference reading. The over-corrected response is “the textbook does not matter” — its professional value is real; backward design changes the basis of selection, it does not discard the book."
-     }
-    },
-    {
-     "id": "m1-exit-ticket",
-     "type": "reflection",
-     "prompt": {
-      "zh": "出口任務：從您在前一個模組保存的原始教案裡，找出一句描述「教師做了什麼」的敘述，和一句描述「學生學會了什麼」的敘述。找不到後者，就直接寫「尚未明確描述」。",
-      "en": "Exit ticket: in the original plan you saved in the previous module, find one sentence describing what the teacher did, and one describing what students learned. If the second is missing, write “not yet described”."
-     },
-     "hint": {
-      "zh": "一句話就可以。找不到學生學會了什麼，本身就是重要發現。",
-      "en": "One sentence is enough. Not finding what students learned is itself an important finding."
-     }
-    }
-   ]
+  "id": "m1",
+  "label": {
+    "zh": "模組 M1",
+    "en": "Module M1"
   },
-  {
-   "id": "s12",
-   "title": {
-    "zh": "1.2 教材覆蓋與活動導向的設計陷阱",
-    "en": "1.2 The coverage and activity-oriented traps"
-   },
-   "minutes": 20,
-   "blocks": [
+  "title": {
+    "zh": "重新思考教學設計的起點",
+    "en": "Rethinking where design begins"
+  },
+  "summary": {
+    "zh": "約 120 分鐘，六節。完成後您能：解釋逆向設計的核心理念、辨識教材覆蓋與活動導向兩個陷阱、說明三階段的功能與關係、把教案內容分類到正確階段，並分析自己原始教案的設計缺口。產出是原始教案問題分析報告，存在這台裝置。",
+    "en": "About 120 minutes in six sections. Afterwards you can explain the core idea of backward design, recognise the coverage and activity-oriented traps, explain the three stages and their relationship, classify plan content into the right stage, and analyse gaps in your own original plan. The output is a problem analysis report, kept on this device."
+  },
+  "status": "open",
+  "closing": {
+    "zh": "您的原始教案問題分析報告已經存在這台裝置，可以下載保存。下一模組，我們開始重新設計：學生最終應該學會什麼？",
+    "en": "Your problem analysis report is saved on this device and can be downloaded. In the next module we start redesigning: what should students finally learn?"
+  },
+  "steps": [
     {
-     "id": "m1-twin-sins",
-     "type": "text",
-     "body": {
-      "zh": "這一節介紹兩種常見的課程設計問題。第一個是教材覆蓋導向：把完成教材內容當主要任務，設計圍繞教材範圍與進度。第二個是活動導向：優先選有趣的活動，卻還沒釐清活動服務的學習成果。\n\n概念講解：兩個陷阱的共同點是「決定被別的東西推著走」：覆蓋導向被進度推，活動導向被趣味推；兩者都不是不用心，而是學習成果還沒被寫下來當裁判。好例子：教師選遊戲前先寫下「這個遊戲要讓學生注意到時態選擇的意義」，遊戲還是那個遊戲，地位從主角變工具。壞例子：把陷阱理解成「用課本就是錯、玩遊戲就是錯」，於是丟掉課本與遊戲，卻還是說不出學生要學會什麼。示範拆解：判斷時只問一句——這個決定是為了完成什麼、為了好玩，還是為了哪個學習成果？答案指向哪裡，陷阱就在哪裡；指向成果，就不在陷阱裡。",
-      "en": "This section introduces two common design problems. The first is coverage-oriented design: finishing the material becomes the main task, and design revolves around scope and schedule. The second is activity-oriented design: attractive activities come first, before the outcome they serve is clear.\n\nConcept: the two traps share one root — decisions are pushed by something else: coverage by the schedule, activities by fun. Neither means carelessness; it means the learning outcome has not been written down to act as referee. Good example: before choosing a game, the teacher writes “this game should make students notice what tense choice means” — same game, now a tool instead of the star. Poor example: reading the traps as “textbooks are wrong, games are wrong”, dropping both, yet still unable to say what students should learn. Worked breakdown: ask one question — was this decision made to finish something, to be fun, or for a named learning outcome? Where the answer points is where the trap is; pointing at an outcome means no trap."
-     }
-    },
-    {
-     "id": "m1-case-history",
-     "type": "text",
-     "body": {
-      "zh": "案例甲，趕不上進度的歷史老師：距離段考只剩兩週，林老師還有三章沒教。他加快講課，把史料閱讀、討論與小組分析全部取消，改成重點整理與年代背誦，最後順利教完所有章節。然而學生被要求分析不同事件的因果關係時，多數只能重述事件發生的時間。請想：林老師完成了哪些工作？學生可能獲得哪些知識？哪一項預期能力缺乏充分練習？哪些內容值得保留更多時間？常見徵兆包括：教案照課本目錄編排、成功取決於進度、所有內容同等重要、時間不足先取消應用與思考、說不出部分教材對成果的貢獻。\n\n概念講解：覆蓋導向最傷人的地方，是它犧牲的通常正是目標本身：時間不夠時，先被取消的是閱讀、討論、分析這些練能力的活動，留下來的是講述與背誦這些傳遞內容的活動。好對照：另一位教師同樣趕進度，卻先決定「因果分析不能砍」，改砍次要章節的細節，進度少教一點，能力練到了。壞對照：把三章全部講完、年代背熟，段考若考因果分析，學生還是只能重述時間。示範拆解：拆林老師的決定——他完成了什麼（章節）、學生得到什麼（年代知識）、什麼沒練到（因果分析）、哪個決定造成的（先保進度、後砍思考）；四格填完，您就看見陷阱的運作方式，而不只是標籤。",
-      "en": "Case A, the history teacher behind schedule: two weeks before the exam, three chapters remain. Teacher Lin speeds up, cancels source reading, discussion and group analysis, and switches to summaries and memorising dates. Every chapter gets covered. But when students must analyse cause and effect across events, most can only retell when things happened. Ask: what work did the teacher complete? What knowledge might students have gained? Which expected ability lacked practice? What deserved more time? Warning signs: the plan follows the textbook contents, success means finishing, everything counts as equally important, application and thinking are cut first, and some material's contribution to the outcome cannot be explained.\n\nConcept: the deepest harm of coverage-orientation is that what gets sacrificed is usually the goal itself: when time runs short, reading, discussion and analysis — the activities that build ability — are cut first, while lecturing and memorisation, which transmit content, remain. Good contrast: another teacher, equally behind, decides “causal analysis cannot be cut” and trims detail from minor chapters instead — slightly less covered, ability practised. Poor contrast: all three chapters lectured, dates memorised, and when the exam asks for causal analysis students can still only retell timing. Worked breakdown: take Teacher Lin's decisions apart — what was completed (chapters), what students gained (date knowledge), what went unpractised (causal analysis), and which decision caused it (protect schedule first, cut thinking later); fill those four cells and you see how the trap operates, not just its label."
-     }
-    },
-    {
-     "id": "s12-scene",
-     "type": "text",
-     "body": {
-      "zh": "示範情境：歷史課為了趕完課本，取消了原定的史料分析寫作；地理課每節都有競賽遊戲，學生笑聲不斷，卻沒人說得出這節課要學會判斷什麼。兩堂課看起來一靜一動，問題卻是同一個：設計被「教完進度」或「活動熱鬧」推著走，學習成果不在駕駛座上。這一節把這兩個陷阱分清楚，您才能在自己的教案裡認出它們。\n\n本節時間分配（規劃值）：教學講解與專家拆解約佔四成，引導練習與您的個人實作約佔六成；您可以隨時停下，進度會保留。",
-      "en": "Illustrative scenario: to finish the textbook, a history lesson cancels the planned source-analysis writing; a geography lesson runs a contest game every period, full of laughter, yet nobody can say what judgement the lesson teaches. One class looks quiet, the other lively, but the problem is the same: design is driven by “finishing coverage” or “lively activities”, and learning outcomes are not in the driver's seat. This section separates the two traps so you can recognise them in your own plans.\n\nTime split for this section (planned values): teaching and worked breakdown about 40%, guided practice and your own work about 60%. You may stop at any point; your progress is kept."
-     }
-    },
-    {
-     "id": "s12-core",
-     "type": "text",
-     "body": {
-      "zh": "兩個陷阱要分開看。教材覆蓋陷阱：把教完內容當成學會，進度壓力一來，先砍學生動手與思考的時間。活動導向陷阱：把參與熱烈當成學會，活動一個接一個，卻說不出每個活動為哪個成果服務。平常做法失效，是因為兩者都有即時回報——進度打勾的安心、笑聲的成就感——而學習成果的回報延後又安靜，很容易被擠掉。\n\n原理是：覆蓋與活動都是手段，手段需要目的來校準。檢查方法很簡單：每個活動問「它讓學生朝哪個表現前進」，每段教材問「它是不是終點的先備」。邊界是：覆蓋本身不是罪，基礎知識需要系統呈現；活動也不是罪，參與是學習的條件。陷阱在於手段變成目的，而不是手段存在。",
-      "en": "Keep the two traps separate. The coverage trap treats finishing content as learning; under pacing pressure, the first thing cut is time for students to do and think. The activity trap treats lively participation as learning; activities follow one another, yet nobody can say which outcome each serves. The usual approach fails because both traps pay immediately — the relief of ticking off coverage, the satisfaction of laughter — while learning outcomes pay late and quietly, and get crowded out.\n\nThe principle: coverage and activities are means, and means need ends to calibrate them. The check is simple: for each activity ask “which performance does this move students towards?”; for each stretch of material ask “is this a prerequisite for the end point?”. The boundary: coverage is not a sin — foundational knowledge needs systematic presentation; activities are not a sin either — participation is a condition of learning. The trap is means becoming ends, not means existing."
-     }
-    },
-    {
-     "id": "s12-worked",
-     "type": "text",
-     "body": {
-      "zh": "專家帶著想：拿到一份教案，我先做兩個測試。覆蓋測試：把進度表遮住，只看學生要做出的表現，寫得出來嗎？活動測試：把每個活動的目的欄遮住，從活動本身猜得出它服務哪個成果嗎？示範教案裡，史料寫作被取消是覆蓋陷阱的證據——被砍的正是目標本身；地理競賽猜不出目的，是活動陷阱的證據。逐步改：先恢復被砍的目標練習，教材內容改為寫作前的背景閱讀；競賽保留，但題目換成需要做地理判斷的情境題。\n\n改過頭的反例是：從此禁止遊戲、只剩寫作——參與感崩落，學生連投入的機會都沒有。修陷阱是讓手段回到目的之下，不是消滅手段。",
-      "en": "Thinking it through: given a plan, I run two tests. The coverage test: hide the pacing chart and look only at the performance students must produce — can it be stated? The activity test: hide each activity's purpose column — can its intended outcome be guessed from the activity itself? In the illustrative plans, cancelling source-analysis writing is evidence of the coverage trap — what was cut is the goal itself; the geography contest with no guessable purpose is evidence of the activity trap. Revise step by step: restore the cut goal practice and turn textbook content into background reading before writing; keep the contest but change its questions into situations requiring geographical judgement.\n\nThe over-corrected counterexample is banning games forever and keeping only writing — engagement collapses and students lose even the chance to invest. Fixing a trap means putting means back under ends, not eliminating the means."
-     }
-    },
-    {
-     "id": "s12-pair",
-     "type": "compare",
-     "title": {
-      "zh": "兩個陷阱的徵兆與修法",
-      "en": "Signs and fixes for the two traps"
-     },
-     "columns": [
-      {
-       "zh": "教材覆蓋陷阱",
-       "en": "Coverage trap"
+      "id": "s11",
+      "title": {
+        "zh": "1.1 從教材出發的備課模式及其限制",
+        "en": "1.1 Starting from the textbook, and its limits"
       },
-      {
-       "zh": "活動導向陷阱",
-       "en": "Activity trap"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "徵兆",
-        "en": "Sign"
-       },
-       "cells": [
+      "minutes": 15,
+      "blocks": [
         {
-         "text": {
-          "zh": "趕進度時先砍學生練習",
-          "en": "Student practice cut first when pacing tightens"
-         }
+          "id": "m1-sunday",
+          "type": "text",
+          "body": {
+            "zh": "現在是星期日晚上九點。明天早上，您要教國中八年級英文第四課，重點是現在完成式。您有 90 分鐘上課、30 分鐘備課。打開電腦後，您會先做什麼？先照您平常的習慣，把下面的備課動作分一分：哪些您通常先做、接著做、最後才做？沒有標準答案，這是還原您自己的備課歷程，之後可以和您在前一個模組留下的備課習慣對照。\n\n概念講解：這一節先不教新方法，先把您平常的備課順序攤開來看。順序會洩漏起點：您先打開什麼，通常就是您認為教學從哪裡開始。好例子：一位教師發現自己永遠先做簡報、最後才想評量，於是理解為什麼考試總是和教的不太對準——問題不在用心，在順序。壞例子：照著「應該」的順序填，填出一份理想備課流程，之後所有分析都對照到一個不存在的自己。示範拆解：分類時回想上一個真實單元的星期日晚間，您實際先開了哪個檔案、先想了哪件事；照那個記憶分，不要照願望分。",
+            "en": "It is nine on Sunday night. Tomorrow morning you teach eighth-grade English, unit four, on the present perfect. You have 90 minutes of class and 30 minutes to prepare. What do you do first? Sort the actions below by your usual habit: what comes first, next, and last? There is no right answer; this reconstructs your own planning process, to compare later with the habits you recorded in the previous module.\n\nConcept: this section teaches no new method yet; it lays out your usual planning order. Order reveals your starting point: what you open first is usually where you believe teaching begins. Good example: a teacher notices slides always come first and assessment last, and understands why exams never quite match what was taught — the problem is sequence, not effort. Poor example: sorting by the order you think you should follow, producing an ideal process, so all later analysis compares against a self that does not exist. Worked breakdown: recall the Sunday night of your last real unit — which file you actually opened first, what you thought about first — and sort by that memory, not by aspiration."
+          },
+          "variant": "note"
         },
         {
-         "text": {
-          "zh": "活動熱鬧但說不出目的",
-          "en": "Lively activities with no statable purpose"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "被當成成果的東西",
-        "en": "What passes for the outcome"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "教完頁次",
-          "en": "Pages covered"
-         }
+          "id": "m1-prep-order",
+          "type": "sort",
+          "prompt": {
+            "zh": "排列您的備課順序：每一項通常在什麼時候做？",
+            "en": "Your planning order: when do you usually do each of these?"
+          },
+          "categories": [
+            {
+              "id": "first",
+              "label": {
+                "zh": "通常先做",
+                "en": "Usually first"
+              }
+            },
+            {
+              "id": "next",
+              "label": {
+                "zh": "接著做",
+                "en": "Next"
+              }
+            },
+            {
+              "id": "last",
+              "label": {
+                "zh": "最後才做",
+                "en": "Last"
+              }
+            }
+          ],
+          "items": [
+            {
+              "id": "read-book",
+              "label": {
+                "zh": "閱讀課本內容",
+                "en": "Read the textbook"
+              },
+              "answer": "first",
+              "feedback": {
+                "zh": "課本是資源。先讀可以，但讀完之後，要回頭問它服務哪個成果。",
+                "en": "The textbook is a resource. Reading first is fine, if you then ask which outcome it serves."
+              }
+            },
+            {
+              "id": "teacher-guide",
+              "label": {
+                "zh": "查看教師手冊",
+                "en": "Check the teacher's guide"
+              },
+              "answer": "first",
+              "feedback": {
+                "zh": "手冊給的是別人的設計。借用之前，先確認它預設的目標是不是您的目標。",
+                "en": "The guide is someone else's design. Before borrowing it, check whether its assumed goal is yours."
+              }
+            },
+            {
+              "id": "confirm-goals",
+              "label": {
+                "zh": "確認學習目標",
+                "en": "Confirm the learning goals"
+              },
+              "answer": "first",
+              "feedback": {
+                "zh": "這是成果導向的起點：先決定學生最後要能做到什麼。",
+                "en": "This is the results-oriented start: decide first what students will finally be able to do."
+              }
+            },
+            {
+              "id": "collect-videos",
+              "label": {
+                "zh": "蒐集教學影片",
+                "en": "Collect teaching videos"
+              },
+              "answer": "next",
+              "feedback": {
+                "zh": "影片是活動材料。先想清楚它要讓學生注意到什麼，再蒐集。",
+                "en": "Videos are activity material. Decide what students should notice before collecting them."
+              }
+            },
+            {
+              "id": "make-slides",
+              "label": {
+                "zh": "製作簡報",
+                "en": "Make slides"
+              },
+              "answer": "next",
+              "feedback": {
+                "zh": "簡報是教學投入。頁數多，不代表學生學得多。",
+                "en": "Slides are teaching input. More slides do not mean more learning."
+              }
+            },
+            {
+              "id": "design-activities",
+              "label": {
+                "zh": "設計課堂活動",
+                "en": "Design class activities"
+              },
+              "answer": "next",
+              "feedback": {
+                "zh": "活動要排在目標與證據之後，才知道每一步朝哪裡走。",
+                "en": "Activities come after goals and evidence, so each step has a direction."
+              }
+            },
+            {
+              "id": "decide-assessment",
+              "label": {
+                "zh": "決定如何評量學生",
+                "en": "Decide how to assess students"
+              },
+              "answer": "first",
+              "feedback": {
+                "zh": "先想證據，再排活動，這正是逆向設計的順序。",
+                "en": "Evidence before activities is exactly the backward-design order."
+              }
+            },
+            {
+              "id": "prior-knowledge",
+              "label": {
+                "zh": "分析學生的先備能力",
+                "en": "Analyse students' prior knowledge"
+              },
+              "answer": "first",
+              "feedback": {
+                "zh": "知道學生站在哪裡，才知道成果要定多遠。",
+                "en": "Knowing where students stand tells you how far to set the outcome."
+              }
+            },
+            {
+              "id": "schedule",
+              "label": {
+                "zh": "安排教學進度",
+                "en": "Arrange the teaching schedule"
+              },
+              "answer": "last",
+              "feedback": {
+                "zh": "進度是限制條件，不是目標本身。",
+                "en": "The schedule is a constraint, not the goal itself."
+              }
+            },
+            {
+              "id": "final-ability",
+              "label": {
+                "zh": "思考學生最後應該能做到什麼",
+                "en": "Think about what students should finally be able to do"
+              },
+              "answer": "first",
+              "feedback": {
+                "zh": "這是整個模組的核心問題：備課從終點開始。",
+                "en": "This is the module's core question: planning starts at the end."
+              }
+            }
+          ]
         },
         {
-         "text": {
-          "zh": "參與與笑聲",
-          "en": "Participation and laughter"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "修法",
-        "en": "Fix"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "教材改為終點的先備與背景",
-          "en": "Material becomes prerequisite and background for the end"
-         }
+          "id": "s11-scene",
+          "type": "text",
+          "body": {
+            "zh": "示範情境：週日晚上十點，一位老師攤開課本，從第一頁備到最後一頁：生字、課文、文法、習作，一頁不漏。備完很有成就感，可是被問「這一課上完，學生能做到什麼以前做不到的事」，他停了五秒，答不出來。這不是偷懶，恰恰是太認真地把教材當成設計的起點與終點。這一節看清這個模式的限制，您的原始教案就是最好的檢體。\n\n本節時間分配（規劃值）：教學講解與專家拆解約佔四成，引導練習與您的個人實作約佔六成；您可以隨時停下，進度會保留。",
+            "en": "Illustrative scenario: Sunday, ten at night, a teacher spreads the textbook open and prepares from the first page to the last — vocabulary, text, grammar, workbook, not a page missed. Finishing feels satisfying, but asked “after this lesson, what can students do that they could not do before?”, there is a five-second silence. This is not laziness; it is taking the textbook too seriously as both the start and the end of design. This section examines the limits of that pattern, and your original plan is the best specimen.\n\nTime split for this section (planned values): teaching and worked breakdown about 40%, guided practice and your own work about 60%. You may stop at any point; your progress is kept."
+          },
+          "variant": "scene"
         },
         {
-         "text": {
-          "zh": "活動題目對準目標表現",
-          "en": "Activity tasks aligned to the target performance"
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "m1-case-geography",
-     "type": "text",
-     "body": {
-      "zh": "案例乙，熱鬧的地理課：王老師希望學生理解氣候與人類生活的關係，設計了氣候賓果、國旗配對、地圖拼圖與知識搶答。學生非常投入，也完成所有活動。課程結束後，老師請學生解釋為什麼不同地區發展出不同的農業型態，學生卻不知道如何回答。常見徵兆包括：活動先於目標決定、學生完成活動卻說不出目的、活動之間缺乏概念連結、以參與程度衡量成效、結束後缺乏整合與應用。\n\n概念講解：活動導向的問題不在活動本身，而在活動之間沒有概念的線：賓果、配對、拼圖、搶答各練一點記憶，沒有一步要求學生把氣候與生活連起來解釋。好對照：同樣四個活動，若每一步都累積同一條線——先配對氣候特徵、再拼出農業分布、最後解釋兩者關係——熱鬧還在，理解也長出來了。壞對照：再加第五個更刺激的遊戲，參與更高，解釋能力還是零。示範拆解：拆王老師的課——目標是什麼（解釋氣候與生活的關係）、每個活動練的是什麼（辨識與記憶）、哪一步練解釋（沒有）；缺的那一步，就是活動導向留下的洞。",
-      "en": "Case B, the lively geography lesson: Teacher Wang wants students to understand how climate shapes human life, and designs climate bingo, flag matching, a map puzzle and a quiz race. Students are engaged and finish everything. Afterwards, asked why different regions developed different farming patterns, they cannot answer. Warning signs: activities decided before goals, students finish activities but cannot state their purpose, activities lack conceptual links, engagement stands in for effectiveness, and there is no integration or application at the end.\n\nConcept: the problem with activity-orientation is not the activities but the missing conceptual thread between them: bingo, matching, puzzle and quiz race each practise a little memory, and no step asks students to connect climate and life in an explanation. Good contrast: the same four activities, each accumulating one thread — match climate features, assemble farming patterns, finally explain the relationship — keeps the liveliness and grows understanding. Poor contrast: adding a fifth, more exciting game raises engagement while explanation stays at zero. Worked breakdown: take Teacher Wang's lesson apart — what is the goal (explaining how climate shapes life), what does each activity practise (recognition and memory), which step practises explaining (none); that missing step is the hole activity-orientation leaves."
-     }
-    },
-    {
-     "id": "m1-detective-1",
-     "type": "choice",
-     "prompt": {
-      "zh": "教案偵探一：為了教完課本，取消所有寫作練習。這主要涉及哪一類問題？",
-      "en": "Detective 1: to finish the textbook, all writing practice is cancelled. Which problem is this mainly?"
-     },
-     "options": [
-      {
-       "id": "coverage",
-       "label": {
-        "zh": "教材覆蓋導向",
-        "en": "Coverage-oriented"
-       },
-       "feedback": {
-        "zh": "想想：是進度在推著走，還是活動在推著走？",
-        "en": "Ask: is the schedule driving, or the activities?"
-       }
-      },
-      {
-       "id": "activity",
-       "label": {
-        "zh": "活動導向",
-        "en": "Activity-oriented"
-       },
-       "feedback": {
-        "zh": "想想：是進度在推著走，還是活動在推著走？",
-        "en": "Ask: is the schedule driving, or the activities?"
-       }
-      },
-      {
-       "id": "none",
-       "label": {
-        "zh": "未呈現上述陷阱",
-        "en": "Neither trap"
-       },
-       "feedback": {
-        "zh": "再看一次：這個決定有沒有對準學習成果？",
-        "en": "Look again: is this decision aimed at a learning outcome?"
-       }
-      },
-      {
-       "id": "mismatch",
-       "label": {
-        "zh": "活動導向，評量也失配",
-        "en": "Activity-oriented, and assessment misaligned"
-       },
-       "feedback": {
-        "zh": "活動和評量，要分開看它們各自對準什麼。",
-        "en": "Look at the activity and the assessment separately: what does each aim at?"
-       }
-      }
-     ],
-     "answer": "coverage",
-     "concept": {
-      "zh": "教材覆蓋與活動導向",
-      "en": "Coverage and activity-oriented traps"
-     },
-     "hint": {
-      "zh": "看是什麼在推著決定走：進度，還是活動？",
-      "en": "What is driving the decision: the schedule, or the activities?"
-     },
-     "explanation": {
-      "zh": "為了教完而取消練習，是教材覆蓋導向：進度完成了，能力卻沒練到。",
-      "en": "Cancelling practice to finish the book is coverage-oriented: the schedule is met, the ability is not practised."
-     }
-    },
-    {
-     "id": "m1-detective-2",
-     "type": "choice",
-     "prompt": {
-      "zh": "教案偵探二：因為學生喜歡玩遊戲，每節課安排不同競賽，卻未確認學習目的。這主要涉及哪一類問題？",
-      "en": "Detective 2: students love games, so every lesson has a different contest, with no learning purpose confirmed. Which problem is this mainly?"
-     },
-     "options": [
-      {
-       "id": "coverage",
-       "label": {
-        "zh": "教材覆蓋導向",
-        "en": "Coverage-oriented"
-       },
-       "feedback": {
-        "zh": "想想：是進度在推著走，還是活動在推著走？",
-        "en": "Ask: is the schedule driving, or the activities?"
-       }
-      },
-      {
-       "id": "activity",
-       "label": {
-        "zh": "活動導向",
-        "en": "Activity-oriented"
-       },
-       "feedback": {
-        "zh": "學生喜歡遊戲是活動本身的吸引力；這節課要確認的學習目的在哪裡？",
-        "en": "Students enjoying the game is the activity's own appeal; where is the learning purpose this lesson should confirm?"
-       }
-      },
-      {
-       "id": "none",
-       "label": {
-        "zh": "未呈現上述陷阱",
-        "en": "Neither trap"
-       },
-       "feedback": {
-        "zh": "再看一次：這個決定有沒有對準學習成果？",
-        "en": "Look again: is this decision aimed at a learning outcome?"
-       }
-      },
-      {
-       "id": "mismatch",
-       "label": {
-        "zh": "活動導向，評量也失配",
-        "en": "Activity-oriented, and assessment misaligned"
-       },
-       "feedback": {
-        "zh": "活動和評量，要分開看它們各自對準什麼。",
-        "en": "Look at the activity and the assessment separately: what does each aim at?"
-       }
-      }
-     ],
-     "answer": "activity",
-     "concept": {
-      "zh": "教材覆蓋與活動導向",
-      "en": "Coverage and activity-oriented traps"
-     },
-     "hint": {
-      "zh": "活動先被選好，目的還沒想清楚。",
-      "en": "The activities were chosen first; the purpose is still unclear."
-     },
-     "explanation": {
-      "zh": "每節課換競賽卻沒確認目的，是活動導向：熱鬧有了，指向的能力不清楚。",
-      "en": "A new contest every lesson with no confirmed purpose is activity-oriented: lively, but the ability it points to is unclear."
-     }
-    },
-    {
-     "id": "m1-detective-3",
-     "type": "choice",
-     "prompt": {
-      "zh": "教案偵探三：依據閱讀理解目標，挑選三篇不同文章。這主要涉及哪一類問題？",
-      "en": "Detective 3: three different texts are chosen according to a reading-comprehension goal. Which problem is this mainly?"
-     },
-     "options": [
-      {
-       "id": "coverage",
-       "label": {
-        "zh": "教材覆蓋導向",
-        "en": "Coverage-oriented"
-       },
-       "feedback": {
-        "zh": "挑三篇文章是為了教完教材，還是為了閱讀理解目標？看決定的出發點。",
-        "en": "Were the three articles chosen to finish the material, or for the reading-comprehension goal? Look at where the decision starts."
-       }
-      },
-      {
-       "id": "activity",
-       "label": {
-        "zh": "活動導向",
-        "en": "Activity-oriented"
-       },
-       "feedback": {
-        "zh": "文章挑選有沒有先對準閱讀理解目標？再判斷這是哪一類問題。",
-        "en": "Was the article selection aimed at the reading-comprehension goal first? Then judge which kind of problem this is."
-       }
-      },
-      {
-       "id": "none",
-       "label": {
-        "zh": "未呈現上述陷阱",
-        "en": "Neither trap"
-       },
-       "feedback": {
-        "zh": "再看一次：這個決定有沒有對準學習成果？",
-        "en": "Look again: is this decision aimed at a learning outcome?"
-       }
-      },
-      {
-       "id": "mismatch",
-       "label": {
-        "zh": "活動導向，評量也失配",
-        "en": "Activity-oriented, and assessment misaligned"
-       },
-       "feedback": {
-        "zh": "活動和評量，要分開看它們各自對準什麼。",
-        "en": "Look at the activity and the assessment separately: what does each aim at?"
-       }
-      }
-     ],
-     "answer": "none",
-     "concept": {
-      "zh": "教材覆蓋與活動導向",
-      "en": "Coverage and activity-oriented traps"
-     },
-     "hint": {
-      "zh": "先有目標，再選材料，順序對了。",
-      "en": "Goal first, materials second: the order is right."
-     },
-     "explanation": {
-      "zh": "依據目標挑材料，正是成果導向，未呈現上述陷阱。",
-      "en": "Choosing materials by the goal is results-oriented; neither trap appears."
-     }
-    },
-    {
-     "id": "m1-detective-4",
-     "type": "choice",
-     "prompt": {
-      "zh": "教案偵探四：設計精美海報，評分只看美觀程度，但目標是歷史分析。這主要涉及哪一類問題？",
-      "en": "Detective 4: students design a polished poster, graded only on appearance, but the goal is historical analysis. Which problem is this mainly?"
-     },
-     "options": [
-      {
-       "id": "coverage",
-       "label": {
-        "zh": "教材覆蓋導向",
-        "en": "Coverage-oriented"
-       },
-       "feedback": {
-        "zh": "海報精美是進度問題嗎？想想評分標準對準的是美觀還是歷史分析。",
-        "en": "Is a polished poster a pacing problem? Think about whether the marking criteria aim at appearance or historical analysis."
-       }
-      },
-      {
-       "id": "activity",
-       "label": {
-        "zh": "活動導向",
-        "en": "Activity-oriented"
-       },
-       "feedback": {
-        "zh": "活動本身和評分標準要分開看：哪一個偏離了歷史分析目標？",
-        "en": "Look at the activity and the marking criteria separately: which one drifts from the historical-analysis goal?"
-       }
-      },
-      {
-       "id": "none",
-       "label": {
-        "zh": "未呈現上述陷阱",
-        "en": "Neither trap"
-       },
-       "feedback": {
-        "zh": "再看一次：評分只看美觀，對準的是歷史分析目標嗎？",
-        "en": "Look again: if marking looks only at appearance, is it aimed at the historical-analysis goal?"
-       }
-      },
-      {
-       "id": "mismatch",
-       "label": {
-        "zh": "活動導向，評量也失配",
-        "en": "Activity-oriented, and assessment misaligned"
-       },
-       "feedback": {
-        "zh": "海報活動與只看美觀的評分，要分開看各自對準什麼。",
-        "en": "The poster activity and appearance-only marking: look separately at what each aims at."
-       }
-      }
-     ],
-     "answer": "mismatch",
-     "concept": {
-      "zh": "教材覆蓋與活動導向",
-      "en": "Coverage and activity-oriented traps"
-     },
-     "hint": {
-      "zh": "活動在做什麼，評分又在看什麼？兩邊都對準目標了嗎？",
-      "en": "What does the activity do, and what does grading look at? Do both aim at the goal?"
-     },
-     "explanation": {
-      "zh": "活動偏向製作，評分只看美觀，兩邊都沒有對準歷史分析：活動導向，評量也失配。",
-      "en": "The activity is about making, grading looks at appearance, and neither aims at historical analysis: activity-oriented, with assessment misaligned."
-     }
-    },
-    {
-     "id": "m1-detective-5",
-     "type": "choice",
-     "prompt": {
-      "zh": "教案偵探五：根據學生的錯誤表現，重新安排教材順序。這主要涉及哪一類問題？",
-      "en": "Detective 5: the order of material is rearranged based on students' errors. Which problem is this mainly?"
-     },
-     "options": [
-      {
-       "id": "coverage",
-       "label": {
-        "zh": "教材覆蓋導向",
-        "en": "Coverage-oriented"
-       },
-       "feedback": {
-        "zh": "依錯誤表現調整順序，是被進度推著走，還是回應學習證據？",
-        "en": "Reordering material based on errors: is the schedule driving, or is this responding to evidence of learning?"
-       }
-      },
-      {
-       "id": "activity",
-       "label": {
-        "zh": "活動導向",
-        "en": "Activity-oriented"
-       },
-       "feedback": {
-        "zh": "重新安排教材順序的理由是活動好玩，還是學生表現？看決定的依據。",
-        "en": "Is the reordering driven by a fun activity, or by student performance? Look at the basis for the decision."
-       }
-      },
-      {
-       "id": "none",
-       "label": {
-        "zh": "未呈現上述陷阱",
-        "en": "Neither trap"
-       },
-       "feedback": {
-        "zh": "再看一次：依錯誤表現調整順序，有沒有回應學習成果？",
-        "en": "Look again: does reordering based on errors respond to the learning outcome?"
-       }
-      },
-      {
-       "id": "mismatch",
-       "label": {
-        "zh": "活動導向，評量也失配",
-        "en": "Activity-oriented, and assessment misaligned"
-       },
-       "feedback": {
-        "zh": "教材順序的調整與評量是否失配，要分開判斷。",
-        "en": "Judge the reordering of material and any assessment mismatch separately."
-       }
-      }
-     ],
-     "answer": "none",
-     "concept": {
-      "zh": "教材覆蓋與活動導向",
-      "en": "Coverage and activity-oriented traps"
-     },
-     "hint": {
-      "zh": "教材順序被學習證據調整，不是被進度推著走。",
-      "en": "The material order is adjusted by learning evidence, not driven by the schedule."
-     },
-     "explanation": {
-      "zh": "用學生表現的證據調整順序，是證據導向，未呈現上述陷阱。",
-      "en": "Adjusting the order using evidence of student performance is evidence-driven; neither trap appears."
-     }
-    },
-    {
-     "id": "m1-myths-1",
-     "type": "compare",
-     "title": {
-      "zh": "迷思澄清",
-      "en": "Clearing up misconceptions"
-     },
-     "columns": [
-      {
-       "zh": "常見迷思",
-       "en": "Common misconception"
-      },
-      {
-       "zh": "正確理解",
-       "en": "A better understanding"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "迷思一",
-        "en": "Myth 1"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "使用課本就是教材覆蓋導向",
-          "en": "Using a textbook means coverage-oriented design"
-         }
+          "id": "s11-core",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "1.1 從教材出發的備課模式及其限制",
+            "en": "1.1 Starting from the textbook, and its limits"
+          },
+          "body": {
+            "zh": "從教材出發的備課模式，順序是：打開課本、決定教哪些頁、安排講解與練習、最後出題測教過的內容。它的好處真實存在：進度清楚、不漏內容、新手有依靠。失效點在於，教材的編排邏輯是「知識的順序」，不是「學生學會的順序」；照頁次教完，只能保證曝光，不能保證理解，更不能保證遷移。當課時不足，教材模式的直覺反應是加速講完或刪掉練習，被刪掉的往往正是學生自己動手的部分。\n\n原理是：教材是資源，不是目標。目標先定，教材才有取捨的依據——哪些頁服務終點、哪些跳過、哪些要補。邊界是：課綱與教科書有其專業與審定價值，逆向設計不是輕視教材，而是讓教材回到工具的位置；考試範圍若由教材劃定，更要分清「考什麼」與「學會什麼」是兩件事。",
+            "en": "Textbook-first planning runs in this order: open the book, decide which pages to teach, arrange explanation and practice, then test what was taught. Its benefits are real: clear pacing, no content missed, support for beginners. It fails because a textbook is organised by the order of knowledge, not the order of learning; teaching through the pages guarantees exposure, not understanding, and certainly not transfer. When time runs short, the textbook pattern instinctively speeds up or cuts practice — and what gets cut is usually the part where students do the work themselves.\n\nThe principle: the textbook is a resource, not the goal. Set the goal first and the textbook gains criteria for selection — which pages serve the end point, which to skip, which to supplement. The boundary: curriculum guidelines and textbooks carry professional and review value; backward design does not belittle them, it returns them to the position of tools. If exam scope is drawn from the textbook, distinguishing “what is tested” from “what is learned” matters even more."
+          }
         },
         {
-         "text": {
-          "zh": "課本可以是達成學習目標的資源。",
-          "en": "A textbook can be a resource for reaching the goal."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "迷思二",
-        "en": "Myth 2"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "設計遊戲就是活動導向",
-          "en": "Designing games means activity-oriented design"
-         }
+          "id": "s11-worked",
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範：1.1 從教材出發的備課模式及其限制",
+            "en": "Demonstration: 1.1 Starting from the textbook, and its limits"
+          },
+          "items": [
+            {
+              "id": "s11-worked-step-1",
+              "body": {
+                "zh": "專家帶著想：看一份教材導向教案，我找三個起疑線索。第一，目標欄寫的是頁次與內容清單，沒有學生表現。第二，流程時間全部分給講解，學生練習被擠到最後五分鐘。第三，評量題目與課本例題長得一模一樣，只換數字或人名。逐步改：先在教案最上方補一句終點表現；再把教材頁次分成「服務終點、背景參考、可以跳過」三堆；最後把練習時間往前挪，講解只留學生卡住時需要的部分。",
+                "en": "Thinking it through: in a textbook-driven plan I look for three suspicious clues. First, the goal column lists pages and content, with no student performance. Second, all time goes to explanation, and student practice is squeezed into the last five minutes. Third, assessment items look exactly like textbook examples with numbers or names changed. Revise step by step: add one line of final performance at the top; sort textbook pages into “serves the end point, background reference, skippable”; move practice time forward and keep only the explanation students need when stuck."
+              }
+            },
+            {
+              "id": "s11-worked-step-2",
+              "body": {
+                "zh": "改完的好版本，課本還在桌上，只是順序由終點決定。改過頭的反例是：宣佈從此不用課本、全部自編——程度校準與課綱覆蓋立刻失控，備課量也讓改造無法持續。",
+                "en": "In the improved version the textbook stays on the desk; only the order is now decided by the end point. The over-corrected counterexample is announcing the textbook will never be used again and writing everything from scratch — level calibration and curriculum coverage immediately slip, and preparation load makes the redesign unsustainable."
+              }
+            }
+          ]
         },
         {
-         "text": {
-          "zh": "遊戲可以承擔明確的學習功能。",
-          "en": "A game can carry a clear learning function."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "迷思三",
-        "en": "Myth 3"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "逆向設計不能配合段考",
-          "en": "Backward design cannot fit school exams"
-         }
+          "id": "s11-pair",
+          "type": "compare",
+          "title": {
+            "zh": "教材當主人，與教材當工具",
+            "en": "Textbook as master versus textbook as tool"
+          },
+          "columns": [
+            {
+              "zh": "教材當主人",
+              "en": "Textbook as master"
+            },
+            {
+              "zh": "教材當工具",
+              "en": "Textbook as tool"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "起點",
+                "en": "Starting point"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "從第一頁備到最後一頁",
+                    "en": "Prepare from first page to last"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "先定終點表現，再挑頁次",
+                    "en": "Set the final performance, then choose pages"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "課時不足時",
+                "en": "When time is short"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "加速講完或刪練習",
+                    "en": "Speed up or cut practice"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "刪不服務終點的內容，保練習",
+                    "en": "Cut content that does not serve the end; protect practice"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "判斷成效",
+                "en": "Judging success"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "教完進度",
+                    "en": "Coverage completed"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "學生能獨立做到什麼",
+                    "en": "What students can do independently"
+                  }
+                }
+              ]
+            }
+          ]
         },
         {
-         "text": {
-          "zh": "段考要求可以納入預期成果與證據。",
-          "en": "Exam requirements can be part of desired results and evidence."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "迷思四",
-        "en": "Myth 4"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "逆向設計不能使用講述法",
-          "en": "Backward design rules out lecturing"
-         }
+          "id": "m1-four-starts",
+          "type": "compare",
+          "title": {
+            "zh": "四種常見的備課起點",
+            "en": "Four common starting points for planning"
+          },
+          "columns": [
+            {
+              "zh": "思考起點",
+              "en": "Starting thought"
+            },
+            {
+              "zh": "常見問題",
+              "en": "Common problem"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "教材導向",
+                "en": "Textbook-oriented"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "今天要教哪一頁？",
+                    "en": "Which page do I teach today?"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "容易把教材範圍當成學習成果。",
+                    "en": "The material covered is easily mistaken for the outcome."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "活動導向",
+                "en": "Activity-oriented"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "今天可以玩什麼活動？",
+                    "en": "What activity can we play today?"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "活動的目的可能不明確。",
+                    "en": "The purpose of the activity may stay unclear."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "考試導向",
+                "en": "Exam-oriented"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "下一次考試會考什麼？",
+                    "en": "What will the next exam test?"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "可能忽略測驗沒有涵蓋的能力。",
+                    "en": "Abilities the test does not cover may be ignored."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "成果導向",
+                "en": "Results-oriented"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "學生最後應該能做到什麼？",
+                    "en": "What should students finally be able to do?"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "還需要確認證據與教學是否可行。",
+                    "en": "Evidence and feasibility still need checking."
+                  }
+                }
+              ]
+            }
+          ]
         },
         {
-         "text": {
-          "zh": "講述法可以是適切的教學策略。",
-          "en": "Lecturing can be an appropriate strategy."
-         }
+          "id": "m1-input-outcome",
+          "type": "text",
+          "body": {
+            "zh": "四種起點都可能有實務價值，重點是您能不能說明每個決定和學習成果的關係。常見的備課歷程是：確認教材範圍、整理內容、設計活動、進行教學、安排考試、檢查成績。請想一想：在哪一步決定了學生應具備的能力？在哪一步確認評量是否適切？如果考試結果不理想，您能從哪些資料找到原因？也要分清教學投入與學習成果：講解 30 分鐘是投入，學生能解釋概念才是成果；完成 20 題練習是投入，學生能獨立解決問題才是成果。\n\n概念講解：教學投入是教師花掉的東西——時間、講解、題數、簡報頁數；學習成果是學生身上留下的東西——能解釋、能獨立解決、換情境還能用。投入可以量得很精確，卻不能自動換算成成果。好例子：「講解三十分鐘」之後接一句「學生能用自己的話說出兩種時態的差別」，投入與成果各寫各的，關係才檢查得了。壞例子：教案寫滿活動與時間，結尾只有「學生應該都懂了」——投入很完整，成果是猜的。示範拆解：拿您剛才的備課順序逐項標記：這一項是投入還是成果？標完若整排都是投入，就表示您的流程裡還沒有一個位置在決定成果——這正是逆向設計要補的位置。",
+            "en": "All four starting points can have practical value; what matters is whether you can explain how each decision relates to the learning outcome. A common planning path runs: confirm the material, organise content, design activities, teach, set an exam, check scores. Ask: at which step was the ability students should gain decided? At which step was the assessment checked for fit? If results disappoint, what data would show why? Also separate teaching input from learning outcome: explaining for 30 minutes is input, students explaining the concept is the outcome; finishing 20 exercises is input, solving a problem independently is the outcome.\n\nConcept: teaching input is what the teacher spends — time, explanation, number of exercises, slide pages; learning outcome is what remains with students — explaining, solving independently, still using it in a new situation. Input can be measured precisely but never converts automatically into outcomes. Good example: “explain for thirty minutes” followed by “students state the difference between the two tenses in their own words” — input and outcome written separately, so their relationship can be checked. Poor example: a plan full of activities and timings ending with “students should understand now” — complete input, guessed outcome. Worked breakdown: mark each item in the planning order you just sorted: input or outcome? If the whole row is input, your process has no place where the outcome gets decided — exactly the place backward design adds."
+          },
+          "variant": "note"
+        },
+        {
+          "id": "s11-judge",
+          "type": "reflection",
+          "prompt": {
+            "zh": "幫別人修半成品：一位老師說「課本每一頁都是專家編的，跳過就是對不起學生」。請回應這個擔心，並建議他用什麼依據決定哪些頁可以略過。",
+            "en": "Help repair someone else's draft: a teacher says “Every textbook page was written by experts; skipping any page wrongs the students.” Respond to that concern and suggest a basis for deciding which pages may be passed over."
+          },
+          "hint": {
+            "zh": "先寫您自己的判斷，寫完才會打開參考解析。兩三句即可。",
+            "en": "Write your own judgement first; the reference analysis opens only after you write. Two or three sentences are enough."
+          }
+        },
+        {
+          "id": "s11-answer",
+          "type": "text",
+          "body": {
+            "zh": "參考解析：專家編排保證的是內容品質與知識順序，不保證每一頁都服務您這一班的終點表現。取捨依據是終點：這一頁幫助學生朝最終表現前進嗎？是核心證據的先備嗎？兩者皆非，就可以略過或改為參考閱讀。改過頭的回應是「課本都不重要」——教材的專業價值真實存在，逆向設計改變的是取捨的依據，不是把教材丟掉。",
+            "en": "Reference analysis: expert editing guarantees content quality and knowledge order, not that every page serves your class's final performance. The basis for selection is the end point: does this page move students towards the final performance? Is it a prerequisite for core evidence? If neither, it can be passed over or assigned as reference reading. The over-corrected response is “the textbook does not matter” — its professional value is real; backward design changes the basis of selection, it does not discard the book."
+          },
+          "variant": "note"
+        },
+        {
+          "id": "m1-exit-ticket",
+          "type": "reflection",
+          "prompt": {
+            "zh": "出口任務：從您在前一個模組保存的原始教案裡，找出一句描述「教師做了什麼」的敘述，和一句描述「學生學會了什麼」的敘述。找不到後者，就直接寫「尚未明確描述」。",
+            "en": "Exit ticket: in the original plan you saved in the previous module, find one sentence describing what the teacher did, and one describing what students learned. If the second is missing, write “not yet described”."
+          },
+          "hint": {
+            "zh": "一句話就可以。找不到學生學會了什麼，本身就是重要發現。",
+            "en": "One sentence is enough. Not finding what students learned is itself an important finding."
+          }
         }
-       ]
-      }
-     ]
+      ]
     },
     {
-     "id": "m1-trap-checklist",
-     "type": "multi",
-     "prompt": {
-      "zh": "原始教案陷阱檢核：看看您的教案，哪些情況可能成立？可複選；都不成立或證據不足，也可以選最後一項。",
-      "en": "Trap check on your original plan: which of these might be true? Pick any that apply; if none, or evidence is lacking, pick the last option."
-     },
-     "options": [
-      {
-       "id": "book-order",
-       "label": {
-        "zh": "我的教案可能過度依賴教材順序",
-        "en": "My plan may lean too much on the textbook order"
-       }
+      "id": "s12",
+      "title": {
+        "zh": "1.2 教材覆蓋與活動導向的設計陷阱",
+        "en": "1.2 The coverage and activity-oriented traps"
       },
-      {
-       "id": "no-purpose",
-       "label": {
-        "zh": "部分活動缺乏明確學習目的",
-        "en": "Some activities lack a clear learning purpose"
-       }
-      },
-      {
-       "id": "no-evidence",
-       "label": {
-        "zh": "我尚未確認學生如何展現理解",
-        "en": "I have not yet confirmed how students will show understanding"
-       }
-      },
-      {
-       "id": "engagement",
-       "label": {
-        "zh": "我可能將學生參與誤認為學習成果",
-        "en": "I may be mistaking engagement for learning outcomes"
-       }
-      },
-      {
-       "id": "unsure",
-       "label": {
-        "zh": "目前證據不足，無法判定",
-        "en": "Not enough evidence to judge yet"
-       }
-      }
-     ]
-    },
-    {
-     "id": "s12-judge",
-     "type": "reflection",
-     "prompt": {
-      "zh": "幫別人修半成品：一份教案每節安排不同遊戲，目標欄只寫「提升學習興趣」。請指出這是哪個陷阱，並建議保留遊戲的前提下，先補上什麼。",
-      "en": "Help repair someone else's draft: a plan schedules a different game every lesson, and the goal column says only “raise learning interest”. Name the trap, and suggest what to add first while keeping the games."
-     },
-     "hint": {
-      "zh": "先寫您自己的判斷，寫完才會打開參考解析。兩三句即可。",
-      "en": "Write your own judgement first; the reference analysis opens only after you write. Two or three sentences are enough."
-     }
-    },
-    {
-     "id": "s12-answer",
-     "type": "text",
-     "body": {
-      "zh": "參考解析：這是活動導向陷阱——興趣是學習的條件，不是學習成果本身；遊戲再多，學生朝哪個表現前進仍然空白。先補上終點表現，例如「學生能用證據判斷兩個地區哪個更適合設廠」，再逐一檢查每個遊戲是否讓學生練習這種判斷。改過頭的修法是取消所有遊戲改成講述——興趣與參與是真實資產，缺的是它們服務的終點，不是它們本身。",
-      "en": "Reference analysis: this is the activity trap — interest is a condition of learning, not a learning outcome itself; however many games there are, the performance students move towards remains blank. Add the final performance first, for example “students can use evidence to judge which of two regions suits a factory better”, then check each game for practice in that judgement. The over-corrected fix cancels all games for lecturing — interest and participation are real assets; what is missing is the end point they serve, not the games themselves."
-     }
+      "minutes": 20,
+      "blocks": [
+        {
+          "id": "m1-twin-sins",
+          "type": "text",
+          "body": {
+            "zh": "這一節介紹兩種常見的課程設計問題。第一個是教材覆蓋導向：把完成教材內容當主要任務，設計圍繞教材範圍與進度。第二個是活動導向：優先選有趣的活動，卻還沒釐清活動服務的學習成果。\n\n概念講解：兩個陷阱的共同點是「決定被別的東西推著走」：覆蓋導向被進度推，活動導向被趣味推；兩者都不是不用心，而是學習成果還沒被寫下來當裁判。好例子：教師選遊戲前先寫下「這個遊戲要讓學生注意到時態選擇的意義」，遊戲還是那個遊戲，地位從主角變工具。壞例子：把陷阱理解成「用課本就是錯、玩遊戲就是錯」，於是丟掉課本與遊戲，卻還是說不出學生要學會什麼。示範拆解：判斷時只問一句——這個決定是為了完成什麼、為了好玩，還是為了哪個學習成果？答案指向哪裡，陷阱就在哪裡；指向成果，就不在陷阱裡。",
+            "en": "This section introduces two common design problems. The first is coverage-oriented design: finishing the material becomes the main task, and design revolves around scope and schedule. The second is activity-oriented design: attractive activities come first, before the outcome they serve is clear.\n\nConcept: the two traps share one root — decisions are pushed by something else: coverage by the schedule, activities by fun. Neither means carelessness; it means the learning outcome has not been written down to act as referee. Good example: before choosing a game, the teacher writes “this game should make students notice what tense choice means” — same game, now a tool instead of the star. Poor example: reading the traps as “textbooks are wrong, games are wrong”, dropping both, yet still unable to say what students should learn. Worked breakdown: ask one question — was this decision made to finish something, to be fun, or for a named learning outcome? Where the answer points is where the trap is; pointing at an outcome means no trap."
+          },
+          "variant": "note"
+        },
+        {
+          "id": "m1-case-history",
+          "type": "text",
+          "body": {
+            "zh": "案例甲，趕不上進度的歷史老師：距離段考只剩兩週，林老師還有三章沒教。他加快講課，把史料閱讀、討論與小組分析全部取消，改成重點整理與年代背誦，最後順利教完所有章節。然而學生被要求分析不同事件的因果關係時，多數只能重述事件發生的時間。請想：林老師完成了哪些工作？學生可能獲得哪些知識？哪一項預期能力缺乏充分練習？哪些內容值得保留更多時間？常見徵兆包括：教案照課本目錄編排、成功取決於進度、所有內容同等重要、時間不足先取消應用與思考、說不出部分教材對成果的貢獻。\n\n概念講解：覆蓋導向最傷人的地方，是它犧牲的通常正是目標本身：時間不夠時，先被取消的是閱讀、討論、分析這些練能力的活動，留下來的是講述與背誦這些傳遞內容的活動。好對照：另一位教師同樣趕進度，卻先決定「因果分析不能砍」，改砍次要章節的細節，進度少教一點，能力練到了。壞對照：把三章全部講完、年代背熟，段考若考因果分析，學生還是只能重述時間。示範拆解：拆林老師的決定——他完成了什麼（章節）、學生得到什麼（年代知識）、什麼沒練到（因果分析）、哪個決定造成的（先保進度、後砍思考）；四格填完，您就看見陷阱的運作方式，而不只是標籤。",
+            "en": "Case A, the history teacher behind schedule: two weeks before the exam, three chapters remain. Teacher Lin speeds up, cancels source reading, discussion and group analysis, and switches to summaries and memorising dates. Every chapter gets covered. But when students must analyse cause and effect across events, most can only retell when things happened. Ask: what work did the teacher complete? What knowledge might students have gained? Which expected ability lacked practice? What deserved more time? Warning signs: the plan follows the textbook contents, success means finishing, everything counts as equally important, application and thinking are cut first, and some material's contribution to the outcome cannot be explained.\n\nConcept: the deepest harm of coverage-orientation is that what gets sacrificed is usually the goal itself: when time runs short, reading, discussion and analysis — the activities that build ability — are cut first, while lecturing and memorisation, which transmit content, remain. Good contrast: another teacher, equally behind, decides “causal analysis cannot be cut” and trims detail from minor chapters instead — slightly less covered, ability practised. Poor contrast: all three chapters lectured, dates memorised, and when the exam asks for causal analysis students can still only retell timing. Worked breakdown: take Teacher Lin's decisions apart — what was completed (chapters), what students gained (date knowledge), what went unpractised (causal analysis), and which decision caused it (protect schedule first, cut thinking later); fill those four cells and you see how the trap operates, not just its label."
+          },
+          "variant": "scene"
+        },
+        {
+          "id": "s12-scene",
+          "type": "text",
+          "body": {
+            "zh": "示範情境：歷史課為了趕完課本，取消了原定的史料分析寫作；地理課每節都有競賽遊戲，學生笑聲不斷，卻沒人說得出這節課要學會判斷什麼。兩堂課看起來一靜一動，問題卻是同一個：設計被「教完進度」或「活動熱鬧」推著走，學習成果不在駕駛座上。這一節把這兩個陷阱分清楚，您才能在自己的教案裡認出它們。\n\n本節時間分配（規劃值）：教學講解與專家拆解約佔四成，引導練習與您的個人實作約佔六成；您可以隨時停下，進度會保留。",
+            "en": "Illustrative scenario: to finish the textbook, a history lesson cancels the planned source-analysis writing; a geography lesson runs a contest game every period, full of laughter, yet nobody can say what judgement the lesson teaches. One class looks quiet, the other lively, but the problem is the same: design is driven by “finishing coverage” or “lively activities”, and learning outcomes are not in the driver's seat. This section separates the two traps so you can recognise them in your own plans.\n\nTime split for this section (planned values): teaching and worked breakdown about 40%, guided practice and your own work about 60%. You may stop at any point; your progress is kept."
+          },
+          "variant": "scene"
+        },
+        {
+          "id": "s12-core",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "1.2 教材覆蓋與活動導向的設計陷阱",
+            "en": "1.2 The coverage and activity-oriented traps"
+          },
+          "body": {
+            "zh": "兩個陷阱要分開看。教材覆蓋陷阱：把教完內容當成學會，進度壓力一來，先砍學生動手與思考的時間。活動導向陷阱：把參與熱烈當成學會，活動一個接一個，卻說不出每個活動為哪個成果服務。平常做法失效，是因為兩者都有即時回報——進度打勾的安心、笑聲的成就感——而學習成果的回報延後又安靜，很容易被擠掉。\n\n原理是：覆蓋與活動都是手段，手段需要目的來校準。檢查方法很簡單：每個活動問「它讓學生朝哪個表現前進」，每段教材問「它是不是終點的先備」。邊界是：覆蓋本身不是罪，基礎知識需要系統呈現；活動也不是罪，參與是學習的條件。陷阱在於手段變成目的，而不是手段存在。",
+            "en": "Keep the two traps separate. The coverage trap treats finishing content as learning; under pacing pressure, the first thing cut is time for students to do and think. The activity trap treats lively participation as learning; activities follow one another, yet nobody can say which outcome each serves. The usual approach fails because both traps pay immediately — the relief of ticking off coverage, the satisfaction of laughter — while learning outcomes pay late and quietly, and get crowded out.\n\nThe principle: coverage and activities are means, and means need ends to calibrate them. The check is simple: for each activity ask “which performance does this move students towards?”; for each stretch of material ask “is this a prerequisite for the end point?”. The boundary: coverage is not a sin — foundational knowledge needs systematic presentation; activities are not a sin either — participation is a condition of learning. The trap is means becoming ends, not means existing."
+          }
+        },
+        {
+          "id": "s12-worked",
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範：1.2 教材覆蓋與活動導向的設計陷阱",
+            "en": "Demonstration: 1.2 The coverage and activity-oriented traps"
+          },
+          "items": [
+            {
+              "id": "s12-worked-step-1",
+              "body": {
+                "zh": "專家帶著想：拿到一份教案，我先做兩個測試。覆蓋測試：把進度表遮住，只看學生要做出的表現，寫得出來嗎？活動測試：把每個活動的目的欄遮住，從活動本身猜得出它服務哪個成果嗎？示範教案裡，史料寫作被取消是覆蓋陷阱的證據——被砍的正是目標本身；地理競賽猜不出目的，是活動陷阱的證據。逐步改：先恢復被砍的目標練習，教材內容改為寫作前的背景閱讀；競賽保留，但題目換成需要做地理判斷的情境題。",
+                "en": "Thinking it through: given a plan, I run two tests. The coverage test: hide the pacing chart and look only at the performance students must produce — can it be stated? The activity test: hide each activity's purpose column — can its intended outcome be guessed from the activity itself? In the illustrative plans, cancelling source-analysis writing is evidence of the coverage trap — what was cut is the goal itself; the geography contest with no guessable purpose is evidence of the activity trap. Revise step by step: restore the cut goal practice and turn textbook content into background reading before writing; keep the contest but change its questions into situations requiring geographical judgement."
+              }
+            },
+            {
+              "id": "s12-worked-step-2",
+              "body": {
+                "zh": "改過頭的反例是：從此禁止遊戲、只剩寫作——參與感崩落，學生連投入的機會都沒有。修陷阱是讓手段回到目的之下，不是消滅手段。",
+                "en": "The over-corrected counterexample is banning games forever and keeping only writing — engagement collapses and students lose even the chance to invest. Fixing a trap means putting means back under ends, not eliminating the means."
+              }
+            }
+          ]
+        },
+        {
+          "id": "s12-pair",
+          "type": "compare",
+          "title": {
+            "zh": "兩個陷阱的徵兆與修法",
+            "en": "Signs and fixes for the two traps"
+          },
+          "columns": [
+            {
+              "zh": "教材覆蓋陷阱",
+              "en": "Coverage trap"
+            },
+            {
+              "zh": "活動導向陷阱",
+              "en": "Activity trap"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "徵兆",
+                "en": "Sign"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "趕進度時先砍學生練習",
+                    "en": "Student practice cut first when pacing tightens"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "活動熱鬧但說不出目的",
+                    "en": "Lively activities with no statable purpose"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "被當成成果的東西",
+                "en": "What passes for the outcome"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "教完頁次",
+                    "en": "Pages covered"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "參與與笑聲",
+                    "en": "Participation and laughter"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "修法",
+                "en": "Fix"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "教材改為終點的先備與背景",
+                    "en": "Material becomes prerequisite and background for the end"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "活動題目對準目標表現",
+                    "en": "Activity tasks aligned to the target performance"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m1-case-geography",
+          "type": "text",
+          "body": {
+            "zh": "案例乙，熱鬧的地理課：王老師希望學生理解氣候與人類生活的關係，設計了氣候賓果、國旗配對、地圖拼圖與知識搶答。學生非常投入，也完成所有活動。課程結束後，老師請學生解釋為什麼不同地區發展出不同的農業型態，學生卻不知道如何回答。常見徵兆包括：活動先於目標決定、學生完成活動卻說不出目的、活動之間缺乏概念連結、以參與程度衡量成效、結束後缺乏整合與應用。\n\n概念講解：活動導向的問題不在活動本身，而在活動之間沒有概念的線：賓果、配對、拼圖、搶答各練一點記憶，沒有一步要求學生把氣候與生活連起來解釋。好對照：同樣四個活動，若每一步都累積同一條線——先配對氣候特徵、再拼出農業分布、最後解釋兩者關係——熱鬧還在，理解也長出來了。壞對照：再加第五個更刺激的遊戲，參與更高，解釋能力還是零。示範拆解：拆王老師的課——目標是什麼（解釋氣候與生活的關係）、每個活動練的是什麼（辨識與記憶）、哪一步練解釋（沒有）；缺的那一步，就是活動導向留下的洞。",
+            "en": "Case B, the lively geography lesson: Teacher Wang wants students to understand how climate shapes human life, and designs climate bingo, flag matching, a map puzzle and a quiz race. Students are engaged and finish everything. Afterwards, asked why different regions developed different farming patterns, they cannot answer. Warning signs: activities decided before goals, students finish activities but cannot state their purpose, activities lack conceptual links, engagement stands in for effectiveness, and there is no integration or application at the end.\n\nConcept: the problem with activity-orientation is not the activities but the missing conceptual thread between them: bingo, matching, puzzle and quiz race each practise a little memory, and no step asks students to connect climate and life in an explanation. Good contrast: the same four activities, each accumulating one thread — match climate features, assemble farming patterns, finally explain the relationship — keeps the liveliness and grows understanding. Poor contrast: adding a fifth, more exciting game raises engagement while explanation stays at zero. Worked breakdown: take Teacher Wang's lesson apart — what is the goal (explaining how climate shapes life), what does each activity practise (recognition and memory), which step practises explaining (none); that missing step is the hole activity-orientation leaves."
+          },
+          "variant": "scene"
+        },
+        {
+          "id": "m1-detective-1",
+          "type": "choice",
+          "prompt": {
+            "zh": "教案偵探一：為了教完課本，取消所有寫作練習。這主要涉及哪一類問題？",
+            "en": "Detective 1: to finish the textbook, all writing practice is cancelled. Which problem is this mainly?"
+          },
+          "options": [
+            {
+              "id": "coverage",
+              "label": {
+                "zh": "教材覆蓋導向",
+                "en": "Coverage-oriented"
+              },
+              "feedback": {
+                "zh": "想想：是進度在推著走，還是活動在推著走？",
+                "en": "Ask: is the schedule driving, or the activities?"
+              }
+            },
+            {
+              "id": "activity",
+              "label": {
+                "zh": "活動導向",
+                "en": "Activity-oriented"
+              },
+              "feedback": {
+                "zh": "想想：是進度在推著走，還是活動在推著走？",
+                "en": "Ask: is the schedule driving, or the activities?"
+              }
+            },
+            {
+              "id": "none",
+              "label": {
+                "zh": "未呈現上述陷阱",
+                "en": "Neither trap"
+              },
+              "feedback": {
+                "zh": "再看一次：這個決定有沒有對準學習成果？",
+                "en": "Look again: is this decision aimed at a learning outcome?"
+              }
+            },
+            {
+              "id": "mismatch",
+              "label": {
+                "zh": "活動導向，評量也失配",
+                "en": "Activity-oriented, and assessment misaligned"
+              },
+              "feedback": {
+                "zh": "活動和評量，要分開看它們各自對準什麼。",
+                "en": "Look at the activity and the assessment separately: what does each aim at?"
+              }
+            }
+          ],
+          "answer": "coverage",
+          "concept": {
+            "zh": "教材覆蓋與活動導向",
+            "en": "Coverage and activity-oriented traps"
+          },
+          "hint": {
+            "zh": "看是什麼在推著決定走：進度，還是活動？",
+            "en": "What is driving the decision: the schedule, or the activities?"
+          },
+          "explanation": {
+            "zh": "為了教完而取消練習，是教材覆蓋導向：進度完成了，能力卻沒練到。",
+            "en": "Cancelling practice to finish the book is coverage-oriented: the schedule is met, the ability is not practised."
+          }
+        },
+        {
+          "id": "m1-detective-2",
+          "type": "choice",
+          "prompt": {
+            "zh": "教案偵探二：因為學生喜歡玩遊戲，每節課安排不同競賽，卻未確認學習目的。這主要涉及哪一類問題？",
+            "en": "Detective 2: students love games, so every lesson has a different contest, with no learning purpose confirmed. Which problem is this mainly?"
+          },
+          "options": [
+            {
+              "id": "coverage",
+              "label": {
+                "zh": "教材覆蓋導向",
+                "en": "Coverage-oriented"
+              },
+              "feedback": {
+                "zh": "想想：是進度在推著走，還是活動在推著走？",
+                "en": "Ask: is the schedule driving, or the activities?"
+              }
+            },
+            {
+              "id": "activity",
+              "label": {
+                "zh": "活動導向",
+                "en": "Activity-oriented"
+              },
+              "feedback": {
+                "zh": "學生喜歡遊戲是活動本身的吸引力；這節課要確認的學習目的在哪裡？",
+                "en": "Students enjoying the game is the activity's own appeal; where is the learning purpose this lesson should confirm?"
+              }
+            },
+            {
+              "id": "none",
+              "label": {
+                "zh": "未呈現上述陷阱",
+                "en": "Neither trap"
+              },
+              "feedback": {
+                "zh": "再看一次：這個決定有沒有對準學習成果？",
+                "en": "Look again: is this decision aimed at a learning outcome?"
+              }
+            },
+            {
+              "id": "mismatch",
+              "label": {
+                "zh": "活動導向，評量也失配",
+                "en": "Activity-oriented, and assessment misaligned"
+              },
+              "feedback": {
+                "zh": "活動和評量，要分開看它們各自對準什麼。",
+                "en": "Look at the activity and the assessment separately: what does each aim at?"
+              }
+            }
+          ],
+          "answer": "activity",
+          "concept": {
+            "zh": "教材覆蓋與活動導向",
+            "en": "Coverage and activity-oriented traps"
+          },
+          "hint": {
+            "zh": "活動先被選好，目的還沒想清楚。",
+            "en": "The activities were chosen first; the purpose is still unclear."
+          },
+          "explanation": {
+            "zh": "每節課換競賽卻沒確認目的，是活動導向：熱鬧有了，指向的能力不清楚。",
+            "en": "A new contest every lesson with no confirmed purpose is activity-oriented: lively, but the ability it points to is unclear."
+          }
+        },
+        {
+          "id": "m1-detective-3",
+          "type": "choice",
+          "prompt": {
+            "zh": "教案偵探三：依據閱讀理解目標，挑選三篇不同文章。這主要涉及哪一類問題？",
+            "en": "Detective 3: three different texts are chosen according to a reading-comprehension goal. Which problem is this mainly?"
+          },
+          "options": [
+            {
+              "id": "coverage",
+              "label": {
+                "zh": "教材覆蓋導向",
+                "en": "Coverage-oriented"
+              },
+              "feedback": {
+                "zh": "挑三篇文章是為了教完教材，還是為了閱讀理解目標？看決定的出發點。",
+                "en": "Were the three articles chosen to finish the material, or for the reading-comprehension goal? Look at where the decision starts."
+              }
+            },
+            {
+              "id": "activity",
+              "label": {
+                "zh": "活動導向",
+                "en": "Activity-oriented"
+              },
+              "feedback": {
+                "zh": "文章挑選有沒有先對準閱讀理解目標？再判斷這是哪一類問題。",
+                "en": "Was the article selection aimed at the reading-comprehension goal first? Then judge which kind of problem this is."
+              }
+            },
+            {
+              "id": "none",
+              "label": {
+                "zh": "未呈現上述陷阱",
+                "en": "Neither trap"
+              },
+              "feedback": {
+                "zh": "再看一次：這個決定有沒有對準學習成果？",
+                "en": "Look again: is this decision aimed at a learning outcome?"
+              }
+            },
+            {
+              "id": "mismatch",
+              "label": {
+                "zh": "活動導向，評量也失配",
+                "en": "Activity-oriented, and assessment misaligned"
+              },
+              "feedback": {
+                "zh": "活動和評量，要分開看它們各自對準什麼。",
+                "en": "Look at the activity and the assessment separately: what does each aim at?"
+              }
+            }
+          ],
+          "answer": "none",
+          "concept": {
+            "zh": "教材覆蓋與活動導向",
+            "en": "Coverage and activity-oriented traps"
+          },
+          "hint": {
+            "zh": "先有目標，再選材料，順序對了。",
+            "en": "Goal first, materials second: the order is right."
+          },
+          "explanation": {
+            "zh": "依據目標挑材料，正是成果導向，未呈現上述陷阱。",
+            "en": "Choosing materials by the goal is results-oriented; neither trap appears."
+          }
+        },
+        {
+          "id": "m1-detective-4",
+          "type": "choice",
+          "prompt": {
+            "zh": "教案偵探四：設計精美海報，評分只看美觀程度，但目標是歷史分析。這主要涉及哪一類問題？",
+            "en": "Detective 4: students design a polished poster, graded only on appearance, but the goal is historical analysis. Which problem is this mainly?"
+          },
+          "options": [
+            {
+              "id": "coverage",
+              "label": {
+                "zh": "教材覆蓋導向",
+                "en": "Coverage-oriented"
+              },
+              "feedback": {
+                "zh": "海報精美是進度問題嗎？想想評分標準對準的是美觀還是歷史分析。",
+                "en": "Is a polished poster a pacing problem? Think about whether the marking criteria aim at appearance or historical analysis."
+              }
+            },
+            {
+              "id": "activity",
+              "label": {
+                "zh": "活動導向",
+                "en": "Activity-oriented"
+              },
+              "feedback": {
+                "zh": "活動本身和評分標準要分開看：哪一個偏離了歷史分析目標？",
+                "en": "Look at the activity and the marking criteria separately: which one drifts from the historical-analysis goal?"
+              }
+            },
+            {
+              "id": "none",
+              "label": {
+                "zh": "未呈現上述陷阱",
+                "en": "Neither trap"
+              },
+              "feedback": {
+                "zh": "再看一次：評分只看美觀，對準的是歷史分析目標嗎？",
+                "en": "Look again: if marking looks only at appearance, is it aimed at the historical-analysis goal?"
+              }
+            },
+            {
+              "id": "mismatch",
+              "label": {
+                "zh": "活動導向，評量也失配",
+                "en": "Activity-oriented, and assessment misaligned"
+              },
+              "feedback": {
+                "zh": "海報活動與只看美觀的評分，要分開看各自對準什麼。",
+                "en": "The poster activity and appearance-only marking: look separately at what each aims at."
+              }
+            }
+          ],
+          "answer": "mismatch",
+          "concept": {
+            "zh": "教材覆蓋與活動導向",
+            "en": "Coverage and activity-oriented traps"
+          },
+          "hint": {
+            "zh": "活動在做什麼，評分又在看什麼？兩邊都對準目標了嗎？",
+            "en": "What does the activity do, and what does grading look at? Do both aim at the goal?"
+          },
+          "explanation": {
+            "zh": "活動偏向製作，評分只看美觀，兩邊都沒有對準歷史分析：活動導向，評量也失配。",
+            "en": "The activity is about making, grading looks at appearance, and neither aims at historical analysis: activity-oriented, with assessment misaligned."
+          }
+        },
+        {
+          "id": "m1-detective-5",
+          "type": "choice",
+          "prompt": {
+            "zh": "教案偵探五：根據學生的錯誤表現，重新安排教材順序。這主要涉及哪一類問題？",
+            "en": "Detective 5: the order of material is rearranged based on students' errors. Which problem is this mainly?"
+          },
+          "options": [
+            {
+              "id": "coverage",
+              "label": {
+                "zh": "教材覆蓋導向",
+                "en": "Coverage-oriented"
+              },
+              "feedback": {
+                "zh": "依錯誤表現調整順序，是被進度推著走，還是回應學習證據？",
+                "en": "Reordering material based on errors: is the schedule driving, or is this responding to evidence of learning?"
+              }
+            },
+            {
+              "id": "activity",
+              "label": {
+                "zh": "活動導向",
+                "en": "Activity-oriented"
+              },
+              "feedback": {
+                "zh": "重新安排教材順序的理由是活動好玩，還是學生表現？看決定的依據。",
+                "en": "Is the reordering driven by a fun activity, or by student performance? Look at the basis for the decision."
+              }
+            },
+            {
+              "id": "none",
+              "label": {
+                "zh": "未呈現上述陷阱",
+                "en": "Neither trap"
+              },
+              "feedback": {
+                "zh": "再看一次：依錯誤表現調整順序，有沒有回應學習成果？",
+                "en": "Look again: does reordering based on errors respond to the learning outcome?"
+              }
+            },
+            {
+              "id": "mismatch",
+              "label": {
+                "zh": "活動導向，評量也失配",
+                "en": "Activity-oriented, and assessment misaligned"
+              },
+              "feedback": {
+                "zh": "教材順序的調整與評量是否失配，要分開判斷。",
+                "en": "Judge the reordering of material and any assessment mismatch separately."
+              }
+            }
+          ],
+          "answer": "none",
+          "concept": {
+            "zh": "教材覆蓋與活動導向",
+            "en": "Coverage and activity-oriented traps"
+          },
+          "hint": {
+            "zh": "教材順序被學習證據調整，不是被進度推著走。",
+            "en": "The material order is adjusted by learning evidence, not driven by the schedule."
+          },
+          "explanation": {
+            "zh": "用學生表現的證據調整順序，是證據導向，未呈現上述陷阱。",
+            "en": "Adjusting the order using evidence of student performance is evidence-driven; neither trap appears."
+          }
+        },
+        {
+          "id": "m1-myths-1",
+          "type": "compare",
+          "title": {
+            "zh": "迷思澄清",
+            "en": "Clearing up misconceptions"
+          },
+          "columns": [
+            {
+              "zh": "常見迷思",
+              "en": "Common misconception"
+            },
+            {
+              "zh": "正確理解",
+              "en": "A better understanding"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "迷思一",
+                "en": "Myth 1"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "使用課本就是教材覆蓋導向",
+                    "en": "Using a textbook means coverage-oriented design"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "課本可以是達成學習目標的資源。",
+                    "en": "A textbook can be a resource for reaching the goal."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "迷思二",
+                "en": "Myth 2"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "設計遊戲就是活動導向",
+                    "en": "Designing games means activity-oriented design"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "遊戲可以承擔明確的學習功能。",
+                    "en": "A game can carry a clear learning function."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "迷思三",
+                "en": "Myth 3"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "逆向設計不能配合段考",
+                    "en": "Backward design cannot fit school exams"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "段考要求可以納入預期成果與證據。",
+                    "en": "Exam requirements can be part of desired results and evidence."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "迷思四",
+                "en": "Myth 4"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "逆向設計不能使用講述法",
+                    "en": "Backward design rules out lecturing"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "講述法可以是適切的教學策略。",
+                    "en": "Lecturing can be an appropriate strategy."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m1-trap-checklist",
+          "type": "multi",
+          "prompt": {
+            "zh": "原始教案陷阱檢核：看看您的教案，哪些情況可能成立？可複選；都不成立或證據不足，也可以選最後一項。",
+            "en": "Trap check on your original plan: which of these might be true? Pick any that apply; if none, or evidence is lacking, pick the last option."
+          },
+          "options": [
+            {
+              "id": "book-order",
+              "label": {
+                "zh": "我的教案可能過度依賴教材順序",
+                "en": "My plan may lean too much on the textbook order"
+              }
+            },
+            {
+              "id": "no-purpose",
+              "label": {
+                "zh": "部分活動缺乏明確學習目的",
+                "en": "Some activities lack a clear learning purpose"
+              }
+            },
+            {
+              "id": "no-evidence",
+              "label": {
+                "zh": "我尚未確認學生如何展現理解",
+                "en": "I have not yet confirmed how students will show understanding"
+              }
+            },
+            {
+              "id": "engagement",
+              "label": {
+                "zh": "我可能將學生參與誤認為學習成果",
+                "en": "I may be mistaking engagement for learning outcomes"
+              }
+            },
+            {
+              "id": "unsure",
+              "label": {
+                "zh": "目前證據不足，無法判定",
+                "en": "Not enough evidence to judge yet"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s12-judge",
+          "type": "reflection",
+          "prompt": {
+            "zh": "幫別人修半成品：一份教案每節安排不同遊戲，目標欄只寫「提升學習興趣」。請指出這是哪個陷阱，並建議保留遊戲的前提下，先補上什麼。",
+            "en": "Help repair someone else's draft: a plan schedules a different game every lesson, and the goal column says only “raise learning interest”. Name the trap, and suggest what to add first while keeping the games."
+          },
+          "hint": {
+            "zh": "先寫您自己的判斷，寫完才會打開參考解析。兩三句即可。",
+            "en": "Write your own judgement first; the reference analysis opens only after you write. Two or three sentences are enough."
+          }
+        },
+        {
+          "id": "s12-answer",
+          "type": "text",
+          "body": {
+            "zh": "參考解析：這是活動導向陷阱——興趣是學習的條件，不是學習成果本身；遊戲再多，學生朝哪個表現前進仍然空白。先補上終點表現，例如「學生能用證據判斷兩個地區哪個更適合設廠」，再逐一檢查每個遊戲是否讓學生練習這種判斷。改過頭的修法是取消所有遊戲改成講述——興趣與參與是真實資產，缺的是它們服務的終點，不是它們本身。",
+            "en": "Reference analysis: this is the activity trap — interest is a condition of learning, not a learning outcome itself; however many games there are, the performance students move towards remains blank. Add the final performance first, for example “students can use evidence to judge which of two regions suits a factory better”, then check each game for practice in that judgement. The over-corrected fix cancels all games for lecturing — interest and participation are real assets; what is missing is the end point they serve, not the games themselves."
+          },
+          "variant": "note"
+        }
+      ]
     }
-   ]
-  }
- ],
- "afterFinish": [
-  "analysis"
- ]
+  ],
+  "afterFinish": [
+    "analysis"
+  ]
 }

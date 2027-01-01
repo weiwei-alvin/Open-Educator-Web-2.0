@@ -1,985 +1,1157 @@
 {
- "id": "m6",
- "steps": [
-  {
-   "id": "s65",
-   "title": {
-    "zh": "6.5 引導練習到獨立練習",
-    "en": "6.5 From Guided to Independent Practice"
-   },
-   "minutes": 21,
-   "blocks": [
+  "id": "m6",
+  "steps": [
     {
-     "id": "m6-obj-6-5",
-     "type": "text",
-     "body": {
-      "zh": "本節目標：完成本節後，您能安排有回饋的引導練習，並逐步轉為獨立且分散的練習。\n\n本節建議時間 20 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
-      "en": "Section goal: By the end, you can plan guided practice with feedback that gradually becomes independent and spaced practice.\n\nSuggested time for this section: 20 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
-     }
-    },
-    {
-     "id": "s65-scene",
-     "type": "text",
-     "body": {
-      "zh": "先走進這間教室：引導練習時，學生拿著句框兩兩對話，問答流暢，老師巡視時頻頻點頭。隔天她想確認學生真的會了，發下全新的訪談主題，沒有句框，題目裡還多了好幾個沒教過的單字。結果整班表現明顯下滑，有人連開口都遲疑。她在紀錄上寫：「學生還是依賴句框。」但這個結論下得太快：她同時撤了支援、換了主題、加了生字，三件事一起變，表現變差的原因根本分不出來。引導到獨立之間缺的不是勇氣，而是一條一次只變一件事的斜坡。",
-      "en": "Step into this classroom: during guided practice, students converse in pairs with sentence frames, fluently, and the teacher nods as she circulates. The next day, to check real mastery, she assigns a brand-new interview topic with no frames and several untaught words. Performance drops across the class; some students hesitate to speak at all. She writes in her notes, 'Students still depend on the frames.' That conclusion is too fast: she removed support, changed the topic, and added new vocabulary at once, so the cause of the drop cannot be separated. What is missing between guided and independent practice is not courage but a ramp that changes one thing at a time."
-     }
-    },
-    {
-     "body": {
-      "zh": "概念：引導練習（Guided Practice）與獨立練習（Independent Practice）。練習可逐步減少線索。為判斷支持是否必要，先保持任務難度近似，再替換情境。\n\n概念講解：引導練習給提示、給即時回饋，讓學生在有人扶著時把動作做對；獨立練習撤掉提示、換情境、分散到不同日子，確認學生自己帶得走。兩者之間轉換時，一次只變一個變量：先只撤提示，題材難度保持近似，表現變化才歸因得了。提示撤了又同時換上大量陌生詞彙，表現變差時您分不清是依賴提示還是詞彙負荷。\n\n好壞對照：好的安排讓同一能力先有提示版、再無提示版，兩版難度近似。不夠好的安排練習全有提示，正式評量第一次無提示——那不是評量，是第一次獨立練習。\n\n引導練習的原理，是在學生還會出錯的時候，讓錯誤能被看見、被回饋、被立刻重做一次。回饋要對準本節的決策，例如追問有沒有接住對方的細節，而不是泛泛說很好。走向獨立時，一次只撤一樣支援或只換一個條件，表現的變化才有解釋力；同時把練習分散到不同日子，隔日還做得到，才比較接近真的帶走。邊界是：引導太久，學生在支援下成功太多次，會誤以為自己已經獨立；太快放手，錯誤沒人接住，學生把錯誤練熟。判斷的依據始終是學生在新條件下的表現，不是練習的題數。",
-      "en": "Your task in this section: divide the same exercise into a prompted version and an unprompted version, and mark the basis for moving between them. Suggested time: 20 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 9 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: Guided Practice and Independent Practice. Practice can reduce cues step by step. To judge whether support is still needed, first keep task difficulty similar, then change the situation.\n\nConcept in depth: guided practice gives cues and immediate feedback so students perform the move correctly with support; independent practice removes cues, changes the context, and spreads attempts across days to confirm students can carry it alone. When moving between them, change one variable at a time: remove cues first while keeping material difficulty similar, so any change in performance can be attributed. Removing cues while also adding many unfamiliar words leaves you unable to tell cue dependence from vocabulary load.\n\nGood versus weak: a good arrangement gives the same capability a cued version then an uncued version at similar difficulty. In a weak arrangement all practice is cued and the formal assessment is the first uncued attempt — that is not assessment; it is the first independent practice.\n\nThe principle of guided practice is that while students still err, errors can be seen, fed back on, and immediately retried. Feedback should target this lesson's decision, such as whether the follow-up caught the partner's detail, not generic praise. Moving toward independence, change one support or one condition at a time so changes in performance stay interpretable, and spread practice across days; still succeeding tomorrow is closer to truly carrying it away. The boundaries: guided practice that lasts too long lets supported success masquerade as independence, while letting go too fast leaves errors uncaught until they are practised in. The evidence is always performance under new conditions, never the number of items completed."
-     },
-     "id": "m6-pkg-6-5-task",
-     "type": "text"
-    },
-    {
-     "body": {
-      "zh": "示範：引導版給「經驗 → 哪一次 → 細節」流程卡；獨立版只提供採訪目的，換同難度題材，學生決定問題。\n\n案例第二堂練習卡：受訪者先選一個情境，甲「曾協助園遊會，當天下雨」；乙「從未參加園遊會，但替球隊工作過」。採訪者只看到採訪目的。先用「抓細節 → 找空白 → 問下去」，第二輪撤卡。\n\n示範拆解：引導版的流程卡「經驗 → 哪一次 → 細節」替學生承擔了順序決策，學生專心練每一步的問法。獨立版只給採訪目的，順序決策交還學生，但題材難度相同——變的只有提示量，所以兩版表現可以比較，差距就是提示在幫的忙。\n\n請注意獨立版不是把流程卡藏起來而已，而是學生要自己決定問題。您設計兩版時，請寫明每一版保留什麼資源、撤掉什麼決策，轉換依據才寫得出來。\n\n原版安排是句框練習一天，隔天無框加生字加新主題。我起疑的線索是：三個變量同時改變，老師卻只歸因給其中一個。逐步改：先保留熟悉詞彙撤句框，確認學生能自己組追問；再保留無框、換新主題，詞彙難度不變；最後隔日給一題未見情境的獨立遷移題，每一步都寫明回饋重點與通過證據。改完的好版本像斜坡，每一步只陡一點，滑下來也知道滑在哪一步。改過頭的反例是把斜坡切成二十級、每級練一週，學生在支援裡待太久，獨立表現被無限延後，學期結束還沒真正放手過一次。",
-      "en": "Demonstration: the guided version provides a flow card, \"experience → which occasion → detail\"; the independent version provides only the interview purpose, switches to a topic of similar difficulty, and lets students decide the questions.\n\nThe practice card in lesson two of the case: the interviewee first chooses a situation — A: \"helped at a school fair, and it rained that day\"; B: \"never attended a school fair, but has worked for a sports team.\" The interviewer sees only the interview purpose. Students first use \"catch a detail → find the gap → ask on,\" and the card is removed in the second round.\n\nDemonstration breakdown: the guided version's flow card, \"experience → which occasion → detail,\" carries the sequencing decision for students, who can concentrate on wording each step. The independent version gives only the interview purpose, returning the sequencing decision to students, while topic difficulty stays the same — only the cue level changes, so the two performances can be compared and the gap shows what the cues were doing.\n\nNote that the independent version is not merely hiding the card; students must decide the questions themselves. When you design your two versions, state what resources each keeps and which decisions each removes, so the transition basis can be written down.\n\nThe original arrangement was one day of framed practice, then no frames plus new words plus a new topic. My clue: three variables changed at once, yet the teacher blamed only one. The revision: first remove frames while keeping familiar vocabulary, confirming students can build follow-ups themselves; then keep no frames and change the topic at the same vocabulary level; finally, next day, one unseen independent transfer item, each step with its feedback focus and passing evidence. The improved version is a ramp, each step slightly steeper, and a slip shows exactly where it happened. The overdone version cuts the ramp into twenty levels practised a week each, keeping students supported so long that independence is postponed past the end of term."
-     },
-     "id": "m6-pkg-6-5-demo",
-     "type": "text"
-    },
-    {
-     "id": "s65-compare",
-     "type": "compare",
-     "title": {
-      "zh": "引導到獨立對照",
-      "en": "Guided to independent practice"
-     },
-     "columns": [
-      {
-       "zh": "看似做到、其實還差一步",
-       "en": "Looks done, actually a step short"
+      "id": "s65",
+      "title": {
+        "zh": "6.5 引導練習到獨立練習",
+        "en": "6.5 From Guided to Independent Practice"
       },
-      {
-       "zh": "真正對準的做法",
-       "en": "Truly aligned practice"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "變量控制",
-        "en": "Variable control"
-       },
-       "cells": [
+      "minutes": 21,
+      "blocks": [
         {
-         "text": {
-          "zh": "撤支援、換主題、加生字同時來",
-          "en": "Support, topic, and vocabulary all change at once"
-         },
-         "mismatch": true
+          "id": "m6-obj-6-5",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：完成本節後，您能安排有回饋的引導練習，並逐步轉為獨立且分散的練習。\n\n本節建議時間 20 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
+            "en": "Section goal: By the end, you can plan guided practice with feedback that gradually becomes independent and spaced practice.\n\nSuggested time for this section: 20 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
+          },
+          "variant": "goal"
         },
         {
-         "text": {
-          "zh": "一次只變一件事",
-          "en": "Change one thing at a time"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "回饋重點",
-        "en": "Feedback focus"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "很好、很流暢",
-          "en": "Great, very fluent"
-         },
-         "mismatch": true
+          "id": "s65-scene",
+          "type": "text",
+          "body": {
+            "zh": "先走進這間教室：引導練習時，學生拿著句框兩兩對話，問答流暢，老師巡視時頻頻點頭。隔天她想確認學生真的會了，發下全新的訪談主題，沒有句框，題目裡還多了好幾個沒教過的單字。結果整班表現明顯下滑，有人連開口都遲疑。她在紀錄上寫：「學生還是依賴句框。」但這個結論下得太快：她同時撤了支援、換了主題、加了生字，三件事一起變，表現變差的原因根本分不出來。引導到獨立之間缺的不是勇氣，而是一條一次只變一件事的斜坡。",
+            "en": "Step into this classroom: during guided practice, students converse in pairs with sentence frames, fluently, and the teacher nods as she circulates. The next day, to check real mastery, she assigns a brand-new interview topic with no frames and several untaught words. Performance drops across the class; some students hesitate to speak at all. She writes in her notes, 'Students still depend on the frames.' That conclusion is too fast: she removed support, changed the topic, and added new vocabulary at once, so the cause of the drop cannot be separated. What is missing between guided and independent practice is not courage but a ramp that changes one thing at a time."
+          },
+          "variant": "scene"
         },
         {
-         "text": {
-          "zh": "追問有沒有接住對方的細節",
-          "en": "Whether the follow-up caught the partner's detail"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "獨立證據",
-        "en": "Evidence of independence"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "同一天、同題型做對",
-          "en": "Correct the same day on the same item type"
-         },
-         "mismatch": true
+          "id": "m6-pkg-6-5-task",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "6.5 引導練習到獨立練習",
+            "en": "6.5 From Guided to Independent Practice"
+          },
+          "body": {
+            "zh": "概念：引導練習（Guided Practice）與獨立練習（Independent Practice）。練習可逐步減少線索。為判斷支持是否必要，先保持任務難度近似，再替換情境。\n\n概念講解：引導練習給提示、給即時回饋，讓學生在有人扶著時把動作做對；獨立練習撤掉提示、換情境、分散到不同日子，確認學生自己帶得走。兩者之間轉換時，一次只變一個變量：先只撤提示，題材難度保持近似，表現變化才歸因得了。提示撤了又同時換上大量陌生詞彙，表現變差時您分不清是依賴提示還是詞彙負荷。\n\n好壞對照：好的安排讓同一能力先有提示版、再無提示版，兩版難度近似。不夠好的安排練習全有提示，正式評量第一次無提示——那不是評量，是第一次獨立練習。\n\n引導練習的原理，是在學生還會出錯的時候，讓錯誤能被看見、被回饋、被立刻重做一次。回饋要對準本節的決策，例如追問有沒有接住對方的細節，而不是泛泛說很好。走向獨立時，一次只撤一樣支援或只換一個條件，表現的變化才有解釋力；同時把練習分散到不同日子，隔日還做得到，才比較接近真的帶走。邊界是：引導太久，學生在支援下成功太多次，會誤以為自己已經獨立；太快放手，錯誤沒人接住，學生把錯誤練熟。判斷的依據始終是學生在新條件下的表現，不是練習的題數。",
+            "en": "Your task in this section: divide the same exercise into a prompted version and an unprompted version, and mark the basis for moving between them. Suggested time: 20 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 9 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: Guided Practice and Independent Practice. Practice can reduce cues step by step. To judge whether support is still needed, first keep task difficulty similar, then change the situation.\n\nConcept in depth: guided practice gives cues and immediate feedback so students perform the move correctly with support; independent practice removes cues, changes the context, and spreads attempts across days to confirm students can carry it alone. When moving between them, change one variable at a time: remove cues first while keeping material difficulty similar, so any change in performance can be attributed. Removing cues while also adding many unfamiliar words leaves you unable to tell cue dependence from vocabulary load.\n\nGood versus weak: a good arrangement gives the same capability a cued version then an uncued version at similar difficulty. In a weak arrangement all practice is cued and the formal assessment is the first uncued attempt — that is not assessment; it is the first independent practice.\n\nThe principle of guided practice is that while students still err, errors can be seen, fed back on, and immediately retried. Feedback should target this lesson's decision, such as whether the follow-up caught the partner's detail, not generic praise. Moving toward independence, change one support or one condition at a time so changes in performance stay interpretable, and spread practice across days; still succeeding tomorrow is closer to truly carrying it away. The boundaries: guided practice that lasts too long lets supported success masquerade as independence, while letting go too fast leaves errors uncaught until they are practised in. The evidence is always performance under new conditions, never the number of items completed."
+          }
         },
         {
-         "text": {
-          "zh": "隔日、未見情境仍做得到",
-          "en": "Still succeeding next day in an unseen situation"
-         }
+          "id": "m6-pkg-6-5-demo",
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範：6.5 引導練習到獨立練習",
+            "en": "Demonstration: 6.5 From Guided to Independent Practice"
+          },
+          "items": [
+            {
+              "id": "m6-pkg-6-5-demo-step-1",
+              "body": {
+                "zh": "示範：引導版給「經驗 → 哪一次 → 細節」流程卡；獨立版只提供採訪目的，換同難度題材，學生決定問題。",
+                "en": "Demonstration: the guided version provides a flow card, \"experience → which occasion → detail\"; the independent version provides only the interview purpose, switches to a topic of similar difficulty, and lets students decide the questions."
+              }
+            },
+            {
+              "id": "m6-pkg-6-5-demo-step-2",
+              "body": {
+                "zh": "案例第二堂練習卡：受訪者先選一個情境，甲「曾協助園遊會，當天下雨」；乙「從未參加園遊會，但替球隊工作過」。採訪者只看到採訪目的。先用「抓細節 → 找空白 → 問下去」，第二輪撤卡。",
+                "en": "The practice card in lesson two of the case: the interviewee first chooses a situation — A: \"helped at a school fair, and it rained that day\"; B: \"never attended a school fair, but has worked for a sports team.\" The interviewer sees only the interview purpose. Students first use \"catch a detail → find the gap → ask on,\" and the card is removed in the second round."
+              }
+            },
+            {
+              "id": "m6-pkg-6-5-demo-step-3",
+              "body": {
+                "zh": "示範拆解：引導版的流程卡「經驗 → 哪一次 → 細節」替學生承擔了順序決策，學生專心練每一步的問法。獨立版只給採訪目的，順序決策交還學生，但題材難度相同——變的只有提示量，所以兩版表現可以比較，差距就是提示在幫的忙。",
+                "en": "Demonstration breakdown: the guided version's flow card, \"experience → which occasion → detail,\" carries the sequencing decision for students, who can concentrate on wording each step. The independent version gives only the interview purpose, returning the sequencing decision to students, while topic difficulty stays the same — only the cue level changes, so the two performances can be compared and the gap shows what the cues were doing."
+              }
+            },
+            {
+              "id": "m6-pkg-6-5-demo-step-4",
+              "body": {
+                "zh": "請注意獨立版不是把流程卡藏起來而已，而是學生要自己決定問題。您設計兩版時，請寫明每一版保留什麼資源、撤掉什麼決策，轉換依據才寫得出來。",
+                "en": "Note that the independent version is not merely hiding the card; students must decide the questions themselves. When you design your two versions, state what resources each keeps and which decisions each removes, so the transition basis can be written down."
+              }
+            },
+            {
+              "id": "m6-pkg-6-5-demo-step-5",
+              "body": {
+                "zh": "原版安排是句框練習一天，隔天無框加生字加新主題。我起疑的線索是：三個變量同時改變，老師卻只歸因給其中一個。逐步改：先保留熟悉詞彙撤句框，確認學生能自己組追問；再保留無框、換新主題，詞彙難度不變；最後隔日給一題未見情境的獨立遷移題，每一步都寫明回饋重點與通過證據。改完的好版本像斜坡，每一步只陡一點，滑下來也知道滑在哪一步。改過頭的反例是把斜坡切成二十級、每級練一週，學生在支援裡待太久，獨立表現被無限延後，學期結束還沒真正放手過一次。",
+                "en": "The original arrangement was one day of framed practice, then no frames plus new words plus a new topic. My clue: three variables changed at once, yet the teacher blamed only one. The revision: first remove frames while keeping familiar vocabulary, confirming students can build follow-ups themselves; then keep no frames and change the topic at the same vocabulary level; finally, next day, one unseen independent transfer item, each step with its feedback focus and passing evidence. The improved version is a ramp, each step slightly steeper, and a slip shows exactly where it happened. The overdone version cuts the ramp into twenty levels practised a week each, keeping students supported so long that independence is postponed past the end of term."
+              }
+            }
+          ]
+        },
+        {
+          "id": "s65-compare",
+          "type": "compare",
+          "title": {
+            "zh": "引導到獨立對照",
+            "en": "Guided to independent practice"
+          },
+          "columns": [
+            {
+              "zh": "看似做到、其實還差一步",
+              "en": "Looks done, actually a step short"
+            },
+            {
+              "zh": "真正對準的做法",
+              "en": "Truly aligned practice"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "變量控制",
+                "en": "Variable control"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "撤支援、換主題、加生字同時來",
+                    "en": "Support, topic, and vocabulary all change at once"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "一次只變一件事",
+                    "en": "Change one thing at a time"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "回饋重點",
+                "en": "Feedback focus"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "很好、很流暢",
+                    "en": "Great, very fluent"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "追問有沒有接住對方的細節",
+                    "en": "Whether the follow-up caught the partner's detail"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "獨立證據",
+                "en": "Evidence of independence"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "同一天、同題型做對",
+                    "en": "Correct the same day on the same item type"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "隔日、未見情境仍做得到",
+                    "en": "Still succeeding next day in an unseen situation"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "hint": {
+            "en": "Record your judgment and the clues behind it before opening the analysis for this section. Consider: how many variables changed at once this time, which explanation must be ruled out, and what should be rechecked first?",
+            "zh": "先記下您的判斷與線索，再開啟本節解析。想一想：這次同時改變了幾個變項？要排除哪個解釋，先複查什麼？"
+          },
+          "id": "m6-pkg-6-5-judge",
+          "prompt": {
+            "en": "Judge independently first: when the sentence frames are removed, the task also switches to a large amount of unfamiliar vocabulary, and performance drops. Can you conclude that the student depends on the sentence frames?",
+            "zh": "請先獨立判斷：撤去句框時也換成大量陌生詞彙，表現變差。可否判定學生依賴句框？"
+          },
+          "type": "reflection"
+        },
+        {
+          "body": {
+            "zh": "參考解析（先完成上方判斷再讀）：不能排除詞彙負荷。先用相同詞彙難度複查，再決定需要哪類協助。\n\n解析延伸：設計兩題引導練習與一題隔日獨立遷移題。引導題的回饋重點寫學生下一步能立刻改的動作；遷移題隔日、換情境、無提示，難度與練習近似。學生表現變差時，先檢查您同時改變了什麼，再決定補哪類協助。",
+            "en": "Reference analysis (complete the judgment above before reading): vocabulary load cannot be ruled out. Recheck first at the same vocabulary difficulty, then decide what kind of help is needed.\n\nExtending the analysis: design two guided items and one next-day independent transfer item. Feedback on the guided items names a move students can change immediately; the transfer item comes a day later, in a new context, without cues, at similar difficulty. If performance drops, first check what else you changed at the same time before deciding what help to add."
+          },
+          "id": "m6-pkg-6-5-answer",
+          "type": "text",
+          "variant": "note"
+        },
+        {
+          "id": "m6-check-6-5",
+          "type": "choice",
+          "prompt": {
+            "zh": "哪一項最能證明學生已能獨立運用？",
+            "en": "Which best proves independent application?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "抄寫範例無誤",
+                "en": "Copies the example accurately"
+              },
+              "feedback": {
+                "zh": "抄寫正確不代表能處理新情境。",
+                "en": "Accurate copying does not prove transfer."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "在新情境中自行完成並說明理由",
+                "en": "Completes a new context alone and explains reasoning"
+              },
+              "feedback": {
+                "zh": "正確，新情境與理由顯示真正遷移。",
+                "en": "Correct. A new context plus reasoning shows transfer."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "完成題數最多",
+                "en": "Completes the most items"
+              },
+              "feedback": {
+                "zh": "題數多可能只是重複熟練步驟。",
+                "en": "Volume may only repeat familiar steps."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "作答速度最快",
+                "en": "Answers fastest"
+              },
+              "feedback": {
+                "zh": "速度不能證明判斷品質。",
+                "en": "Speed does not prove quality of judgment."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "獨立運用要在新情境中呈現，並能說明理由。",
+            "en": "Independent application appears in new contexts with reasoning."
+          },
+          "hint": {
+            "zh": "請您分辨熟練重複與遷移運用。",
+            "en": "Distinguish fluent repetition from transfer."
+          },
+          "explanation": {
+            "zh": "新情境排除了背誦步驟的可能，說明理由則呈現判斷歷程。",
+            "en": "A new context rules out memorised steps, and explanation reveals judgment."
+          }
+        },
+        {
+          "id": "m6-task-6-5",
+          "type": "reflection",
+          "prompt": {
+            "zh": "請您設計兩題引導練習與一題隔日獨立遷移題，並寫明回饋重點。",
+            "en": "Design two guided items and one next-day independent transfer item, noting feedback priorities."
+          },
+          "hint": {
+            "zh": "獨立題要換情境，不要只換數字或人名。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+            "en": "Change the context, not only numbers or names. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+          }
         }
-       ]
-      }
-     ]
+      ]
     },
     {
-     "hint": {
-      "en": "Record your judgment and the clues behind it before opening the analysis for this section. Consider: how many variables changed at once this time, which explanation must be ruled out, and what should be rechecked first?",
-      "zh": "先記下您的判斷與線索，再開啟本節解析。想一想：這次同時改變了幾個變項？要排除哪個解釋，先複查什麼？"
-     },
-     "id": "m6-pkg-6-5-judge",
-     "prompt": {
-      "en": "Judge independently first: when the sentence frames are removed, the task also switches to a large amount of unfamiliar vocabulary, and performance drops. Can you conclude that the student depends on the sentence frames?",
-      "zh": "請先獨立判斷：撤去句框時也換成大量陌生詞彙，表現變差。可否判定學生依賴句框？"
-     },
-     "type": "reflection"
-    },
-    {
-     "body": {
-      "zh": "參考解析（先完成上方判斷再讀）：不能排除詞彙負荷。先用相同詞彙難度複查，再決定需要哪類協助。\n\n解析延伸：設計兩題引導練習與一題隔日獨立遷移題。引導題的回饋重點寫學生下一步能立刻改的動作；遷移題隔日、換情境、無提示，難度與練習近似。學生表現變差時，先檢查您同時改變了什麼，再決定補哪類協助。",
-      "en": "Reference analysis (complete the judgment above before reading): vocabulary load cannot be ruled out. Recheck first at the same vocabulary difficulty, then decide what kind of help is needed.\n\nExtending the analysis: design two guided items and one next-day independent transfer item. Feedback on the guided items names a move students can change immediately; the transfer item comes a day later, in a new context, without cues, at similar difficulty. If performance drops, first check what else you changed at the same time before deciding what help to add."
-     },
-     "id": "m6-pkg-6-5-answer",
-     "type": "text"
-    },
-    {
-     "id": "m6-check-6-5",
-     "type": "choice",
-     "prompt": {
-      "zh": "哪一項最能證明學生已能獨立運用？",
-      "en": "Which best proves independent application?"
-     },
-     "options": [
-      {
-       "id": "a",
-       "label": {
-        "zh": "抄寫範例無誤",
-        "en": "Copies the example accurately"
-       },
-       "feedback": {
-        "zh": "抄寫正確不代表能處理新情境。",
-        "en": "Accurate copying does not prove transfer."
-       }
+      "id": "s66",
+      "title": {
+        "zh": "6.6 形成性評量與回饋分支",
+        "en": "6.6 Formative Assessment and Feedback Branches"
       },
-      {
-       "id": "b",
-       "label": {
-        "zh": "在新情境中自行完成並說明理由",
-        "en": "Completes a new context alone and explains reasoning"
-       },
-       "feedback": {
-        "zh": "正確，新情境與理由顯示真正遷移。",
-        "en": "Correct. A new context plus reasoning shows transfer."
-       }
-      },
-      {
-       "id": "c",
-       "label": {
-        "zh": "完成題數最多",
-        "en": "Completes the most items"
-       },
-       "feedback": {
-        "zh": "題數多可能只是重複熟練步驟。",
-        "en": "Volume may only repeat familiar steps."
-       }
-      },
-      {
-       "id": "d",
-       "label": {
-        "zh": "作答速度最快",
-        "en": "Answers fastest"
-       },
-       "feedback": {
-        "zh": "速度不能證明判斷品質。",
-        "en": "Speed does not prove quality of judgment."
-       }
-      }
-     ],
-     "answer": "b",
-     "concept": {
-      "zh": "獨立運用要在新情境中呈現，並能說明理由。",
-      "en": "Independent application appears in new contexts with reasoning."
-     },
-     "hint": {
-      "zh": "請您分辨熟練重複與遷移運用。",
-      "en": "Distinguish fluent repetition from transfer."
-     },
-     "explanation": {
-      "zh": "新情境排除了背誦步驟的可能，說明理由則呈現判斷歷程。",
-      "en": "A new context rules out memorised steps, and explanation reveals judgment."
-     }
+      "minutes": 21,
+      "blocks": [
+        {
+          "id": "m6-obj-6-6",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：完成本節後，您能設計關鍵檢查題，並依結果安排補教、練習或延伸分支。\n\n本節建議時間 25 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
+            "en": "Section goal: By the end, you can design hinge checks and branch into reteaching, practice, or extension based on results.\n\nSuggested time for this section: 25 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
+          },
+          "variant": "goal"
+        },
+        {
+          "id": "s66-scene",
+          "type": "text",
+          "body": {
+            "zh": "先走進這間教室：出口題收回來，陳老師快速瀏覽，發現大約一半學生追問的時態選錯。她決定下一堂把現在完成式與過去式的規則再講一次。講完再測，錯誤幾乎沒少。她把卷子攤開細看，才發現錯法其實有兩種：一種是聽懂了、追問也切題，只是動詞形式寫錯；另一種是句型完全正確，問的卻是跟對方回答無關的固定題。前者缺的是形式修正，後者缺的是聆聽與判斷；她重講規則，只照顧到其中一小部分人，還讓另一部分人多聽了一次他們已經會的東西。",
+            "en": "Step into this classroom: Teacher Chen scans the exit tickets and finds about half the class chose the wrong tense in their follow-ups. She decides to reteach the rules of the present perfect and past simple next lesson. After reteaching, the errors barely move. Spreading the tickets out, she sees two different errors: some students understood and asked apt follow-ups but wrote the verb form wrongly; others produced perfect sentence forms asking fixed questions unrelated to the answer they heard. The first group needs form correction, the second needs listening and judging; reteaching rules served only a fraction and made the rest rehearse what they already knew."
+          },
+          "variant": "scene"
+        },
+        {
+          "id": "m6-pkg-6-6-task",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "6.6 形成性評量與回饋分支",
+            "en": "6.6 Formative Assessment and Feedback Branches"
+          },
+          "body": {
+            "zh": "概念：形成性回饋（Formative Feedback）。有效回饋讓學生看出目標、目前差距和能立即嘗試的下一步，還要留時間再次表現。\n\n概念講解：形成性評量的關鍵不在題目多，而在結果能決定下一步。檢查題要能分辨誤解類型：每個錯誤選項或每種錯誤樣貌，背後是一種想法，對應一條補教或延伸分支。回饋則要讓學生同時看見三件事：目標是什麼、我現在差在哪裡、我下一步能立刻試什麼——然後真的留時間讓他再表現一次。沒有重試機會的回饋，只是通知。\n\n好壞對照：好的分支寫成「若看到……就……再用……確認」。不夠好的做法是全班重講一次，或只給分數與「再加油」——學生不知道自己錯在哪一種，也沒有機會證明改好了。\n\n形成性評量的原理，不在蒐集分數，而在讓您下一步教得不一樣。一道關鍵檢查題的價值，取決於每個錯誤選項背後能不能對應一個明確的誤解，以及每個誤解有沒有準備好的分支活動：補教、練習或延伸。設計時請先想分支，再寫題目；如果所有結果最後都導向同一個活動，這道題只是裝飾。回饋也要能讓學生立刻重做一次相近的決定，修正才會發生。邊界是：檢查點太多、太密，課堂會被測驗切碎；分支太多，您也執行不完。守住少數關鍵決策，一次分清兩三種誤解，就足夠改變教學。",
+            "en": "Your task in this section: set up checkpoints and two branches that adjust according to student performance. Suggested time: 20 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 9 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: Formative Feedback. Effective feedback lets students see the goal, their current gap, and a next step they can try immediately, and it leaves time to perform again.\n\nConcept in depth: formative assessment matters not for having many items but for results that decide the next step. A check item must distinguish kinds of misunderstanding: each wrong option or error shape reflects one way of thinking and maps to one reteaching or extension branch. Feedback must show students three things at once — the goal, where they currently fall short, and a next move they can try immediately — and then actually leave time to perform again. Feedback without a retry is only a notification.\n\nGood versus weak: a good branch reads, \"If I see …, then …, and confirm with ….\" Weak practice reteaches the whole class the same way, or gives only a score and \"try harder\" — students never learn which kind of error they made and get no chance to show the fix.\n\nThe principle of formative assessment is not collecting scores but making your next teaching move different. A key check item earns its keep when each wrong option maps to a clear misconception and each misconception has a prepared branch: reteach, practise, or extend. Design the branches before writing the item; if every result leads to the same activity, the item is decoration. Feedback should also let students immediately retry a similar decision, because that is where correction happens. The boundaries: too many checkpoints fragment the lesson into testing, and too many branches exceed what you can run. Guard a few key decisions and separate two or three misconceptions at a time; that is enough to change teaching."
+          }
+        },
+        {
+          "id": "m6-pkg-6-6-demo",
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範：6.6 形成性評量與回饋分支",
+            "en": "Demonstration: 6.6 Formative Assessment and Feedback Branches"
+          },
+          "items": [
+            {
+              "id": "m6-pkg-6-6-demo-step-1",
+              "body": {
+                "zh": "示範：「您抓到他去過營隊，但下一題換成飲食。用他剛說的營隊活動補問一件事，再試一次。」",
+                "en": "Demonstration: \"You caught that he has been to a camp, but your next question switched to food. Use the camp activity he just mentioned to ask one more thing, then try again.\""
+              }
+            },
+            {
+              "id": "m6-pkg-6-6-demo-step-2",
+              "body": {
+                "zh": "案例的分支寫法可參考：若學生只重複原問，先轉述一句；若切題但動詞有誤，畫時間線再試。第二堂同儕回饋與重試 8 分鐘、個人出口題 5 分鐘，讓回饋後真的有再次表現的機會。",
+                "en": "The case shows how to write branches: if a student only repeats the original question, first paraphrase one sentence; if the question is on topic but the verb is wrong, draw a timeline and try again. In lesson two, peer feedback and retry take 8 minutes and the individual exit question 5 minutes, so feedback is genuinely followed by another chance to perform."
+              }
+            },
+            {
+              "id": "m6-pkg-6-6-demo-step-3",
+              "body": {
+                "zh": "示範拆解：這句回饋有三段。先指出學生做對的證據「您抓到他去過營隊」，讓他知道什麼要保留；再點出差距「但下一題換成飲食」，問題定位在沒接住回答；最後給可立刻執行的下一步「用他剛說的營隊活動補問一件事，再試一次」。沒有評價人格，沒有重講規則，全部指向下一個動作。",
+                "en": "Demonstration breakdown: the feedback sentence has three parts. It names evidence of what the student did right — \"You caught that he went to camp\" — so the student knows what to keep; locates the gap — \"but your next question switched to food\" — placing the problem in not building on the answer; then gives an immediately doable next move — \"ask one more thing about the camp activity he just mentioned, and try again.\" No judgment of the person, no re-lecture of rules; everything points to the next move."
+              }
+            },
+            {
+              "id": "m6-pkg-6-6-demo-step-4",
+              "body": {
+                "zh": "分支也是同樣邏輯：只重複原問的學生先轉述一句，補的是聽懂；切題但動詞有誤的學生畫時間線再試，補的是時間視角。錯誤樣貌不同，分支就不同。",
+                "en": "Branches follow the same logic: a student who only repeats the original question paraphrases one sentence first, repairing listening; a student who is on topic but wrong in verb draws a timeline and retries, repairing time perspective. Different error shapes, different branches."
+              }
+            },
+            {
+              "id": "m6-pkg-6-6-demo-step-5",
+              "body": {
+                "zh": "原版檢查題只有對錯，沒有誤解標註，老師的反應只有重講。我起疑的線索是：同一個錯誤答案底下藏著兩種完全不同的卡點，重講後錯誤沒少，正是證據。逐步改：先把選項設計成能分辨誤解，例如時態形式錯、沒聽回答、追問不切題各占一格；再替每格寫分支，形式錯的對照時間線修正後重說，沒聽回答的先圈出對方一個新訊息再補問，兩者都用不同回答複測。改完的好版本裡，檢查結果直接決定下一輪分組。改過頭的反例是替每個學生寫一份個別補救計畫，老師光是分派就耗掉半堂課，分支還沒開始，時間先用完了。",
+                "en": "The original check recorded only right and wrong, with no misconception labels, and the teacher's only response was reteaching. My clue: two entirely different stalls hid under the same wrong answer, and errors surviving reteaching proved it. The revision: design options that separate misconceptions, with verb-form errors, not listening, and off-target follow-ups in different slots; then write a branch per slot, form errors correcting against a timeline and re-speaking, non-listeners circling one new detail before asking, both retested with a different answer. In the improved version, results directly set the next grouping. The overdone version writes an individual remedy plan per student, burning half the lesson on assignment before any branch begins."
+              }
+            }
+          ]
+        },
+        {
+          "id": "s66-compare",
+          "type": "compare",
+          "title": {
+            "zh": "形成性評量對照",
+            "en": "Formative assessment compared"
+          },
+          "columns": [
+            {
+              "zh": "看似做到、其實還差一步",
+              "en": "Looks done, actually a step short"
+            },
+            {
+              "zh": "真正對準的做法",
+              "en": "Truly aligned practice"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "題目設計",
+                "en": "Item design"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "只分對錯",
+                    "en": "Right versus wrong only"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "每個錯誤選項對應一種誤解",
+                    "en": "Each wrong option maps to a misconception"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "結果用途",
+                "en": "Use of results"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "全班重講一次規則",
+                    "en": "Reteach the rule to everyone"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "依誤解分流到不同分支",
+                    "en": "Route students to branches by misconception"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "回饋之後",
+                "en": "After feedback"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "講解完就往下走",
+                    "en": "Explain and move on"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "立刻重做一次相近決定並複測",
+                    "en": "Immediately retry a similar decision and retest"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "hint": {
+            "en": "Record your judgment and the clues behind it before opening the analysis for this section. Consider: the two students' gaps differ, so what single thing should each practice next, and how will you confirm it?",
+            "zh": "先記下您的判斷與線索，再開啟本節解析。想一想：兩人的差距不同，下一輪各該只練一件事，並用什麼確認？"
+          },
+          "id": "m6-pkg-6-6-judge",
+          "prompt": {
+            "en": "Judge independently first: Student A's follow-up is on topic but the verb is wrong; Student B's sentence pattern is correct but B does not listen to the answer. Design the next round for each.",
+            "zh": "請先獨立判斷：甲追問切題卻動詞錯，乙句型正確卻不聽回答。各設計下一輪。"
+          },
+          "type": "reflection"
+        },
+        {
+          "body": {
+            "zh": "參考解析（先完成上方判斷再讀）：甲對照時間線修正一次動詞再重說；乙先圈出對方一個新訊息再補問。用不同回答複測。\n\n解析延伸：寫一題關鍵檢查題時，先列您預期看到的兩三種錯誤樣貌，各註明背後的誤解與對應分支，再用不同回答複測。複測換材料，是為了確認學生學會的是判斷，不是記住這一題的答案。",
+            "en": "Reference analysis (complete the judgment above before reading): Student A corrects the verb once against the timeline and says it again; Student B first circles one new piece of information from the partner, then asks a follow-up. Retest with a different answer.\n\nExtending the analysis: when you write a key check item, first list the two or three error shapes you expect, note the misunderstanding behind each and its branch, then retest with a different answer. Changing the retest material confirms students learned the judgment, not this item's answer."
+          },
+          "id": "m6-pkg-6-6-answer",
+          "type": "text",
+          "variant": "note"
+        },
+        {
+          "id": "m6-check-6-6",
+          "type": "choice",
+          "prompt": {
+            "zh": "形成性評量最關鍵的特徵是什麼？",
+            "en": "What is the key feature of formative assessment?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "題目數量很多",
+                "en": "Many questions"
+              },
+              "feedback": {
+                "zh": "題量多不保證結果被用來調整教學。",
+                "en": "Volume does not ensure results adjust teaching."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "結果能決定下一步教學分支",
+                "en": "Results determine the next teaching branch"
+              },
+              "feedback": {
+                "zh": "正確，證據必須引導補教、練習或延伸。",
+                "en": "Correct. Evidence must guide reteaching, practice, or extension."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "一定要計入成績",
+                "en": "It must count toward grades"
+              },
+              "feedback": {
+                "zh": "計分與否不是形成性評量的核心。",
+                "en": "Grading is not its defining feature."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "只能在單元結束時進行",
+                "en": "It occurs only at unit end"
+              },
+              "feedback": {
+                "zh": "結束後才檢查已失去即時調整機會。",
+                "en": "End-only checks lose the chance to adjust."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "形成性評量的價值在於改變下一步教學。",
+            "en": "Formative assessment is valuable when it changes next steps."
+          },
+          "hint": {
+            "zh": "請您問檢查結果會讓您做什麼不同決定。",
+            "en": "Ask what different decision the result would cause."
+          },
+          "explanation": {
+            "zh": "能引導分支的證據才真正形成回饋迴路。",
+            "en": "Evidence that guides branching creates a real feedback loop."
+          }
+        },
+        {
+          "id": "m6-task-6-6",
+          "type": "reflection",
+          "prompt": {
+            "zh": "請您寫一題關鍵檢查題，為每個錯誤選項標註誤解與對應分支。",
+            "en": "Write one hinge question, labelling each wrong option with its misconception and branch."
+          },
+          "hint": {
+            "zh": "錯誤選項要來自學生真實可能的想法。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+            "en": "Base distractors on plausible learner thinking. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+          }
+        }
+      ]
     },
     {
-     "id": "m6-task-6-5",
-     "type": "reflection",
-     "prompt": {
-      "zh": "請您設計兩題引導練習與一題隔日獨立遷移題，並寫明回饋重點。",
-      "en": "Design two guided items and one next-day independent transfer item, noting feedback priorities."
-     },
-     "hint": {
-      "zh": "獨立題要換情境，不要只換數字或人名。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
-      "en": "Change the context, not only numbers or names. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
-     }
+      "id": "s67",
+      "title": {
+        "zh": "6.7 差異化而不降低目標",
+        "en": "6.7 Differentiation Without Lowering the Goal"
+      },
+      "minutes": 21,
+      "blocks": [
+        {
+          "id": "m6-obj-6-7",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：完成本節後，您能在維持共同目標下，依準備度、興趣與學習方式調整路徑。\n\n本節建議時間 20 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
+            "en": "Section goal: By the end, you can adjust pathways by readiness, interest, and learning profile while keeping a common goal.\n\nSuggested time for this section: 20 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
+          },
+          "variant": "goal"
+        },
+        {
+          "id": "s67-scene",
+          "type": "text",
+          "body": {
+            "zh": "先走進這間教室：分組活動時，程度較弱的一組拿到完整問句卡，照著念；程度較好的一組自由訪談。錄音交回來，照念組的句子正確率明顯較高，老師一時不知道該怎麼記錄：照念組看起來表現更好，但他們做的根本不是同一件事。更麻煩的是，照念組的學生自己也感覺到了，有人小聲說：「我們這組比較簡單。」差異化本來是為了讓每個人都能朝同一個目標前進，設計不當時，反而把目標分成了兩種，還讓學生先替自己貼上標籤。",
+            "en": "Step into this classroom: in group work, the weaker group receives full question cards to read aloud while the stronger group interviews freely. The recordings come back and the reading group's sentences are clearly more accurate; the teacher does not know how to record this, because the groups were not doing the same thing. Worse, the reading group notices: one student murmurs, 'Our group got the easy version.' Differentiation exists so everyone can move toward the same goal; designed badly, it splits the goal in two and lets students label themselves first."
+          },
+          "variant": "scene"
+        },
+        {
+          "id": "m6-pkg-6-7-task",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "6.7 差異化而不降低目標",
+            "en": "6.7 Differentiation Without Lowering the Goal"
+          },
+          "body": {
+            "zh": "概念：差異化教學（Differentiation）。保持共同目標，調整輸入、練習資源或準備時間。若正式評量的支援代替了關鍵決策，就要另記證據條件。\n\n概念講解：差異化調整的是路徑，不是終點。可以調整入口材料、練習資源、準備時間與挑戰複雜度；共同目標與判準保持不變。分組也要流動，依最新證據進出，而不是把學生固定貼上程度標籤。若某種支援在正式評量時代替了關鍵決策，那份證據就要另記條件，不能與獨立表現混為一談。\n\n好壞對照：好的差異化讓準備度較低者預習關鍵名詞、進階者多處理一段含糊回答，兩組最後都要獨立接續一則未知訊息。不夠好的差異化讓一組只背定義、另一組做真正的任務——那是把目標分級，不是差異化。\n\n差異化的原理，是調整路徑而不是調整終點。可以變的是入口支援、材料難度、練習量與表達方式；不能變的是共同判準，也就是最後要用什麼表現證明學會。支援的差異要能流動：學生準備度改變，分組就跟著改，避免固定分組變成身分。興趣與學習方式的調整也一樣，選項之間要等值，都通往同一個判準，否則只是把活動做得熱鬧。邊界在取證那一刻最清楚：正式證明學會之前，所有學生都要經歷一次共同條件的短任務，並記錄當時仍在使用的支持，表現才有可比性，也才公平。",
+            "en": "Your task in this section: provide alternative support for different levels of readiness and explain how the common goal is maintained. Suggested time: 20 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 9 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: Differentiation. Keep the common goal and adjust input, practice resources, or preparation time. If support in a formal assessment replaces a key decision, record the evidence conditions separately.\n\nConcept in depth: differentiation adjusts the path, not the destination. Entry materials, practice resources, preparation time, and challenge complexity may vary; the common goal and criteria stay fixed. Grouping must also flow, with students moving as new evidence arrives, rather than fixing level labels on them. If a support replaces the key decision during formal assessment, that evidence must be recorded under its own conditions, not mixed with independent performance.\n\nGood versus weak: good differentiation has less-ready students pre-learn key nouns and advanced students handle an extra ambiguous answer, while both groups must finally continue an unknown message independently. Weak differentiation has one group only memorising definitions while another does the real task — that tiers the goal; it is not differentiation.\n\nThe principle of differentiation is adjusting the path, not the destination. Entry support, material difficulty, amount of practice, and mode of expression may vary; the shared criteria, what performance finally proves learning, may not. Support differences must stay fluid, regrouping as readiness changes, so groups never harden into identities. Interest and learning-profile choices likewise need equivalent options that all lead to the same criteria, or they only make activity livelier. The boundary is clearest at evidence time: before learning is formally proven, every student meets one short task under common conditions, with remaining support recorded, so performance stays comparable and fair."
+          }
+        },
+        {
+          "id": "m6-pkg-6-7-demo",
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範：6.7 差異化而不降低目標",
+            "en": "Demonstration: 6.7 Differentiation Without Lowering the Goal"
+          },
+          "items": [
+            {
+              "id": "m6-pkg-6-7-demo-step-1",
+              "body": {
+                "zh": "示範：準備度較低者預習關鍵名詞；進階者多處理一段含糊回答。兩組都要獨立接續一則未知訊息。",
+                "en": "Demonstration: students with lower readiness preview key nouns; advanced students additionally handle an ambiguous answer. Both groups must independently continue from an unknown message."
+              }
+            },
+            {
+              "id": "m6-pkg-6-7-demo-step-2",
+              "body": {
+                "zh": "案例第二堂的做法：持卡練習後撤卡換角，證據旁註明支持程度。支援可以不同，但記錄時要讓人看得出每份證據是在什麼條件下產生的。",
+                "en": "The approach in lesson two of the case: after card-supported practice, the card is removed and roles swap, and the level of support is noted beside the evidence. Support may differ, but the record should let others see under what conditions each piece of evidence was produced."
+              }
+            },
+            {
+              "id": "m6-pkg-6-7-demo-step-3",
+              "body": {
+                "zh": "示範拆解：兩組的差別在準備與挑戰量，不在要證明的本事。預習名詞降低的是詞彙負荷，含糊回答提高的是判斷複雜度，兩者都沒有替學生做追問的決策。共同取證點「獨立接續一則未知訊息」讓兩組證據可以放在同一判準下看。",
+                "en": "Demonstration breakdown: the two groups differ in preparation and amount of challenge, not in the capability to be proven. Pre-learning nouns lowers vocabulary load; an ambiguous answer raises judgment complexity; neither makes the follow-up decision for the student. The shared evidence point — independently continuing an unknown message — lets both groups' evidence be read under the same criteria."
+              }
+            },
+            {
+              "id": "m6-pkg-6-7-demo-step-4",
+              "body": {
+                "zh": "您設計入口支援時請逐項問：這項支援拿掉的是無關負荷，還是拿掉了目標本身的決策？前者是差異化，後者是降低目標。",
+                "en": "For each entry support you design, ask: does it remove irrelevant load, or does it remove the goal's own decision? The first is differentiation; the second lowers the goal."
+              }
+            },
+            {
+              "id": "m6-pkg-6-7-demo-step-5",
+              "body": {
+                "zh": "原版設計是照念組與自由組兩種目標。我起疑的線索有兩個：兩組表現無法比較，而且學生已經感受到自己被分到簡單組。逐步改：共同目標與判準先寫死，人人最後都要依對方回答即時追問；入口支援分三種，完整問句、關鍵詞、無卡，學生依上一輪證據流動；正式取證前安排共同、未給問句的短任務，並記錄仍使用的支持。改完的好版本裡，差異在路上，不在終點。改過頭的反例是替每位學生量身訂做完全不同的任務與判準，老師無法比較、無法回饋，班級也失去共同討論的基礎，差異化變成三十份個別作業。",
+                "en": "The original design gave the reading group and the free group two different goals. Two clues: their performances could not be compared, and students already felt assigned to the easy group. The revision: fix the shared goal and criteria first, everyone finally following up in real time on a partner's answer; offer three entry supports, full questions, key words, and no card, with students moving by the previous round's evidence; before formal evidence, run one common short task without given questions and record remaining support. In the improved version, difference lives on the path, not at the destination. The overdone version tailors a wholly different task and criteria per student, leaving the teacher unable to compare or give feedback and the class without common ground: differentiation becomes thirty separate assignments."
+              }
+            }
+          ]
+        },
+        {
+          "id": "s67-compare",
+          "type": "compare",
+          "title": {
+            "zh": "差異化設計對照",
+            "en": "Differentiation compared"
+          },
+          "columns": [
+            {
+              "zh": "看似做到、其實還差一步",
+              "en": "Looks done, actually a step short"
+            },
+            {
+              "zh": "真正對準的做法",
+              "en": "Truly aligned practice"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "調整對象",
+                "en": "What varies"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "目標與判準跟著分組變",
+                    "en": "Goals and criteria vary by group"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "只調整入口支援與路徑",
+                    "en": "Only entry support and path vary"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "分組方式",
+                "en": "Grouping"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "固定分組，學生自知高低",
+                    "en": "Fixed groups students can rank"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "依證據流動分組",
+                    "en": "Fluid grouping by evidence"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "取證條件",
+                "en": "Evidence conditions"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "各組條件不同直接比較",
+                    "en": "Different conditions compared directly"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "共同短任務並記錄仍用支持",
+                    "en": "Common short task with remaining support recorded"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "hint": {
+            "en": "Record your judgment and the clues behind it before opening the analysis for this section. Consider: which key decision does reading from a script make for the student, and what common conditions does fair evidence-gathering require?",
+            "zh": "先記下您的判斷與線索，再開啟本節解析。想一想：照讀替學生做了哪個關鍵決策？公平取證需要什麼共同條件？"
+          },
+          "id": "m6-pkg-6-7-judge",
+          "prompt": {
+            "en": "Judge independently first: one group reads questions aloud from a script while another interviews freely. Can the two groups' performances be compared directly?",
+            "zh": "請先獨立判斷：讓一組照讀問句、另一組自由訪談，兩組表現能直接比較嗎？"
+          },
+          "type": "reflection"
+        },
+        {
+          "body": {
+            "zh": "參考解析（先完成上方判斷再讀）：照讀可作練習。正式取證前安排共同、未給問句的短任務，並記錄仍使用的支持。\n\n解析延伸：為同一目標設計三種入口支援，逐項寫明調整的是什麼、共同判準是什麼、流動分組依什麼證據。練習條件可以不同，正式取證安排共同任務，或把仍在使用的支援記錄在證據旁邊——公平不是條件完全相同，而是判準相同、條件透明。",
+            "en": "Reference analysis (complete the judgment above before reading): reading from a script can serve as practice. Before formal evidence-gathering, arrange a common short task without provided questions, and record the support still in use.\n\nExtending the analysis: design three entry supports for one goal, stating what each adjusts, what the common criteria are, and what evidence moves students between groups. Practice conditions may differ; formal evidence uses a shared task, or records the support still in use beside the evidence. Fairness is not identical conditions; it is shared criteria and transparent conditions."
+          },
+          "id": "m6-pkg-6-7-answer",
+          "type": "text",
+          "variant": "note"
+        },
+        {
+          "id": "m6-check-6-7",
+          "type": "choice",
+          "prompt": {
+            "zh": "哪一項屬於不降低目標的差異化？",
+            "en": "Which is differentiation without lowering the goal?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "弱勢學生只背定義",
+                "en": "Struggling learners only memorise definitions"
+              },
+              "feedback": {
+                "zh": "這把目標降為記憶，失去核心表現。",
+                "en": "This lowers the goal to recall."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "提供不同複雜度資料但判準相同",
+                "en": "Vary data complexity while keeping criteria the same"
+              },
+              "feedback": {
+                "zh": "正確，路徑不同但目標與判準一致。",
+                "en": "Correct. Pathways vary while goal and criteria stay constant."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "取消所有截止時間",
+                "en": "Remove all deadlines"
+              },
+              "feedback": {
+                "zh": "取消時限未必提供適切支援。",
+                "en": "Removing deadlines is not necessarily useful support."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "讓學生自由選擇是否學習",
+                "en": "Let learners choose whether to learn"
+              },
+              "feedback": {
+                "zh": "放棄目標不是差異化。",
+                "en": "Abandoning the goal is not differentiation."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "差異化改變路徑與支援，不改變核心目標。",
+            "en": "Differentiation changes pathways and support, not the core goal."
+          },
+          "hint": {
+            "zh": "請您檢查每組是否仍朝同一判準前進。",
+            "en": "Check whether every group still aims at the same criteria."
+          },
+          "explanation": {
+            "zh": "資料複雜度不同能調整負荷，相同判準則維持學習方向。",
+            "en": "Varied data adjusts load while shared criteria preserve direction."
+          }
+        },
+        {
+          "id": "m6-task-6-7",
+          "type": "reflection",
+          "prompt": {
+            "zh": "請您為同一目標設計三種入口支援，並寫明共同判準與流動分組依據。",
+            "en": "Design three entry supports for one goal, naming shared criteria and evidence for fluid grouping."
+          },
+          "hint": {
+            "zh": "先固定目標，再調整資料、支援或呈現方式。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+            "en": "Fix the goal first, then vary data, support, or product. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s68",
+      "title": {
+        "zh": "6.8 遷移、反思與第三階段表",
+        "en": "6.8 Transfer, Reflection, and the Stage 3 Plan"
+      },
+      "minutes": 29,
+      "blocks": [
+        {
+          "id": "m6-obj-6-8",
+          "type": "text",
+          "body": {
+            "zh": "本節目標：完成本節後，您能完成第三階段學習計畫表，並安排遷移任務與反思修正。\n\n概念：獨立遷移與反思（Independent Transfer）。變換情境並保留核心能力。先記錄學生未受提示的表現，再給規準和反思問題，避免提示替學生做決策。\n概念講解：遷移是換情境、保留核心決策。情境變了，學生不能靠記住上一題的答案，必須把判斷方法帶過去，這才證明學會的是能力。反思則要連結證據與決策：哪一句回答讓我改變了下一個問題、我依據什麼規準判斷自己做得如何。只寫心得感想的反思，無法支持下一次修正。\n\n好壞對照：好的遷移任務無提示、用未見情境，交件後請學生說明決策理由。不夠好的遷移換了題材，卻在題旁標好時態與句型順序——決策被提示代做，測到的只是執行。\n\n本節建議時間 20 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。\n\n第三階段表的原理，是把前面所有決定收攏成一張能執行的地圖：每列活動都要交代它產生什麼證據、對照哪條判準、結果不如預期時往哪個分支調整。遷移任務放在表裡的位置尤其關鍵，它必須拿掉形式提示、保留真實需求，學生才有機會自己做決定；反思也不是寫感想，而是對照證據決定下一輪改什麼。邊界是：表寫得越細，不代表教學越好；如果每一分鐘都被排死，課堂出現意外證據時您反而沒有調整空間。表要留白給判斷，留的正是分支那一欄。\n\n本節任務：完成下方同一份聚焦作品的兩個欄位。",
+            "en": "Section goal: By the end, you can complete the Stage 3 learning plan with transfer tasks and reflective revision.\n\nYour task in this section: schedule an unprompted new task and reflection, and submit a Stage 3 table that includes timing and feedback. Suggested time: 30 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 19 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: Independent Transfer and reflection. Change the situation while keeping the core ability. Record students' unprompted performance first, then give the criteria and reflection questions, so prompts do not make decisions for students.\nConcept in depth: transfer changes the context while keeping the core decision. With a new context, students cannot rely on remembering the previous answer; they must carry the judgment method across, which is what proves the capability was learned. Reflection must connect evidence to decisions: which answer changed my next question, and by what criteria I judge my own performance. Reflection that only records feelings cannot support the next revision.\n\nGood versus weak: a good transfer task is unprompted, uses an unseen context, and afterwards asks students to explain their decisions. A weak transfer changes the topic but labels the tense and sentence order beside the item — the prompt makes the decision, and only execution is measured.\n\nSuggested time for this section: 20 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section.\n\nThe principle of the Stage 3 plan is gathering every earlier decision into one executable map: each activity row states what evidence it produces, which criterion it answers to, and which branch to take if results disappoint. The transfer task's place matters most; it must remove form prompts while keeping a real need, so students get to decide themselves. Reflection, likewise, is not writing feelings but deciding from evidence what changes next round. The boundary: a more detailed plan is not automatically better teaching; scheduling every minute leaves no room to respond when unexpected evidence appears. The plan must leave space for judgement, and that space is exactly the branch column.\n\nYour task: complete the two fields of the same focused work below."
+          },
+          "variant": "goal"
+        },
+        {
+          "id": "s68-scene",
+          "type": "text",
+          "body": {
+            "zh": "先走進這間教室：單元最後一堂，學生要完成未見情境的訪談遷移任務。林老師怕學生緊張，在任務單上貼心註明：「第一題用現在完成式，第二題用過去式。」學生照著標籤寫，句子大多正確，她很欣慰。但回家整理證據時她愣住了：這份作品到底證明了什麼？學生證明了自己會執行被指定的時態，卻沒有機會證明自己能判斷何時該用哪一種——而判斷，正是這個單元從頭到尾要教的東西。第三階段表如果只排活動、不排證據與反思，單元會在最後一刻把目標悄悄換掉。",
+            "en": "Step into this classroom: in the unit's final lesson, students complete an interview transfer task in an unseen situation. Worried they will be nervous, Teacher Lin helpfully annotates the task sheet: 'Question one in the present perfect, question two in the past simple.' Students follow the labels, most sentences are correct, and she is relieved. Sorting evidence at home, she stops: what does this work actually prove? Students proved they can execute an assigned tense, but never had the chance to prove they can judge which tense a moment needs, and judging is what this unit taught from the start. A Stage 3 plan that schedules activities without evidence and reflection quietly swaps the goal at the last moment."
+          },
+          "variant": "scene"
+        },
+        {
+          "id": "m6-pkg-6-8-demo",
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範：6.8 遷移、反思與第三階段表",
+            "en": "Demonstration: 6.8 Transfer, Reflection, and the Stage 3 Plan"
+          },
+          "items": [
+            {
+              "id": "m6-pkg-6-8-demo-step-1",
+              "body": {
+                "zh": "示範：先練社團訪談，最後改為找活動搭檔。交件後請學生說明哪一句回答讓自己改變了下一個問題。",
+                "en": "Demonstration: practice a club interview first, then change the final task to finding an activity partner. After submission, ask students to explain which answer made them change their next question."
+              }
+            },
+            {
+              "id": "m6-pkg-6-8-demo-step-2",
+              "body": {
+                "zh": "案例第三堂即遷移取證：說明與抽角色 4 分鐘、六對輪流訪談 18 分鐘、換組緩衝 5 分鐘、摘要與理由 10 分鐘、自評 5 分鐘、交件 3 分鐘，教師逐人記錄。情境改用未見的志工經驗，任務期間不提供 人工智慧、問句或時態標籤。",
+                "en": "Lesson three of the case is transfer evidence-gathering: briefing and drawing roles 4 minutes, six pairs interviewing in turn 18 minutes, group-change buffer 5 minutes, summary with reasons 10 minutes, self-assessment 5 minutes, submission 3 minutes, with the teacher recording each student. The situation changes to unseen volunteering experience, and during the task no AI, provided questions, or tense labels are given."
+              }
+            },
+            {
+              "id": "m6-pkg-6-8-demo-step-3",
+              "body": {
+                "zh": "示範拆解：從社團訪談換到找活動搭檔，變的是目的與對象，不變的是聽回答、抓細節、決定追問這一串決策。學生若能在新目的下自己調整問題，帶走的就是方法。交件後的反思問題「哪一句回答讓自己改變了下一個問題」也不是閒聊，它要求學生指出證據與決策的連結，正是自評的起點。",
+                "en": "Demonstration breakdown: moving from a club interview to finding an activity partner changes the purpose and the person, while the decision chain — listen, catch a detail, decide the follow-up — stays the same. Students who adjust their questions to the new purpose have carried away the method. The closing reflection, \"Which answer changed your next question?\", is not small talk; it requires students to name the link between evidence and decision, which is where self-assessment begins."
+              }
+            },
+            {
+              "id": "m6-pkg-6-8-demo-step-4",
+              "body": {
+                "zh": "第三階段表把這些排在一起看：每堂活動、留下的證據、判準、可能的調整分支。缺了證據與分支，表格就只是活動清單。",
+                "en": "The stage-three table lays this out together: each lesson's activity, the evidence it leaves, the criteria, and possible adjustment branches. Without evidence and branches, the table is only an activity list."
+              }
+            },
+            {
+              "id": "m6-pkg-6-8-demo-step-5",
+              "body": {
+                "zh": "原版任務單標了時態，第三階段表只有活動名稱與分鐘。我起疑的線索是：證據欄是空的，遷移任務的標籤把核心決策替學生做完了。逐步改：先移除時態標籤，改給真實需求——介紹一位同學至今的社團經驗與某次活動細節，讓學生自己決定時態並在事後解釋決策；再替每列活動補上證據、判準與調整分支；最後排一格反思，讓學生對照規準圈出最弱一處並重做。改完的好版本裡，活動、證據與判準逐列對得起來。改過頭的反例是把表寫成逐分鐘劇本，連教師台詞都寫好，課堂只要出現預期外的回答，整張表就失效，老師只能硬把學生拉回劇本。",
+                "en": "The original task sheet labelled the tenses, and the Stage 3 plan listed only activity names and minutes. My clues: the evidence column was empty, and the transfer task's labels made the core decision for students. The revision: remove the tense labels and give a real need instead, introducing a classmate's club experience so far and one event's details, so students choose tenses and explain their decisions afterwards; then give every activity row its evidence, criterion, and adjustment branch; finally schedule reflection where students circle their weakest point against the criteria and redo it. In the improved version, activities, evidence, and criteria line up row by row. The overdone version scripts the plan minute by minute, teacher lines included, so one unexpected answer breaks the whole table and the teacher drags students back to the script."
+              }
+            }
+          ]
+        },
+        {
+          "id": "s68-compare",
+          "type": "compare",
+          "title": {
+            "zh": "第三階段表對照",
+            "en": "Stage 3 plans compared"
+          },
+          "columns": [
+            {
+              "zh": "看似做到、其實還差一步",
+              "en": "Looks done, actually a step short"
+            },
+            {
+              "zh": "真正對準的做法",
+              "en": "Truly aligned practice"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "遷移任務",
+                "en": "Transfer task"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "標明每題用哪種時態",
+                    "en": "Each item labelled with its tense"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "拿掉形式提示，保留真實需求",
+                    "en": "Form prompts removed, real need kept"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "表格欄位",
+                "en": "Plan columns"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "只有活動與分鐘",
+                    "en": "Activities and minutes only"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "活動、證據、判準、分支逐列對齊",
+                    "en": "Activity, evidence, criterion, and branch aligned per row"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "反思安排",
+                "en": "Reflection"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "寫心得感想",
+                    "en": "Write feelings about the unit"
+                  },
+                  "mismatch": true
+                },
+                {
+                  "text": {
+                    "zh": "對照證據決定下一輪改什麼",
+                    "en": "Decide from evidence what changes next round"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "hint": {
+            "en": "Record your judgment and the clues behind it before opening the analysis for this section. Consider: which decision do the tense labels make for the student, and what is left for the student to decide?",
+            "zh": "先記下您的判斷與線索，再開啟本節解析。想一想：時態標籤替學生做了哪個決策？還剩下什麼是學生自己決定的？"
+          },
+          "id": "m6-pkg-6-8-judge",
+          "prompt": {
+            "en": "Judge independently first: the teacher writes beside the transfer task, \"Question 1: present perfect; Question 2: past tense.\" What can this verify?",
+            "zh": "請先獨立判斷：教師在遷移題旁寫上「第一題現在完成式，第二題過去式」。這能驗證什麼？"
+          },
+          "type": "reflection"
+        },
+        {
+          "body": {
+            "zh": "參考解析（先完成上方判斷再讀）：可看句型執行，卻無法推論自主選擇。移除時態標籤，讓學生回答後再解釋決策。\n\n解析延伸：完成第三階段表後逐列檢查四件事：活動讓學生做什麼決策、留下什麼證據、用什麼判準看、證據不理想時走哪條分支。四件事有一件寫不出來，那一列就還沒設計完。遷移任務請確認無提示、新情境，並排入反思與修正的時間。",
+            "en": "Reference analysis (complete the judgment above before reading): it can show sentence-pattern execution, but it cannot support an inference about independent choice. Remove the tense labels and let students explain their decisions after answering.\n\nExtending the analysis: after completing the stage-three table, check four things row by row — what decision the activity asks students to make, what evidence it leaves, what criteria read that evidence, and which branch follows if the evidence is weak. If any one cannot be written, that row is not designed yet. Confirm the transfer task is unprompted and in a new context, with time for reflection and revision."
+          },
+          "id": "m6-pkg-6-8-answer",
+          "type": "text",
+          "variant": "note"
+        },
+        {
+          "id": "m6-check-6-8",
+          "type": "choice",
+          "prompt": {
+            "zh": "第三階段表最不可缺少的是什麼？",
+            "en": "What is indispensable in a Stage 3 plan?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "活動名稱越新奇越好",
+                "en": "Novel activity names"
+              },
+              "feedback": {
+                "zh": "新奇不能證明活動服務目標。",
+                "en": "Novelty does not prove alignment."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "活動、證據與調整點的連結",
+                "en": "Links among activities, evidence, and adjustment points"
+              },
+              "feedback": {
+                "zh": "正確，這使計畫能追蹤並改進學習。",
+                "en": "Correct. This makes learning traceable and improvable."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "每節課都安排測驗",
+                "en": "A test every lesson"
+              },
+              "feedback": {
+                "zh": "頻繁測驗不等於有效回饋。",
+                "en": "Frequent testing is not effective feedback."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "教師講述時間最長",
+                "en": "Longest teacher talk time"
+              },
+              "feedback": {
+                "zh": "講述長度不能保證學生學會。",
+                "en": "Talk time does not guarantee learning."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "計畫要連結活動、學習證據與調整決策。",
+            "en": "A plan links activities, evidence, and adjustment decisions."
+          },
+          "hint": {
+            "zh": "請您追蹤每個活動產生的證據流向哪裡。",
+            "en": "Trace where evidence from each activity goes."
+          },
+          "explanation": {
+            "zh": "連結完整時，教師才能依證據修正後續教學。",
+            "en": "With links intact, teaching can be revised from evidence."
+          }
+        },
+        {
+          "id": "m6-output",
+          "type": "reflection",
+          "prompt": {
+            "zh": "同一份聚焦作品欄位一（也是期末任務「完整學習活動與教學流程」的正式版本，存在這台裝置）：為您選定的單元寫第三階段表，逐列寫活動、證據、判準與調整分支，並包含先備能力清單、每項對應的學習經驗、鷹架與撤除時點、形成性回饋點、差異化路徑。",
+            "en": "Field one of the same focused work (also the formal version of the final-task piece “full learning activities and teaching flow”, kept on this device): write the Stage 3 plan for your unit, row by row with activity, evidence, criterion, and adjustment branch, including the prerequisite list, matching learning experiences, scaffolding and fading points, formative feedback points, and differentiation paths."
+          },
+          "hint": {
+            "zh": "每個活動旁邊寫它補哪個先備能力；寫不出來的活動先刪。",
+            "en": "Beside each activity, write which prerequisite it builds; cut activities you cannot justify."
+          }
+        },
+        {
+          "id": "m6-task-6-8",
+          "type": "reflection",
+          "prompt": {
+            "zh": "同一份聚焦作品欄位二（與上方欄位一是同一份作品，不是另一份作業）：請您完成第三階段表，逐列寫出活動、證據、判準與可能的調整分支。",
+            "en": "Field two of the same focused work (one work with field one above, not another assignment): Complete the Stage 3 table with activity, evidence, criteria, and possible adjustment branches for each row."
+          },
+          "hint": {
+            "zh": "每一列都回答學生做什麼、您看見什麼、接著怎麼辦。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
+            "en": "Each row answers what learners do, what you see, and what happens next. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
+          }
+        },
+        {
+          "id": "fix30-rubric-m6",
+          "type": "compare",
+          "title": {
+            "zh": "本模組作品規準與範例對照（以下範例皆為示範，不是真實學員作品）",
+            "en": "Module work rubric and example contrast (all examples below are illustrative, not real learner work)"
+          },
+          "columns": [
+            {
+              "zh": "合格範例（示範）",
+              "en": "Meeting example (illustrative)"
+            },
+            {
+              "zh": "尚未合格範例（示範）",
+              "en": "Not-yet-meeting example (illustrative)"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "先備條件齊全",
+                "en": "Prerequisites are complete"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "示範：從期末訪談反推聽懂回答、組成追問、選時態三項先備。",
+                    "en": "Example: Working back from the final interview to understanding answers, forming follow-ups, and choosing tense."
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "示範：直接排活動，沒有檢查學生缺什麼。",
+                    "en": "Example: Activities are sequenced with no prerequisite check."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "鷹架會撤除",
+                "en": "Scaffolds fade"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "示範：先給句框、再只給開頭詞、最後無提示訪談。",
+                    "en": "Example: Sentence frames first, then opening words only, then an unprompted interview."
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "示範：全程提供完整範本填空。",
+                    "en": "Example: A full template is provided throughout."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "回饋有分支",
+                "en": "Feedback branches"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "示範：追問偏題者先轉述再重問；詞形錯者改練詞形。",
+                    "en": "Example: Off-topic follow-ups paraphrase then re-ask; word-form errors practise word forms."
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "示範：答錯就把講解再講一次。",
+                    "en": "Example: Wrong answers get the same explanation again."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "s66",
-   "title": {
-    "zh": "6.6 形成性評量與回饋分支",
-    "en": "6.6 Formative Assessment and Feedback Branches"
-   },
-   "minutes": 21,
-   "blocks": [
-    {
-     "id": "m6-obj-6-6",
-     "type": "text",
-     "body": {
-      "zh": "本節目標：完成本節後，您能設計關鍵檢查題，並依結果安排補教、練習或延伸分支。\n\n本節建議時間 25 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
-      "en": "Section goal: By the end, you can design hinge checks and branch into reteaching, practice, or extension based on results.\n\nSuggested time for this section: 25 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
-     }
-    },
-    {
-     "id": "s66-scene",
-     "type": "text",
-     "body": {
-      "zh": "先走進這間教室：出口題收回來，陳老師快速瀏覽，發現大約一半學生追問的時態選錯。她決定下一堂把現在完成式與過去式的規則再講一次。講完再測，錯誤幾乎沒少。她把卷子攤開細看，才發現錯法其實有兩種：一種是聽懂了、追問也切題，只是動詞形式寫錯；另一種是句型完全正確，問的卻是跟對方回答無關的固定題。前者缺的是形式修正，後者缺的是聆聽與判斷；她重講規則，只照顧到其中一小部分人，還讓另一部分人多聽了一次他們已經會的東西。",
-      "en": "Step into this classroom: Teacher Chen scans the exit tickets and finds about half the class chose the wrong tense in their follow-ups. She decides to reteach the rules of the present perfect and past simple next lesson. After reteaching, the errors barely move. Spreading the tickets out, she sees two different errors: some students understood and asked apt follow-ups but wrote the verb form wrongly; others produced perfect sentence forms asking fixed questions unrelated to the answer they heard. The first group needs form correction, the second needs listening and judging; reteaching rules served only a fraction and made the rest rehearse what they already knew."
-     }
-    },
-    {
-     "body": {
-      "zh": "概念：形成性回饋（Formative Feedback）。有效回饋讓學生看出目標、目前差距和能立即嘗試的下一步，還要留時間再次表現。\n\n概念講解：形成性評量的關鍵不在題目多，而在結果能決定下一步。檢查題要能分辨誤解類型：每個錯誤選項或每種錯誤樣貌，背後是一種想法，對應一條補教或延伸分支。回饋則要讓學生同時看見三件事：目標是什麼、我現在差在哪裡、我下一步能立刻試什麼——然後真的留時間讓他再表現一次。沒有重試機會的回饋，只是通知。\n\n好壞對照：好的分支寫成「若看到……就……再用……確認」。不夠好的做法是全班重講一次，或只給分數與「再加油」——學生不知道自己錯在哪一種，也沒有機會證明改好了。\n\n形成性評量的原理，不在蒐集分數，而在讓您下一步教得不一樣。一道關鍵檢查題的價值，取決於每個錯誤選項背後能不能對應一個明確的誤解，以及每個誤解有沒有準備好的分支活動：補教、練習或延伸。設計時請先想分支，再寫題目；如果所有結果最後都導向同一個活動，這道題只是裝飾。回饋也要能讓學生立刻重做一次相近的決定，修正才會發生。邊界是：檢查點太多、太密，課堂會被測驗切碎；分支太多，您也執行不完。守住少數關鍵決策，一次分清兩三種誤解，就足夠改變教學。",
-      "en": "Your task in this section: set up checkpoints and two branches that adjust according to student performance. Suggested time: 20 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 9 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: Formative Feedback. Effective feedback lets students see the goal, their current gap, and a next step they can try immediately, and it leaves time to perform again.\n\nConcept in depth: formative assessment matters not for having many items but for results that decide the next step. A check item must distinguish kinds of misunderstanding: each wrong option or error shape reflects one way of thinking and maps to one reteaching or extension branch. Feedback must show students three things at once — the goal, where they currently fall short, and a next move they can try immediately — and then actually leave time to perform again. Feedback without a retry is only a notification.\n\nGood versus weak: a good branch reads, \"If I see …, then …, and confirm with ….\" Weak practice reteaches the whole class the same way, or gives only a score and \"try harder\" — students never learn which kind of error they made and get no chance to show the fix.\n\nThe principle of formative assessment is not collecting scores but making your next teaching move different. A key check item earns its keep when each wrong option maps to a clear misconception and each misconception has a prepared branch: reteach, practise, or extend. Design the branches before writing the item; if every result leads to the same activity, the item is decoration. Feedback should also let students immediately retry a similar decision, because that is where correction happens. The boundaries: too many checkpoints fragment the lesson into testing, and too many branches exceed what you can run. Guard a few key decisions and separate two or three misconceptions at a time; that is enough to change teaching."
-     },
-     "id": "m6-pkg-6-6-task",
-     "type": "text"
-    },
-    {
-     "body": {
-      "zh": "示範：「您抓到他去過營隊，但下一題換成飲食。用他剛說的營隊活動補問一件事，再試一次。」\n\n案例的分支寫法可參考：若學生只重複原問，先轉述一句；若切題但動詞有誤，畫時間線再試。第二堂同儕回饋與重試 8 分鐘、個人出口題 5 分鐘，讓回饋後真的有再次表現的機會。\n\n示範拆解：這句回饋有三段。先指出學生做對的證據「您抓到他去過營隊」，讓他知道什麼要保留；再點出差距「但下一題換成飲食」，問題定位在沒接住回答；最後給可立刻執行的下一步「用他剛說的營隊活動補問一件事，再試一次」。沒有評價人格，沒有重講規則，全部指向下一個動作。\n\n分支也是同樣邏輯：只重複原問的學生先轉述一句，補的是聽懂；切題但動詞有誤的學生畫時間線再試，補的是時間視角。錯誤樣貌不同，分支就不同。\n\n原版檢查題只有對錯，沒有誤解標註，老師的反應只有重講。我起疑的線索是：同一個錯誤答案底下藏著兩種完全不同的卡點，重講後錯誤沒少，正是證據。逐步改：先把選項設計成能分辨誤解，例如時態形式錯、沒聽回答、追問不切題各占一格；再替每格寫分支，形式錯的對照時間線修正後重說，沒聽回答的先圈出對方一個新訊息再補問，兩者都用不同回答複測。改完的好版本裡，檢查結果直接決定下一輪分組。改過頭的反例是替每個學生寫一份個別補救計畫，老師光是分派就耗掉半堂課，分支還沒開始，時間先用完了。",
-      "en": "Demonstration: \"You caught that he has been to a camp, but your next question switched to food. Use the camp activity he just mentioned to ask one more thing, then try again.\"\n\nThe case shows how to write branches: if a student only repeats the original question, first paraphrase one sentence; if the question is on topic but the verb is wrong, draw a timeline and try again. In lesson two, peer feedback and retry take 8 minutes and the individual exit question 5 minutes, so feedback is genuinely followed by another chance to perform.\n\nDemonstration breakdown: the feedback sentence has three parts. It names evidence of what the student did right — \"You caught that he went to camp\" — so the student knows what to keep; locates the gap — \"but your next question switched to food\" — placing the problem in not building on the answer; then gives an immediately doable next move — \"ask one more thing about the camp activity he just mentioned, and try again.\" No judgment of the person, no re-lecture of rules; everything points to the next move.\n\nBranches follow the same logic: a student who only repeats the original question paraphrases one sentence first, repairing listening; a student who is on topic but wrong in verb draws a timeline and retries, repairing time perspective. Different error shapes, different branches.\n\nThe original check recorded only right and wrong, with no misconception labels, and the teacher's only response was reteaching. My clue: two entirely different stalls hid under the same wrong answer, and errors surviving reteaching proved it. The revision: design options that separate misconceptions, with verb-form errors, not listening, and off-target follow-ups in different slots; then write a branch per slot, form errors correcting against a timeline and re-speaking, non-listeners circling one new detail before asking, both retested with a different answer. In the improved version, results directly set the next grouping. The overdone version writes an individual remedy plan per student, burning half the lesson on assignment before any branch begins."
-     },
-     "id": "m6-pkg-6-6-demo",
-     "type": "text"
-    },
-    {
-     "id": "s66-compare",
-     "type": "compare",
-     "title": {
-      "zh": "形成性評量對照",
-      "en": "Formative assessment compared"
-     },
-     "columns": [
-      {
-       "zh": "看似做到、其實還差一步",
-       "en": "Looks done, actually a step short"
-      },
-      {
-       "zh": "真正對準的做法",
-       "en": "Truly aligned practice"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "題目設計",
-        "en": "Item design"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "只分對錯",
-          "en": "Right versus wrong only"
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "每個錯誤選項對應一種誤解",
-          "en": "Each wrong option maps to a misconception"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "結果用途",
-        "en": "Use of results"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "全班重講一次規則",
-          "en": "Reteach the rule to everyone"
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "依誤解分流到不同分支",
-          "en": "Route students to branches by misconception"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "回饋之後",
-        "en": "After feedback"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "講解完就往下走",
-          "en": "Explain and move on"
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "立刻重做一次相近決定並複測",
-          "en": "Immediately retry a similar decision and retest"
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "hint": {
-      "en": "Record your judgment and the clues behind it before opening the analysis for this section. Consider: the two students' gaps differ, so what single thing should each practice next, and how will you confirm it?",
-      "zh": "先記下您的判斷與線索，再開啟本節解析。想一想：兩人的差距不同，下一輪各該只練一件事，並用什麼確認？"
-     },
-     "id": "m6-pkg-6-6-judge",
-     "prompt": {
-      "en": "Judge independently first: Student A's follow-up is on topic but the verb is wrong; Student B's sentence pattern is correct but B does not listen to the answer. Design the next round for each.",
-      "zh": "請先獨立判斷：甲追問切題卻動詞錯，乙句型正確卻不聽回答。各設計下一輪。"
-     },
-     "type": "reflection"
-    },
-    {
-     "body": {
-      "zh": "參考解析（先完成上方判斷再讀）：甲對照時間線修正一次動詞再重說；乙先圈出對方一個新訊息再補問。用不同回答複測。\n\n解析延伸：寫一題關鍵檢查題時，先列您預期看到的兩三種錯誤樣貌，各註明背後的誤解與對應分支，再用不同回答複測。複測換材料，是為了確認學生學會的是判斷，不是記住這一題的答案。",
-      "en": "Reference analysis (complete the judgment above before reading): Student A corrects the verb once against the timeline and says it again; Student B first circles one new piece of information from the partner, then asks a follow-up. Retest with a different answer.\n\nExtending the analysis: when you write a key check item, first list the two or three error shapes you expect, note the misunderstanding behind each and its branch, then retest with a different answer. Changing the retest material confirms students learned the judgment, not this item's answer."
-     },
-     "id": "m6-pkg-6-6-answer",
-     "type": "text"
-    },
-    {
-     "id": "m6-check-6-6",
-     "type": "choice",
-     "prompt": {
-      "zh": "形成性評量最關鍵的特徵是什麼？",
-      "en": "What is the key feature of formative assessment?"
-     },
-     "options": [
-      {
-       "id": "a",
-       "label": {
-        "zh": "題目數量很多",
-        "en": "Many questions"
-       },
-       "feedback": {
-        "zh": "題量多不保證結果被用來調整教學。",
-        "en": "Volume does not ensure results adjust teaching."
-       }
-      },
-      {
-       "id": "b",
-       "label": {
-        "zh": "結果能決定下一步教學分支",
-        "en": "Results determine the next teaching branch"
-       },
-       "feedback": {
-        "zh": "正確，證據必須引導補教、練習或延伸。",
-        "en": "Correct. Evidence must guide reteaching, practice, or extension."
-       }
-      },
-      {
-       "id": "c",
-       "label": {
-        "zh": "一定要計入成績",
-        "en": "It must count toward grades"
-       },
-       "feedback": {
-        "zh": "計分與否不是形成性評量的核心。",
-        "en": "Grading is not its defining feature."
-       }
-      },
-      {
-       "id": "d",
-       "label": {
-        "zh": "只能在單元結束時進行",
-        "en": "It occurs only at unit end"
-       },
-       "feedback": {
-        "zh": "結束後才檢查已失去即時調整機會。",
-        "en": "End-only checks lose the chance to adjust."
-       }
-      }
-     ],
-     "answer": "b",
-     "concept": {
-      "zh": "形成性評量的價值在於改變下一步教學。",
-      "en": "Formative assessment is valuable when it changes next steps."
-     },
-     "hint": {
-      "zh": "請您問檢查結果會讓您做什麼不同決定。",
-      "en": "Ask what different decision the result would cause."
-     },
-     "explanation": {
-      "zh": "能引導分支的證據才真正形成回饋迴路。",
-      "en": "Evidence that guides branching creates a real feedback loop."
-     }
-    },
-    {
-     "id": "m6-task-6-6",
-     "type": "reflection",
-     "prompt": {
-      "zh": "請您寫一題關鍵檢查題，為每個錯誤選項標註誤解與對應分支。",
-      "en": "Write one hinge question, labelling each wrong option with its misconception and branch."
-     },
-     "hint": {
-      "zh": "錯誤選項要來自學生真實可能的想法。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
-      "en": "Base distractors on plausible learner thinking. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
-     }
-    }
-   ]
-  },
-  {
-   "id": "s67",
-   "title": {
-    "zh": "6.7 差異化而不降低目標",
-    "en": "6.7 Differentiation Without Lowering the Goal"
-   },
-   "minutes": 21,
-   "blocks": [
-    {
-     "id": "m6-obj-6-7",
-     "type": "text",
-     "body": {
-      "zh": "本節目標：完成本節後，您能在維持共同目標下，依準備度、興趣與學習方式調整路徑。\n\n本節建議時間 20 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。",
-      "en": "Section goal: By the end, you can adjust pathways by readiness, interest, and learning profile while keeping a common goal.\n\nSuggested time for this section: 20 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section."
-     }
-    },
-    {
-     "id": "s67-scene",
-     "type": "text",
-     "body": {
-      "zh": "先走進這間教室：分組活動時，程度較弱的一組拿到完整問句卡，照著念；程度較好的一組自由訪談。錄音交回來，照念組的句子正確率明顯較高，老師一時不知道該怎麼記錄：照念組看起來表現更好，但他們做的根本不是同一件事。更麻煩的是，照念組的學生自己也感覺到了，有人小聲說：「我們這組比較簡單。」差異化本來是為了讓每個人都能朝同一個目標前進，設計不當時，反而把目標分成了兩種，還讓學生先替自己貼上標籤。",
-      "en": "Step into this classroom: in group work, the weaker group receives full question cards to read aloud while the stronger group interviews freely. The recordings come back and the reading group's sentences are clearly more accurate; the teacher does not know how to record this, because the groups were not doing the same thing. Worse, the reading group notices: one student murmurs, 'Our group got the easy version.' Differentiation exists so everyone can move toward the same goal; designed badly, it splits the goal in two and lets students label themselves first."
-     }
-    },
-    {
-     "body": {
-      "zh": "概念：差異化教學（Differentiation）。保持共同目標，調整輸入、練習資源或準備時間。若正式評量的支援代替了關鍵決策，就要另記證據條件。\n\n概念講解：差異化調整的是路徑，不是終點。可以調整入口材料、練習資源、準備時間與挑戰複雜度；共同目標與判準保持不變。分組也要流動，依最新證據進出，而不是把學生固定貼上程度標籤。若某種支援在正式評量時代替了關鍵決策，那份證據就要另記條件，不能與獨立表現混為一談。\n\n好壞對照：好的差異化讓準備度較低者預習關鍵名詞、進階者多處理一段含糊回答，兩組最後都要獨立接續一則未知訊息。不夠好的差異化讓一組只背定義、另一組做真正的任務——那是把目標分級，不是差異化。\n\n差異化的原理，是調整路徑而不是調整終點。可以變的是入口支援、材料難度、練習量與表達方式；不能變的是共同判準，也就是最後要用什麼表現證明學會。支援的差異要能流動：學生準備度改變，分組就跟著改，避免固定分組變成身分。興趣與學習方式的調整也一樣，選項之間要等值，都通往同一個判準，否則只是把活動做得熱鬧。邊界在取證那一刻最清楚：正式證明學會之前，所有學生都要經歷一次共同條件的短任務，並記錄當時仍在使用的支持，表現才有可比性，也才公平。",
-      "en": "Your task in this section: provide alternative support for different levels of readiness and explain how the common goal is maintained. Suggested time: 20 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 9 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: Differentiation. Keep the common goal and adjust input, practice resources, or preparation time. If support in a formal assessment replaces a key decision, record the evidence conditions separately.\n\nConcept in depth: differentiation adjusts the path, not the destination. Entry materials, practice resources, preparation time, and challenge complexity may vary; the common goal and criteria stay fixed. Grouping must also flow, with students moving as new evidence arrives, rather than fixing level labels on them. If a support replaces the key decision during formal assessment, that evidence must be recorded under its own conditions, not mixed with independent performance.\n\nGood versus weak: good differentiation has less-ready students pre-learn key nouns and advanced students handle an extra ambiguous answer, while both groups must finally continue an unknown message independently. Weak differentiation has one group only memorising definitions while another does the real task — that tiers the goal; it is not differentiation.\n\nThe principle of differentiation is adjusting the path, not the destination. Entry support, material difficulty, amount of practice, and mode of expression may vary; the shared criteria, what performance finally proves learning, may not. Support differences must stay fluid, regrouping as readiness changes, so groups never harden into identities. Interest and learning-profile choices likewise need equivalent options that all lead to the same criteria, or they only make activity livelier. The boundary is clearest at evidence time: before learning is formally proven, every student meets one short task under common conditions, with remaining support recorded, so performance stays comparable and fair."
-     },
-     "id": "m6-pkg-6-7-task",
-     "type": "text"
-    },
-    {
-     "body": {
-      "zh": "示範：準備度較低者預習關鍵名詞；進階者多處理一段含糊回答。兩組都要獨立接續一則未知訊息。\n\n案例第二堂的做法：持卡練習後撤卡換角，證據旁註明支持程度。支援可以不同，但記錄時要讓人看得出每份證據是在什麼條件下產生的。\n\n示範拆解：兩組的差別在準備與挑戰量，不在要證明的本事。預習名詞降低的是詞彙負荷，含糊回答提高的是判斷複雜度，兩者都沒有替學生做追問的決策。共同取證點「獨立接續一則未知訊息」讓兩組證據可以放在同一判準下看。\n\n您設計入口支援時請逐項問：這項支援拿掉的是無關負荷，還是拿掉了目標本身的決策？前者是差異化，後者是降低目標。\n\n原版設計是照念組與自由組兩種目標。我起疑的線索有兩個：兩組表現無法比較，而且學生已經感受到自己被分到簡單組。逐步改：共同目標與判準先寫死，人人最後都要依對方回答即時追問；入口支援分三種，完整問句、關鍵詞、無卡，學生依上一輪證據流動；正式取證前安排共同、未給問句的短任務，並記錄仍使用的支持。改完的好版本裡，差異在路上，不在終點。改過頭的反例是替每位學生量身訂做完全不同的任務與判準，老師無法比較、無法回饋，班級也失去共同討論的基礎，差異化變成三十份個別作業。",
-      "en": "Demonstration: students with lower readiness preview key nouns; advanced students additionally handle an ambiguous answer. Both groups must independently continue from an unknown message.\n\nThe approach in lesson two of the case: after card-supported practice, the card is removed and roles swap, and the level of support is noted beside the evidence. Support may differ, but the record should let others see under what conditions each piece of evidence was produced.\n\nDemonstration breakdown: the two groups differ in preparation and amount of challenge, not in the capability to be proven. Pre-learning nouns lowers vocabulary load; an ambiguous answer raises judgment complexity; neither makes the follow-up decision for the student. The shared evidence point — independently continuing an unknown message — lets both groups' evidence be read under the same criteria.\n\nFor each entry support you design, ask: does it remove irrelevant load, or does it remove the goal's own decision? The first is differentiation; the second lowers the goal.\n\nThe original design gave the reading group and the free group two different goals. Two clues: their performances could not be compared, and students already felt assigned to the easy group. The revision: fix the shared goal and criteria first, everyone finally following up in real time on a partner's answer; offer three entry supports, full questions, key words, and no card, with students moving by the previous round's evidence; before formal evidence, run one common short task without given questions and record remaining support. In the improved version, difference lives on the path, not at the destination. The overdone version tailors a wholly different task and criteria per student, leaving the teacher unable to compare or give feedback and the class without common ground: differentiation becomes thirty separate assignments."
-     },
-     "id": "m6-pkg-6-7-demo",
-     "type": "text"
-    },
-    {
-     "id": "s67-compare",
-     "type": "compare",
-     "title": {
-      "zh": "差異化設計對照",
-      "en": "Differentiation compared"
-     },
-     "columns": [
-      {
-       "zh": "看似做到、其實還差一步",
-       "en": "Looks done, actually a step short"
-      },
-      {
-       "zh": "真正對準的做法",
-       "en": "Truly aligned practice"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "調整對象",
-        "en": "What varies"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "目標與判準跟著分組變",
-          "en": "Goals and criteria vary by group"
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "只調整入口支援與路徑",
-          "en": "Only entry support and path vary"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "分組方式",
-        "en": "Grouping"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "固定分組，學生自知高低",
-          "en": "Fixed groups students can rank"
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "依證據流動分組",
-          "en": "Fluid grouping by evidence"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "取證條件",
-        "en": "Evidence conditions"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "各組條件不同直接比較",
-          "en": "Different conditions compared directly"
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "共同短任務並記錄仍用支持",
-          "en": "Common short task with remaining support recorded"
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "hint": {
-      "en": "Record your judgment and the clues behind it before opening the analysis for this section. Consider: which key decision does reading from a script make for the student, and what common conditions does fair evidence-gathering require?",
-      "zh": "先記下您的判斷與線索，再開啟本節解析。想一想：照讀替學生做了哪個關鍵決策？公平取證需要什麼共同條件？"
-     },
-     "id": "m6-pkg-6-7-judge",
-     "prompt": {
-      "en": "Judge independently first: one group reads questions aloud from a script while another interviews freely. Can the two groups' performances be compared directly?",
-      "zh": "請先獨立判斷：讓一組照讀問句、另一組自由訪談，兩組表現能直接比較嗎？"
-     },
-     "type": "reflection"
-    },
-    {
-     "body": {
-      "zh": "參考解析（先完成上方判斷再讀）：照讀可作練習。正式取證前安排共同、未給問句的短任務，並記錄仍使用的支持。\n\n解析延伸：為同一目標設計三種入口支援，逐項寫明調整的是什麼、共同判準是什麼、流動分組依什麼證據。練習條件可以不同，正式取證安排共同任務，或把仍在使用的支援記錄在證據旁邊——公平不是條件完全相同，而是判準相同、條件透明。",
-      "en": "Reference analysis (complete the judgment above before reading): reading from a script can serve as practice. Before formal evidence-gathering, arrange a common short task without provided questions, and record the support still in use.\n\nExtending the analysis: design three entry supports for one goal, stating what each adjusts, what the common criteria are, and what evidence moves students between groups. Practice conditions may differ; formal evidence uses a shared task, or records the support still in use beside the evidence. Fairness is not identical conditions; it is shared criteria and transparent conditions."
-     },
-     "id": "m6-pkg-6-7-answer",
-     "type": "text"
-    },
-    {
-     "id": "m6-check-6-7",
-     "type": "choice",
-     "prompt": {
-      "zh": "哪一項屬於不降低目標的差異化？",
-      "en": "Which is differentiation without lowering the goal?"
-     },
-     "options": [
-      {
-       "id": "a",
-       "label": {
-        "zh": "弱勢學生只背定義",
-        "en": "Struggling learners only memorise definitions"
-       },
-       "feedback": {
-        "zh": "這把目標降為記憶，失去核心表現。",
-        "en": "This lowers the goal to recall."
-       }
-      },
-      {
-       "id": "b",
-       "label": {
-        "zh": "提供不同複雜度資料但判準相同",
-        "en": "Vary data complexity while keeping criteria the same"
-       },
-       "feedback": {
-        "zh": "正確，路徑不同但目標與判準一致。",
-        "en": "Correct. Pathways vary while goal and criteria stay constant."
-       }
-      },
-      {
-       "id": "c",
-       "label": {
-        "zh": "取消所有截止時間",
-        "en": "Remove all deadlines"
-       },
-       "feedback": {
-        "zh": "取消時限未必提供適切支援。",
-        "en": "Removing deadlines is not necessarily useful support."
-       }
-      },
-      {
-       "id": "d",
-       "label": {
-        "zh": "讓學生自由選擇是否學習",
-        "en": "Let learners choose whether to learn"
-       },
-       "feedback": {
-        "zh": "放棄目標不是差異化。",
-        "en": "Abandoning the goal is not differentiation."
-       }
-      }
-     ],
-     "answer": "b",
-     "concept": {
-      "zh": "差異化改變路徑與支援，不改變核心目標。",
-      "en": "Differentiation changes pathways and support, not the core goal."
-     },
-     "hint": {
-      "zh": "請您檢查每組是否仍朝同一判準前進。",
-      "en": "Check whether every group still aims at the same criteria."
-     },
-     "explanation": {
-      "zh": "資料複雜度不同能調整負荷，相同判準則維持學習方向。",
-      "en": "Varied data adjusts load while shared criteria preserve direction."
-     }
-    },
-    {
-     "id": "m6-task-6-7",
-     "type": "reflection",
-     "prompt": {
-      "zh": "請您為同一目標設計三種入口支援，並寫明共同判準與流動分組依據。",
-      "en": "Design three entry supports for one goal, naming shared criteria and evidence for fluid grouping."
-     },
-     "hint": {
-      "zh": "先固定目標，再調整資料、支援或呈現方式。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
-      "en": "Fix the goal first, then vary data, support, or product. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
-     }
-    }
-   ]
-  },
-  {
-   "id": "s68",
-   "title": {
-    "zh": "6.8 遷移、反思與第三階段表",
-    "en": "6.8 Transfer, Reflection, and the Stage 3 Plan"
-   },
-   "minutes": 29,
-   "blocks": [
-    {
-     "id": "m6-obj-6-8",
-     "type": "text",
-     "body": {
-      "zh": "本節目標：完成本節後，您能完成第三階段學習計畫表，並安排遷移任務與反思修正。\n\n概念：獨立遷移與反思（Independent Transfer）。變換情境並保留核心能力。先記錄學生未受提示的表現，再給規準和反思問題，避免提示替學生做決策。\n概念講解：遷移是換情境、保留核心決策。情境變了，學生不能靠記住上一題的答案，必須把判斷方法帶過去，這才證明學會的是能力。反思則要連結證據與決策：哪一句回答讓我改變了下一個問題、我依據什麼規準判斷自己做得如何。只寫心得感想的反思，無法支持下一次修正。\n\n好壞對照：好的遷移任務無提示、用未見情境，交件後請學生說明決策理由。不夠好的遷移換了題材，卻在題旁標好時態與句型順序——決策被提示代做，測到的只是執行。\n\n本節建議時間 20 分鐘（規劃值，待真人試學實測）：先讀情境與原理，再看專家拆解與正反例，接著做引導判斷，最後完成本節唯一一個聚焦任務。\n\n第三階段表的原理，是把前面所有決定收攏成一張能執行的地圖：每列活動都要交代它產生什麼證據、對照哪條判準、結果不如預期時往哪個分支調整。遷移任務放在表裡的位置尤其關鍵，它必須拿掉形式提示、保留真實需求，學生才有機會自己做決定；反思也不是寫感想，而是對照證據決定下一輪改什麼。邊界是：表寫得越細，不代表教學越好；如果每一分鐘都被排死，課堂出現意外證據時您反而沒有調整空間。表要留白給判斷，留的正是分支那一欄。\n\n本節任務：完成下方同一份聚焦作品的兩個欄位。",
-      "en": "Section goal: By the end, you can complete the Stage 3 learning plan with transfer tasks and reflective revision.\n\nYour task in this section: schedule an unprompted new task and reflection, and submit a Stage 3 table that includes timing and feedback. Suggested time: 30 minutes — 4 minutes reading the demonstration, 4 minutes on the scenario judgment, 19 minutes on your own design, and 3 minutes comparing and revising.\n\nConcept: Independent Transfer and reflection. Change the situation while keeping the core ability. Record students' unprompted performance first, then give the criteria and reflection questions, so prompts do not make decisions for students.\nConcept in depth: transfer changes the context while keeping the core decision. With a new context, students cannot rely on remembering the previous answer; they must carry the judgment method across, which is what proves the capability was learned. Reflection must connect evidence to decisions: which answer changed my next question, and by what criteria I judge my own performance. Reflection that only records feelings cannot support the next revision.\n\nGood versus weak: a good transfer task is unprompted, uses an unseen context, and afterwards asks students to explain their decisions. A weak transfer changes the topic but labels the tense and sentence order beside the item — the prompt makes the decision, and only execution is measured.\n\nSuggested time for this section: 20 minutes (planning value, to be measured with real teachers): read the scenario and principles, then the expert breakdown and contrasts, then the guided judgement, and finally the single focused task of this section.\n\nThe principle of the Stage 3 plan is gathering every earlier decision into one executable map: each activity row states what evidence it produces, which criterion it answers to, and which branch to take if results disappoint. The transfer task's place matters most; it must remove form prompts while keeping a real need, so students get to decide themselves. Reflection, likewise, is not writing feelings but deciding from evidence what changes next round. The boundary: a more detailed plan is not automatically better teaching; scheduling every minute leaves no room to respond when unexpected evidence appears. The plan must leave space for judgement, and that space is exactly the branch column.\n\nYour task: complete the two fields of the same focused work below."
-     }
-    },
-    {
-     "id": "s68-scene",
-     "type": "text",
-     "body": {
-      "zh": "先走進這間教室：單元最後一堂，學生要完成未見情境的訪談遷移任務。林老師怕學生緊張，在任務單上貼心註明：「第一題用現在完成式，第二題用過去式。」學生照著標籤寫，句子大多正確，她很欣慰。但回家整理證據時她愣住了：這份作品到底證明了什麼？學生證明了自己會執行被指定的時態，卻沒有機會證明自己能判斷何時該用哪一種——而判斷，正是這個單元從頭到尾要教的東西。第三階段表如果只排活動、不排證據與反思，單元會在最後一刻把目標悄悄換掉。",
-      "en": "Step into this classroom: in the unit's final lesson, students complete an interview transfer task in an unseen situation. Worried they will be nervous, Teacher Lin helpfully annotates the task sheet: 'Question one in the present perfect, question two in the past simple.' Students follow the labels, most sentences are correct, and she is relieved. Sorting evidence at home, she stops: what does this work actually prove? Students proved they can execute an assigned tense, but never had the chance to prove they can judge which tense a moment needs, and judging is what this unit taught from the start. A Stage 3 plan that schedules activities without evidence and reflection quietly swaps the goal at the last moment."
-     }
-    },
-    {
-     "body": {
-      "zh": "示範：先練社團訪談，最後改為找活動搭檔。交件後請學生說明哪一句回答讓自己改變了下一個問題。\n\n案例第三堂即遷移取證：說明與抽角色 4 分鐘、六對輪流訪談 18 分鐘、換組緩衝 5 分鐘、摘要與理由 10 分鐘、自評 5 分鐘、交件 3 分鐘，教師逐人記錄。情境改用未見的志工經驗，任務期間不提供 人工智慧、問句或時態標籤。\n\n示範拆解：從社團訪談換到找活動搭檔，變的是目的與對象，不變的是聽回答、抓細節、決定追問這一串決策。學生若能在新目的下自己調整問題，帶走的就是方法。交件後的反思問題「哪一句回答讓自己改變了下一個問題」也不是閒聊，它要求學生指出證據與決策的連結，正是自評的起點。\n\n第三階段表把這些排在一起看：每堂活動、留下的證據、判準、可能的調整分支。缺了證據與分支，表格就只是活動清單。\n\n原版任務單標了時態，第三階段表只有活動名稱與分鐘。我起疑的線索是：證據欄是空的，遷移任務的標籤把核心決策替學生做完了。逐步改：先移除時態標籤，改給真實需求——介紹一位同學至今的社團經驗與某次活動細節，讓學生自己決定時態並在事後解釋決策；再替每列活動補上證據、判準與調整分支；最後排一格反思，讓學生對照規準圈出最弱一處並重做。改完的好版本裡，活動、證據與判準逐列對得起來。改過頭的反例是把表寫成逐分鐘劇本，連教師台詞都寫好，課堂只要出現預期外的回答，整張表就失效，老師只能硬把學生拉回劇本。",
-      "en": "Demonstration: practice a club interview first, then change the final task to finding an activity partner. After submission, ask students to explain which answer made them change their next question.\n\nLesson three of the case is transfer evidence-gathering: briefing and drawing roles 4 minutes, six pairs interviewing in turn 18 minutes, group-change buffer 5 minutes, summary with reasons 10 minutes, self-assessment 5 minutes, submission 3 minutes, with the teacher recording each student. The situation changes to unseen volunteering experience, and during the task no AI, provided questions, or tense labels are given.\n\nDemonstration breakdown: moving from a club interview to finding an activity partner changes the purpose and the person, while the decision chain — listen, catch a detail, decide the follow-up — stays the same. Students who adjust their questions to the new purpose have carried away the method. The closing reflection, \"Which answer changed your next question?\", is not small talk; it requires students to name the link between evidence and decision, which is where self-assessment begins.\n\nThe stage-three table lays this out together: each lesson's activity, the evidence it leaves, the criteria, and possible adjustment branches. Without evidence and branches, the table is only an activity list.\n\nThe original task sheet labelled the tenses, and the Stage 3 plan listed only activity names and minutes. My clues: the evidence column was empty, and the transfer task's labels made the core decision for students. The revision: remove the tense labels and give a real need instead, introducing a classmate's club experience so far and one event's details, so students choose tenses and explain their decisions afterwards; then give every activity row its evidence, criterion, and adjustment branch; finally schedule reflection where students circle their weakest point against the criteria and redo it. In the improved version, activities, evidence, and criteria line up row by row. The overdone version scripts the plan minute by minute, teacher lines included, so one unexpected answer breaks the whole table and the teacher drags students back to the script."
-     },
-     "id": "m6-pkg-6-8-demo",
-     "type": "text"
-    },
-    {
-     "id": "s68-compare",
-     "type": "compare",
-     "title": {
-      "zh": "第三階段表對照",
-      "en": "Stage 3 plans compared"
-     },
-     "columns": [
-      {
-       "zh": "看似做到、其實還差一步",
-       "en": "Looks done, actually a step short"
-      },
-      {
-       "zh": "真正對準的做法",
-       "en": "Truly aligned practice"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "遷移任務",
-        "en": "Transfer task"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "標明每題用哪種時態",
-          "en": "Each item labelled with its tense"
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "拿掉形式提示，保留真實需求",
-          "en": "Form prompts removed, real need kept"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "表格欄位",
-        "en": "Plan columns"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "只有活動與分鐘",
-          "en": "Activities and minutes only"
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "活動、證據、判準、分支逐列對齊",
-          "en": "Activity, evidence, criterion, and branch aligned per row"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "反思安排",
-        "en": "Reflection"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "寫心得感想",
-          "en": "Write feelings about the unit"
-         },
-         "mismatch": true
-        },
-        {
-         "text": {
-          "zh": "對照證據決定下一輪改什麼",
-          "en": "Decide from evidence what changes next round"
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "hint": {
-      "en": "Record your judgment and the clues behind it before opening the analysis for this section. Consider: which decision do the tense labels make for the student, and what is left for the student to decide?",
-      "zh": "先記下您的判斷與線索，再開啟本節解析。想一想：時態標籤替學生做了哪個決策？還剩下什麼是學生自己決定的？"
-     },
-     "id": "m6-pkg-6-8-judge",
-     "prompt": {
-      "en": "Judge independently first: the teacher writes beside the transfer task, \"Question 1: present perfect; Question 2: past tense.\" What can this verify?",
-      "zh": "請先獨立判斷：教師在遷移題旁寫上「第一題現在完成式，第二題過去式」。這能驗證什麼？"
-     },
-     "type": "reflection"
-    },
-    {
-     "body": {
-      "zh": "參考解析（先完成上方判斷再讀）：可看句型執行，卻無法推論自主選擇。移除時態標籤，讓學生回答後再解釋決策。\n\n解析延伸：完成第三階段表後逐列檢查四件事：活動讓學生做什麼決策、留下什麼證據、用什麼判準看、證據不理想時走哪條分支。四件事有一件寫不出來，那一列就還沒設計完。遷移任務請確認無提示、新情境，並排入反思與修正的時間。",
-      "en": "Reference analysis (complete the judgment above before reading): it can show sentence-pattern execution, but it cannot support an inference about independent choice. Remove the tense labels and let students explain their decisions after answering.\n\nExtending the analysis: after completing the stage-three table, check four things row by row — what decision the activity asks students to make, what evidence it leaves, what criteria read that evidence, and which branch follows if the evidence is weak. If any one cannot be written, that row is not designed yet. Confirm the transfer task is unprompted and in a new context, with time for reflection and revision."
-     },
-     "id": "m6-pkg-6-8-answer",
-     "type": "text"
-    },
-    {
-     "id": "m6-check-6-8",
-     "type": "choice",
-     "prompt": {
-      "zh": "第三階段表最不可缺少的是什麼？",
-      "en": "What is indispensable in a Stage 3 plan?"
-     },
-     "options": [
-      {
-       "id": "a",
-       "label": {
-        "zh": "活動名稱越新奇越好",
-        "en": "Novel activity names"
-       },
-       "feedback": {
-        "zh": "新奇不能證明活動服務目標。",
-        "en": "Novelty does not prove alignment."
-       }
-      },
-      {
-       "id": "b",
-       "label": {
-        "zh": "活動、證據與調整點的連結",
-        "en": "Links among activities, evidence, and adjustment points"
-       },
-       "feedback": {
-        "zh": "正確，這使計畫能追蹤並改進學習。",
-        "en": "Correct. This makes learning traceable and improvable."
-       }
-      },
-      {
-       "id": "c",
-       "label": {
-        "zh": "每節課都安排測驗",
-        "en": "A test every lesson"
-       },
-       "feedback": {
-        "zh": "頻繁測驗不等於有效回饋。",
-        "en": "Frequent testing is not effective feedback."
-       }
-      },
-      {
-       "id": "d",
-       "label": {
-        "zh": "教師講述時間最長",
-        "en": "Longest teacher talk time"
-       },
-       "feedback": {
-        "zh": "講述長度不能保證學生學會。",
-        "en": "Talk time does not guarantee learning."
-       }
-      }
-     ],
-     "answer": "b",
-     "concept": {
-      "zh": "計畫要連結活動、學習證據與調整決策。",
-      "en": "A plan links activities, evidence, and adjustment decisions."
-     },
-     "hint": {
-      "zh": "請您追蹤每個活動產生的證據流向哪裡。",
-      "en": "Trace where evidence from each activity goes."
-     },
-     "explanation": {
-      "zh": "連結完整時，教師才能依證據修正後續教學。",
-      "en": "With links intact, teaching can be revised from evidence."
-     }
-    },
-    {
-     "id": "m6-output",
-     "type": "reflection",
-     "prompt": {
-      "zh": "同一份聚焦作品欄位一（也是期末任務「完整學習活動與教學流程」的正式版本，存在這台裝置）：為您選定的單元寫第三階段表，逐列寫活動、證據、判準與調整分支，並包含先備能力清單、每項對應的學習經驗、鷹架與撤除時點、形成性回饋點、差異化路徑。",
-      "en": "Field one of the same focused work (also the formal version of the final-task piece “full learning activities and teaching flow”, kept on this device): write the Stage 3 plan for your unit, row by row with activity, evidence, criterion, and adjustment branch, including the prerequisite list, matching learning experiences, scaffolding and fading points, formative feedback points, and differentiation paths."
-     },
-     "hint": {
-      "zh": "每個活動旁邊寫它補哪個先備能力；寫不出來的活動先刪。",
-      "en": "Beside each activity, write which prerequisite it builds; cut activities you cannot justify."
-     }
-    },
-    {
-     "id": "m6-task-6-8",
-     "type": "reflection",
-     "prompt": {
-      "zh": "同一份聚焦作品欄位二（與上方欄位一是同一份作品，不是另一份作業）：請您完成第三階段表，逐列寫出活動、證據、判準與可能的調整分支。",
-      "en": "Field two of the same focused work (one work with field one above, not another assignment): Complete the Stage 3 table with activity, evidence, criteria, and possible adjustment branches for each row."
-     },
-     "hint": {
-      "zh": "每一列都回答學生做什麼、您看見什麼、接著怎麼辦。 規準對照（自評，不是正式評閱）：寫完後逐項標記做到／還沒做到——產出對應本節目標、寫出判斷依據不只是結論、依示範或回饋修正過一次；還沒做到的，回上面修正後再往下。",
-      "en": "Each row answers what learners do, what you see, and what happens next. Rubric check (self-assessment, not formal marking): after writing, mark each item done or not yet done — your work matches this section goal, you wrote your reasons not only a conclusion, and you revised once using the demonstration or feedback; for anything not yet done, revise above before moving on."
-     }
-    },
-    {
-     "id": "fix30-rubric-m6",
-     "type": "compare",
-     "title": {
-      "zh": "本模組作品規準與範例對照（以下範例皆為示範，不是真實學員作品）",
-      "en": "Module work rubric and example contrast (all examples below are illustrative, not real learner work)"
-     },
-     "columns": [
-      {
-       "zh": "合格範例（示範）",
-       "en": "Meeting example (illustrative)"
-      },
-      {
-       "zh": "尚未合格範例（示範）",
-       "en": "Not-yet-meeting example (illustrative)"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "先備條件齊全",
-        "en": "Prerequisites are complete"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "示範：從期末訪談反推聽懂回答、組成追問、選時態三項先備。",
-          "en": "Example: Working back from the final interview to understanding answers, forming follow-ups, and choosing tense."
-         }
-        },
-        {
-         "text": {
-          "zh": "示範：直接排活動，沒有檢查學生缺什麼。",
-          "en": "Example: Activities are sequenced with no prerequisite check."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "鷹架會撤除",
-        "en": "Scaffolds fade"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "示範：先給句框、再只給開頭詞、最後無提示訪談。",
-          "en": "Example: Sentence frames first, then opening words only, then an unprompted interview."
-         }
-        },
-        {
-         "text": {
-          "zh": "示範：全程提供完整範本填空。",
-          "en": "Example: A full template is provided throughout."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "回饋有分支",
-        "en": "Feedback branches"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "示範：追問偏題者先轉述再重問；詞形錯者改練詞形。",
-          "en": "Example: Off-topic follow-ups paraphrase then re-ask; word-form errors practise word forms."
-         }
-        },
-        {
-         "text": {
-          "zh": "示範：答錯就把講解再講一次。",
-          "en": "Example: Wrong answers get the same explanation again."
-         }
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  }
- ]
+  ]
 }

@@ -1,1565 +1,1613 @@
 {
- "id": "m1",
- "steps": [
-  {
-   "id": "s15",
-   "title": {
-    "zh": "1.5 正向與逆向設計案例比較",
-    "en": "1.5 Comparing forward and backward design"
-   },
-   "minutes": 16,
-   "blocks": [
+  "id": "m1",
+  "steps": [
     {
-     "id": "m1-forward-note",
-     "type": "text",
-     "body": {
-      "zh": "這一節的「正向設計」是方便比較的教學標籤，指從教材與活動開始規劃的案例，不是所有傳統教學模式的統稱。看三個學科的對照：英文、國文、對外華語。\n\n概念講解：比較的目的不是分勝負，而是看清「起點不同，後面每一步跟著不同」。同一個單元，從教材出發會先問教哪一頁，從成果出發會先問學生最後能做什麼，之後目標、評量、活動、成功標準全跟著換。好看法：逐列對照，指出每一列的差別是由起點哪個決定造成的。壞看法：把左欄當成「差教師」、右欄當成「好教師」——真實教師常在兩邊移動，重點是每個決定對準什麼。示範拆解：看下面三科對照時，每科先只看第一列（設計起點），預測後面四列會長什麼樣，再往下驗證；預測得準，表示您抓到了起點的連鎖效應。",
-      "en": "“Forward design” here is a teaching label for comparison, meaning cases planned from materials and activities; it does not cover all traditional teaching. Look at three subjects: English, Chinese literature, and teaching Mandarin.\n\nConcept: the point of comparing is not declaring a winner but seeing how a different starting point changes every later step. The same unit, started from the textbook, asks which page to teach; started from outcomes, it asks what students will finally do — and goals, assessment, activities and success criteria all shift accordingly. Good reading: compare row by row and name which starting decision caused each difference. Poor reading: treating the left column as “bad teachers” and the right as “good teachers” — real teachers move between both; what matters is what each decision aims at. Worked breakdown: in the three subject comparisons below, read only the first row (starting point) of each, predict the next four rows, then check; accurate prediction means you have grasped the chain effect of the starting point."
-     }
+      "id": "s15",
+      "title": {
+        "zh": "1.5 正向與逆向設計案例比較",
+        "en": "1.5 Comparing forward and backward design"
+      },
+      "minutes": 16,
+      "blocks": [
+        {
+          "id": "m1-forward-note",
+          "type": "text",
+          "body": {
+            "zh": "這一節的「正向設計」是方便比較的教學標籤，指從教材與活動開始規劃的案例，不是所有傳統教學模式的統稱。看三個學科的對照：英文、國文、對外華語。\n\n概念講解：比較的目的不是分勝負，而是看清「起點不同，後面每一步跟著不同」。同一個單元，從教材出發會先問教哪一頁，從成果出發會先問學生最後能做什麼，之後目標、評量、活動、成功標準全跟著換。好看法：逐列對照，指出每一列的差別是由起點哪個決定造成的。壞看法：把左欄當成「差教師」、右欄當成「好教師」——真實教師常在兩邊移動，重點是每個決定對準什麼。示範拆解：看下面三科對照時，每科先只看第一列（設計起點），預測後面四列會長什麼樣，再往下驗證；預測得準，表示您抓到了起點的連鎖效應。",
+            "en": "“Forward design” here is a teaching label for comparison, meaning cases planned from materials and activities; it does not cover all traditional teaching. Look at three subjects: English, Chinese literature, and teaching Mandarin.\n\nConcept: the point of comparing is not declaring a winner but seeing how a different starting point changes every later step. The same unit, started from the textbook, asks which page to teach; started from outcomes, it asks what students will finally do — and goals, assessment, activities and success criteria all shift accordingly. Good reading: compare row by row and name which starting decision caused each difference. Poor reading: treating the left column as “bad teachers” and the right as “good teachers” — real teachers move between both; what matters is what each decision aims at. Worked breakdown: in the three subject comparisons below, read only the first row (starting point) of each, predict the next four rows, then check; accurate prediction means you have grasped the chain effect of the starting point."
+          },
+          "variant": "note"
+        },
+        {
+          "id": "m1-compare-english",
+          "type": "compare",
+          "title": {
+            "zh": "英文教學：現在完成式",
+            "en": "English: the present perfect"
+          },
+          "columns": [
+            {
+              "zh": "教材導向設計",
+              "en": "Textbook-oriented"
+            },
+            {
+              "zh": "逆向設計",
+              "en": "Backward design"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "設計起點",
+                "en": "Starting point"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "課本第四課",
+                    "en": "Textbook unit four"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "分享個人經驗的能力",
+                    "en": "The ability to share personal experience"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "學習目標",
+                "en": "Goal"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "熟悉文法規則",
+                    "en": "Know the grammar rules"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "根據語境自主選擇時態",
+                    "en": "Choose tense independently by context"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "評量",
+                "en": "Assessment"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "文法選擇題",
+                    "en": "Grammar multiple choice"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "訪談、寫作與選擇理由",
+                    "en": "Interview, writing, and reasons for choices"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "教學活動",
+                "en": "Activities"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "講解、抄寫、刷題",
+                    "en": "Explain, copy, drill"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "比較、示範、訪談、寫作",
+                    "en": "Compare, model, interview, write"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "成功標準",
+                "en": "Success criteria"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "答對八成題目",
+                    "en": "Answer most questions correctly"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "在新情境中適切表達經驗",
+                    "en": "Express experience appropriately in a new situation"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s15-scene",
+          "type": "text",
+          "body": {
+            "zh": "示範情境：同一份英文單元，兩種設計並排放在桌上。正向版：生字、課文、文法、遊戲、選擇題考試。逆向版：先定訪談介紹的終點，再定無提示證據，最後排練習，教材頁次被重新挑選。兩版用同樣的課時、同樣的課本，差別只在思考起點。這一節請您逐列對照，看清差別如何一格一格累積成完全不同的學生表現。\n\n本節時間分配（規劃值）：教學講解與專家拆解約佔四成，引導練習與您的個人實作約佔六成；您可以隨時停下，進度會保留。",
+            "en": "Illustrative scenario: the same English unit, two designs side by side. Forward version: vocabulary, text, grammar, game, multiple-choice test. Backward version: the interview-introduction end point first, unprompted evidence second, practice last, textbook pages reselected. Same lesson time, same textbook — the only difference is the starting point of thought. In this section, compare row by row and watch small differences accumulate into completely different student performance.\n\nTime split for this section (planned values): teaching and worked breakdown about 40%, guided practice and your own work about 60%. You may stop at any point; your progress is kept."
+          },
+          "variant": "scene"
+        },
+        {
+          "id": "s15-core",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "1.5 正向與逆向設計案例比較",
+            "en": "1.5 Comparing forward and backward design"
+          },
+          "body": {
+            "zh": "比較正向與逆向，關鍵不是哪一版活動比較多，而是每一格的決定依據不同。正向版的依據是教材順序與課時分配；逆向版的依據是終點表現往回推。平常我們容易誤判，是因為正向版看起來完整有序，逆向版看起來跳過一些頁次；但完整不等於對齊，跳過不等於偷懶——要看跳過的內容是否服務終點。原理是：設計品質不在覆蓋量，在目標、證據、活動三者的對齊程度。\n\n邊界是：逆向版不是永遠較好；若終點訂錯，逆向設計會非常有效率地走向錯誤終點。所以比較時先檢查終點是否值得，再檢查對齊，不要只被結構整齊迷惑。",
+            "en": "Comparing forward and backward design, the key is not which version has more activities, but that each box rests on a different basis. The forward version rests on textbook order and time allocation; the backward version is derived from the final performance. Misjudgement is easy because the forward version looks complete and orderly while the backward version skips some pages — but completeness is not alignment, and skipping is not laziness; ask whether the skipped content serves the end point. The principle: design quality lies not in coverage volume but in the alignment of goal, evidence and activities.\n\nThe boundary: the backward version is not automatically better; if the end point is wrong, backward design walks efficiently towards the wrong destination. When comparing, check first whether the end point is worthwhile, then check alignment — do not be charmed by tidy structure alone."
+          }
+        },
+        {
+          "id": "s15-worked",
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範：1.5 正向與逆向設計案例比較",
+            "en": "Demonstration: 1.5 Comparing forward and backward design"
+          },
+          "items": [
+            {
+              "id": "s15-worked-step-1",
+              "body": {
+                "zh": "專家帶著想：逐列對照時，我先看評量列。正向版評量是選擇題，起疑：它測的是認得形式，終點卻宣稱分享經驗。逆向版評量是訪談加追問，與終點同型。再看活動列：正向版遊戲與終點無關，逆向版每個練習都在為訪談鋪路。最後看教材列：逆向版跳過的頁次，正是與終點無關的內容。逐步結論：差別不在勤勞，在校準點。",
+                "en": "Thinking it through: comparing row by row, I look at assessment first. The forward version tests multiple choice; suspicion — it measures recognising forms while the end point claims sharing experience. The backward version assesses interview plus follow-ups, the same type as the end point. Then activities: the forward game is unrelated to the end; every backward practice paves the way to the interview. Finally materials: the pages the backward version skips are exactly those unrelated to the end. The conclusion builds step by step: the difference is not diligence but the calibration point."
+              }
+            },
+            {
+              "id": "s15-worked-step-2",
+              "body": {
+                "zh": "改過頭的反例是：為了逆向，把所有教材頁次都跳過、全部自編情境——課綱覆蓋與程度校準失控。逆向是重新挑選教材，不是拒絕教材。",
+                "en": "The over-corrected counterexample skips every textbook page and invents all situations from scratch — curriculum coverage and level calibration spin out of control. Backward design reselects materials; it does not refuse them."
+              }
+            }
+          ]
+        },
+        {
+          "id": "s15-pair",
+          "type": "compare",
+          "title": {
+            "zh": "同單元兩版，逐列對照",
+            "en": "Same unit, two versions, row by row"
+          },
+          "columns": [
+            {
+              "zh": "正向版",
+              "en": "Forward version"
+            },
+            {
+              "zh": "逆向版",
+              "en": "Backward version"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "終點",
+                "en": "End point"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "教完課本單元",
+                    "en": "Finish the textbook unit"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "訪談並介紹同學經驗",
+                    "en": "Interview and introduce a classmate's experience"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "評量",
+                "en": "Assessment"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "選擇題測形式認得",
+                    "en": "Multiple choice on form recognition"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "無提示訪談與追問",
+                    "en": "Unprompted interview and follow-ups"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "教材取捨",
+                "en": "Material selection"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "照頁次全教",
+                    "en": "Teach every page in order"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "只留服務終點的頁次",
+                    "en": "Keep only pages serving the end point"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m1-compare-chinese",
+          "type": "compare",
+          "title": {
+            "zh": "國文教學：說服的藝術",
+            "en": "Chinese literature: the art of persuasion"
+          },
+          "columns": [
+            {
+              "zh": "教材導向設計",
+              "en": "Textbook-oriented"
+            },
+            {
+              "zh": "逆向設計",
+              "en": "Backward design"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "設計起點",
+                "en": "Starting point"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "課文與注釋",
+                    "en": "The text and its notes"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "理解說服策略與情感表達",
+                    "en": "Understanding persuasion strategy and emotional expression"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "學習目標",
+                "en": "Goal"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "熟悉字義與翻譯",
+                    "en": "Know word meanings and translation"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "分析作者如何說服特定讀者",
+                    "en": "Analyse how the author persuades a specific reader"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "評量",
+                "en": "Assessment"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "字詞、翻譯、選擇題",
+                    "en": "Vocabulary, translation, multiple choice"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "分析文本並撰寫建議書",
+                    "en": "Analyse the text and write a proposal"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "教學活動",
+                "en": "Activities"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "逐句講解",
+                    "en": "Explain sentence by sentence"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "分析立場、證據與修辭",
+                    "en": "Analyse stance, evidence and rhetoric"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "遷移任務",
+                "en": "Transfer task"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "複習課文",
+                    "en": "Review the text"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "向校方提出具說服力的改善建議",
+                    "en": "Make a persuasive improvement proposal to the school"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m1-compare-mandarin",
+          "type": "compare",
+          "title": {
+            "zh": "對外華語教學：餐廳點餐",
+            "en": "Teaching Mandarin: ordering in a restaurant"
+          },
+          "columns": [
+            {
+              "zh": "教材導向設計",
+              "en": "Textbook-oriented"
+            },
+            {
+              "zh": "逆向設計",
+              "en": "Backward design"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "設計起點",
+                "en": "Starting point"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "課本對話",
+                    "en": "The textbook dialogue"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "獨立完成餐廳消費",
+                    "en": "Complete a restaurant visit independently"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "學習目標",
+                "en": "Goal"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "熟記餐廳詞彙",
+                    "en": "Memorise restaurant vocabulary"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "能表達需求並處理突發情況",
+                    "en": "Express needs and handle surprises"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "評量",
+                "en": "Assessment"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "背誦課文",
+                    "en": "Recite the text"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "模擬餐廳互動",
+                    "en": "Simulated restaurant interaction"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "教學活動",
+                "en": "Activities"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "跟讀與句型替換",
+                    "en": "Repeat and substitute patterns"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "情境演練、角色扮演",
+                    "en": "Situational practice and role play"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "遷移任務",
+                "en": "Transfer task"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "重複原有對話",
+                    "en": "Repeat the original dialogue"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "處理缺貨、換餐與結帳問題",
+                    "en": "Handle sold-out items, changes and paying"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m1-alignment-case",
+          "type": "text",
+          "body": {
+            "zh": "找出失去對齊的地方。某位公民教師的教案：學習目標是學生能分析公共政策對不同利害關係人的影響；教學活動是閱讀課本、抄寫政策定義；評量方式是默寫五個公共政策名詞；成功標準是答對四題以上。\n\n概念講解：對齊檢查是把目標、活動、評量、成功標準排成一列，看它們是不是在講同一種能力。這份教案目標要的是分析影響，活動練的是抄寫定義，評量測的是默寫名詞，成功標準數的是答對題數——四格各講各的，學生就算全對，也沒練到也沒證明分析。好對照：活動改成比較兩種政策對不同群體的影響，評量改成寫一段有依據的分析，成功標準看是否指出利害關係與證據，四格講同一件事。壞修法：只把活動換熱鬧一點，評量與標準不動，失去對齊的地方還在。示範拆解：逐格問「這一格要學生做的動作是什麼」，四個動作寫出來排在一起；動作不一致的那一格，就是要改的那一格，通常先改評量，再回頭改活動。",
+            "en": "Find where alignment is lost. A civics teacher's plan: the goal is that students analyse how public policy affects different stakeholders; activities are reading the textbook and copying policy definitions; assessment is dictating five policy terms; success means at least four correct.\n\nConcept: an alignment check lines up goal, activities, assessment and success criteria and asks whether they describe the same ability. Here the goal wants analysing impact, activities practise copying definitions, assessment measures dictating terms, and success counts correct answers — four cells talking past each other, so even perfect scores neither practise nor prove analysis. Good contrast: activities compare how two policies affect different groups, assessment asks for a reasoned analysis, success means naming stakeholders and evidence — all four cells about the same thing. Poor fix: making activities livelier while assessment and criteria stay put; the misalignment remains. Worked breakdown: ask of each cell “what action must students perform here?”, write the four actions side by side; the cell whose action disagrees is the one to change — usually assessment first, then activities."
+          },
+          "variant": "scene"
+        },
+        {
+          "id": "s15-judge",
+          "type": "reflection",
+          "prompt": {
+            "zh": "幫別人修半成品：一份國文教案目標寫「賞析詩詞意境」，評量是默寫與字義選擇題，活動是朗讀比賽。請指出最關鍵的錯位，並建議先改哪一格。",
+            "en": "Help repair someone else's draft: a Chinese-literature plan's goal says “appreciate the imagery of poetry”, assessment is dictation and word-meaning multiple choice, and the activity is a recitation contest. Name the most critical misalignment and suggest which box to change first."
+          },
+          "hint": {
+            "zh": "先寫您自己的判斷，寫完才會打開參考解析。兩三句即可。",
+            "en": "Write your own judgement first; the reference analysis opens only after you write. Two or three sentences are enough."
+          }
+        },
+        {
+          "id": "s15-answer",
+          "type": "text",
+          "body": {
+            "zh": "參考解析：最關鍵的錯位在證據——默寫與字義題測的是記憶，證明不了賞析；朗讀比賽測的是表現流暢，也不是意境判斷。先改證據格：定下「面對一首未學過的詩，寫出意境判斷與文本依據」，活動與教材取捨再回頭對準。改過頭的修法是取消默寫與朗讀——基礎字義與朗讀感受是賞析的先備，問題在它們被當成終點，不是它們存在。",
+            "en": "Reference analysis: the critical misalignment is evidence — dictation and word-meaning items measure memory and cannot prove appreciation; a recitation contest measures fluency, not imagery judgement. Change the evidence box first: settle on “facing an unstudied poem, write an imagery judgement with textual basis”, then realign activities and material selection. The over-corrected fix cancels dictation and recitation — basic word knowledge and felt reading are prerequisites for appreciation; the problem is their being treated as the end point, not their existence."
+          },
+          "variant": "note"
+        },
+        {
+          "id": "m1-alignment-analysis",
+          "type": "reflection",
+          "prompt": {
+            "zh": "請分析：這份教案的目標要求學生展現什麼能力？評量實際測量了什麼能力？教學活動提供了哪些學習機會？哪些能力缺乏練習及驗證？如果只能優先修改一個設計要素，您會選哪一個，為什麼？",
+            "en": "Analyse: what ability does the goal require? What does the assessment actually measure? What learning opportunities do the activities provide? Which abilities lack practice and verification? If you could change only one design element first, which and why?"
+          },
+          "hint": {
+            "zh": "參考方向：目標要求分析，活動與評量卻集中在記憶與辨識。可以先建立政策分析任務與成功規準，再反推需要的分析練習。",
+            "en": "A reference direction: the goal requires analysis, while activities and assessment focus on memory and recognition. Build the policy-analysis task and success criteria first, then work back to the practice needed."
+          }
+        },
+        {
+          "id": "m1-alignment-priority",
+          "type": "choice",
+          "prompt": {
+            "zh": "如果只能優先修改一個設計要素，您會先改哪一個？",
+            "en": "If only one design element could change first, which would you change?"
+          },
+          "options": [
+            {
+              "id": "evidence",
+              "label": {
+                "zh": "先建立分析任務與成功規準",
+                "en": "Build the analysis task and success criteria first"
+              },
+              "feedback": {
+                "zh": "這是逆向的改法：先定證據，再反推練習。",
+                "en": "That is the backward fix: set the evidence, then work back to practice."
+              }
+            },
+            {
+              "id": "activities",
+              "label": {
+                "zh": "先換更有趣的活動",
+                "en": "Swap in more interesting activities first"
+              },
+              "feedback": {
+                "zh": "活動換了，評量還是默寫，落差還在。先想證據。",
+                "en": "New activities with the same dictation leave the gap. Think evidence first."
+              }
+            },
+            {
+              "id": "goal",
+              "label": {
+                "zh": "先把目標改成背誦名詞",
+                "en": "Change the goal to memorising terms first"
+              },
+              "feedback": {
+                "zh": "這樣就對齊了，但把能力降到記憶。值得嗎？想想學生最後要帶走什麼。",
+                "en": "That aligns, by lowering the ability to memory. Is it worth it? Consider what students should carry away."
+              }
+            },
+            {
+              "id": "nothing",
+              "label": {
+                "zh": "不用改，目標寫得很好",
+                "en": "No change needed; the goal is well written"
+              },
+              "feedback": {
+                "zh": "目標好，不代表活動與評量跟得上。對齊要三邊一起看。",
+                "en": "A good goal does not mean activities and assessment keep up. Alignment looks at all three sides. "
+              }
+            }
+          ]
+        }
+      ]
     },
     {
-     "id": "m1-compare-english",
-     "type": "compare",
-     "title": {
-      "zh": "英文教學：現在完成式",
-      "en": "English: the present perfect"
-     },
-     "columns": [
-      {
-       "zh": "教材導向設計",
-       "en": "Textbook-oriented"
+      "id": "s16",
+      "title": {
+        "zh": "1.6 適用情境、限制與您的分析報告",
+        "en": "1.6 Where it fits, its limits, and your analysis report"
       },
-      {
-       "zh": "逆向設計",
-       "en": "Backward design"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "設計起點",
-        "en": "Starting point"
-       },
-       "cells": [
+      "minutes": 28,
+      "blocks": [
         {
-         "text": {
-          "zh": "課本第四課",
-          "en": "Textbook unit four"
-         }
+          "id": "m1-contexts",
+          "type": "compare",
+          "title": {
+            "zh": "哪些情境適合使用逆向設計？",
+            "en": "Where does backward design fit?"
+          },
+          "columns": [
+            {
+              "zh": "教學情境",
+              "en": "Situation"
+            },
+            {
+              "zh": "建議使用方式",
+              "en": "Suggested use"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "學期課程規劃",
+                "en": "Semester planning"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "完整三階段設計",
+                    "en": "Full three-stage design"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "時間夠，值得完整走。",
+                    "en": "There is time; walk it fully."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "多堂課的教學單元",
+                "en": "Multi-lesson unit"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "完整三階段設計",
+                    "en": "Full three-stage design"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "本課程的改造單元就是這一類。",
+                    "en": "Your redesign unit is this kind."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "九十分鐘個別指導",
+                "en": "Ninety-minute tutoring"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "簡化三階段",
+                    "en": "Simplified three stages"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "三個核心問題就夠。",
+                    "en": "The three core questions suffice."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "段考複習",
+                "en": "Exam review"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "以評量證據與能力缺口反推練習",
+                    "en": "Work back from evidence and gaps to practice"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "先看錯在哪，再排練習。",
+                    "en": "See where errors are, then plan practice."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "十五分鐘微型教學",
+                "en": "Fifteen-minute micro-teaching"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "使用三個核心問題",
+                    "en": "Use the three core questions"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "小規模，輕量用。",
+                    "en": "Small scale, light use."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "專題式學習",
+                "en": "Project-based learning"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "結合真實任務與評量規準",
+                    "en": "Combine authentic tasks with rubrics"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "任務本身就是證據。",
+                    "en": "The task itself is the evidence."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "探究式學習",
+                "en": "Inquiry learning"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "保留探究成果與歷程的開放性",
+                    "en": "Keep inquiry outcomes and process open"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "目標定方向，不綁死答案。",
+                    "en": "Goals set direction without fixing answers."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "臨時補救教學",
+                "en": "Ad-hoc remedial teaching"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "先診斷缺口，再安排針對性練習",
+                    "en": "Diagnose the gap first, then targeted practice"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "證據先行，小步修正。",
+                    "en": "Evidence first, small corrections."
+                  }
+                }
+              ]
+            }
+          ]
         },
         {
-         "text": {
-          "zh": "分享個人經驗的能力",
-          "en": "The ability to share personal experience"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "學習目標",
-        "en": "Goal"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "熟悉文法規則",
-          "en": "Know the grammar rules"
-         }
+          "id": "m1-limits",
+          "type": "text",
+          "body": {
+            "zh": "逆向設計也有要處理的問題：初期設計時間較長；教師需要一定的評量素養；不是所有教育成果都能短期直接觀察；過度僵化的目標可能限制探索與創造；預先設定的評量可能忽略意料之外的學習成果；教師仍須根據真實課堂情況調整計畫。\n\n概念講解：知道限制，方法才用得久。逆向設計的代價主要在前端：設計時間長、評量素養要練；它的盲點在邊界：長期成果、意外學習、探索空間，都不能被預設目標完全框住。好例子：教師用逆向設計定核心成果與證據，同時在教案留一欄「課堂上出現的意外學習」，期末一併記錄，框架與開放並存。壞例子：把目標寫死到每分鐘，學生提出的好問題因為不在計畫內被擋回去——那是把工具用成牢籠。示範拆解：面對限制逐項問：這是方法本身的代價、我的能力還沒到、還是情境不適合？代價就排時間，能力就練，情境不適合就縮小使用範圍，不要整套丟掉。",
+            "en": "Backward design has its own problems to handle: initial design takes longer; teachers need some assessment literacy; not every outcome is directly observable in the short term; rigid goals can limit exploration and creativity; preset assessment may miss unexpected learning; and plans still need adjusting to the real classroom.\n\nConcept: knowing the limits is what makes a method last. Backward design's costs sit at the front: longer design time, assessment literacy to build. Its blind spots sit at the edges: long-term outcomes, unexpected learning and room to explore cannot be fully boxed in by preset goals. Good example: a teacher fixes core outcomes and evidence with backward design while keeping a plan column for “unexpected learning in class”, recorded at term's end — structure and openness together. Poor example: goals fixed to the minute, so a student's good question is turned away for being off-plan — the tool used as a cage. Worked breakdown: for each limit ask whether it is a cost of the method, a skill you have not built yet, or a poor fit for the situation; schedule time for costs, practise skills, shrink the scope for poor fit — do not discard the whole approach."
+          },
+          "variant": "note"
         },
         {
-         "text": {
-          "zh": "根據語境自主選擇時態",
-          "en": "Choose tense independently by context"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "評量",
-        "en": "Assessment"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "文法選擇題",
-          "en": "Grammar multiple choice"
-         }
+          "id": "s16-scene",
+          "type": "text",
+          "body": {
+            "zh": "示範情境：一位老師問「逆向設計是不是每堂課都要用」。答案是：它最適合有明確終點表現的單元；如果是單堂補救、考前複習或技能熟練課，完整的三階段可能過重。這一節先講清適用與限制，再把前面五節的分析收成您的一份分析報告——報告的各欄位是同一份作品的不同部分，請依序完成，不必另外再寫一份。\n\n本節時間分配（規劃值）：教學講解與專家拆解約佔四成，引導練習與您的個人實作約佔六成；您可以隨時停下，進度會保留。",
+            "en": "Illustrative scenario: a teacher asks whether backward design must be used for every lesson. The answer: it suits units with a clear final performance best; for a single remedial lesson, pre-exam review or fluency drill, the full three stages may be too heavy. This section clarifies fit and limits, then gathers the previous five sections' analysis into your one analysis report — its fields are parts of a single piece of work, to be completed in order, with no second report to write.\n\nTime split for this section (planned values): teaching and worked breakdown about 40%, guided practice and your own work about 60%. You may stop at any point; your progress is kept."
+          },
+          "variant": "scene"
         },
         {
-         "text": {
-          "zh": "訪談、寫作與選擇理由",
-          "en": "Interview, writing, and reasons for choices"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "教學活動",
-        "en": "Activities"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "講解、抄寫、刷題",
-          "en": "Explain, copy, drill"
-         }
+          "id": "s16-core",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "1.6 適用情境、限制與您的分析報告",
+            "en": "1.6 Where it fits, its limits, and your analysis report"
+          },
+          "body": {
+            "zh": "適用情境：單元有可命名的終點表現、您能決定評量方式、學生落差反覆出現（認得卻不會用）。限制情境：目標與考試被外部完全定死時，只能在能動範圍內對準；課時極短的一次性補救，先用微型版本——一句終點、一項證據、一個活動。平常推廣新方法失效，常是宣稱它無所不能，老師一遇到不合用的情境就整套丟棄。原理是：方法有邊界才可信，知道何時不用，才知道何時要用。\n\n另一個限制是成本：逆向設計前期思考較重，第一次改造一個單元可能多花一倍時間；回報在後面——評量不用重出、活動取捨有依據、學生落差提早看見。用一個單元試，不要全科同時改造。",
+            "en": "Where it fits: units with a nameable final performance, where you can decide assessment, and where the gap recurs — students recognise but cannot use. Where it is limited: when goals and exams are fully fixed externally, align only within the room you have; for a very short one-off remedial lesson, use the micro version — one end-point sentence, one piece of evidence, one activity. Promoting a new method usually fails by claiming it does everything; at the first ill-fitting situation, teachers discard the whole thing. The principle: a method with boundaries is trustworthy; knowing when not to use it is knowing when to use it.\n\nAnother limit is cost: backward design front-loads thinking, and the first unit redesign may take twice as long. The return comes later — assessment need not be rewritten, activity selection has a basis, and student gaps surface early. Trial it on one unit; do not redesign every subject at once."
+          }
         },
         {
-         "text": {
-          "zh": "比較、示範、訪談、寫作",
-          "en": "Compare, model, interview, write"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "成功標準",
-        "en": "Success criteria"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "答對八成題目",
-          "en": "Answer most questions correctly"
-         }
+          "id": "s16-worked",
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範：1.6 適用情境、限制與您的分析報告",
+            "en": "Demonstration: 1.6 Where it fits, its limits, and your analysis report"
+          },
+          "items": [
+            {
+              "id": "s16-worked-step-1",
+              "body": {
+                "zh": "專家帶著想：判斷一份教案要不要用完整逆向設計，我問三句。終點表現說得出來嗎？評量方式我能決定嗎？這個落差以前出現過嗎？三句皆是，完整三階段值得；只有一句是，用微型版本；皆否，先處理外部限制。示範案例：考前一週複習課，終點被考試定死、時間極短——起疑線索是老師還在寫三階段表格。逐步改：只留一句終點（學生能在混合題型中自己選方法）與一項證據（無章節提示的混合練習），活動直接對準。",
+                "en": "Thinking it through: to judge whether a plan warrants full backward design, I ask three questions. Can the final performance be stated? Can I decide the assessment? Has this gap appeared before? Three yeses — the full three stages are worth it. One yes — use the micro version. None — deal with external constraints first. Illustrative case: a review lesson one week before exams, end point fixed by the test, time very short — the suspicious clue is the teacher still filling in a three-stage table. Revise step by step: keep one end-point sentence (students choose methods themselves in mixed items) and one piece of evidence (mixed practice with no chapter prompts), and align activities directly."
+              }
+            },
+            {
+              "id": "s16-worked-step-2",
+              "body": {
+                "zh": "改過頭的反例是：因為有限制就宣佈逆向設計沒用——邊界是使用說明，不是判決書。",
+                "en": "The over-corrected counterexample declares backward design useless because it has limits — boundaries are instructions for use, not a verdict."
+              }
+            }
+          ]
         },
         {
-         "text": {
-          "zh": "在新情境中適切表達經驗",
-          "en": "Express experience appropriately in a new situation"
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "s15-scene",
-     "type": "text",
-     "body": {
-      "zh": "示範情境：同一份英文單元，兩種設計並排放在桌上。正向版：生字、課文、文法、遊戲、選擇題考試。逆向版：先定訪談介紹的終點，再定無提示證據，最後排練習，教材頁次被重新挑選。兩版用同樣的課時、同樣的課本，差別只在思考起點。這一節請您逐列對照，看清差別如何一格一格累積成完全不同的學生表現。\n\n本節時間分配（規劃值）：教學講解與專家拆解約佔四成，引導練習與您的個人實作約佔六成；您可以隨時停下，進度會保留。",
-      "en": "Illustrative scenario: the same English unit, two designs side by side. Forward version: vocabulary, text, grammar, game, multiple-choice test. Backward version: the interview-introduction end point first, unprompted evidence second, practice last, textbook pages reselected. Same lesson time, same textbook — the only difference is the starting point of thought. In this section, compare row by row and watch small differences accumulate into completely different student performance.\n\nTime split for this section (planned values): teaching and worked breakdown about 40%, guided practice and your own work about 60%. You may stop at any point; your progress is kept."
-     }
-    },
-    {
-     "id": "s15-core",
-     "type": "text",
-     "body": {
-      "zh": "比較正向與逆向，關鍵不是哪一版活動比較多，而是每一格的決定依據不同。正向版的依據是教材順序與課時分配；逆向版的依據是終點表現往回推。平常我們容易誤判，是因為正向版看起來完整有序，逆向版看起來跳過一些頁次；但完整不等於對齊，跳過不等於偷懶——要看跳過的內容是否服務終點。原理是：設計品質不在覆蓋量，在目標、證據、活動三者的對齊程度。\n\n邊界是：逆向版不是永遠較好；若終點訂錯，逆向設計會非常有效率地走向錯誤終點。所以比較時先檢查終點是否值得，再檢查對齊，不要只被結構整齊迷惑。",
-      "en": "Comparing forward and backward design, the key is not which version has more activities, but that each box rests on a different basis. The forward version rests on textbook order and time allocation; the backward version is derived from the final performance. Misjudgement is easy because the forward version looks complete and orderly while the backward version skips some pages — but completeness is not alignment, and skipping is not laziness; ask whether the skipped content serves the end point. The principle: design quality lies not in coverage volume but in the alignment of goal, evidence and activities.\n\nThe boundary: the backward version is not automatically better; if the end point is wrong, backward design walks efficiently towards the wrong destination. When comparing, check first whether the end point is worthwhile, then check alignment — do not be charmed by tidy structure alone."
-     }
-    },
-    {
-     "id": "s15-worked",
-     "type": "text",
-     "body": {
-      "zh": "專家帶著想：逐列對照時，我先看評量列。正向版評量是選擇題，起疑：它測的是認得形式，終點卻宣稱分享經驗。逆向版評量是訪談加追問，與終點同型。再看活動列：正向版遊戲與終點無關，逆向版每個練習都在為訪談鋪路。最後看教材列：逆向版跳過的頁次，正是與終點無關的內容。逐步結論：差別不在勤勞，在校準點。\n\n改過頭的反例是：為了逆向，把所有教材頁次都跳過、全部自編情境——課綱覆蓋與程度校準失控。逆向是重新挑選教材，不是拒絕教材。",
-      "en": "Thinking it through: comparing row by row, I look at assessment first. The forward version tests multiple choice; suspicion — it measures recognising forms while the end point claims sharing experience. The backward version assesses interview plus follow-ups, the same type as the end point. Then activities: the forward game is unrelated to the end; every backward practice paves the way to the interview. Finally materials: the pages the backward version skips are exactly those unrelated to the end. The conclusion builds step by step: the difference is not diligence but the calibration point.\n\nThe over-corrected counterexample skips every textbook page and invents all situations from scratch — curriculum coverage and level calibration spin out of control. Backward design reselects materials; it does not refuse them."
-     }
-    },
-    {
-     "id": "s15-pair",
-     "type": "compare",
-     "title": {
-      "zh": "同單元兩版，逐列對照",
-      "en": "Same unit, two versions, row by row"
-     },
-     "columns": [
-      {
-       "zh": "正向版",
-       "en": "Forward version"
-      },
-      {
-       "zh": "逆向版",
-       "en": "Backward version"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "終點",
-        "en": "End point"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "教完課本單元",
-          "en": "Finish the textbook unit"
-         }
+          "id": "s16-pair",
+          "type": "compare",
+          "title": {
+            "zh": "完整版、微型版與先處理限制",
+            "en": "Full version, micro version, or constraints first"
+          },
+          "columns": [
+            {
+              "zh": "適合的版本",
+              "en": "Fitting version"
+            },
+            {
+              "zh": "判斷依據",
+              "en": "Basis"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "單元有明確終點、能決定評量",
+                "en": "Clear unit end point; assessment decidable"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "完整三階段",
+                    "en": "Full three stages"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "落差反覆出現，值得前期投資",
+                    "en": "Recurring gap; front-loaded effort pays"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "單堂補救或考前複習",
+                "en": "Single remedial or review lesson"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "微型版：一句終點、一項證據",
+                    "en": "Micro version: one end point, one evidence"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "課時短，完整流程過重",
+                    "en": "Short time; full process too heavy"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "目標與考試全被定死",
+                "en": "Goals and exam fully fixed externally"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "先在能動範圍內對準",
+                    "en": "Align within the room available"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "外部限制先於方法選擇",
+                    "en": "External constraints precede method choice"
+                  }
+                }
+              ]
+            }
+          ]
         },
         {
-         "text": {
-          "zh": "訪談並介紹同學經驗",
-          "en": "Interview and introduce a classmate's experience"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "評量",
-        "en": "Assessment"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "選擇題測形式認得",
-          "en": "Multiple choice on form recognition"
-         }
+          "id": "m1-myths-2",
+          "type": "compare",
+          "title": {
+            "zh": "六個常見迷思",
+            "en": "Six common myths"
+          },
+          "columns": [
+            {
+              "zh": "迷思",
+              "en": "Myth"
+            },
+            {
+              "zh": "澄清",
+              "en": "Clarification"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "迷思一",
+                "en": "Myth 1"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "逆向設計就是先出考卷",
+                    "en": "Backward design means writing the exam first"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "必須先確認預期學習成果。",
+                    "en": "Desired results come first."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "迷思二",
+                "en": "Myth 2"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "逆向設計就是考試導向",
+                    "en": "Backward design is exam-oriented"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "評量可以涵蓋真實表現、探究與創作。",
+                    "en": "Assessment can cover authentic performance, inquiry and creation."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "迷思三",
+                "en": "Myth 3"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "每堂課都要填完整表格",
+                    "en": "Every lesson needs the full template"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "可以依照設計規模簡化。",
+                    "en": "Simplify according to the scale of design."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "迷思四",
+                "en": "Myth 4"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "所有學習目標都必須量化",
+                    "en": "Every goal must be quantified"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "可以透過質性證據與表現規準判斷。",
+                    "en": "Qualitative evidence and performance criteria can judge it."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "迷思五",
+                "en": "Myth 5"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "教學計畫確定後不能修改",
+                    "en": "Once set, the plan cannot change"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "設計應根據證據持續調整。",
+                    "en": "Design keeps adjusting with evidence."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "迷思六",
+                "en": "Myth 6"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "逆向設計可以解決所有教學問題",
+                    "en": "Backward design solves every teaching problem"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "仍須結合學科知識、教學法與學習者分析。",
+                    "en": "It still needs subject knowledge, pedagogy and learner analysis."
+                  }
+                }
+              ]
+            }
+          ]
         },
         {
-         "text": {
-          "zh": "無提示訪談與追問",
-          "en": "Unprompted interview and follow-ups"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "教材取捨",
-        "en": "Material selection"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "照頁次全教",
-          "en": "Teach every page in order"
-         }
+          "id": "s16-judge",
+          "type": "reflection",
+          "prompt": {
+            "zh": "幫別人修半成品：一位老師要用完整三階段改造一堂 20 分鐘的考前訂正課，表格寫了兩小時。請指出問題，並建議微型版的寫法。",
+            "en": "Help repair someone else's draft: a teacher applies the full three stages to a 20-minute pre-exam correction lesson and spends two hours on the table. Name the problem and suggest the micro version."
+          },
+          "hint": {
+            "zh": "先寫您自己的判斷，寫完才會打開參考解析。兩三句即可。",
+            "en": "Write your own judgement first; the reference analysis opens only after you write. Two or three sentences are enough."
+          }
         },
         {
-         "text": {
-          "zh": "只留服務終點的頁次",
-          "en": "Keep only pages serving the end point"
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "m1-compare-chinese",
-     "type": "compare",
-     "title": {
-      "zh": "國文教學：說服的藝術",
-      "en": "Chinese literature: the art of persuasion"
-     },
-     "columns": [
-      {
-       "zh": "教材導向設計",
-       "en": "Textbook-oriented"
-      },
-      {
-       "zh": "逆向設計",
-       "en": "Backward design"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "設計起點",
-        "en": "Starting point"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "課文與注釋",
-          "en": "The text and its notes"
-         }
+          "id": "s16-answer",
+          "type": "text",
+          "body": {
+            "zh": "參考解析：問題在成本與情境不配——單堂訂正課終點已被考試定死、時間極短，完整流程的回報遠低於投入。微型版：一句終點「學生能在混合題目中自己判斷用哪個方法」，一項證據「無提示混合練習的作答」，活動直接練判斷。改過頭的回應是叫他放棄思考終點、照舊逐題講解——微型版保留的正是逆向設計的校準，只是規模縮小。",
+            "en": "Reference analysis: the problem is cost mismatched to context — in a single correction lesson the end point is fixed by the exam and time is minimal, so the full process returns far less than it costs. Micro version: one end-point sentence, “students judge for themselves which method a mixed item needs”; one piece of evidence, “answers to unprompted mixed practice”; activities practise that judgement directly. The over-corrected response tells the teacher to abandon end-point thinking and explain item by item as before — the micro version keeps exactly the calibration of backward design, at smaller scale."
+          },
+          "variant": "note"
         },
         {
-         "text": {
-          "zh": "理解說服策略與情感表達",
-          "en": "Understanding persuasion strategy and emotional expression"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "學習目標",
-        "en": "Goal"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "熟悉字義與翻譯",
-          "en": "Know word meanings and translation"
-         }
+          "id": "m1-report-intro",
+          "type": "text",
+          "body": {
+            "zh": "最後是本模組的整合任務：原始教案問題分析報告。重新開啟您在前一個模組保存的教案，用下面的框架做第一次專業分析。這一階段先分析，正式改寫從模組二開始。完整的個人分析可以另外預留 20 到 30 分鐘，不必一次寫完，進度會存在這台裝置。\n\n概念講解：分析報告的任務是「指認問題並說出依據」，不是立刻改寫。先分析後改寫，是為了避免邊改邊忘記原本的問題在哪，改完也不知道改對了沒有。好例子：報告寫「目標欄三句都是進度，依據是主詞皆為教師；證據只有選擇題，無法支持自主應用的推論」——問題、位置、依據齊全，模組二改寫時直接可用。壞例子：報告只寫「教案需要改進、活動可以更活潑」，沒有位置也沒有依據，改寫時只能憑感覺。示範拆解：用框架逐項走您的原始教案，每項寫三件事：我看到什麼、在教案哪一處、它和哪個成果或證據對不準；寫不出依據的判斷先標記待確認，不要硬寫。",
+            "en": "Finally, this module's integration task: the problem analysis of your original plan. Reopen the plan you saved in the previous module and analyse it with the framework below. This stage is analysis only; rewriting starts in module 2. A fuller personal analysis can take another 20 to 30 minutes; you need not finish at once, and progress stays on this device.\n\nConcept: the analysis report's job is to name problems with their basis, not to rewrite immediately. Analysing before rewriting prevents forgetting where the original problem was, and lets you later tell whether the fix worked. Good example: “all three goal sentences are pacing, basis: the teacher is the subject in each; evidence is multiple choice only and cannot support a claim of independent use” — problem, location and basis complete, directly usable in module 2. Poor example: “the plan needs improvement and livelier activities”, with no location or basis, leaving rewriting to guesswork. Worked breakdown: walk your original plan through the framework item by item, writing three things each time: what I see, where in the plan, and which outcome or evidence it misaligns with; judgements without a basis get marked to-be-confirmed, not forced."
+          },
+          "variant": "note"
         },
         {
-         "text": {
-          "zh": "分析作者如何說服特定讀者",
-          "en": "Analyse how the author persuades a specific reader"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "評量",
-        "en": "Assessment"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "字詞、翻譯、選擇題",
-          "en": "Vocabulary, translation, multiple choice"
-         }
+          "id": "m1-report-part-a",
+          "type": "reflection",
+          "prompt": {
+            "zh": "報告甲，還原設計思路：您原本從什麼地方開始備課？哪些因素影響了您的教學決策？您是否在安排活動以前確認了評量？",
+            "en": "Report A, reconstructing your design thinking: where did you originally start planning? What influenced your decisions? Did you confirm assessment before arranging activities?"
+          },
+          "hint": {
+            "zh": "對照您在這一模組開頭的備課順序。",
+            "en": "Compare with your planning order at the start of this module."
+          }
         },
         {
-         "text": {
-          "zh": "分析文本並撰寫建議書",
-          "en": "Analyse the text and write a proposal"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "教學活動",
-        "en": "Activities"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "逐句講解",
-          "en": "Explain sentence by sentence"
-         }
+          "id": "m1-report-part-b",
+          "type": "reflection",
+          "prompt": {
+            "zh": "報告乙，三階段分析：第一階段預期成果、第二階段評量證據、第三階段學習經驗，您的原始教案各寫了什麼？哪些已具備，哪些尚缺少？",
+            "en": "Report B, three-stage analysis: for stage one desired results, stage two evidence, and stage three learning experiences, what does your original plan say? What is present, and what is missing?"
+          },
+          "hint": {
+            "zh": "逐階段寫，缺的就寫缺。",
+            "en": "Go stage by stage; write what is missing as missing."
+          }
         },
         {
-         "text": {
-          "zh": "分析立場、證據與修辭",
-          "en": "Analyse stance, evidence and rhetoric"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "遷移任務",
-        "en": "Transfer task"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "複習課文",
-          "en": "Review the text"
-         }
+          "id": "m1-report-part-c",
+          "type": "multi",
+          "prompt": {
+            "zh": "報告丙，設計陷阱檢查：哪些情況成立？可複選。",
+            "en": "Report C, trap check: which of these hold? Pick any that apply."
+          },
+          "options": [
+            {
+              "id": "coverage",
+              "label": {
+                "zh": "過度依賴教材進度",
+                "en": "Over-reliance on textbook progress"
+              }
+            },
+            {
+              "id": "activity",
+              "label": {
+                "zh": "活動缺乏清楚目的",
+                "en": "Activities lack a clear purpose"
+              }
+            },
+            {
+              "id": "vague-goal",
+              "label": {
+                "zh": "學習目標過於模糊",
+                "en": "Learning goals are too vague"
+              }
+            },
+            {
+              "id": "evidence-mismatch",
+              "label": {
+                "zh": "評量無法驗證學習目標",
+                "en": "Assessment cannot verify the goals"
+              }
+            },
+            {
+              "id": "no-independent",
+              "label": {
+                "zh": "缺乏獨立應用機會",
+                "en": "No opportunity for independent application"
+              }
+            },
+            {
+              "id": "no-transfer",
+              "label": {
+                "zh": "缺乏學習遷移任務",
+                "en": "No transfer task"
+              }
+            },
+            {
+              "id": "unsure",
+              "label": {
+                "zh": "不確定，需要更多證據",
+                "en": "Unsure; more evidence needed"
+              }
+            }
+          ]
         },
         {
-         "text": {
-          "zh": "向校方提出具說服力的改善建議",
-          "en": "Make a persuasive improvement proposal to the school"
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "m1-compare-mandarin",
-     "type": "compare",
-     "title": {
-      "zh": "對外華語教學：餐廳點餐",
-      "en": "Teaching Mandarin: ordering in a restaurant"
-     },
-     "columns": [
-      {
-       "zh": "教材導向設計",
-       "en": "Textbook-oriented"
-      },
-      {
-       "zh": "逆向設計",
-       "en": "Backward design"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "設計起點",
-        "en": "Starting point"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "課本對話",
-          "en": "The textbook dialogue"
-         }
+          "id": "m1-report-part-d",
+          "type": "reflection",
+          "prompt": {
+            "zh": "報告丁，優先改善項目：選出最值得優先改善的三項問題，依序寫下問題、您看到的證據、對學習的可能影響。",
+            "en": "Report D, priorities: choose the three problems most worth improving first, and for each write the problem, the evidence you see, and the possible effect on learning."
+          },
+          "hint": {
+            "zh": "先選一項也可以，之後回來補。",
+            "en": "Start with one if you like; come back and add more later."
+          }
         },
         {
-         "text": {
-          "zh": "獨立完成餐廳消費",
-          "en": "Complete a restaurant visit independently"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "學習目標",
-        "en": "Goal"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "熟記餐廳詞彙",
-          "en": "Memorise restaurant vocabulary"
-         }
+          "id": "m1-report-self-check",
+          "type": "multi",
+          "prompt": {
+            "zh": "規準自評：對照您的分析，哪些您已經做到？可複選。這不是分數，只是幫您看還沒做到的部分。",
+            "en": "Rubric self-check: against your analysis, which have you done? Pick any that apply. This is not a score; it only helps you see what is not done yet."
+          },
+          "options": [
+            {
+              "id": "stages",
+              "label": {
+                "zh": "能正確分類三階段並說明關係",
+                "en": "I can classify the three stages and explain their relationship"
+              }
+            },
+            {
+              "id": "problems",
+              "label": {
+                "zh": "能找出關鍵設計問題",
+                "en": "I can find the key design problems"
+              }
+            },
+            {
+              "id": "evidence",
+              "label": {
+                "zh": "能引用具體證據支持判斷",
+                "en": "I can cite concrete evidence for my judgements"
+              }
+            },
+            {
+              "id": "priority",
+              "label": {
+                "zh": "能合理排列改善優先順序",
+                "en": "I can rank improvement priorities reasonably"
+              }
+            }
+          ]
         },
         {
-         "text": {
-          "zh": "能表達需求並處理突發情況",
-          "en": "Express needs and handle surprises"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "評量",
-        "en": "Assessment"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "背誦課文",
-          "en": "Recite the text"
-         }
+          "id": "m1-concept-8",
+          "type": "choice",
+          "prompt": {
+            "zh": "學習證據的作用是？",
+            "en": "Learning evidence is used to?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "證明教師很努力",
+                "en": "Prove the teacher worked hard"
+              },
+              "feedback": {
+                "zh": "證據看的是學生表現。",
+                "en": "Evidence is about student performance."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "判斷學生學習情形",
+                "en": "Judge how students are learning"
+              },
+              "feedback": {
+                "zh": "正是證據的用途。",
+                "en": "That is its purpose."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "填滿教案欄位",
+                "en": "Fill in plan boxes"
+              },
+              "feedback": {
+                "zh": "欄位填滿不等於有證據。",
+                "en": "Filled boxes are not evidence."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "取代教學",
+                "en": "Replace teaching"
+              },
+              "feedback": {
+                "zh": "證據用來調整教學。",
+                "en": "Evidence informs teaching."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "概念檢核第8題",
+            "en": "Concept check 8"
+          },
+          "hint": {
+            "zh": "回到本節的案例，想想哪個選項能被證據支持。",
+            "en": "Return to this section case and ask which option the evidence supports."
+          },
+          "explanation": {
+            "zh": "學習證據用來判斷學生學到哪裡，作為下一步教學決定的根據。",
+            "en": "Evidence of learning shows where students are, and grounds the next teaching decision."
+          }
         },
         {
-         "text": {
-          "zh": "模擬餐廳互動",
-          "en": "Simulated restaurant interaction"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "教學活動",
-        "en": "Activities"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "跟讀與句型替換",
-          "en": "Repeat and substitute patterns"
-         }
+          "id": "m1-concept-9",
+          "type": "choice",
+          "prompt": {
+            "zh": "理解與記得的差別是？",
+            "en": "Understanding differs from remembering how?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "理解比較花時間",
+                "en": "Understanding takes longer"
+              },
+              "feedback": {
+                "zh": "時間長短不是判準。",
+                "en": "Time is not the criterion."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "理解能解釋意義並運用",
+                "en": "Understanding can explain meaning and use it"
+              },
+              "feedback": {
+                "zh": "正是差別所在。",
+                "en": "That is the difference."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "記得比較重要",
+                "en": "Remembering matters more"
+              },
+              "feedback": {
+                "zh": "兩者都需要，但層次不同。",
+                "en": "Both matter, at different levels."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "沒有差別",
+                "en": "There is no difference"
+              },
+              "feedback": {
+                "zh": "能背誦不代表能解釋與運用。",
+                "en": "Recall does not imply explaining or using."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "概念檢核第9題",
+            "en": "Concept check 9"
+          },
+          "hint": {
+            "zh": "回到本節的案例，想想哪個選項能被證據支持。",
+            "en": "Return to this section case and ask which option the evidence supports."
+          },
+          "explanation": {
+            "zh": "記得是能回憶，理解還能解釋意義並在需要時運用。",
+            "en": "Remembering is recall; understanding can also explain meaning and apply it when needed."
+          }
         },
         {
-         "text": {
-          "zh": "情境演練、角色扮演",
-          "en": "Situational practice and role play"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "遷移任務",
-        "en": "Transfer task"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "重複原有對話",
-          "en": "Repeat the original dialogue"
-         }
+          "id": "m1-concept-10",
+          "type": "choice",
+          "prompt": {
+            "zh": "逆向設計的限制之一是？",
+            "en": "One limitation of backward design is?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "不能配合段考",
+                "en": "It cannot fit school exams"
+              },
+              "feedback": {
+                "zh": "段考要求可以納入成果與證據。",
+                "en": "Exam demands can enter outcomes and evidence."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "初期設計時間較長",
+                "en": "Initial design takes longer"
+              },
+              "feedback": {
+                "zh": "正是已知限制。",
+                "en": "That is a known limitation."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "不能用講述法",
+                "en": "Lecturing is forbidden"
+              },
+              "feedback": {
+                "zh": "講述可以是適切策略。",
+                "en": "Lecturing can be appropriate."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "所有目標都要量化",
+                "en": "All goals must be quantified"
+              },
+              "feedback": {
+                "zh": "質性證據也可以判斷。",
+                "en": "Qualitative evidence can also judge."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "概念檢核第10題",
+            "en": "Concept check 10"
+          },
+          "hint": {
+            "zh": "回到本節的案例，想想哪個選項能被證據支持。",
+            "en": "Return to this section case and ask which option the evidence supports."
+          },
+          "explanation": {
+            "zh": "逆向設計初期要花較多設計時間，這是它的已知限制之一。",
+            "en": "Backward design takes more design time up front; that is one of its known limits."
+          }
         },
         {
-         "text": {
-          "zh": "處理缺貨、換餐與結帳問題",
-          "en": "Handle sold-out items, changes and paying"
-         }
+          "id": "m1-rubric-levels",
+          "type": "compare",
+          "title": {
+            "zh": "教案分析四級規準（自評依據，不是正式成績）",
+            "en": "Four-level rubric for plan analysis (self-check basis, not a formal grade)"
+          },
+          "columns": [
+            {
+              "zh": "面向",
+              "en": "Dimension"
+            },
+            {
+              "zh": "精熟／達標／發展中／初步",
+              "en": "Proficient / Meeting / Developing / Beginning"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "三階段辨識",
+                "en": "Stage identification"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "三階段辨識",
+                    "en": "Stage identification"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "精熟：正確分類並解釋關係；達標：正確辨識主要要素；發展中：部分分類錯誤；初步：無法區分階段",
+                    "en": "Proficient: Classifies correctly and explains relations; Meeting: Identifies main elements correctly; Developing: Some classification errors; Beginning: Cannot distinguish stages"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "問題辨識",
+                "en": "Problem identification"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "問題辨識",
+                    "en": "Problem identification"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "精熟：找出關鍵設計問題；達標：找出主要問題；發展中：只描述表面現象；初步：缺乏具體問題",
+                    "en": "Proficient: Finds the key design problem; Meeting: Finds the main problem; Developing: Describes surface symptoms only; Beginning: No concrete problem"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "證據運用",
+                "en": "Use of evidence"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "證據運用",
+                    "en": "Use of evidence"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "精熟：引用多項具體證據；達標：引用適當證據；發展中：證據較模糊；初步：缺乏證據",
+                    "en": "Proficient: Cites several concrete pieces of evidence; Meeting: Cites appropriate evidence; Developing: Evidence is vague; Beginning: No evidence"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "改善判斷",
+                "en": "Improvement judgement"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "改善判斷",
+                    "en": "Improvement judgement"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "精熟：合理排列優先順序；達標：提出合理改善方向；發展中：改善方向不明確；初步：未提出改善方向",
+                    "en": "Proficient: Orders priorities sensibly; Meeting: Proposes a sensible direction; Developing: Direction unclear; Beginning: No direction proposed"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fix30-rubric-m1",
+          "type": "compare",
+          "title": {
+            "zh": "本模組作品規準與範例對照（以下範例皆為示範，不是真實學員作品）",
+            "en": "Module work rubric and example contrast (all examples below are illustrative, not real learner work)"
+          },
+          "columns": [
+            {
+              "zh": "合格範例（示範）",
+              "en": "Meeting example (illustrative)"
+            },
+            {
+              "zh": "尚未合格範例（示範）",
+              "en": "Not-yet-meeting example (illustrative)"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "陷阱辨識有證據",
+                "en": "Trap identification is evidenced"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "示範：我的教案先排課本進度、後想評量，屬教材覆蓋取向，證據在流程表第一欄。",
+                    "en": "Example: My plan sequences textbook coverage before assessment; the evidence is in the first column of the flow table."
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "示範：我的教案可能有問題，但說不出是哪一種。",
+                    "en": "Example: My plan may have problems, but I cannot say which kind."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "三階段說得清",
+                "en": "Three stages are clear"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "示範：先寫成果、再定證據、最後排活動，並能說出與教學順序的差別。",
+                    "en": "Example: Results first, evidence second, activities last, distinguished from teaching order."
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "示範：逆向設計就是把課程倒過來教。",
+                    "en": "Example: Backward design means teaching the course in reverse."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "下一步可執行",
+                "en": "Next step is actionable"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "示範：先重寫單元成果一句話，再檢查現有評量是否對得上。",
+                    "en": "Example: Rewrite the unit result in one sentence, then check existing assessment against it."
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "示範：之後多用逆向設計。",
+                    "en": "Example: Use backward design more later."
+                  }
+                }
+              ]
+            }
+          ]
         }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "m1-alignment-case",
-     "type": "text",
-     "body": {
-      "zh": "找出失去對齊的地方。某位公民教師的教案：學習目標是學生能分析公共政策對不同利害關係人的影響；教學活動是閱讀課本、抄寫政策定義；評量方式是默寫五個公共政策名詞；成功標準是答對四題以上。\n\n概念講解：對齊檢查是把目標、活動、評量、成功標準排成一列，看它們是不是在講同一種能力。這份教案目標要的是分析影響，活動練的是抄寫定義，評量測的是默寫名詞，成功標準數的是答對題數——四格各講各的，學生就算全對，也沒練到也沒證明分析。好對照：活動改成比較兩種政策對不同群體的影響，評量改成寫一段有依據的分析，成功標準看是否指出利害關係與證據，四格講同一件事。壞修法：只把活動換熱鬧一點，評量與標準不動，失去對齊的地方還在。示範拆解：逐格問「這一格要學生做的動作是什麼」，四個動作寫出來排在一起；動作不一致的那一格，就是要改的那一格，通常先改評量，再回頭改活動。",
-      "en": "Find where alignment is lost. A civics teacher's plan: the goal is that students analyse how public policy affects different stakeholders; activities are reading the textbook and copying policy definitions; assessment is dictating five policy terms; success means at least four correct.\n\nConcept: an alignment check lines up goal, activities, assessment and success criteria and asks whether they describe the same ability. Here the goal wants analysing impact, activities practise copying definitions, assessment measures dictating terms, and success counts correct answers — four cells talking past each other, so even perfect scores neither practise nor prove analysis. Good contrast: activities compare how two policies affect different groups, assessment asks for a reasoned analysis, success means naming stakeholders and evidence — all four cells about the same thing. Poor fix: making activities livelier while assessment and criteria stay put; the misalignment remains. Worked breakdown: ask of each cell “what action must students perform here?”, write the four actions side by side; the cell whose action disagrees is the one to change — usually assessment first, then activities."
-     }
-    },
-    {
-     "id": "s15-judge",
-     "type": "reflection",
-     "prompt": {
-      "zh": "幫別人修半成品：一份國文教案目標寫「賞析詩詞意境」，評量是默寫與字義選擇題，活動是朗讀比賽。請指出最關鍵的錯位，並建議先改哪一格。",
-      "en": "Help repair someone else's draft: a Chinese-literature plan's goal says “appreciate the imagery of poetry”, assessment is dictation and word-meaning multiple choice, and the activity is a recitation contest. Name the most critical misalignment and suggest which box to change first."
-     },
-     "hint": {
-      "zh": "先寫您自己的判斷，寫完才會打開參考解析。兩三句即可。",
-      "en": "Write your own judgement first; the reference analysis opens only after you write. Two or three sentences are enough."
-     }
-    },
-    {
-     "id": "s15-answer",
-     "type": "text",
-     "body": {
-      "zh": "參考解析：最關鍵的錯位在證據——默寫與字義題測的是記憶，證明不了賞析；朗讀比賽測的是表現流暢，也不是意境判斷。先改證據格：定下「面對一首未學過的詩，寫出意境判斷與文本依據」，活動與教材取捨再回頭對準。改過頭的修法是取消默寫與朗讀——基礎字義與朗讀感受是賞析的先備，問題在它們被當成終點，不是它們存在。",
-      "en": "Reference analysis: the critical misalignment is evidence — dictation and word-meaning items measure memory and cannot prove appreciation; a recitation contest measures fluency, not imagery judgement. Change the evidence box first: settle on “facing an unstudied poem, write an imagery judgement with textual basis”, then realign activities and material selection. The over-corrected fix cancels dictation and recitation — basic word knowledge and felt reading are prerequisites for appreciation; the problem is their being treated as the end point, not their existence."
-     }
-    },
-    {
-     "id": "m1-alignment-analysis",
-     "type": "reflection",
-     "prompt": {
-      "zh": "請分析：這份教案的目標要求學生展現什麼能力？評量實際測量了什麼能力？教學活動提供了哪些學習機會？哪些能力缺乏練習及驗證？如果只能優先修改一個設計要素，您會選哪一個，為什麼？",
-      "en": "Analyse: what ability does the goal require? What does the assessment actually measure? What learning opportunities do the activities provide? Which abilities lack practice and verification? If you could change only one design element first, which and why?"
-     },
-     "hint": {
-      "zh": "參考方向：目標要求分析，活動與評量卻集中在記憶與辨識。可以先建立政策分析任務與成功規準，再反推需要的分析練習。",
-      "en": "A reference direction: the goal requires analysis, while activities and assessment focus on memory and recognition. Build the policy-analysis task and success criteria first, then work back to the practice needed."
-     }
-    },
-    {
-     "id": "m1-alignment-priority",
-     "type": "choice",
-     "prompt": {
-      "zh": "如果只能優先修改一個設計要素，您會先改哪一個？",
-      "en": "If only one design element could change first, which would you change?"
-     },
-     "options": [
-      {
-       "id": "evidence",
-       "label": {
-        "zh": "先建立分析任務與成功規準",
-        "en": "Build the analysis task and success criteria first"
-       },
-       "feedback": {
-        "zh": "這是逆向的改法：先定證據，再反推練習。",
-        "en": "That is the backward fix: set the evidence, then work back to practice."
-       }
-      },
-      {
-       "id": "activities",
-       "label": {
-        "zh": "先換更有趣的活動",
-        "en": "Swap in more interesting activities first"
-       },
-       "feedback": {
-        "zh": "活動換了，評量還是默寫，落差還在。先想證據。",
-        "en": "New activities with the same dictation leave the gap. Think evidence first."
-       }
-      },
-      {
-       "id": "goal",
-       "label": {
-        "zh": "先把目標改成背誦名詞",
-        "en": "Change the goal to memorising terms first"
-       },
-       "feedback": {
-        "zh": "這樣就對齊了，但把能力降到記憶。值得嗎？想想學生最後要帶走什麼。",
-        "en": "That aligns, by lowering the ability to memory. Is it worth it? Consider what students should carry away."
-       }
-      },
-      {
-       "id": "nothing",
-       "label": {
-        "zh": "不用改，目標寫得很好",
-        "en": "No change needed; the goal is well written"
-       },
-       "feedback": {
-        "zh": "目標好，不代表活動與評量跟得上。對齊要三邊一起看。",
-        "en": "A good goal does not mean activities and assessment keep up. Alignment looks at all three sides. "
-       }
-      }
-     ]
+      ]
     }
-   ]
-  },
-  {
-   "id": "s16",
-   "title": {
-    "zh": "1.6 適用情境、限制與您的分析報告",
-    "en": "1.6 Where it fits, its limits, and your analysis report"
-   },
-   "minutes": 28,
-   "blocks": [
-    {
-     "id": "m1-contexts",
-     "type": "compare",
-     "title": {
-      "zh": "哪些情境適合使用逆向設計？",
-      "en": "Where does backward design fit?"
-     },
-     "columns": [
-      {
-       "zh": "教學情境",
-       "en": "Situation"
-      },
-      {
-       "zh": "建議使用方式",
-       "en": "Suggested use"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "學期課程規劃",
-        "en": "Semester planning"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "完整三階段設計",
-          "en": "Full three-stage design"
-         }
-        },
-        {
-         "text": {
-          "zh": "時間夠，值得完整走。",
-          "en": "There is time; walk it fully."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "多堂課的教學單元",
-        "en": "Multi-lesson unit"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "完整三階段設計",
-          "en": "Full three-stage design"
-         }
-        },
-        {
-         "text": {
-          "zh": "本課程的改造單元就是這一類。",
-          "en": "Your redesign unit is this kind."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "九十分鐘個別指導",
-        "en": "Ninety-minute tutoring"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "簡化三階段",
-          "en": "Simplified three stages"
-         }
-        },
-        {
-         "text": {
-          "zh": "三個核心問題就夠。",
-          "en": "The three core questions suffice."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "段考複習",
-        "en": "Exam review"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "以評量證據與能力缺口反推練習",
-          "en": "Work back from evidence and gaps to practice"
-         }
-        },
-        {
-         "text": {
-          "zh": "先看錯在哪，再排練習。",
-          "en": "See where errors are, then plan practice."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "十五分鐘微型教學",
-        "en": "Fifteen-minute micro-teaching"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "使用三個核心問題",
-          "en": "Use the three core questions"
-         }
-        },
-        {
-         "text": {
-          "zh": "小規模，輕量用。",
-          "en": "Small scale, light use."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "專題式學習",
-        "en": "Project-based learning"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "結合真實任務與評量規準",
-          "en": "Combine authentic tasks with rubrics"
-         }
-        },
-        {
-         "text": {
-          "zh": "任務本身就是證據。",
-          "en": "The task itself is the evidence."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "探究式學習",
-        "en": "Inquiry learning"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "保留探究成果與歷程的開放性",
-          "en": "Keep inquiry outcomes and process open"
-         }
-        },
-        {
-         "text": {
-          "zh": "目標定方向，不綁死答案。",
-          "en": "Goals set direction without fixing answers."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "臨時補救教學",
-        "en": "Ad-hoc remedial teaching"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "先診斷缺口，再安排針對性練習",
-          "en": "Diagnose the gap first, then targeted practice"
-         }
-        },
-        {
-         "text": {
-          "zh": "證據先行，小步修正。",
-          "en": "Evidence first, small corrections."
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "m1-limits",
-     "type": "text",
-     "body": {
-      "zh": "逆向設計也有要處理的問題：初期設計時間較長；教師需要一定的評量素養；不是所有教育成果都能短期直接觀察；過度僵化的目標可能限制探索與創造；預先設定的評量可能忽略意料之外的學習成果；教師仍須根據真實課堂情況調整計畫。\n\n概念講解：知道限制，方法才用得久。逆向設計的代價主要在前端：設計時間長、評量素養要練；它的盲點在邊界：長期成果、意外學習、探索空間，都不能被預設目標完全框住。好例子：教師用逆向設計定核心成果與證據，同時在教案留一欄「課堂上出現的意外學習」，期末一併記錄，框架與開放並存。壞例子：把目標寫死到每分鐘，學生提出的好問題因為不在計畫內被擋回去——那是把工具用成牢籠。示範拆解：面對限制逐項問：這是方法本身的代價、我的能力還沒到、還是情境不適合？代價就排時間，能力就練，情境不適合就縮小使用範圍，不要整套丟掉。",
-      "en": "Backward design has its own problems to handle: initial design takes longer; teachers need some assessment literacy; not every outcome is directly observable in the short term; rigid goals can limit exploration and creativity; preset assessment may miss unexpected learning; and plans still need adjusting to the real classroom.\n\nConcept: knowing the limits is what makes a method last. Backward design's costs sit at the front: longer design time, assessment literacy to build. Its blind spots sit at the edges: long-term outcomes, unexpected learning and room to explore cannot be fully boxed in by preset goals. Good example: a teacher fixes core outcomes and evidence with backward design while keeping a plan column for “unexpected learning in class”, recorded at term's end — structure and openness together. Poor example: goals fixed to the minute, so a student's good question is turned away for being off-plan — the tool used as a cage. Worked breakdown: for each limit ask whether it is a cost of the method, a skill you have not built yet, or a poor fit for the situation; schedule time for costs, practise skills, shrink the scope for poor fit — do not discard the whole approach."
-     }
-    },
-    {
-     "id": "s16-scene",
-     "type": "text",
-     "body": {
-      "zh": "示範情境：一位老師問「逆向設計是不是每堂課都要用」。答案是：它最適合有明確終點表現的單元；如果是單堂補救、考前複習或技能熟練課，完整的三階段可能過重。這一節先講清適用與限制，再把前面五節的分析收成您的一份分析報告——報告的各欄位是同一份作品的不同部分，請依序完成，不必另外再寫一份。\n\n本節時間分配（規劃值）：教學講解與專家拆解約佔四成，引導練習與您的個人實作約佔六成；您可以隨時停下，進度會保留。",
-      "en": "Illustrative scenario: a teacher asks whether backward design must be used for every lesson. The answer: it suits units with a clear final performance best; for a single remedial lesson, pre-exam review or fluency drill, the full three stages may be too heavy. This section clarifies fit and limits, then gathers the previous five sections' analysis into your one analysis report — its fields are parts of a single piece of work, to be completed in order, with no second report to write.\n\nTime split for this section (planned values): teaching and worked breakdown about 40%, guided practice and your own work about 60%. You may stop at any point; your progress is kept."
-     }
-    },
-    {
-     "id": "s16-core",
-     "type": "text",
-     "body": {
-      "zh": "適用情境：單元有可命名的終點表現、您能決定評量方式、學生落差反覆出現（認得卻不會用）。限制情境：目標與考試被外部完全定死時，只能在能動範圍內對準；課時極短的一次性補救，先用微型版本——一句終點、一項證據、一個活動。平常推廣新方法失效，常是宣稱它無所不能，老師一遇到不合用的情境就整套丟棄。原理是：方法有邊界才可信，知道何時不用，才知道何時要用。\n\n另一個限制是成本：逆向設計前期思考較重，第一次改造一個單元可能多花一倍時間；回報在後面——評量不用重出、活動取捨有依據、學生落差提早看見。用一個單元試，不要全科同時改造。",
-      "en": "Where it fits: units with a nameable final performance, where you can decide assessment, and where the gap recurs — students recognise but cannot use. Where it is limited: when goals and exams are fully fixed externally, align only within the room you have; for a very short one-off remedial lesson, use the micro version — one end-point sentence, one piece of evidence, one activity. Promoting a new method usually fails by claiming it does everything; at the first ill-fitting situation, teachers discard the whole thing. The principle: a method with boundaries is trustworthy; knowing when not to use it is knowing when to use it.\n\nAnother limit is cost: backward design front-loads thinking, and the first unit redesign may take twice as long. The return comes later — assessment need not be rewritten, activity selection has a basis, and student gaps surface early. Trial it on one unit; do not redesign every subject at once."
-     }
-    },
-    {
-     "id": "s16-worked",
-     "type": "text",
-     "body": {
-      "zh": "專家帶著想：判斷一份教案要不要用完整逆向設計，我問三句。終點表現說得出來嗎？評量方式我能決定嗎？這個落差以前出現過嗎？三句皆是，完整三階段值得；只有一句是，用微型版本；皆否，先處理外部限制。示範案例：考前一週複習課，終點被考試定死、時間極短——起疑線索是老師還在寫三階段表格。逐步改：只留一句終點（學生能在混合題型中自己選方法）與一項證據（無章節提示的混合練習），活動直接對準。\n\n改過頭的反例是：因為有限制就宣佈逆向設計沒用——邊界是使用說明，不是判決書。",
-      "en": "Thinking it through: to judge whether a plan warrants full backward design, I ask three questions. Can the final performance be stated? Can I decide the assessment? Has this gap appeared before? Three yeses — the full three stages are worth it. One yes — use the micro version. None — deal with external constraints first. Illustrative case: a review lesson one week before exams, end point fixed by the test, time very short — the suspicious clue is the teacher still filling in a three-stage table. Revise step by step: keep one end-point sentence (students choose methods themselves in mixed items) and one piece of evidence (mixed practice with no chapter prompts), and align activities directly.\n\nThe over-corrected counterexample declares backward design useless because it has limits — boundaries are instructions for use, not a verdict."
-     }
-    },
-    {
-     "id": "s16-pair",
-     "type": "compare",
-     "title": {
-      "zh": "完整版、微型版與先處理限制",
-      "en": "Full version, micro version, or constraints first"
-     },
-     "columns": [
-      {
-       "zh": "適合的版本",
-       "en": "Fitting version"
-      },
-      {
-       "zh": "判斷依據",
-       "en": "Basis"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "單元有明確終點、能決定評量",
-        "en": "Clear unit end point; assessment decidable"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "完整三階段",
-          "en": "Full three stages"
-         }
-        },
-        {
-         "text": {
-          "zh": "落差反覆出現，值得前期投資",
-          "en": "Recurring gap; front-loaded effort pays"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "單堂補救或考前複習",
-        "en": "Single remedial or review lesson"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "微型版：一句終點、一項證據",
-          "en": "Micro version: one end point, one evidence"
-         }
-        },
-        {
-         "text": {
-          "zh": "課時短，完整流程過重",
-          "en": "Short time; full process too heavy"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "目標與考試全被定死",
-        "en": "Goals and exam fully fixed externally"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "先在能動範圍內對準",
-          "en": "Align within the room available"
-         }
-        },
-        {
-         "text": {
-          "zh": "外部限制先於方法選擇",
-          "en": "External constraints precede method choice"
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "m1-myths-2",
-     "type": "compare",
-     "title": {
-      "zh": "六個常見迷思",
-      "en": "Six common myths"
-     },
-     "columns": [
-      {
-       "zh": "迷思",
-       "en": "Myth"
-      },
-      {
-       "zh": "澄清",
-       "en": "Clarification"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "迷思一",
-        "en": "Myth 1"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "逆向設計就是先出考卷",
-          "en": "Backward design means writing the exam first"
-         }
-        },
-        {
-         "text": {
-          "zh": "必須先確認預期學習成果。",
-          "en": "Desired results come first."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "迷思二",
-        "en": "Myth 2"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "逆向設計就是考試導向",
-          "en": "Backward design is exam-oriented"
-         }
-        },
-        {
-         "text": {
-          "zh": "評量可以涵蓋真實表現、探究與創作。",
-          "en": "Assessment can cover authentic performance, inquiry and creation."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "迷思三",
-        "en": "Myth 3"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "每堂課都要填完整表格",
-          "en": "Every lesson needs the full template"
-         }
-        },
-        {
-         "text": {
-          "zh": "可以依照設計規模簡化。",
-          "en": "Simplify according to the scale of design."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "迷思四",
-        "en": "Myth 4"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "所有學習目標都必須量化",
-          "en": "Every goal must be quantified"
-         }
-        },
-        {
-         "text": {
-          "zh": "可以透過質性證據與表現規準判斷。",
-          "en": "Qualitative evidence and performance criteria can judge it."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "迷思五",
-        "en": "Myth 5"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "教學計畫確定後不能修改",
-          "en": "Once set, the plan cannot change"
-         }
-        },
-        {
-         "text": {
-          "zh": "設計應根據證據持續調整。",
-          "en": "Design keeps adjusting with evidence."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "迷思六",
-        "en": "Myth 6"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "逆向設計可以解決所有教學問題",
-          "en": "Backward design solves every teaching problem"
-         }
-        },
-        {
-         "text": {
-          "zh": "仍須結合學科知識、教學法與學習者分析。",
-          "en": "It still needs subject knowledge, pedagogy and learner analysis."
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "s16-judge",
-     "type": "reflection",
-     "prompt": {
-      "zh": "幫別人修半成品：一位老師要用完整三階段改造一堂 20 分鐘的考前訂正課，表格寫了兩小時。請指出問題，並建議微型版的寫法。",
-      "en": "Help repair someone else's draft: a teacher applies the full three stages to a 20-minute pre-exam correction lesson and spends two hours on the table. Name the problem and suggest the micro version."
-     },
-     "hint": {
-      "zh": "先寫您自己的判斷，寫完才會打開參考解析。兩三句即可。",
-      "en": "Write your own judgement first; the reference analysis opens only after you write. Two or three sentences are enough."
-     }
-    },
-    {
-     "id": "s16-answer",
-     "type": "text",
-     "body": {
-      "zh": "參考解析：問題在成本與情境不配——單堂訂正課終點已被考試定死、時間極短，完整流程的回報遠低於投入。微型版：一句終點「學生能在混合題目中自己判斷用哪個方法」，一項證據「無提示混合練習的作答」，活動直接練判斷。改過頭的回應是叫他放棄思考終點、照舊逐題講解——微型版保留的正是逆向設計的校準，只是規模縮小。",
-      "en": "Reference analysis: the problem is cost mismatched to context — in a single correction lesson the end point is fixed by the exam and time is minimal, so the full process returns far less than it costs. Micro version: one end-point sentence, “students judge for themselves which method a mixed item needs”; one piece of evidence, “answers to unprompted mixed practice”; activities practise that judgement directly. The over-corrected response tells the teacher to abandon end-point thinking and explain item by item as before — the micro version keeps exactly the calibration of backward design, at smaller scale."
-     }
-    },
-    {
-     "id": "m1-report-intro",
-     "type": "text",
-     "body": {
-      "zh": "最後是本模組的整合任務：原始教案問題分析報告。重新開啟您在前一個模組保存的教案，用下面的框架做第一次專業分析。這一階段先分析，正式改寫從模組二開始。完整的個人分析可以另外預留 20 到 30 分鐘，不必一次寫完，進度會存在這台裝置。\n\n概念講解：分析報告的任務是「指認問題並說出依據」，不是立刻改寫。先分析後改寫，是為了避免邊改邊忘記原本的問題在哪，改完也不知道改對了沒有。好例子：報告寫「目標欄三句都是進度，依據是主詞皆為教師；證據只有選擇題，無法支持自主應用的推論」——問題、位置、依據齊全，模組二改寫時直接可用。壞例子：報告只寫「教案需要改進、活動可以更活潑」，沒有位置也沒有依據，改寫時只能憑感覺。示範拆解：用框架逐項走您的原始教案，每項寫三件事：我看到什麼、在教案哪一處、它和哪個成果或證據對不準；寫不出依據的判斷先標記待確認，不要硬寫。",
-      "en": "Finally, this module's integration task: the problem analysis of your original plan. Reopen the plan you saved in the previous module and analyse it with the framework below. This stage is analysis only; rewriting starts in module 2. A fuller personal analysis can take another 20 to 30 minutes; you need not finish at once, and progress stays on this device.\n\nConcept: the analysis report's job is to name problems with their basis, not to rewrite immediately. Analysing before rewriting prevents forgetting where the original problem was, and lets you later tell whether the fix worked. Good example: “all three goal sentences are pacing, basis: the teacher is the subject in each; evidence is multiple choice only and cannot support a claim of independent use” — problem, location and basis complete, directly usable in module 2. Poor example: “the plan needs improvement and livelier activities”, with no location or basis, leaving rewriting to guesswork. Worked breakdown: walk your original plan through the framework item by item, writing three things each time: what I see, where in the plan, and which outcome or evidence it misaligns with; judgements without a basis get marked to-be-confirmed, not forced."
-     }
-    },
-    {
-     "id": "m1-report-part-a",
-     "type": "reflection",
-     "prompt": {
-      "zh": "報告甲，還原設計思路：您原本從什麼地方開始備課？哪些因素影響了您的教學決策？您是否在安排活動以前確認了評量？",
-      "en": "Report A, reconstructing your design thinking: where did you originally start planning? What influenced your decisions? Did you confirm assessment before arranging activities?"
-     },
-     "hint": {
-      "zh": "對照您在這一模組開頭的備課順序。",
-      "en": "Compare with your planning order at the start of this module."
-     }
-    },
-    {
-     "id": "m1-report-part-b",
-     "type": "reflection",
-     "prompt": {
-      "zh": "報告乙，三階段分析：第一階段預期成果、第二階段評量證據、第三階段學習經驗，您的原始教案各寫了什麼？哪些已具備，哪些尚缺少？",
-      "en": "Report B, three-stage analysis: for stage one desired results, stage two evidence, and stage three learning experiences, what does your original plan say? What is present, and what is missing?"
-     },
-     "hint": {
-      "zh": "逐階段寫，缺的就寫缺。",
-      "en": "Go stage by stage; write what is missing as missing."
-     }
-    },
-    {
-     "id": "m1-report-part-c",
-     "type": "multi",
-     "prompt": {
-      "zh": "報告丙，設計陷阱檢查：哪些情況成立？可複選。",
-      "en": "Report C, trap check: which of these hold? Pick any that apply."
-     },
-     "options": [
-      {
-       "id": "coverage",
-       "label": {
-        "zh": "過度依賴教材進度",
-        "en": "Over-reliance on textbook progress"
-       }
-      },
-      {
-       "id": "activity",
-       "label": {
-        "zh": "活動缺乏清楚目的",
-        "en": "Activities lack a clear purpose"
-       }
-      },
-      {
-       "id": "vague-goal",
-       "label": {
-        "zh": "學習目標過於模糊",
-        "en": "Learning goals are too vague"
-       }
-      },
-      {
-       "id": "evidence-mismatch",
-       "label": {
-        "zh": "評量無法驗證學習目標",
-        "en": "Assessment cannot verify the goals"
-       }
-      },
-      {
-       "id": "no-independent",
-       "label": {
-        "zh": "缺乏獨立應用機會",
-        "en": "No opportunity for independent application"
-       }
-      },
-      {
-       "id": "no-transfer",
-       "label": {
-        "zh": "缺乏學習遷移任務",
-        "en": "No transfer task"
-       }
-      },
-      {
-       "id": "unsure",
-       "label": {
-        "zh": "不確定，需要更多證據",
-        "en": "Unsure; more evidence needed"
-       }
-      }
-     ]
-    },
-    {
-     "id": "m1-report-part-d",
-     "type": "reflection",
-     "prompt": {
-      "zh": "報告丁，優先改善項目：選出最值得優先改善的三項問題，依序寫下問題、您看到的證據、對學習的可能影響。",
-      "en": "Report D, priorities: choose the three problems most worth improving first, and for each write the problem, the evidence you see, and the possible effect on learning."
-     },
-     "hint": {
-      "zh": "先選一項也可以，之後回來補。",
-      "en": "Start with one if you like; come back and add more later."
-     }
-    },
-    {
-     "id": "m1-report-self-check",
-     "type": "multi",
-     "prompt": {
-      "zh": "規準自評：對照您的分析，哪些您已經做到？可複選。這不是分數，只是幫您看還沒做到的部分。",
-      "en": "Rubric self-check: against your analysis, which have you done? Pick any that apply. This is not a score; it only helps you see what is not done yet."
-     },
-     "options": [
-      {
-       "id": "stages",
-       "label": {
-        "zh": "能正確分類三階段並說明關係",
-        "en": "I can classify the three stages and explain their relationship"
-       }
-      },
-      {
-       "id": "problems",
-       "label": {
-        "zh": "能找出關鍵設計問題",
-        "en": "I can find the key design problems"
-       }
-      },
-      {
-       "id": "evidence",
-       "label": {
-        "zh": "能引用具體證據支持判斷",
-        "en": "I can cite concrete evidence for my judgements"
-       }
-      },
-      {
-       "id": "priority",
-       "label": {
-        "zh": "能合理排列改善優先順序",
-        "en": "I can rank improvement priorities reasonably"
-       }
-      }
-     ]
-    },
-    {
-     "id": "m1-concept-8",
-     "type": "choice",
-     "prompt": {
-      "zh": "學習證據的作用是？",
-      "en": "Learning evidence is used to?"
-     },
-     "options": [
-      {
-       "id": "a",
-       "label": {
-        "zh": "證明教師很努力",
-        "en": "Prove the teacher worked hard"
-       },
-       "feedback": {
-        "zh": "證據看的是學生表現。",
-        "en": "Evidence is about student performance."
-       }
-      },
-      {
-       "id": "b",
-       "label": {
-        "zh": "判斷學生學習情形",
-        "en": "Judge how students are learning"
-       },
-       "feedback": {
-        "zh": "正是證據的用途。",
-        "en": "That is its purpose."
-       }
-      },
-      {
-       "id": "c",
-       "label": {
-        "zh": "填滿教案欄位",
-        "en": "Fill in plan boxes"
-       },
-       "feedback": {
-        "zh": "欄位填滿不等於有證據。",
-        "en": "Filled boxes are not evidence."
-       }
-      },
-      {
-       "id": "d",
-       "label": {
-        "zh": "取代教學",
-        "en": "Replace teaching"
-       },
-       "feedback": {
-        "zh": "證據用來調整教學。",
-        "en": "Evidence informs teaching."
-       }
-      }
-     ],
-     "answer": "b",
-     "concept": {
-      "zh": "概念檢核第8題",
-      "en": "Concept check 8"
-     },
-     "hint": {
-      "zh": "回到本節的案例，想想哪個選項能被證據支持。",
-      "en": "Return to this section case and ask which option the evidence supports."
-     },
-     "explanation": {
-      "zh": "學習證據用來判斷學生學到哪裡，作為下一步教學決定的根據。",
-      "en": "Evidence of learning shows where students are, and grounds the next teaching decision."
-     }
-    },
-    {
-     "id": "m1-concept-9",
-     "type": "choice",
-     "prompt": {
-      "zh": "理解與記得的差別是？",
-      "en": "Understanding differs from remembering how?"
-     },
-     "options": [
-      {
-       "id": "a",
-       "label": {
-        "zh": "理解比較花時間",
-        "en": "Understanding takes longer"
-       },
-       "feedback": {
-        "zh": "時間長短不是判準。",
-        "en": "Time is not the criterion."
-       }
-      },
-      {
-       "id": "b",
-       "label": {
-        "zh": "理解能解釋意義並運用",
-        "en": "Understanding can explain meaning and use it"
-       },
-       "feedback": {
-        "zh": "正是差別所在。",
-        "en": "That is the difference."
-       }
-      },
-      {
-       "id": "c",
-       "label": {
-        "zh": "記得比較重要",
-        "en": "Remembering matters more"
-       },
-       "feedback": {
-        "zh": "兩者都需要，但層次不同。",
-        "en": "Both matter, at different levels."
-       }
-      },
-      {
-       "id": "d",
-       "label": {
-        "zh": "沒有差別",
-        "en": "There is no difference"
-       },
-       "feedback": {
-        "zh": "能背誦不代表能解釋與運用。",
-        "en": "Recall does not imply explaining or using."
-       }
-      }
-     ],
-     "answer": "b",
-     "concept": {
-      "zh": "概念檢核第9題",
-      "en": "Concept check 9"
-     },
-     "hint": {
-      "zh": "回到本節的案例，想想哪個選項能被證據支持。",
-      "en": "Return to this section case and ask which option the evidence supports."
-     },
-     "explanation": {
-      "zh": "記得是能回憶，理解還能解釋意義並在需要時運用。",
-      "en": "Remembering is recall; understanding can also explain meaning and apply it when needed."
-     }
-    },
-    {
-     "id": "m1-concept-10",
-     "type": "choice",
-     "prompt": {
-      "zh": "逆向設計的限制之一是？",
-      "en": "One limitation of backward design is?"
-     },
-     "options": [
-      {
-       "id": "a",
-       "label": {
-        "zh": "不能配合段考",
-        "en": "It cannot fit school exams"
-       },
-       "feedback": {
-        "zh": "段考要求可以納入成果與證據。",
-        "en": "Exam demands can enter outcomes and evidence."
-       }
-      },
-      {
-       "id": "b",
-       "label": {
-        "zh": "初期設計時間較長",
-        "en": "Initial design takes longer"
-       },
-       "feedback": {
-        "zh": "正是已知限制。",
-        "en": "That is a known limitation."
-       }
-      },
-      {
-       "id": "c",
-       "label": {
-        "zh": "不能用講述法",
-        "en": "Lecturing is forbidden"
-       },
-       "feedback": {
-        "zh": "講述可以是適切策略。",
-        "en": "Lecturing can be appropriate."
-       }
-      },
-      {
-       "id": "d",
-       "label": {
-        "zh": "所有目標都要量化",
-        "en": "All goals must be quantified"
-       },
-       "feedback": {
-        "zh": "質性證據也可以判斷。",
-        "en": "Qualitative evidence can also judge."
-       }
-      }
-     ],
-     "answer": "b",
-     "concept": {
-      "zh": "概念檢核第10題",
-      "en": "Concept check 10"
-     },
-     "hint": {
-      "zh": "回到本節的案例，想想哪個選項能被證據支持。",
-      "en": "Return to this section case and ask which option the evidence supports."
-     },
-     "explanation": {
-      "zh": "逆向設計初期要花較多設計時間，這是它的已知限制之一。",
-      "en": "Backward design takes more design time up front; that is one of its known limits."
-     }
-    },
-    {
-     "id": "m1-rubric-levels",
-     "type": "compare",
-     "title": {
-      "zh": "教案分析四級規準（自評依據，不是正式成績）",
-      "en": "Four-level rubric for plan analysis (self-check basis, not a formal grade)"
-     },
-     "columns": [
-      {
-       "zh": "面向",
-       "en": "Dimension"
-      },
-      {
-       "zh": "精熟／達標／發展中／初步",
-       "en": "Proficient / Meeting / Developing / Beginning"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "三階段辨識",
-        "en": "Stage identification"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "三階段辨識",
-          "en": "Stage identification"
-         }
-        },
-        {
-         "text": {
-          "zh": "精熟：正確分類並解釋關係；達標：正確辨識主要要素；發展中：部分分類錯誤；初步：無法區分階段",
-          "en": "Proficient: Classifies correctly and explains relations; Meeting: Identifies main elements correctly; Developing: Some classification errors; Beginning: Cannot distinguish stages"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "問題辨識",
-        "en": "Problem identification"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "問題辨識",
-          "en": "Problem identification"
-         }
-        },
-        {
-         "text": {
-          "zh": "精熟：找出關鍵設計問題；達標：找出主要問題；發展中：只描述表面現象；初步：缺乏具體問題",
-          "en": "Proficient: Finds the key design problem; Meeting: Finds the main problem; Developing: Describes surface symptoms only; Beginning: No concrete problem"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "證據運用",
-        "en": "Use of evidence"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "證據運用",
-          "en": "Use of evidence"
-         }
-        },
-        {
-         "text": {
-          "zh": "精熟：引用多項具體證據；達標：引用適當證據；發展中：證據較模糊；初步：缺乏證據",
-          "en": "Proficient: Cites several concrete pieces of evidence; Meeting: Cites appropriate evidence; Developing: Evidence is vague; Beginning: No evidence"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "改善判斷",
-        "en": "Improvement judgement"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "改善判斷",
-          "en": "Improvement judgement"
-         }
-        },
-        {
-         "text": {
-          "zh": "精熟：合理排列優先順序；達標：提出合理改善方向；發展中：改善方向不明確；初步：未提出改善方向",
-          "en": "Proficient: Orders priorities sensibly; Meeting: Proposes a sensible direction; Developing: Direction unclear; Beginning: No direction proposed"
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "fix30-rubric-m1",
-     "type": "compare",
-     "title": {
-      "zh": "本模組作品規準與範例對照（以下範例皆為示範，不是真實學員作品）",
-      "en": "Module work rubric and example contrast (all examples below are illustrative, not real learner work)"
-     },
-     "columns": [
-      {
-       "zh": "合格範例（示範）",
-       "en": "Meeting example (illustrative)"
-      },
-      {
-       "zh": "尚未合格範例（示範）",
-       "en": "Not-yet-meeting example (illustrative)"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "陷阱辨識有證據",
-        "en": "Trap identification is evidenced"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "示範：我的教案先排課本進度、後想評量，屬教材覆蓋取向，證據在流程表第一欄。",
-          "en": "Example: My plan sequences textbook coverage before assessment; the evidence is in the first column of the flow table."
-         }
-        },
-        {
-         "text": {
-          "zh": "示範：我的教案可能有問題，但說不出是哪一種。",
-          "en": "Example: My plan may have problems, but I cannot say which kind."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "三階段說得清",
-        "en": "Three stages are clear"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "示範：先寫成果、再定證據、最後排活動，並能說出與教學順序的差別。",
-          "en": "Example: Results first, evidence second, activities last, distinguished from teaching order."
-         }
-        },
-        {
-         "text": {
-          "zh": "示範：逆向設計就是把課程倒過來教。",
-          "en": "Example: Backward design means teaching the course in reverse."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "下一步可執行",
-        "en": "Next step is actionable"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "示範：先重寫單元成果一句話，再檢查現有評量是否對得上。",
-          "en": "Example: Rewrite the unit result in one sentence, then check existing assessment against it."
-         }
-        },
-        {
-         "text": {
-          "zh": "示範：之後多用逆向設計。",
-          "en": "Example: Use backward design more later."
-         }
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  }
- ]
+  ]
 }

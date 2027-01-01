@@ -1,1362 +1,1389 @@
 {
- "id": "m1",
- "steps": [
-  {
-   "id": "s14",
-   "title": {
-    "zh": "1.4 三階段架構",
-    "en": "1.4 The three-stage framework"
-   },
-   "minutes": 24,
-   "blocks": [
+  "id": "m1",
+  "steps": [
     {
-     "id": "m1-three-stages",
-     "type": "text",
-     "body": {
-      "zh": "三階段是後續模組的知識地圖。第一階段確認預期學習成果，核心問題是：學生最後應該學會什麼？第二階段決定可接受的學習證據，核心問題是：如何知道學生已經學會？第三階段規劃學習經驗與教學，核心問題是：如何幫助學生達成目標？三階段代表設計上的邏輯關係，規劃時可以往返修正，檢查對齊後再回頭調整。\n\n概念講解：三階段是邏輯順序，不是流水線：第一階段定的成果，第二階段要用證據檢驗它寫得夠不夠清楚，第三階段排活動時發現做不到，還要回頭修成果。三個核心問題各管一件事——學什麼、怎麼知道學會、怎麼幫他學會——混在一起問，哪一件都答不好。好例子：寫成果時就想到「這要拿什麼證明」，寫不出證據的成果當場改寫，不留到評量時才發現測不了。壞例子：三階段各寫各的，成果寫理解、證據是選擇題、活動是抄寫，文件齊全卻互不相干。示範拆解：拿現在完成式走一遍——成果是分享經驗並選對時態，證據是訪談與介紹稿，活動是比較、示範、引導練習到獨立訪談；每往前一階段，回頭檢查它有沒有對準上一階段。",
-      "en": "The three stages are the knowledge map for the modules ahead. Stage one identifies desired results: what should students finally learn? Stage two determines acceptable evidence: how will we know they learned it? Stage three plans learning experiences and instruction: how do we help them get there? The stages are a logical relationship; you can move back and forth while planning, checking alignment and revising.\n\nConcept: the three stages are a logical order, not an assembly line: stage one's outcomes get tested in stage two for whether they are clear enough to evidence, and stage three may send you back to revise them when activities prove infeasible. The three core questions each govern one thing — what to learn, how we will know, how to help — and asking them tangled together answers none well. Good example: while writing an outcome you already ask “what would prove this?”, and an outcome with no imaginable evidence gets rewritten on the spot. Poor example: each stage written separately — outcome says understanding, evidence is multiple choice, activities are copying — complete paperwork, mutually unrelated. Worked breakdown: walk the present perfect through — outcome: share experience choosing tense well; evidence: interview and profile; activities: compare, model, guided practice to independent interview; at each stage, look back and check it aims at the previous one."
-     }
-    },
-    {
-     "id": "m1-terms-stage1",
-     "type": "glossary",
-     "title": {
-      "zh": "第二組術語：第一階段",
-      "en": "Second term set: stage one"
-     },
-     "note": {
-      "zh": "這一組先能辨識，模組二與模組三再深化。",
-      "en": "Recognise this set for now; modules 2 and 3 deepen it."
-     },
-     "terms": [
-      {
-       "id": "desired-results",
-       "term": "Desired Results",
-       "name": {
-        "zh": "預期學習成果",
-        "en": "Desired results"
-       },
-       "plain": {
-        "zh": "統整整個單元希望達成的成果。",
-        "en": "The results the whole unit aims to achieve."
-       },
-       "later": {
-        "zh": "模組二",
-        "en": "Module 2"
-       }
+      "id": "s14",
+      "title": {
+        "zh": "1.4 三階段架構",
+        "en": "1.4 The three-stage framework"
       },
-      {
-       "id": "established-goals",
-       "term": "Established Goals",
-       "name": {
-        "zh": "既定目標",
-        "en": "Established goals"
-       },
-       "plain": {
-        "zh": "課綱、課程標準與制度要求。",
-        "en": "Curriculum guidelines, standards and institutional requirements."
-       },
-       "later": {
-        "zh": "模組二",
-        "en": "Module 2"
-       }
-      },
-      {
-       "id": "transfer-goals",
-       "term": "Transfer Goals",
-       "name": {
-        "zh": "遷移目標",
-        "en": "Transfer goals"
-       },
-       "plain": {
-        "zh": "學生未來能自主運用的能力。",
-        "en": "Abilities students will use independently in the future."
-       },
-       "later": {
-        "zh": "模組三",
-        "en": "Module 3"
-       }
-      },
-      {
-       "id": "big-ideas",
-       "term": "Big Ideas",
-       "name": {
-        "zh": "核心概念",
-        "en": "Big ideas"
-       },
-       "plain": {
-        "zh": "串聯眾多知識的重要概念。",
-        "en": "Important concepts that connect much knowledge."
-       },
-       "later": {
-        "zh": "模組三",
-        "en": "Module 3"
-       }
-      },
-      {
-       "id": "enduring-understandings",
-       "term": "Enduring Understandings",
-       "name": {
-        "zh": "核心理解",
-        "en": "Enduring understandings"
-       },
-       "plain": {
-        "zh": "希望學生長期保有的重要理解。",
-        "en": "Important understandings students should keep long-term."
-       },
-       "later": {
-        "zh": "模組三",
-        "en": "Module 3"
-       }
-      },
-      {
-       "id": "essential-questions",
-       "term": "Essential Questions",
-       "name": {
-        "zh": "核心問題",
-        "en": "Essential questions"
-       },
-       "plain": {
-        "zh": "引導學生持續探究的重要問題。",
-        "en": "Important questions that guide ongoing inquiry."
-       },
-       "later": {
-        "zh": "模組三",
-        "en": "Module 3"
-       }
-      },
-      {
-       "id": "knowledge",
-       "term": "Knowledge",
-       "name": {
-        "zh": "知識",
-        "en": "Knowledge"
-       },
-       "plain": {
-        "zh": "學生需要知道的內容。",
-        "en": "Content students need to know."
-       },
-       "later": {
-        "zh": "模組二",
-        "en": "Module 2"
-       }
-      },
-      {
-       "id": "skills",
-       "term": "Skills",
-       "name": {
-        "zh": "技能",
-        "en": "Skills"
-       },
-       "plain": {
-        "zh": "學生需要具備的操作能力。",
-        "en": "Operational abilities students need."
-       },
-       "later": {
-        "zh": "模組二",
-        "en": "Module 2"
-       }
-      }
-     ]
-    },
-    {
-     "id": "s14-scene",
-     "type": "text",
-     "body": {
-      "zh": "示範情境：白板上三階段——成果、證據、活動。學生問為什麼證據在活動前面：先知道要證明什麼，才知道活動練什麼。用貫穿案例乙檢驗：選擇題 24/28 答對、自由寫作 9/28 位嘗試使用超過一次、嘗試使用的 32% 用對，各屬哪一層證據？\n\n本節時間分配（規劃值）：教學講解與專家拆解約佔四成，引導練習與您的個人實作約佔六成；您可以隨時停下，進度會保留。",
-      "en": "Illustrative scenario: the board shows three stages — outcomes, evidence, activities. A student asks why evidence comes before activities: knowing what must be proven tells you what activities must practise; planning activities first forces evidence to fit them. Test with running Case B: 24/28 correct on multiple choice, 9/28 trying the form more than once in free writing, 32% of attempts correct — which evidence layer does each number belong to?\n\nTime split for this section (planned values): teaching and worked breakdown about 40%, guided practice and your own work about 60%. You may stop at any point; your progress is kept."
-     }
-    },
-    {
-     "id": "s14-core",
-     "type": "text",
-     "body": {
-      "zh": "三階段各回答一問：學生最後要做到什麼、什麼表現足以證明、安排什麼經驗走到那裡。跳過第二階段直接排活動，目標與活動之間就沒有橋。原理是：證據是目標與活動之間的翻譯器——目標太抽象時逼它具體化，活動太發散時把它拉回來。邊界是：這是思考順序，不是施工順序；來回修正正常，僵硬填表反而失去校準價值。",
-      "en": "Each stage answers one question. Stage one: what will students finally do, spanning knowledge, understanding and transfer? Stage two: what performance would prove it? Stage three: what experiences help students get there? The usual failure skips stage two and goes straight to activities, leaving no bridge between activities and goals. The principle: evidence translates between goals and activities — forcing abstract goals concrete and pulling scattered activities back. The boundary: the stages are an order of thought, not of construction; moving back and forth is normal, and rigid form-filling loses the calibration value."
-     }
-    },
-    {
-     "id": "s14-worked",
-     "type": "text",
-     "body": {
-      "zh": "專家帶著想：用貫穿案例乙走一遍。第一階段終點是「分享人生經驗並回答追問」。第二階段證據分層看：選擇題 24/28 答對，證明有提示時認得形式；自由寫作 9/28 位嘗試使用超過一次、嘗試使用的 32% 用對，顯示無提示時多數人不敢用、用不好——卡點不在知識，在獨立選用。第三階段因此不該再加選擇題，而要安排判斷練習與逐步撤除提示的訪談。改過頭的反例是只看 32% 就全部重教——知識層其實站穩了，缺的是遷移層練習。",
-      "en": "Thinking it through with running Case B: stage one's end point is “share life experiences and answer follow-ups”. Stage two evidence is layered: 24/28 correct on multiple choice proves recognition with prompts; 9/28 trying the form more than once in free writing, with 32% of attempts correct, shows most students still hesitate or err without prompts. The clue is the gap: the blockage is not knowledge but independent selection. Stage three should add judgement practice and interviews with fading prompts, not more multiple choice. The over-corrected counterexample reteaches everything based on 32% alone — the knowledge layer is secure; transfer practice is what is missing."
-     }
-    },
-    {
-     "id": "s14-pair",
-     "type": "compare",
-     "title": {
-      "zh": "三階段各回答什麼問題",
-      "en": "What question each stage answers"
-     },
-     "columns": [
-      {
-       "zh": "回答的問題",
-       "en": "Question answered"
-      },
-      {
-       "zh": "常見跳過的後果",
-       "en": "Cost of skipping it"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "第一階段：成果",
-        "en": "Stage one: outcomes"
-       },
-       "cells": [
+      "minutes": 24,
+      "blocks": [
         {
-         "text": {
-          "zh": "學生最後要做到什麼",
-          "en": "What students will finally do"
-         }
+          "id": "m1-three-stages",
+          "type": "text",
+          "body": {
+            "zh": "三階段是後續模組的知識地圖。第一階段確認預期學習成果，核心問題是：學生最後應該學會什麼？第二階段決定可接受的學習證據，核心問題是：如何知道學生已經學會？第三階段規劃學習經驗與教學，核心問題是：如何幫助學生達成目標？三階段代表設計上的邏輯關係，規劃時可以往返修正，檢查對齊後再回頭調整。\n\n概念講解：三階段是邏輯順序，不是流水線：第一階段定的成果，第二階段要用證據檢驗它寫得夠不夠清楚，第三階段排活動時發現做不到，還要回頭修成果。三個核心問題各管一件事——學什麼、怎麼知道學會、怎麼幫他學會——混在一起問，哪一件都答不好。好例子：寫成果時就想到「這要拿什麼證明」，寫不出證據的成果當場改寫，不留到評量時才發現測不了。壞例子：三階段各寫各的，成果寫理解、證據是選擇題、活動是抄寫，文件齊全卻互不相干。示範拆解：拿現在完成式走一遍——成果是分享經驗並選對時態，證據是訪談與介紹稿，活動是比較、示範、引導練習到獨立訪談；每往前一階段，回頭檢查它有沒有對準上一階段。",
+            "en": "The three stages are the knowledge map for the modules ahead. Stage one identifies desired results: what should students finally learn? Stage two determines acceptable evidence: how will we know they learned it? Stage three plans learning experiences and instruction: how do we help them get there? The stages are a logical relationship; you can move back and forth while planning, checking alignment and revising.\n\nConcept: the three stages are a logical order, not an assembly line: stage one's outcomes get tested in stage two for whether they are clear enough to evidence, and stage three may send you back to revise them when activities prove infeasible. The three core questions each govern one thing — what to learn, how we will know, how to help — and asking them tangled together answers none well. Good example: while writing an outcome you already ask “what would prove this?”, and an outcome with no imaginable evidence gets rewritten on the spot. Poor example: each stage written separately — outcome says understanding, evidence is multiple choice, activities are copying — complete paperwork, mutually unrelated. Worked breakdown: walk the present perfect through — outcome: share experience choosing tense well; evidence: interview and profile; activities: compare, model, guided practice to independent interview; at each stage, look back and check it aims at the previous one."
+          },
+          "variant": "note"
         },
         {
-         "text": {
-          "zh": "活動沒有方向，教到哪算哪",
-          "en": "Activities directionless; wherever we get to"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "第二階段：證據",
-        "en": "Stage two: evidence"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "什麼表現足以證明",
-          "en": "What performance would prove it"
-         }
+          "id": "m1-terms-stage1",
+          "type": "glossary",
+          "title": {
+            "zh": "第二組術語：第一階段",
+            "en": "Second term set: stage one"
+          },
+          "note": {
+            "zh": "這一組先能辨識，模組二與模組三再深化。",
+            "en": "Recognise this set for now; modules 2 and 3 deepen it."
+          },
+          "terms": [
+            {
+              "id": "desired-results",
+              "term": "Desired Results",
+              "name": {
+                "zh": "預期學習成果",
+                "en": "Desired results"
+              },
+              "plain": {
+                "zh": "統整整個單元希望達成的成果。",
+                "en": "The results the whole unit aims to achieve."
+              },
+              "later": {
+                "zh": "模組二",
+                "en": "Module 2"
+              }
+            },
+            {
+              "id": "established-goals",
+              "term": "Established Goals",
+              "name": {
+                "zh": "既定目標",
+                "en": "Established goals"
+              },
+              "plain": {
+                "zh": "課綱、課程標準與制度要求。",
+                "en": "Curriculum guidelines, standards and institutional requirements."
+              },
+              "later": {
+                "zh": "模組二",
+                "en": "Module 2"
+              }
+            },
+            {
+              "id": "transfer-goals",
+              "term": "Transfer Goals",
+              "name": {
+                "zh": "遷移目標",
+                "en": "Transfer goals"
+              },
+              "plain": {
+                "zh": "學生未來能自主運用的能力。",
+                "en": "Abilities students will use independently in the future."
+              },
+              "later": {
+                "zh": "模組三",
+                "en": "Module 3"
+              }
+            },
+            {
+              "id": "big-ideas",
+              "term": "Big Ideas",
+              "name": {
+                "zh": "核心概念",
+                "en": "Big ideas"
+              },
+              "plain": {
+                "zh": "串聯眾多知識的重要概念。",
+                "en": "Important concepts that connect much knowledge."
+              },
+              "later": {
+                "zh": "模組三",
+                "en": "Module 3"
+              }
+            },
+            {
+              "id": "enduring-understandings",
+              "term": "Enduring Understandings",
+              "name": {
+                "zh": "核心理解",
+                "en": "Enduring understandings"
+              },
+              "plain": {
+                "zh": "希望學生長期保有的重要理解。",
+                "en": "Important understandings students should keep long-term."
+              },
+              "later": {
+                "zh": "模組三",
+                "en": "Module 3"
+              }
+            },
+            {
+              "id": "essential-questions",
+              "term": "Essential Questions",
+              "name": {
+                "zh": "核心問題",
+                "en": "Essential questions"
+              },
+              "plain": {
+                "zh": "引導學生持續探究的重要問題。",
+                "en": "Important questions that guide ongoing inquiry."
+              },
+              "later": {
+                "zh": "模組三",
+                "en": "Module 3"
+              }
+            },
+            {
+              "id": "knowledge",
+              "term": "Knowledge",
+              "name": {
+                "zh": "知識",
+                "en": "Knowledge"
+              },
+              "plain": {
+                "zh": "學生需要知道的內容。",
+                "en": "Content students need to know."
+              },
+              "later": {
+                "zh": "模組二",
+                "en": "Module 2"
+              }
+            },
+            {
+              "id": "skills",
+              "term": "Skills",
+              "name": {
+                "zh": "技能",
+                "en": "Skills"
+              },
+              "plain": {
+                "zh": "學生需要具備的操作能力。",
+                "en": "Operational abilities students need."
+              },
+              "later": {
+                "zh": "模組二",
+                "en": "Module 2"
+              }
+            }
+          ]
         },
         {
-         "text": {
-          "zh": "測的不是教的，落差太晚爆開",
-          "en": "Testing what was not taught; gap surfaces late"
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "第三階段：活動",
-        "en": "Stage three: activities"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "安排什麼經驗走到終點",
-          "en": "What experiences lead to the end"
-         }
+          "id": "s14-scene",
+          "type": "text",
+          "body": {
+            "zh": "示範情境：白板上三階段——成果、證據、活動。學生問為什麼證據在活動前面：先知道要證明什麼，才知道活動練什麼。用貫穿案例乙檢驗：選擇題 24/28 答對、自由寫作 9/28 位嘗試使用超過一次、嘗試使用的 32% 用對，各屬哪一層證據？\n\n本節時間分配（規劃值）：教學講解與專家拆解約佔四成，引導練習與您的個人實作約佔六成；您可以隨時停下，進度會保留。",
+            "en": "Illustrative scenario: the board shows three stages — outcomes, evidence, activities. A student asks why evidence comes before activities: knowing what must be proven tells you what activities must practise; planning activities first forces evidence to fit them. Test with running Case B: 24/28 correct on multiple choice, 9/28 trying the form more than once in free writing, 32% of attempts correct — which evidence layer does each number belong to?\n\nTime split for this section (planned values): teaching and worked breakdown about 40%, guided practice and your own work about 60%. You may stop at any point; your progress is kept."
+          },
+          "variant": "scene"
         },
         {
-         "text": {
-          "zh": "有目標沒路徑，學生自己摸索",
-          "en": "A goal with no path; students left to grope"
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "m1-stage1-example",
-     "type": "compare",
-     "title": {
-      "zh": "第一階段完整示例：現在完成式",
-      "en": "Stage one worked example: the present perfect"
-     },
-     "columns": [
-      {
-       "zh": "設計要素",
-       "en": "Design element"
-      },
-      {
-       "zh": "範例",
-       "en": "Example"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "既定目標",
-        "en": "Established goals"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "能運用適當句型描述生活經驗（示意，非課綱原文）",
-          "en": "Use appropriate structures to describe life experiences (illustrative, not curriculum text)"
-         }
+          "id": "s14-core",
+          "type": "knowledge-card",
+          "title": {
+            "zh": "1.4 三階段架構",
+            "en": "1.4 The three-stage framework"
+          },
+          "body": {
+            "zh": "三階段各回答一問：學生最後要做到什麼、什麼表現足以證明、安排什麼經驗走到那裡。跳過第二階段直接排活動，目標與活動之間就沒有橋。原理是：證據是目標與活動之間的翻譯器——目標太抽象時逼它具體化，活動太發散時把它拉回來。邊界是：這是思考順序，不是施工順序；來回修正正常，僵硬填表反而失去校準價值。",
+            "en": "Each stage answers one question. Stage one: what will students finally do, spanning knowledge, understanding and transfer? Stage two: what performance would prove it? Stage three: what experiences help students get there? The usual failure skips stage two and goes straight to activities, leaving no bridge between activities and goals. The principle: evidence translates between goals and activities — forcing abstract goals concrete and pulling scattered activities back. The boundary: the stages are an order of thought, not of construction; moving back and forth is normal, and rigid form-filling loses the calibration value."
+          }
         },
         {
-         "text": {
-          "zh": "制度要求先看，但不照抄成目標。",
-          "en": "Check institutional requirements first, without copying them as the goal."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "核心概念",
-        "en": "Big idea"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "時間、觀點、經驗與當下的關聯",
-          "en": "Time, viewpoint, and how experience relates to now"
-         }
+          "id": "s14-worked",
+          "type": "step-reveal",
+          "title": {
+            "zh": "示範：1.4 三階段架構",
+            "en": "Demonstration: 1.4 The three-stage framework"
+          },
+          "items": [
+            {
+              "id": "s14-worked-step-1",
+              "body": {
+                "zh": "專家帶著想：用貫穿案例乙走一遍。第一階段終點是「分享人生經驗並回答追問」。",
+                "en": "Thinking it through with running Case B: stage one's end point is “share life experiences and answer follow-ups”. Stage two evidence is layered: 24/28 correct on multiple choice proves recognition with prompts; 9/28 trying the form more than once in free writing, with 32% of attempts correct, shows most students still hesitate or err without prompts."
+              }
+            },
+            {
+              "id": "s14-worked-step-2",
+              "body": {
+                "zh": "第二階段證據分層看：選擇題 24/28 答對，證明有提示時認得形式；自由寫作 9/28 位嘗試使用超過一次、嘗試使用的 32% 用對，顯示無提示時多數人不敢用、用不好——卡點不在知識，在獨立選用。第三階段因此不該再加選擇題，而要安排判斷練習與逐步撤除提示的訪談。改過頭的反例是只看 32% 就全部重教——知識層其實站穩了，缺的是遷移層練習。",
+                "en": "The clue is the gap: the blockage is not knowledge but independent selection. Stage three should add judgement practice and interviews with fading prompts, not more multiple choice. The over-corrected counterexample reteaches everything based on 32% alone — the knowledge layer is secure; transfer practice is what is missing."
+              }
+            }
+          ]
         },
         {
-         "text": {
-          "zh": "串起整個單元的概念。",
-          "en": "The concept that ties the unit together."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "遷移目標",
-        "en": "Transfer goal"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "能在真實交談與寫作中自主選擇適切時態",
-          "en": "Choose appropriate tense independently in real conversation and writing"
-         }
+          "id": "s14-pair",
+          "type": "compare",
+          "title": {
+            "zh": "三階段各回答什麼問題",
+            "en": "What question each stage answers"
+          },
+          "columns": [
+            {
+              "zh": "回答的問題",
+              "en": "Question answered"
+            },
+            {
+              "zh": "常見跳過的後果",
+              "en": "Cost of skipping it"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "第一階段：成果",
+                "en": "Stage one: outcomes"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "學生最後要做到什麼",
+                    "en": "What students will finally do"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "活動沒有方向，教到哪算哪",
+                    "en": "Activities directionless; wherever we get to"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "第二階段：證據",
+                "en": "Stage two: evidence"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "什麼表現足以證明",
+                    "en": "What performance would prove it"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "測的不是教的，落差太晚爆開",
+                    "en": "Testing what was not taught; gap surfaces late"
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "第三階段：活動",
+                "en": "Stage three: activities"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "安排什麼經驗走到終點",
+                    "en": "What experiences lead to the end"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "有目標沒路徑，學生自己摸索",
+                    "en": "A goal with no path; students left to grope"
+                  }
+                }
+              ]
+            }
+          ]
         },
         {
-         "text": {
-          "zh": "離開教室還能用的能力。",
-          "en": "An ability that survives leaving the classroom."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "核心理解",
-        "en": "Enduring understanding"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "說話者選擇的時態，會影響聽者如何理解事件與現在的關係",
-          "en": "The tense a speaker chooses shapes how listeners relate the event to now"
-         }
+          "id": "m1-stage1-example",
+          "type": "compare",
+          "title": {
+            "zh": "第一階段完整示例：現在完成式",
+            "en": "Stage one worked example: the present perfect"
+          },
+          "columns": [
+            {
+              "zh": "設計要素",
+              "en": "Design element"
+            },
+            {
+              "zh": "範例",
+              "en": "Example"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "既定目標",
+                "en": "Established goals"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "能運用適當句型描述生活經驗（示意，非課綱原文）",
+                    "en": "Use appropriate structures to describe life experiences (illustrative, not curriculum text)"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "制度要求先看，但不照抄成目標。",
+                    "en": "Check institutional requirements first, without copying them as the goal."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "核心概念",
+                "en": "Big idea"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "時間、觀點、經驗與當下的關聯",
+                    "en": "Time, viewpoint, and how experience relates to now"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "串起整個單元的概念。",
+                    "en": "The concept that ties the unit together."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "遷移目標",
+                "en": "Transfer goal"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "能在真實交談與寫作中自主選擇適切時態",
+                    "en": "Choose appropriate tense independently in real conversation and writing"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "離開教室還能用的能力。",
+                    "en": "An ability that survives leaving the classroom."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "核心理解",
+                "en": "Enduring understanding"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "說話者選擇的時態，會影響聽者如何理解事件與現在的關係",
+                    "en": "The tense a speaker chooses shapes how listeners relate the event to now"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "希望長期保留的理解。",
+                    "en": "Understanding to keep long-term."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "核心問題",
+                "en": "Essential question"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "為什麼同一件已經發生的事情，可以用不同時態描述？",
+                    "en": "Why can the same past event be described in different tenses?"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "引導持續探究的問題。",
+                    "en": "A question guiding ongoing inquiry."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "知識與技能",
+                "en": "Knowledge and skills"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "句型結構、過去分詞、時間副詞；描述經驗、追問細節、區分兩種時態",
+                    "en": "Structure, past participles, time adverbs; describing experience, asking follow-ups, distinguishing the two tenses"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "知識是知道，技能是操作。",
+                    "en": "Knowledge is knowing; skills are doing."
+                  }
+                }
+              ]
+            }
+          ]
         },
         {
-         "text": {
-          "zh": "希望長期保留的理解。",
-          "en": "Understanding to keep long-term."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "核心問題",
-        "en": "Essential question"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "為什麼同一件已經發生的事情，可以用不同時態描述？",
-          "en": "Why can the same past event be described in different tenses?"
-         }
+          "id": "m1-knowledge-understanding-transfer",
+          "type": "text",
+          "body": {
+            "zh": "分清三個層次：知識是知道現在完成式的句型結構；理解是能解釋不同時態選擇造成的意義差異；遷移是在新的訪談情境中自主選擇適當時態。詳細設計方法在模組二與模組三展開。\n\n概念講解：三個層次的差別在「拿掉什麼」：知識拿掉課本還記得，理解拿掉範例還能解釋，遷移拿掉提示、換了情境還能自己決定用。層次越高，支持越少、情境越新。好例子：學生能說出句型（知識）、能解釋為什麼這裡不用過去式（理解）、訪談新同學時自己選用現在完成式追問經驗（遷移），三層證據分開蒐集。壞例子：選擇題全對就宣稱已能遷移——那只證明有選項時認得出。示範拆解：判斷一份表現屬哪一層，問兩件事：有沒有提示或選項？情境是不是練過的原樣？提示在、情境舊，是知識或技能；要解釋理由，是理解；無提示、新情境、自己決定，才是遷移。",
+            "en": "Separate three levels: knowledge is knowing the present-perfect structure; understanding is explaining how tense choices change meaning; transfer is choosing the right tense independently in a new interview. Modules 2 and 3 develop the design methods.\n\nConcept: the three levels differ by what is taken away: knowledge survives closing the book, understanding survives removing the example and still explains, transfer survives removing prompts and changing the situation while students decide for themselves. Higher level, less support, newer situation. Good example: a student states the structure (knowledge), explains why past simple does not fit here (understanding), and while interviewing a new classmate chooses the present perfect to ask about experience (transfer) — three layers of evidence gathered separately. Poor example: perfect multiple-choice scores declared as transfer — that only proves recognition when options are given. Worked breakdown: to place a performance, ask two things: are prompts or options present, and is the situation the practised one? Prompts present and situation familiar means knowledge or skill; explaining reasons means understanding; no prompts, new situation, own decision means transfer."
+          },
+          "variant": "note"
         },
         {
-         "text": {
-          "zh": "引導持續探究的問題。",
-          "en": "A question guiding ongoing inquiry."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "知識與技能",
-        "en": "Knowledge and skills"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "句型結構、過去分詞、時間副詞；描述經驗、追問細節、區分兩種時態",
-          "en": "Structure, past participles, time adverbs; describing experience, asking follow-ups, distinguishing the two tenses"
-         }
+          "id": "m1-terms-stage2",
+          "type": "glossary",
+          "title": {
+            "zh": "第三組術語：第二階段",
+            "en": "Third term set: stage two"
+          },
+          "note": {
+            "zh": "這一組先能辨識，模組四與模組五再深化。",
+            "en": "Recognise this set for now; modules 4 and 5 deepen it."
+          },
+          "terms": [
+            {
+              "id": "acceptable-evidence",
+              "term": "Acceptable Evidence",
+              "name": {
+                "zh": "可接受的學習證據",
+                "en": "Acceptable evidence"
+              },
+              "plain": {
+                "zh": "足以支持學習成果判斷的證據。",
+                "en": "Evidence strong enough to support a judgement about outcomes."
+              },
+              "later": {
+                "zh": "模組四",
+                "en": "Module 4"
+              }
+            },
+            {
+              "id": "performance-task",
+              "term": "Performance Task",
+              "name": {
+                "zh": "表現任務",
+                "en": "Performance task"
+              },
+              "plain": {
+                "zh": "要求學生實際展現知識與技能的任務。",
+                "en": "A task requiring students to actually show knowledge and skills."
+              },
+              "later": {
+                "zh": "模組五",
+                "en": "Module 5"
+              }
+            },
+            {
+              "id": "authentic-assessment",
+              "term": "Authentic Assessment",
+              "name": {
+                "zh": "真實評量",
+                "en": "Authentic assessment"
+              },
+              "plain": {
+                "zh": "在具意義且接近實際應用的情境中評量。",
+                "en": "Assessment in meaningful, near-real application contexts."
+              },
+              "later": {
+                "zh": "模組五",
+                "en": "Module 5"
+              }
+            },
+            {
+              "id": "other-evidence",
+              "term": "Other Evidence",
+              "name": {
+                "zh": "其他學習證據",
+                "en": "Other evidence"
+              },
+              "plain": {
+                "zh": "測驗、觀察、練習、對話等補充資料。",
+                "en": "Supporting data such as tests, observation, practice and dialogue."
+              },
+              "later": {
+                "zh": "模組四",
+                "en": "Module 4"
+              }
+            },
+            {
+              "id": "success-criteria",
+              "term": "Success Criteria",
+              "name": {
+                "zh": "成功規準",
+                "en": "Success criteria"
+              },
+              "plain": {
+                "zh": "描述達標表現的具體條件。",
+                "en": "Concrete conditions describing successful performance."
+              },
+              "later": {
+                "zh": "模組五",
+                "en": "Module 5"
+              }
+            },
+            {
+              "id": "rubric",
+              "term": "Rubric",
+              "name": {
+                "zh": "評量規準表",
+                "en": "Rubric"
+              },
+              "plain": {
+                "zh": "描述不同評量面向及表現的工具。",
+                "en": "A tool describing assessment dimensions and performance."
+              },
+              "later": {
+                "zh": "模組五",
+                "en": "Module 5"
+              }
+            },
+            {
+              "id": "formative",
+              "term": "Formative Assessment",
+              "name": {
+                "zh": "形成性評量",
+                "en": "Formative assessment"
+              },
+              "plain": {
+                "zh": "運用證據改善進行中的教與學。",
+                "en": "Using evidence to improve teaching and learning in progress."
+              },
+              "later": {
+                "zh": "模組四",
+                "en": "Module 4"
+              }
+            },
+            {
+              "id": "summative",
+              "term": "Summative Assessment",
+              "name": {
+                "zh": "總結性評量",
+                "en": "Summative assessment"
+              },
+              "plain": {
+                "zh": "判斷某一學習階段的成果。",
+                "en": "Judging outcomes at the end of a learning stage."
+              },
+              "later": {
+                "zh": "模組四",
+                "en": "Module 4"
+              }
+            }
+          ]
         },
         {
-         "text": {
-          "zh": "知識是知道，技能是操作。",
-          "en": "Knowledge is knowing; skills are doing."
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "m1-knowledge-understanding-transfer",
-     "type": "text",
-     "body": {
-      "zh": "分清三個層次：知識是知道現在完成式的句型結構；理解是能解釋不同時態選擇造成的意義差異；遷移是在新的訪談情境中自主選擇適當時態。詳細設計方法在模組二與模組三展開。\n\n概念講解：三個層次的差別在「拿掉什麼」：知識拿掉課本還記得，理解拿掉範例還能解釋，遷移拿掉提示、換了情境還能自己決定用。層次越高，支持越少、情境越新。好例子：學生能說出句型（知識）、能解釋為什麼這裡不用過去式（理解）、訪談新同學時自己選用現在完成式追問經驗（遷移），三層證據分開蒐集。壞例子：選擇題全對就宣稱已能遷移——那只證明有選項時認得出。示範拆解：判斷一份表現屬哪一層，問兩件事：有沒有提示或選項？情境是不是練過的原樣？提示在、情境舊，是知識或技能；要解釋理由，是理解；無提示、新情境、自己決定，才是遷移。",
-      "en": "Separate three levels: knowledge is knowing the present-perfect structure; understanding is explaining how tense choices change meaning; transfer is choosing the right tense independently in a new interview. Modules 2 and 3 develop the design methods.\n\nConcept: the three levels differ by what is taken away: knowledge survives closing the book, understanding survives removing the example and still explains, transfer survives removing prompts and changing the situation while students decide for themselves. Higher level, less support, newer situation. Good example: a student states the structure (knowledge), explains why past simple does not fit here (understanding), and while interviewing a new classmate chooses the present perfect to ask about experience (transfer) — three layers of evidence gathered separately. Poor example: perfect multiple-choice scores declared as transfer — that only proves recognition when options are given. Worked breakdown: to place a performance, ask two things: are prompts or options present, and is the situation the practised one? Prompts present and situation familiar means knowledge or skill; explaining reasons means understanding; no prompts, new situation, own decision means transfer."
-     }
-    },
-    {
-     "id": "m1-terms-stage2",
-     "type": "glossary",
-     "title": {
-      "zh": "第三組術語：第二階段",
-      "en": "Third term set: stage two"
-     },
-     "note": {
-      "zh": "這一組先能辨識，模組四與模組五再深化。",
-      "en": "Recognise this set for now; modules 4 and 5 deepen it."
-     },
-     "terms": [
-      {
-       "id": "acceptable-evidence",
-       "term": "Acceptable Evidence",
-       "name": {
-        "zh": "可接受的學習證據",
-        "en": "Acceptable evidence"
-       },
-       "plain": {
-        "zh": "足以支持學習成果判斷的證據。",
-        "en": "Evidence strong enough to support a judgement about outcomes."
-       },
-       "later": {
-        "zh": "模組四",
-        "en": "Module 4"
-       }
-      },
-      {
-       "id": "performance-task",
-       "term": "Performance Task",
-       "name": {
-        "zh": "表現任務",
-        "en": "Performance task"
-       },
-       "plain": {
-        "zh": "要求學生實際展現知識與技能的任務。",
-        "en": "A task requiring students to actually show knowledge and skills."
-       },
-       "later": {
-        "zh": "模組五",
-        "en": "Module 5"
-       }
-      },
-      {
-       "id": "authentic-assessment",
-       "term": "Authentic Assessment",
-       "name": {
-        "zh": "真實評量",
-        "en": "Authentic assessment"
-       },
-       "plain": {
-        "zh": "在具意義且接近實際應用的情境中評量。",
-        "en": "Assessment in meaningful, near-real application contexts."
-       },
-       "later": {
-        "zh": "模組五",
-        "en": "Module 5"
-       }
-      },
-      {
-       "id": "other-evidence",
-       "term": "Other Evidence",
-       "name": {
-        "zh": "其他學習證據",
-        "en": "Other evidence"
-       },
-       "plain": {
-        "zh": "測驗、觀察、練習、對話等補充資料。",
-        "en": "Supporting data such as tests, observation, practice and dialogue."
-       },
-       "later": {
-        "zh": "模組四",
-        "en": "Module 4"
-       }
-      },
-      {
-       "id": "success-criteria",
-       "term": "Success Criteria",
-       "name": {
-        "zh": "成功規準",
-        "en": "Success criteria"
-       },
-       "plain": {
-        "zh": "描述達標表現的具體條件。",
-        "en": "Concrete conditions describing successful performance."
-       },
-       "later": {
-        "zh": "模組五",
-        "en": "Module 5"
-       }
-      },
-      {
-       "id": "rubric",
-       "term": "Rubric",
-       "name": {
-        "zh": "評量規準表",
-        "en": "Rubric"
-       },
-       "plain": {
-        "zh": "描述不同評量面向及表現的工具。",
-        "en": "A tool describing assessment dimensions and performance."
-       },
-       "later": {
-        "zh": "模組五",
-        "en": "Module 5"
-       }
-      },
-      {
-       "id": "formative",
-       "term": "Formative Assessment",
-       "name": {
-        "zh": "形成性評量",
-        "en": "Formative assessment"
-       },
-       "plain": {
-        "zh": "運用證據改善進行中的教與學。",
-        "en": "Using evidence to improve teaching and learning in progress."
-       },
-       "later": {
-        "zh": "模組四",
-        "en": "Module 4"
-       }
-      },
-      {
-       "id": "summative",
-       "term": "Summative Assessment",
-       "name": {
-        "zh": "總結性評量",
-        "en": "Summative assessment"
-       },
-       "plain": {
-        "zh": "判斷某一學習階段的成果。",
-        "en": "Judging outcomes at the end of a learning stage."
-       },
-       "later": {
-        "zh": "模組四",
-        "en": "Module 4"
-       }
-      }
-     ]
-    },
-    {
-     "id": "m1-stage2-example",
-     "type": "text",
-     "body": {
-      "zh": "第二階段示例，表現任務：您是一名校刊記者，請訪問一位同學，了解他曾經有過的特殊經驗，撰寫一篇 100 字左右的人物介紹；訪談中要詢問對方曾經做過哪些事情，並追問時間、地點與細節。不同證據驗證不同能力：文法選擇題看辨識、句型改寫看控制結構、訪談錄音看即時溝通與追問、人物介紹看完整語境中的運用、選擇理由說明看能否解釋時態選擇。規準先想方向：時態選擇是否符合語境、句型是否正確、能否區分人生經驗與特定過去事件、能否自主完成表達。詳細設計在模組四與模組五展開。\n\n概念講解：第二階段的關鍵是「證據組合」，不是找一種最強的評量。每種證據照亮能力的一個側面，也各有盲點：選擇題快而準，但看不到自主使用；訪談看得到即時溝通，卻受緊張與夥伴影響；寫作看得到完整語境，卻看不到即時反應。好例子：上表五種證據互相補位，教師能分辨學生是認不出句型、組織不了語言，還是選錯時態意義。壞例子：只用一種證據下全部結論，例如只看選擇題就判定訪談能力，或只看一次寫作就判定整體程度。示範拆解：設計證據時先列能力側面（辨識、控制、溝通、運用、解釋），再為每個側面配一種最直接的證據，最後檢查：哪個側面沒有證據？哪份證據其實誰都證明不了？",
-      "en": "Stage two example, performance task: you are a school-magazine reporter; interview a classmate about a special experience and write a profile of about 100 words, asking what they have done and following up on time, place and detail. Different evidence verifies different abilities: multiple choice shows recognition, rewriting shows structural control, the interview recording shows live communication and follow-up, the profile shows use in full context, and explaining choices shows reasoning about tense. Success criteria in outline: tense fits the context, structure is correct, life experience is distinguished from specific past events, and expression is independent. Modules 4 and 5 develop the design.\n\nConcept: stage two is about an evidence combination, not finding one strongest assessment. Each kind of evidence lights one facet of ability and has its own blind spot: multiple choice is fast and precise but cannot show independent use; an interview shows live communication but is affected by nerves and partners; writing shows full context but not live response. Good example: the five kinds above complement each other, letting the teacher tell apart students who cannot recognise forms, cannot organise language, or choose the wrong tense meaning. Poor example: drawing every conclusion from one kind — judging interview ability from multiple choice alone, or overall level from a single piece of writing. Worked breakdown: list the facets first (recognise, control, communicate, apply, explain), match each with its most direct evidence, then check: which facet has no evidence, and which piece of evidence actually proves nothing?"
-     }
-    },
-    {
-     "id": "m1-terms-stage3",
-     "type": "glossary",
-     "title": {
-      "zh": "第四組術語：第三階段",
-      "en": "Fourth term set: stage three"
-     },
-     "note": {
-      "zh": "這一組先能辨識，模組六再深化。",
-      "en": "Recognise this set for now; module 6 deepens it."
-     },
-     "terms": [
-      {
-       "id": "learning-experience",
-       "term": "Learning Experience",
-       "name": {
-        "zh": "學習經驗",
-        "en": "Learning experience"
-       },
-       "plain": {
-        "zh": "學生實際經歷的學習過程。",
-        "en": "The learning process students actually go through."
-       },
-       "later": {
-        "zh": "模組六",
-        "en": "Module 6"
-       }
-      },
-      {
-       "id": "instruction",
-       "term": "Instruction",
-       "name": {
-        "zh": "教學",
-        "en": "Instruction"
-       },
-       "plain": {
-        "zh": "教師為促進學習所進行的引導。",
-        "en": "Guidance the teacher provides to promote learning."
-       },
-       "later": {
-        "zh": "模組六",
-        "en": "Module 6"
-       }
-      },
-      {
-       "id": "learning-activities",
-       "term": "Learning Activities",
-       "name": {
-        "zh": "學習活動",
-        "en": "Learning activities"
-       },
-       "plain": {
-        "zh": "學生參與的具體任務。",
-        "en": "Concrete tasks students take part in."
-       },
-       "later": {
-        "zh": "模組六",
-        "en": "Module 6"
-       }
-      },
-      {
-       "id": "scaffolding",
-       "term": "Scaffolding",
-       "name": {
-        "zh": "鷹架",
-        "en": "Scaffolding"
-       },
-       "plain": {
-        "zh": "協助學生逐步達成能力的暫時性支持。",
-        "en": "Temporary support helping students gradually reach the ability."
-       },
-       "later": {
-        "zh": "模組六",
-        "en": "Module 6"
-       }
-      },
-      {
-       "id": "guided-practice",
-       "term": "Guided Practice",
-       "name": {
-        "zh": "引導練習",
-        "en": "Guided practice"
-       },
-       "plain": {
-        "zh": "在教師支持下進行練習。",
-        "en": "Practice with teacher support."
-       },
-       "later": {
-        "zh": "模組六",
-        "en": "Module 6"
-       }
-      },
-      {
-       "id": "independent-practice",
-       "term": "Independent Practice",
-       "name": {
-        "zh": "獨立練習",
-        "en": "Independent practice"
-       },
-       "plain": {
-        "zh": "在較少協助下自主完成任務。",
-        "en": "Completing tasks independently with little help."
-       },
-       "later": {
-        "zh": "模組六",
-        "en": "Module 6"
-       }
-      },
-      {
-       "id": "feedback",
-       "term": "Feedback",
-       "name": {
-        "zh": "回饋",
-        "en": "Feedback"
-       },
-       "plain": {
-        "zh": "協助學生判斷現況與改善方向的資訊。",
-        "en": "Information helping students judge where they are and how to improve."
-       },
-       "later": {
-        "zh": "模組六",
-        "en": "Module 6"
-       }
-      },
-      {
-       "id": "whereto",
-       "term": "WHERETO",
-       "name": {
-        "zh": "學習歷程設計要素",
-        "en": "WHERETO"
-       },
-       "plain": {
-        "zh": "用來檢視學習經驗設計的框架，知道用途即可。",
-        "en": "A framework for reviewing learning-experience design; knowing its use is enough for now."
-       },
-       "later": {
-        "zh": "模組六",
-        "en": "Module 6"
-       }
-      }
-     ]
-    },
-    {
-     "id": "m1-stage3-example",
-     "type": "compare",
-     "title": {
-      "zh": "第三階段示例：學習經驗如何排",
-      "en": "Stage three example: sequencing learning experiences"
-     },
-     "columns": [
-      {
-       "zh": "教學活動",
-       "en": "Activity"
-      },
-      {
-       "zh": "設計目的",
-       "en": "Purpose"
-      }
-     ],
-     "rows": [
-      {
-       "label": {
-        "zh": "情境導入",
-        "en": "Opening context"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "比較兩段旅行對話",
-          "en": "Compare two travel dialogues"
-         }
+          "id": "m1-stage2-example",
+          "type": "text",
+          "body": {
+            "zh": "第二階段示例，表現任務：您是一名校刊記者，請訪問一位同學，了解他曾經有過的特殊經驗，撰寫一篇 100 字左右的人物介紹；訪談中要詢問對方曾經做過哪些事情，並追問時間、地點與細節。不同證據驗證不同能力：文法選擇題看辨識、句型改寫看控制結構、訪談錄音看即時溝通與追問、人物介紹看完整語境中的運用、選擇理由說明看能否解釋時態選擇。規準先想方向：時態選擇是否符合語境、句型是否正確、能否區分人生經驗與特定過去事件、能否自主完成表達。詳細設計在模組四與模組五展開。\n\n概念講解：第二階段的關鍵是「證據組合」，不是找一種最強的評量。每種證據照亮能力的一個側面，也各有盲點：選擇題快而準，但看不到自主使用；訪談看得到即時溝通，卻受緊張與夥伴影響；寫作看得到完整語境，卻看不到即時反應。好例子：上表五種證據互相補位，教師能分辨學生是認不出句型、組織不了語言，還是選錯時態意義。壞例子：只用一種證據下全部結論，例如只看選擇題就判定訪談能力，或只看一次寫作就判定整體程度。示範拆解：設計證據時先列能力側面（辨識、控制、溝通、運用、解釋），再為每個側面配一種最直接的證據，最後檢查：哪個側面沒有證據？哪份證據其實誰都證明不了？",
+            "en": "Stage two example, performance task: you are a school-magazine reporter; interview a classmate about a special experience and write a profile of about 100 words, asking what they have done and following up on time, place and detail. Different evidence verifies different abilities: multiple choice shows recognition, rewriting shows structural control, the interview recording shows live communication and follow-up, the profile shows use in full context, and explaining choices shows reasoning about tense. Success criteria in outline: tense fits the context, structure is correct, life experience is distinguished from specific past events, and expression is independent. Modules 4 and 5 develop the design.\n\nConcept: stage two is about an evidence combination, not finding one strongest assessment. Each kind of evidence lights one facet of ability and has its own blind spot: multiple choice is fast and precise but cannot show independent use; an interview shows live communication but is affected by nerves and partners; writing shows full context but not live response. Good example: the five kinds above complement each other, letting the teacher tell apart students who cannot recognise forms, cannot organise language, or choose the wrong tense meaning. Poor example: drawing every conclusion from one kind — judging interview ability from multiple choice alone, or overall level from a single piece of writing. Worked breakdown: list the facets first (recognise, control, communicate, apply, explain), match each with its most direct evidence, then check: which facet has no evidence, and which piece of evidence actually proves nothing?"
+          },
+          "variant": "note"
         },
         {
-         "text": {
-          "zh": "發現時態差異。",
-          "en": "Notice the tense difference."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "概念建構",
-        "en": "Building the concept"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "分析不同時間表達方式",
-          "en": "Analyse different ways of expressing time"
-         }
+          "id": "m1-terms-stage3",
+          "type": "glossary",
+          "title": {
+            "zh": "第四組術語：第三階段",
+            "en": "Fourth term set: stage three"
+          },
+          "note": {
+            "zh": "這一組先能辨識，模組六再深化。",
+            "en": "Recognise this set for now; module 6 deepens it."
+          },
+          "terms": [
+            {
+              "id": "learning-experience",
+              "term": "Learning Experience",
+              "name": {
+                "zh": "學習經驗",
+                "en": "Learning experience"
+              },
+              "plain": {
+                "zh": "學生實際經歷的學習過程。",
+                "en": "The learning process students actually go through."
+              },
+              "later": {
+                "zh": "模組六",
+                "en": "Module 6"
+              }
+            },
+            {
+              "id": "instruction",
+              "term": "Instruction",
+              "name": {
+                "zh": "教學",
+                "en": "Instruction"
+              },
+              "plain": {
+                "zh": "教師為促進學習所進行的引導。",
+                "en": "Guidance the teacher provides to promote learning."
+              },
+              "later": {
+                "zh": "模組六",
+                "en": "Module 6"
+              }
+            },
+            {
+              "id": "learning-activities",
+              "term": "Learning Activities",
+              "name": {
+                "zh": "學習活動",
+                "en": "Learning activities"
+              },
+              "plain": {
+                "zh": "學生參與的具體任務。",
+                "en": "Concrete tasks students take part in."
+              },
+              "later": {
+                "zh": "模組六",
+                "en": "Module 6"
+              }
+            },
+            {
+              "id": "scaffolding",
+              "term": "Scaffolding",
+              "name": {
+                "zh": "鷹架",
+                "en": "Scaffolding"
+              },
+              "plain": {
+                "zh": "協助學生逐步達成能力的暫時性支持。",
+                "en": "Temporary support helping students gradually reach the ability."
+              },
+              "later": {
+                "zh": "模組六",
+                "en": "Module 6"
+              }
+            },
+            {
+              "id": "guided-practice",
+              "term": "Guided Practice",
+              "name": {
+                "zh": "引導練習",
+                "en": "Guided practice"
+              },
+              "plain": {
+                "zh": "在教師支持下進行練習。",
+                "en": "Practice with teacher support."
+              },
+              "later": {
+                "zh": "模組六",
+                "en": "Module 6"
+              }
+            },
+            {
+              "id": "independent-practice",
+              "term": "Independent Practice",
+              "name": {
+                "zh": "獨立練習",
+                "en": "Independent practice"
+              },
+              "plain": {
+                "zh": "在較少協助下自主完成任務。",
+                "en": "Completing tasks independently with little help."
+              },
+              "later": {
+                "zh": "模組六",
+                "en": "Module 6"
+              }
+            },
+            {
+              "id": "feedback",
+              "term": "Feedback",
+              "name": {
+                "zh": "回饋",
+                "en": "Feedback"
+              },
+              "plain": {
+                "zh": "協助學生判斷現況與改善方向的資訊。",
+                "en": "Information helping students judge where they are and how to improve."
+              },
+              "later": {
+                "zh": "模組六",
+                "en": "Module 6"
+              }
+            },
+            {
+              "id": "whereto",
+              "term": "WHERETO",
+              "name": {
+                "zh": "學習歷程設計要素",
+                "en": "WHERETO"
+              },
+              "plain": {
+                "zh": "用來檢視學習經驗設計的框架，知道用途即可。",
+                "en": "A framework for reviewing learning-experience design; knowing its use is enough for now."
+              },
+              "later": {
+                "zh": "模組六",
+                "en": "Module 6"
+              }
+            }
+          ]
         },
         {
-         "text": {
-          "zh": "建立時態理解。",
-          "en": "Build understanding of tense."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "專家示範",
-        "en": "Expert modelling"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "教師示範訪談",
-          "en": "Teacher models an interview"
-         }
+          "id": "m1-stage3-example",
+          "type": "compare",
+          "title": {
+            "zh": "第三階段示例：學習經驗如何排",
+            "en": "Stage three example: sequencing learning experiences"
+          },
+          "columns": [
+            {
+              "zh": "教學活動",
+              "en": "Activity"
+            },
+            {
+              "zh": "設計目的",
+              "en": "Purpose"
+            }
+          ],
+          "rows": [
+            {
+              "label": {
+                "zh": "情境導入",
+                "en": "Opening context"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "比較兩段旅行對話",
+                    "en": "Compare two travel dialogues"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "發現時態差異。",
+                    "en": "Notice the tense difference."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "概念建構",
+                "en": "Building the concept"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "分析不同時間表達方式",
+                    "en": "Analyse different ways of expressing time"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "建立時態理解。",
+                    "en": "Build understanding of tense."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "專家示範",
+                "en": "Expert modelling"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "教師示範訪談",
+                    "en": "Teacher models an interview"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "展示完整表現。",
+                    "en": "Show the complete performance."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "引導練習",
+                "en": "Guided practice"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "使用提示卡互相訪問",
+                    "en": "Interview each other with prompt cards"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "降低初期難度。",
+                    "en": "Lower the initial difficulty."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "撤除鷹架",
+                "en": "Removing scaffolds"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "移除部分句型提示",
+                    "en": "Remove some sentence prompts"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "促進自主表達。",
+                    "en": "Promote independent expression."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "獨立實作",
+                "en": "Independent work"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "完成正式訪談與人物介紹",
+                    "en": "Complete the real interview and profile"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "展現整合能力。",
+                    "en": "Show integrated ability."
+                  }
+                }
+              ]
+            },
+            {
+              "label": {
+                "zh": "遷移挑戰",
+                "en": "Transfer challenge"
+              },
+              "cells": [
+                {
+                  "text": {
+                    "zh": "以新主題完成個人經驗分享",
+                    "en": "Share personal experience on a new topic"
+                  }
+                },
+                {
+                  "text": {
+                    "zh": "檢驗跨情境應用。",
+                    "en": "Check application across contexts."
+                  }
+                }
+              ]
+            }
+          ]
         },
         {
-         "text": {
-          "zh": "展示完整表現。",
-          "en": "Show the complete performance."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "引導練習",
-        "en": "Guided practice"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "使用提示卡互相訪問",
-          "en": "Interview each other with prompt cards"
-         }
+          "id": "m1-stage-cards",
+          "type": "sort",
+          "prompt": {
+            "zh": "這是第幾階段？把十二張卡片分到第一、第二或第三階段。",
+            "en": "Which stage is it? Sort the twelve cards into stage one, two or three."
+          },
+          "categories": [
+            {
+              "id": "stage1",
+              "label": {
+                "zh": "第一階段：預期成果",
+                "en": "Stage 1: desired results"
+              }
+            },
+            {
+              "id": "stage2",
+              "label": {
+                "zh": "第二階段：學習證據",
+                "en": "Stage 2: evidence"
+              }
+            },
+            {
+              "id": "stage3",
+              "label": {
+                "zh": "第三階段：學習經驗",
+                "en": "Stage 3: learning experiences"
+              }
+            }
+          ],
+          "items": [
+            {
+              "id": "c1",
+              "label": {
+                "zh": "學生能獨立分析新聞報導的可信度",
+                "en": "Students can independently analyse news credibility"
+              },
+              "answer": "stage1",
+              "feedback": {
+                "zh": "學生最後能做到的事，是第一階段。",
+                "en": "What students will finally do is stage one."
+              }
+            },
+            {
+              "id": "c2",
+              "label": {
+                "zh": "設計一份新聞分析評量規準",
+                "en": "Design a news-analysis rubric"
+              },
+              "answer": "stage2",
+              "feedback": {
+                "zh": "判斷表現的工具，是第二階段。",
+                "en": "A tool for judging performance is stage two."
+              }
+            },
+            {
+              "id": "c3",
+              "label": {
+                "zh": "教師示範如何查核消息來源",
+                "en": "The teacher models checking sources"
+              },
+              "answer": "stage3",
+              "feedback": {
+                "zh": "幫助學生學會的安排，是第三階段。",
+                "en": "Arrangements that help students learn are stage three."
+              }
+            },
+            {
+              "id": "c4",
+              "label": {
+                "zh": "學生應理解資訊來源會影響可信度",
+                "en": "Students should understand that sources affect credibility"
+              },
+              "answer": "stage1",
+              "feedback": {
+                "zh": "希望保留的理解，是第一階段。",
+                "en": "Understanding to keep is stage one."
+              }
+            },
+            {
+              "id": "c5",
+              "label": {
+                "zh": "製作兩篇新聞的比較報告作為期末評量",
+                "en": "Produce a comparison report on two news stories as the final assessment"
+              },
+              "answer": "stage2",
+              "feedback": {
+                "zh": "展現能力的任務，是第二階段。",
+                "en": "A task that shows ability is stage two."
+              }
+            },
+            {
+              "id": "c6",
+              "label": {
+                "zh": "安排小組練習辨識偏誤",
+                "en": "Arrange group practice in spotting bias"
+              },
+              "answer": "stage3",
+              "feedback": {
+                "zh": "練習安排，是第三階段。",
+                "en": "Practice arrangements are stage three."
+              }
+            },
+            {
+              "id": "c7",
+              "label": {
+                "zh": "如何判斷一則消息是否值得相信？",
+                "en": "How do we judge whether a story is worth believing?"
+              },
+              "answer": "stage1",
+              "feedback": {
+                "zh": "引導探究的核心問題，是第一階段。",
+                "en": "An essential question guiding inquiry is stage one."
+              }
+            },
+            {
+              "id": "c8",
+              "label": {
+                "zh": "使用課堂觀察紀錄作為學習證據",
+                "en": "Use classroom observation records as learning evidence"
+              },
+              "answer": "stage2",
+              "feedback": {
+                "zh": "蒐集證據，是第二階段。",
+                "en": "Gathering evidence is stage two."
+              }
+            },
+            {
+              "id": "c9",
+              "label": {
+                "zh": "提供新聞分析工作表作為練習鷹架",
+                "en": "Provide a news-analysis worksheet as a practice scaffold"
+              },
+              "answer": "stage3",
+              "feedback": {
+                "zh": "暫時性支持，是第三階段。",
+                "en": "Temporary support is stage three."
+              }
+            },
+            {
+              "id": "c10",
+              "label": {
+                "zh": "學生需要認識事實與意見的差異",
+                "en": "Students need to know the difference between fact and opinion"
+              },
+              "answer": "stage1",
+              "feedback": {
+                "zh": "需要知道的知識，是第一階段。",
+                "en": "Knowledge students need is stage one."
+              }
+            },
+            {
+              "id": "c11",
+              "label": {
+                "zh": "設計概念理解小考",
+                "en": "Design a concept-understanding quiz"
+              },
+              "answer": "stage2",
+              "feedback": {
+                "zh": "檢查理解的評量，是第二階段。",
+                "en": "An assessment checking understanding is stage two."
+              }
+            },
+            {
+              "id": "c12",
+              "label": {
+                "zh": "安排同儕回饋練習",
+                "en": "Arrange peer-feedback practice"
+              },
+              "answer": "stage3",
+              "feedback": {
+                "zh": "回饋練習的安排，是第三階段。",
+                "en": "Arranging feedback practice is stage three."
+              }
+            }
+          ]
         },
         {
-         "text": {
-          "zh": "降低初期難度。",
-          "en": "Lower the initial difficulty."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "撤除鷹架",
-        "en": "Removing scaffolds"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "移除部分句型提示",
-          "en": "Remove some sentence prompts"
-         }
+          "id": "m1-stage-note",
+          "type": "text",
+          "body": {
+            "zh": "補充一句：相同活動可能同時具有評量與學習功能，分類時根據設計目的判斷。同儕回饋可以是學習經驗，也可以蒐集證據；看您設計它來做什麼。\n\n概念講解：分類看的是設計目的，不是活動外觀。同一個同儕回饋，您設計它來讓學生練習判斷，就是學習經驗；您蒐集回饋單來判斷學生程度，就是證據；兩者可以同時成立，但要在教案裡寫明各用在哪裡。好例子：教案註明「同儕回饋：第三階段練判斷，回收的回饋單同時作第二階段的輔助證據」，之後分析時不會混。壞例子：因為活動表裡有回饋，就宣稱評量與教學都完成了，卻說不出回饋證明了什麼。示範拆解：遇到分類猶豫的活動，問一句：我設計它，是為了讓學生學，還是為了讓我知道學生學得如何？答案就是它的階段；兩個答案都是，就兩個都寫。",
+            "en": "One more note: the same activity can serve both assessment and learning; classify by design purpose. Peer feedback can be a learning experience or a way to gather evidence, depending on what you designed it for.\n\nConcept: classification follows design purpose, not an activity's appearance. The same peer feedback is a learning experience if you designed it so students practise judging, and evidence if you collect the sheets to judge student level; both can hold at once, but the plan should state where each use sits. Good example: the plan notes “peer feedback: stage three for practising judgement; collected sheets double as supporting stage-two evidence”, so later analysis stays clean. Poor example: claiming assessment and teaching are both covered because feedback appears in the activity list, without being able to say what the feedback proves. Worked breakdown: for any activity you hesitate over, ask: did I design this so students learn, or so I learn how they are doing? The answer is its stage; if both, write both."
+          },
+          "variant": "note"
         },
         {
-         "text": {
-          "zh": "促進自主表達。",
-          "en": "Promote independent expression."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "獨立實作",
-        "en": "Independent work"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "完成正式訪談與人物介紹",
-          "en": "Complete the real interview and profile"
-         }
+          "id": "m1-interview-case",
+          "type": "text",
+          "body": {
+            "zh": "案例：教師希望學生能訪談同學的旅行經驗，現有證據只有時態選擇題。選擇題能證明學生辨識句型，卻不能單獨支持「能自主訪談」的推論。請在下一題判斷，再寫一項無提示的表現任務與支持它的練習。\n\n概念講解：證據與推論之間要「對得上」：證據讓學生做了什麼，推論就只能說到那裡。選擇題讓學生在選項中辨識，推論最多到「認得出正確句型」；訪談還要求自己想問題、聽懂回答、即時追問，這些選擇題一項都沒測到。好例子：教師把結論寫成兩句——選擇題證明辨識沒問題，訪談能力尚無證據——下一步自然是補一份無提示表現。壞例子：選擇題答得好，就在報告寫「學生已能自主訪談」，推論跑在證據前面。示範拆解：拆任何一份證據都問三件事：學生實際做了什麼動作、有什麼支持在場、我要下的結論需要哪些動作；結論需要的動作比證據多的部分，就是證據缺口。",
+            "en": "Case: the teacher wants students to interview a classmate about travel experiences, but the only evidence is tense multiple-choice items. Those items show students can recognise forms; alone they cannot support the claim that students can interview independently. Judge this in the next question, then write one unprompted performance task and practice that supports it.\n\nConcept: evidence and claim must match: a claim can only go as far as what the evidence asked students to do. Multiple choice asks students to recognise among options, so the claim reaches at most “can recognise correct forms”; interviewing also requires inventing questions, understanding answers, and following up live — none of which the items measured. Good example: the teacher writes two sentences — the items prove recognition is fine; interview ability has no evidence yet — and the next step, adding an unprompted performance, follows naturally. Poor example: strong item scores reported as “students can interview independently”, the claim running ahead of the evidence. Worked breakdown: for any evidence ask three things: what action did students actually perform, what support was present, and what actions does my intended claim require; the part of the claim exceeding the evidence is the evidence gap."
+          },
+          "variant": "scene"
         },
         {
-         "text": {
-          "zh": "展現整合能力。",
-          "en": "Show integrated ability."
-         }
-        }
-       ]
-      },
-      {
-       "label": {
-        "zh": "遷移挑戰",
-        "en": "Transfer challenge"
-       },
-       "cells": [
-        {
-         "text": {
-          "zh": "以新主題完成個人經驗分享",
-          "en": "Share personal experience on a new topic"
-         }
+          "id": "m1-interview-judge",
+          "type": "choice",
+          "prompt": {
+            "zh": "時態選擇題答對，能證明什麼？",
+            "en": "What does answering tense multiple-choice items correctly prove?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "能自主訪談同學",
+                "en": "Students can interview a classmate independently"
+              },
+              "feedback": {
+                "zh": "訪談還需要提問、追問與即時組織語言，選擇題沒有測到。",
+                "en": "Interviewing also needs questioning, follow-ups and organising language live, which the items do not measure."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "能辨識正確句型",
+                "en": "Students can recognise correct forms"
+              },
+              "feedback": {
+                "zh": "正是選擇題能支持的推論。",
+                "en": "That is exactly the claim these items can support."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "已經理解時態意義",
+                "en": "Students already understand tense meaning"
+              },
+              "feedback": {
+                "zh": "辨識句型不等於理解選擇時態的意義。",
+                "en": "Recognising a form is not the same as understanding what the tense choice means."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "不需要再練習",
+                "en": "No further practice is needed"
+              },
+              "feedback": {
+                "zh": "還沒有任何獨立應用的證據。",
+                "en": "There is no evidence of independent use yet."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "證據能支持的推論範圍",
+            "en": "The scope of claim evidence can support"
+          },
+          "hint": {
+            "zh": "想想這份證據實際讓學生做了什麼。",
+            "en": "Think about what the evidence actually asked students to do."
+          },
+          "explanation": {
+            "zh": "辨識句型無法單獨支持自主訪談的推論，需要補一項無提示的表現任務。",
+            "en": "Recognising forms cannot alone support a claim of independent interviewing; an unprompted performance task is needed."
+          }
         },
         {
-         "text": {
-          "zh": "檢驗跨情境應用。",
-          "en": "Check application across contexts."
-         }
+          "id": "s14-judge",
+          "type": "reflection",
+          "prompt": {
+            "zh": "幫別人修半成品：目標「分析史料」，活動影片與討論，評量年份選擇題。指出跳過哪一階段，先補什麼。",
+            "en": "Help repair someone else's draft: a plan's goal says “students can analyse historical sources”, activities are a video and discussion, and assessment is multiple choice on years. Name the skipped stage and suggest what to add first."
+          },
+          "hint": {
+            "zh": "先寫您自己的判斷，寫完才會打開參考解析。兩三句即可。",
+            "en": "Write your own judgement first; the reference analysis opens only after you write. Two or three sentences are enough."
+          }
+        },
+        {
+          "id": "s14-answer",
+          "type": "text",
+          "body": {
+            "zh": "參考解析：跳過證據階段——評量遷就方便變成年份記憶題，活動無從校準。先補證據：用兩則未見過的史料寫出作者立場與判斷依據，活動再回頭安排。改過頭是把目標改成「記住重要年份」——終點遷就工具，方向反了。",
+            "en": "Reference analysis: stage two, evidence, was skipped — without asking what performance proves source analysis, assessment settles for year-recall items and activities cannot be calibrated. Add evidence first: write the author's stance and judgement basis from two unseen sources, then arrange activities. The over-corrected fix changes the goal to remembering years to fit the test — the end point serving the tool, which reverses the direction."
+          },
+          "variant": "note"
+        },
+        {
+          "id": "m1-interview-task",
+          "type": "reflection",
+          "prompt": {
+            "zh": "寫一項無提示的表現任務（例如訪談同學的旅行經驗並寫成介紹），再寫一項支持它的練習，並說明練習如何逐步撤除提示。換成國文或公民議題時，您的判斷原則哪裡不變？",
+            "en": "Write one unprompted performance task (for example, interview a classmate about travel and write an introduction), one practice activity that supports it, and how prompts are gradually removed. If this were a Chinese-literature or civics topic, which judgement principle stays the same?"
+          },
+          "hint": {
+            "zh": "任務要讓學生在沒有句型提示下自己組織語言；練習可以先給提示卡，再拿掉。",
+            "en": "The task should make students organise language without sentence prompts; practice may start with prompt cards and then remove them."
+          }
+        },
+        {
+          "id": "m1-concept-5",
+          "type": "choice",
+          "prompt": {
+            "zh": "第二階段要回答的問題是？",
+            "en": "Stage 2 answers which question?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "學生應該學會什麼",
+                "en": "What students should learn"
+              },
+              "feedback": {
+                "zh": "那是第一階段。",
+                "en": "That is Stage 1."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "如何知道學生已經學會",
+                "en": "How we know students have learned"
+              },
+              "feedback": {
+                "zh": "正是第二階段。",
+                "en": "That is Stage 2."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "用哪本課本",
+                "en": "Which textbook to use"
+              },
+              "feedback": {
+                "zh": "教材是資源，不是證據問題。",
+                "en": "Materials are resources, not the evidence question."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "活動要多有趣",
+                "en": "How fun activities should be"
+              },
+              "feedback": {
+                "zh": "趣味不等於證據。",
+                "en": "Fun is not evidence."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "概念檢核第5題",
+            "en": "Concept check 5"
+          },
+          "hint": {
+            "zh": "回到本節的案例，想想哪個選項能被證據支持。",
+            "en": "Return to this section case and ask which option the evidence supports."
+          },
+          "explanation": {
+            "zh": "第二階段問如何知道學生已經學會，也就是先決定能接受的學習證據。",
+            "en": "Stage 2 asks how we will know students have learned — deciding acceptable evidence first."
+          }
+        },
+        {
+          "id": "m1-concept-6",
+          "type": "choice",
+          "prompt": {
+            "zh": "遷移指的是什麼？",
+            "en": "Transfer means what?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "換教室上課",
+                "en": "Moving to another classroom"
+              },
+              "feedback": {
+                "zh": "那是地點改變。",
+                "en": "That is a change of place."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "在新情境自主運用所學",
+                "en": "Using learning independently in a new situation"
+              },
+              "feedback": {
+                "zh": "正是遷移。",
+                "en": "That is transfer."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "把例句換人名",
+                "en": "Swapping names in an example sentence"
+              },
+              "feedback": {
+                "zh": "那只是表面替換。",
+                "en": "That is surface substitution."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "背熟定義",
+                "en": "Memorising a definition"
+              },
+              "feedback": {
+                "zh": "背誦不等於運用。",
+                "en": "Recall is not use."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "概念檢核第6題",
+            "en": "Concept check 6"
+          },
+          "hint": {
+            "zh": "回到本節的案例，想想哪個選項能被證據支持。",
+            "en": "Return to this section case and ask which option the evidence supports."
+          },
+          "explanation": {
+            "zh": "遷移是在新情境自主運用所學，不只是把學過的內容再做一次。",
+            "en": "Transfer is using what was learned independently in a new situation, not just repeating it."
+          }
+        },
+        {
+          "id": "m1-concept-7",
+          "type": "choice",
+          "prompt": {
+            "zh": "教學對齊指的是什麼？",
+            "en": "Alignment means what?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": {
+                "zh": "所有活動時間一樣長",
+                "en": "All activities last equally long"
+              },
+              "feedback": {
+                "zh": "時間相同不等於對齊。",
+                "en": "Equal time is not alignment."
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "zh": "目標、評量與活動互相支持",
+                "en": "Goals, assessment and activities support each other"
+              },
+              "feedback": {
+                "zh": "正是對齊。",
+                "en": "That is alignment."
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "zh": "全班進度一致",
+                "en": "The whole class moves at one pace"
+              },
+              "feedback": {
+                "zh": "進度一致不等於對齊。",
+                "en": "One pace is not alignment."
+              }
+            },
+            {
+              "id": "d",
+              "label": {
+                "zh": "教案格式整齊",
+                "en": "A tidy lesson-plan format"
+              },
+              "feedback": {
+                "zh": "格式整齊不等於內容對齊。",
+                "en": "Tidy format is not content alignment."
+              }
+            }
+          ],
+          "answer": "b",
+          "concept": {
+            "zh": "概念檢核第7題",
+            "en": "Concept check 7"
+          },
+          "hint": {
+            "zh": "回到本節的案例，想想哪個選項能被證據支持。",
+            "en": "Return to this section case and ask which option the evidence supports."
+          },
+          "explanation": {
+            "zh": "教學對齊是目標、評量與活動互相支持，三者指向同一個學習成果。",
+            "en": "Alignment means goals, assessment and activities support each other, all pointing at the same outcome."
+          }
         }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "m1-stage-cards",
-     "type": "sort",
-     "prompt": {
-      "zh": "這是第幾階段？把十二張卡片分到第一、第二或第三階段。",
-      "en": "Which stage is it? Sort the twelve cards into stage one, two or three."
-     },
-     "categories": [
-      {
-       "id": "stage1",
-       "label": {
-        "zh": "第一階段：預期成果",
-        "en": "Stage 1: desired results"
-       }
-      },
-      {
-       "id": "stage2",
-       "label": {
-        "zh": "第二階段：學習證據",
-        "en": "Stage 2: evidence"
-       }
-      },
-      {
-       "id": "stage3",
-       "label": {
-        "zh": "第三階段：學習經驗",
-        "en": "Stage 3: learning experiences"
-       }
-      }
-     ],
-     "items": [
-      {
-       "id": "c1",
-       "label": {
-        "zh": "學生能獨立分析新聞報導的可信度",
-        "en": "Students can independently analyse news credibility"
-       },
-       "answer": "stage1",
-       "feedback": {
-        "zh": "學生最後能做到的事，是第一階段。",
-        "en": "What students will finally do is stage one."
-       }
-      },
-      {
-       "id": "c2",
-       "label": {
-        "zh": "設計一份新聞分析評量規準",
-        "en": "Design a news-analysis rubric"
-       },
-       "answer": "stage2",
-       "feedback": {
-        "zh": "判斷表現的工具，是第二階段。",
-        "en": "A tool for judging performance is stage two."
-       }
-      },
-      {
-       "id": "c3",
-       "label": {
-        "zh": "教師示範如何查核消息來源",
-        "en": "The teacher models checking sources"
-       },
-       "answer": "stage3",
-       "feedback": {
-        "zh": "幫助學生學會的安排，是第三階段。",
-        "en": "Arrangements that help students learn are stage three."
-       }
-      },
-      {
-       "id": "c4",
-       "label": {
-        "zh": "學生應理解資訊來源會影響可信度",
-        "en": "Students should understand that sources affect credibility"
-       },
-       "answer": "stage1",
-       "feedback": {
-        "zh": "希望保留的理解，是第一階段。",
-        "en": "Understanding to keep is stage one."
-       }
-      },
-      {
-       "id": "c5",
-       "label": {
-        "zh": "製作兩篇新聞的比較報告作為期末評量",
-        "en": "Produce a comparison report on two news stories as the final assessment"
-       },
-       "answer": "stage2",
-       "feedback": {
-        "zh": "展現能力的任務，是第二階段。",
-        "en": "A task that shows ability is stage two."
-       }
-      },
-      {
-       "id": "c6",
-       "label": {
-        "zh": "安排小組練習辨識偏誤",
-        "en": "Arrange group practice in spotting bias"
-       },
-       "answer": "stage3",
-       "feedback": {
-        "zh": "練習安排，是第三階段。",
-        "en": "Practice arrangements are stage three."
-       }
-      },
-      {
-       "id": "c7",
-       "label": {
-        "zh": "如何判斷一則消息是否值得相信？",
-        "en": "How do we judge whether a story is worth believing?"
-       },
-       "answer": "stage1",
-       "feedback": {
-        "zh": "引導探究的核心問題，是第一階段。",
-        "en": "An essential question guiding inquiry is stage one."
-       }
-      },
-      {
-       "id": "c8",
-       "label": {
-        "zh": "使用課堂觀察紀錄作為學習證據",
-        "en": "Use classroom observation records as learning evidence"
-       },
-       "answer": "stage2",
-       "feedback": {
-        "zh": "蒐集證據，是第二階段。",
-        "en": "Gathering evidence is stage two."
-       }
-      },
-      {
-       "id": "c9",
-       "label": {
-        "zh": "提供新聞分析工作表作為練習鷹架",
-        "en": "Provide a news-analysis worksheet as a practice scaffold"
-       },
-       "answer": "stage3",
-       "feedback": {
-        "zh": "暫時性支持，是第三階段。",
-        "en": "Temporary support is stage three."
-       }
-      },
-      {
-       "id": "c10",
-       "label": {
-        "zh": "學生需要認識事實與意見的差異",
-        "en": "Students need to know the difference between fact and opinion"
-       },
-       "answer": "stage1",
-       "feedback": {
-        "zh": "需要知道的知識，是第一階段。",
-        "en": "Knowledge students need is stage one."
-       }
-      },
-      {
-       "id": "c11",
-       "label": {
-        "zh": "設計概念理解小考",
-        "en": "Design a concept-understanding quiz"
-       },
-       "answer": "stage2",
-       "feedback": {
-        "zh": "檢查理解的評量，是第二階段。",
-        "en": "An assessment checking understanding is stage two."
-       }
-      },
-      {
-       "id": "c12",
-       "label": {
-        "zh": "安排同儕回饋練習",
-        "en": "Arrange peer-feedback practice"
-       },
-       "answer": "stage3",
-       "feedback": {
-        "zh": "回饋練習的安排，是第三階段。",
-        "en": "Arranging feedback practice is stage three."
-       }
-      }
-     ]
-    },
-    {
-     "id": "m1-stage-note",
-     "type": "text",
-     "body": {
-      "zh": "補充一句：相同活動可能同時具有評量與學習功能，分類時根據設計目的判斷。同儕回饋可以是學習經驗，也可以蒐集證據；看您設計它來做什麼。\n\n概念講解：分類看的是設計目的，不是活動外觀。同一個同儕回饋，您設計它來讓學生練習判斷，就是學習經驗；您蒐集回饋單來判斷學生程度，就是證據；兩者可以同時成立，但要在教案裡寫明各用在哪裡。好例子：教案註明「同儕回饋：第三階段練判斷，回收的回饋單同時作第二階段的輔助證據」，之後分析時不會混。壞例子：因為活動表裡有回饋，就宣稱評量與教學都完成了，卻說不出回饋證明了什麼。示範拆解：遇到分類猶豫的活動，問一句：我設計它，是為了讓學生學，還是為了讓我知道學生學得如何？答案就是它的階段；兩個答案都是，就兩個都寫。",
-      "en": "One more note: the same activity can serve both assessment and learning; classify by design purpose. Peer feedback can be a learning experience or a way to gather evidence, depending on what you designed it for.\n\nConcept: classification follows design purpose, not an activity's appearance. The same peer feedback is a learning experience if you designed it so students practise judging, and evidence if you collect the sheets to judge student level; both can hold at once, but the plan should state where each use sits. Good example: the plan notes “peer feedback: stage three for practising judgement; collected sheets double as supporting stage-two evidence”, so later analysis stays clean. Poor example: claiming assessment and teaching are both covered because feedback appears in the activity list, without being able to say what the feedback proves. Worked breakdown: for any activity you hesitate over, ask: did I design this so students learn, or so I learn how they are doing? The answer is its stage; if both, write both."
-     }
-    },
-    {
-     "id": "m1-interview-case",
-     "type": "text",
-     "body": {
-      "zh": "案例：教師希望學生能訪談同學的旅行經驗，現有證據只有時態選擇題。選擇題能證明學生辨識句型，卻不能單獨支持「能自主訪談」的推論。請在下一題判斷，再寫一項無提示的表現任務與支持它的練習。\n\n概念講解：證據與推論之間要「對得上」：證據讓學生做了什麼，推論就只能說到那裡。選擇題讓學生在選項中辨識，推論最多到「認得出正確句型」；訪談還要求自己想問題、聽懂回答、即時追問，這些選擇題一項都沒測到。好例子：教師把結論寫成兩句——選擇題證明辨識沒問題，訪談能力尚無證據——下一步自然是補一份無提示表現。壞例子：選擇題答得好，就在報告寫「學生已能自主訪談」，推論跑在證據前面。示範拆解：拆任何一份證據都問三件事：學生實際做了什麼動作、有什麼支持在場、我要下的結論需要哪些動作；結論需要的動作比證據多的部分，就是證據缺口。",
-      "en": "Case: the teacher wants students to interview a classmate about travel experiences, but the only evidence is tense multiple-choice items. Those items show students can recognise forms; alone they cannot support the claim that students can interview independently. Judge this in the next question, then write one unprompted performance task and practice that supports it.\n\nConcept: evidence and claim must match: a claim can only go as far as what the evidence asked students to do. Multiple choice asks students to recognise among options, so the claim reaches at most “can recognise correct forms”; interviewing also requires inventing questions, understanding answers, and following up live — none of which the items measured. Good example: the teacher writes two sentences — the items prove recognition is fine; interview ability has no evidence yet — and the next step, adding an unprompted performance, follows naturally. Poor example: strong item scores reported as “students can interview independently”, the claim running ahead of the evidence. Worked breakdown: for any evidence ask three things: what action did students actually perform, what support was present, and what actions does my intended claim require; the part of the claim exceeding the evidence is the evidence gap."
-     }
-    },
-    {
-     "id": "m1-interview-judge",
-     "type": "choice",
-     "prompt": {
-      "zh": "時態選擇題答對，能證明什麼？",
-      "en": "What does answering tense multiple-choice items correctly prove?"
-     },
-     "options": [
-      {
-       "id": "a",
-       "label": {
-        "zh": "能自主訪談同學",
-        "en": "Students can interview a classmate independently"
-       },
-       "feedback": {
-        "zh": "訪談還需要提問、追問與即時組織語言，選擇題沒有測到。",
-        "en": "Interviewing also needs questioning, follow-ups and organising language live, which the items do not measure."
-       }
-      },
-      {
-       "id": "b",
-       "label": {
-        "zh": "能辨識正確句型",
-        "en": "Students can recognise correct forms"
-       },
-       "feedback": {
-        "zh": "正是選擇題能支持的推論。",
-        "en": "That is exactly the claim these items can support."
-       }
-      },
-      {
-       "id": "c",
-       "label": {
-        "zh": "已經理解時態意義",
-        "en": "Students already understand tense meaning"
-       },
-       "feedback": {
-        "zh": "辨識句型不等於理解選擇時態的意義。",
-        "en": "Recognising a form is not the same as understanding what the tense choice means."
-       }
-      },
-      {
-       "id": "d",
-       "label": {
-        "zh": "不需要再練習",
-        "en": "No further practice is needed"
-       },
-       "feedback": {
-        "zh": "還沒有任何獨立應用的證據。",
-        "en": "There is no evidence of independent use yet."
-       }
-      }
-     ],
-     "answer": "b",
-     "concept": {
-      "zh": "證據能支持的推論範圍",
-      "en": "The scope of claim evidence can support"
-     },
-     "hint": {
-      "zh": "想想這份證據實際讓學生做了什麼。",
-      "en": "Think about what the evidence actually asked students to do."
-     },
-     "explanation": {
-      "zh": "辨識句型無法單獨支持自主訪談的推論，需要補一項無提示的表現任務。",
-      "en": "Recognising forms cannot alone support a claim of independent interviewing; an unprompted performance task is needed."
-     }
-    },
-    {
-     "id": "s14-judge",
-     "type": "reflection",
-     "prompt": {
-      "zh": "幫別人修半成品：目標「分析史料」，活動影片與討論，評量年份選擇題。指出跳過哪一階段，先補什麼。",
-      "en": "Help repair someone else's draft: a plan's goal says “students can analyse historical sources”, activities are a video and discussion, and assessment is multiple choice on years. Name the skipped stage and suggest what to add first."
-     },
-     "hint": {
-      "zh": "先寫您自己的判斷，寫完才會打開參考解析。兩三句即可。",
-      "en": "Write your own judgement first; the reference analysis opens only after you write. Two or three sentences are enough."
-     }
-    },
-    {
-     "id": "s14-answer",
-     "type": "text",
-     "body": {
-      "zh": "參考解析：跳過證據階段——評量遷就方便變成年份記憶題，活動無從校準。先補證據：用兩則未見過的史料寫出作者立場與判斷依據，活動再回頭安排。改過頭是把目標改成「記住重要年份」——終點遷就工具，方向反了。",
-      "en": "Reference analysis: stage two, evidence, was skipped — without asking what performance proves source analysis, assessment settles for year-recall items and activities cannot be calibrated. Add evidence first: write the author's stance and judgement basis from two unseen sources, then arrange activities. The over-corrected fix changes the goal to remembering years to fit the test — the end point serving the tool, which reverses the direction."
-     }
-    },
-    {
-     "id": "m1-interview-task",
-     "type": "reflection",
-     "prompt": {
-      "zh": "寫一項無提示的表現任務（例如訪談同學的旅行經驗並寫成介紹），再寫一項支持它的練習，並說明練習如何逐步撤除提示。換成國文或公民議題時，您的判斷原則哪裡不變？",
-      "en": "Write one unprompted performance task (for example, interview a classmate about travel and write an introduction), one practice activity that supports it, and how prompts are gradually removed. If this were a Chinese-literature or civics topic, which judgement principle stays the same?"
-     },
-     "hint": {
-      "zh": "任務要讓學生在沒有句型提示下自己組織語言；練習可以先給提示卡，再拿掉。",
-      "en": "The task should make students organise language without sentence prompts; practice may start with prompt cards and then remove them."
-     }
-    },
-    {
-     "id": "m1-concept-5",
-     "type": "choice",
-     "prompt": {
-      "zh": "第二階段要回答的問題是？",
-      "en": "Stage 2 answers which question?"
-     },
-     "options": [
-      {
-       "id": "a",
-       "label": {
-        "zh": "學生應該學會什麼",
-        "en": "What students should learn"
-       },
-       "feedback": {
-        "zh": "那是第一階段。",
-        "en": "That is Stage 1."
-       }
-      },
-      {
-       "id": "b",
-       "label": {
-        "zh": "如何知道學生已經學會",
-        "en": "How we know students have learned"
-       },
-       "feedback": {
-        "zh": "正是第二階段。",
-        "en": "That is Stage 2."
-       }
-      },
-      {
-       "id": "c",
-       "label": {
-        "zh": "用哪本課本",
-        "en": "Which textbook to use"
-       },
-       "feedback": {
-        "zh": "教材是資源，不是證據問題。",
-        "en": "Materials are resources, not the evidence question."
-       }
-      },
-      {
-       "id": "d",
-       "label": {
-        "zh": "活動要多有趣",
-        "en": "How fun activities should be"
-       },
-       "feedback": {
-        "zh": "趣味不等於證據。",
-        "en": "Fun is not evidence."
-       }
-      }
-     ],
-     "answer": "b",
-     "concept": {
-      "zh": "概念檢核第5題",
-      "en": "Concept check 5"
-     },
-     "hint": {
-      "zh": "回到本節的案例，想想哪個選項能被證據支持。",
-      "en": "Return to this section case and ask which option the evidence supports."
-     },
-     "explanation": {
-      "zh": "第二階段問如何知道學生已經學會，也就是先決定能接受的學習證據。",
-      "en": "Stage 2 asks how we will know students have learned — deciding acceptable evidence first."
-     }
-    },
-    {
-     "id": "m1-concept-6",
-     "type": "choice",
-     "prompt": {
-      "zh": "遷移指的是什麼？",
-      "en": "Transfer means what?"
-     },
-     "options": [
-      {
-       "id": "a",
-       "label": {
-        "zh": "換教室上課",
-        "en": "Moving to another classroom"
-       },
-       "feedback": {
-        "zh": "那是地點改變。",
-        "en": "That is a change of place."
-       }
-      },
-      {
-       "id": "b",
-       "label": {
-        "zh": "在新情境自主運用所學",
-        "en": "Using learning independently in a new situation"
-       },
-       "feedback": {
-        "zh": "正是遷移。",
-        "en": "That is transfer."
-       }
-      },
-      {
-       "id": "c",
-       "label": {
-        "zh": "把例句換人名",
-        "en": "Swapping names in an example sentence"
-       },
-       "feedback": {
-        "zh": "那只是表面替換。",
-        "en": "That is surface substitution."
-       }
-      },
-      {
-       "id": "d",
-       "label": {
-        "zh": "背熟定義",
-        "en": "Memorising a definition"
-       },
-       "feedback": {
-        "zh": "背誦不等於運用。",
-        "en": "Recall is not use."
-       }
-      }
-     ],
-     "answer": "b",
-     "concept": {
-      "zh": "概念檢核第6題",
-      "en": "Concept check 6"
-     },
-     "hint": {
-      "zh": "回到本節的案例，想想哪個選項能被證據支持。",
-      "en": "Return to this section case and ask which option the evidence supports."
-     },
-     "explanation": {
-      "zh": "遷移是在新情境自主運用所學，不只是把學過的內容再做一次。",
-      "en": "Transfer is using what was learned independently in a new situation, not just repeating it."
-     }
-    },
-    {
-     "id": "m1-concept-7",
-     "type": "choice",
-     "prompt": {
-      "zh": "教學對齊指的是什麼？",
-      "en": "Alignment means what?"
-     },
-     "options": [
-      {
-       "id": "a",
-       "label": {
-        "zh": "所有活動時間一樣長",
-        "en": "All activities last equally long"
-       },
-       "feedback": {
-        "zh": "時間相同不等於對齊。",
-        "en": "Equal time is not alignment."
-       }
-      },
-      {
-       "id": "b",
-       "label": {
-        "zh": "目標、評量與活動互相支持",
-        "en": "Goals, assessment and activities support each other"
-       },
-       "feedback": {
-        "zh": "正是對齊。",
-        "en": "That is alignment."
-       }
-      },
-      {
-       "id": "c",
-       "label": {
-        "zh": "全班進度一致",
-        "en": "The whole class moves at one pace"
-       },
-       "feedback": {
-        "zh": "進度一致不等於對齊。",
-        "en": "One pace is not alignment."
-       }
-      },
-      {
-       "id": "d",
-       "label": {
-        "zh": "教案格式整齊",
-        "en": "A tidy lesson-plan format"
-       },
-       "feedback": {
-        "zh": "格式整齊不等於內容對齊。",
-        "en": "Tidy format is not content alignment."
-       }
-      }
-     ],
-     "answer": "b",
-     "concept": {
-      "zh": "概念檢核第7題",
-      "en": "Concept check 7"
-     },
-     "hint": {
-      "zh": "回到本節的案例，想想哪個選項能被證據支持。",
-      "en": "Return to this section case and ask which option the evidence supports."
-     },
-     "explanation": {
-      "zh": "教學對齊是目標、評量與活動互相支持，三者指向同一個學習成果。",
-      "en": "Alignment means goals, assessment and activities support each other, all pointing at the same outcome."
-     }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
