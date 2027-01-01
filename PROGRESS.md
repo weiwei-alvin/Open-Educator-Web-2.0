@@ -1,5 +1,13 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-01（球球：judge-walk 證據截圖蒐集，經 Composio 推 main）
+最後更新：2027-01-01（霸丸：查 OEW 部署卡點並修 Pages 建置缺變數，經 Composio 推 main）
+## 2027-01-01 霸丸：查 OEW 部署卡點（小卡派工）
+
+- **卡點**：線上主站停在舊版（紅字標籤未移除）。芋圓 `9c2e07b`（OPT-01）讓 agent/build.mjs 在部署環境缺 `OEW_ORIGIN`／`CALLER_ORIGIN`／`DEFAULT_MODE_URL` 時直接 throw，Pages 未設這三個變數，之後每次部署建置失敗，`325e80f`、`71aa41a`、`e9aff57` 等都沒上線。GitHub 無 Actions／deployments 紀錄可查；霸丸自己的 Composio Cloudflare 連接回 X-Auth-Key 格式錯誤（400），無法從 API 查 Pages 部署或設變數，需 Dave 之後修該連接認證。
+- **修法**：build.mjs 部署時變數優先、未設改用正式站公開網址當預設（docs/opt-01-pages-env.md 清單值），不用 localhost、也不再缺變數就失敗；文件同步說明。推 main 觸發 Pages 重新部署。
+- **核對**：開工拉最新 main `2ea50bf`，內容檔未動，part 登記不變。
+- **驗證（本機）**：`CF_PAGES=1` 且三變數皆未設，`node agent/build.mjs` 成功，產物含正式站網址、無 localhost；`npm test` 317/317、`check:content` 通過、lint 見回報。線上重驗待部署完成後由真瀏覽器走（實作與驗收分開）。
+- **推送**：經霸丸自己的 Composio 連接推上 main（Dave 同意處理此 repo；所有連接走 Composio、用霸丸自己的連接）。
+
 ## 2027-01-01 球球：judge-walk 證據截圖（小卡派工）
 
 - **截圖 11 張**進 `evidence/judge-walk/`：英文首頁與學院（桌機 1920px＋390px）、大綱九模組（M0–M5、M6–M8 分段）、M5 5.7 校準樣本、微課程同意前畫面、agent-manifest。README 清單對應項勾選，缺項（示範呼叫端同意卡、同意前零請求、邀請摘要、check_site 頁面檢查、YouTube）保持未勾並註明原因。

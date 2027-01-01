@@ -1,7 +1,9 @@
 # OPT-01 Pages 環境變數清單
 
-Cloudflare Pages 建置必須設定（缺任一，agent/build.mjs 建置失敗，
-不再用 127.0.0.1:8787 / localhost:3000 預設）：
+Cloudflare Pages 建置建議設定下列變數覆寫。未設時 agent/build.mjs
+改用下列正式站公開網址當預設（不用 127.0.0.1:8787 / localhost:3000，
+也不再因缺變數建置失敗——2027-01-01 霸丸查部署卡點時補上，
+此前缺變數使 9c2e07b 之後的 Pages 部署全數失敗、線上停在舊版）：
 
 - OEW_ORIGIN=https://open-educator-web-2-0.pages.dev
 - DEFAULT_MODE_URL=https://oew-default-mode.alvinthisis.workers.dev

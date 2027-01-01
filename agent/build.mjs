@@ -1,7 +1,7 @@
 // 產生公開檔案。輸出都是產物，不進版控，也不要手改：
 //   public/            OEW 網站：manifest、network、runtime、對話畫面
 //   dist/demo-caller/  示範呼叫端（另一個網域）
-// 環境變數（部署時必填，本機有預設值）：
+// 環境變數（部署時優先讀取，未設用正式站公開網址；本機有預設值）：
 //   OEW_ORIGIN        OEW 網站，例如 https://oew.example
 //   CALLER_ORIGIN     示範呼叫端
 //   DEFAULT_MODE_URL  預設模式 Worker
@@ -18,10 +18,12 @@ const COURSE = "teaching-present-perfect";
 const read = (...parts) => readFileSync(path.join(...parts), "utf8");
 const writeJson = (file, data) => writeFileSync(file, JSON.stringify(data, null, 2) + "\n");
 
-/** 只收 https 網址；本機測試可以用 http。回傳不含結尾斜線的 origin。 */
-function origin(name, fallback) {
+/** 只收 https 網址；本機測試可以用 http。回傳不含結尾斜線的 origin。
+ * 部署時環境變數優先；未設時用正式站公開網址（prodFallback），
+ * 不用 localhost 預設，也不再因缺變數讓 Pages 建置失敗（OPT-01）。 */
+function origin(name, fallback, prodFallback) {
   const deploying = Boolean(process.env.VERCEL || process.env.CI_DEPLOY || process.env.CF_PAGES || process.env.CLOUDFLARE_PAGES || process.env.PAGES);
-  const value = process.env[name] || (deploying ? "" : fallback);
+  const value = process.env[name] || (deploying ? prodFallback : fallback);
   if (!value) throw new Error(`部署時必須設定環境變數 ${name}`);
   const url = new URL(value);
   const local = ["localhost", "127.0.0.1"].includes(url.hostname);
@@ -103,9 +105,9 @@ function tutorModules(oew) {
 }
 
 export function build({ publicDir = path.join(ROOT, "public"), callerDir = path.join(ROOT, "dist/demo-caller") } = {}) {
-  const oew = origin("OEW_ORIGIN", "http://localhost:3000");
-  const caller = origin("CALLER_ORIGIN", "http://127.0.0.1:3001");
-  const router = origin("DEFAULT_MODE_URL", "http://127.0.0.1:8787");
+  const oew = origin("OEW_ORIGIN", "http://localhost:3000", "https://open-educator-web-2-0.pages.dev");
+  const caller = origin("CALLER_ORIGIN", "http://127.0.0.1:3001", "https://oew-demo-caller.pages.dev");
+  const router = origin("DEFAULT_MODE_URL", "http://127.0.0.1:8787", "https://oew-default-mode.alvinthisis.workers.dev");
   if (oew === caller) throw new Error("示範呼叫端必須和 OEW 放在不同網域");
   const logs = [];
 
