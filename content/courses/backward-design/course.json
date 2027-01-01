@@ -16,8 +16,8 @@
    "en": "Course syllabus · COURSE-11-BD"
   },
   "status": {
-   "zh": "試行草稿，未經專家審查。九個模組現在都可以上。",
-   "en": "Draft pilot, not reviewed by experts. All nine modules are open now."
+   "zh": "試行草稿，未經專家審查。",
+   "en": "Draft pilot, not reviewed by experts."
   },
   "intro": {
    "zh": "為什麼學生上課時聽得懂，回家卻不會做？這門課帶您重新思考教學設計的起點：先想清楚學生最後要做到什麼，再決定用什麼證據判斷，最後才安排活動。您會以自己的真實教材為基礎，完成設計、實踐、評估與修正的完整歷程。這門教授逆向設計的課程，本身就是逆向設計的示範。",
@@ -27,21 +27,7 @@
    "zh": "帶一份您正在教的教材進來。您會重新設計學習目標、評量與活動，最後帶走一份經過試教與修正的教案。",
    "en": "Bring a unit you are teaching now. You will redesign its goals, assessment and activities, and leave with a lesson plan you have taught and revised."
   },
-  "meta": {
-   "zh": "9 個模組 · 完整課程約 24 小時 · 建議 8 週",
-   "en": "9 modules · about 24 hours for the full course · suggested 8 weeks"
-  },
   "facts": [
-   {
-    "label": {
-     "zh": "學習時數",
-     "en": "Study time"
-    },
-    "value": {
-     "zh": "24 小時，建議 8 週完成",
-     "en": "24 hours over a suggested 8 weeks"
-    }
-   },
    {
     "label": {
      "zh": "形式",
@@ -142,8 +128,8 @@
    }
   ],
   "modulesHeading": {
-   "zh": "九個模組，24 小時",
-   "en": "Nine modules, 24 hours"
+   "zh": "課程模組",
+   "en": "Course modules"
   },
   "modulesIntro": {
    "zh": "每個模組的產出，都是期末任務的一塊，不做一次性的作業。",
@@ -423,10 +409,6 @@
    "zh": "這裡不顯示分數、等級或排名。您看到的是自己的證據、規準描述與下一步。",
    "en": "No scores, levels or rankings are shown here. You see your own evidence, rubric descriptions and next steps."
   },
-  "cloDetailsLabel": {
-   "zh": "查看 8 項完整課程學習成果",
-   "en": "See all 8 course learning outcomes"
-  },
   "moduleGroups": [
    {
     "heading": {
@@ -490,10 +472,33 @@
    "zh": "最後您會完成一份經試教修正的單元教案。",
    "en": "You will finish with a unit plan you have taught and revised."
   },
-  "capstoneDetailsLabel": {
-   "zh": "查看期末作品的 10 個部分",
-   "en": "See the 10 parts of the final work"
-  }
+  "weeks": 8,
+  "prerequisites": {
+   "zh": "先備與適用：初階至中階，具備基本教學經驗即可；請帶一份您正在教的教材。",
+   "en": "Before you start: beginner to intermediate, with basic teaching experience; bring a unit you are teaching now."
+  },
+  "assessmentHeading": {
+   "zh": "評量證據：怎麼知道您學會了？",
+   "en": "Assessment evidence: how will you know it worked?"
+  },
+  "assessmentIntro": {
+   "zh": "這門課不用分數、等級或排名證明學習。您留下的是可以回頭檢查的證據：",
+   "en": "This course does not prove learning with scores, levels or rankings. What you keep is evidence you can revisit:"
+  },
+  "assessment": [
+   {
+    "zh": "每個模組的產出：從瓶頸診斷、學習成果與核心理解，到評量藍圖、表現任務與活動序列，逐步累積成期末作品。",
+    "en": "Each module output: from bottleneck diagnosis, outcomes and core understandings to the assessment blueprint, performance task and activity sequence, accumulating into the final work."
+   },
+   {
+    "zh": "試教後的學生學習證據：用學生實際的表現檢驗設計，而不是只看教案寫得是否完整。",
+    "en": "Student learning evidence after teaching: the design is tested against what students actually do, not only against how complete the plan looks."
+   },
+   {
+    "zh": "依規準描述做的自評與修正紀錄：指出證據在哪裡、下一步改什麼，不產生總分。",
+    "en": "Self-review against rubric descriptions and a revision record: where the evidence is and what to change next, with no total score."
+   }
+  ]
  },
  "unitFiles": [
   "units/m0.json",

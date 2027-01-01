@@ -287,13 +287,14 @@ export type Syllabus<L> = {
   intro: L;
   /** One concrete takeaway shown on the first screen. */
   outcome?: L;
-  /** One-line scale summary (modules · hours · weeks). */
-  meta?: L;
+  /** Suggested weeks; module count and total hours are computed. */
+  weeks?: number;
+  /** Short prerequisites / who it is for, shown in the summary. */
+  prerequisites?: L;
   facts: { label: L; value: L }[];
   transferHeading: L;
   transfer: L[];
   cloHeading: L;
-  cloDetailsLabel?: L;
   cloIntro: L;
   clo: L[];
   modulesHeading: L;
@@ -304,7 +305,10 @@ export type Syllabus<L> = {
   capstoneIntro?: L;
   capstone?: L[];
   capstoneLead?: L;
-  capstoneDetailsLabel?: L;
+  /** Assessment-evidence disclosure in the full syllabus detail. */
+  assessmentHeading?: L;
+  assessmentIntro?: L;
+  assessment?: L[];
   entriesHeading?: L;
   entriesIntro?: L;
   entries?: {

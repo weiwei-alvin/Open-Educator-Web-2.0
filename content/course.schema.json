@@ -228,12 +228,6 @@
         "outcome": {
           "$ref": "#/$defs/localized"
         },
-        "meta": {
-          "$ref": "#/$defs/localized"
-        },
-        "cloDetailsLabel": {
-          "$ref": "#/$defs/localized"
-        },
         "moduleGroups": {
           "type": "array",
           "items": {
@@ -263,8 +257,25 @@
         "capstoneLead": {
           "$ref": "#/$defs/localized"
         },
-        "capstoneDetailsLabel": {
+        "weeks": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "prerequisites": {
           "$ref": "#/$defs/localized"
+        },
+        "assessmentHeading": {
+          "$ref": "#/$defs/localized"
+        },
+        "assessmentIntro": {
+          "$ref": "#/$defs/localized"
+        },
+        "assessment": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/localized"
+          }
         }
       }
     },
