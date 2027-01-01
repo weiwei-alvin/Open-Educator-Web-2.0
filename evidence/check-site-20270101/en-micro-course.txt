@@ -1,0 +1,65 @@
+Page check: try 1 of up to 3.
+Page check: opening the page, with no key.
+Conformance check, published files: https://open-educator-web-2-0.pages.dev/en/micro-course/
+Read: https://open-educator-web-2-0.pages.dev/en/micro-course/agent-manifest.json (404)
+Read: https://open-educator-web-2-0.pages.dev/en/micro-course/ (200)
+Read: https://open-educator-web-2-0.pages.dev/agent-manifest.json (200)
+Read: https://open-educator-web-2-0.pages.dev/links.json (200)
+Read: https://open-educator-web-2-0.pages.dev/oew_micro_course.network.json (200)
+
+PASS    S1 site.url: The URL leads to a published agent-manifest.json (§3.2, §3.3)
+          Found https://open-educator-web-2-0.pages.dev/agent-manifest.json.
+          INFO: Found through the page's link to https://open-educator-web-2-0.pages.dev/agent-manifest.json.
+PASS    S2 site.https: The site uses HTTPS (§3.2, §3.3)
+          Uses https.
+PASS    M1 manifest.read: agent-manifest.json is a public JSON object (§3.3)
+          https://open-educator-web-2-0.pages.dev/agent-manifest.json is a JSON object.
+PASS    M2 manifest.cors: Other sites can read agent-manifest.json (CORS) (§3.2, §3.3)
+          agent-manifest.json sends Access-Control-Allow-Origin "*".
+PASS    M3 manifest.networks: The manifest lists each network's name, front_man and hocon (§3.3)
+          Lists oew_micro_course (front_man growth_companion, hocon ./oew_micro_course.network.json).
+PASS    M4 manifest.router: The manifest names a default or BYOK LLM router (§3.3, §4)
+          Default router: https://oew-default-mode.alvinthisis.workers.dev/default/v1.
+          INFO: The site pays for the default model (publisher_funded), so a visitor needs no key.
+PASS    M5 manifest.peer_policy: The manifest states a peer policy (§3.3)
+          The manifest lists no partner origin, so the reference runtime calls a partner only through a named link: at the address bound to it, or one the visitor enters.
+PASS    L1 links.read: links.json, when published, is public JSON (§3.3)
+          https://open-educator-web-2-0.pages.dev/links.json is public JSON.
+PASS    N1 network.read: The network file is public (§3.3)
+          https://open-educator-web-2-0.pages.dev/oew_micro_course.network.json (200).
+PASS    N2 network.cors: Other sites can read the network file (CORS) (§3.2, §3.3)
+          The network file sends Access-Control-Allow-Origin "*".
+PASS    N3 network.parse: The network file is a JSON or HOCON object (§2, §3.3)
+          Parses as an object.
+PASS    N4 network.data_only: The network is resolved data (§2, §2.2)
+          No unresolved substitution or local file path.
+PASS    N5 network.agents: The network has one or more agents with unique names (§2.1, §6)
+          3 agents: growth_companion, challenge_diagnoser, learning_tutor. 1 tool: website_open_unit.
+PASS    N6 network.front_agent: The manifest's front_man is an agent in the network (§1.2, §3.1, §3.3)
+          front_man "growth_companion" is an agent in the network.
+PASS    N7 network.model: At least one agent has instructions (§2.1, §6)
+          Agents with instructions: growth_companion, challenge_diagnoser, learning_tutor.
+PASS    N8 network.references: Every tool an agent lists can be found (§2.1, §3.1)
+          Every tool is found: 2 agent calls, 0 coded tools, 0 toolbox tools, 0 partner networks, 0 named links, 0 MCP servers, 1 site action by name.
+          INFO: Lists site actions by name: website_open_unit. The spec does not say how a network names a site action, so Stage 1 accepts these names.
+PASS    N9 network.peers: Partner network URLs use HTTPS and end in a network name (§3.2)
+          No partner networks.
+PASS    N10 network.grounded: The site offers a grounded capability: MCP, a site action, or a coded or toolbox tool (§6)
+          site actions named by agents: website_open_unit; site actions in the manifest's actions.agentTools: open_unit.
+PASS    N11 network.private_context: Private-context allow rules name their fields (§2.1, §3.2, §5)
+          No agent passes private context to another (deny by default).
+PASS    N12 network.coded_tools: Coded tools come with a declared bundle (§2.2, §5)
+          No coded tools.
+PASS    F1 files.secrets: No API key in the public files (§4)
+          No API key found in the 3 files read.
+PASS    R1 runtime.reference: How the reference runtime would run the network (not a spec rule)
+          The reference runtime loads it and starts at the front agent.
+
+Page check: https://open-educator-web-2-0.pages.dev/en/micro-course/ (HeadlessChrome/159.0.8154.112)
+FAIL    P1 page.runs: The page runs its published network on a model (§3, §6)
+          The page https://open-educator-web-2-0.pages.dev/en/micro-course/ or a file it needs was not served (net::ERR_SSL_PROTOCOL_ERROR).
+          Spec rule: https://github.com/cognizant-ai-labs/agentic-web/blob/main/conformance/README.md#spec-p1
+
+Not checked: P2 page.model, P3 page.grounded, P4 page.asks, P5 page.partner, P6 page.key
+
+Result: FAIL. The site did not serve its page, a file the page needs, or its model router, so the check couldn't finish. Run the check again later. A site that still doesn't answer at judging fails.

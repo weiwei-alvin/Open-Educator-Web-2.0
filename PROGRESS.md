@@ -1,5 +1,12 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-01（霸丸：查 OEW 部署卡點並修 Pages 建置缺變數，經 Composio 推 main）
+最後更新：2027-01-01（球球：官方 check_site 中英微課程頁實跑，檔案面 22/22 PASS、頁面檢查 P1 環境受限未完成，經 Composio 推 main）
+## 2027-01-01 球球：官方 check_site 頁面檢查（小卡派工）
+
+- **實跑**：Clay 同意執行官方 cognizant-ai-labs/agentic-web `conformance/check_site.mjs`，對 https://open-educator-web-2-0.pages.dev/en/micro-course/ 與 /zh/micro-course/ 各跑一次（chrome-headless-shell 159）。完整原文、指令與 exit code 存 `evidence/check-site-20270101/`。
+- **結果**：中英皆 exit 1。檔案面 22 項全 PASS（S1/S2、M1-M5、L1、N1-N12、F1、R1，實讀線上 manifest/links/network）。頁面檢查 P1 FAIL：`net::ERR_SSL_PROTOCOL_ERROR`，P2-P6 未檢查。
+- **環境說明**：VM DNS 回假位址 198.18.64.249 被官方位址守衛擋下，以真實公開 IP 覆寫 DNS 解析重跑（未改判準）；guard proxy 直連真實 IP 時 TLS 失敗（本機出站需經 proxy），屬執行環境限制，非站台未提供頁面。judge-walk 清單該項保持未勾，待能直連公開站的 Chrome 機器重跑 P1-P6。
+- **核對**：開工拉最新 main `732da5d`，內容檔未動，part 登記不變。
+- **推送**：經 Composio 推 main（小卡派工，Clay 授權球球接小卡派工並直接推 main）。
 ## 2027-01-01 霸丸：查 OEW 部署卡點（小卡派工）
 
 - **卡點**：線上主站停在舊版（紅字標籤未移除）。芋圓 `9c2e07b`（OPT-01）讓 agent/build.mjs 在部署環境缺 `OEW_ORIGIN`／`CALLER_ORIGIN`／`DEFAULT_MODE_URL` 時直接 throw，Pages 未設這三個變數，之後每次部署建置失敗，`325e80f`、`71aa41a`、`e9aff57` 等都沒上線。GitHub 無 Actions／deployments 紀錄可查；霸丸自己的 Composio Cloudflare 連接回 X-Auth-Key 格式錯誤（400），無法從 API 查 Pages 部署或設變數，需 Dave 之後修該連接認證。
