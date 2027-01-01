@@ -243,6 +243,7 @@ function TextBody({ locale, block, context, progress, messages }: { locale: stri
       <RichTextBlock
         locale={locale}
         label={label}
+        showLabel={block.variant === "scene" || block.variant === "demo"}
         title={block.title}
         ariaLabel={context ? `${context}${block.title && !context.startsWith(block.title) ? `${locale === "en" ? " | " : "｜"}${block.title}` : ""}${locale === "en" ? " | " : "｜"}${label}` : undefined}
         body={core.join("\n\n")}

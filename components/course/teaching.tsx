@@ -30,12 +30,21 @@ export function WidgetShell({
   title,
   ariaLabel,
   locale = "zh",
+  showLabel = false,
   children,
 }: {
   kind: string;
   label: string;
   title?: string;
   locale?: string;
+  /**
+   * The red kind label is hidden by default: most widgets explain
+   * themselves through their title and controls, and a red tag on
+   * every block is noise. Only labels a teacher needs to recognise
+   * the block's role opt in (scene/demo marking, the version task).
+   * The label always stays in the region's accessible name.
+   */
+  showLabel?: boolean;
   /**
    * Distinguishing accessible name for the region. Callers pass the
    * section context plus the block's own title/prompt, because several
@@ -48,7 +57,7 @@ export function WidgetShell({
 }) {
   return (
     <section className={`${styles.shell} ${styles[kind] ?? ""}`} aria-label={ariaLabel ?? (title ? `${label}${punct(locale).colon}${title}` : label)}>
-      <p className={styles.kind}>{label}</p>
+      {showLabel && <p className={styles.kind}>{label}</p>}
       {title && <h3 className={styles.title}>{title}</h3>}
       {children}
     </section>
@@ -75,12 +84,14 @@ export function RichTextBlock({
   highlight,
   reply,
   ariaLabel,
+  showLabel,
   children,
 }: {
   locale?: string;
   label: string;
   title?: string;
   ariaLabel?: string;
+  showLabel?: boolean;
   body?: string;
   image?: { src: string; alt: string; caption?: string };
   highlight?: string;
@@ -88,7 +99,7 @@ export function RichTextBlock({
   children?: ReactNode;
 }) {
   return (
-    <WidgetShell kind="richText" locale={locale} label={label} title={title} ariaLabel={ariaLabel}>
+    <WidgetShell kind="richText" locale={locale} label={label} title={title} ariaLabel={ariaLabel} showLabel={showLabel}>
       {image && (
         <figure className={styles.figure}>
           {/* Course illustrations are authored assets; plain img keeps static export simple. */}
@@ -218,7 +229,11 @@ export function FoldBlock({ locale = "zh", label, title, context, children }: { 
   return (
     <details className={styles.fold}>
       <summary>
-        <span className={styles.kind}>{label}</span> {title}
+        {/* The red kind label is gone visually; the title (for example
+            「想深讀看這篇」) carries the summary, and the label stays
+            available to screen readers. */}
+        <span className="visually-hidden">{label}{punct(locale).colon}</span>
+        {title}
         {/* Several folds share a title ("Extended reading"); the hidden
             context keeps each summary's accessible name distinct. */}
         {context && <span className="visually-hidden">{punct(locale).open}{context}{punct(locale).close}</span>}
@@ -518,7 +533,7 @@ export function VersionTaskCard({
 }) {
   const current = versions.find((version) => version.id === picked) ?? versions[0];
   return (
-    <WidgetShell kind="versionTask" locale={locale} label={m.versionTask} title={title} ariaLabel={ariaLabel}>
+    <WidgetShell kind="versionTask" locale={locale} label={m.versionTask} title={title} ariaLabel={ariaLabel} showLabel>
       <div className={styles.timeline} role="group" aria-label={`${title}${punct(locale).open}${m.versionTask}${punct(locale).close}`}>
         {versions.map((version) => (
           <button

@@ -1,5 +1,15 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-01（霸丸：收尾全形標點——primitives／teaching aria-label 改走 locale 標點，經 Composio 推 main）
+最後更新：2027-01-01（霸丸：紅字標籤只留必要標籤，經 Composio 推 main）
+## 2027-01-01 霸丸：紅字標籤只留必要標籤（小卡派工）
+
+- **移除**：課程頁元件的紅字種類標籤預設不再顯示（`WidgetShell` 新增 `showLabel`，預設 false）——內嵌互動題、知識卡、分步展示、翻面卡、對話、對照表、流程、您的作品、可批註作答卷、可修改作業單、點陣圖、科目切換案例、影音標題（原與標題重複），以及文字區塊的原理／本節目標／收束／提醒；摺疊區塊摘要的紅字標籤（延伸閱讀／摺疊區塊）一併移除，摘要只留標題。中英同步（同一元件路徑，文案未動）。
+- **保留**：老師需要辨認的標籤——情境／示範拆解（示範情境標示，`BlockView` 依 variant opt-in）、任務版本切換（任務）、深讀摺疊標題「想深讀看這篇」。
+- **無障礙**：標籤仍留在 region 的 aria-label；摺疊標籤改 visually-hidden 供螢幕閱讀器，互動與鍵盤行為未動。
+- **測試**：新增 `tests/red-labels.test.ts` 鎖定 opt-in 清單與摺疊摘要無紅字標籤。
+- **核對**：開工拉最新 main `71aa41a`（收尾全形標點）；內容檔未動，part 登記不變。
+- **驗證（本機）**：`npm test` 317/317、`npm run check:content` 通過、`npm run lint` 0 errors（5 既有 warnings）、`npx next typegen` 後 `npx tsc --noEmit` 0 errors。未驗證：部署後線上頁面、真瀏覽器／手機畫面、螢幕閱讀器（實作與驗收分開）。
+- **推送**：經霸丸自己的 Composio 連接推上 main（Dave 同意處理此 repo；所有連接走 Composio、用霸丸自己的連接）。
+
 ## 2027-01-01 霸丸：收尾全形標點（小卡派工）
 
 - **primitives／teaching aria-label**：上一件留待後續的寫死全形括號／冒號全數改走 `lib/punct.ts`：`GatedReveal` 冒號，時間軸／熱點／版本卡／點陣圖／科目卡的節點與 group 括號、可修改作業單隱藏欄位名括號；`RichTextBlock`／`KnowledgeCard`／`Dialogue`／`Timeline`／`InlineQuiz`／媒體／版本／作業單／點陣／科目等元件補 `locale` 傳遞（含 `WidgetShell` 標籤冒號），`BlockView` 逐一傳入，中文維持全形、英文半形。
