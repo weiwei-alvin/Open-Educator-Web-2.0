@@ -11,7 +11,7 @@ import { pageMetadata } from "@/lib/seo";
 export async function generateMetadata({ params }: PageProps<"/[locale]/portfolio">): Promise<Metadata> {
   const { locale } = await params;
   const { common, portfolio: m } = getMessages(locale);
-  return pageMetadata({ locale, path: "/portfolio", siteName: common.siteName, title: m.title, description: m.intro });
+  return pageMetadata({ locale, path: "/portfolio", siteName: common.siteName, title: m.title, description: m.intro, noIndex: true });
 }
 
 export default async function PortfolioPage({ params }: PageProps<"/[locale]/portfolio">) {

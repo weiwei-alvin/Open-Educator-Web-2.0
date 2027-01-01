@@ -7,7 +7,7 @@
     "zh": "0.4 選擇真實教學單元",
     "en": "0.4 Choose your real teaching unit"
    },
-   "minutes": 10,
+   "minutes": 9,
    "blocks": [
     {
      "id": "m0-choose-unit",
@@ -385,7 +385,7 @@
     "zh": "0.5 建立個人診斷檔案",
     "en": "0.5 Build your diagnostic file"
    },
-   "minutes": 15,
+   "minutes": 11,
    "blocks": [
     {
      "id": "s05-judge",

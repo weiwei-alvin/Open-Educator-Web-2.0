@@ -11,4 +11,9 @@ export const syllabus = {
   opening: "即將開放",
   hoursUnit: "小時",
   output: "產出",
+  competencyHeading: "這門課對應的能力（試行對照）",
+  competencyIntro:
+    "下面是這門課實際教到的能力，依站上 15 個能力領域分類。這是試行對照，尚未經專家審查；它只幫您看見這門課在練什麼，不代表等級，也不因完成模組自動升級。",
+  competencyEvidence: "什麼算證據",
+  competencyModules: "在這些模組練習",
 };

@@ -28,19 +28,22 @@ type PageSeo = {
   description: string | undefined;
   /** Use the title as is, without the "| site name" suffix. */
   absoluteTitle?: boolean;
+  /** Personal pages (own records, account): keep out of search indexes. */
+  noIndex?: boolean;
 };
 
 /**
  * Next replaces a parent's openGraph object instead of merging it, so
  * every page builds the whole block here rather than adding a title.
  */
-export function pageMetadata({ locale: segment, path, siteName, title, description, absoluteTitle }: PageSeo): Metadata {
+export function pageMetadata({ locale: segment, path, siteName, title, description, absoluteTitle, noIndex }: PageSeo): Metadata {
   const locale = toLocale(segment);
   const url = `${siteUrl}/${locale}${path}`;
   const image = { url: `${siteUrl}/og/${locale}.png`, width: 1200, height: 630, alt: siteName };
   return {
     title: absoluteTitle && title ? { absolute: title } : title,
     description,
+    ...(noIndex ? { robots: { index: false, follow: false } } : {}),
     alternates: { canonical: url, languages: languageAlternates(path) },
     openGraph: {
       type: "website",

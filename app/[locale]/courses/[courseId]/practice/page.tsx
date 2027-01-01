@@ -30,6 +30,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     siteName: common.siteName,
     title: m.title,
     description: m.intro,
+    noIndex: true,
   });
 }
 

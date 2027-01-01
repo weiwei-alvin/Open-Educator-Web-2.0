@@ -9,6 +9,12 @@ import { getMessages } from "@/lib/i18n";
 import { isLocale, defaultLocale } from "@/lib/locale";
 import styles from "./syllabus.module.css";
 import { pageMetadata } from "@/lib/seo";
+import {
+  competenciesForCourse,
+  competenciesForModule,
+  siteDomain,
+} from "@/lib/competency/mapping";
+import { localize } from "@/lib/course/localize";
 
 /**
  * The generic syllabus page (FIX-25): any catalog course that declares a
@@ -46,6 +52,8 @@ export default async function SyllabusPage({ params }: Props) {
   if (!view) notFound();
   const { syllabus: m, course: courseMessages } = getMessages(locale);
   const s = view.syllabus;
+  const lang = isLocale(locale) ? locale : defaultLocale;
+  const competencies = competenciesForCourse(courseId);
 
   return (
     <div className="page">
@@ -134,6 +142,39 @@ export default async function SyllabusPage({ params }: Props) {
           ))}
         </ol>
       </section>
+
+      {competencies.length > 0 && (
+        <details className={`${styles.section} ${styles.details}`}>
+          <summary id="competency-heading">{m.competencyHeading}</summary>
+          <p>{m.competencyIntro}</p>
+          <ul className={styles.list}>
+            {competencies.map((c) => {
+              const domain = siteDomain(c.siteDomain);
+              const modules = view.modules.filter((mod) =>
+                competenciesForModule(courseId, mod.unitId).some(
+                  (x) => x.competencyId === c.competencyId,
+                ),
+              );
+              return (
+                <li key={c.competencyId}>
+                  <span className={styles.code}>{c.competencyId}</span>
+                  {localize(c.label, lang)}
+                  {domain && <>（{domain.code} {localize(domain.name, lang)}）</>}
+                  <br />
+                  {m.competencyEvidence}：{localize(c.evidenceHint, lang)}
+                  {modules.length > 0 && (
+                    <>
+                      <br />
+                      {m.competencyModules}：
+                      {modules.map((mod) => mod.label).join("、")}
+                    </>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+        </details>
+      )}
 
       {s.capstone && (
         <details className={`${styles.section} ${styles.details}`}>

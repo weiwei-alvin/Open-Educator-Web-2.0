@@ -9,7 +9,7 @@ import { pageMetadata } from "@/lib/seo";
 export async function generateMetadata({ params }: PageProps<"/[locale]/pathway">): Promise<Metadata> {
   const { locale } = await params;
   const { common, learning: m } = getMessages(locale);
-  return pageMetadata({ locale, path: "/pathway", siteName: common.siteName, title: m.title, description: m.intro });
+  return pageMetadata({ locale, path: "/pathway", siteName: common.siteName, title: m.title, description: m.intro, noIndex: true });
 }
 
 export default async function PathwayPage({ params }: PageProps<"/[locale]/pathway">) {

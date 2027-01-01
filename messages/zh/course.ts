@@ -96,6 +96,7 @@ export const course = {
     echoNote: "這是您在第一個模組留下的判斷與目標。現在的您，會怎麼重新判斷同一堂課？",
     empty: "尚未留下診斷檔案。先完成第一個模組，這裡就會出現您的起點。",
   },
+  extendedReading: "延伸閱讀（想深入再展開）",
   glossary: { example: "教學實例：", confusion: "容易混淆：", later: "之後深化：" },
   analysisReport: {
     title: "原始教案問題分析報告",

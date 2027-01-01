@@ -118,3 +118,7 @@ ul.list { list-style: disc; }
 .term summary { display: flex; gap: var(--space-2); flex-wrap: wrap; cursor: pointer; font-family: var(--font-title); font-weight: var(--weight-title); }
 .term summary span[lang="en"] { font-family: var(--font-latin); }
 .term > div { padding-top: var(--space-2); }
+
+.extended { border: 1px solid var(--color-line); padding: var(--space-2) var(--space-3); background: var(--color-bg-quiet); }
+.extended summary { cursor: pointer; font-family: var(--font-title); font-weight: var(--weight-title); min-height: 44px; display: flex; align-items: center; }
+.extended > div, .extended > section { padding-top: var(--space-2); }

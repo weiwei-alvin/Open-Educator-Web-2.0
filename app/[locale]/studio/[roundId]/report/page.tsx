@@ -25,6 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     siteName: common.siteName,
     title: experiment.report.title,
     description: experiment.report.intro,
+    noIndex: true,
   });
 }
 

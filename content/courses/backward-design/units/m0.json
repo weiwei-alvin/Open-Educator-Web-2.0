@@ -24,7 +24,7 @@
     "zh": "0.1 看見最終成果",
     "en": "0.1 See the final outcome"
    },
-   "minutes": 8,
+   "minutes": 11,
    "blocks": [
     {
      "id": "m0-opening-case",
@@ -449,7 +449,7 @@
     "zh": "0.2 認識自己的備課習慣",
     "en": "0.2 Know your planning habits"
    },
-   "minutes": 12,
+   "minutes": 16,
    "blocks": [
     {
      "id": "m0-habit-start",
@@ -1455,7 +1455,7 @@
     "zh": "0.3 分析一堂看似成功的課",
     "en": "0.3 Analyse a seemingly successful lesson"
    },
-   "minutes": 15,
+   "minutes": 13,
    "blocks": [
     {
      "id": "m0-sample-plan",

@@ -96,6 +96,7 @@ export const course: Translation<typeof source> = {
     echoNote: "This is the judgement and goal you left in the first module. How would you judge the same lesson now?",
     empty: "No diagnostic file yet. Finish the first module and your starting point will appear here.",
   },
+  extendedReading: "Extended reading (open when you want more)",
   glossary: { example: "Example: ", confusion: "Easy to confuse: ", later: "Deepened later: " },
   analysisReport: {
     title: "Problem analysis of your original lesson plan",

@@ -6,6 +6,7 @@ import { isCheck, type Block, type CaseBlock, type ChoiceBlock, type MethodCardB
 import type { Messages } from "@/lib/i18n";
 import type { PlayerMessages } from "@/lib/course/player-messages";
 import { Check } from "./Check";
+import { splitExtended } from "@/lib/course/cognitive-load";
 import { AnnotatedPair, ArtifactField, GatedReveal, RichProse } from "./primitives";
 import styles from "./BlockView.module.css";
 
@@ -28,7 +29,7 @@ export function BlockView({ locale, block, progress, messages, onChoose, onWrite
       if (isReferenceAnswer(block.id)) {
         return <ReferenceAnswer block={block} progress={progress} messages={messages.referenceAnswer} />;
       }
-      return <TextBody block={block} progress={progress} />;
+      return <TextBody block={block} progress={progress} extendedLabel={messages.extendedReading} />;
     }
     case "case":
       return <Case block={block} />;
@@ -94,14 +95,30 @@ export function BlockView({ locale, block, progress, messages, onChoose, onWrite
     case "glossary":
       return <Glossary block={block} messages={messages.glossary} />;
     case "method-card":
-      return <MethodCard block={block} messages={messages.method} />;
+      return (
+        <details className={styles.extended}>
+          <summary>{messages.extendedReading}：{block.name}</summary>
+          <MethodCard block={block} messages={messages.method} />
+        </details>
+      );
     default:
       return null;
   }
 }
 
-function TextBody({ block, progress }: { block: TextBlock<string>; progress: Progress }) {
-  return <RichProse body={block.body} reply={block.byChoice?.options[progress.choices[block.byChoice.choice]]} />;
+function TextBody({ block, progress, extendedLabel }: { block: TextBlock<string>; progress: Progress; extendedLabel?: string }) {
+  const reply = block.byChoice?.options[progress.choices[block.byChoice.choice]];
+  const { core, extended } = splitExtended(block.body);
+  if (!extended.length) return <RichProse body={block.body} reply={reply} />;
+  return (
+    <div className="stack">
+      <RichProse body={core.join("\n\n")} reply={reply} />
+      <details className={styles.extended}>
+        <summary>{extendedLabel}</summary>
+        <RichProse body={extended.join("\n\n")} />
+      </details>
+    </div>
+  );
 }
 
 /**

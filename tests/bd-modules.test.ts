@@ -64,7 +64,7 @@ test("remaining minutes use each step's own estimate", () => {
 test("M0 diagnostic: five sections, 18 self-ratings, 6 scenarios, fictional case labelled", () => {
   const course = load();
   const m0 = course.units[0];
-  assert.deepEqual(m0.steps.map((step) => step.minutes), [8, 12, 15, 10, 15]);
+  assert.deepEqual(m0.steps.map((step) => step.minutes), [11, 16, 13, 9, 11]);
   const blocks = m0.steps.flatMap((step) => step.blocks);
   const scale = blocks.find((block) => block.type === "scale");
   assert.ok(scale?.type === "scale");
@@ -119,7 +119,7 @@ test("M0 answers gather into a diagnostic file and survive a reload", () => {
 test("M1 foundations: six sections, traps, terms, stage cards, report gathering", () => {
   const course = load();
   const m1 = course.units[1];
-  assert.deepEqual(m1.steps.map((step) => step.minutes), [15, 20, 20, 30, 20, 15]);
+  assert.deepEqual(m1.steps.map((step) => step.minutes), [15, 20, 17, 24, 16, 28]);
   const blocks = m1.steps.flatMap((step) => step.blocks);
   assert.equal(blocks.filter((block) => block.id.startsWith("m1-detective-")).length, 5);
   const glossary = blocks.filter((block) => block.type === "glossary");

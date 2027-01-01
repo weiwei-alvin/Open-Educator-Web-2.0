@@ -7,7 +7,7 @@
     "zh": "1.5 正向與逆向設計案例比較",
     "en": "1.5 Comparing forward and backward design"
    },
-   "minutes": 20,
+   "minutes": 16,
    "blocks": [
     {
      "id": "m1-forward-note",
@@ -583,7 +583,7 @@
     "zh": "1.6 適用情境、限制與您的分析報告",
     "en": "1.6 Where it fits, its limits, and your analysis report"
    },
-   "minutes": 15,
+   "minutes": 28,
    "blocks": [
     {
      "id": "m1-contexts",

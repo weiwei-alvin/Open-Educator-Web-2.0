@@ -49,3 +49,13 @@ test("the 1.0 archive stays out of the site: nothing reads it, and its index mat
   const present = files("docs/legacy-1.0").map((file) => file.slice(join(root, "docs/legacy-1.0/").length)).filter((file) => file !== "INDEX.md");
   assert.deepEqual(listed.sort(), present.sort());
 });
+
+test("personal pages stay out of search indexes", () => {
+  const meta = pageMetadata({ locale: "zh", path: "/portfolio", siteName: "OEW", title: "成長檔案", description: "x", noIndex: true });
+  assert.deepEqual(meta.robots, { index: false, follow: false });
+  const pub = pageMetadata({ locale: "zh", path: "/about", siteName: "OEW", title: "x", description: "y" });
+  assert.equal(pub.robots, undefined);
+  for (const page of ["portfolio", "account", "pathway"]) {
+    assert.match(readFileSync(join(root, `app/[locale]/${page}/page.tsx`), "utf8"), /noIndex: true/, page);
+  }
+});

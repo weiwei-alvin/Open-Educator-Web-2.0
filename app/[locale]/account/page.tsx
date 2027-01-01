@@ -7,7 +7,7 @@ import { pageMetadata } from "@/lib/seo";
 export async function generateMetadata({ params }: PageProps<"/[locale]/account">): Promise<Metadata> {
   const { locale } = await params;
   const { common, account: m } = getMessages(locale);
-  return pageMetadata({ locale, path: "/account", siteName: common.siteName, title: m.title, description: m.intro });
+  return pageMetadata({ locale, path: "/account", siteName: common.siteName, title: m.title, description: m.intro, noIndex: true });
 }
 
 export default async function AccountPage({ params }: PageProps<"/[locale]/account">) {
