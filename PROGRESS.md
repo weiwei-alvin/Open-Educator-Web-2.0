@@ -1,5 +1,11 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-02（小卡：Worker 部署驗證＋OPT-03 UI 對齊檢查建議套用）
+最後更新：2027-01-02（霸丸：cherry-pick PR #6 微課程英文模式修復到現行 main，小卡派工）
+## 2027-01-02 霸丸：cherry-pick PR #6 微課程英文模式修復（小卡派工，Dave 核准）
+
+- **做了什麼**：PR #6（head `6418f5e`，舊 base 無共同祖先，不直接合併）10 檔變更重放到現行 main：hocon 語言硬規則（英文全英文回覆、只用 /en/ 網址、委派英文開頭）、build.mjs 模組表中英並列、chat.js 選定假設後收起失效表單／不顯示載入文字／焦點保留、evidence-first 新增 `evidenceMessage()`、中英 `fixed` 文案、新增 chat-language e2e 與 `test:language`。
+- **衝突處理**：現行 main 已有 OPT-01 第一句直送模型與語言指令，PR 的證據追問攔截 hunk 已過時未套；e2e 與 evidence-first 測試斷言改配合現行流程（第一句直送、fixed 標示在 interview）。hocon 與 chat.js runTurn 手動整合 quiet/settling，保留 directiveSent。
+- **驗證（本機）**：`node --test tests/evidence-first.test.ts` 8/8 PASS；改動 JS/MJS 語法檢查通過。未驗證：chat-language e2e 未實跑（需 build:agent＋Chrome＋playwright-core）、真模型英文回覆、完整 test suite、部署後線上頁面。
+- **下一步**：部署後英文頁實測真模型；獨立驗收。
 ## 2027-01-02 小卡：Worker 部署＋OPT-03 UI（小艾老師核准部署；OPT-03 由芋圓轉小卡）
 
 - **Worker 部署**：`oew-default-mode` 已部署 main `4aa0313` 的 `detectLanguage` 修正（Cloudflare 連接器上傳 7 模組，綁定照現行、secret 以 keep_bindings 保留未動、其他設定未改）。煙霧測試：`/default/status` 帶正式 Origin 回 200 `{"mode":"agent"}`；session token 簽發正常（secret 有保留）；英文診斷請求線上回 agent 假設且無中文；英文固定規則本機驗證無中文。未驗證：線上同意流程中英重走、真手機。

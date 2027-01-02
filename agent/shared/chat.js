@@ -92,6 +92,7 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ope
   let busy = false;
   let turn = Promise.resolve(); // 最近一輪
   let started = false;
+  let settling = false; // 老師選定假設後的那一輪：不顯示載入文字
   let invited = false; // 這段對話已經成功邀請過 OEW
   let scriptedReason = null; // 這一輪 Worker 回報的原因
   const messages = []; // 老師自己打的話，不含選假設時程式代寫的那一句
@@ -157,7 +158,7 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ope
 
   // --- 誰正在工作 ---
   const onTrace = ({ detail: event }) => {
-    if (event.phase !== "start" || event.kind !== "agent" || !t.agents[event.agent]) return;
+    if (settling || event.phase !== "start" || event.kind !== "agent" || !t.agents[event.agent]) return;
     status.textContent = t.agents[event.agent];
   };
   engine.trace.addEventListener("event", onTrace);
@@ -195,9 +196,10 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ope
     const problem = element("p", {});
     problem.setAttribute("role", "status");
     const choose = element("button", { type: "submit", textContent: t.choose });
+    const mode = element("p", { className: "oew-mode", textContent: scripted ? t.modeScripted : t.modeAgent });
     const card = element("form", { className: "oew-card" },
       element("h3", { textContent: t.hypothesesTitle }),
-      element("p", { className: "oew-mode", textContent: scripted ? t.modeScripted : t.modeAgent }),
+      mode,
       ...options,
       element("label", { htmlFor: edit.id, textContent: t.edit }), edit, choose, problem);
     card.addEventListener("submit", (event) => {
@@ -205,11 +207,15 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ope
       if (busy) return;
       const picked = edit.value.trim();
       if (!picked) { problem.textContent = t.chooseFirst; edit.focus(); return; }
-      for (const control of card.elements) control.disabled = true;
+      // 選定後選項、改寫框和按鈕都不能再用：收掉，只留來源標示與選定的那一句。
+      for (const node of [...card.children]) if (node !== mode && node !== problem) node.remove();
       problem.textContent = t.chosen;
+      problem.tabIndex = -1;
+      card.append(element("p", { className: "oew-text oew-picked", textContent: picked }));
+      problem.focus({ preventScroll: true }); // 按鈕不見了，焦點不要掉回整頁
       onChosen?.({ messages: [...messages], picked: chosen, text: picked, mode: result.mode });
       if (ended) onOpenUnit({ detail: { url: unitUrl } }); // 沒有 AI 可用，由老師自己打開
-      else run(t.pickMessage.replace("{text}", picked), { typed: false });
+      else run(t.pickMessage.replace("{text}", () => picked), { typed: false, quiet: true });
     });
     return card;
   }
@@ -237,8 +243,12 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ope
   const run = (...args) => (turn = runTurn(...args));
 
   let directiveSent = false;
-  async function runTurn(text, { typed = true, shown = true } = {}) {
+  async function runTurn(text, { typed = true, shown = true, quiet = false } = {}) {
     busy = true;
+    settling = quiet;
+    // 這一輪還不能送出，輸入框先收起；做完再放回來，老師可以接著問。
+    const reopen = quiet && !form.hidden;
+    if (reopen) form.hidden = true;
     started = true;
     // 第一句帶上語言指令（只送給模型，畫面仍顯示老師原文），英文頁的 AI 內容才不會變中文。
     const engineText = directiveSent ? text
@@ -248,7 +258,7 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ope
     send.textContent = t.send;
     if (typed) messages.push(text);
     if (shown) say("teacher", text);
-    status.textContent = t.working;
+    status.textContent = quiet ? "" : t.working;
     scriptedReason = null;
     const from = engine.trace.events.length;
     let reply = null;
@@ -257,7 +267,9 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ope
     } catch (error) {
       console.warn("這一輪沒有完成", error);
     }
+    if (reopen) form.hidden = false; // 額度用完時 settle 會再收起
     settle(engine.trace.events.slice(from), reply, { typed });
+    settling = false;
     busy = false;
     send.disabled = false;
   }
@@ -327,7 +339,7 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ope
     messages.push(answers[0], ...interview.questions.slice(1).map((q, i) => `${q.field}${t.colon}${answers[i + 1]}`));
     busy = true;
     started = true;
-    status.textContent = t.working;
+    status.textContent = quiet ? "" : t.working;
     scriptedReason = null;
     const from = engine.trace.events.length;
     let reply = null;

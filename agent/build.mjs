@@ -90,16 +90,17 @@ function unitSummary() {
 
 /**
  * 教學導師的模組推薦表（FIX-25），直接取自旗艦課課程檔的 syllabus：
- * 模組名、時數、「什麼情況推薦」與網址都不另外手抄一份。
+ * 模組名、時數、「什麼情況推薦」與網址都不另外手抄一份。中英並列，英文回覆不必自己翻譯或改網址。
  */
 function tutorModules(oew) {
   const course = loadCourse("backward-design");
-  const titleOf = (unitId) => course.units.find(({ id }) => id === unitId)?.title.zh ?? unitId;
+  const titleOf = (unitId, lang) => course.units.find(({ id }) => id === unitId)?.title[lang] ?? unitId;
+  const url = (unitId, lang) => `${oew}/${lang}/courses/${course.id}/${unitId}`;
   return course.syllabus.modules
     .filter((mod) => mod.recommendWhen)
     .map(
       (mod) =>
-        `- ${mod.unitId.toUpperCase()}「${titleOf(mod.unitId)}」（約 ${mod.hours} 小時）：${mod.recommendWhen.zh}。網址：${oew}/zh/courses/${course.id}/${mod.unitId}`,
+        `- ${mod.unitId.toUpperCase()}「${titleOf(mod.unitId, "zh")}」（約 ${mod.hours} 小時）：${mod.recommendWhen.zh}。中文網址：${url(mod.unitId, "zh")} 。English: "${titleOf(mod.unitId, "en")}" (about ${mod.hours} hours). ${mod.recommendWhen.en}. English URL: ${url(mod.unitId, "en")}`,
     )
     .join("\n");
 }

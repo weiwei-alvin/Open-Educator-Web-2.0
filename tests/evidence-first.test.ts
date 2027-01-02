@@ -1,7 +1,9 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { evidenceQuestion } from "../agent/shared/evidence-first.js";
+import { evidenceMessage, evidenceQuestion } from "../agent/shared/evidence-first.js";
+import { microCourse as en } from "../messages/en/micro-course.ts";
+import { microCourse as zh } from "../messages/zh/micro-course.ts";
 import { optionTree } from "../content/option-tree.ts";
 
 // FIX-31: the first reply always asks for evidence before any hypothesis,
@@ -63,4 +65,26 @@ test("every scripted hypothesis carries a conditional counter-evidence", () => {
       assert.match(hypothesis.refute.zh, /^如果/, hypothesis.id);
     }
   }
+});
+
+test("the evidence label follows the page language", () => {
+  assert.equal(evidenceMessage("卡點", "原句", "zh"), "卡點\n證據補充：原句");
+  const sent = evidenceMessage("They never use it.", "9 of 28 tried.", "en");
+  assert.equal(sent, "They never use it.\nClassroom evidence: 9 of 28 tried.");
+  assert.doesNotMatch(sent, /[\u3000-\u9fff\uff00-\uffef]/);
+});
+
+test("the fixed first question is not labelled as AI", () => {
+  const chat = readFileSync(new URL("../agent/shared/chat.js", import.meta.url), "utf8");
+  assert.match(chat, /say\("assistant", question\.ask, t\.fixed\)/); // OPT-01 後第一句直送模型，固定問題標示用在 interview
+  assert.equal(zh.chat.fixed, "固定問題（不是 AI）");
+  assert.equal(en.chat.fixed, "Fixed question (not AI)");
+});
+
+test("agent instructions: English in, English out, with /en/ URLs only", () => {
+  const hocon = readFileSync(new URL("../agent/oew/oew_micro_course.hocon", import.meta.url), "utf8");
+  assert.match(hocon, /write the ENTIRE reply in English/);
+  assert.match(hocon, /every OEW URL must contain \/en\/ and must never contain \/zh\//);
+  assert.match(hocon, /OEW_ORIGIN\/en\/courses\/backward-design\/syllabus/);
+  assert.match(hocon, /OEW_ORIGIN\/en\/courses\/teaching-present-perfect\/unit-1/);
 });
