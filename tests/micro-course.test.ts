@@ -7,6 +7,8 @@ import { currentRecord, emptyPortfolio, parsePortfolio, startRecord } from "../l
 import { microCourse as en } from "../messages/en/micro-course.ts";
 import { microCourse as zh } from "../messages/zh/micro-course.ts";
 import { strings as callerStrings } from "../agent/caller/strings.js";
+import { navigation as enNavigation } from "../messages/en/navigation.ts";
+import { navigation as zhNavigation } from "../messages/zh/navigation.ts";
 
 const languages = {
   zh: { tree: localize<OptionTree<string>>(optionTree, "zh"), phrases: zh.tree.phrases },
@@ -143,4 +145,19 @@ test("consent copy names the actual provider: Workers AI Llama 3.3, never Ollama
     assert.match(text, /Llama 3\.3/);
     assert.doesNotMatch(text, /Ollama/);
   }
+});
+
+test("micro-course hint matches the actual consent behaviour in both languages", () => {
+  // Behaviour: a disclosure above the box, a fixed-options opt-out that
+  // keeps words on the device, and Send sends straight to the model.
+  // There is no separate full-text confirmation step, so the page-top
+  // hint must not promise one.
+  const zhNext = zhNavigation.hints.microCourse.next;
+  const enNext = enNavigation.hints!.microCourse!.next!;
+  assert.doesNotMatch(zhNext, /看過完整內容/);
+  assert.doesNotMatch(enNext, /see the full text/i);
+  assert.match(zhNext, /按「送出」即送給 AI/);
+  assert.match(zhNext, /固定選項/);
+  assert.match(enNext, /Send sends them to AI/);
+  assert.match(enNext, /fixed options/);
 });

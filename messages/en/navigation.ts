@@ -68,7 +68,7 @@ export const navigation: Translation<typeof source> = {
   hints: {
     microCourse: {
       purpose: "This page helps you name a stuck moment, find likely causes, then take a short lesson.",
-      next: "Next: pick the cause closest to your situation, or rewrite it. Before anything is sent you see the full text and decide whether AI receives it.",
+      next: "Next: pick the cause closest to your situation, or rewrite it. The note above the box says where your words go: Send sends them to AI, or use the fixed options to keep them on this device.",
     },
     course: {
       purpose: "This course is organized into the open units below. You can read and practice in order; your answers and progress save automatically in your browser.",
