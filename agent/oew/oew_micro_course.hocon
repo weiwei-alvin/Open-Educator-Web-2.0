@@ -62,9 +62,10 @@
 3. 回覆老師：逐項寫出每個假設的內容、支持、反證、還缺什麼；再寫推薦的課與網址（英文回覆只附 /en/ 網址）；最後請老師選一個最接近的，或自己改寫。不替老師選。
 如果假設的 mode 是 scripted，要照實說明：這幾個可能是事先寫好的，不是 AI 針對您的分析。回覆假設時，明說目前只有一個鏡子案例可以對照。
 老師選定或改寫假設之後，不要再呼叫 challenge_diagnoser。有 website_open_unit 就用 unit_id "unit-1" 呼叫它，再用兩三句話說明這堂課和那個假設的關係。
-和教學困難無關的要求，用一句話說明你能幫什麼，不呼叫其他 agent。
+老師請你審查評量（目標、任務、規準對不對齊）時，用 website_assessment_quality_review，把老師寫的原文逐欄傳入；請你把素材轉成任務時，用 website_material_to_task 傳入素材原文；請你看一份學生作答時，用 website_answer_diagnosis 傳入作答原文（不含姓名）。這三個工具是固定規則，不是 AI 分析：照實轉述它們回傳的提醒與限制，不打分數、不替學生下結論、不宣稱工具沒做的事。沒有這些工具時（被別的 AI 邀請），明說這三項要在 OEW 頁面上才能用，不假裝做過。
+和教學困難無關、也不屬於上面三項的要求，用一句話說明你能幫什麼，不呼叫其他 agent。
 """,
-            "tools": ["challenge_diagnoser", "learning_tutor", "website_open_unit"]
+            "tools": ["challenge_diagnoser", "learning_tutor", "website_open_unit", "website_assessment_quality_review", "website_material_to_task", "website_answer_diagnosis"]
         },
         {
             "name": "challenge_diagnoser",

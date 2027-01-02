@@ -1,5 +1,10 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-02（霸丸：微課程同意文案與行為對齊）
+最後更新：2027-01-02（霸丸：OPT-07 代理抽象化優先三項）
+## 2027-01-02 霸丸：OPT-07 代理抽象化優先三項（小卡派工）
+
+- **做了什麼**：評量品質審查（`assessment_quality_review`）、素材轉任務（`material_to_task`）、作答診斷（`answer_diagnosis`）三項抽象能力，確定性規則實作於 `agent/oew/capabilities.js`（中英同步、誠實標示限制、不打分數、不替學生下結論、素材只用原文），經 site-actions 註冊、manifest `agentTools` 與 hocon 成長夥伴 `website_*` 工具宣告；文件 `docs/opt-07-agent-capabilities.md`。
+- **原則**：只宣告做得出來的、未建不宣告（其餘名冊維持規劃中）；唯一保留的對外呼叫是 Open Docent `suggest_exhibition`，本批不新增對外呼叫、未假裝已接（`allowed_peers` 仍空）；避開芋圓 OPT-01 首頁檔案，內容檔未動、part 登記不變。
+- **驗證（本機）**：新增 `agent/tests/capabilities.test.mjs` 5 項，`npm test` 343/343 PASS，`build:agent` 通過（4 個 website toolbox）。未驗證：部署後線上實際呼叫、真模型是否正確選用工具。
 ## 2027-01-02 霸丸：微課程同意文案與行為對齊（小卡派工）
 
 - **問題**：微課程頁上方提示文案寫「送出前會先讓您看過完整內容，由您決定要不要交給 AI」／"Before anything is sent you see the full text…"，暗示有獨立全文確認步驟；實際行為是輸入框上方揭露（送出即送給 AI、經 Worker 到 Workers AI Llama 3.3）＋「不送給 AI，改用固定選項」，按送出即送模型，沒有獨立確認步驟。

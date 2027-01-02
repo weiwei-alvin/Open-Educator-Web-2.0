@@ -1,0 +1,128 @@
+// OPT-07 代理抽象化（優先三項）：評量品質審查、素材轉任務、作答診斷。
+// 原則：只宣告做得出來的、未建不宣告。每項能力都是確定性規則實作，
+// 不呼叫模型、不呼叫外部服務；結果是提醒與草稿，不是評分或診斷結論。
+// 唯一保留的對外呼叫是 Open Docent 的 suggest_exhibition，本檔不新增任何對外呼叫。
+
+const text = (v) => (typeof v === "string" ? v.trim() : "");
+const list = (v) => (Array.isArray(v) ? v.map(text).filter(Boolean) : text(v) ? [text(v)] : []);
+const en = (locale) => locale === "en";
+const pick = (locale, zh, english) => (en(locale) ? english : zh);
+
+const vague = /了解|理解|知道|明白|認識|熟悉|掌握|學會|懂得|體會|欣賞|感受|\b(?:understand|know|learn|grasp|master|appreciate|be (?:familiar|aware))/i;
+const produce = /寫|說|造句|對話|發表|作文|討論|介紹|描述|演出|設計|朗讀|複述|改寫|續寫|仿寫|翻譯|辯論|創作|報告|比對|考證|詮釋|論證|引用|推導|證明|計算|列式|解題|求解|作圖|繪圖|估算|驗證|實驗|測量|分析|比較|歸納|演繹|\b(?:writ(?:e|es|ing)|say|speak(?:ing)?|tell|describe|discuss|explain|present(?:ation)?|perform|essay|dialogue|role[- ]?play|design|retell|rewrite|translate|debate|argue|justify|cite|interpret|compare|derive|prove|calculate|solve|graph|measure|experiment|analy[sz]e|evaluate)\b/i;
+const recogniseOnly = /選擇題|四選一|三選一|二選一|是非題|配合題|配對|連連看|勾選|選出|圈出|填空|克漏字|判斷對錯|\b(?:multiple[- ]choice|true[- /]*(?:or )?false|matching|gap[- ]?fill|fill[- ]in|cloze|circle|tick|underline)\b/i;
+const measurable = /[\d０-９%％]|百分之|至少|最多|不超過|正確率|作答率|\b(?:at least|at most|percent|accuracy|rate)\b/i;
+const reasoning = /因為|所以|證據|理由|根據|例如|比如|因此|\b(?:because|therefore|evidence|reason|for example|so that)\b/i;
+
+/** 評量品質審查：檢查目標、任務與評量規準是否對齊。只回提醒，不打分數。 */
+export function reviewAssessmentQuality(input = {}) {
+  const locale = input.locale;
+  const goal = text(input.goal);
+  const task = text(input.task);
+  const criteria = list(input.criteria);
+  const findings = [];
+  const add = (id, zh, english) => findings.push({ id, message: pick(locale, zh, english) });
+
+  if (!goal) add("goal-missing", "還沒有寫學習目標，無法檢查評量是否對準目標。", "No learning goal yet, so alignment cannot be checked.");
+  else if (vague.test(goal) && !produce.test(goal))
+    add("goal-vague", "目標用了「了解／理解」這類看不見的動詞；改寫成學生做得出來的事，評量才有東西可看。", "The goal uses an invisible verb such as “understand”; rewrite it as something students visibly do.");
+  if (!task) add("task-missing", "還沒有寫評量任務。", "No assessment task yet.");
+  else {
+    if (recogniseOnly.test(task) && !produce.test(task))
+      add("task-recognition-only", "任務只讓學生選出或填入現成答案，看不到學生自己產出；考慮加一小段自己寫或說的部分。", "The task only asks students to recognise or fill in answers; consider adding a small part students produce themselves.");
+    if (goal && produce.test(goal) && !produce.test(task))
+      add("goal-task-mismatch", "目標要學生自己產出，但任務裡看不到產出動作，兩邊可能沒有對準。", "The goal asks students to produce something, but the task shows no production step; they may not align.");
+  }
+  if (criteria.length === 0) add("criteria-missing", "還沒有評量規準，老師和學生都不知道怎樣算做到。", "No criteria yet, so nobody knows what counts as meeting the goal.");
+  else {
+    if (criteria.length === 1) add("criteria-single", "只有一條規準，可能只看得到單一面向；考慮補上過程或理由的規準。", "Only one criterion; consider adding one for process or reasoning.");
+    if (!criteria.some((c) => measurable.test(c)))
+      add("criteria-not-measurable", "規準裡沒有可數的標準（例如至少幾句、正確率多少），判讀時容易各說各話。", "No countable standard in the criteria (such as a minimum length or accuracy), so judgements may drift.");
+  }
+  return {
+    ok: true,
+    capability: "assessment_quality_review",
+    findings,
+    summary: findings.length
+      ? pick(locale, `有 ${findings.length} 個提醒，先處理最影響判讀的一項就好。`, `${findings.length} reminder(s); start with the one that most affects judgement.`)
+      : pick(locale, "目標、任務與規準看起來對得上；這是規則檢查，不是品質保證，仍請您親自看過。", "Goal, task and criteria look aligned; this is a rule check, not a quality guarantee — please still read it yourself."),
+    limits: pick(locale, "規則只看文字線索，看不懂意思，可能誤判；不打分數、不代替您的判斷。", "Rules only read textual cues, not meaning, and can be wrong; no score, and no substitute for your judgement."),
+  };
+}
+
+/** 素材轉任務：把老師給的素材整理成任務草稿。只用素材原文，不捏造內容。 */
+export function materialToTask(input = {}) {
+  const locale = input.locale;
+  const material = text(input.material);
+  const goal = text(input.goal);
+  if (!material)
+    return { ok: false, capability: "material_to_task", reason: pick(locale, "還沒有素材，先貼上素材原文再轉任務。", "No material yet; paste the source material first.") };
+  const excerpt = material.replace(/\s+/g, " ").slice(0, 200);
+  const sentences = material.split(/(?<=[。！？.!?])\s*/).map(text).filter(Boolean);
+  return {
+    ok: true,
+    capability: "material_to_task",
+    draft: {
+      goal: goal || pick(locale, "（待您填：這份素材要學生學會什麼）", "(To fill in: what should students learn from this material?)"),
+      materialExcerpt: excerpt,
+      prompt: pick(
+        locale,
+        "讀完這份素材後，用自己的話寫出重點，並引用素材裡的一句話支持您的說法。",
+        "After reading this material, write the main point in your own words and cite one sentence from the material to support it.",
+      ),
+      steps: [
+        pick(locale, "先圈出素材裡最重要的三個詞或句子。", "First, mark the three most important words or sentences in the material."),
+        pick(locale, "用自己的話寫重點，不照抄原文。", "Write the main point in your own words, without copying."),
+        pick(locale, "引用一句原文，說明它為什麼支持您的重點。", "Cite one sentence and explain how it supports your main point."),
+      ],
+      criteria: [
+        pick(locale, "重點用自己的話寫，不是照抄。", "The main point is in the student's own words, not copied."),
+        pick(locale, "有引用素材原文並說明理由。", "A sentence from the material is cited with a reason."),
+      ],
+      sourceNote: pick(
+        locale,
+        `草稿只根據您貼上的素材（共 ${sentences.length} 句）整理，沒有加入素材以外的內容；請您檢查素材來源與授權後再使用。`,
+        `This draft is built only from the material you pasted (${sentences.length} sentence(s)); nothing outside it was added. Please check its source and licence before use.`,
+      ),
+    },
+    limits: pick(locale, "這是固定模板草稿，不是依素材內容生成的題目；難度與適切性請您判斷。", "This is a fixed-template draft, not questions generated from the content; please judge difficulty and fit yourself."),
+  };
+}
+
+/** 作答診斷：只描述作答看得到的現象與下一步查證，不替學生下結論。 */
+export function diagnoseAnswer(input = {}) {
+  const locale = input.locale;
+  const answer = text(input.answer);
+  const expected = list(input.expectedPoints);
+  const observations = [];
+  const add = (id, zh, english) => observations.push({ id, message: pick(locale, zh, english) });
+
+  if (!answer) {
+    add("answer-blank", "作答是空白的；先確認是看不懂題目、時間不夠，還是不知道從哪裡開始。", "The answer is blank; first check whether the question was unclear, time ran out, or the student did not know where to start.");
+  } else {
+    if (answer.replace(/\s/g, "").length < 10)
+      add("answer-very-short", "作答很短，看不到思考過程；請學生口頭補說一句理由，再判斷是概念問題還是表達問題。", "The answer is very short and shows no reasoning; ask the student to say one reason aloud before judging whether it is a concept or expression issue.");
+    if (!reasoning.test(answer))
+      add("no-reasoning-shown", "作答沒有寫出理由或證據（例如「因為……」）；加問一句「你怎麼知道」可以分辨是猜對還是真的懂。", "No reason or evidence is shown (such as “because…”); asking “how do you know?” separates guessing from understanding.");
+    for (const point of expected) {
+      const keywords = point.split(/[\s、，,；;]+/).map(text).filter((w) => w.length >= 2);
+      if (keywords.length && !keywords.some((w) => answer.includes(w)))
+        add("expected-point-missing", `作答裡看不到預期要點「${point}」的線索；先追問，不要直接判定沒學會。`, `No trace of the expected point “${point}” in the answer; follow up before concluding it was not learned.`);
+    }
+    if (!observations.length)
+      add("no-obvious-gap", "作答有內容也看得到理由；下一步可以換一個新情境，看學生能不能自己用出來。", "The answer has content and visible reasoning; next, try a new situation to see whether the student can use it independently.");
+  }
+  return {
+    ok: true,
+    capability: "answer_diagnosis",
+    observations,
+    limits: pick(locale, "這只描述一份作答看得到的現象，不是對學生的診斷；原因要靠追問與更多證據確認。", "This only describes what one answer shows; it is not a diagnosis of the student. Causes need follow-up questions and more evidence."),
+  };
+}
+
+/** 已建能力清單：宣告與實作的單一來源。未列在這裡的能力就是未建，不宣告。 */
+export const capabilities = [
+  { name: "assessment_quality_review", run: reviewAssessmentQuality },
+  { name: "material_to_task", run: materialToTask },
+  { name: "answer_diagnosis", run: diagnoseAnswer },
+];

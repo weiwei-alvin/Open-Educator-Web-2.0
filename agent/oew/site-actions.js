@@ -1,4 +1,47 @@
 // OEW 頁面自己的 site action，只在 OEW 網域執行。內容來自課程檔，建置時產生 unit-1.json。
+// OPT-07 三項能力（評量品質審查、素材轉任務、作答診斷）是確定性規則，
+// 實作在同目錄 capabilities.js（建置時一併複製）；未建的能力不在這裡宣告。
+import { capabilities } from "./capabilities.js";
+
+const schemas = {
+  assessment_quality_review: {
+    description: "評量品質審查：檢查學習目標、評量任務與規準是否對齊，回傳提醒清單。不打分數、不寫入資料。",
+    inputSchema: {
+      type: "object",
+      additionalProperties: false,
+      properties: {
+        goal: { type: "string", description: "學習目標原文" },
+        task: { type: "string", description: "評量任務原文" },
+        criteria: { type: "array", items: { type: "string" }, description: "評量規準，逐條" },
+      },
+    },
+  },
+  material_to_task: {
+    description: "素材轉任務：把老師貼上的素材整理成任務草稿（題目、步驟、規準）。只用素材原文，不捏造、不寫入資料。",
+    inputSchema: {
+      type: "object",
+      additionalProperties: false,
+      required: ["material"],
+      properties: {
+        material: { type: "string", description: "素材原文" },
+        goal: { type: "string", description: "學習目標，可留空" },
+      },
+    },
+  },
+  answer_diagnosis: {
+    description: "作答診斷：描述一份學生作答看得到的現象與下一步查證。不替學生下結論、不寫入資料。",
+    inputSchema: {
+      type: "object",
+      additionalProperties: false,
+      required: ["answer"],
+      properties: {
+        answer: { type: "string", description: "學生作答原文，不含姓名等識別資訊" },
+        expectedPoints: { type: "array", items: { type: "string" }, description: "預期要點，逐條，可留空" },
+      },
+    },
+  },
+};
+
 export function registerActions(actions) {
   actions.register({
     name: "open_unit",
@@ -18,4 +61,14 @@ export function registerActions(actions) {
       return { ok: true, ...unit, servedBy: location.origin };
     },
   });
+  for (const capability of capabilities) {
+    actions.register({
+      name: capability.name,
+      effect: "read",
+      ...schemas[capability.name],
+      async execute(input) {
+        return capability.run({ ...input, locale: document.documentElement.lang === "en" ? "en" : "zh" });
+      },
+    });
+  }
 }
