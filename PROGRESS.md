@@ -1,5 +1,10 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-02（霸丸：cherry-pick PR #6 微課程英文模式修復到現行 main，小卡派工）
+最後更新：2027-01-02（小卡：驗收三邊＋投稿包狀態同步）
+## 2027-01-02 小卡：驗收三邊＋投稿包同步（小艾老師裁示照推薦全派）
+
+- **驗收**：遠端 main head `361ed797`（霸丸 cherry-pick）確認，序為 `86b6c49` 球球文件證據→`06ca7f0` 小卡 OPT-03 UI→`361ed797` 霸丸 cherry-pick，無覆蓋。OPT-03 內容本機重跑 `npm test` 334/334 PASS（06ca 內容；cherry-pick 程式未在本機重跑完整 suite，霸丸自陳相關測試 8/8、完整 suite 未跑，照實標示待補跑）。文件證據核對：judge-walk 11 張截圖＋同意卡／摘要 PDF 4 份＋線上驗證紀錄皆在 repo。
+- **投稿包同步**：OPT-05 清單與 submission-copy-en 更新過期狀態——Worker 已部署（英文煙霧測試無中文）、OPT-03 UI 與 cherry-pick 入 main 狀態、完整 suite／線上重走／真模型英文未驗照實標；YouTube、check_site P1–P6、agent_mcp.available=false、文案確認仍待。Beyond 截圖三張已拍（小卡工作區，本機建置產物，誠實標示非線上實拍）。
+- **未驗證**：cherry-pick 完整 suite、部署後線上英文微課程、真手機、官方 check_site PASS。
 ## 2027-01-02 霸丸：cherry-pick PR #6 微課程英文模式修復（小卡派工，Dave 核准）
 
 - **做了什麼**：PR #6（head `6418f5e`，舊 base 無共同祖先，不直接合併）10 檔變更重放到現行 main：hocon 語言硬規則（英文全英文回覆、只用 /en/ 網址、委派英文開頭）、build.mjs 模組表中英並列、chat.js 選定假設後收起失效表單／不顯示載入文字／焦點保留、evidence-first 新增 `evidenceMessage()`、中英 `fixed` 文案、新增 chat-language e2e 與 `test:language`。

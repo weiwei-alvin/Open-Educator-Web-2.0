@@ -78,10 +78,14 @@ with their source honestly labelled there.
   `evidence/judge-walk/demo-caller-online-verification-20270102.md`). That
   walk found two problems — raw JSON shown to the teacher when hypothesis
   formatting failed in Chinese, and Chinese AI content in the English flow.
-  Fixes were pushed to main on 2027-01-02 (commit `4aa0313`), but the Worker
-  part still needs a deployment (pending approval) and the fixed flow has
-  not yet been re-walked online, so we do not claim the problems are gone
-  live. Pre-consent zero-request evidence is a local measurement against the
+  Fixes were pushed to main on 2027-01-02 (commit `4aa0313`) and the Worker
+  part was deployed the same day with approval; a smoke test returned an
+  English agent hypothesis with no Chinese. The fixed flow has not yet been
+  re-walked online end to end, so we do not claim the problems are gone
+  live. The English micro-course mode fixes from PR #6 were cherry-picked
+  onto current main on 2027-01-02 (commit `361ed797`; related tests 8/8,
+  full suite not yet run for that commit, real-model English not yet
+  verified online). Pre-consent zero-request evidence is a local measurement against the
   deployed build only; online zero-request and real-phone checks are not
   yet verified.
 - **Agent manifest.** The public manifest now carries production router URLs
@@ -104,7 +108,7 @@ with their source honestly labelled there.
 
 - 戴良維最後確認本稿措辭（定版草稿，非已投稿）。
 - <2 分鐘 YouTube 錄製與連結補上。
-- 示範呼叫端修復（`4aa0313`）的 Worker 部署核准＋部署後線上重走中英流程；
+- 示範呼叫端修復（`4aa0313`）Worker 已部署（2027-01-02 核准，英文煙霧測試無中文）；部署後線上重走中英流程、cherry-pick（`361ed797`）完整 suite 補跑；
   同意前零請求線上量測與真手機驗證。同意卡／邀請摘要證據已入
   `evidence/judge-walk/`（2027-01-02 線上 PDF＋紀錄）。
 - 兩場投稿截止分清：Beyond 截止 2027-01-04 06:00 台北；OPT-05
