@@ -292,6 +292,70 @@ export function analyzeOutcomes(input = {}) {
   };
 }
 
+
+/**
+ * OPT-04 check_alignment：把工作表的 checkSheet 固定規則包成可呼叫能力。
+ * 輸入 { goal, evidence_task, lang }，可加 activities／attempt／accuracy／
+ * parallel_task／scaffold。回傳提醒清單（id 與觸發文字），不打分數。
+ * 規則與 lib/portfolio/checks.ts 同源（看文字線索，不懂意思，可能誤判）。
+ */
+const alignUse = /使用|運用|應用|用上|用出|用對|做出|\b(?:us(?:e|es|ing)|make|produce|apply|create)\b/i;
+const alignPrompts = /提示|句型|單字表|字庫|詞彙表|生詞表|公式表|\b(?:sentence (?:frame|starter|card)s?|word (?:bank|list)s?|vocabulary list|hints?|prompts)\b/i;
+const alignNumber = /[\d０-９%％]|百分之|一半|全班|\b(?:half|third|quarter|all|most|none|one|two|three|four|five|six|seven|eight|nine|ten|percent)\b/i;
+const alignLeftOut = /(?:不|沒有?|別|無|拿掉|收起|收掉)[^，。；\n]{0,12}|\b(?:no|not|without|never|don[’']t|remove|put away)\b[^,.;\n]{0,40}/gi;
+const alignGiven = (t) => t.replace(alignLeftOut, " ");
+const alignFind = (pattern, t) => [...new Set([...t.matchAll(new RegExp(pattern.source, "gi"))].map(([w]) => w))];
+
+export function checkAlignment(input = {}) {
+  const locale = input.lang === "en" || input.locale === "en" ? "en" : "zh";
+  const goal = text(input.goal);
+  const evidenceTask = text(input.evidence_task ?? input.evidenceTask ?? input.task);
+  const activities = text(input.activities);
+  const attempt = text(input.attempt);
+  const accuracy = text(input.accuracy);
+  const parallel = text(input.parallel_task ?? input.parallelTask);
+  const scaffold = text(input.scaffold);
+  const checks = [];
+  const add = (id, field, matched, zh, english) =>
+    checks.push({ id, field, matched, message: pick(locale, zh, english) });
+
+  const goalGiven = alignGiven(goal);
+  const wantsUse = produce.test(goalGiven) || alignUse.test(goalGiven);
+  if (!goal) add("goal-missing", "goal", [], "還沒有寫學習目標，無法檢查對齊。", "No learning goal yet, so alignment cannot be checked.");
+  else if (vague.test(goal) && !wantsUse)
+    add("vague-outcome", "goal", alignFind(vague, goal), "目標用了看不見的動詞；改寫成學生做得出來的事。", "The goal uses an invisible verb; rewrite it as something students visibly do.");
+
+  const evidence = alignGiven(evidenceTask);
+  if (!evidenceTask) add("evidence-missing", "evidence_task", [], "還沒有寫證據任務：學生要做什麼，讓您看得出目標達成？", "No evidence task yet: what will students do that shows the goal is met?");
+  else {
+    if (wantsUse && recogniseOnly.test(evidence) && !produce.test(evidence))
+      add("evidence-recognition", "evidence_task", alignFind(recogniseOnly, evidence), "目標要學生自己產出，但證據任務只讓學生選出或填入現成答案，兩邊沒有對準。", "The goal asks students to produce, but the evidence task only asks them to recognise or fill in; they do not align.");
+    const promptWords = alignFind(alignPrompts, evidence);
+    if (promptWords.length) add("evidence-prompted", "evidence_task", promptWords, "證據任務帶著提示；想看學生能不能自己用，要有一版拿掉提示。", "The evidence task carries prompts; to see independent use, include a version without them.");
+    if (!attempt || !accuracy) add("measure-incomplete", !attempt ? "attempt" : "accuracy", [], "作答率或正確率標準還沒寫，判讀時沒有依據。", "The attempt or accuracy standard is missing, so judgement has no basis.");
+    else if (!alignNumber.test(attempt) || !alignNumber.test(accuracy))
+      add("measure-no-number", !alignNumber.test(attempt) ? "attempt" : "accuracy", [], "標準裡沒有可數的數字（例如至少幾人、正確率多少）。", "The standard has no countable number (such as how many students, or what accuracy).");
+    if (!parallel) add("parallel-missing", "parallel_task", [], "還沒有平行任務：換一個情境再做一次，才看得出是真會還是記住答案。", "No parallel task yet: a second context shows real use, not memorised answers.");
+    else if (parallel.replace(/[\s\p{P}]/gu, "") === evidenceTask.replace(/[\s\p{P}]/gu, ""))
+      add("parallel-same", "parallel_task", [], "平行任務和證據任務一模一樣，換個情境或題材。", "The parallel task is identical to the evidence task; change the context or material.");
+  }
+  const acts = alignGiven(activities);
+  if (activities && wantsUse && recogniseOnly.test(acts) && !produce.test(acts))
+    add("activities-recognition", "activities", alignFind(recogniseOnly, acts), "活動只讓學生選出或填入，和目標要的產出沒有對準。", "Activities only ask students to recognise or fill in, which does not match a production goal.");
+  if (activities && !scaffold)
+    add("scaffold-missing", "scaffold", [], "有活動但沒寫鷹架：學生卡住時先給什麼支持，之後怎麼拿掉？", "Activities are set but no scaffold is described: what support comes first, and how is it removed?");
+
+  return {
+    ok: true,
+    capability: "check_alignment",
+    checks,
+    summary: checks.length
+      ? pick(locale, `有 ${checks.length} 個提醒，先處理最影響判讀的一項就好。`, `${checks.length} reminder(s); start with the one that most affects judgement.`)
+      : pick(locale, "目標與證據任務看起來對得上；這是規則檢查，不是品質保證，仍請您親自看過。", "Goal and evidence task look aligned; this is a rule check, not a quality guarantee — please still read it yourself."),
+    limits: pick(locale, "規則只看文字線索，看不懂意思，可能誤判；不打分數、不代替您的判斷。", "Rules only read textual cues, not meaning, and can be wrong; no score, and no substitute for your judgement."),
+  };
+}
+
 /** 已建能力清單：宣告與實作的單一來源。未列在這裡的能力就是未建，不宣告。 */
 export const capabilities = [
   { name: "assessment_quality_review", run: reviewAssessmentQuality },
@@ -303,4 +367,5 @@ export const capabilities = [
   { name: "plan_path", run: planPath },
   { name: "rehearse_conversation", run: rehearseConversation },
   { name: "analyze_outcomes", run: analyzeOutcomes },
+  { name: "check_alignment", run: checkAlignment },
 ];

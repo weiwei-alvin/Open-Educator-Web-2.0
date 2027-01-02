@@ -5,6 +5,7 @@ import { ChatMessageType } from "../runtime/kernel.js";
 import { RemoteRegistry } from "../runtime/remote.js";
 import { DeadlineClock } from "../runtime/runner.js";
 import { checkHypotheses, looksLikeRawHypotheses, scriptedHypotheses } from "./hypotheses.js";
+import { clearByok, loadByok, saveByok, validateByok } from "./byok.js";
 
 const element = (tag, props = {}, ...children) => {
   const node = Object.assign(document.createElement(tag), props);
@@ -105,8 +106,62 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ope
   const notice = (text) => add(element("p", { className: "oew-notice", textContent: text }));
 
   const unwatch = watchDefaultMode(manifest.llm_router.base_url, (reason) => { scriptedReason ||= reason || "model_unavailable"; });
-  // 金鑰永遠是空的：預設模式不收訪客金鑰，也不讀瀏覽器裡存過的設定。
-  const engine = new Engine({ originUrl: base, sandboxWorkerUrl: new URL("../runtime/sandbox-worker.js", import.meta.url).href });
+  // OPT-06 BYOK：老師自備金鑰時，金鑰只存這個分頁、只送老師自己填的 provider，
+  // 永不送本站伺服器或預設 Worker（validateByok 擋本站與預設 router 網域）。
+  // 沒設定時維持預設模式：不收金鑰、用本站額度。
+  const byokContext = { siteOrigin: location.origin, defaultRouter: manifest.llm_router.base_url };
+  let byok = interview ? null : loadByok(sessionStorage, byokContext);
+  const engine = new Engine({
+    originUrl: base,
+    sandboxWorkerUrl: new URL("../runtime/sandbox-worker.js", import.meta.url).href,
+    byokKey: byok?.key || "",
+    routerOverride: byok?.router || "",
+    modelOverride: byok?.model || "",
+  });
+  if (!interview && t.byok) {
+    const details = element("details", { className: "oew-byok" });
+    const summary = element("summary", { textContent: byok ? t.byok.active : t.byok.title });
+    const note = element("p", { className: "oew-note", textContent: t.byok.note });
+    const routerInput = element("input", { type: "url", autocomplete: "off", placeholder: "https://api.openai.com/v1", value: byok?.router || "" });
+    const modelInput = element("input", { type: "text", autocomplete: "off", placeholder: t.byok.modelPlaceholder, value: byok?.model || "" });
+    const keyInput = element("input", { type: "password", autocomplete: "off", placeholder: t.byok.keyPlaceholder });
+    const save = element("button", { type: "button", textContent: t.byok.save });
+    const clear = element("button", { type: "button", className: "oew-quiet", textContent: t.byok.clear, hidden: !byok });
+    const byokStatus = element("p", { className: "oew-note" });
+    byokStatus.setAttribute("role", "status");
+    const field = (labelText, inputEl) => element("label", {}, labelText, inputEl);
+    save.addEventListener("click", () => {
+      const checked = validateByok(
+        { key: keyInput.value || byok?.key || "", router: routerInput.value, model: modelInput.value },
+        byokContext,
+      );
+      if (!checked.ok) { byokStatus.textContent = t.byok.errors[checked.reason] || t.byok.errors["router-invalid"]; return; }
+      byok = checked.value;
+      saveByok(sessionStorage, byok);
+      engine.byokKey = byok.key;
+      engine.routerOverride = byok.router;
+      engine.modelOverride = byok.model;
+      keyInput.value = "";
+      clear.hidden = false;
+      summary.textContent = t.byok.active;
+      byokStatus.textContent = t.byok.saved;
+    });
+    clear.addEventListener("click", () => {
+      byok = null;
+      clearByok(sessionStorage);
+      engine.byokKey = "";
+      engine.routerOverride = "";
+      engine.modelOverride = "";
+      keyInput.value = "";
+      clear.hidden = true;
+      summary.textContent = t.byok.title;
+      byokStatus.textContent = t.byok.cleared;
+    });
+    details.append(summary, note,
+      field(t.byok.router, routerInput), field(t.byok.model, modelInput), field(t.byok.key, keyInput),
+      element("div", { className: "oew-actions" }, save, clear), byokStatus);
+    form.append(details);
+  }
 
   // --- 邀請別的網站：顯示完整的送出內容，一段對話只邀請一次 ---
   engine.onConsent = (info) => {
@@ -400,7 +455,7 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ope
   await engine.loadTop(); // 只讀這一頁自己網域的檔案
   if (interview) ask();
   // 一進頁面就知道額度用完時，先說，不讓老師白寫。示範呼叫端同意前不能問 Worker，所以不問。
-  const state = interview ? null : await fetch(`${new URL(manifest.llm_router.base_url).origin}/default/status`).then((r) => r.json()).catch(() => null);
+  const state = interview || byok ? null : await fetch(`${new URL(manifest.llm_router.base_url).origin}/default/status`).then((r) => r.json()).catch(() => null);
   if (!started && state?.mode === "scripted") {
     endWithScripted(state.reason);
     showScripted();

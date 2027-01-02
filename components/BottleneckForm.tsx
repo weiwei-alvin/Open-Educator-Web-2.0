@@ -1,53 +1,56 @@
 "use client";
 
-import { useRouter } from "next/navigation";
-import { useRef, useState, type SubmitEvent } from "react";
+import Link from "next/link";
+import { useState } from "react";
+import { MicroCourseChat } from "@/components/micro-course/MicroCourseChat";
+import { updatePortfolio } from "@/components/portfolio/usePortfolio";
 import type { Messages } from "@/lib/i18n";
 import { setDraft } from "@/lib/micro-course/draft";
+import { agentStart } from "@/lib/micro-course/tree";
+import { defaultMicroCourse, startRecord } from "@/lib/portfolio/record";
 import styles from "./BottleneckForm.module.css";
 
-type Props = { messages: Messages["home"]["bottleneck"]; href: string };
+type Props = {
+  messages: Messages["home"]["bottleneck"];
+  chatMessages: Messages["microCourse"];
+  language: "zh" | "en";
+  href: string;
+};
 
 /**
- * Door two. Takes the text to the micro-course page in memory; nothing is sent or stored here.
- * The textarea has no `name`, so even a submit before hydration sends no content.
+ * Door two, on the home page itself (OPT-01): the published agent network runs
+ * here, so the home page has a visible input and send button and the first
+ * message reaches the model without leaving the page. Sending is the consent
+ * step, and the chat disclosure says so above the button. Nothing is sent
+ * until the teacher presses send.
  */
-export function BottleneckForm({ messages, href }: Props) {
-  const router = useRouter();
-  const field = useRef<HTMLTextAreaElement>(null);
-  const [notice, setNotice] = useState("");
-
-  function handleSubmit(event: SubmitEvent<HTMLFormElement>) {
-    event.preventDefault();
-    const text = field.current?.value.trim();
-    if (text) {
-      setDraft(text);
-      router.push(href);
-    } else {
-      setNotice(messages.empty);
-      field.current?.focus();
-    }
-  }
-
+export function BottleneckForm({ messages, chatMessages, language, href }: Props) {
+  const [next, setNext] = useState<"chosen" | "scripted" | "">("");
   return (
-    <form className={styles.form} action={href} onSubmit={handleSubmit}>
-      <label htmlFor="bottleneck">{messages.label}</label>
-      <textarea
-        ref={field}
-        id="bottleneck"
-        rows={6}
-        autoComplete="off"
-        placeholder={messages.placeholder}
-        aria-describedby="bottleneck-hint"
-        onChange={() => setNotice("")}
+    <div className={styles.form}>
+      <MicroCourseChat
+        language={language}
+        messages={chatMessages}
+        unitUrl={`/${language}/courses/teaching-present-perfect/unit-1`}
+        initialText=""
+        onChosen={({ messages: said, picked, text }) => {
+          updatePortfolio((now) =>
+            startRecord(now, { ...agentStart(said, picked, text, language), micro_course: defaultMicroCourse }),
+          );
+          setDraft("");
+          setNext("chosen");
+        }}
+        onScripted={(difficulty) => {
+          setDraft(difficulty);
+          setNext("scripted");
+        }}
       />
-      <p id="bottleneck-hint" className={styles.hint}>
-        {messages.hint}
-      </p>
-      <button type="submit">{messages.submit}</button>
-      <p role="status" className={styles.notice}>
-        {notice}
-      </p>
-    </form>
+      {next && (
+        <p role="status" className={styles.notice}>
+          {next === "chosen" ? messages.chosen : messages.scripted}{" "}
+          <Link href={href}>{messages.continue}</Link>
+        </p>
+      )}
+    </div>
   );
 }

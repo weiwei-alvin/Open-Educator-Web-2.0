@@ -55,10 +55,8 @@ export const home: Translation<typeof source> = {
   bottleneck: {
     heading: "I’m stuck in my class",
     body: "Write down one recent moment when you got stuck. Then look for possible causes, take a short lesson, and choose one small step to bring back to class.",
-    label: "My students…",
-    placeholder: "For example: get the grammar quiz right, but can’t use it in their writing…",
-    hint: "Please leave out student names, classes and schools. The button takes your words to the next page. Nothing is sent yet; you decide there whether to use AI.",
-    submit: "Look for possible causes",
-    empty: "Nothing written yet. Start with one moment from class. One sentence is enough.",
+    chosen: "Your hypothesis is saved. Next, take the short lesson and choose one small step for your class.",
+    scripted: "The AI cannot reply right now. Your words stay on this device; on the micro-course page you can continue with fixed options, with nothing sent to AI.",
+    continue: "Continue to the micro-course",
   },
 };

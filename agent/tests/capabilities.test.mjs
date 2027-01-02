@@ -1,8 +1,8 @@
-// OPT-07：九項抽象能力可跑、宣告與實作一致、未建不宣告。
+// OPT-07：十項抽象能力可跑、宣告與實作一致、未建不宣告。
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { capabilities, reviewAssessmentQuality, materialToTask, diagnoseAnswer, guideReflection, adaptContent, scenarioPractice, planPath, rehearseConversation, analyzeOutcomes } from "../oew/capabilities.js";
+import { capabilities, reviewAssessmentQuality, materialToTask, diagnoseAnswer, guideReflection, adaptContent, scenarioPractice, planPath, rehearseConversation, analyzeOutcomes, checkAlignment } from "../oew/capabilities.js";
 
 test("評量品質審查：抓出模糊目標、只認得的任務與不可數規準", () => {
   const r = reviewAssessmentQuality({ goal: "學生了解現在完成式", task: "四選一選擇題，選出正確答案", criteria: ["答對"] });
@@ -107,9 +107,9 @@ test("成果分析：無證據／單一證據／無數字提醒，不下因果�
   assert.doesNotMatch(JSON.stringify(en), /[\u3400-\u9fff]/);
 });
 
-test("宣告與實作一致：manifest、hocon、site-actions 只宣告已建九項加 open_unit", () => {
+test("宣告與實作一致：manifest、hocon、site-actions 只宣告已建十項加 open_unit", () => {
   const names = capabilities.map((c) => c.name);
-  assert.deepEqual(names, ["assessment_quality_review", "material_to_task", "answer_diagnosis", "reflection_guide", "adapt_content", "scenario_practice", "plan_path", "rehearse_conversation", "analyze_outcomes"]);
+  assert.deepEqual(names, ["assessment_quality_review", "material_to_task", "answer_diagnosis", "reflection_guide", "adapt_content", "scenario_practice", "plan_path", "rehearse_conversation", "analyze_outcomes", "check_alignment"]);
   const build = readFileSync(new URL("../build.mjs", import.meta.url), "utf8");
   const hocon = readFileSync(new URL("../oew/oew_micro_course.hocon", import.meta.url), "utf8");
   const actions = readFileSync(new URL("../oew/site-actions.js", import.meta.url), "utf8");
@@ -121,4 +121,25 @@ test("宣告與實作一致：manifest、hocon、site-actions 只宣告已建九
   // 未建不宣告：對外呼叫不新增，suggest_exhibition 不在本 repo 假裝已接。
   assert.doesNotMatch(build + hocon + actions, /suggest_exhibition/);
   assert.match(build, /peers: \[\]/);
+});
+
+test("OPT-04 check_alignment：{goal, evidence_task, lang} 抓對齊問題，英文無中文", () => {
+  const r = checkAlignment({ goal: "學生能自己寫句子使用現在完成式", evidence_task: "四選一選擇題，選出正確答案", lang: "zh" });
+  const ids = r.checks.map((c) => c.id);
+  assert.ok(ids.includes("evidence-recognition"));
+  assert.ok(ids.includes("measure-incomplete"));
+  assert.ok(ids.includes("parallel-missing"));
+  assert.match(r.limits, /不打分數/);
+  const good = checkAlignment({
+    goal: "學生能自己寫句子使用現在完成式",
+    evidence_task: "寫三句自己的句子，說明用現在完成式的理由",
+    attempt: "至少 20 人嘗試", accuracy: "正確率至少 70%",
+    parallel_task: "換一個情境寫三句自己的句子",
+  });
+  assert.equal(good.checks.length, 0);
+  const en = checkAlignment({ goal: "Students write sentences using the present perfect", evidence_task: "Multiple-choice quiz, circle the answer", lang: "en" });
+  assert.ok(en.checks.some((c) => c.id === "evidence-recognition"));
+  assert.doesNotMatch(JSON.stringify(en), /[\u3400-\u9fff]/);
+  const negated = checkAlignment({ goal: "學生能自己寫句子", evidence_task: "寫三句，不給句型", attempt: "20 人", accuracy: "70%", parallel_task: "寫另外三句" });
+  assert.ok(!negated.checks.some((c) => c.id === "evidence-prompted"));
 });

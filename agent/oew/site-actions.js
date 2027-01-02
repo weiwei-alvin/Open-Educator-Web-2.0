@@ -109,6 +109,23 @@ const schemas = {
       },
     },
   },
+  check_alignment: {
+    description: "目標與證據對齊檢查（OPT-04）：傳入學習目標與證據任務，回傳提醒清單與觸發文字。不打分數、不寫入資料。",
+    inputSchema: {
+      type: "object",
+      additionalProperties: false,
+      properties: {
+        goal: { type: "string", description: "學習目標原文" },
+        evidence_task: { type: "string", description: "證據任務原文：學生做什麼讓老師看得出目標達成" },
+        lang: { type: "string", enum: ["zh", "en"], description: "回覆語言，可留空" },
+        activities: { type: "string", description: "課堂活動原文，可留空" },
+        attempt: { type: "string", description: "作答率標準，可留空" },
+        accuracy: { type: "string", description: "正確率標準，可留空" },
+        parallel_task: { type: "string", description: "平行任務原文，可留空" },
+        scaffold: { type: "string", description: "鷹架與退場方式，可留空" },
+      },
+    },
+  },
 };
 
 export function registerActions(actions) {

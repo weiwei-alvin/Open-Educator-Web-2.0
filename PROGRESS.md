@@ -1,5 +1,12 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-02（霸丸：OPT-07 成果分析）
+最後更新：2027-01-02（小卡：OPT-01／04／06／07 驗收）
+## 2027-01-02 小卡：OPT-01 首頁入口＋OPT-04 check_alignment＋OPT-06 BYOK＋OPT-07 驗收（戴良維裁示剩下小卡自己完成、不再派工）
+
+- **OPT-07 驗收**：fresh 同步 main `72090bc` 後本機重跑 `npm test` 352/352 PASS（獨立重跑，非建置者自報）；線上 manifest 已含正式五項。線上真呼叫（真瀏覽器模型選用工具）仍未驗。
+- **OPT-01 首頁入口**：首頁「我的課堂卡住了」直接掛微課程對話（`BottleneckForm` 改掛 `MicroCourseChat`），公開 agent network 在首頁內跑；輸入框與送出鈕帶 `data-agent-check="input"/"send"`，送出即同意、揭露文案在輸入框上方明示（中英同步），第一句在首頁內送模型不跳頁。選定假設存紀錄並給續走連結；固定規則降級時文字留裝置、給微課程連結。首頁加 agent-manifest 與 chat.css 連結。
+- **OPT-04 check_alignment**：包工作表 checkSheet 規則成能力 `check_alignment`，輸入 `{goal, evidence_task, lang}`（可加 activities／attempt／accuracy／parallel_task／scaffold），回提醒清單與觸發文字，不打分數；site-actions read action 註冊、manifest `agentTools` 宣告、hocon 成長夥伴 `website_check_alignment` 工具；README 中英加「Call OEW」章（同意／拒絕＝0 外呼／逾時降級），只宣稱已宣告＋自測，跨站真呼叫未驗。
+- **OPT-06 BYOK**：對話畫面加選填金鑰設定（provider 網址、模型、金鑰）；金鑰只存 sessionStorage、只直連老師填的 provider，永不送本站伺服器或預設 Worker（驗證擋本站與 Worker 網域、非 https、帶帳密網址）；清除即回本站額度。manifest `byok_router` 改直連端點、`direct_byok: true`；SPEC §10.1 同步（同源 proxy 構想作廢，AGENTS 金鑰邊界優先）。未驗證：真金鑰真 provider 線上呼叫。
+- **驗證（本機）**：新增測試 check_alignment 行為、BYOK 驗證與儲存、首頁入口標記與文案；`npm test` 360/360 PASS、改動檔 eslint 0 errors（1 既有型警告）、`next typegen` 後 tsc 0 errors、`build:agent` 通過（manifest 含 check_alignment）、`build:cloudflare` 成功，建置產物首頁含 manifest／chat.css 連結。未驗證：部署後線上首頁真瀏覽器送出、官方 check_site 重跑、真手機、BYOK 真呼叫、check_alignment 跨站真呼叫。
 ## 2027-01-02 霸丸：OPT-07 成果分析 analyze_outcomes（小卡正式名單，Dave 同意處理 repo）
 
 - **做了什麼**：成果分析（`analyze_outcomes`）——彙整成果證據清單、計數與單一來源／無數字提醒並排呈現，不下因果結論、不排名，中英同步；確定性規則實作於 `agent/oew/capabilities.js`，經 site-actions 註冊、manifest `agentTools` 與 hocon 成長夥伴 `website_analyze_outcomes` 宣告；文件 `docs/opt-07-agent-capabilities.md` 同步為已建九項。`reflection_guide` 不在正式名單、留著不動。

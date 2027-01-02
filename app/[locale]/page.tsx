@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: PageProps<"/[locale]">): Prom
 export default async function HomePage({ params }: PageProps<"/[locale]">) {
   const { locale } = await params;
   const part = firstCoursePart(locale);
-  const { home, experiment: round, worksheet, navigation } = getMessages(locale);
+  const { home, experiment: round, worksheet, navigation, microCourse } = getMessages(locale);
   const { experiment, bottleneck } = home;
   return (
     <div className={styles.home}>
@@ -98,7 +98,9 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
             <h2 id="bottleneck-heading">{bottleneck.heading}</h2>
           </div>
           <p>{bottleneck.body}</p>
-          <BottleneckForm messages={bottleneck} href={`/${locale}/micro-course`} />
+          <link rel="agent-manifest" href="/agent-manifest.json" />
+          <link rel="stylesheet" href="/agent/chat.css" precedence="default" />
+          <BottleneckForm messages={bottleneck} chatMessages={microCourse} language={locale === "en" ? "en" : "zh"} href={`/${locale}/micro-course`} />
         </section>
       </div>
       <div className={styles.cards}>

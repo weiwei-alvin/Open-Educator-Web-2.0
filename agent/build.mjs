@@ -35,14 +35,15 @@ function manifest({ name, frontMan, brand, description, sampleQueries, router, p
   return {
     brand,
     networks: [{ name, front_man: frontMan, hocon: `./${name}.network.json`, description, tags: ["education"], sample_queries: sampleQueries }],
-    // byok_router 是官方建置工具的必填欄位。依 SPEC §10.1，BYOK 之後做成網站同源
-    // /api/model-proxy；目前畫面沒有輸入金鑰的地方，該路徑尚未實作，不留範本值。
-    llm_router: { base_url: `${router}/default/v1`, mock: false, publisher_funded: true, byok_router: `${oew}/api/model-proxy/v1` },
+    // OPT-06 BYOK：老師金鑰只留瀏覽器分頁、直連老師自己填的 provider，
+    // 永不送本站伺服器（AGENTS 權限邊界）。byok_router 宣告預設直連端點，
+    // 畫面要求老師填自己的 router 與模型才啟用。
+    llm_router: { base_url: `${router}/default/v1`, mock: false, publisher_funded: true, byok_router: "https://api.openai.com/v1" },
     allowed_peers: peers,
     peer_policy: { mode: "closed", deny_origins: [] },
     agent_mcp: { protocol: "nsdeploy-agent-mcp/v1", network: name, front_man: frontMan, available: false, reason: "static" },
     linking: { protocol: "nsdeploy-link/v1", exports: [{ network: name, front_man: frontMan, aliases: [name, frontMan], url: name }], imports: [], link_updates: { mode: "browser-local" } },
-    deployment: { mode: "static", self_contained_runtime: true, browser_mock: false, direct_byok: false, direct_mcp_requires_cors: true, public_mcp_facade: false },
+    deployment: { mode: "static", self_contained_runtime: true, browser_mock: false, direct_byok: true, direct_mcp_requires_cors: true, public_mcp_facade: false },
     actions: { version: 1, module: agentTools.module, bridge: "./bridge/action-bridge.html", agentTools: agentTools.names },
   };
 }
@@ -65,7 +66,7 @@ function buildNetwork(out, source, replacements, options) {
 
 function copyChat(out) {
   mkdirSync(path.join(out, "agent"), { recursive: true });
-  for (const file of ["chat.js", "chat.css", "hypotheses.js", "handoff.js", "evidence-first.js"]) cpSync(path.join(HERE, "shared", file), path.join(out, "agent", file));
+  for (const file of ["chat.js", "chat.css", "hypotheses.js", "handoff.js", "evidence-first.js", "byok.js"]) cpSync(path.join(HERE, "shared", file), path.join(out, "agent", file));
 }
 
 /** 給教學導師與成長夥伴讀的單元重點，直接取自課程檔，不另外寫一份。 */
@@ -124,7 +125,7 @@ export function build({ publicDir = path.join(ROOT, "public"), callerDir = path.
   writeJson(path.join(publicDir, "agent/unit-1.json"), unitSummary());
   logs.push(buildNetwork(publicDir, path.join(HERE, "oew/oew_micro_course.hocon"), { OEW_ORIGIN: oew, TUTOR_MODULES: tutorModules(oew) }, {
     name: "oew_micro_course", frontMan: "growth_companion", brand: "Open Educator Web", router, oew, peers: [],
-    agentTools: { module: "./agent/site-actions.js", names: ["open_unit", "assessment_quality_review", "material_to_task", "answer_diagnosis", "reflection_guide", "adapt_content", "scenario_practice", "plan_path", "rehearse_conversation", "analyze_outcomes"] },
+    agentTools: { module: "./agent/site-actions.js", names: ["open_unit", "assessment_quality_review", "material_to_task", "answer_diagnosis", "reflection_guide", "adapt_content", "scenario_practice", "plan_path", "rehearse_conversation", "analyze_outcomes", "check_alignment"] },
   }));
   // 給外部呼叫端的入口：同一份 network，但 manifest 不列 site action。
   // 只要 manifest 有 actions，參考 runtime 就會先載入 bridge；bridge 壞掉會卡住整個邀請，即使什麼都沒分享。

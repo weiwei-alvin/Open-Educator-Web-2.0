@@ -321,7 +321,7 @@ Open Stack 開放書庫是小卡為回應 peer composition 提出的架構，**�
 - **預設模式必做**：老師與評審不用貼 key 就能跑真的 agent。瀏覽器 → Cloudflare Worker → Cloudflare Workers AI（env.AI binding，無外部金鑰）；模型鎖定 `@cf/meta/llama-3.3-70b-instruct-fp8-fast`，免費額度限流寫死（每日 200、每小時 60、session 30、IP 每天 10 session），超限降 scripted 明說。Worker 不記錄對話內容；同意畫面告知輸入經 Worker 送 Cloudflare Workers AI。
 - **零費用硬上限**：預設模式用 Cloudflare Workers AI 免費額度，不綁付費模型金鑰；限流寫死（每日 200 次、每小時 60 次、單一 session 30 次、單一 IP 每天 10 個 session），環境變數只能調低。超限即降回 scripted 並明說，不產生費用；額度跨 50% 與 80% 記錄警示（不記錄對話內容）。IP 只存每天更換的加密雜湊。
 - 現有 Worker 是透傳訪客 key 的 BYOK proxy，**不能直接當預設模式**；預設模式用獨立 endpoint 與獨立規矩，兩種模式不得混用金鑰。公開預設 endpoint 須短效 session token、per-IP 限流、模型 allowlist、max tokens、預算熔斷與 kill switch；Origin 檢查不足以防濫用。示範呼叫端網域加入 allowlist，但同套 token 與限流。
-- **BYOK 之後再加**：金鑰只留老師瀏覽器、只送選定 router，永不進 URL、manifest、network spec、prompt、action arguments、traces、analytics 或 peer-site requests。若做 BYOK，proxy 做成 2.0 網站同源路徑（例如 `/api/model-proxy`），不用獨立 workers.dev 網域；訪客金鑰不送伺服器儲存、不記錄。官方建置工具要求填 `byok_router`，正式版不得留範本值。
+- **BYOK（OPT-06，2027-01-02 實作；戴良維裁示必須做）**：金鑰只留老師瀏覽器分頁（sessionStorage，關分頁消失）、只送老師自己填的 provider 網址，永不進 URL、manifest、network spec、prompt、action arguments、traces、analytics 或 peer-site requests，也永不送本站伺服器（AGENTS 權限邊界優先於先前同源 proxy 構想，該構想作廢）。畫面要求老師填 OpenAI 相容 provider 網址、模型與金鑰；本站與預設 Worker 網域被擋下。manifest `byok_router` 宣告預設直連端點 `https://api.openai.com/v1`，`direct_byok: true`。未驗證：真金鑰真 provider 線上呼叫。
 - **scripted fallback**：預算熔斷、模型不可用或格式驗證失敗時降回預寫選項樹，誠實標示。評審期間不得讓額度用完，否則官方檢查的「模型有回應」會失敗。
 - 免費額度為全站共用上限，超限自動降級為固定選項樹並明說，不產生費用。
 - 測試：單元（狀態機、進度計算、內容 Schema、預算帳本）、整合（RLS 權限、同意流程、限流熔斷）、E2E（驗收路徑全程、中英切換、手機版面、跨網域載入）。本機通過、CI 通過、已部署、真人試用分開陳述。

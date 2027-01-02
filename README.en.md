@@ -80,7 +80,7 @@ No environment variables are needed right now. `.env.example` only lists the var
 
 ## Micro-course (door two)
 
-- Homepage "My lesson is stuck" → `/[locale]/micro-course` → unit 1 → worksheet → three-card summary.
+- Homepage "My lesson is stuck" runs the public agent network on the homepage itself (sending is the consent step, disclosed above the input) → the chosen hypothesis is saved → `/[locale]/micro-course` → unit 1 → worksheet → three-card summary.
 - The fixed-option questions, hypotheses and drafts live in `content/option-tree.ts`; the rules are in `lib/micro-course/tree.ts`. No model is involved.
 - Browser test: `cd agent/tests && npm ci && npm run test:door` (needs Chrome; the AI part uses a fake model).
 - Taking it into the classroom, classroom reports and the three-sentence reflection live at `/[locale]/courses/<course>/practice`; the state rules are in `lib/portfolio/practice.ts`: state is computed from saved records, never stored separately, and a missing earlier step blocks the next one. The browser test is `npm run test:practice`.
@@ -94,6 +94,18 @@ No environment variables are needed right now. `.env.example` only lists the var
 - A unit-1 method card (`method-card`) needs at least one source, or the build is blocked.
 - Consent boundary (ticket 19): before consent, the browser only requests files from the demo page's own origin, and answering the fixed questions sends no requests at all; `npm run test:consent` records every request into `agent/tests/results/consent-network.json`. On a machine without a browser, run `npm run build` first, then in `agent/tests` run `PREBUILT=1 node consent.node.mjs allow` (or `decline`): it runs the same page code against a fake DOM and records every fetch and module load the page makes. It is not Chrome.
 - Browser tests: `npm run test:handback`, `npm run test:story` (in `agent/tests`).
+
+## Call OEW (OPT-04)
+
+Other sites or AIs can call OEW's public capabilities. The current claim is only
+"declared + self-tested": capabilities are declared in `actions.agentTools` in
+`agent-manifest.json` and run as read actions through the bridge
+(`./bridge/action-bridge.html`), writing nothing. Cross-site live calls are not
+yet claimed as verified.
+
+- `check_alignment`: input `{ goal, evidence_task, lang }` (optionally `activities`, `attempt`, `accuracy`, `parallel_task`, `scaffold`); returns reminders (each with `id`, field, triggering words and a message), with no score. The rules share their source with the worksheet `checkSheet`; they read textual cues only and can be wrong.
+- Other declared capabilities: see `docs/opt-07-agent-capabilities.md`.
+- Consent / decline / timeout: the caller shows the full text first; only on consent does it invite once. Declining means zero external requests. On timeout or model unavailability it says so and degrades to fixed rules, never faking an AI reply. The demo caller (`agent/caller/`) implements this path, with zero pre-consent requests recorded by tests.
 
 ## My learning
 

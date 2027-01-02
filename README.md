@@ -67,7 +67,7 @@ npm run dev      # http://localhost:3000 ，會導向 /zh
 
 ## 微課程（門二）
 
-- 首頁「我的課堂卡住了」→ `/[locale]/micro-course` → 單元一 → 工作表 → 三卡摘要。
+- 首頁「我的課堂卡住了」直接在首頁跑公開 agent network（送出即同意，輸入框上方明示送出內容去向）→ 選定假設後存紀錄 → `/[locale]/micro-course` → 單元一 → 工作表 → 三卡摘要。
 - 固定選項的題目、假設與草稿都在 `content/option-tree.ts`，規則在 `lib/micro-course/tree.ts`；不經過模型。
 - 瀏覽器測試：`cd agent/tests && npm ci && npm run test:door`（需要 Chrome；AI 部分用假模型）。
 - 帶進教室、課堂回報與三句話反思在 `/[locale]/courses/<課程>/practice`，狀態規則在 `lib/portfolio/practice.ts`：狀態由已存的紀錄算出來，不另外儲存，缺前一步就不能往下走。瀏覽器測試是 `npm run test:practice`。
@@ -81,6 +81,16 @@ npm run dev      # http://localhost:3000 ，會導向 /zh
 - 單元一的方法卡（`method-card`）至少要有一筆出處，沒有就擋下建置。
 - 同意邊界（票 19）：同意前瀏覽器只向示範頁自己的網域要檔案，回答固定問題時不發出任何請求；`npm run test:consent` 記下每一個請求，存成 `agent/tests/results/consent-network.json`。沒有瀏覽器的機器可以先 `npm run build`，再到 `agent/tests` 執行 `PREBUILT=1 node consent.node.mjs allow`（或 `decline`）：用假 DOM 跑同一份頁面程式，記下頁面發出的每一個 fetch 與模組載入；不是 Chrome。
 - 瀏覽器測試：`npm run test:handback`、`npm run test:story`（在 `agent/tests`）。
+
+## Call OEW（OPT-04）
+
+其他網站或 AI 可以呼叫 OEW 的公開能力。現況只宣稱「已宣告＋自測」：能力在
+`agent-manifest.json` 的 `actions.agentTools` 宣告，經 bridge（`./bridge/action-bridge.html`）
+以 read action 執行，不寫入資料；尚未宣稱跨站真呼叫已驗證。
+
+- `check_alignment`：輸入 `{ goal, evidence_task, lang }`（可加 `activities`、`attempt`、`accuracy`、`parallel_task`、`scaffold`），回傳提醒清單（每項含 `id`、欄位、觸發文字與訊息），不打分數。規則與工作表 `checkSheet` 同源，只看文字線索、可能誤判。
+- 其餘已宣告能力見 `docs/opt-07-agent-capabilities.md`。
+- 同意／拒絕／逾時：呼叫方先顯示完整送出內容，老師同意才邀請一次；拒絕＝不發出任何對外請求（0 外呼）；逾時或模型不可用時明說並降級固定規則，不假裝 AI 回覆。示範呼叫端（`agent/caller/`）即此路徑的實作，同意前零請求有測試記錄。
 
 ## 我的學習
 
