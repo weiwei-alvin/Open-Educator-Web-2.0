@@ -1,5 +1,11 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-02（小卡：示範呼叫端 JSON 外露與英文 AI 內容修復）
+最後更新：2027-01-02（球球：文件狀態同步＋示範呼叫端線上證據入 repo）
+## 2027-01-02 球球：過期文件狀態同步＋同意卡／摘要證據入 repo（小卡派工）
+
+- **線上驗證事實**：示範呼叫端 2027-01-02 真瀏覽器線上中英各走完一次（同意卡、邀請、選假設、交回摘要、打開 OEW 微課程頁）。發現兩問題：中文格式失敗外露原始 JSON、英文流程 AI 回中文——小卡已修推 main（`4aa0313`），Worker 部署待核准、修復後線上重走未驗，文件照實記載不宣稱線上已消失。同意前零請求只有本機量測、線上未驗；真手機未驗。
+- **同步**：`submission-copy-en.md` 誠實狀態與待定事項、`README.en.md`、`evidence/judge-walk/README.md`（邀請摘要勾選並註明兩問題）、OPT-05 清單、本檔。兩場截止分清寫入 submission-copy 與 OPT-05 清單：Beyond 2027-01-04 06:00 台北、OPT-05（Open Agentic Web）2027-01-12 台北，不同場。
+- **證據入 repo**：`evidence/judge-walk/demo-caller-online-verification-20270102.md`（中英步驟、摘要要點、兩問題原文要點、未驗證項）＋線上頁面 PDF 4 份（`07-demo-caller-consent-{zh,en}-online-20270102.pdf`、`08-demo-caller-summary-{zh,en}-online-20270102.pdf`，來源為同次真瀏覽器線上輸出）。2027-01-01 同意卡截圖仍存小卡工作區未入 repo，文件已註明。
+- **核對**：開工 pull 最新 main `4aa0313`，內容檔未動、part 登記不變，未覆蓋他人。
 ## 2027-01-02 小卡：示範呼叫端兩問題修復（球球線上驗證發現，小艾老師裁示小卡修）
 
 - **問題 1**：中文 AI 假設格式驗證失敗時頁面外露原始 JSON。根源：`chat.js` settle 無條件顯示回覆，schema_invalid 時回覆夾帶原始假設 JSON。修法：`looksLikeRawHypotheses` 攔截，格式失敗或夾帶 JSON 一律不顯示原始內容，乾淨降級固定規則並明說；hocon 明令不得把原始 JSON 貼給老師。

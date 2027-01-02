@@ -1,4 +1,4 @@
-# Open Educator Web — English submission copy (final draft, 2027-01-01)
+# Open Educator Web — English submission copy (final draft, updated 2027-01-02)
 
 球球整理定版草稿，來源：FIX-23 英文草稿（`docs/submission/FIX-22-23-24-prep.md`）、
 OPT-05 清單核對（`docs/submission/OPT-05-checklist-status.md`）、judge-walk 證據清單
@@ -70,10 +70,20 @@ with their source honestly labelled there.
 - **Feedback backend not wired.** The feedback form exists, but its Worker is
   not deployed and `FEEDBACK_WORKER_URL` is not set, so submitting honestly
   returns "unavailable" instead of pretending to save.
-- **Demo caller live.** The cross-site demo caller is deployed at
-  https://oew-demo-caller.pages.dev (2027-01-01). Consent-card and
-  pre-consent zero-request evidence were collected against the deployed
-  build; a completed invite-and-handback summary is not yet collected.
+- **Demo caller live, full flow walked online.** The cross-site demo caller
+  is deployed at https://oew-demo-caller.pages.dev (2027-01-01). On
+  2027-01-02 the full flow was walked online in both Chinese and English:
+  fixed questions, consent card, one invite, hypothesis choice, handback
+  summary, and opening the OEW micro-course page (record and page PDFs in
+  `evidence/judge-walk/demo-caller-online-verification-20270102.md`). That
+  walk found two problems — raw JSON shown to the teacher when hypothesis
+  formatting failed in Chinese, and Chinese AI content in the English flow.
+  Fixes were pushed to main on 2027-01-02 (commit `4aa0313`), but the Worker
+  part still needs a deployment (pending approval) and the fixed flow has
+  not yet been re-walked online, so we do not claim the problems are gone
+  live. Pre-consent zero-request evidence is a local measurement against the
+  deployed build only; online zero-request and real-phone checks are not
+  yet verified.
 - **Agent manifest.** The public manifest now carries production router URLs
   (checked live on 2027-01-01; earlier localhost template values are gone),
   but `agent_mcp.available` is still `false`.
@@ -94,5 +104,9 @@ with their source honestly labelled there.
 
 - 戴良維最後確認本稿措辭（定版草稿，非已投稿）。
 - <2 分鐘 YouTube 錄製與連結補上。
-- 示範呼叫端部署核准後，補同意卡截圖、同意前零請求紀錄、邀請走完摘要。
+- 示範呼叫端修復（`4aa0313`）的 Worker 部署核准＋部署後線上重走中英流程；
+  同意前零請求線上量測與真手機驗證。同意卡／邀請摘要證據已入
+  `evidence/judge-walk/`（2027-01-02 線上 PDF＋紀錄）。
+- 兩場投稿截止分清：Beyond 截止 2027-01-04 06:00 台北；OPT-05
+  （Open Agentic Web）截止 2027-01-12 台北，兩者不同場。
 - check_site P1–P6 在能直連公開站的 Chrome 機器重跑。

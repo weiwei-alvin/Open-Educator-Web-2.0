@@ -26,15 +26,24 @@
   `05-micro-course-preconsent-en-20270101-1920px.png`
 - [x] agent 描述截圖 — 2027-01-01，球球
   `06-agent-manifest-20270101-1920px.png`
-- [x] 示範呼叫端同意卡截圖 — 2027-01-01，小卡，示範呼叫端已上線
-  https://oew-demo-caller.pages.dev（部署 commit `6480489`）；截圖以同一
-  建置產物本機 headless（390×844）拍攝、誠實標示非線上實拍，存小卡
-  工作區 `your_files/oew-2.0/screenshots/demo-caller-consent-390.png`
-  （未入本 repo），紀錄見 `PROGRESS.md` 2027-01-01 部署段
+- [x] 示範呼叫端同意卡 — 2027-01-02，球球，真瀏覽器線上
+  https://oew-demo-caller.pages.dev 中英各一次，頁面 PDF 入 repo：
+  `07-demo-caller-consent-zh-online-20270102.pdf`、
+  `07-demo-caller-consent-en-online-20270102.pdf`，紀錄見
+  `demo-caller-online-verification-20270102.md`。另 2027-01-01 小卡以同一
+  建置產物本機 headless（390×844）拍的截圖存小卡工作區
+  `your_files/oew-2.0/screenshots/demo-caller-consent-390.png`（未入本 repo）
 - [x] 同意前網路紀錄零請求 — 2027-01-01，小卡，同一建置產物本機
   headless 走完四題固定問題：同意前 39 請求全為本站、外部請求 0，
-  紀錄見 `PROGRESS.md` 2027-01-01 部署段（本機產物量測，非線上 DevTools）
-- [ ] 同意後一次邀請走完＋交回摘要（待蒐集：線上瀏覽器邀請未走完）
+  紀錄見 `PROGRESS.md` 2027-01-01 部署段（本機產物量測；線上 DevTools
+  零請求未驗，真手機未驗）
+- [x] 同意後一次邀請走完＋交回摘要 — 2027-01-02，球球，真瀏覽器線上
+  中英各走完（同意卡→邀請→選假設→交回摘要→打開 OEW 微課程頁），
+  摘要頁面 PDF：`08-demo-caller-summary-zh-online-20270102.pdf`、
+  `08-demo-caller-summary-en-online-20270102.pdf`，紀錄見
+  `demo-caller-online-verification-20270102.md`。該次發現兩問題：中文
+  格式失敗外露原始 JSON、英文流程 AI 回中文；小卡已修推 main
+  （`4aa0313`），Worker 部署待核准、修復後線上重走未驗
 - [ ] check_site 頁面檢查（Chrome 機器重跑）結果原文 — 2027-01-01 球球實跑，
   中英微課程頁檔案面各 22 項全 PASS，頁面檢查 P1 因本機網路環境
   `net::ERR_SSL_PROTOCOL_ERROR` 未完成（P2-P6 未檢查），原文與方法見
