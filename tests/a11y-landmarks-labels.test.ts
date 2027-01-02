@@ -61,7 +61,9 @@ test("header DOM order matches the visual order, with no positive tabIndex", () 
   // Grid placement keeps the phone top row and desktop row as before.
   const css = read("components/SiteHeader.module.css");
   assert.match(css, /\.backup \{ grid-column: 2; grid-row: 1;/);
-  assert.match(css, /@media \(min-width: 62rem\) \{[\s\S]*?\.nav \{ grid-column: 2; grid-row: 1; \}/);
+  assert.match(css, /@media \(min-width: 62rem\) \{[\s\S]*?\.nav \{ grid-column: 2; grid-row: 1;/);
+  // Brand is one horizontal line, never a stacked column (2027-01-02).
+  assert.match(css, /\.brand \{[^}]*white-space: nowrap;/);
   assert.match(css, /\.backup \{ grid-column: 3; \}/);
   assert.match(css, /\.language \{ grid-column: 4; \}/);
 });

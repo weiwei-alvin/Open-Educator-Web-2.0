@@ -1,5 +1,12 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-02（小卡：英文「已開課」改 Available courses）
+最後更新：2027-01-02（小卡：頁首 logo 改橫排）
+## 2027-01-02 小卡：頁首 logo 改橫排（小艾老師裁示）
+
+- **問題**：品牌名 Open／Educator／Web 直排三行撐高導覽列（品牌欄被導覽擠窄而換行）。
+- **修法**：`SiteHeader.module.css` 品牌改圖示＋「Open Educator Web」單行橫排（nowrap、不縮欄），桌面 grid 改品牌 auto＋導覽靠右單行不換行，窄桌面（62–75rem）縮字級與間距；手機品牌、Backup、語言、漢堡同列。圖示與配色不動，頁尾無品牌直排。
+- **驗證（本機）**：`npm test` 323/323、lint 0 errors（6 既有 warnings）、build:cloudflare 成功；headless 1280 與 390（手機模擬）截圖頁首皆單行、高 61px、無水平溢出，中英同。未驗證：部署後線上頁面、真手機。
+
+
 ## 2027-01-02 小卡：英文「已開課」Open courses 改 Available courses（小艾老師裁示）
 
 - **問題**：Open courses 易誤解為免費開放課程（MOOC）。

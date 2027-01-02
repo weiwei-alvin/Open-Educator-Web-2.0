@@ -8,15 +8,19 @@
   align-items: center;
   column-gap: var(--space-3);
 }
+/* Brand stays one horizontal line (icon + name); it must never wrap
+   into a stacked column that stretches the header (2027-01-02 ruling). */
 .brand {
   font-family: var(--font-latin);
-  font-size: 1.25rem;
+  font-size: 1.125rem;
   font-weight: 600;
   gap: var(--space-2);
+  white-space: nowrap;
+  flex: 0 0 auto;
 }
 .logo { width: 32px; height: 32px; flex: 0 0 auto; }
 @media (min-width: 62rem) {
-  .logo { width: 40px; height: 40px; }
+  .logo { width: 36px; height: 36px; }
 }
 .inner a {
   display: inline-flex;
@@ -102,10 +106,24 @@
 }
 
 @media (min-width: 62rem) {
-  .inner { grid-template-columns: 1fr auto auto auto; }
-  .nav { grid-column: 2; grid-row: 1; }
+  .inner {
+    grid-template-columns: auto minmax(0, 1fr) auto auto;
+    column-gap: var(--space-2);
+    padding-block: 0.5rem;
+    padding-inline: 1.25rem;
+  }
+  .nav { grid-column: 2; grid-row: 1; justify-self: end; }
+  .nav ul { flex-wrap: nowrap; column-gap: 0.75rem; }
+  .nav a { white-space: nowrap; }
   .backup { grid-column: 3; }
   .language { grid-column: 4; }
+}
+/* Narrow desktop: shrink type and gaps so brand + nav stay one row. */
+@media (min-width: 62rem) and (max-width: 74.99rem) {
+  .brand { font-size: 1rem; gap: var(--space-1); }
+  .logo { width: 30px; height: 30px; }
+  .nav ul { column-gap: 0.5rem; }
+  .nav a { font-size: 0.8125rem; }
 }
 
 .header { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--color-bg) 92%, transparent); backdrop-filter: blur(8px); }
