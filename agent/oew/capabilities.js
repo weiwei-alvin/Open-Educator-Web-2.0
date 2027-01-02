@@ -208,6 +208,39 @@ export function scenarioPractice(input = {}) {
   };
 }
 
+/** 路徑規劃：依起點、目標與可用時間排固定階段與每階段證據點。不保證成效。 */
+export function planPath(input = {}) {
+  const locale = input.locale;
+  const start = text(input.start);
+  const goal = text(input.goal);
+  const minutes = Number(input.minutes) > 0 ? Math.round(Number(input.minutes)) : null;
+  const gaps = [];
+  const add = (id, zh, english) => gaps.push({ id, message: pick(locale, zh, english) });
+  if (!start) add("start-missing", "還沒有起點（學生現在會什麼）；沒有起點，路徑只能從頭排起。", "No starting point yet (what students can already do); without it, the path can only start from zero.");
+  if (!goal) add("goal-missing", "還沒有目標；先寫下最後要學生做到什麼，路徑才有終點。", "No goal yet; write what students should finally be able to do, so the path has an end.");
+  if (!minutes) add("time-missing", "還沒有可用時間（分鐘）；先估一個總時間，階段才排得下。", "No available time in minutes yet; estimate a total so the stages can fit.");
+  const share = (ratio) => (minutes ? Math.max(1, Math.round(minutes * ratio)) : null);
+  const stage = (zhName, enName, ratio, zhEvidence, enEvidence) => ({
+    name: pick(locale, zhName, enName),
+    minutes: share(ratio),
+    evidencePoint: pick(locale, zhEvidence, enEvidence),
+  });
+  return {
+    ok: true,
+    capability: "plan_path",
+    start: start || null,
+    goal: goal || null,
+    totalMinutes: minutes,
+    gaps,
+    stages: [
+      stage("起點確認", "Check the starting point", 0.2, "用一小題確認學生現在會什麼，記下幾位做到。", "One small task to confirm what students can do now; note how many manage it."),
+      stage("引導練習", "Guided practice", 0.5, "有提示的練習，收集一份作答看卡在哪裡。", "Practice with support; collect one piece of work to see where students get stuck."),
+      stage("獨立產出", "Independent production", 0.3, "拿掉提示的產出，和目標逐項對照。", "Production without support, compared item by item against the goal."),
+    ],
+    limits: pick(locale, "這是固定三階段模板，不是依內容生成的課表；時間分配與成效請您依班級狀況調整判斷。", "This is a fixed three-stage template, not a timetable generated from your content; adjust timing and judge effect for your class yourself."),
+  };
+}
+
 /** 已建能力清單：宣告與實作的單一來源。未列在這裡的能力就是未建，不宣告。 */
 export const capabilities = [
   { name: "assessment_quality_review", run: reviewAssessmentQuality },
@@ -216,4 +249,5 @@ export const capabilities = [
   { name: "reflection_guide", run: guideReflection },
   { name: "adapt_content", run: adaptContent },
   { name: "scenario_practice", run: scenarioPractice },
+  { name: "plan_path", run: planPath },
 ];

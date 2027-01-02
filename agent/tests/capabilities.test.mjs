@@ -1,8 +1,8 @@
-// OPT-07：六項抽象能力可跑、宣告與實作一致、未建不宣告。
+// OPT-07：七項抽象能力可跑、宣告與實作一致、未建不宣告。
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { capabilities, reviewAssessmentQuality, materialToTask, diagnoseAnswer, guideReflection, adaptContent, scenarioPractice } from "../oew/capabilities.js";
+import { capabilities, reviewAssessmentQuality, materialToTask, diagnoseAnswer, guideReflection, adaptContent, scenarioPractice, planPath } from "../oew/capabilities.js";
 
 test("評量品質審查：抓出模糊目標、只認得的任務與不可數規準", () => {
   const r = reviewAssessmentQuality({ goal: "學生了解現在完成式", task: "四選一選擇題，選出正確答案", criteria: ["答對"] });
@@ -74,9 +74,19 @@ test("情境練習：缺情境／角色／句型逐項提醒，齊全給流程",
   assert.doesNotMatch(JSON.stringify(en), /[\u3400-\u9fff]/);
 });
 
-test("宣告與實作一致：manifest、hocon、site-actions 只宣告已建六項加 open_unit", () => {
+test("路徑規劃：缺起點／目標／時間逐項提醒，時間有分配", () => {
+  assert.deepEqual(planPath({}).gaps.map((g) => g.id), ["start-missing", "goal-missing", "time-missing"]);
+  const r = planPath({ start: "會認讀單字", goal: "寫出完整句子", minutes: 40 });
+  assert.equal(r.gaps.length, 0);
+  assert.equal(r.stages.length, 3);
+  assert.ok(r.stages.every((s) => s.minutes > 0 && s.evidencePoint));
+  const en = planPath({ locale: "en", start: "Reads words", goal: "Writes sentences", minutes: 40 });
+  assert.doesNotMatch(JSON.stringify(en), /[\u3400-\u9fff]/);
+});
+
+test("宣告與實作一致：manifest、hocon、site-actions 只宣告已建七項加 open_unit", () => {
   const names = capabilities.map((c) => c.name);
-  assert.deepEqual(names, ["assessment_quality_review", "material_to_task", "answer_diagnosis", "reflection_guide", "adapt_content", "scenario_practice"]);
+  assert.deepEqual(names, ["assessment_quality_review", "material_to_task", "answer_diagnosis", "reflection_guide", "adapt_content", "scenario_practice", "plan_path"]);
   const build = readFileSync(new URL("../build.mjs", import.meta.url), "utf8");
   const hocon = readFileSync(new URL("../oew/oew_micro_course.hocon", import.meta.url), "utf8");
   const actions = readFileSync(new URL("../oew/site-actions.js", import.meta.url), "utf8");

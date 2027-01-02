@@ -4,7 +4,7 @@
 唯一保留的對外呼叫是 Open Docent 的 `suggest_exhibition`，本批不新增任何對外呼叫，
 也不在本 repo 假裝已接上它（無可驗證的 peer 宣告就不宣告）。
 
-## 已建六項（優先三項＋反思引導，確定性規則，不是 AI 生成）
+## 已建七項（優先三項＋反思引導，確定性規則，不是 AI 生成）
 
 實作單一來源：`agent/oew/capabilities.js`；經 `agent/oew/site-actions.js` 註冊為
 OEW 頁面 site actions，`agent/build.mjs` 在 manifest `agentTools` 宣告，
@@ -19,6 +19,7 @@ OEW 頁面 site actions，`agent/build.mjs` 在 manifest `agentTools` 宣告，
 | 反思引導 | `reflection_guide` | 把課前預測、課堂觀察與證據並排，回缺漏提醒與三個對照問題，中英同步 | 不判定成敗、不歸因；結論由老師依證據判斷 |
 | 內容調整 | `adapt_content` | 依原文與目標讀者給改寫檢查清單與缺漏提醒（長句、術語未解釋），中英同步 | 不生成改寫稿冒充完成；來源與授權由老師檢查 |
 | 情境練習 | `scenario_practice` | 依情境、角色與目標句型組示範→輪替→獨立的固定流程與觀察點，中英同步 | 不生成對話、不判定學生表現 |
+| 路徑規劃 | `plan_path` | 依起點、目標與可用時間排固定三階段與每階段證據點，中英同步 | 不保證成效；時間分配由老師調整 |
 
 ## 未建（不宣告）
 
@@ -28,5 +29,5 @@ OEW 頁面 site actions，`agent/build.mjs` 在 manifest `agentTools` 宣告，
 
 ## 驗證
 
-- `agent/tests/capabilities.test.mjs`：六項行為、英文無中文、空素材拒絕、反思缺漏提醒、宣告一致。
+- `agent/tests/capabilities.test.mjs`：七項行為、英文無中文、空素材拒絕、反思缺漏提醒、宣告一致。
 - 未驗證：部署後線上頁面實際呼叫、真模型是否正確選用工具。
