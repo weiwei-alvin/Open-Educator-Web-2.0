@@ -99,7 +99,8 @@ export function Route({
           <li>
             <span>{m.worksheet}</span>
             {planStatus}
-            <Link href={`${courseUrl}/unit-3`}>{m.openWorksheet}</Link>
+            {/* OPT-03 deep link: land on the worksheet itself, prefill already in place. */}
+            <Link href={`${courseUrl}/unit-3#field-evidence_task`}>{m.openWorksheet}</Link>
           </li>
           <li>
             <span>{m.prediction}</span>

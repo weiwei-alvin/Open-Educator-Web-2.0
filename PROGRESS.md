@@ -1,5 +1,10 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-02（球球：文件狀態同步＋示範呼叫端線上證據入 repo）
+最後更新：2027-01-02（小卡：Worker 部署驗證＋OPT-03 UI 對齊檢查建議套用）
+## 2027-01-02 小卡：Worker 部署＋OPT-03 UI（小艾老師核准部署；OPT-03 由芋圓轉小卡）
+
+- **Worker 部署**：`oew-default-mode` 已部署 main `4aa0313` 的 `detectLanguage` 修正（Cloudflare 連接器上傳 7 模組，綁定照現行、secret 以 keep_bindings 保留未動、其他設定未改）。煙霧測試：`/default/status` 帶正式 Origin 回 200 `{"mode":"agent"}`；session token 簽發正常（secret 有保留）；英文診斷請求線上回 agent 假設且無中文；英文固定規則本機驗證無中文。未驗證：線上同意流程中英重走、真手機。
+- **OPT-03 UI**：對齊檢查每項提醒（topic-changed 除外）新增建議寫法與「套用到」按鈕——建議遷移任務（evidence／parallel）、作答率／正確率標準（attempt／accuracy，含數字）、活動追加產出任務、提示退場、成果改寫；固定模板帶入老師已寫的主題，不是 AI，按下套用才填入且可再改（活動為追加不覆蓋）。新增 `lib/portfolio/check-suggestions.ts`，Worksheet 檢查清單顯示建議＋套用（鎖定時不顯示套用），中英訊息同步、檢查說明改為按下套用才填。微課程 Route 工作表連結深連結 `unit-3#field-evidence_task`，預填（fromDifficulty）照舊解析進工作表；agent 路徑預填維持空（假設不是任務，不預填證據欄，既有規則不變）。
+- **驗證（本機）**：新增 `tests/opt03-check-suggestions.test.ts` 9 項（套用後該提醒消失、中英、追加不覆蓋、topic-changed 無建議、深連結錨點、預填解析），`npm test` 334/334、lint 0 errors（6 既有 warnings）、check:content 與 build:agent 通過；tsc 改動檔無錯誤（PageProps 為新 worktree 未 typegen 的既有環境問題）；build:cloudflare 因 node_modules symlink 與 Turbopack 不合失敗，非本次改動。未驗證：真瀏覽器／手機套用流程、部署後線上頁面、深連結捲動位置。
 ## 2027-01-02 球球：過期文件狀態同步＋同意卡／摘要證據入 repo（小卡派工）
 
 - **線上驗證事實**：示範呼叫端 2027-01-02 真瀏覽器線上中英各走完一次（同意卡、邀請、選假設、交回摘要、打開 OEW 微課程頁）。發現兩問題：中文格式失敗外露原始 JSON、英文流程 AI 回中文——小卡已修推 main（`4aa0313`），Worker 部署待核准、修復後線上重走未驗，文件照實記載不宣稱線上已消失。同意前零請求只有本機量測、線上未驗；真手機未驗。

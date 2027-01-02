@@ -35,7 +35,7 @@ export const worksheet: Translation<typeof source> = {
   check: {
     title: "Check whether it lines up",
     button: "Check goal, evidence and activities",
-    note: "These are fixed rules that only look at the words you used. This is not AI and it can be wrong. It won’t change anything for you; you decide.",
+    note: "These are fixed rules that only look at the words you used. This is not AI and it can be wrong. A suggested wording is only filled in if you press apply, and you can edit it afterwards.",
     clear: "Nothing seems out of line. That doesn’t prove the plan will work. What happens in class will tell you.",
     found: "Places worth another look: {n}",
     missingRequired: "These boxes are still empty, and the plan cannot be finished without them: {fields}",
@@ -85,6 +85,9 @@ export const worksheet: Translation<typeof source> = {
       "You have marked {n} reminder(s) as not applicable on this device, so the same trigger words will not show them again. The marks stay on this device, are never sent, and travel with your backup so these fixed rules can be calibrated later.",
     restore: "Show all reminders again",
     go: "Go to “{field}”",
+    suggestion: "One way to write it: {text}",
+    apply: "Apply to “{field}”",
+    applied: "Applied to “{field}”. You can edit it.",
   },
   finish: {
     title: "Finish the plan",

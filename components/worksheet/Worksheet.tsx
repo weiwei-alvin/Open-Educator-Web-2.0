@@ -17,6 +17,7 @@ import {
   visibleChecks,
 } from "@/lib/portfolio/check-calibration";
 import { checkSheet, type Check } from "@/lib/portfolio/checks";
+import { applySuggestion, suggestionFor, type CheckSuggestion } from "@/lib/portfolio/check-suggestions";
 import { planMarkdown } from "@/lib/portfolio/export";
 import {
   changedSincePlan,
@@ -92,6 +93,12 @@ export function Worksheet({ locale, courseId, units, block, closing, messages: m
       .replace("{context}", (check.context ?? []).join(locale === "zh" ? "、" : ", "));
   const dismiss = (check: Check) =>
     write(CALIBRATION_KEY, JSON.stringify(dismissCheck(calibration, check)));
+  // OPT-03: apply a suggested transfer task / standard only on the teacher's press.
+  const apply = (suggestion: CheckSuggestion) => {
+    change({ sheet: { ...sheet, answers: applySuggestion(sheet.answers, plan.fields, suggestion) } });
+    announce(m.check.applied.replace("{field}", label(suggestion.field)));
+    focus(suggestion.field);
+  };
   const missingRequired = checking ? missingFields(plan.fields) : [];
   const saved = record?.plan;
   const locked = record !== undefined && isLocked(record);
@@ -301,20 +308,33 @@ export function Worksheet({ locale, courseId, units, block, closing, messages: m
               )}
               {checks.length > 0 && (
                 <ul className={styles.checks}>
-                  {checks.map((check) => (
-                    <li key={check.id}>
-                      <p>{m.check.items[check.id]}</p>
-                      <p className={`muted small ${styles.reason}`}>{reason(check)}</p>
-                      <div className={styles.checkActions}>
-                        <button type="button" className={styles.go} onClick={() => focus(check.field)}>
-                          {m.check.go.replace("{field}", label(check.field))}
-                        </button>
-                        <button type="button" className={styles.go} onClick={() => dismiss(check)}>
-                          {m.check.dismiss}
-                        </button>
-                      </div>
-                    </li>
-                  ))}
+                  {checks.map((check) => {
+                    const suggestion = suggestionFor(check, plan.fields, locale);
+                    return (
+                      <li key={check.id}>
+                        <p>{m.check.items[check.id]}</p>
+                        <p className={`muted small ${styles.reason}`}>{reason(check)}</p>
+                        {suggestion && (
+                          <p className="prose">
+                            {m.check.suggestion.replace("{text}", () => suggestion.text)}
+                          </p>
+                        )}
+                        <div className={styles.checkActions}>
+                          {suggestion && !locked && (
+                            <button type="button" className={styles.go} onClick={() => apply(suggestion)}>
+                              {m.check.apply.replace("{field}", label(suggestion.field))}
+                            </button>
+                          )}
+                          <button type="button" className={styles.go} onClick={() => focus(check.field)}>
+                            {m.check.go.replace("{field}", label(check.field))}
+                          </button>
+                          <button type="button" className={styles.go} onClick={() => dismiss(check)}>
+                            {m.check.dismiss}
+                          </button>
+                        </div>
+                      </li>
+                    );
+                  })}
                 </ul>
               )}
               {checking && dismissedTotal > 0 && (
