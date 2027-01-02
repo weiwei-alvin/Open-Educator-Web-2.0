@@ -4,7 +4,7 @@ import { Engine } from "../runtime/engine.js";
 import { ChatMessageType } from "../runtime/kernel.js";
 import { RemoteRegistry } from "../runtime/remote.js";
 import { DeadlineClock } from "../runtime/runner.js";
-import { checkHypotheses, scriptedHypotheses } from "./hypotheses.js";
+import { checkHypotheses, looksLikeRawHypotheses, scriptedHypotheses } from "./hypotheses.js";
 
 const element = (tag, props = {}, ...children) => {
   const node = Object.assign(document.createElement(tag), props);
@@ -236,9 +236,14 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ope
 
   const run = (...args) => (turn = runTurn(...args));
 
+  let directiveSent = false;
   async function runTurn(text, { typed = true, shown = true } = {}) {
     busy = true;
     started = true;
+    // 第一句帶上語言指令（只送給模型，畫面仍顯示老師原文），英文頁的 AI 內容才不會變中文。
+    const engineText = directiveSent ? text
+      : `${language === "en" ? "Language: English. Please reply in English only, including every hypothesis field." : "請用台灣繁體中文回覆，稱呼用「您」。"}\n${text}`;
+    directiveSent = true;
     send.disabled = true;
     send.textContent = t.send;
     if (typed) messages.push(text);
@@ -248,7 +253,7 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ope
     const from = engine.trace.events.length;
     let reply = null;
     try {
-      reply = (await engine.runTurn(text)).text;
+      reply = (await engine.runTurn(engineText)).text;
     } catch (error) {
       console.warn("這一輪沒有完成", error);
     }
@@ -261,7 +266,9 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ope
   function settle(events, reply, { typed = false, name } = {}) {
     const { asked, value } = diagnosis(events);
     const stopped = scriptedReason && scriptedReason !== "schema_invalid";
-    if (reply && !stopped) say("assistant", reply, name);
+    // 格式失敗或回覆夾帶原始假設 JSON：不顯示原始內容，下面乾淨降級固定規則並明說。
+    const rawJson = scriptedReason === "schema_invalid" || looksLikeRawHypotheses(reply);
+    if (reply && !stopped && !rawJson) say("assistant", reply, name);
     status.textContent = "";
     if (stopped) {
       endWithScripted(scriptedReason);
@@ -275,6 +282,9 @@ export async function mountChat(root, { base, language, strings: t, unitUrl, ope
         notice(t.reasons.schema_invalid);
         showScripted(value || undefined);
       }
+    } else if (rawJson) {
+      notice(t.reasons.schema_invalid);
+      showScripted();
     } else if (!reply) {
       if (typed) messages.pop(); // 老師會再送一次，不要記成兩句
       notice(t.failed);

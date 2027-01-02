@@ -94,6 +94,23 @@ const SCRIPTED = {
   ],
 };
 
+/** 回覆裡是不是原始假設 JSON（格式失敗或 agent 直接轉貼）。是就不能顯示給老師。 */
+export function looksLikeRawHypotheses(text) {
+  const body = String(text ?? "");
+  if (/"counter_evidence"\s*:/.test(body) && /"hypotheses"\s*:/.test(body)) return true;
+  const trimmed = body.trim().replace(/^```(?:json)?\s*/i, "");
+  return trimmed.startsWith("{") && checkHypotheses(body).value !== null;
+}
+
+/** 從對話訊息判斷回覆語言：明確的語言指令優先，否則看老師最後一句有沒有中文。 */
+export function detectLanguage(messages) {
+  const users = (messages ?? []).filter((m) => m?.role === "user").map((m) => String(m.content ?? ""));
+  const all = users.join("\n");
+  if (/reply in English|respond in English|Language:\s*English|用英文回覆|以英文回覆/i.test(all)) return "en";
+  if (/用台灣繁體中文回覆|以繁體中文回覆|Language:\s*(Traditional )?Chinese/i.test(all)) return "zh";
+  return /[\u3400-\u9fff]/.test(users.at(-1) ?? "") ? "zh" : "en";
+}
+
 export function scriptedHypotheses(language) {
   return { schema: SCHEMA_ID, mode: "scripted", hypotheses: structuredClone(SCRIPTED[language === "en" ? "en" : "zh"]) };
 }

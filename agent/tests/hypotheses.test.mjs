@@ -29,3 +29,22 @@ test("多出的欄位會丟掉，schema 由程式填", () => {
   assert.deepEqual(value.hypotheses[0], one);
   assert.equal("verdict" in value, false);
 });
+
+import { detectLanguage, looksLikeRawHypotheses, scriptedHypotheses } from "../shared/hypotheses.js";
+
+test("原始假設 JSON 要被攔下，不顯示給老師", () => {
+  assert.equal(looksLikeRawHypotheses(JSON.stringify({ hypotheses: [one, one] })), true);
+  assert.equal(looksLikeRawHypotheses('這是假設：{"hypotheses":[{"text":"x","counter_evidence":"y"}]}'), true);
+  assert.equal(looksLikeRawHypotheses("學生認得用法，但還不會自己用。"), false);
+  assert.equal(looksLikeRawHypotheses(""), false);
+  assert.equal(looksLikeRawHypotheses(null), false);
+});
+
+test("語言偵測：明確指令優先於中文內容", () => {
+  const en = [{ role: "user", content: "Language: English. Please reply in English only.\n老師的困難：學生不會用" }];
+  assert.equal(detectLanguage(en), "en");
+  assert.equal(detectLanguage([{ role: "user", content: "學生選擇題都會" }]), "zh");
+  assert.equal(detectLanguage([{ role: "user", content: "My students mix up take and cost" }]), "en");
+  // 英文固定規則假設不得含中文
+  assert.equal(/[\u3400-\u9fff]/.test(JSON.stringify(scriptedHypotheses(detectLanguage(en)))), false);
+});

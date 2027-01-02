@@ -24,7 +24,7 @@ try {
     // 票 19：同意前只問固定問題，老師打的字只留在這一頁；同意卡上的全文就是唯一送出的內容。
     interview: {
       questions: t.questions,
-      compose: (answers) => t.questions.map((q, i) => `${q.field}${t.chat.colon}${answers[i]}`).join("\n"),
+      compose: (answers) => [t.languageLine, ...t.questions.map((q, i) => `${q.field}${t.chat.colon}${answers[i]}`)].join("\n"),
       inviteUrl: config.inviteUrl,
       peerLabel: "Open Educator Web",
     },

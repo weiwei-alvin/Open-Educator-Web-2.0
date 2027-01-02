@@ -4,7 +4,7 @@
 // 本檔不 import cloudflare:workers，測試可用 mock env.AI／帳本直接跑（ST-03）。
 import { periods } from "./ledger.js";
 import { issueToken, verifyToken } from "./session.js";
-import { JSON_SCHEMA, SCHEMA_LINE, checkHypotheses, scriptedHypotheses } from "../../../agent/shared/hypotheses.js";
+import { JSON_SCHEMA, SCHEMA_LINE, checkHypotheses, detectLanguage, scriptedHypotheses } from "../../../agent/shared/hypotheses.js";
 import { AI_MODEL, MAX_BODY_BYTES, MAX_OUTPUT_TOKENS, MODELS, limitsFrom } from "./policy.js";
 import { sse } from "./sse.js";
 
@@ -178,10 +178,9 @@ async function structured(body, call, cors, stream) {
   return scriptedResponse(body, stream, "schema_invalid");
 }
 
-// 固定規則假設（誠實標示 scripted 與原因），語言跟著老師最後一句。
+// 固定規則假設（誠實標示 scripted 與原因），語言跟著明確指令，否則跟老師最後一句。
 function scriptedResponse(body, stream, reason, resetsAt = null) {
-  const asked = body.messages.findLast((m) => m.role === "user")?.content || "";
-  const value = scriptedHypotheses(/[\u3400-\u9fff]/.test(asked) ? "zh" : "en");
+  const value = scriptedHypotheses(detectLanguage(body.messages));
   return new Response(sse({ text: JSON.stringify(value) }), {
     headers: { ...stream, "X-OEW-Mode": "scripted", "X-OEW-Reason": reason,
       ...(resetsAt ? { "X-OEW-Resets-At": resetsAt } : {}) },
