@@ -177,6 +177,37 @@ export function adaptContent(input = {}) {
   };
 }
 
+/** 情境練習：依情境、角色與目標句型組固定練習流程與觀察點。不判定學生表現。 */
+export function scenarioPractice(input = {}) {
+  const locale = input.locale;
+  const scenario = text(input.scenario);
+  const roles = list(input.roles);
+  const pattern = text(input.targetPattern);
+  const gaps = [];
+  const add = (id, zh, english) => gaps.push({ id, message: pick(locale, zh, english) });
+  if (!scenario) add("scenario-missing", "還沒有情境（例如在餐廳點餐）；先寫下學生要在什麼場合說話或做事。", "No scenario yet (such as ordering in a restaurant); write where students will speak or act.");
+  if (roles.length < 2) add("roles-missing", "角色少於兩個；情境練習至少要有兩個角色才能輪替對話。", "Fewer than two roles; scenario practice needs at least two roles to take turns.");
+  if (!pattern) add("pattern-missing", "還沒有目標句型或要練的說法；先寫下這一輪只練哪一句。", "No target pattern yet; write the one pattern this round practises.");
+  return {
+    ok: true,
+    capability: "scenario_practice",
+    scenario: scenario || null,
+    roles,
+    targetPattern: pattern || null,
+    gaps,
+    flow: [
+      pick(locale, "示範：老師先和一位學生完整演一次，學生只聽和看。", "Model: the teacher acts it out once with one student while others watch and listen."),
+      pick(locale, "輪替：兩人一組照角色練，練完交換角色再來一次。", "Rotate: pairs practise in role, then swap roles and repeat."),
+      pick(locale, "獨立：拿掉句型提示卡，只給情境，學生自己完成。", "Independent: remove the pattern card; give only the scenario and let students complete it."),
+    ],
+    observationPoints: [
+      pick(locale, "學生有沒有自己開口用目標句型，還是只跟著唸。", "Whether students use the target pattern on their own or only repeat after others."),
+      pick(locale, "卡住時是詞彙問題、句型問題，還是不知道下一步說什麼。", "When stuck, whether it is vocabulary, the pattern, or not knowing what comes next."),
+    ],
+    limits: pick(locale, "這是固定練習流程，不是依情境生成的對話；學生表現如何請您現場觀察判斷。", "This is a fixed practice flow, not dialogue generated for the scenario; judge student performance from your own observation."),
+  };
+}
+
 /** 已建能力清單：宣告與實作的單一來源。未列在這裡的能力就是未建，不宣告。 */
 export const capabilities = [
   { name: "assessment_quality_review", run: reviewAssessmentQuality },
@@ -184,4 +215,5 @@ export const capabilities = [
   { name: "answer_diagnosis", run: diagnoseAnswer },
   { name: "reflection_guide", run: guideReflection },
   { name: "adapt_content", run: adaptContent },
+  { name: "scenario_practice", run: scenarioPractice },
 ];

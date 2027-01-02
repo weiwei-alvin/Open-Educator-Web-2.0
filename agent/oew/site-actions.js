@@ -1,5 +1,5 @@
 // OEW 頁面自己的 site action，只在 OEW 網域執行。內容來自課程檔，建置時產生 unit-1.json。
-// OPT-07 五項能力（評量品質審查、素材轉任務、作答診斷、反思引導）是確定性規則，
+// OPT-07 六項能力（評量品質審查、素材轉任務、作答診斷、反思引導）是確定性規則，
 // 實作在同目錄 capabilities.js（建置時一併複製）；未建的能力不在這裡宣告。
 import { capabilities } from "./capabilities.js";
 
@@ -61,6 +61,18 @@ const schemas = {
       properties: {
         material: { type: "string", description: "要調整的內容原文" },
         audience: { type: "string", description: "目標讀者，例如年級與程度，可留空" },
+      },
+    },
+  },
+  scenario_practice: {
+    description: "情境練習：依情境、角色與目標句型回傳固定練習流程與觀察點。不判定學生表現、不寫入資料。",
+    inputSchema: {
+      type: "object",
+      additionalProperties: false,
+      properties: {
+        scenario: { type: "string", description: "情境原文，可留空" },
+        roles: { type: "array", items: { type: "string" }, description: "角色，逐個" },
+        targetPattern: { type: "string", description: "目標句型或要練的說法，可留空" },
       },
     },
   },
