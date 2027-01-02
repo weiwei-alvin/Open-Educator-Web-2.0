@@ -98,7 +98,7 @@ export const navigation: Translation<typeof source> = {
       { title: "Solve a teaching problem", body: "Name the stuck moment, clarify likely causes, confirm the consent card, then enter the micro-course.", link: "Go to the micro-course" },
       { title: "Learn and train", body: "The Academy is a training map: a universal core, a cluster core, and subject specialization. English and Mandarin tracks are open first, with other subjects added as research completes.", link: "See the Academy" },
       { title: "Classroom practice", body: "Turn a method into one small step, report evidence and reflection, then keep, adjust or stop.", link: "See my learning" },
-      { title: "AI and your data", body: "The whole flow works without AI. When AI is used, you see the content before it is sent. Learning records stay in your browser by default.", link: "See your portfolio" },
+      { title: "AI and your data", body: "The whole flow works without AI. When AI is used, the page first says whether your message will be sent to the AI. Learning records stay in your browser by default.", link: "See your portfolio" },
     ],
   },
 };

@@ -40,10 +40,11 @@ test("the question follows the difficulty: writing, speaking, forgetting", () =>
   assert.match(evidenceQuestion("My students never write it.", "en"), /actually write\?/);
 });
 
-test("chat asks for evidence locally before anything is sent to the model", () => {
+test("OPT-01: micro-course first message goes straight to the model; interview consent flow untouched", () => {
   const chat = readFileSync(new URL("../agent/shared/chat.js", import.meta.url), "utf8");
-  assert.match(chat, /evidenceQuestion\(text, language\)/);
-  assert.ok(chat.indexOf("evidenceQuestion(text, language)") < chat.indexOf("else run(text)"));
+  assert.match(chat, /if \(interview\) interviewStep\(text\);/);
+  assert.match(chat, /else run\(text\);/);
+  assert.doesNotMatch(chat, /evidenceAsked/);
 });
 
 test("agent instructions: evidence first, 您, no third-person voice, one mirror case", () => {

@@ -139,8 +139,8 @@ export const microCourse: Translation<typeof source> = {
   chat: {
     label: "Where did a recent lesson get stuck?",
     placeholder: "For example: they pass the grammar quiz but never use it when they write…",
-    disclosure: "Your first message stays on this page while you are asked what students actually did. Once you answer and send that, both messages go through this site’s Cloudflare Worker to the Llama 3.3 model on Cloudflare Workers AI. This site does not log conversations. Please leave out the names of students, schools, classes or anyone else.",
-    sendFirst: "Next",
+    disclosure: "Sending sends it to the AI: what you write goes through this site’s Cloudflare Worker to the Llama 3.3 model on Cloudflare Workers AI, which first asks what students actually did. This site does not log conversations. Please leave out the names of students, schools, classes or anyone else.",
+    sendFirst: "Send",
     send: "Send",
     empty: "Nothing written yet. One sentence is enough.",
     you: "You",

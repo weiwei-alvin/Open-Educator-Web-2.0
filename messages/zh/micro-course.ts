@@ -136,8 +136,8 @@ export const microCourse = {
   chat: {
     label: "最近哪一堂課卡住了？",
     placeholder: "例如：文法選擇題都對，自己寫作文時卻不會用…",
-    disclosure: "您寫的第一句只留在這一頁，畫面會先追問學生實際的表現。您回答並送出後，兩段文字才會經本站的 Cloudflare Worker 送到 Cloudflare Workers AI 的 Llama 3.3 模型。本站不記錄對話內容。請不要寫學生、學校、班級或任何人的姓名。",
-    sendFirst: "下一步",
+    disclosure: "送出即送給 AI：您寫的內容會經本站的 Cloudflare Worker 送到 Cloudflare Workers AI 的 Llama 3.3 模型，AI 會先追問學生實際的表現。本站不記錄對話內容。請不要寫學生、學校、班級或任何人的姓名。",
+    sendFirst: "送出",
     send: "送出",
     empty: "還沒有寫內容。一句話就可以。",
     you: "您",
