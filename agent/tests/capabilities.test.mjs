@@ -1,8 +1,8 @@
-// OPT-07：四項抽象能力可跑、宣告與實作一致、未建不宣告。
+// OPT-07：五項抽象能力可跑、宣告與實作一致、未建不宣告。
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { capabilities, reviewAssessmentQuality, materialToTask, diagnoseAnswer, guideReflection } from "../oew/capabilities.js";
+import { capabilities, reviewAssessmentQuality, materialToTask, diagnoseAnswer, guideReflection, adaptContent } from "../oew/capabilities.js";
 
 test("評量品質審查：抓出模糊目標、只認得的任務與不可數規準", () => {
   const r = reviewAssessmentQuality({ goal: "學生了解現在完成式", task: "四選一選擇題，選出正確答案", criteria: ["答對"] });
@@ -53,9 +53,21 @@ test("反思引導：缺預測／觀察／證據逐項提醒，齊全時給對�
   assert.doesNotMatch(JSON.stringify(en), /[\u3400-\u9fff]/);
 });
 
-test("宣告與實作一致：manifest、hocon、site-actions 只宣告已建四項加 open_unit", () => {
+test("內容調整：空原文拒絕、缺讀者與長句提醒、英文無中文", () => {
+  assert.equal(adaptContent({ material: " " }).ok, false);
+  const long = "這是一個非常長的句子".repeat(10) + "。";
+  const r = adaptContent({ material: long });
+  const ids = r.findings.map((f) => f.id);
+  assert.ok(ids.includes("audience-missing") && ids.includes("sentences-long"));
+  assert.match(r.limits, /不是改寫好的稿子/);
+  const en = adaptContent({ locale: "en", material: "Plants make food from sunlight. This is photosynthesis.", audience: "Grade 5" });
+  assert.equal(en.ok, true);
+  assert.doesNotMatch(JSON.stringify(en), /[\u3400-\u9fff]/);
+});
+
+test("宣告與實作一致：manifest、hocon、site-actions 只宣告已建五項加 open_unit", () => {
   const names = capabilities.map((c) => c.name);
-  assert.deepEqual(names, ["assessment_quality_review", "material_to_task", "answer_diagnosis", "reflection_guide"]);
+  assert.deepEqual(names, ["assessment_quality_review", "material_to_task", "answer_diagnosis", "reflection_guide", "adapt_content"]);
   const build = readFileSync(new URL("../build.mjs", import.meta.url), "utf8");
   const hocon = readFileSync(new URL("../oew/oew_micro_course.hocon", import.meta.url), "utf8");
   const actions = readFileSync(new URL("../oew/site-actions.js", import.meta.url), "utf8");

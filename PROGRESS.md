@@ -1,5 +1,10 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-02（霸丸：OPT-07 第四項反思引導）
+最後更新：2027-01-02（霸丸：OPT-07 內容調整）
+## 2027-01-02 霸丸：OPT-07 內容調整 adapt_content（小卡正式名單，Dave 同意處理 repo）
+
+- **做了什麼**：內容調整（`adapt_content`）——依原文與目標讀者給改寫檢查清單與缺漏提醒（缺讀者、長句、術語未解釋），只用原文、不生成改寫稿冒充完成，中英同步；確定性規則實作於 `agent/oew/capabilities.js`，經 site-actions 註冊、manifest `agentTools` 與 hocon 成長夥伴 `website_adapt_content` 宣告；文件 `docs/opt-07-agent-capabilities.md` 同步為已建五項。`reflection_guide` 不在正式名單、留著不動。
+- **原則**：只宣告做得出來的、未建不宣告；唯一保留的對外呼叫仍是 Open Docent `suggest_exhibition`，不新增對外呼叫、未假裝已接（`allowed_peers` 仍空）；避開芋圓首頁檔案，內容檔未動、part 登記不變。
+- **驗證（本機）**：`agent/tests/capabilities.test.mjs` 7 項，`npm test` 348/348 PASS，`build:agent` 通過（manifest agentTools 六項）。未驗證：部署後線上實際呼叫、真模型是否正確選用工具。
 ## 2027-01-02 霸丸：OPT-07 第四項反思引導（小卡改派，Hungarian 卡料先放）
 
 - **挑哪項**：其餘能力中挑反思引導（`reflection_guide`）——把課前預測、課堂觀察與證據並排，回缺漏提醒（缺預測／觀察／證據逐項）與三個固定對照問題，中英同步；不判定成敗、不歸因，結論由老師依證據判斷。確定性規則實作於 `agent/oew/capabilities.js`，經 site-actions 註冊、manifest `agentTools` 與 hocon 成長夥伴 `website_reflection_guide` 宣告；文件 `docs/opt-07-agent-capabilities.md` 同步為已建四項。

@@ -1,4 +1,4 @@
-// OPT-07 代理抽象化：評量品質審查、素材轉任務、作答診斷、反思引導。
+// OPT-07 代理抽象化：評量品質審查、素材轉任務、作答診斷、反思引導、內容調整。
 // 原則：只宣告做得出來的、未建不宣告。每項能力都是確定性規則實作，
 // 不呼叫模型、不呼叫外部服務；結果是提醒與草稿，不是評分或診斷結論。
 // 唯一保留的對外呼叫是 Open Docent 的 suggest_exhibition，本檔不新增任何對外呼叫。
@@ -146,10 +146,42 @@ export function guideReflection(input = {}) {
   };
 }
 
+/** 內容調整：依原文與目標讀者給改寫檢查清單與缺漏提醒。只用原文，不生成改寫稿。 */
+export function adaptContent(input = {}) {
+  const locale = input.locale;
+  const material = text(input.material);
+  const audience = text(input.audience);
+  if (!material)
+    return { ok: false, capability: "adapt_content", reason: pick(locale, "還沒有原文，先貼上要調整的內容原文。", "No source text yet; paste the original content first.") };
+  const findings = [];
+  const add = (id, zh, english) => findings.push({ id, message: pick(locale, zh, english) });
+  if (!audience) add("audience-missing", "還沒有寫目標讀者（例如幾年級、程度如何）；沒有讀者就無法判斷要簡化到什麼程度。", "No target audience yet (such as grade or level); without readers, the right level of simplification cannot be judged.");
+  const sentences = material.split(/(?<=[。！？.!?])\s*/).map(text).filter(Boolean);
+  const long = sentences.filter((s) => (en(locale) ? s.split(/\s+/).length > 25 : s.replace(/\s/g, "").length > 60));
+  if (long.length) add("sentences-long", `有 ${long.length} 句偏長，改寫時先拆成短句，一句只講一件事。`, `${long.length} sentence(s) are long; split them so each sentence carries one idea.`);
+  if (!/[（(][^）)]+[）)]/.test(material) && material.replace(/\s/g, "").length > 120)
+    add("terms-unexplained", "原文較長但看不到括號解釋；專有名詞第一次出現時，請在旁邊加一句白話說明。", "The text is long with no parenthetical explanations; add a plain-language gloss where each term first appears.");
+  return {
+    ok: true,
+    capability: "adapt_content",
+    audience: audience || null,
+    excerpt: material.replace(/\s+/g, " ").slice(0, 200),
+    findings,
+    checklist: [
+      pick(locale, "保留原文的事實與數字，只改說法，不增刪內容。", "Keep the facts and numbers; change only the wording, adding and removing nothing."),
+      pick(locale, "長句拆短，一句一件事；專有名詞第一次出現加白話解釋。", "Split long sentences, one idea each; gloss each term where it first appears."),
+      pick(locale, "改完唸出聲一次，卡住的地方就是學生會卡住的地方。", "Read the rewrite aloud once; where you stumble is where students will."),
+      pick(locale, "請檢查原文來源與授權後再使用。", "Check the source and licence before use."),
+    ],
+    limits: pick(locale, "這是固定檢查清單，不是改寫好的稿子；程度是否適合您的學生，請您判斷。", "This is a fixed checklist, not a finished rewrite; please judge whether the level fits your students."),
+  };
+}
+
 /** 已建能力清單：宣告與實作的單一來源。未列在這裡的能力就是未建，不宣告。 */
 export const capabilities = [
   { name: "assessment_quality_review", run: reviewAssessmentQuality },
   { name: "material_to_task", run: materialToTask },
   { name: "answer_diagnosis", run: diagnoseAnswer },
   { name: "reflection_guide", run: guideReflection },
+  { name: "adapt_content", run: adaptContent },
 ];
