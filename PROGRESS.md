@@ -1,5 +1,11 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-02（小卡：英文學院頁中文殘留修復）
+最後更新：2027-01-02（小卡：英文「已開課」改 Available courses）
+## 2027-01-02 小卡：英文「已開課」Open courses 改 Available courses（小艾老師裁示）
+
+- **問題**：Open courses 易誤解為免費開放課程（MOOC）。
+- **修法**：學院篩選／結果標籤、學院 intro／hint／目錄 summary／plannedNote、狀態標籤（Available — see syllabus、Partially available）、大綱 Available now／模組 available 全改；Open Educator Web、Open Agentic Web、openAccess 等真正 open 用法不動，中文「已開課」不動。
+- **驗證（本機）**：`npm test` 全綠、lint 0 errors（見 commit）。未驗證：部署後線上頁面。
+
 ## 2027-01-02 小卡：英文學院頁 Learning paths 中文未翻譯修復
 
 - **問題**：小艾老師截圖指出 `/en/academy/` Learning paths 5 條路徑標題與步驟全中文；連帶 Planned courses 課名、模組名在英文頁也是中文（原以 mandarinNote 誠實標示待翻譯）。

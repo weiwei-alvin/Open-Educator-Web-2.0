@@ -92,7 +92,7 @@ export default async function AcademyPage({ params }: PageProps<"/[locale]/acade
       status: courseMessages.reviewStatus[course.reviewStatus],
       href: withTrackQuery(courseHref(locale, course.id), trackQuery, publicTracks),
       // The flagship course is catalog course 11.2: searching its catalog
-      // id or title must land on the open course, not a planned entry.
+      // id or title must land on the available course, not a planned entry.
       keywords: `${course.id} ${course.otherTitle} ${otherDisciplineName(course.discipline)}${
         course.id === FLAGSHIP_COURSE_ID
           ? ` ${catalog.disciplines
@@ -134,7 +134,7 @@ export default async function AcademyPage({ params }: PageProps<"/[locale]/acade
       keywords: `${path.courseIds.join(" ")} ${path.title} ${path.titleEn}`,
     })),
     // Planned entries only: open catalog courses (11.2) already appear
-    // above as open courses, never under the planned filter.
+    // above as available courses, never under the planned filter.
     ...catalog.disciplines.flatMap((discipline) =>
       discipline.modules.flatMap((module) =>
         module.courses

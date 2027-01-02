@@ -4,7 +4,7 @@ import type { academy as source } from "../zh/academy";
 export const academy: Translation<typeof source> = {
   title: "Academy",
   intro:
-    "Search directly for the course, discipline or learning path you want — no need to pick a subject category first. Results list open courses, every discipline, and planned topic modules, so you can see what the teaching profession is made of.",
+    "Search directly for the course, discipline or learning path you want — no need to pick a subject category first. Results list available courses, every discipline, and planned topic modules, so you can see what the teaching profession is made of.",
   firstCourse: {
     label: "First course",
     syllabusLink: "See the 24-hour backward design syllabus",
@@ -32,7 +32,7 @@ export const academy: Translation<typeof source> = {
   search: {
     label: "Search courses, disciplines and paths",
     placeholder: "Type a keyword, e.g. backward design, assessment, Mandarin",
-    hint: "Before you type, open courses, learning paths and all disciplines are listed. Once you search, planned courses are included too.",
+    hint: "Before you type, available courses, learning paths and all disciplines are listed. Once you search, planned courses are included too.",
     results: "{count} results",
     empty: "No matches. Try another keyword, or clear the search to see every discipline.",
     clear: "Clear search",
@@ -40,7 +40,7 @@ export const academy: Translation<typeof source> = {
     examples: ["backward design", "assessment", "Mandarin", "history", "English"],
     kinds: {
       all: "All",
-      course: "Open courses",
+      course: "Available courses",
       discipline: "Disciplines",
       path: "Learning paths",
       planned: "Planned courses",
@@ -51,20 +51,20 @@ export const academy: Translation<typeof source> = {
     cluster: "Cluster core",
     subject: "Subject specialization",
     plannedModules: "View planned modules ({count})",
-    plannedNote: "Most topic modules below are planned: not open yet and not expert-reviewed. Where a module is marked partially open, only its marked course can be taken.",
+    plannedNote: "Most topic modules below are planned: not available yet and not expert-reviewed. Where a module is marked partially available, only its marked course can be taken.",
     researching: "Topic modules for this discipline are under research and planning. They will be published after research and expert review.",
     browseHeading: "All disciplines",
     browseIntro: "Every discipline across the five domains, in one list with no subject categories. Expand any discipline to see its planned topic modules.",
   },
   catalog: {
     title: "Course and topic-module catalog (planning edition)",
-    summary: "The catalog follows the three-tier architecture: universal core, cluster core and subject specialization. Only courses marked open can be taken; the rest are planned and not yet available, so please read it as a map. Disciplines whose research is not settled are marked planned only, with no invented module or course names.",
+    summary: "The catalog follows the three-tier architecture: universal core, cluster core and subject specialization. Only courses marked available can be taken; the rest are planned and not yet available, so please read it as a map. Disciplines whose research is not settled are marked planned only, with no invented module or course names.",
     pathsTitle: "Problem-based learning paths",
     pathsIntro: "Start from the difficulty in front of you and follow a path course by course.",
     browse: "Browse courses in this discipline",
     planned: "Planned",
-    partiallyOpen: "Partially open",
-    open: "Open — see syllabus",
+    partiallyOpen: "Partially available",
+    open: "Available — see syllabus",
     prerequisite: "Required prerequisite",
     suggested: "Suggested before",
   },

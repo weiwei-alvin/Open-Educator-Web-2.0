@@ -60,7 +60,7 @@ export function AcademySearch({
 
   const results = useMemo(() => {
     const found = searchAcademy(entries, query, kind);
-    // Default view (nothing typed, all kinds): open courses, paths and
+    // Default view (nothing typed, all kinds): available courses, paths and
     // disciplines. Planned courses join once the teacher searches or
     // picks the planned filter, so the first screen stays readable.
     if (!query.trim() && kind === "all") {
