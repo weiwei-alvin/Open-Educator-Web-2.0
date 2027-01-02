@@ -1,5 +1,5 @@
 // OEW 頁面自己的 site action，只在 OEW 網域執行。內容來自課程檔，建置時產生 unit-1.json。
-// OPT-07 八項能力（評量品質審查、素材轉任務、作答診斷、反思引導）是確定性規則，
+// OPT-07 九項能力（評量品質審查、素材轉任務、作答診斷、反思引導）是確定性規則，
 // 實作在同目錄 capabilities.js（建置時一併複製）；未建的能力不在這裡宣告。
 import { capabilities } from "./capabilities.js";
 
@@ -96,6 +96,16 @@ const schemas = {
       properties: {
         counterpart: { type: "string", description: "對話對象身分，例如家長、同事，不含姓名，可留空" },
         points: { type: "array", items: { type: "string" }, description: "要談的重點，逐項" },
+      },
+    },
+  },
+  analyze_outcomes: {
+    description: "成果分析：彙整老師給的成果證據清單、計數與缺漏提醒並排呈現。不下因果結論、不排名、不寫入資料。",
+    inputSchema: {
+      type: "object",
+      additionalProperties: false,
+      properties: {
+        evidence: { type: "array", items: { type: "string" }, description: "成果證據，逐條，不含姓名等識別資訊" },
       },
     },
   },

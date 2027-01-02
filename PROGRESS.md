@@ -1,5 +1,10 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-02（霸丸：OPT-07 對話預演）
+最後更新：2027-01-02（霸丸：OPT-07 成果分析）
+## 2027-01-02 霸丸：OPT-07 成果分析 analyze_outcomes（小卡正式名單，Dave 同意處理 repo）
+
+- **做了什麼**：成果分析（`analyze_outcomes`）——彙整成果證據清單、計數與單一來源／無數字提醒並排呈現，不下因果結論、不排名，中英同步；確定性規則實作於 `agent/oew/capabilities.js`，經 site-actions 註冊、manifest `agentTools` 與 hocon 成長夥伴 `website_analyze_outcomes` 宣告；文件 `docs/opt-07-agent-capabilities.md` 同步為已建九項。`reflection_guide` 不在正式名單、留著不動。
+- **原則**：只宣告做得出來的、未建不宣告；唯一保留的對外呼叫仍是 Open Docent `suggest_exhibition`，不新增對外呼叫、未假裝已接（`allowed_peers` 仍空）；避開芋圓首頁檔案，內容檔未動、part 登記不變。
+- **驗證（本機）**：`agent/tests/capabilities.test.mjs` 11 項，`npm test` 352/352 PASS，`build:agent` 通過（manifest agentTools 十項）。未驗證：部署後線上實際呼叫、真模型是否正確選用工具。
 ## 2027-01-02 霸丸：OPT-07 對話預演 rehearse_conversation（小卡正式名單，Dave 同意處理 repo）
 
 - **做了什麼**：對話預演（`rehearse_conversation`）——依對話對象與重點給開場／追問／收尾固定句框，缺項與重點太多逐項提醒，不代寫整段對話、不收識別資訊，中英同步；確定性規則實作於 `agent/oew/capabilities.js`，經 site-actions 註冊、manifest `agentTools` 與 hocon 成長夥伴 `website_rehearse_conversation` 宣告；文件 `docs/opt-07-agent-capabilities.md` 同步為已建八項。`reflection_guide` 不在正式名單、留著不動。

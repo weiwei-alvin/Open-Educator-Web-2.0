@@ -266,6 +266,32 @@ export function rehearseConversation(input = {}) {
   };
 }
 
+/** 成果分析：彙整老師給的成果證據清單並排呈現。不下因果結論、不排名。 */
+export function analyzeOutcomes(input = {}) {
+  const locale = input.locale;
+  const evidence = list(input.evidence);
+  const findings = [];
+  const add = (id, zh, english) => findings.push({ id, message: pick(locale, zh, english) });
+  if (!evidence.length) add("evidence-missing", "還沒有成果證據；先列出看得到的證據（例如幾位學生做到、作品或作答片段），不要只寫感覺。", "No outcome evidence yet; list what can be seen (such as how many students managed it, or pieces of work), not just impressions.");
+  else {
+    if (evidence.length === 1) add("evidence-single", "只有一項證據，可能是單一來源或個案；再補一項不同來源的證據再下判斷。", "Only one piece of evidence, possibly a single source or one case; add evidence from another source before judging.");
+    if (!evidence.some((e) => /[\d０-９]/.test(e)))
+      add("evidence-no-numbers", "證據裡沒有數字（例如幾位、幾成）；補上人數或比例，才看得出是多數還是少數。", "No numbers in the evidence (such as counts or proportions); add them to see whether it is most students or only a few.");
+  }
+  return {
+    ok: true,
+    capability: "analyze_outcomes",
+    evidenceCount: evidence.length,
+    evidence,
+    findings,
+    prompts: [
+      pick(locale, "這些證據一起指向什麼？有沒有哪一項和其餘的相反？", "What do these pieces point to together? Does any one of them point the other way?"),
+      pick(locale, "還缺哪一種證據，補上之後判斷會不會改變？", "What kind of evidence is still missing, and could it change the judgement?"),
+    ],
+    limits: pick(locale, "這只彙整您給的證據並提醒缺漏，不下因果結論、不排名；成果如何解讀由您判斷。", "This only gathers the evidence you gave and flags gaps; no causal conclusions and no ranking. Interpretation stays with you."),
+  };
+}
+
 /** 已建能力清單：宣告與實作的單一來源。未列在這裡的能力就是未建，不宣告。 */
 export const capabilities = [
   { name: "assessment_quality_review", run: reviewAssessmentQuality },
@@ -276,4 +302,5 @@ export const capabilities = [
   { name: "scenario_practice", run: scenarioPractice },
   { name: "plan_path", run: planPath },
   { name: "rehearse_conversation", run: rehearseConversation },
+  { name: "analyze_outcomes", run: analyzeOutcomes },
 ];
