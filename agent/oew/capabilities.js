@@ -1,4 +1,4 @@
-// OPT-07 代理抽象化（優先三項）：評量品質審查、素材轉任務、作答診斷。
+// OPT-07 代理抽象化：評量品質審查、素材轉任務、作答診斷、反思引導。
 // 原則：只宣告做得出來的、未建不宣告。每項能力都是確定性規則實作，
 // 不呼叫模型、不呼叫外部服務；結果是提醒與草稿，不是評分或診斷結論。
 // 唯一保留的對外呼叫是 Open Docent 的 suggest_exhibition，本檔不新增任何對外呼叫。
@@ -120,9 +120,36 @@ export function diagnoseAnswer(input = {}) {
   };
 }
 
+/** 反思引導：把課前預測、課堂觀察與證據並排，給對照問題。不判定成敗、不下結論。 */
+export function guideReflection(input = {}) {
+  const locale = input.locale;
+  const prediction = text(input.prediction);
+  const observation = text(input.observation);
+  const evidence = list(input.evidence);
+  const gaps = [];
+  const add = (id, zh, english) => gaps.push({ id, message: pick(locale, zh, english) });
+  if (!prediction) add("prediction-missing", "還沒有課前預測；先寫下您原本預期會看到什麼，反思才有對照點。", "No prediction yet; write what you expected to see first, so reflection has something to compare against.");
+  if (!observation) add("observation-missing", "還沒有課堂觀察；先記下實際發生了什麼，盡量寫學生做了或說了什麼。", "No observation yet; note what actually happened, ideally what students did or said.");
+  if (!evidence.length) add("evidence-missing", "還沒有證據（例如幾位學生做到、作品或作答片段）；沒有證據時先不要下結論。", "No evidence yet (such as how many students managed it, or a piece of work); hold off concluding without it.");
+  const prompts = [
+    pick(locale, "預測和觀察哪裡一樣、哪裡不一樣？不一樣的地方最值得先看。", "Where do prediction and observation match, and where do they differ? Start with the difference."),
+    pick(locale, "證據支持哪一個說法？有沒有證據和您的第一印象相反？", "Which reading does the evidence support? Is any evidence against your first impression?"),
+    pick(locale, "下一堂只改一小步的話，您會改什麼？改完要看什麼證據才知道有沒有用？", "If you change one small step next lesson, what will it be, and what evidence will tell you whether it helped?"),
+  ];
+  return {
+    ok: true,
+    capability: "reflection_guide",
+    comparison: { prediction: prediction || null, observation: observation || null, evidence },
+    gaps,
+    prompts,
+    limits: pick(locale, "這是固定對照問題，不是對這堂課的評斷；成敗與原因由您依證據判斷。", "These are fixed comparison prompts, not a verdict on the lesson; judge success and causes from the evidence yourself."),
+  };
+}
+
 /** 已建能力清單：宣告與實作的單一來源。未列在這裡的能力就是未建，不宣告。 */
 export const capabilities = [
   { name: "assessment_quality_review", run: reviewAssessmentQuality },
   { name: "material_to_task", run: materialToTask },
   { name: "answer_diagnosis", run: diagnoseAnswer },
+  { name: "reflection_guide", run: guideReflection },
 ];

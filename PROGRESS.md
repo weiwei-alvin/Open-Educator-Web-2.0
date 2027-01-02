@@ -1,5 +1,10 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-02（小卡：OPT-02 根網址依語言＋直達入口）
+最後更新：2027-01-02（霸丸：OPT-07 第四項反思引導）
+## 2027-01-02 霸丸：OPT-07 第四項反思引導（小卡改派，Hungarian 卡料先放）
+
+- **挑哪項**：其餘能力中挑反思引導（`reflection_guide`）——把課前預測、課堂觀察與證據並排，回缺漏提醒（缺預測／觀察／證據逐項）與三個固定對照問題，中英同步；不判定成敗、不歸因，結論由老師依證據判斷。確定性規則實作於 `agent/oew/capabilities.js`，經 site-actions 註冊、manifest `agentTools` 與 hocon 成長夥伴 `website_reflection_guide` 宣告；文件 `docs/opt-07-agent-capabilities.md` 同步為已建四項。
+- **原則**：只宣告做得出來的、未建不宣告；唯一保留的對外呼叫仍是 Open Docent `suggest_exhibition`，本批不新增對外呼叫、未假裝已接（`allowed_peers` 仍空）；避開芋圓首頁檔案，內容檔未動、part 登記不變。
+- **驗證（本機）**：`agent/tests/capabilities.test.mjs` 6 項（含反思缺漏、英文無中文、宣告一致），`npm test` 347/347 PASS，`build:agent` 通過（5 個 website toolbox，manifest agentTools 五項）。未驗證：部署後線上實際呼叫、真模型是否正確選用工具。
 ## 2027-01-02 小卡：OPT-02 根網址依語言＋英文直達入口（小艾老師同意放行並 push）
 
 - **根網址**：`/` 不再硬導 `/zh`。Cloudflare 新增 Pages Function `functions/index.js` 依 Accept-Language 302 到 `/en/` 或 `/zh/`（q 值排序、其他語言與無標頭回中文、`Vary: Accept-Language`、不快取），共用解析 `lib/root-locale.js`；`_redirects` 移除根網址規則。Vercel 備援 `next.config.ts` 以 accept-language header 條件鏡像（英文開頭→`/en`，其餘→`/zh`）。

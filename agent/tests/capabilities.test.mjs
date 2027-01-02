@@ -1,8 +1,8 @@
-// OPT-07：三項抽象能力可跑、宣告與實作一致、未建不宣告。
+// OPT-07：四項抽象能力可跑、宣告與實作一致、未建不宣告。
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { capabilities, reviewAssessmentQuality, materialToTask, diagnoseAnswer } from "../oew/capabilities.js";
+import { capabilities, reviewAssessmentQuality, materialToTask, diagnoseAnswer, guideReflection } from "../oew/capabilities.js";
 
 test("評量品質審查：抓出模糊目標、只認得的任務與不可數規準", () => {
   const r = reviewAssessmentQuality({ goal: "學生了解現在完成式", task: "四選一選擇題，選出正確答案", criteria: ["答對"] });
@@ -42,9 +42,20 @@ test("作答診斷：空白、無理由、缺要點都只描述現象不下結�
   assert.match(r.limits, /不是對學生的診斷/);
 });
 
-test("宣告與實作一致：manifest、hocon、site-actions 只宣告已建三項加 open_unit", () => {
+test("反思引導：缺預測／觀察／證據逐項提醒，齊全時給對照問題不下結論", () => {
+  const empty = guideReflection({});
+  assert.deepEqual(empty.gaps.map((g) => g.id), ["prediction-missing", "observation-missing", "evidence-missing"]);
+  const r = guideReflection({ prediction: "多數學生會自己用現在完成式", observation: "自由寫作多數人避開該時態", evidence: ["28 人中 9 人嘗試"] });
+  assert.equal(r.gaps.length, 0);
+  assert.equal(r.prompts.length, 3);
+  assert.match(r.limits, /不是對這堂課的評斷/);
+  const en = guideReflection({ locale: "en", prediction: "Most will try it", observation: "Few tried", evidence: ["9 of 28"] });
+  assert.doesNotMatch(JSON.stringify(en), /[\u3400-\u9fff]/);
+});
+
+test("宣告與實作一致：manifest、hocon、site-actions 只宣告已建四項加 open_unit", () => {
   const names = capabilities.map((c) => c.name);
-  assert.deepEqual(names, ["assessment_quality_review", "material_to_task", "answer_diagnosis"]);
+  assert.deepEqual(names, ["assessment_quality_review", "material_to_task", "answer_diagnosis", "reflection_guide"]);
   const build = readFileSync(new URL("../build.mjs", import.meta.url), "utf8");
   const hocon = readFileSync(new URL("../oew/oew_micro_course.hocon", import.meta.url), "utf8");
   const actions = readFileSync(new URL("../oew/site-actions.js", import.meta.url), "utf8");

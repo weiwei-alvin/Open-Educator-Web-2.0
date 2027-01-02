@@ -124,7 +124,7 @@ export function build({ publicDir = path.join(ROOT, "public"), callerDir = path.
   writeJson(path.join(publicDir, "agent/unit-1.json"), unitSummary());
   logs.push(buildNetwork(publicDir, path.join(HERE, "oew/oew_micro_course.hocon"), { OEW_ORIGIN: oew, TUTOR_MODULES: tutorModules(oew) }, {
     name: "oew_micro_course", frontMan: "growth_companion", brand: "Open Educator Web", router, oew, peers: [],
-    agentTools: { module: "./agent/site-actions.js", names: ["open_unit", "assessment_quality_review", "material_to_task", "answer_diagnosis"] },
+    agentTools: { module: "./agent/site-actions.js", names: ["open_unit", "assessment_quality_review", "material_to_task", "answer_diagnosis", "reflection_guide"] },
   }));
   // 給外部呼叫端的入口：同一份 network，但 manifest 不列 site action。
   // 只要 manifest 有 actions，參考 runtime 就會先載入 bridge；bridge 壞掉會卡住整個邀請，即使什麼都沒分享。

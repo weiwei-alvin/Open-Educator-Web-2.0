@@ -4,7 +4,7 @@
 唯一保留的對外呼叫是 Open Docent 的 `suggest_exhibition`，本批不新增任何對外呼叫，
 也不在本 repo 假裝已接上它（無可驗證的 peer 宣告就不宣告）。
 
-## 優先三項（已建，確定性規則，不是 AI 生成）
+## 已建四項（優先三項＋反思引導，確定性規則，不是 AI 生成）
 
 實作單一來源：`agent/oew/capabilities.js`；經 `agent/oew/site-actions.js` 註冊為
 OEW 頁面 site actions，`agent/build.mjs` 在 manifest `agentTools` 宣告，
@@ -16,6 +16,7 @@ OEW 頁面 site actions，`agent/build.mjs` 在 manifest `agentTools` 宣告，
 | 評量品質審查 | `assessment_quality_review` | 檢查目標、任務、規準對齊（模糊動詞、只認得的任務、不可數規準等），回提醒清單，中英同步 | 不打分數、不保證品質 |
 | 素材轉任務 | `material_to_task` | 把老師貼上的素材整理成任務草稿（題目、步驟、規準），只用素材原文 | 不捏造素材外內容、不生成依內容的題目；來源與授權由老師檢查 |
 | 作答診斷 | `answer_diagnosis` | 描述一份作答看得到的現象（空白、無理由、缺預期要點）與下一步查證 | 不替學生下診斷結論；不收姓名等識別資訊 |
+| 反思引導 | `reflection_guide` | 把課前預測、課堂觀察與證據並排，回缺漏提醒與三個對照問題，中英同步 | 不判定成敗、不歸因；結論由老師依證據判斷 |
 
 ## 未建（不宣告）
 
@@ -25,5 +26,5 @@ OEW 頁面 site actions，`agent/build.mjs` 在 manifest `agentTools` 宣告，
 
 ## 驗證
 
-- `agent/tests/capabilities.test.mjs`：三項行為、英文無中文、空素材拒絕、宣告一致。
+- `agent/tests/capabilities.test.mjs`：四項行為、英文無中文、空素材拒絕、反思缺漏提醒、宣告一致。
 - 未驗證：部署後線上頁面實際呼叫、真模型是否正確選用工具。
