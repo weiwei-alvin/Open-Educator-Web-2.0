@@ -1,5 +1,10 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-02（霸丸：OPT-07 代理抽象化優先三項）
+最後更新：2027-01-02（小卡：OPT-02 根網址依語言＋直達入口）
+## 2027-01-02 小卡：OPT-02 根網址依語言＋英文直達入口（小艾老師同意放行並 push）
+
+- **根網址**：`/` 不再硬導 `/zh`。Cloudflare 新增 Pages Function `functions/index.js` 依 Accept-Language 302 到 `/en/` 或 `/zh/`（q 值排序、其他語言與無標頭回中文、`Vary: Accept-Language`、不快取），共用解析 `lib/root-locale.js`；`_redirects` 移除根網址規則。Vercel 備援 `next.config.ts` 以 accept-language header 條件鏡像（英文開頭→`/en`，其餘→`/zh`）。
+- **直達入口**：首頁 hero 加直達微課程按鈕，英文「Check my assessment」、中文「直接開始：檢查我的評量」（中英同步）；未動芋圓 OPT-01 輸入框元件。
+- **驗證（本機）**：新增 `tests/opt02-root-locale.test.ts` 3 項，`npm test` 346/346 PASS、改動檔 eslint 0 errors、`next typegen` 後 tsc 0 errors；Function 本機實跑 en→/en/、zh→/zh/、fr→/zh/。未驗證：部署後線上根網址與首頁、真瀏覽器語言導向。
 ## 2027-01-02 霸丸：OPT-07 代理抽象化優先三項（小卡派工）
 
 - **做了什麼**：評量品質審查（`assessment_quality_review`）、素材轉任務（`material_to_task`）、作答診斷（`answer_diagnosis`）三項抽象能力，確定性規則實作於 `agent/oew/capabilities.js`（中英同步、誠實標示限制、不打分數、不替學生下結論、素材只用原文），經 site-actions 註冊、manifest `agentTools` 與 hocon 成長夥伴 `website_*` 工具宣告；文件 `docs/opt-07-agent-capabilities.md`。

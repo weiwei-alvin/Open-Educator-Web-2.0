@@ -18,7 +18,8 @@ try {
 
 // Pages equivalents of next.config headers()/redirects() (ignored by export).
 import { writeFileSync } from "node:fs";
-const redirects = ["/ /zh 302"];
+// Root "/" is handled by functions/index.js (Accept-Language, OPT-02).
+const redirects = [];
 for (const loc of ["zh", "en"]) {
   redirects.push(`/${loc}/academy/backward-design /${loc}/courses/backward-design/syllabus 308`);
   for (let m = 0; m <= 8; m++) {

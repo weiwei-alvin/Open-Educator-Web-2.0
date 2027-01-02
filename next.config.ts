@@ -30,6 +30,13 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // OPT-02: root follows the browser language (Cloudflare: functions/index.js).
+      {
+        source: "/",
+        destination: "/en",
+        permanent: false,
+        has: [{ type: "header", key: "accept-language", value: "^en(?:[-,;].*)?$" }],
+      },
       { source: "/", destination: "/zh", permanent: false },
       ...legacyRedirects,
     ];

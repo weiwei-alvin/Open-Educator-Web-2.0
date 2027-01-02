@@ -41,6 +41,12 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
         <p className={styles.intro}>{home.intro}</p>
         <h2 className={styles.todayOne}>{home.todayOne}</h2>
         <p className={styles.todayNote}>{home.todayNote}</p>
+        <p className="action-row">
+          <Link className="btn-primary" href={`/${locale}/micro-course`}>
+            {home.directEntry}
+            <Icon name="arrow" size={18} />
+          </Link>
+        </p>
       </div>
       <div className={styles.welcomeSlot}>
         <WelcomeGuide locale={toLocale(locale)} messages={navigation} />
