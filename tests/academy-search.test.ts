@@ -114,7 +114,6 @@ test("search and group copy is bilingual, addresses teachers as 您, and is hone
   }
   assert.deepEqual(Object.keys(zh.search.kinds), Object.keys(en.search?.kinds ?? {}));
   assert.ok(!JSON.stringify({ search: zh.search, groups: zh.groups, catalog: zh.catalog }).includes("你"));
-  assert.match(en.catalog?.mandarinNote ?? "", /Chinese pending translation/);
   assert.doesNotMatch(JSON.stringify(zh.catalog), /二十一學科|一百二十六/);
   assert.doesNotMatch(JSON.stringify(en.catalog), /twenty-one disciplines|126 courses/);
 });
@@ -134,4 +133,30 @@ test("academy search: plain subject words, IME-safe input, browse hides while se
   assert.match(search, /academy-browse/);
   assert.match(search, /copy\.examples\.map/);
   assert.ok(zh.search.examples.includes("歷史"));
+});
+
+test("english academy catalog data has no Chinese path, module or course titles", () => {
+  const catalog = JSON.parse(
+    readFileSync(new URL("../content/catalog.json", import.meta.url), "utf8"),
+  );
+  const cjk = /[\u3400-\u9fff]/;
+  for (const path of catalog.paths) {
+    assert.ok(path.titleEn && !cjk.test(path.titleEn), `path ${path.title}`);
+  }
+  let courses = 0;
+  for (const discipline of catalog.disciplines) {
+    for (const topicModule of discipline.modules) {
+      assert.ok(topicModule.titleEn && !cjk.test(topicModule.titleEn), `module ${topicModule.title}`);
+      for (const course of topicModule.courses) {
+        courses += 1;
+        assert.ok(course.titleEn && !cjk.test(course.titleEn), `course ${course.id}`);
+      }
+    }
+  }
+  assert.equal(courses, 126);
+  const page = readFileSync(new URL("../app/[locale]/academy/page.tsx", import.meta.url), "utf8");
+  assert.match(page, /catalogTitle\(path\)/);
+  assert.match(page, /catalogTitle\(course\)/);
+  assert.match(page, /catalogTitle\(module\)/);
+  assert.doesNotMatch(page, /mandarinNote/);
 });

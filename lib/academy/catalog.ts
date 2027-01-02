@@ -14,6 +14,7 @@ export type CatalogStatus = "open" | "partially-open" | "planned";
 export type CatalogCourse = {
   id: string;
   title: string;
+  titleEn: string;
   competency: string;
   description: string;
   prerequisite: string;
@@ -23,6 +24,7 @@ export type CatalogCourse = {
 
 export type CatalogModule = {
   title: string;
+  titleEn: string;
   status: CatalogStatus;
   courses: CatalogCourse[];
 };
@@ -40,6 +42,7 @@ export type CatalogDiscipline = {
 
 export type CatalogPath = {
   title: string;
+  titleEn: string;
   steps: string[];
   courseIds: string[];
 };
@@ -107,7 +110,23 @@ export function validateCatalog(
     }
   }
 
+  const hasCjk = (text: string) => /[\u3400-\u9fff]/.test(text);
+  for (const entry of catalog.disciplines) {
+    for (const topicModule of entry.modules) {
+      if (!topicModule.titleEn || hasCjk(topicModule.titleEn)) {
+        errors.push(`catalog: module "${topicModule.title}" is missing an English title`);
+      }
+      for (const course of topicModule.courses) {
+        if (!course.titleEn || hasCjk(course.titleEn)) {
+          errors.push(`catalog: course ${course.id} is missing an English title`);
+        }
+      }
+    }
+  }
   for (const path of catalog.paths) {
+    if (!path.titleEn || hasCjk(path.titleEn)) {
+      errors.push(`catalog: path "${path.title}" is missing an English title`);
+    }
     for (const id of path.courseIds) {
       if (!courseIds.has(id)) errors.push(`catalog: path "${path.title}" references unknown course "${id}"`);
     }

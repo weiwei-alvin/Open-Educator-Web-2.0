@@ -56,6 +56,19 @@ export default async function AcademyPage({ params }: PageProps<"/[locale]/acade
     m.disciplines[code as keyof typeof m.disciplines] ?? code;
   const otherDisciplineName = (code: string) =>
     other.disciplines[code as keyof typeof other.disciplines] ?? code;
+  // Catalog planning data carries both titles; the English page must not
+  // show Chinese path, module or planned-course names (2027-01-02 fix).
+  const catalogTitle = (entry: { title: string; titleEn: string }) =>
+    language === "en" ? entry.titleEn : entry.title;
+  const catalogCourseById = new Map(
+    catalog.disciplines.flatMap((discipline) =>
+      discipline.modules.flatMap((module) => module.courses.map((course) => [course.id, course])),
+    ),
+  );
+  const pathSteps = (path: (typeof catalog.paths)[number]) =>
+    language === "en"
+      ? path.courseIds.map((id) => `${id} ${catalogCourseById.get(id)?.titleEn ?? id}`)
+      : path.steps;
 
   // Every catalog course appears in search by registering it (FIX-25).
   const openCourses = courses.map((course) => ({
@@ -101,7 +114,7 @@ export default async function AcademyPage({ params }: PageProps<"/[locale]/acade
           planned && planned.modules.length > 0 ? m.catalog.planned : common.status.comingSoon,
         href: `#discipline-${discipline.code}`,
         keywords: `${discipline.code} ${otherDisciplineName(discipline.code)} ${
-          planned?.modules.map((module) => module.title).join(" ") ?? ""
+          planned?.modules.map((module) => `${module.title} ${module.titleEn}`).join(" ") ?? ""
         } ${DISCIPLINE_SYNONYMS[discipline.code] ?? ""} ${
           discipline.trackId === "english"
             ? "英文 英語 English"
@@ -114,11 +127,11 @@ export default async function AcademyPage({ params }: PageProps<"/[locale]/acade
     ...catalog.paths.map((path): SearchEntry => ({
       kind: "path",
       id: path.title,
-      title: path.title,
-      subtitle: path.steps.join(" → "),
+      title: catalogTitle(path),
+      subtitle: pathSteps(path).join(" → "),
       status: m.search.kinds.path,
       href: "#academy-paths",
-      keywords: path.courseIds.join(" "),
+      keywords: `${path.courseIds.join(" ")} ${path.title} ${path.titleEn}`,
     })),
     // Planned entries only: open catalog courses (11.2) already appear
     // above as open courses, never under the planned filter.
@@ -129,11 +142,11 @@ export default async function AcademyPage({ params }: PageProps<"/[locale]/acade
           .map((course): SearchEntry => ({
             kind: "planned",
             id: course.id,
-            title: course.title,
-            subtitle: `${course.id} · ${disciplineName(discipline.disciplineCode)} · ${module.title}`,
+            title: catalogTitle(course),
+            subtitle: `${course.id} · ${disciplineName(discipline.disciplineCode)} · ${catalogTitle(module)}`,
             status: m.catalog.planned,
             href: `#discipline-${discipline.disciplineCode}`,
-            keywords: `${course.id} ${course.description} ${course.competency} ${otherDisciplineName(discipline.disciplineCode)}`,
+            keywords: `${course.id} ${course.title} ${course.titleEn} ${course.description} ${course.competency} ${otherDisciplineName(discipline.disciplineCode)}`,
           })),
       ),
     ),
@@ -189,11 +202,10 @@ export default async function AcademyPage({ params }: PageProps<"/[locale]/acade
           {modules.length > 0 ? (
             <>
               <p>{m.groups.plannedNote}</p>
-              {language === "en" && <p>{m.catalog.mandarinNote}</p>}
               <ul className={styles.moduleList}>
                 {modules.map((module) => (
                   <li key={module.title}>
-                    {module.title}
+                    {catalogTitle(module)}
                     <StatusTag>
                       {module.status === "open"
                         ? m.catalog.open
@@ -251,9 +263,8 @@ export default async function AcademyPage({ params }: PageProps<"/[locale]/acade
             <li key={path.title} className={styles.row}>
               <span className={styles.number}>{path.courseIds.length}</span>
               <div>
-                <span className={styles.name}>{path.title}</span>
-                <p className={styles.pathSteps}>{path.steps.join(" → ")}</p>
-                {language === "en" && <p className={styles.pathSteps}>{m.catalog.mandarinNote}</p>}
+                <span className={styles.name}>{catalogTitle(path)}</span>
+                <p className={styles.pathSteps}>{pathSteps(path).join(" → ")}</p>
               </div>
             </li>
           ))}

@@ -1,5 +1,10 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-02（小卡：region 同名修復）
+最後更新：2027-01-02（小卡：英文學院頁中文殘留修復）
+## 2027-01-02 小卡：英文學院頁 Learning paths 中文未翻譯修復
+
+- **問題**：小艾老師截圖指出 `/en/academy/` Learning paths 5 條路徑標題與步驟全中文；連帶 Planned courses 課名、模組名在英文頁也是中文（原以 mandarinNote 誠實標示待翻譯）。
+- **修法**：`content/catalog.json` 路徑 5 條、模組 63 個、課程 126 門全補 `titleEn`（自然英文、教師語氣）；學院頁英文取 titleEn、路徑步驟依 courseIds 組英文課名，中文頁不動；搜尋 keywords 保留雙語。移除 mandarinNote 文案與顯示。`validateCatalog` 新增英文標題存在且無 CJK 檢查。
+- **驗證（本機）**：新增回歸測試（英文路徑／模組／126 課名無 CJK、頁面取 catalogTitle），`npm test` 323/323、lint 0 errors（6 既有 warnings）、next typegen 後 tsc 0 errors。未驗證：部署後線上英文頁真瀏覽器走查。
 ## 2027-01-02 小卡：region 同名修復（戴良維核准修並 push main）
 
 - **問題**：霸丸線上抽查發現少數 aria region 同名重複、情境命名順序不一。逐節模擬中英名稱確認 104 組重複：goal／note 文字與標題等於節名的知識卡，region 名都只剩節名；情境／示範拆解標籤在標題後、任務版本切換在標題前，順序不一。

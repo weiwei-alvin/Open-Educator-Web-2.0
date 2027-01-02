@@ -67,7 +67,6 @@ export const academy: Translation<typeof source> = {
     open: "Open — see syllabus",
     prerequisite: "Required prerequisite",
     suggested: "Suggested before",
-    mandarinNote: "Planned module titles below are currently in Chinese pending translation.",
   },
   domains: {
     foundations: "Foundations of Education",

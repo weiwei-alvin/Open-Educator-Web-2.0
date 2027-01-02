@@ -64,7 +64,6 @@ export const academy = {
     open: "已開課，看大綱",
     prerequisite: "必要先備",
     suggested: "建議先修",
-    mandarinNote: "規劃中的主題模組名稱目前以中文為主，英文翻譯完成後會同步更新。",
   },
   domains: {
     foundations: "教育基礎",
