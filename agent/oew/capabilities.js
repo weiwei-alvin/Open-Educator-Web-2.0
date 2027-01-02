@@ -241,6 +241,31 @@ export function planPath(input = {}) {
   };
 }
 
+/** 對話預演：依對話對象與要談的重點給開場／追問／收尾固定句框。不代寫整段對話。 */
+export function rehearseConversation(input = {}) {
+  const locale = input.locale;
+  const counterpart = text(input.counterpart);
+  const points = list(input.points);
+  const gaps = [];
+  const add = (id, zh, english) => gaps.push({ id, message: pick(locale, zh, english) });
+  if (!counterpart) add("counterpart-missing", "還沒有寫對話對象是誰（例如家長、同事）；對象不同，開場的說法也不同。不要寫姓名等識別資訊。", "No counterpart yet (such as a parent or colleague); the opening depends on who it is. Do not include names or identifying details.");
+  if (!points.length) add("points-missing", "還沒有要談的重點；先列出這一場對話最想談成的一到三件事。", "No talking points yet; list the one to three things this conversation most needs to cover.");
+  if (points.length > 3) add("points-many", `重點有 ${points.length} 項，一場對話談不完；先挑最重要的三項，其餘另約。`, `${points.length} points is too many for one conversation; pick the three most important and schedule the rest.`);
+  return {
+    ok: true,
+    capability: "rehearse_conversation",
+    counterpart: counterpart || null,
+    points,
+    gaps,
+    frames: {
+      opening: pick(locale, "先謝謝對方撥時間，一句話說今天想談什麼、希望談完有什麼結果。", "Thank them for their time, then say in one sentence what you want to discuss and what outcome you hope for."),
+      followUps: points.slice(0, 3).map((p) => pick(locale, `談到「${p}」時，先說您看到的事實，再問對方怎麼看。`, `On “${p}”, state the fact you observed first, then ask how they see it.`)),
+      closing: pick(locale, "收尾時重述雙方同意的下一步與時間，沒談完的約下一次。", "Close by restating the agreed next step and timing; schedule anything unfinished."),
+    },
+    limits: pick(locale, "這是固定句框，不是替您寫好的對話稿；實際說法與判斷由您決定，也請不要輸入姓名等識別資訊。", "These are fixed sentence frames, not a script written for you; wording and judgement stay yours, and please do not enter names or identifying details."),
+  };
+}
+
 /** 已建能力清單：宣告與實作的單一來源。未列在這裡的能力就是未建，不宣告。 */
 export const capabilities = [
   { name: "assessment_quality_review", run: reviewAssessmentQuality },
@@ -250,4 +275,5 @@ export const capabilities = [
   { name: "adapt_content", run: adaptContent },
   { name: "scenario_practice", run: scenarioPractice },
   { name: "plan_path", run: planPath },
+  { name: "rehearse_conversation", run: rehearseConversation },
 ];

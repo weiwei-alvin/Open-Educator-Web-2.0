@@ -1,8 +1,8 @@
-// OPT-07：七項抽象能力可跑、宣告與實作一致、未建不宣告。
+// OPT-07：八項抽象能力可跑、宣告與實作一致、未建不宣告。
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { capabilities, reviewAssessmentQuality, materialToTask, diagnoseAnswer, guideReflection, adaptContent, scenarioPractice, planPath } from "../oew/capabilities.js";
+import { capabilities, reviewAssessmentQuality, materialToTask, diagnoseAnswer, guideReflection, adaptContent, scenarioPractice, planPath, rehearseConversation } from "../oew/capabilities.js";
 
 test("評量品質審查：抓出模糊目標、只認得的任務與不可數規準", () => {
   const r = reviewAssessmentQuality({ goal: "學生了解現在完成式", task: "四選一選擇題，選出正確答案", criteria: ["答對"] });
@@ -84,9 +84,19 @@ test("路徑規劃：缺起點／目標／時間逐項提醒，時間有分配",
   assert.doesNotMatch(JSON.stringify(en), /[\u3400-\u9fff]/);
 });
 
-test("宣告與實作一致：manifest、hocon、site-actions 只宣告已建七項加 open_unit", () => {
+test("對話預演：缺對象／重點提醒，重點太多提醒，句框用老師的重點", () => {
+  assert.deepEqual(rehearseConversation({}).gaps.map((g) => g.id), ["counterpart-missing", "points-missing"]);
+  const r = rehearseConversation({ counterpart: "家長", points: ["作業完成度", "上課專注", "同儕互動", "作息"] });
+  assert.ok(r.gaps.map((g) => g.id).includes("points-many"));
+  assert.equal(r.frames.followUps.length, 3);
+  assert.match(r.frames.followUps[0], /作業完成度/);
+  const en = rehearseConversation({ locale: "en", counterpart: "A parent", points: ["Homework"] });
+  assert.doesNotMatch(JSON.stringify(en), /[\u3400-\u9fff]/);
+});
+
+test("宣告與實作一致：manifest、hocon、site-actions 只宣告已建八項加 open_unit", () => {
   const names = capabilities.map((c) => c.name);
-  assert.deepEqual(names, ["assessment_quality_review", "material_to_task", "answer_diagnosis", "reflection_guide", "adapt_content", "scenario_practice", "plan_path"]);
+  assert.deepEqual(names, ["assessment_quality_review", "material_to_task", "answer_diagnosis", "reflection_guide", "adapt_content", "scenario_practice", "plan_path", "rehearse_conversation"]);
   const build = readFileSync(new URL("../build.mjs", import.meta.url), "utf8");
   const hocon = readFileSync(new URL("../oew/oew_micro_course.hocon", import.meta.url), "utf8");
   const actions = readFileSync(new URL("../oew/site-actions.js", import.meta.url), "utf8");
