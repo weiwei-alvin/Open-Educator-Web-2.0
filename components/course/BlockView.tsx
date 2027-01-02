@@ -8,6 +8,7 @@ import { Check } from "./Check";
 import { splitExtended } from "@/lib/course/cognitive-load";
 import { citationParts } from "@/lib/course/citation";
 import { punct } from "@/lib/punct";
+import { regionName } from "@/lib/course/region-names";
 import { AnnotatedPair, ArtifactField, GatedReveal, RichProse } from "./primitives";
 import {
   AnnotatedAnswerSheet, AudioPlayer, Dialogue, DotPlot, EditableWorksheet, FlipCards, FoldBlock,
@@ -40,18 +41,8 @@ type Props = {
 
 /** Types without a case here are rejected in open units by lib/course/validate.ts. */
 export function BlockView({ locale, block, context, progress, messages, onChoose, onWrite, onWriteKey, onTry, onReveal }: Props) {
-  const sep = locale === "en" ? " | " : "｜";
-  /** Join section context and the block's own title/prompt, dropping repeats. Widget kind names stay out: teachers hear the title, not the component type. */
-  const region = (...parts: (string | undefined)[]) => {
-    const kept: string[] = [];
-    for (const part of parts) {
-      const value = part?.trim();
-      if (!value || kept.includes(value)) continue;
-      if (kept.some((earlier) => earlier.startsWith(value))) continue;
-      kept.push(value);
-    }
-    return kept.join(sep);
-  };
+  /** Section context, kept label, then title/prompt (lib/course/region-names). Widget kind names stay out. */
+  const region = (...parts: (string | undefined)[]) => regionName(locale, ...parts);
   switch (block.type) {
     case "text": {
       if (isReferenceAnswer(block.id)) {
@@ -135,13 +126,13 @@ export function BlockView({ locale, block, context, progress, messages, onChoose
     case "method-card":
       return (
         <FoldBlock locale={locale} title={block.name} context={context}>
-          <MethodCard locale={locale} block={block} messages={messages} />
+          <MethodCard locale={locale} block={block} context={context} messages={messages} />
         </FoldBlock>
       );
     case "deep-read":
       return (
         <FoldBlock locale={locale} title={block.title} context={context}>
-          <DeepRead block={block} messages={messages} />
+          <DeepRead locale={locale} block={block} context={context} messages={messages} />
         </FoldBlock>
       );
     case "knowledge-card":
@@ -232,20 +223,23 @@ function cardLabel(front: string): string {
 function TextBody({ locale, block, context, progress, messages }: { locale: string; block: TextBlock<string>; context?: string; progress: Progress; messages: PlayerMessages }) {
   const reply = block.byChoice?.options[progress.choices[block.byChoice.choice]];
   const { core, extended } = splitExtended(block.body);
+  const label = block.variant === "scene" || block.variant === "demo" ? messages.widgets[block.variant] : undefined;
+  // The region name also distinguishes this block's extended-reading
+  // fold from folds in sibling blocks sharing an ordinal context.
+  const name = context ? regionName(locale, context, label, block.title) : undefined;
   const extendedFold = extended.length ? (
-    <FoldBlock locale={locale} title={messages.extendedReading} context={context}>
+    <FoldBlock locale={locale} title={messages.extendedReading} context={name ?? context}>
       <RichProse body={extended.join("\n\n")} />
     </FoldBlock>
   ) : undefined;
   if (block.variant || block.title || block.image || block.highlight) {
-    const label = block.variant === "scene" || block.variant === "demo" ? messages.widgets[block.variant] : undefined;
     return (
       <RichTextBlock
         locale={locale}
         label={label}
         showLabel={block.variant === "scene" || block.variant === "demo"}
         title={block.title}
-        ariaLabel={context ? `${context}${block.title && !context.startsWith(block.title) ? `${locale === "en" ? " | " : "｜"}${block.title}` : ""}${block.variant === "scene" || block.variant === "demo" ? `${locale === "en" ? " | " : "｜"}${label}` : ""}` : undefined}
+        ariaLabel={name}
         body={core.join("\n\n")}
         image={block.image}
         highlight={block.highlight}
@@ -380,7 +374,7 @@ function CitationText({ citation }: { citation: string }) {
   );
 }
 
-function MethodCard({ locale, block, messages }: { locale: string; block: MethodCardBlock<string>; messages: PlayerMessages }) {
+function MethodCard({ locale, block, context, messages }: { locale: string; block: MethodCardBlock<string>; context?: string; messages: PlayerMessages }) {
   const m = messages.method;
   const list = (items: string[]) => (
     <ul className={styles.list}>
@@ -390,18 +384,18 @@ function MethodCard({ locale, block, messages }: { locale: string; block: Method
     </ul>
   );
   return (
-    <section className={`stack prose ${styles.method}`} aria-labelledby={`title-${block.id}`}>
+    <section className={`stack prose ${styles.method}`} aria-label={regionName(locale, context, block.name)}>
       <h3 id={`title-${block.id}`}>{block.name}</h3>
       <StepReveal
         messages={messages.widgets}
         title={block.name}
-        ariaLabel={`${block.name}${locale === "en" ? " | " : "｜"}${m.how}`}
+        ariaLabel={regionName(locale, context, block.name, m.how)}
         items={block.how.map((item, index) => ({ id: `${block.id}-how-${index}`, body: item }))}
       />
       <h4>{m.why}</h4>
       <p>{block.why}</p>
-      <FoldBlock locale={locale} title={m.when} context={block.name}>{list(block.when)}</FoldBlock>
-      <FoldBlock locale={locale} title={m.notWhen} context={block.name}>{list(block.notWhen)}</FoldBlock>
+      <FoldBlock locale={locale} title={m.when} context={regionName(locale, context, block.name)}>{list(block.when)}</FoldBlock>
+      <FoldBlock locale={locale} title={m.notWhen} context={regionName(locale, context, block.name)}>{list(block.notWhen)}</FoldBlock>
       <h4>{m.sources}</h4>
       <ul className={styles.list}>
         {block.sources.map(({ citation, supports, url }) => (
@@ -417,9 +411,9 @@ function MethodCard({ locale, block, messages }: { locale: string; block: Method
   );
 }
 
-function DeepRead({ block, messages }: { block: DeepReadBlock<string>; messages: PlayerMessages }) {
+function DeepRead({ locale, block, context, messages }: { locale: string; block: DeepReadBlock<string>; context?: string; messages: PlayerMessages }) {
   return (
-    <section className="stack prose" aria-labelledby={`title-${block.id}`}>
+    <section className="stack prose" aria-label={regionName(locale, context, block.title)}>
       <h3 id={`title-${block.id}`}>{block.title}</h3>
       <p>
         <span lang="en"><a href={block.url}><CitationText citation={block.citation} /></a></span>
@@ -538,7 +532,7 @@ function Glossary({ locale, block, context, messages }: { locale: string; block:
         locale={locale}
         messages={messages.widgets}
         title={block.title}
-        ariaLabel={context ? `${context}${locale === "en" ? " | " : "｜"}${block.title}` : undefined}
+        ariaLabel={context ? regionName(locale, context, block.title) : undefined}
         cards={block.terms.map((term) => ({
           id: term.id,
           label: `${term.name}${punct(locale).open}${term.term}${punct(locale).close}`,

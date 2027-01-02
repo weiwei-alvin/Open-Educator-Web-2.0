@@ -122,7 +122,7 @@ test("regions get section context so repeated titles and labels differ", () => {
   // same-title siblings (the two 5.1 knowledge cards).
   const player = read("components/course/UnitPlayer.tsx");
   assert.match(player, /context=\{blockContext\(step\.title, step\.blocks, blockIndex, locale\)\}/);
-  assert.match(player, /siblings\.length < 2/);
+  assert.match(read("lib/course/region-names.ts"), /siblings\.length < 2/);
   // The player's own next/back buttons name their destination section,
   // so they differ from a step-reveal "Next step" on the same page.
   assert.match(player, /aria-label=\{isLast \? `\$\{m\.finish\}\$\{punct\(locale\)\.colon\}\$\{fullUnit\.title\}` : `\$\{m\.next\}\$\{punct\(locale\)\.colon\}\$\{fullUnit\.steps\[progress\.step \+ 1\]\.title\}`\}/);

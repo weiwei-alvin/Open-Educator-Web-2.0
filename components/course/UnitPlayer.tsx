@@ -10,6 +10,7 @@ import { updatePortfolio } from "../portfolio/usePortfolio";
 import { FocusToggle } from "../CalmControls";
 import { minutesLeft, stepMinutesLeft } from "@/lib/preferences";
 import { punct } from "@/lib/punct";
+import { blockContext } from "@/lib/course/region-names";
 import { BlockView } from "./BlockView";
 import { StepTimer } from "./StepTimer";
 import { Concepts } from "./Concepts";
@@ -315,28 +316,4 @@ export function UnitPlayer({ locale = "zh", courseId, unit, loadUnit, unitIds, m
       </div>
     </div>
   );
-}
-
-/**
- * Accessible-name context for one block: the section title, plus an
- * ordinal when sibling blocks share a type and title/prompt (for
- * example the two knowledge cards in 5.1, both titled "5.1 真實評量",
- * or the two "Your work" reflections). BlockView prepends this to
- * region names so a screen-reader region list can tell them apart.
- */
-function blockContext(
-  stepTitle: string,
-  blocks: Unit<string>["steps"][number]["blocks"],
-  index: number,
-  locale: string,
-): string {
-  const signature = (block: (typeof blocks)[number]) => {
-    const named = block as { title?: string; prompt?: string; name?: string; variant?: string };
-    return named.title ?? named.prompt ?? named.name ?? named.variant ?? block.type;
-  };
-  const mine = signature(blocks[index]);
-  const siblings = blocks.filter((block) => signature(block) === mine);
-  if (siblings.length < 2) return stepTitle;
-  const ordinal = siblings.indexOf(blocks[index]) + 1;
-  return locale === "en" ? `${stepTitle} (${ordinal} of ${siblings.length})` : `${stepTitle}（${ordinal}／${siblings.length}）`;
 }

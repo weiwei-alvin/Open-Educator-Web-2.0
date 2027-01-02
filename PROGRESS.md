@@ -1,5 +1,10 @@
 # PROGRESS.md — Open Educator Web 2.0 進度
-最後更新：2027-01-02（芋圓：OPT-01 P1 第一句直接送模型）
+最後更新：2027-01-02（小卡：region 同名修復）
+## 2027-01-02 小卡：region 同名修復（戴良維核准修並 push main）
+
+- **問題**：霸丸線上抽查發現少數 aria region 同名重複、情境命名順序不一。逐節模擬中英名稱確認 104 組重複：goal／note 文字與標題等於節名的知識卡，region 名都只剩節名；情境／示範拆解標籤在標題後、任務版本切換在標題前，順序不一。
+- **修法**：新增 `lib/course/region-names.ts`（`regionName`／`regionKey`／`blockContext`），命名順序統一「節情境｜保留標籤｜標題」；序號分組改依最終 region 名（不分型別），同名兄弟區塊 context 加（n／m）。延伸閱讀摺疊 context 改用該區塊 region 名；method-card／deep-read 內層 region 與「怎麼做」／適合摺疊補節 context；glossary 名稱去重。保留標籤不變（情境／示範拆解、任務版本切換、想深讀看這篇），課程內容文字與 P1 微課程流程未動。
+- **驗證（本機）**：新增回歸測試逐節模擬全部課程中英 region／group／摺疊名稱唯一，`npm test` 322/322、lint 0 errors（6 既有 warnings）、next typegen 後 tsc 0 errors。未驗證：螢幕閱讀器實測、真瀏覽器／手機、部署後線上頁面。
 ## 2027-01-02 球球：judge-walk 清單同步（小卡派工）
 
 - **同步**：`evidence/judge-walk/README.md` 與 OPT-05 清單對齊——示範呼叫端同意卡截圖、同意前零請求紀錄兩項勾選，註明來源（部署 commit `6480489`、同一建置產物本機 headless 390×844 拍攝／量測、同意前外部請求 0，截圖存小卡工作區未入 repo）；邀請走完＋交回摘要保持未勾（線上瀏覽器邀請未走完）。另修正 README 誠實標示過期 manifest localhost 說法。
